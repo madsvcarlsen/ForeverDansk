@@ -589,3 +589,23 @@ L.MERCHANT_PAGE_NUMBER = { en = "Page %s of %s", da = "Side %s af %s" }
 L.REPAIR_ALL_ITEMS = { en = "Repair All Items", da = "Reparer Alle Genstande" }
 L.REPAIR_AN_ITEM = { en = "Repair an Item", da = "Reparer en Genstand" }
 L.SELL_ALL_JUNK_ITEMS = { en = "Sell All Junk Items", da = "Sælg Alt Skrammel" }
+
+-- Mail window
+L.INBOX = { en = "Inbox", da = "Indbakke" }
+L.SENDMAIL = { en = "Send Mail", da = "Send Post" }
+L.OPEN_ALL_MAIL_BUTTON = { en = "Open All", da = "Åbn Alle" }
+L.OPEN_ALL_MAIL_BUTTON_OPENING = { en = "Opening...", da = "Åbner..." }
+L.MAIL_TO_LABEL = { en = "To:", da = "Til:" }
+L.SEND_MAIL_COST = { en = "Postage:", da = "Porto:" }
+L.MAIL_SUBJECT_LABEL = { en = "Subject:", da = "Emne:" }
+L.SEND_LABEL = { en = "Send", da = "Send" }
+L.TAKE_ATTACHMENTS = { en = "Take Attachments:", da = "Tag Vedhæftninger:" }
+L.NO_ATTACHMENTS = { en = "No Attachments", da = "Ingen Vedhæftninger" }
+L.FROM = { en = "From:", da = "Fra:" }
+L.REPORT_SPAM = { en = "Report Player", da = "Anmeld Spiller" }
+L.DELETE = { en = "Delete", da = "Slet" }
+L.REPLY_MESSAGE = { en = "Reply", da = "Svar" }
+L.MAIL_RETURN = { en = "Return", da = "Returner" }
+L.AMOUNT_TO_SEND = { en = "Amount to send:", da = "Beløb at sende:" }
+L.COD_AMOUNT = { en = "Cash on Delivery Amount:", da = "Efterkravsbeløb:" }
+L.SEND_MONEY = { en = "Send Money", da = "Send Penge" }

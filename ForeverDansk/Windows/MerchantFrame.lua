@@ -8,13 +8,10 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
   local translate = ns.translator(KEYS)
 
   -- Tabs resize to their text when shown; the page buttons' labels are unnamed font strings.
-  local regions = { MerchantFrameTab1, MerchantFrameTab2 }
-  for _, button in ipairs({ MerchantPrevPageButton, MerchantNextPageButton }) do
-    for _, region in ipairs({ button:GetRegions() }) do
-      if region.GetText then regions[#regions + 1] = region end
-    end
-  end
-  for _, region in ipairs(regions) do translate(region) end
+  translate(MerchantFrameTab1)
+  translate(MerchantFrameTab2)
+  ns.translateLabels(MerchantPrevPageButton, translate)
+  ns.translateLabels(MerchantNextPageButton, translate)
 
   hooksecurefunc("MerchantFrame_UpdateMerchantInfo", function() translate(MerchantPageText) end)
   -- Only the buyback page has a fixed title; the merchant page shows the NPC's name.

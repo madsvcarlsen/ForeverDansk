@@ -103,6 +103,14 @@ function ns.translator(keys, value)
   end
 end
 
+-- Translates a frame's own font strings, for labels that Blizzard's XML leaves without a name. `translate` is a function(region).
+function ns.translateLabels(frame, translate)
+  if not frame then return end
+  for _, region in ipairs({ frame:GetRegions() }) do
+    if region.GetText then translate(region) end
+  end
+end
+
 local pending = {}
 
 -- Runs fn once the Blizzard addon `name` is loaded, now or on its ADDON_LOADED.
