@@ -18,3 +18,4 @@ Windows/TalentFrame.lua
 Windows/QuestFrame.lua
 Windows/MerchantFrame.lua
 Windows/MailFrame.lua
+Windows/FriendsFrame.lua

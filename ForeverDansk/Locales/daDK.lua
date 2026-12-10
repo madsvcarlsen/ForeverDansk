@@ -609,3 +609,15 @@ L.MAIL_RETURN = { en = "Return", da = "Returner" }
 L.AMOUNT_TO_SEND = { en = "Amount to send:", da = "Beløb at sende:" }
 L.COD_AMOUNT = { en = "Cash on Delivery Amount:", da = "Efterkravsbeløb:" }
 L.SEND_MONEY = { en = "Send Money", da = "Send Penge" }
+
+-- Social window
+L.CONTACTS_TAB_TITLE = { en = "Contacts", da = "Kontakter" }
+L.CONTACTS_LIST_TITLE = { en = "Contacts", da = "Kontakter" }
+L.RAID = { en = "Raid", da = "Togt" }
+L.QUICK_JOIN = { en = "Quick Join", da = "Hurtig Tilslutning" }
+L.CONTACTS_RECENT_ALLIES_TITLE = { en = "Recent Allies", da = "Nylige Allierede" }
+L.CONTACTS_RECENT_ALLIES_TAB_NAME = { en = "Recent Allies", da = "Nylige Allierede" }
+L.RECRUIT_A_FRIEND = { en = "Recruit A Friend", da = "Rekrutter En Ven" }
+L.ADD_FRIEND = { en = "Add Friend", da = "Tilføj Ven" }
+L.SEND_MESSAGE = { en = "Send Message", da = "Send Besked" }
+L.FRIENDS = { en = "Friends", da = "Venner" }
