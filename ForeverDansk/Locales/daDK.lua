@@ -754,3 +754,91 @@ L.UNUSED = { en = "Unused", da = "Ubrugt" }
 L.SHOW_ON_BACKPACK = { en = "Show on Backpack", da = "Vis på Rygsæk" }
 L.TOKEN_MOVE_TO_UNUSED = { en = "Moves this currency to the bottom of your list under the unused heading. Useful for currencies you are no longer interested in tracking.", da = "Flytter denne valuta nederst på listen under overskriften Ubrugt. Nyttigt for valutaer, du ikke længere vil følge." }
 L.TOKEN_SHOW_ON_BACKPACK = { en = "Checking this option will allow you to track this currency type on your backpack.\n\nYou can also shift click a currency to add or remove it from your backpack.", da = "Når dette er markeret, kan du følge denne valuta på din rygsæk.\n\nDu kan også Shift-klikke på en valuta for at tilføje den til eller fjerne den fra din rygsæk." }
+
+-- Chat messages: loot, money, crafting, reputation, experience, skills and system messages
+L.LOOT_ITEM = { en = "%s receives loot: %s.", da = "%s får bytte: %s." }
+L.LOOT_ITEM_MULTIPLE = { en = "%s receives loot: %sx%d.", da = "%s får bytte: %sx%d." }
+L.LOOT_ITEM_SELF = { en = "You receive loot: %s", da = "Du får bytte: %s" }
+L.LOOT_ITEM_SELF_MULTIPLE = { en = "You receive loot: %sx%d", da = "Du får bytte: %sx%d" }
+L.LOOT_ITEM_PUSHED = { en = "%s receives item: %s.", da = "%s modtager genstand: %s." }
+L.LOOT_ITEM_PUSHED_MULTIPLE = { en = "%s receives item: %sx%d.", da = "%s modtager genstand: %sx%d." }
+L.LOOT_ITEM_PUSHED_SELF = { en = "You receive item: %s", da = "Du modtager genstand: %s" }
+L.LOOT_ITEM_PUSHED_SELF_MULTIPLE = { en = "You receive item: %sx%d", da = "Du modtager genstand: %sx%d" }
+L.LOOT_ITEM_CREATED_SELF = { en = "You create: %s.", da = "Du fremstiller: %s." }
+L.LOOT_ITEM_CREATED_SELF_MULTIPLE = { en = "You create: %sx%d.", da = "Du fremstiller: %sx%d." }
+L.CREATED_ITEM = { en = "%s creates: %s.", da = "%s fremstiller: %s." }
+L.CREATED_ITEM_MULTIPLE = { en = "%s creates: %sx%d.", da = "%s fremstiller: %sx%d." }
+L.TRADESKILL_LOG_FIRSTPERSON = { en = "You create %s.", da = "Du fremstiller %s." }
+L.TRADESKILL_LOG_THIRDPERSON = { en = "%s creates %s.", da = "%s fremstiller %s." }
+L.LOOT_ITEM_REFUND = { en = "You are refunded: %s.", da = "Du får refunderet: %s." }
+L.LOOT_ITEM_REFUND_MULTIPLE = { en = "You are refunded: %sx%d.", da = "Du får refunderet: %sx%d." }
+L.LOOT_MONEY = { en = "%s loots %s.", da = "%s samler %s op." }
+L.LOOT_MONEY_SPLIT = { en = "Your share of the loot is %s.", da = "Din andel af byttet er %s." }
+L.LOOT_MONEY_SPLIT_GUILD = { en = "Your share of the loot is %s. (%s deposited to guild bank)", da = "Din andel af byttet er %s. (%s indsat i laugsbanken)" }
+L.LOOT_MONEY_REFUND = { en = "You are refunded %s.", da = "Du får refunderet %s." }
+L.YOU_LOOT_MONEY = { en = "You loot %s", da = "Du samler %s op" }
+L.YOU_LOOT_MONEY_GUILD = { en = "You loot %s (%s deposited to guild bank)", da = "Du samler %s op (%s indsat i laugsbanken)" }
+L.ERR_QUEST_REWARD_MONEY_S = { en = "Received %s.", da = "Modtaget: %s." }
+L.ERR_QUEST_REWARD_EXP_I = { en = "Experience gained: %d.", da = "Erfaring optjent: %d." }
+L.GOLD_AMOUNT = { en = "%d Gold", da = "%d Guld" }
+L.SILVER_AMOUNT = { en = "%d Silver", da = "%d Sølv" }
+L.COPPER_AMOUNT = { en = "%d Copper", da = "%d Kobber" }
+L.FACTION_STANDING_INCREASED = { en = "Reputation with %s increased by %d.", da = "Omdømme hos %s steg med %d." }
+L.FACTION_STANDING_DECREASED = { en = "Reputation with %s decreased by %d.", da = "Omdømme hos %s faldt med %d." }
+L.FACTION_STANDING_INCREASED_GENERIC = { en = "Reputation with %s increased.", da = "Omdømme hos %s steg." }
+L.FACTION_STANDING_DECREASED_GENERIC = { en = "Reputation with %s decreased.", da = "Omdømme hos %s faldt." }
+L.FACTION_STANDING_INCREASED_ACH_BONUS = { en = "Reputation with %s increased by %d. (+%.1f bonus)", da = "Omdømme hos %s steg med %d. (+%.1f bonus)" }
+L.FACTION_STANDING_CHANGED = { en = "You are now %s with %s.", da = "Du er nu %s hos %s." }
+L.COMBATLOG_XPGAIN_FIRSTPERSON = { en = "%s dies, you gain %d experience.", da = "%s dør, du får %d erfaring." }
+L.COMBATLOG_XPGAIN_FIRSTPERSON_GROUP = { en = "%s dies, you gain %d experience. (+%d group bonus)", da = "%s dør, du får %d erfaring. (+%d gruppebonus)" }
+L.COMBATLOG_XPGAIN_FIRSTPERSON_RAID = { en = "%s dies, you gain %d experience. (-%d raid penalty)", da = "%s dør, du får %d erfaring. (-%d togtstraf)" }
+L.COMBATLOG_XPGAIN_FIRSTPERSON_UNNAMED = { en = "You gain %d experience.", da = "Du får %d erfaring." }
+L.COMBATLOG_XPGAIN_FIRSTPERSON_UNNAMED_GROUP = { en = "You gain %d experience. (+%d group bonus)", da = "Du får %d erfaring. (+%d gruppebonus)" }
+L.COMBATLOG_XPGAIN_FIRSTPERSON_UNNAMED_RAID = { en = "You gain %d experience. (-%d raid penalty)", da = "Du får %d erfaring. (-%d togtstraf)" }
+L.COMBATLOG_XPGAIN_EXHAUSTION1 = { en = "%s dies, you gain %d experience. (%s exp %s bonus)", da = "%s dør, du får %d erfaring. (%s erfaring %s-bonus)" }
+L.COMBATLOG_XPGAIN_EXHAUSTION1_GROUP = { en = "%s dies, you gain %d experience. (%s exp %s bonus, +%d group bonus)", da = "%s dør, du får %d erfaring. (%s erfaring %s-bonus, +%d gruppebonus)" }
+L.COMBATLOG_XPGAIN_EXHAUSTION1_RAID = { en = "%s dies, you gain %d experience. (%s exp %s bonus, -%d raid penalty)", da = "%s dør, du får %d erfaring. (%s erfaring %s-bonus, -%d togtstraf)" }
+L.COMBATLOG_XPGAIN_QUEST = { en = "You gain %d experience. (%s exp %s bonus)", da = "Du får %d erfaring. (%s erfaring %s-bonus)" }
+L.COMBATLOG_HONORGAIN = { en = "%s dies (Honorable Kill: %s). You gain %d Honor.", da = "%s dør (Ærefuldt Drab: %s). Du får %d Ære." }
+L.COMBATLOG_HONORGAIN_NO_RANK = { en = "%s dies (Honorable Kill). You gain %d Honor.", da = "%s dør (Ærefuldt Drab). Du får %d Ære." }
+L.COMBATLOG_HONORAWARD = { en = "You have been awarded %d Honor.", da = "Du er blevet tildelt %d Ære." }
+L.SKILL_RANK_UP = { en = "Your skill in %s has increased to %d.", da = "Din færdighed i %s er steget til %d." }
+L.ERR_SKILL_GAINED_S = { en = "You have gained the %s skill.", da = "Du har fået færdigheden %s." }
+L.ERR_LEARN_SPELL_S = { en = "You have learned a new spell: %s.", da = "Du har lært en ny trylleformular: %s." }
+L.ERR_LEARN_ABILITY_S = { en = "You have learned a new ability: %s.", da = "Du har lært en ny evne: %s." }
+L.ERR_LEARN_PASSIVE_S = { en = "You have learned a new passive effect: %s.", da = "Du har lært en ny passiv effekt: %s." }
+L.ERR_LEARN_RECIPE_S = { en = "You have learned how to create a new item: %s.", da = "Du har lært at fremstille en ny genstand: %s." }
+L.ERR_LEARN_COMPANION_S = { en = "You have added the pet %s to your collection.", da = "Du har føjet kæledyret %s til din samling." }
+L.ERR_LEARN_MOUNT_S = { en = "You have added the mount %s to your collection.", da = "Du har føjet ridedyret %s til din samling." }
+L.ERR_ZONE_EXPLORED = { en = "Discovered: %s", da = "Opdaget: %s" }
+L.ERR_ZONE_EXPLORED_XP = { en = "Discovered %s: %d experience gained", da = "Opdaget %s: %d erfaring optjent" }
+L.ERR_QUEST_ACCEPTED_S = { en = "Quest accepted: %s", da = "Hverv accepteret: %s" }
+L.ERR_QUEST_COMPLETE_S = { en = "%s completed.", da = "%s fuldført." }
+L.ERR_QUEST_OBJECTIVE_COMPLETE_S = { en = "%s (Complete)", da = "%s (Fuldført)" }
+L.ERR_FRIEND_ONLINE_SS = { en = "|Hplayer:%s|h[%s]|h has come online.", da = "|Hplayer:%s|h[%s]|h er kommet online." }
+L.ERR_FRIEND_OFFLINE_S = { en = "%s has gone offline.", da = "%s er gået offline." }
+L.ERR_GUILD_JOIN_S = { en = "%s has joined the guild.", da = "%s er trådt ind i lauget." }
+L.ERR_GUILD_LEAVE_S = { en = "%s has left the guild.", da = "%s har forladt lauget." }
+L.ERR_JOINED_GROUP_S = { en = "%s joins the party.", da = "%s slutter sig til gruppen." }
+L.ERR_LEFT_GROUP_S = { en = "%s leaves the party.", da = "%s forlader gruppen." }
+L.ERR_LEFT_GROUP_YOU = { en = "You leave the group.", da = "Du forlader gruppen." }
+L.ERR_RAID_MEMBER_ADDED_S = { en = "%s has joined the raid group.", da = "%s har sluttet sig til togtgruppen." }
+L.ERR_RAID_MEMBER_REMOVED_S = { en = "%s has left the raid group.", da = "%s har forladt togtgruppen." }
+L.ERR_INVITED_TO_GROUP_SS = { en = "|Hplayer:%s|h[%s]|h has invited you to join a group.", da = "|Hplayer:%s|h[%s]|h har inviteret dig til en gruppe." }
+L.ERR_PLAYER_DIED_S = { en = "%s has died.", da = "%s er død." }
+L.ERR_EXHAUSTION_RESTED = { en = "You feel rested.", da = "Du føler dig udhvilet." }
+L.ERR_EXHAUSTION_WELLRESTED = { en = "You feel well rested.", da = "Du føler dig godt udhvilet." }
+L.ERR_EXHAUSTION_NORMAL = { en = "You are no longer rested.", da = "Du er ikke længere udhvilet." }
+L.ERR_EXHAUSTION_TIRED = { en = "You feel tired.", da = "Du føler dig træt." }
+L.ERR_EXHAUSTION_EXHAUSTED = { en = "You feel exhausted.", da = "Du føler dig udmattet." }
+L.MARKED_AFK = { en = "You are now Away.", da = "Du er nu Væk." }
+L.MARKED_AFK_MESSAGE = { en = "You are now Away: %s", da = "Du er nu Væk: %s" }
+L.CLEARED_AFK = { en = "You are no longer Away.", da = "Du er ikke længere Væk." }
+L.MARKED_DND = { en = "You are now Busy: %s", da = "Du er nu Optaget: %s" }
+L.CLEARED_DND = { en = "You are no longer marked Busy.", da = "Du er ikke længere markeret Optaget." }
+L.TRACKER_ALL_OBJECTIVES = { en = "All Objectives", da = "Alle Mål" }
+L.TRACKER_HEADER_QUESTS = { en = "Quests", da = "Hverv" }
+L.TRACKER_HEADER_ACHIEVEMENTS = { en = "Achievements", da = "Bedrifter" }
+L.TRACKER_HEADER_OBJECTIVE = { en = "Objectives", da = "Mål" }
+L.TRACKER_HEADER_DUNGEON = { en = "Dungeon", da = "Fangehul" }
+L.TRACKER_HEADER_BONUS_OBJECTIVES = { en = "Bonus Objectives", da = "Bonusmål" }

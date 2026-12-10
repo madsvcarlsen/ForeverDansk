@@ -28,7 +28,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Boss | Boss | Flertal: bosser |
 | Character | Karakter | |
 | Charge | Stormløb | Feral Charge: Vildt Stormløb |
-| Cloth | Stof | |
+| Cloth | Stof | also materials: Hørstof, Runestof; never klæde |
 | Combo Point | Kombopoint | |
 | Cooldown | Nedkøling | |
 | Critical Strike | Kritisk Slag | |
@@ -53,6 +53,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Gun | Gevær | Gunsmith: Geværsmed |
 | Haste | Hast | |
 | Health | Liv | Ikke "livspoint" |
+| Heavy (item names) | Tung/Tungt/Tunge | Heavy Leather: Tungt Læder; Medium Leather: Mellemtungt Læder; bandages: Kraftig |
 | Herbalism | Urtebrug | |
 | Hit Chance | Træfsikkerhed | |
 | Holy damage | Hellig skade | |
@@ -78,6 +79,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Player vs. Player | Spiller mod Spiller | |
 | Polearm | Stagevåben | |
 | Polymorph | Forheksning | |
+| Potion | Drik | Minor Healing Potion: Ringe Helbredende Drik; Elixir is Eliksir |
 | Power Word | Kraftord | |
 | Primary Attributes | Attributter | |
 | Profession | Håndværk | |

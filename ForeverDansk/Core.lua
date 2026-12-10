@@ -146,7 +146,10 @@ local postCalls = {}
 function ns.tooltipPostCall(kind, fn)
   if not (TooltipDataProcessor and kind) then return end
   postCalls[kind] = fn
-  TooltipDataProcessor.AddTooltipPostCall(kind, fn)
+  TooltipDataProcessor.AddTooltipPostCall(kind, function(tip, data)
+    fn(tip, data)
+    if ns.debug then ns.debugTooltip("post-call " .. tostring(kind), tip) end
+  end)
 end
 
 -- The tooltip's data keeps each line's English text and the line it was written to.
@@ -209,8 +212,31 @@ hooksecurefunc(GameTooltip, "Show", function(tip)
 end)
 
 -- /fdansk lists translations whose stored English differs from the client's, which therefore stay English.
+-- "/fdansk debug" prints each tooltip's type and first line, to find tooltips that are not translated.
+function ns.debugTooltip(where, tip)
+  local name = tip and tip.GetName and tip:GetName()
+  local line = name and _G[name .. "TextLeft1"]
+  local text = line and line:GetText()
+  if issecretvalue and issecretvalue(text) then text = "(hemmelig)" end
+  local data = tip and tip.GetTooltipData and tip:GetTooltipData()
+  local id = data and data.id
+  local idText = (issecretvalue and issecretvalue(id)) and "(hemmelig)" or tostring(id)
+  local spell = idText ~= "(hemmelig)" and id and C_Spell and C_Spell.GetSpellName and C_Spell.GetSpellName(id)
+  if issecretvalue and issecretvalue(spell) then spell = "(hemmelig)" end
+  local inInstance = IsInInstance and IsInInstance()
+  print(("ForeverDansk: %s, %s, type %s, %s, id %s %s, instans %s, kamp %s"):format(where, tostring(name),
+    tostring(data and data.type), tostring(text), idText, tostring(spell), tostring(inInstance),
+    tostring(InCombatLockdown and InCombatLockdown())))
+end
+hooksecurefunc(GameTooltip, "Show", function(tip) if ns.debug then ns.debugTooltip("Show", tip) end end)
+
 SLASH_FOREVERDANSK1 = "/fdansk"
-SlashCmdList.FOREVERDANSK = function()
+SlashCmdList.FOREVERDANSK = function(arg)
+  if arg == "debug" then
+    ns.debug = not ns.debug
+    print("ForeverDansk: fejlsøgning " .. (ns.debug and "til" or "fra"))
+    return
+  end
   local total, stale = 0, {}
   for key, entry in pairs(ns.L) do
     total = total + 1
