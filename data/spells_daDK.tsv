@@ -59,7 +59,7 @@ name	Frostbolt	Frostbolt
 name	Frostfire Bolt	Frostildbolt
 name	Frozen Orb	Frossen Kugle
 name	Ice Armor	Isrustning
-name	Ice Barrier	Isvold
+name	Ice Barrier	Isbarriere
 name	Ice Block	Isblok
 name	Ice Lance	Islanse
 name	Ice Shards	Isskår
@@ -178,7 +178,7 @@ text	Increases Armor by {1} and frost resistance by {2}.   If an enemy strikes t
 text	Increases Armor by {1}.  If an enemy strikes the caster, they may have their movement slowed by {2}% and the time between their attacks increased by {3}% for {4}.  Only one type of Armor spell can be active on the Mage at any time.  Lasts {5}.	Øger Rustning med {1}.  Rammer en fjende besværgeren, kan dens bevægelse sænkes med {2}% og tiden mellem dens angreb øges med {3}% i {4}.  Magikeren kan kun have én slags Rustningstrolddom aktiv ad gangen.  Varer {5}.
 text	Increases Fire damage taken from the Mage by {1}% per stack.	Øger Ildskade fra Magikeren med {1}% pr. stak.
 text	Increases all your resistances by {1} and causes all spells you fully resist to restore {2}% of your total mana. Cannot trigger more often than 1 time per sec.	Øger al din modstand med {1}, og alle trolddomme, du modstår helt, genopretter {2}% af din samlede mana. Kan ikke udløses mere end 1 gang pr. sek.
-text	Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by {1}%, gives your Frost Ward a {2}% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by {3}%.	Øger Rustningen og modstanden fra din Frostrustning og Isrustning med {1}%, giver dit Frostværn {2}% chance for at ophæve den afværgede skadestrolddom og øger mængden, din Isvold og dit Frostværn opsuger, med {3}%.
+text	Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by {1}%, gives your Frost Ward a {2}% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by {3}%.	Øger Rustningen og modstanden fra din Frostrustning og Isrustning med {1}%, giver dit Frostværn {2}% chance for at ophæve den afværgede skadestrolddom og øger mængden, din Isbarriere og dit Frostværn opsuger, med {3}%.
 text	Increases the critical strike chance of all your spells against Frozen targets by {1}%.	Øger chancen for kritisk slag med alle dine trolddomme mod Frosne mål med {1}%.
 text	Increases the critical strike chance of your Arcane spells by {1}%.	Øger chancen for kritisk slag med dine Arkantrolddomme med {1}%.
 text	Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by {1}%.	Øger chancen for kritisk slag med dit Ildstød, din Islanse, dit Arkanstød og din Svidning med {1}%.
