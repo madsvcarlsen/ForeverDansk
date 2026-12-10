@@ -49,15 +49,44 @@ local function remaining(text)
   if n and UNITS[unit] then return n .. " " .. UNITS[unit] .. " tilbage" end
 end
 
-local function describe(text)
-  if not ns.SPELL_TEXTS then return end
-  text = text:gsub("\r\n", "\n")
-  for _, entry in ipairs(ns.SPELL_TEXTS) do
-    local found = { text:match(entry[1]) }
-    if found[1] then
-      return (entry[2]:gsub("{(%d+)}", function(i) return ns.number(value(found[tonumber(i)])) end))
+-- SPELL_TEXTS grouped by the first four letters their pattern requires, so a line is only tried against the few that can match. Patterns that start with a value are tried for every line.
+local buckets, anywhere
+local function index()
+  buckets, anywhere = {}, {}
+  local keys = {}
+  for i, entry in ipairs(ns.SPELL_TEXTS) do
+    local literal = entry[1]:match("^%^([^%(%)%.%%%[%]%*%+%-%?%$]*)")
+    keys[i] = #literal >= 4 and literal:sub(1, 4) or nil
+    if keys[i] then buckets[keys[i]] = buckets[keys[i]] or {} end
+  end
+  for i, entry in ipairs(ns.SPELL_TEXTS) do
+    if keys[i] then
+      table.insert(buckets[keys[i]], entry)
+    else
+      table.insert(anywhere, entry)
+      for _, bucket in pairs(buckets) do table.insert(bucket, entry) end
     end
   end
+end
+
+-- Tooltips are rebuilt often, so each text is matched once and remembered (false when it has no translation).
+local described = {}
+local function describe(text)
+  if not ns.SPELL_TEXTS then return end
+  local cached = described[text]
+  if cached ~= nil then return cached or nil end
+  if not buckets then index() end
+  local clean = text:gsub("\r\n", "\n")
+  local result = false
+  for _, entry in ipairs(buckets[clean:sub(1, 4)] or anywhere) do
+    local found = { clean:match(entry[1]) }
+    if found[1] then
+      result = (entry[2]:gsub("{(%d+)}", function(i) return ns.number(value(found[tonumber(i)])) end))
+      break
+    end
+  end
+  described[text] = result
+  return result or nil
 end
 
 ns.describeSpell = describe

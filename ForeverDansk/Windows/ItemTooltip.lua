@@ -68,7 +68,7 @@ local prefixes = ns.lookup(PREFIX_KEYS)
 local cooldowns = ns.formats(COOLDOWN_KEYS)
 local speed = ns.lookup({ "SPEED" })[SPEED]
 
-local function translateLine(region)
+local function translateUncached(region)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
   local whole = map[text] or ns.reformat(text, formats, function(v) return map[v] or words(v) end)
@@ -101,6 +101,23 @@ local function translateLine(region)
     return
   end
   translate(region)
+end
+
+-- Item tooltips are rebuilt often (every second for an item on cooldown), so each line's result is remembered by its English text.
+local done = {}
+local function translateLine(region)
+  local text = region:GetText()
+  if not text or (issecretvalue and issecretvalue(text)) then return end
+  local cached = done[text]
+  if cached == nil then
+    translateUncached(region)
+    local after = region:GetText()
+    cached = after ~= text and after
+    done[text] = cached
+    if cached then done[cached] = false end
+  elseif cached then
+    region:SetText(cached)
+  end
 end
 
 if TooltipDataProcessor and Enum.TooltipDataType then
