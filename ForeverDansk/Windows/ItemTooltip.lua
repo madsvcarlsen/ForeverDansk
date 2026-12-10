@@ -106,7 +106,7 @@ end
 if TooltipDataProcessor and Enum.TooltipDataType then
   TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Item, function(tooltip)
     local name = tooltip:GetName()
-    if not name then return end
+    if not name or ns.showEnglish() then return end
     -- Line 1 is the item's name.
     for i = 2, tooltip:NumLines() do
       for _, side in ipairs({ "Left", "Right" }) do

@@ -58,4 +58,8 @@ assert(get(1) == "Flænsning" and get(2):find("^Flænser målet"), get(2))
 get = show({ { "Auto Shot" }, { "1,240 Mana", "Attack speed" }, { "2 day cooldown" } })
 assert(get(2) == "1.240 Mana" and get(2, 2) == "Angrebstempo", get(2, 2))
 assert(get(3) == "2 dages nedkøling", get(3))
+function IsAltKeyDown() return true end
+get = show({ { "Fireball", "Rank 3" } })
+assert(get(1) == "Fireball" and get(1, 2) == "Rank 3", get(1))
+IsAltKeyDown = nil
 print("ok spell tooltip")

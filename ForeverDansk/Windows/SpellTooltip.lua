@@ -87,7 +87,7 @@ end
 -- `extra` translates lines that are not spell text, such as a talent tooltip's own lines.
 local function translateTooltip(tooltip, extra)
   local name = tooltip:GetName()
-  if not name then return end
+  if not name or ns.showEnglish() then return end
   for i = 1, tooltip:NumLines() do
     for _, side in ipairs({ "Left", "Right" }) do
       local line = _G[name .. "Text" .. side .. i]

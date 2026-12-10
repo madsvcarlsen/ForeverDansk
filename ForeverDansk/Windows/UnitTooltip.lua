@@ -60,7 +60,7 @@ local translateTitle = ns.translator({ "CORPSE_TOOLTIP" })
 if TooltipDataProcessor and Enum.TooltipDataType then
   TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, function(tooltip, data)
     local name = tooltip:GetName()
-    if not name then return end
+    if not name or ns.showEnglish() then return end
     -- An NPC's title ("<Banker>") is on line 2, where a player's guild would be.
     local guid = data and data.guid
     if guid and not (issecretvalue and issecretvalue(guid)) and not C_PlayerInfo.GUIDIsPlayer(guid) then

@@ -134,9 +134,20 @@ function ns.onAddOnLoaded(name, fn)
   end
 end
 
+-- Holding Alt shows a tooltip's English original.
+function ns.showEnglish()
+  return IsAltKeyDown ~= nil and IsAltKeyDown()
+end
+
 local events = CreateFrame("Frame")
 events:RegisterEvent("ADDON_LOADED")
-events:SetScript("OnEvent", function(_, _, name)
+events:RegisterEvent("MODIFIER_STATE_CHANGED")
+events:SetScript("OnEvent", function(_, event, name)
+  if event == "MODIFIER_STATE_CHANGED" then
+    -- shortcut: only data tooltips (spells, items, units) rebuild; a window's own tooltip switches the next time it is shown.
+    if (name == "LALT" or name == "RALT") and GameTooltip:IsShown() and GameTooltip.RefreshData then GameTooltip:RefreshData() end
+    return
+  end
   local fns = pending[name]
   pending[name] = nil
   for _, fn in ipairs(fns or {}) do fn() end
@@ -155,7 +166,7 @@ end
 
 local refitting = false
 hooksecurefunc(GameTooltip, "Show", function(tip)
-  local translate = not refitting and tooltipOwners[tip:GetOwner()]
+  local translate = not refitting and not ns.showEnglish() and tooltipOwners[tip:GetOwner()]
   if not translate then return end
   for i = 1, tip:NumLines() do
     for _, side in ipairs({ "Left", "Right" }) do
