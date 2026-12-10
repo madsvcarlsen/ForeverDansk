@@ -1761,6 +1761,7 @@ ns.SPELL_NAMES = {
   ["Shoulder Rune Ability"] = "Runeevne for Skulder",
   ["Soul Engraving"] = "Sjæleindgravering",
   ["Waist Rune Ability"] = "Runeevne for Talje",
+  ["Hearthstone"] = "Hjemsten",
 }
 ns.SPELL_TEXTS = {
   { "^%$%?s446658%[Striking a higher level enemy applies a stack of Coup, increasing their damage taken from your next Execute by (.-)%% per stack, stacking up to (.-) times%. At (.-) stacks, Execute may be cast regardless of the target's health%.%]%?s21184%[Striking a higher level enemy applies a stack of Coup, increasing their damage taken from your next Envenom by (.-)%% per stack, stacking up to (.-) times%.%]%?s446374%[Striking a higher level enemy applies a stack of Coup, increasing their damage taken from your next Kill Shot by (.-)%% per stack, stacking up to (.-) times%.%]%[The blade does not respond to your presence%.%]$", "$?s446658[Et slag mod en fjende på højere niveau påfører en stak Kup, der øger den skade, fjenden tager fra din næste Henret, med {1}% pr. stak og stables op til {2} gange. Ved {3} stakke kan Henret kastes uanset målets liv.]?s21184[Et slag mod en fjende på højere niveau påfører en stak Kup, der øger den skade, fjenden tager fra din næste Forgift, med {4}% pr. stak og stables op til {5} gange.]?s446374[Et slag mod en fjende på højere niveau påfører en stak Kup, der øger den skade, fjenden tager fra dit næste Drabsskud, med {6}% pr. stak og stables op til {7} gange.][Klingen reagerer ikke på din tilstedeværelse.]" },

@@ -1686,4 +1686,5 @@ ns.ITEM_NAMES = {
   ["Wild Steelbloom"] = "Vild Stålblomst",
   ["Wildvine"] = "Vildranke",
   ["Wintersbite"] = "Vinterbid",
+  ["Hearthstone"] = "Hjemsten",
 }
