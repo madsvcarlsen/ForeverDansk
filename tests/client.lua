@@ -8,6 +8,7 @@ end
 function CreateFrame()
   return { RegisterEvent = function() end, SetScript = function(_, _, fn) client.onEvent = fn end }
 end
+SlashCmdList = {}
 C_AddOns = { IsAddOnLoaded = function(name) return client.loaded[name] == true end }
 function issecretvalue(v) return v == client.secret end
 function hooksecurefunc(t, name, post)

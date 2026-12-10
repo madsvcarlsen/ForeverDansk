@@ -21,17 +21,57 @@ function ns.translate(region, map)
   if da then region:SetText(da) end
 end
 
--- A Lua pattern that matches text written with the format `fmt` and captures each %s or %d value.
+-- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f and the like).
 local function formatPattern(fmt)
-  local escaped = fmt:gsub("[%^%$%(%)%%%.%[%]%*%+%-%?]", "%%%0")
-  return "^" .. escaped:gsub("%%%%[sd]", "(.-)") .. "$"
+  local out, i = { "^" }, 1
+  while i <= #fmt do
+    local spec, after = fmt:match("^(%%[-%d.]*[sdfg%%])()", i)
+    if spec then
+      out[#out + 1] = spec == "%%" and "%%" or "(.-)"
+      i = after
+    else
+      local c = fmt:sub(i, i)
+      out[#out + 1] = c:find("^[%^%$%(%)%%%.%[%]%*%+%-%?]") and "%" .. c or c
+      i = i + 1
+    end
+  end
+  return table.concat(out) .. "$"
 end
 
--- Rewrites text made with one of the English formats in `formats` (English format to Danish format) with the Danish format and the same values. Returns nil when no format matches.
-function ns.reformat(text, formats)
-  for en, da in pairs(formats) do
-    local values = { text:match(formatPattern(en)) }
-    if #values > 0 then return da:format(unpack(values)) end
+-- English formats among `keys` as { pattern, da }, longest first so a specific format wins over a short one.
+function ns.formats(keys)
+  local list = {}
+  for en, da in pairs(ns.lookup(keys)) do
+    if en:find("%", 1, true) then list[#list + 1] = { pattern = formatPattern(en), da = da, size = #en } end
+  end
+  table.sort(list, function(a, b) return a.size > b.size end)
+  return list
+end
+
+-- Rewrites text made with one of `formats` in Danish, reusing the values as Blizzard wrote them; a value that is a key of `values` (such as "fire") is swapped too. Returns nil when no format matches.
+function ns.reformat(text, formats, values)
+  for _, f in ipairs(formats) do
+    local found = { text:find(f.pattern) }
+    if found[1] then
+      local n = 0
+      return (f.da:gsub("%%[-%d.]*[sdfg%%]", function(spec)
+        if spec == "%%" then return "%" end
+        n = n + 1
+        local value = found[n + 2]
+        return values and values[value] or value
+      end))
+    end
+  end
+end
+
+-- A function that translates a region whose text is one of `keys`, either the exact string or written with it as a format.
+function ns.translator(keys)
+  local map, formats = ns.lookup(keys), ns.formats(keys)
+  return function(region)
+    local text = region:GetText()
+    if text == nil or (issecretvalue and issecretvalue(text)) then return end
+    local da = map[text] or ns.reformat(text, formats, map)
+    if da and da ~= text then region:SetText(da) end
   end
 end
 
@@ -57,20 +97,39 @@ end)
 
 local tooltipOwners = setmetatable({}, { __mode = "k" })
 
--- Translates GameTooltip's lines with `map` whenever the tooltip is shown for `frame`.
-function ns.tooltipOwner(frame, map)
-  tooltipOwners[frame] = map
+-- Translates GameTooltip's lines whenever the tooltip is shown for `frame`. `translate` is a function(region) or an English-to-Danish map.
+function ns.tooltipOwner(frame, translate)
+  if type(translate) == "table" then
+    local map = translate
+    translate = function(region) ns.translate(region, map) end
+  end
+  tooltipOwners[frame] = translate
 end
 
 local refitting = false
 hooksecurefunc(GameTooltip, "Show", function(tip)
-  local map = not refitting and tooltipOwners[tip:GetOwner()]
-  if not map then return end
+  local translate = not refitting and tooltipOwners[tip:GetOwner()]
+  if not translate then return end
   for i = 1, tip:NumLines() do
-    ns.translate(_G["GameTooltipTextLeft" .. i], map)
-    ns.translate(_G["GameTooltipTextRight" .. i], map)
+    for _, side in ipairs({ "Left", "Right" }) do
+      local line = _G["GameTooltipText" .. side .. i]
+      if line then translate(line) end
+    end
   end
   refitting = true
   tip:Show() -- resizes the tooltip to the new text
   refitting = false
 end)
+
+-- /fdansk lists translations whose stored English differs from the client's, which therefore stay English.
+SLASH_FOREVERDANSK1 = "/fdansk"
+SlashCmdList.FOREVERDANSK = function()
+  local total, stale = 0, {}
+  for key, entry in pairs(ns.L) do
+    total = total + 1
+    if _G[key] ~= entry.en then stale[#stale + 1] = key end
+  end
+  table.sort(stale)
+  print(("ForeverDansk: %d oversættelser, %d passer ikke med spillets engelske tekst."):format(total, #stale))
+  for _, key in ipairs(stale) do print("  " .. key) end
+end
