@@ -349,7 +349,7 @@ L.SPEED = { en = "Speed", da = "Hastighed" }
 -- Item subclass names on the right of an item tooltip (client data, not GlobalStrings)
 ns.ITEM_WORDS = {
   Cloth = "Stof", Leather = "Læder", Mail = "Brynje", Plate = "Plade", Shield = "Skjold",
-  Axe = "Økse", Sword = "Sværd", Mace = "Kølle", Dagger = "Dolk", Staff = "Stav", Polearm = "Stangvåben",
+  Axe = "Økse", Sword = "Sværd", Mace = "Kølle", Dagger = "Dolk", Staff = "Stav", Polearm = "Stagevåben",
   ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Bøsse", Crossbow = "Armbrøst", Wand = "Tryllestav",
   Thrown = "Kastevåben", ["Fishing Pole"] = "Fiskestang", Miscellaneous = "Diverse", Idol = "Idol", Libram = "Libram",
   Totem = "Totem", Arrow = "Pil", Bullet = "Kugle",
