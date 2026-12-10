@@ -290,7 +290,7 @@ name	Abolish Poison Effect	Afskaf Gift-effekt
 name	Aquatic Form	Vandham
 name	Aquatic Form (Passive)	Vandham (Passiv)
 name	Barkskin	Barkhud
-name	Bash	Slag
+name	Bash	Dask
 name	Bear Form	Bjørneham
 name	Bear Form (Passive)	Bjørneham (Passiv)
 name	Bear Form (Passive2)	Bjørneham (Passiv2)
@@ -504,7 +504,7 @@ text	Increases the friendly target's armor by {1} for {2}.	Øger det venlige må
 text	Increases the friendly target's armor by {1}, all attributes by {2} and all resistances by {3} for {4}.	Øger det venlige mål rustning med {1}, alle attributter med {2} og al modstand med {3} i {4}.
 text	Increases the maximum number of targets you may have affected by Entangling Roots by {1}.	Øger det højeste antal mål, du kan have under Indfiltrende Rødder, med {1}.
 text	Increases the range of your offensive Balance spells by {1}% and improves your chance to hit by {2}%.	Øger rækkevidden af dine angribende Balancetrolddomme med {1}% og din træfsikkerhed med {2}%.
-text	Increases the stun duration of your Bash and Pounce abilities by {1} sec and reduces the cooldown of Bash by {2} sec.	Øger lammelsens varighed for dine evner Slag og Spring med {1} sek og sænker nedkølingen for Slag med {2} sek.
+text	Increases the stun duration of your Bash and Pounce abilities by {1} sec and reduces the cooldown of Bash by {2} sec.	Øger lammelsens varighed for dine evner Dask og Spring med {1} sek og sænker nedkølingen for Dask med {2} sek.
 text	Increases the target's Mana regeneration by {1}% and allows {2}% of the target's Mana regeneration to continue while casting.  Lasts {3}.	Øger målets Manaregenerering med {1}% og lader {2}% af målets Manaregenerering fortsætte under kast.  Varer {3}.
 text	Increases your Intellect by {1}%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by {2}% and while in Cat Form your Strength is increased by {3}%.	Øger din Intelligens med {1}%.  Desuden øges din Udholdenhed med {2}% i Bjørneham eller Urbjørneham og din Styrke med {3}% i Katteham.
 text	Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by {1}%.	Øger din chance for kritisk slag med {1}% i Bjørneham, Urbjørneham eller Katteham.
