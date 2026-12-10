@@ -1,0 +1,458 @@
+category	Weapon Skills	Våbenfærdigheder
+category	Class Skills	Klassefærdigheder
+category	Armor Proficiencies	Rustningsfærdigheder
+category	Secondary Skills	Sekundære Færdigheder
+category	Languages	Sprog
+category	Professions	Håndværk
+category	Not Displayed	Ikke Vist
+skill	Poisons	Gifte
+skilldesc	Higher poison skill allows more powerful poisons to be crafted. Reagents can be purchased from poison vendors and shady dealers, then combined into deadly concoctions that rot, weaken, and wither foes.	Højere giftfærdighed gør det muligt at fremstille stærkere gifte. Reagenser kan købes hos giftsælgere og lyssky handlende og blandes derefter til dødbringende blandinger, der får fjender til at rådne, svækkes og visne.
+skill	Swords	Sværd
+skilldesc	Higher weapon skill increases your chance to hit.	Højere våbenfærdighed øger din chance for at ramme.
+skill	Axes	Økser
+skill	Bows	Buer
+skill	Guns	Geværer
+skill	Maces	Køller
+skill	Two-Handed Swords	Tohåndssværd
+skill	Defense	Forsvar
+skilldesc	Higher defense makes you harder to hit and makes monsters less likely to land a crushing blow.	Højere forsvar gør dig sværere at ramme og gør det mindre sandsynligt, at monstre rammer dig med et knusende slag.
+skill	Language: Common	Sprog: Fællessprog
+skill	Dwarven Racial	Raceevne - Dværg
+skill	Language: Orcish	Sprog: Orkisk
+skill	Language: Dwarven	Sprog: Dværgisk
+skill	Language: Darnassian	Sprog: Darnassisk
+skill	Language: Taurahe	Sprog: Taurahe
+skill	Dual Wield	Tovåbenkamp
+skill	Tauren Racial	Raceevne - Tauren
+skill	Orc Racial	Raceevne - Ork
+skill	Night Elf Racial	Raceevne - Natelver
+skill	First Aid	Førstehjælp
+skilldesc	Higher first aid skill allows you to learn higher level first aid abilities.  First aid abilities can be found on trainers around the world as well as from quests and as drops from monsters.	Højere førstehjælpsfærdighed gør det muligt at lære førstehjælpsevner på højere niveau. Førstehjælpsevner kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skill	Staves	Stave
+skill	Language: Thalassian	Sprog: Thalassisk
+skill	Language: Draconic	Sprog: Drakonisk
+skill	Language: Demon Tongue	Sprog: Dæmonisk
+skill	Language: Titan	Sprog: Titanisk
+skill	Language: Old Tongue	Sprog: Det Gamle Sprog
+skill	Survival	Overlevelse
+skill	Horse Riding	Hesteridning
+skill	Wolf Riding	Ulveridning
+skill	Tiger Riding	Tigerridning
+skill	Ram Riding	Vædderridning
+skill	Swimming	Svømning
+skill	Two-Handed Maces	Tohåndskøller
+skill	Unarmed	Ubevæbnet
+skilldesc	Higher skill increases your chance to hit.	Højere færdighed øger din chance for at ramme.
+skill	Blacksmithing	Smedekunst
+skilldesc	Higher smithing skill allows you to learn higher level smithing plans.  Blacksmithing plans can be found on trainers around the world as well as from quests and monsters.	Højere smedefærdighed gør det muligt at lære smedeplaner på højere niveau. Smedeplaner kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Leatherworking	Læderarbejde
+skilldesc	Higher leatherworking skill allows you to learn higher level leatherworking patterns.  Leatherworking patterns can be found on trainers around the world as well as from quests and monsters.	Højere læderarbejdsfærdighed gør det muligt at lære læderarbejdsmønstre på højere niveau. Læderarbejdsmønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Alchemy	Alkemi
+skilldesc	Higher alchemy skill allows you to learn higher level alchemy recipes.  Alchemy recipes can be found on trainers around the world as well as from quests and monsters.	Højere alkemifærdighed gør det muligt at lære alkemiopskrifter på højere niveau. Alkemiopskrifter kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Two-Handed Axes	Tohåndsøkser
+skill	Daggers	Dolke
+skill	Thrown	Kastevåben
+skill	Herbalism	Urtebrug
+skilldesc	Higher herbalism skill allows you to harvest more difficult herbs around the world.  If you cannot harvest a specific herb, then increase your skill by harvesting easier to gather herbs in lower level areas.	Højere urtebrugsfærdighed gør det muligt at høste sværere urter rundt om i verden. Kan du ikke høste en bestemt urt, så øg din færdighed ved at høste lettere urter i områder på lavere niveau.
+skill	Cooking	Madlavning
+skilldesc	Higher cooking skill allows you to learn higher level cooking recipes.  Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere madlavningsfærdighed gør det muligt at lære madlavningsopskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skill	Mining	Minedrift
+skilldesc	Higher mining skill allows you to harvest more difficult minerals nodes around the world.  If you cannot harvest a specific mineral, then increase your skill by mining easier to mine minerals in lower level areas.	Højere minedriftsfærdighed gør det muligt at udvinde sværere mineralårer rundt om i verden. Kan du ikke udvinde et bestemt mineral, så øg din færdighed ved at udvinde lettere mineraler i områder på lavere niveau.
+skill	Tailoring	Skrædderi
+skilldesc	Higher tailoring skill allows you to learn higher level tailoring patterns.  Tailoring patterns can be found on trainers around the world as well as from quests and monsters.	Højere skrædderifærdighed gør det muligt at lære skrædderimønstre på højere niveau. Skrædderimønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Engineering	Ingeniørkunst
+skilldesc	Higher engineering skill allows you to learn higher level engineering schematics.  Schematics can be found on trainers around the world as well as from quests and monsters.	Højere ingeniørkunstfærdighed gør det muligt at lære ingeniørtegninger på højere niveau. Tegninger kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Racial - Undead	Raceevne - Udød
+skill	Crossbows	Armbrøster
+skill	Wands	Tryllestave
+skill	Polearms	Stagevåben
+skill	Plate Mail	Pladerustning
+skilldesc	Allows the wearing of plate armor.	Gør det muligt at bære pladerustning.
+skill	Language: Gnomish	Sprog: Gnomisk
+skill	Language: Troll	Sprog: Troldsk
+skill	Enchanting	Fortryllelse
+skilldesc	Higher enchanting skill allows you to learn more powerful formulae.  Formulae can be found on trainers around the world as well as from quests and monsters.	Højere fortryllelsesfærdighed gør det muligt at lære stærkere formler. Formler kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Fishing	Fiskeri
+skilldesc	Higher fishing skill increases your chance of catching fish in bodies of water around the world.  If you are having trouble catching fish in a given area, move to a lower level area or purchase a fishing lure and try again.	Højere fiskerifærdighed øger din chance for at fange fisk i vande rundt om i verden. Har du svært ved at fange fisk i et område, så flyt til et område på lavere niveau, eller køb fiskeagn, og prøv igen.
+skill	Skinning	Pelsfangst
+skilldesc	Higher skinning skill allows you to skin hides from higher level monsters around the world.    Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.	Højere pelsfangstfærdighed gør det muligt at flå skind af monstre på højere niveau rundt om i verden. Når din færdighed er over 100, kan du dividere den med 5 for at finde det højeste niveau af monster, du kan flå.
+skill	Mail	Brynje
+skilldesc	Allows the wearing of mail armor.	Gør det muligt at bære brynjerustning.
+skill	Leather	Læder
+skilldesc	Allows the wearing of leather armor.	Gør det muligt at bære læderrustning.
+skill	Cloth	Stof
+skilldesc	Allows the wearing of cloth armor.	Gør det muligt at bære stofrustning.
+skill	Shield	Skjold
+skilldesc	Allows the use of shields.	Gør det muligt at bruge skjolde.
+skill	Fist Weapons	Knytnævevåben
+skilldesc	Allows for the use of fist weapons.  Chance to hit is determined by the Unarmed skill.	Gør det muligt at bruge knytnævevåben. Chancen for at ramme afgøres af færdigheden Ubevæbnet.
+skill	Raptor Riding	Raptorridning
+skill	Mechanostrider Piloting	Mekanoskriderstyring
+skill	Undead Horsemanship	Udød Rytterkunst
+skill	Lockpicking	Låsedirkning
+skill	Language: Gutterspeak	Sprog: Rendestenssprog
+skill	Kodo Riding	Kodoridning
+skill	Racial - Troll	Raceevne - Trold
+skill	Racial - Gnome	Raceevne - Gnom
+skill	Racial - Human	Raceevne - Menneske
+skill	Riding	Ridning
+skilldesc	Higher riding skill allows you to ride faster and more exotic beasts.	Højere ridefærdighed gør det muligt at ride hurtigere og på mere eksotiske dyr.
+skill	Test Profession [DNT]	Test Profession [DNT]
+skilldesc	Higher skill allows you to learn higher level recipes.  Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere færdighed gør det muligt at lære opskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher skill allows you to learn higher level recipes. Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere færdighed gør det muligt at lære opskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can be found on trainers around the world as well as from quests and monsters.	Højere alkemifærdighed gør det muligt at lære alkemiopskrifter på højere niveau. Alkemiopskrifter kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans can be found on trainers around the world as well as from quests and monsters.	Højere smedefærdighed gør det muligt at lære smedeplaner på højere niveau. Smedeplaner kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere madlavningsfærdighed gør det muligt at lære madlavningsopskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found on trainers around the world as well as from quests and monsters.	Højere fortryllelsesfærdighed gør det muligt at lære stærkere formler. Formler kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher engineering skill allows you to learn higher level engineering schematics. Schematics can be found on trainers around the world as well as from quests and monsters.	Højere ingeniørkunstfærdighed gør det muligt at lære ingeniørtegninger på højere niveau. Tegninger kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher first aid skill allows you to learn higher level first aid abilities. First aid abilities can be found on trainers around the world as well as from quests and as drops from monsters.	Højere førstehjælpsfærdighed gør det muligt at lære førstehjælpsevner på højere niveau. Førstehjælpsevner kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher fishing skill increases your chance of catching fish in bodies of water around the world. If you are having trouble catching fish in a given area, move to a lower level area or purchase a fishing lure and try again.	Højere fiskerifærdighed øger din chance for at fange fisk i vande rundt om i verden. Har du svært ved at fange fisk i et område, så flyt til et område på lavere niveau, eller køb fiskeagn, og prøv igen.
+skilldesc	Higher herbalism skill allows you to harvest more difficult herbs around the world. If you cannot harvest a specific herb, then increase your skill by harvesting easier to gather herbs in lower level areas.	Højere urtebrugsfærdighed gør det muligt at høste sværere urter rundt om i verden. Kan du ikke høste en bestemt urt, så øg din færdighed ved at høste lettere urter i områder på lavere niveau.
+skilldesc	Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leatherworking patterns can be found on trainers around the world as well as from quests and monsters.	Højere læderarbejdsfærdighed gør det muligt at lære læderarbejdsmønstre på højere niveau. Læderarbejdsmønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher mining skill allows you to harvest more difficult minerals nodes around the world. If you cannot harvest a specific mineral, then increase your skill by mining easier to mine minerals in lower level areas.	Højere minedriftsfærdighed gør det muligt at udvinde sværere mineralårer rundt om i verden. Kan du ikke udvinde et bestemt mineral, så øg din færdighed ved at udvinde lettere mineraler i områder på lavere niveau.
+skilldesc	Higher skinning skill allows you to skin hides from higher level monsters around the world. Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.	Højere pelsfangstfærdighed gør det muligt at flå skind af monstre på højere niveau rundt om i verden. Når din færdighed er over 100, kan du dividere den med 5 for at finde det højeste niveau af monster, du kan flå.
+skilldesc	Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patterns can be found on trainers around the world as well as from quests and monsters.	Højere skrædderifærdighed gør det muligt at lære skrædderimønstre på højere niveau. Skrædderimønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Skyborne Racial	Raceevne - Himmelbåren
+skill	Galestrider Riding	Vindskriderridning
+skill	Comprehension	Forståelse
+skilldesc	Higher comprehension skill allows more powerful magical scrolls to be deciphered. Scrolls can be found throughout the world and are consumed when read, granting a variety of beneficial effects.	Højere forståelsesfærdighed gør det muligt at tyde stærkere magiske skriftruller. Skriftruller kan findes over hele verden og forbruges, når de læses, og giver en række gavnlige effekter.
+skill	Feral Combat	Vildskab
+statcat	Statistics	Statistik
+statcat	Player vs. Player	Spiller mod Spiller
+statcat	Deaths	Dødsfald
+statcat	Battlegrounds	Slagmarker
+statcat	Dungeons and Raids	Fangehuller og Togter
+statcat	World	Verden
+statcat	Resurrection	Genoplivning
+statcat	Kills	Drab
+statcat	Character	Karakter
+statcat	Social	Socialt
+statcat	Skills	Evner
+statcat	Quests	Hverv
+statcat	Travel	Rejser
+statcat	Creatures	Væsner
+statcat	Honorable Kills	Ærefulde Drab
+statcat	Killing Blows	Dødsstød
+statcat	Wealth	Rigdom
+statcat	Combat	Kamp
+statcat	Consumables	Forbrugsvarer
+statcat	Reputation	Omdømme
+statcat	Professions	Håndværk
+statcat	Secondary Skills	Sekundære Færdigheder
+statcat	Gear	Udstyr
+statcat	Dungeons & Raids	Fangehuller & Togter
+statcat	Boss Kills	Bossdrab
+stat	Alterac Valley victories	Sejre i Alterac Valley
+stat	Arathi Basin victories	Sejre i Arathi Basin
+stat	Warsong Gulch battles	Kampe i Warsong Gulch
+stat	Alterac Valley battles	Kampe i Alterac Valley
+stat	Arathi Basin battles	Kampe i Arathi Basin
+stat	Deaths in Warsong Gulch	Dødsfald i Warsong Gulch
+stat	Deaths in Alterac Valley	Dødsfald i Alterac Valley
+stat	Deaths from Drek'Thar	Dødsfald forårsaget af Drek'Thar
+stat	Deaths in Arathi Basin	Dødsfald i Arathi Basin
+stat	Total deaths	Dødsfald i alt
+stat	Quests abandoned	Opgivne hverv
+stat	Average quests completed per day	Gennemsnitligt antal fuldførte hverv pr. dag
+stat	Quests completed	Fuldførte hverv
+stat	Warsong Gulch victories	Sejre i Warsong Gulch
+stat	Creatures killed	Dræbte væsner
+stat	Critters killed	Dræbte smådyr
+stat	Deaths from drowning	Dødsfald ved drukning
+stat	Deaths from fatigue	Dødsfald ved udmattelse
+stat	Deaths from falling	Dødsfald ved fald
+stat	Deaths from fire and lava	Dødsfald ved ild og lava
+stat	Enchanting formulae learned	Lærte fortryllelsesformler
+stat	Items disenchanted	Affortryllede genstande
+stat	Materials produced from disenchanting	Materialer fra affortryllelse
+stat	Largest heal cast	Største helbredelse udført
+stat	Largest hit dealt	Største slag uddelt
+stat	Total damage done	Samlet skade uddelt
+stat	Total healing done	Samlet helbredelse udført
+stat	First Aid skill	Førstehjælpsfærdighed
+stat	Total deaths from opposite faction	Dødsfald forårsaget af den modsatte fraktion i alt
+stat	Duels won	Vundne dueller
+stat	Duels lost	Tabte dueller
+stat	Total raid and dungeon deaths	Dødsfald i togter og fangehuller i alt
+stat	Gold from quest rewards	Guld fra hvervbelønninger
+stat	Total gold acquired	Samlet guld erhvervet
+stat	Auctions posted	Oprettede auktioner
+stat	Auction purchases	Auktionskøb
+stat	Most expensive bid on auction	Højeste bud på en auktion
+stat	Most expensive auction sold	Dyreste solgte auktion
+stat	Gold looted	Plyndret guld
+stat	Most gold ever owned	Mest guld ejet på én gang
+stat	Legendary items acquired	Erhvervede legendariske genstande
+stat	Vanity pets owned	Ejede fredelige kæledyr
+stat	Mounts owned	Ejede ridedyr
+stat	Epic items looted	Plyndrede episke genstande
+stat	Epic items acquired	Erhvervede episke genstande
+stat	Bandages used	Brugte bandager
+stat	Health potions consumed	Indtagne livsdrikke
+stat	Beverages consumed	Indtagne drikke
+stat	Food eaten	Spist mad
+stat	Flight paths taken	Benyttede flyveruter
+stat	Mage Portals taken	Benyttede magikerportaler
+stat	Number of times hearthed	Antal gange brugt hjemsten
+stat	Most factions at Exalted	Flest fraktioner på Ophøjet
+stat	Most factions at Revered or higher	Flest fraktioner på Højagtet eller højere
+stat	World Honorable Kills	Ærefulde Drab i verden
+stat	Battleground Honorable Kills	Ærefulde Drab på slagmarker
+stat	Alterac Valley towers defended	Forsvarede tårne i Alterac Valley
+stat	Alterac Valley towers captured	Erobrede tårne i Alterac Valley
+stat	Warsong Gulch flags captured	Erobrede flag i Warsong Gulch
+stat	Largest hit received	Største slag modtaget
+stat	Total damage received	Samlet skade modtaget
+stat	Most factions at Honored or higher	Flest fraktioner på Æret eller højere
+stat	Warsong Gulch flags returned	Returnerede flag i Warsong Gulch
+stat	Total Honorable Kills	Ærefulde Drab i alt
+stat	Deaths from Vanndar Stormpike	Dødsfald forårsaget af Vanndar Stormpike
+stat	Deaths from Hogger	Dødsfald forårsaget af Hogger
+stat	Average gold earned per day	Gennemsnitligt tjent guld pr. dag
+stat	Resurrected by priests	Genoplivet af præster
+stat	Rebirthed by druids	Genfødt af druider
+stat	Spirit returned to body by shamans	Ånd ført tilbage til kroppen af shamaner
+stat	Redeemed by paladins	Forløst af paladiner
+stat	Resurrected by soulstones	Genoplivet af sjælesten
+stat	Flasks consumed	Indtagne flasker
+stat	Healthstones used	Brugte livssten
+stat	Largest heal received	Største helbredelse modtaget
+stat	Total healing received	Samlet helbredelse modtaget
+stat	Battlegrounds played	Spillede slagmarker
+stat	Battlegrounds won	Vundne slagmarker
+stat	Total deaths in 10-player raids	Dødsfald i togter for 10 spillere i alt
+stat	Total deaths in 5-player dungeons	Dødsfald i fangehuller for 5 spillere i alt
+stat	Gold earned from auctions	Guld tjent på auktioner
+stat	Gold from vendors	Guld fra sælgere
+stat	Mana potions consumed	Indtagne manadrikke
+stat	Elixirs consumed	Indtagne eliksirer
+stat	Most Horde factions at Exalted	Flest Horde-fraktioner på Ophøjet
+stat	Equipped epic items in item slots	Episke genstande påtaget i genstandspladser
+stat	Extra bank slots purchased	Købte ekstra bankpladser
+stat	Total factions encountered	Mødte fraktioner i alt
+stat	Total 5-player dungeons entered	Besøgte fangehuller for 5 spillere i alt
+stat	Total 10-player raids entered	Besøgte togter for 10 spillere i alt
+stat	Total 20-player raids entered	Besøgte togter for 20 spillere i alt
+stat	Number of hugs	Antal knus
+stat	Total cheers	Jubelråb i alt
+stat	Total facepalms	Hånd for panden i alt
+stat	Total waves	Vink i alt
+stat	Total times LOL'd	Antal gange grinet højt i alt
+stat	Total times playing world's smallest violin	Antal gange spillet på verdens mindste violin i alt
+stat	Archmage Arugal kills (Shadowfang Keep)	Drab af Archmage Arugal (Shadowfang Keep)
+stat	Scarlet Commander Mograine kills (Scarlet Monastery)	Drab af Scarlet Commander Mograine (Scarlet Monastery)
+stat	Chief Ukorz Sandscalp kills (Zul'Farrak)	Drab af Chief Ukorz Sandscalp (Zul'Farrak)
+stat	Emperor Dagran Thaurissan kills (Blackrock Depths)	Drab af Emperor Dagran Thaurissan (Blackrock Depths)
+stat	General Drakkisath kills (Upper Blackrock Spire)	Drab af General Drakkisath (Upper Blackrock Spire)
+stat	Baron Rivendare kills (Stratholme)	Drab af Baron Rivendare (Stratholme)
+stat	Onyxia kills (Onyxia's Lair)	Drab af Onyxia (Onyxia's Lair)
+stat	Alterac Valley Honorable Kills	Ærefulde Drab i Alterac Valley
+stat	Arathi Basin Honorable Kills	Ærefulde Drab i Arathi Basin
+stat	Warsong Gulch Honorable Kills	Ærefulde Drab i Warsong Gulch
+stat	Bandage used most	Mest brugte bandage
+stat	Gold spent on travel	Guld brugt på rejser
+stat	Gold spent at barber shops	Guld brugt hos barberer
+stat	Gold spent on postage	Guld brugt på porto
+stat	Talent tree respecs	Omfordelinger af talenttræ
+stat	Gold spent on talent tree respecs	Guld brugt på omfordelinger af talenttræ
+stat	Total kills	Drab i alt
+stat	Total kills that grant experience or honor	Drab i alt, der giver erfaring eller ære
+stat	Professions learned	Lærte håndværk
+stat	Secondary skills at maximum skill	Sekundære færdigheder på højeste færdighed
+stat	Professions at maximum skill	Håndværk på højeste færdighed
+stat	Weapon skills at maximum skill	Våbenfærdigheder på højeste færdighed
+stat	Revived by druids	Genoplivet af druider
+stat	Creature type killed the most	Mest dræbte væsenstype
+stat	Different creature types killed	Forskellige dræbte væsenstyper
+stat	Mage portal taken most	Mest benyttede magikerportal
+stat	Fish and other things caught	Fisk og andre ting fanget
+stat	Continent with the most Honorable Kills	Kontinent med flest Ærefulde Drab
+stat	Most Alliance factions at Exalted	Flest Alliance-fraktioner på Ophøjet
+stat	Total Killing Blows	Dødsstød i alt
+stat	World Killing Blows	Dødsstød i verden
+stat	Continent with the most Killing Blows	Kontinent med flest Dødsstød
+stat	Battleground Killing Blows	Dødsstød på slagmarker
+stat	Alterac Valley Killing Blows	Dødsstød i Alterac Valley
+stat	Arathi Basin Killing Blows	Dødsstød i Arathi Basin
+stat	Warsong Gulch Killing Blows	Dødsstød i Warsong Gulch
+stat	Total deaths from other players	Dødsfald forårsaget af andre spillere i alt
+stat	Fish caught	Fangede fisk
+stat	Fishing skill	Fiskerifærdighed
+stat	Cooking skill	Madlavningsfærdighed
+stat	Cooking daily quests completed	Fuldførte daglige madlavningshverv
+stat	Fishing daily quests completed	Fuldførte daglige fiskerihverv
+stat	Highest Alchemy skill	Højeste alkemifærdighed
+stat	Highest Blacksmithing skill	Højeste smedekunstfærdighed
+stat	Highest Enchanting skill	Højeste fortryllelsesfærdighed
+stat	Highest Leatherworking skill	Højeste læderarbejdsfærdighed
+stat	Highest Mining skill	Højeste minedriftsfærdighed
+stat	Highest Herbalism skill	Højeste urtebrugsfærdighed
+stat	Highest Inscription skill	Højeste inskriptionsfærdighed
+stat	Highest Skinning skill	Højeste pelsfangstfærdighed
+stat	Highest Tailoring skill	Højeste skrædderifærdighed
+stat	Highest Engineering skill	Højeste ingeniørkunstfærdighed
+stat	Battleground with the most Killing Blows	Slagmark med flest Dødsstød
+stat	Battleground with the most Honorable Kills	Slagmark med flest Ærefulde Drab
+stat	Alchemy Recipes learned	Lærte alkemiopskrifter
+stat	Blacksmithing Plans learned	Lærte smedeplaner
+stat	Engineering Schematics learned	Lærte ingeniørtegninger
+stat	Inscriptions learned	Lærte inskriptioner
+stat	Leatherworking Patterns learned	Lærte læderarbejdsmønstre
+stat	Tailoring Patterns learned	Lærte skrædderimønstre
+stat	Cooking Recipes known	Kendte madlavningsopskrifter
+stat	First Aid Manuals learned	Lærte førstehjælpsmanualer
+stat	Dalaran Cooking Awards gained	Modtagne Dalaran-madlavningspriser
+stat	Summons accepted	Accepterede tilkaldelser
+stat	Battleground played the most	Mest spillede slagmark
+stat	Battleground won the most	Oftest vundne slagmark
+stat	Smelting Recipes learned	Lærte smelteopskrifter
+stat	Aku'mai kills (Blackfathom Deeps)	Drab af Aku'mai (Blackfathom Deeps)
+stat	Charlga Razorflank kills (Razorfen Kraul)	Drab af Charlga Razorflank (Razorfen Kraul)
+stat	Mekgineer Thermaplugg kills (Gnomeregan)	Drab af Mekgineer Thermaplugg (Gnomeregan)
+stat	Amnennar the Coldbringer kills (Razorfen Downs)	Drab af Amnennar the Coldbringer (Razorfen Downs)
+stat	Archaedas kills (Uldaman)	Drab af Archaedas (Uldaman)
+stat	Princess Theradras kills (Maraudon)	Drab af Princess Theradras (Maraudon)
+stat	Shade of Eranikus kills (Sunken Temple)	Drab af Shade of Eranikus (Sunken Temple)
+stat	Overlord Wyrmthalak kills (Lower Blackrock Spire)	Drab af Overlord Wyrmthalak (Lower Blackrock Spire)
+stat	King Gordok kills (Dire Maul)	Drab af King Gordok (Dire Maul)
+stat	High Inquisitor Whitemane kills (Scarlet Monastery)	Drab af High Inquisitor Whitemane (Scarlet Monastery)
+stat	Bazzalan kills (Ragefire Chasm)	Drab af Bazzalan (Ragefire Chasm)
+stat	Mutanus the Devourer kills (Wailing Caverns)	Drab af Mutanus the Devourer (Wailing Caverns)
+stat	Bazil Thredd kills (Stormwind Stockade)	Drab af Bazil Thredd (Stormwind Stockade)
+stat	Darkmaster Gandling kills (Scholomance)	Drab af Darkmaster Gandling (Scholomance)
+stat	Edwin VanCleef Kills (Deadmines)	Drab af Edwin VanCleef (Deadmines)
+stat	Rath'mael Kills (Ruins of Lordaeron)	Drab af Rath'mael (Ruins of Lordaeron)
+stat	Shade of the Archmage Kills (City of Dalaran)	Drab af Shade of the Archmage (City of Dalaran)
+stat	Durgen Dirgehammer Kills (Hall of Thanes)	Drab af Durgen Dirgehammer (Hall of Thanes)
+stat	Nanaya Kills (Shaper's Terrace)	Drab af Nanaya (Shaper's Terrace)
+stat	Blazeroar Kills (Alcaz Prison)	Drab af Blazeroar (Alcaz Prison)
+stat	The Wild King kills (Hyjal Summit)	Drab af The Wild King (Hyjal Summit)
+stat	Sonya Darkhallow Kills (Barrow Deeps)	Drab af Sonya Darkhallow (Barrow Deeps)
+stat	Lyn the Ignored Kills (City of Dalaran)	Drab af Lyn the Ignored (City of Dalaran)
+stat	Cinder Kills (Shaper's Terrace)	Drab af Cinder (Shaper's Terrace)
+stat	Bolt Kills (Shaper's Terrace)	Drab af Bolt (Shaper's Terrace)
+stat	Snowtalon Kills (Shaper's Terrace)	Drab af Snowtalon (Shaper's Terrace)
+stat	Darkspear Islands victories	Sejre på Darkspear Islands
+stat	Darkspear Islands battles	Kampe på Darkspear Islands
+stat	Darkspear Islands Honorable Kills	Ærefulde Drab på Darkspear Islands
+stat	Darkspear Islands Killing Blows	Dødsstød på Darkspear Islands
+stat	Deaths in Darkspear Islands	Dødsfald på Darkspear Islands
+stat	Total deaths in 20-player raids	Dødsfald i togter for 20 spillere i alt
+stat	Total 40-player raids entered	Besøgte togter for 40 spillere i alt
+stat	Total deaths in 40-player raids	Dødsfald i togter for 40 spillere i alt
+stat	Times camped	Antal gange slået lejr
+stat	Arathi Basin bases assaulted	Angrebne baser i Arathi Basin
+stat	Arathi Basin bases defended	Forsvarede baser i Arathi Basin
+stat	Darkspear Islands bases assaulted	Angrebne baser på Darkspear Islands
+stat	Darkspear Islands bases defended	Forsvarede baser på Darkspear Islands
+stat	Darkspear Islands flags captured	Erobrede flag på Darkspear Islands
+currencycat	Miscellaneous	Diverse
+currencycat	Player vs. Player	Spiller mod Spiller
+currencycat	Unused	Ubrugt
+currencycat	Dungeon and Raid	Fangehul og Togt
+currencycat	Hidden	Skjult
+currencycat	Professions & Tradeskills	Håndværk & Fagfærdigheder
+faction	Alliance Forces	Alliancens Styrker
+faction	Horde Forces	Hordens Styrker
+faction	Argent Dawn	Sølvdaggry
+faction	Cenarion Circle	Cenarius' Cirkel
+faction	Cenarion Scouts	Cenarius' Spejdere
+faction	Brood of Nozdormu	Nozdormus Afkom
+faction	Steamwheedle Cartel	Steamwheedle-kartellet
+faction	Thorium Brotherhood	Thoriumbroderskabet
+faction	Hydraxian Waterlords	Hydraxiske Vandherrer
+faction	Bloodsail Buccaneers	Bloodsail-piraterne
+faction	Zandalar Tribe	Zandalarstammen
+faction	Darkmoon Faire	Darkmoon-markedet
+faction	Darkspear Trolls	Darkspear-trolde
+faction	Darkspear Raiders	Darkspear-plyndrere
+faction	Shatterspear Trolls	Shatterspear-trolde
+faction	Gnomeregan Exiles	Gnomeregans Landflygtige
+faction	Wildhammer Clan	Wildhammer-klanen
+faction	Frostwolf Clan	Frostwolf-klanen
+faction	Stormpike Guard	Stormpike-garden
+faction	Warsong Outriders	Warsong Outriders
+faction	Silverwing Sentinels	Silverwing-vagterne
+faction	The League of Arathor	Arathorforbundet
+faction	The Defilers	Vanhelligerne
+faction	Earthen Ring	Jordringen
+faction	Emerald Wardens	Smaragdvogterne
+faction	Guardians of Hyjal	Hyjals Vogtere
+faction	Theramore Expeditionary Force	Theramores Ekspeditionsstyrke
+faction	Syndicate	Syndikatet
+faction	The Watchers	Vogterne
+faction	High Order	Den Høje Orden
+faction	Barkskin Burrow	Barkskin-hulen
+faction	Nightclaw Druids	Nightclaw-druiderne
+faction	Gelkis Clan Centaur	Gelkiskentaurerne
+faction	Magram Clan Centaur	Magramkentaurerne
+faction	Brotherhood of the Horse	Hestens Broderskab
+faction	Windshapers	Vindformerne
+faction	Ravasaur Trainers	Ravasaurtræmmere
+faction	Wintersaber Trainers	Vintersabeltræmmere
+faction	Azeroth Commerce Authority	Azeroths Handelsmyndighed
+faction	Durotar Supply and Logistics	Durotars Forsyning og Logistik
+faction	Blacksmithing - Armorsmithing	Smedekunst - Rustningssmedning
+faction	Blacksmithing - Weaponsmithing	Smedekunst - Våbensmedning
+faction	Blacksmithing - Axesmithing	Smedekunst - Øksesmedning
+faction	Blacksmithing - Hammersmithing	Smedekunst - Hammersmedning
+faction	Blacksmithing - Swordsmithing	Smedekunst - Sværdsmedning
+faction	Leatherworking - Dragonscale	Læderarbejde - Drageskæl
+faction	Leatherworking - Elemental	Læderarbejde - Elementar
+faction	Leatherworking - Tribal	Læderarbejde - Stamme
+faction	Engineering - Gnome	Ingeniørkunst - Gnom
+faction	Engineering - Goblin	Ingeniørkunst - Goblin
+faction	PvP Rank Points	PvP-rangpoint
+factiondesc	This booming coastal city is run by Baron Revilgaz of the Blackwater Raiders.  Mortal enemies of the Bloodsail Buccaneers and part of the Steamwheedle Cartel.	Denne blomstrende kystby styres af Baron Revilgaz fra Blackwater Raiders.  Dødsfjender af Bloodsail-piraterne og en del af Steamwheedle-kartellet.
+factiondesc	This Alliance capital is the pride of the Dun Morogh dwarves.  Home to King Magni.	Denne hovedstad i Alliancen er Dun Morogh-dværgenes stolthed.  Hjem for Kong Magni.
+factiondesc	The former denizens of Gnomeregan, now living in exile in Ironforge and in league with the Alliance.	De tidligere indbyggere i Gnomeregan, som nu lever i landflygtighed i Ironforge og står i forbund med Alliancen.
+factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Blackrock Mountains hemmeligheder.
+factiondesc	Led by Sylvanas Windrunner, the Forsaken have joined a tenuous alliance with the Horde and established this capital in the vast depths under the Ruins of Lordaeron.	Under ledelse af Sylvanas Windrunner har De Forladte indgået en skrøbelig alliance med Horden og grundlagt denne hovedstad i de store dybder under Ruins of Lordaeron.
+factiondesc	The Alliance capital is populated by Night Elves and is located in the island of Teldrassil.  Ruled by the Priestess of the Moon, Tyrande Whisperwind.	Denne hovedstad i Alliancen er befolket af Natelvere og ligger på øen Teldrassil.  Styres af Månens Præstinde, Tyrande Whisperwind.
+factiondesc	A primarily human criminal organization that operates mostly out of the Alterac Mountains and Hillsbrad Foothills.	En kriminel organisation, der hovedsageligt består af mennesker og mest opererer fra Alterac Mountains og Hillsbrad Foothills.
+factiondesc	One of the last bastions of human power, this Alliance capital is ruled by the child king, Anduin Wrynn.	Denne hovedstad i Alliancen er en af de sidste bastioner for menneskenes magt og styres af barnekongen, Anduin Wrynn.
+factiondesc	Founded by Thrall, this Horde capital city is home to many of the proud orc clans of Durotar.	Denne hovedstad i Horden blev grundlagt af Thrall og er hjem for mange af de stolte orkklaner fra Durotar.
+factiondesc	Cairne Bloodhoof leads his people, the Proud Tauren, from this mighty Horde capital.	Cairne Bloodhoof leder sit folk, de stolte tauren, fra denne mægtige hovedstad i Horden.
+factiondesc	These bloodthirsty corsairs are the bane of many a merchant in the high seas.  Sworn enemies of Booty Bay.	Disse blodtørstige korsarer er mangen en købmands plage på det åbne hav.  Svorne fjender af Booty Bay.
+factiondesc	These centaur have made their home in the southern region of Desolace.  Mortal enemies of the Magram Centaur.	Disse kentaurer har slået sig ned i den sydlige del af Desolace.  Dødsfjender af Magramkentaurerne.
+factiondesc	These centaur have made their home in the eastern region of Desolace.  Mortal enemies of the Gelkis Centaur.	Disse kentaurer har slået sig ned i den østlige del af Desolace.  Dødsfjender af Gelkiskentaurerne.
+factiondesc	These trolls have come to Yojamba Isle in an effort to recruit help against the resurrected Blood God and his Atal'ai Priests in Zul'Gurub.	Disse trolde er kommet til Yojamba Isle for at hverve hjælp mod den genopstandne Blodgud og hans Atal'ai-præster i Zul'Gurub.
+factiondesc	This guild of thieves and assassins welcomes only those of extraordinary prowess into its fold.  Sworn rivals of the Syndicate.	Dette laug af tyve og snigmordere byder kun dem med enestående evner velkommen i sine rækker.  Syndikatets svorne rivaler.
+factiondesc	Capital of the Steamwheedle Cartel and home to goblinhood's finest engineers, alchemists and merchants.	Hovedstad for Steamwheedle-kartellet og hjem for goblinfolkets bedste ingeniører, alkymister og købmænd.
+factiondesc	Part of the Steamwheedle Cartel, this goblin city provides a neutral haven for those that wish to trade goods and services in the Barrens.	Denne goblinby er en del af Steamwheedle-kartellet og er et neutralt fristed for dem, der vil handle med varer og tjenester i Barrens.
+factiondesc	Though not a part of the Alliance, the dwarves of Aerie Peak have opened their doors to it and hold the Horde as enemies.	Selvom dværgene fra Aerie Peak ikke er en del af Alliancen, har de åbnet deres døre for den og betragter Horden som fjender.
+factiondesc	The League of Arathor seeks to reclaim lost land of Arathi Basin for their benefactors in Stormwind.	Arathorforbundet søger at generobre det tabte land i Arathi Basin for sine velyndere i Stormwind.
+factiondesc	The Defilers seek to claim Arathi Basin's valuable resources for the Horde.	Vanhelligerne søger at erobre Arathi Basins værdifulde ressourcer for Horden.
+factiondesc	An organization focused on protecting Azeroth from the threat of the Scourge.  Strongholds of the Argent Dawn can be found in the Eastern and Western Plaguelands.	En organisation, der har viet sig til at beskytte Azeroth mod truslen fra Scourge.  Sølvdaggrys fæstninger findes i Eastern og Western Plaguelands.
+factiondesc	This tribe of exiled trolls has joined forces with Thrall and the Horde.  They now call Durotar their home, which they share with their orc allies.	Denne stamme af landsforviste trolde har sluttet sig til Thrall og Horden.  De kalder nu Durotar deres hjem, som de deler med deres allierede orker.
+factiondesc	As one of the last uncorrupted furbolg tribes, the Timbermaw seek to preserve their spiritual ways and end the suffering of their brethren.	Som en af de sidste ufordærvede furbolgstammer søger Timbermaw at bevare deres åndelige skikke og gøre en ende på deres frænders lidelser.
+factiondesc	This trading post is run by the goblins of the Steamwheedle Cartel and it sits in the crossroads of Winterspring's main trade routes.	Denne handelsstation drives af Steamwheedle-kartellets goblins og ligger ved krydset mellem Wintersprings vigtigste handelsruter.
+factiondesc	This small group of reclusive night elves raises and trains wintersabers in the Winterspring area.	Denne lille gruppe tilbagetrukne natelvere opdrætter og træner vintersabler i Winterspring-området.
+factiondesc	The druids of Cenarion Circle are guardians of nature and make their home in tranquil Moonglade.	Druiderne i Cenarius' Cirkel er naturens vogtere og har deres hjem i det fredfyldte Moonglade.
+factiondesc	The ravasaurs of Un'Goro Crater are incredibly deadly, but a few individuals have learned how to tame them.	Ravasaurerne i Un'Goro Crater er utroligt dødbringende, men nogle få har lært at tæmme dem.
+factiondesc	The Frostwolf Clan seeks to drive out the dwarves of the Stormpike Expedition from Alterac Valley.	Frostwolf-klanen søger at drive Stormpike-ekspeditionens dværge ud af Alterac Valley.
+factiondesc	The Stormpike Dwarves have set up residence in Alterac Valley, where they're locked in battle with the Frostwolf Orcs.	Stormpike-dværgene har slået sig ned i Alterac Valley, hvor de er fastlåst i kamp med Frostwolf-orkerne.
+factiondesc	These elementals have made their home on the islands east of Azshara.  Sworn enemies of the armies of Ragnaros.	Disse elementarer har slået sig ned på øerne øst for Azshara.  Svorne fjender af Ragnaros' hære.
+factiondesc	A remnant of the once powerful elves living in Dire Maul, yet still wise and knowledgeable about great secrets.	En rest af de engang så mægtige elvere, der lever i Dire Maul, men som stadig er vise og kender til store hemmeligheder.
+factiondesc	Fierce orcs of the Warsong Clan, locked in battle against the Silverwing Sentinels in Warsong Gulch.	Grumme orker fra Warsong-klanen, fastlåst i kamp mod Silverwing-vagterne i Warsong Gulch.
+factiondesc	Staunch defenders of Ashenvale, locked in battle against the Warsong Outriders in Warsong Gulch.	Standhaftige forsvarere af Ashenvale, fastlåst i kamp mod Warsong Outriders i Warsong Gulch.
+factiondesc	A traveling fair that showcases the weird and the extraordinary.  Often spotted in Elwynn Forest and Mulgore.	Et omrejsende marked, der fremviser det sære og det usædvanlige.  Ses ofte i Elwynn Forest og Mulgore.
+factiondesc	The descendants of the Bronze Dragonflight are the guardians of time and care little for the mortal races.	Bronze Dragonflights efterkommere er tidens vogtere og bekymrer sig ikke meget om de dødelige racer.
+factiondesc	Originally commissioned to facilitate trade across the Eastern Kingdoms, the ACA now maintains supply routes to Alliance forces worldwide.	Azeroths Handelsmyndighed blev oprindeligt oprettet for at fremme handel i Eastern Kingdoms og opretholder nu forsyningsruter til Alliancens styrker over hele verden.
+factiondesc	The Horde's robust supply network fuels its rapid expansion across Kalimdor and beyond.	Hordens robuste forsyningsnet driver dens hurtige udbredelse på Kalimdor og videre ud i verden.
+factiondesc	A hastily-organized group of Druids, working with both the Alliance and the Horde to stop the Nightmare Incursions.	En hastigt organiseret gruppe druider, der arbejder sammen med både Alliancen og Horden for at standse Nightmare-indfaldene.
+factiondesc	The Cenarion Scouts are young nature enthusiasts dedicated to exploring and protecting the wilds of Azeroth.	Cenarius' Spejdere er unge naturentusiaster, der har viet sig til at udforske og beskytte Azeroths vildmark.
+factiondesc	An elite cadre of the most powerful wizards in the world and the ruling conclave of magi that leads the magical nation of Dalaran.	En elitekreds af verdens mægtigste troldmænd og det styrende magikerkonklave, der leder den magiske nation Dalaran.
+factiondesc	The Barkskin are among the few furbolg tribes untouched by corruption, and dedicate themselves to safeguarding their spiritual heritage to bring harmony back to Hyjal.	Barkskin er blandt de få furbolgstammer, som fordærvelsen ikke har rørt, og de har viet sig til at værne om deres åndelige arv for at bringe harmonien tilbage til Hyjal.
+factiondesc	The secretive druids of the Shadowgale Forest. They operate independently, apart from any other faction on Zephras Isle.	De hemmelighedsfulde druider fra Shadowgale Forest. De arbejder selvstændigt, adskilt fra alle andre fraktioner på Zephras Isle.
+factiondesc	Charged with the protection and preservation of Mount Hyjal, this splinter faction of the Cenarion Circle welcomes any who are willing to push back the forces of evil.	Denne udbrydergruppe fra Cenarius' Cirkel har til opgave at beskytte og bevare Mount Hyjal og byder alle velkommen, der vil drive ondskabens styrker tilbage.
+factiondesc	The Windshapers are shamanistic spiritual leaders of the Skyborne people on Zephras Isle. They honor the elements and seek to gain a better understanding of the nature of the elemental plane to protect the shen'dorei way of life within Skywall.	Vindformerne er de shamanistiske, åndelige ledere af det himmelbårne folk på Zephras Isle. De ærer elementerne og søger en bedre forståelse af elementarplanets natur for at beskytte shen'doreiernes levevis i Skywall.
+factiondesc	The High Order are the Skyborne descendants of the Highborne magisters of Eldre'Thalas. Having spent the past 10,000 years in the realm of Skywall, members of the High Order seek to reclaim the ancient arcane knowledge of their forebears.	Den Høje Orden er de himmelbårne efterkommere af de højbårne magistre fra Eldre'Thalas. Efter at have tilbragt de sidste 10.000 år i riget Skywall søger medlemmerne af Den Høje Orden at genvinde deres forfædres gamle arkane viden.
+factiondesc	Exiled for betraying their false prophets, these former members of the Twilight's Hammer seek to forge their own path.	Disse tidligere medlemmer af Twilight's Hammer blev forvist for at forråde deres falske profeter og søger nu at bane deres egen vej.
+factiondesc	The Earthen Ring is a loose collective of Horde-aligned shamans and druids who seek to maintain and nurture the balance of nature on Azeroth.	Jordringen er en løs sammenslutning af shamaner og druider på Hordens side, der søger at bevare og pleje naturens balance på Azeroth.
+factiondesc	Loyal to the troll nation, the Darkspear Raiders battle the Theramore Expeditionary Force for control of their ancestral Darkspear Islands.	Darkspear-plyndrerne er loyale over for troldenationen og kæmper mod Theramores Ekspeditionsstyrke om kontrollen over deres forfædres Darkspear Islands.
+factiondesc	Loyal partisans for their city, the Theramore Expeditionary Force battles the Darkspear Raiders for control of the so-called Darkspear Islands.	Theramores Ekspeditionsstyrke er loyale partisaner for sin by og kæmper mod Darkspear-plyndrerne om kontrollen over de såkaldte Darkspear Islands.
+factiondesc	Will it break? Let's find out!	Holder den? Lad os finde ud af det!
+factiondesc	An order of powerful jailers and marshals of night elf society. They stand vigilant to ensure that no threat can ever escape their extensive underground network of prisons.	En orden af mægtige fangevogtere og marskaller i natelvernes samfund. De holder vagt for at sikre, at ingen trussel nogensinde slipper ud af deres omfattende underjordiske net af fængsler.
+factiondesc	Outcast members of Stormwind's cavalry, these former riders started anew in the unexplored lands along the eastern coast, establishing their home, new relationships, and trade routes.	Disse tidligere ryttere er udstødte medlemmer af Stormwinds kavaleri og begyndte forfra i de uudforskede lande langs østkysten, hvor de skabte deres hjem, nye forbindelser og handelsruter.
+factiondesc	A strong arm of the Steamwheedle Cartel, this port is home to seafaring sailors and back-alley dealers spanning the eastern sea trading routes.	Denne havn er en stærk arm af Steamwheedle-kartellet og er hjem for søfarende sømænd og lyssky handlende fra handelsruterne på det østlige hav.

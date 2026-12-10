@@ -8,6 +8,27 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 - Must be free. Code reused from `zyaga/wow-forever-japanese` (GPL-2.0) makes this project GPL-2.0.
 - Never assign Blizzard globals (`_G.X = ...`) or replace Blizzard functions: it taints secure code on Forever.
 
+## Performance
+Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip refresh (every 0.2 seconds while an item or action button is hovered), ScrollBox hooks on every scroll. Code on these paths must be cheap.
+- Look up by key. Exact text goes in a table keyed by the English text. Text with values (numbers, ranges, durations) is normalized to its template and looked up by that key. Never scan a list of patterns for each line.
+- State the cost. A loop on a hot path needs a bound that does not grow with the data (the number of translations, spells or keys). Build indexes once at load, not per call.
+- Cache per input text where the same text repeats, including misses, and make sure translated Danish text is not translated again. A cache keyed by text the game can produce without limit needs a size bound.
+- No per-line garbage: no new tables, closures or string concatenations for each line when a reused local or a precomputed key does the job. Garbage causes collector stutter.
+- New hot-path code gets a LuaJIT benchmark run against `tests/client.lua` with the full data, and the numbers go in the commit message.
+
+## Commands
+- Verify: `make check` (runs `tests/*_test.lua` with LuaJIT against a stubbed client).
+- Coverage: `make coverage` prints translated/total per category for build `BUILD`; `make coverage CATEGORY=<name>` also lists what is missing. Sources are cached in `.cache/<build>`.
+- Spell tooltips: rows to translate come from `python3 -I tools/spells.py list <db2 dir> <skill line id>...`; Danish goes in `data/spells_daDK.tsv`, then `python3 -I tools/spells.py lua data/spells_daDK.tsv > ForeverDansk/Locales/Spells_daDK.lua`.
+- Install into the game: `make install` copies `ForeverDansk/` to `$(WOW_DIR)/Interface/AddOns/ForeverDansk`. Override the game folder with `make install WOW_DIR=...`.
+
+## Layout
+- `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ... }`. `en` is the English for the current build; a key whose live English differs stays English.
+- `ForeverDansk/Windows/*.lua`: one file per translated window, with the keys it uses. Each file is listed in the TOC.
+- `GLOSSARY.md`: the agreed Danish terms. Translation rules and the review workflow are in the `translate` skill (`.claude/skills/translate/SKILL.md`); load it before translating.
+- `/fdansk` in game lists translations whose stored English differs from the client's.
+- Dialects: `ForeverDansk/Locales/Vendelbo.lua` holds the Vendelbomål words, endings and phrases, and `ForeverDansk/Locales/Dialect.lua` applies the chosen dialect at load. Rules, sources and the review workflow are in the `vendelbo` skill.
+
 ## Skills
 - The `wow-addon-dev` plugin is enabled in `.claude/settings.json` from the fork `madsvcarlsen/WoWAddonAPIAgents` of `JBurlison/WoWAddonAPIAgents`. Use its `wow-client-targets` and `wow-api-index` skills with the `forever` target for API questions.
 - To advance the fork's Forever snapshot: in a fork checkout run `npm run check:upstream`, copy the `forever` candidate from `.cache/upstream-report.json` into `plugins/wow-addon-dev/skills/wow-client-targets/references/targets.json`, run `node scripts/prepare-api-sources.mjs` and `node scripts/generate-api-references.mjs`, assign new files in `config/api-owners.json`, update the build rows in `CURRENT-REFERENCES.md`, `RETAIL-BASELINE.md` and `SOURCE-EVIDENCE.md`, run `npm run version:bump -- patch`, `npm run build`, `npm run check` and `npm test`, then open a PR in the fork. Sync upstream with `gh repo sync madsvcarlsen/WoWAddonAPIAgents`.

@@ -1,0 +1,34 @@
+## Interface: 16001
+## Title: ForeverDansk
+## Notes: Viser standardbrugerfladen på dansk.
+## Version: 0.1.0
+## X-Curse-Project-ID: 1866135
+## SavedVariables: ForeverDanskDB
+## LoadSavedVariablesFirst: 1
+
+Core.lua
+Locales/daDK.lua
+Locales/Spells_daDK.lua
+Locales/Pages_daDK.lua
+Locales/Items_daDK.lua
+Locales/Vendelbo.lua
+Locales/Dialect.lua
+Windows/GameMenu.lua
+Windows/CharacterStats.lua
+Windows/CharacterPages.lua
+Windows/CharacterLevel.lua
+Windows/UnitTooltip.lua
+Windows/MicroMenu.lua
+Windows/ItemTooltip.lua
+Windows/SpellTooltip.lua
+Windows/TalentFrame.lua
+Windows/QuestFrame.lua
+Windows/MerchantFrame.lua
+Windows/LootFrame.lua
+Windows/ChatMessages.lua
+Windows/ObjectiveTracker.lua
+Windows/MailFrame.lua
+Windows/FriendsFrame.lua
+Windows/QuestLog.lua
+Windows/TrainerFrame.lua
+Windows/TradeFrame.lua
