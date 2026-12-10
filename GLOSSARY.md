@@ -7,7 +7,6 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 - Navneord + navneord skrives sammen: Arkaneksplosion, Ildkugle, Arkanskade. Tillægsord + navneord er to ord: Levende Bombe.
 - Genitiv: Xs, men X' efter s, x og z ("Rexxars lig", "Klaus' kæledyr").
 
-| Beast | Bæst (pl. Bæster) | creature type and spells such as Tæm Bæst; pets and mounts stay kæledyr and ridedyr |
 | Engelsk | Dansk | Note |
 |---|---|---|
 | Achievements | Bedrifter | |
@@ -22,6 +21,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Attack Power | Angrebskraft | |
 | Bane | Bane | |
 | Bartender | Bartender | Oversættes ikke |
+| Beast | Bæst (pl. Bæster) | creature type and spells such as Tæm Bæst; pets and mounts stay kæledyr and ridedyr |
 | Blessing | Velsignelse | Blessing of Kings: Kongernes Velsignelse |
 | Block | Blokering | |
 | Block Value | Blokeringsværdi | |
