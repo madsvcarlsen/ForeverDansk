@@ -553,3 +553,30 @@ L.TOOLTIP_ITEM_STAT_AP_VS_BEAST_INCREASE = { en = "Equip: +%1$d Attack Power aga
 L.TOOLTIP_ITEM_STAT_SD_VS_BEAST_INCREASE = { en = "Equip: Increases damage done to Beasts by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Dyr fra trolddomme og magiske effekter med op til %1$d." }
 L.TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_INCREASE = { en = "Equip: +%1$d Attack Power against Mechanical units.", da = "Påtaget: +%1$d Angrebskraft mod Mekaniske væsner." }
 L.TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_INCREASE = { en = "Equip: Increases damage done to Mechanical units by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Mekaniske væsner fra trolddomme og magiske effekter med op til %1$d." }
+
+-- Buttons shared by several windows
+L.ACCEPT = { en = "Accept", da = "Accepter" }
+L.DECLINE = { en = "Decline", da = "Afslå" }
+L.CANCEL = { en = "Cancel", da = "Annuller" }
+L.CONTINUE = { en = "Continue", da = "Fortsæt" }
+L.CLOSE = { en = "Close", da = "Luk" }
+L.PREV = { en = "Prev", da = "Forrige" }
+L.NEXT = { en = "Next", da = "Næste" }
+
+-- Quest and gossip windows
+L.COMPLETE_QUEST = { en = "Complete Quest", da = "Fuldfør Hverv" }
+L.GOODBYE = { en = "Goodbye", da = "Farvel" }
+L.TURN_IN_ITEMS = { en = "Required items:", da = "Påkrævede genstande:" }
+L.REQUIRED_MONEY = { en = "Required Money:", da = "Påkrævede Penge:" }
+L.CURRENT_QUESTS = { en = "Current Quests", da = "Nuværende Hverv" }
+L.AVAILABLE_QUESTS = { en = "Available Quests", da = "Tilgængelige Hverv" }
+L.QUEST_REWARDS = { en = "Rewards", da = "Belønninger" }
+L.REWARD_CHOICES = { en = "You will be able to choose one of these rewards:", da = "Du kan vælge én af disse belønninger:" }
+L.REWARD_CHOOSE = { en = "Choose your reward:", da = "Vælg din belønning:" }
+L.REWARD_ITEMS_ONLY = { en = "You will receive:", da = "Du modtager:" }
+L.REWARD_ITEMS = { en = "You will also receive:", da = "Du modtager også:" }
+L.REWARD_TITLE = { en = "You shall be granted the title:", da = "Du tildeles titlen:" }
+L.EXPERIENCE_COLON = { en = "Experience:", da = "Erfaring:" }
+L.QUEST_DESCRIPTION = { en = "Description", da = "Beskrivelse" }
+L.QUEST_OBJECTIVES = { en = "Quest Objectives", da = "Hvervmål" }
+L.LEARN_SPELL_OBJECTIVE = { en = "Learn Spell:", da = "Lær Trolddom:" }
