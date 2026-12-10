@@ -102,7 +102,7 @@ L.DEFAULT_STAMINA_TOOLTIP = { en = "Increases |cFFFFFFFFHealth|r by %s", da = "�
 L.DEFAULT_STATDEFENSE_TOOLTIP = { en = "Increases |cFFFFFFFFDodge|r, |cFFFFFFFFBlock|r, and |cFFFFFFFFParry|r chance by %.2f%%, and decreases chance to be |cFFFFFFFFHit|r or |cFFFFFFFFCritically Hit|r by %.2f%%\n\n|cffBCBCBCCritical Strikes from creatures deal 200%% damage. Creatures 3+ levels above you can land Crushing Blows for 150%% damage\n\n|cffBCBCBCAt 440 Defense, cannot be Critically Hit by|r |cFFFF5A5ARaid Bosses|r |cFFBCBCBC(-5.60%% Critical Strike chance)|r", da = "Øger chancen for |cFFFFFFFFundvigelse|r, |cFFFFFFFFblokering|r og |cFFFFFFFFparering|r med %.2f%% og mindsker chancen for at blive |cFFFFFFFFramt|r eller |cFFFFFFFFramt kritisk|r med %.2f%%\n\n|cffBCBCBCKritiske slag fra væsner giver 200%% skade. Væsner 3+ niveauer over dig kan lande knusende slag med 150%% skade\n\n|cffBCBCBCVed 440 forsvar kan du ikke rammes kritisk af|r |cFFFF5A5Atogtbosser|r |cFFBCBCBC(-5.60%% chance for kritisk slag)|r" }
 L.DEFAULT_STRENGTH_TOOLTIP = { en = "Increases |cFFFFFFFFAttack Power|r by %d", da = "Øger |cFFFFFFFFangrebskraft|r med %d" }
 L.DODGE_CHANCE = { en = "Dodge Chance", da = "Undvigelseschance" }
-L.DRUID_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFAttack Power|r in Cat Form by %d\nIncreases |cFFFFFFFFArmor|r by %d\nIncreases |cFFFFFFFFDodge|r chance by %.1f%%", da = "Øger chancen for |cFFFFFFFFkritisk slag|r med %.1f%%\nØger |cFFFFFFFFangrebskraft|r i kattehamen med %d\nØger |cFFFFFFFFrustning|r med %d\nØger chancen for |cFFFFFFFFundvigelse|r med %.1f%%" }
+L.DRUID_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFAttack Power|r in Cat Form by %d\nIncreases |cFFFFFFFFArmor|r by %d\nIncreases |cFFFFFFFFDodge|r chance by %.1f%%", da = "Øger chancen for |cFFFFFFFFkritisk slag|r med %.1f%%\nØger |cFFFFFFFFangrebskraft|r i kattehammen med %d\nØger |cFFFFFFFFrustning|r med %d\nØger chancen for |cFFFFFFFFundvigelse|r med %.1f%%" }
 L.HUNTER_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFAttack Power|r by %d\nIncreases |cFFFFFFFFRanged Attack Power|r by %d\nIncreases |cFFFFFFFFArmor|r by %d\nIncreases |cFFFFFFFFDodge|r chance by %.1f%%", da = "Øger chancen for |cFFFFFFFFkritisk slag|r med %.1f%%\nØger |cFFFFFFFFangrebskraft|r med %d\nØger |cFFFFFFFFskydekraft|r med %d\nØger |cFFFFFFFFrustning|r med %d\nØger chancen for |cFFFFFFFFundvigelse|r med %.1f%%" }
 L.MANA_REGEN_TOOLTIP = { en = "Amount of mana regenerated every 5 seconds.", da = "Mængden af mana, der regenereres hvert 5. sekund." }
 L.MELEE_ATTACK_POWER = { en = "Attack Power", da = "Angrebskraft" }
@@ -436,7 +436,7 @@ L.TALENT_BUTTON_TOOLTIP_SELECT_INSTRUCTIONS = { en = "Choose one option", da = "
 L.TALENT_BUTTON_TOOLTIP_SELECT_CHANGE_INSTRUCTIONS = { en = "Right click to unlearn", da = "Højreklik for at aflære" }
 L.TALENT_BUTTON_TOOLTIP_NOT_ON_ACTION_BAR = { en = "You haven't added this to your action bars", da = "Du har ikke lagt denne på dine handlingsbjælker" }
 L.TALENT_BUTTON_TOOLTIP_COST_FORMAT = { en = "Cost: %s", da = "Pris: %s" }
-L.UNSPENT_POINTS = { en = "Unspent Talents", da = "Ubrugte Talenter" }
+L.UNSPENT_POINTS = { en = "Unspent Talents", da = "Ubrugte Talentpoint" }
 L.TALENT_SPEC_ACTIVE = { en = "Active", da = "Aktiv" }
 L.TALENT_SPEC_ACTIVATE = { en = "Activate", da = "Aktivér" }
 L.TALENT_FRAME_APPLY_BUTTON_TEXT = { en = "Apply Changes", da = "Gem Ændringer" }

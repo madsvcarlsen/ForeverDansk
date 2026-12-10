@@ -13,6 +13,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Achievements | Bedrifter | |
 | AddOns | AddOns | Oversættes ikke |
 | Action Bar | Handlingsbjælke | |
+| Unspent Talents | Ubrugte Talentpoint | |
 | Agility | Adræthed | |
 | Arcane | Arkan | Forled: Arkaneksplosion, Arkanskade |
 | Armor | Rustning | |

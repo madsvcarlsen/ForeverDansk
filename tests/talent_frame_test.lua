@@ -26,7 +26,7 @@ function PlayerSpellsFrame:UpdateFrameTitle() end
 client.load("Windows/SpellTooltip.lua", "Windows/TalentFrame.lua")
 client.loadAddOn("Blizzard_PlayerSpells")
 
-assert(frame.ClassCurrencyDisplay.UnspentLabel.text == "Ubrugte Talenter")
+assert(frame.ClassCurrencyDisplay.UnspentLabel.text == "Ubrugte Talentpoint")
 assert(frame.ApplyButton.text == "Gem Ændringer")
 assert(tab.Text.text == "Primær |A:Talents-Checkmark-c60:20:15|a", tab.Text.text)
 frame:RefreshTreeHeaders()
