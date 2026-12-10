@@ -68,6 +68,8 @@ assert(bar.barProgressText == "4.401 / 12.000", bar.barProgressText)
 rep:SetPaneTitle("Darnassus", "Honored")
 assert(rep.Subtitle.text == "Æret" and rep.StandingBar.Text.text == "Æret", rep.Subtitle.text)
 assert(rep.AtWarCheckbox.Label.text == "I Krig", rep.AtWarCheckbox.Label.text)
+rep:SetDescription("This guild of thieves and assassins welcomes only those of extraordinary prowess into its fold.  Sworn rivals of the Syndicate.")
+assert(rep.Description.text:find("Syndikatets svorne rivaler%.$"), rep.Description.text)
 
 CharacterFrame.activeSubframe = "SkillsFrame"
 CharacterFrame:UpdateTitle()
