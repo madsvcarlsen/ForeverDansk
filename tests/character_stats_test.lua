@@ -17,7 +17,7 @@ function PaperDollFrame_SetLabelAndText(statFrame, label)
   statFrame.Label:SetText(STAT_FORMAT:format(label))
 end
 
-client.load()
+client.load("Windows/CharacterStats.lua")
 client.loadAddOn("Blizzard_UIPanels_Game")
 
 local header = { Title = region(STAT_CATEGORY_DEFENSE) }

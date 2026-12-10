@@ -25,15 +25,18 @@ local pending = {}
 
 -- Runs fn once the Blizzard addon `name` is loaded, now or on its ADDON_LOADED.
 function ns.onAddOnLoaded(name, fn)
-  if C_AddOns.IsAddOnLoaded(name) then fn() else pending[name] = fn end
+  if C_AddOns.IsAddOnLoaded(name) then
+    fn()
+  else
+    pending[name] = pending[name] or {}
+    table.insert(pending[name], fn)
+  end
 end
 
 local events = CreateFrame("Frame")
 events:RegisterEvent("ADDON_LOADED")
 events:SetScript("OnEvent", function(_, _, name)
-  local fn = pending[name]
-  if fn then
-    pending[name] = nil
-    fn()
-  end
+  local fns = pending[name]
+  pending[name] = nil
+  for _, fn in ipairs(fns or {}) do fn() end
 end)

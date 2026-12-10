@@ -16,11 +16,16 @@ function hooksecurefunc(t, name, post)
   t[name] = function(...) orig(...); post(...) end
 end
 
-function client.load()
-  local ns = {}
+-- Loads the TOC's Core and Locales files, plus the one window under test, which must be listed in the TOC.
+function client.load(window)
+  local ns, listed = {}, false
   for line in io.lines("ForeverDansk/ForeverDansk.toc") do
-    if line:match("%.lua$") then assert(loadfile("ForeverDansk/" .. line))("ForeverDansk", ns) end
+    if line == window then listed = true end
+    if line:match("%.lua$") and (not line:match("^Windows/") or line == window) then
+      assert(loadfile("ForeverDansk/" .. line))("ForeverDansk", ns)
+    end
   end
+  assert(listed, window .. " is not in the TOC")
   return ns
 end
 

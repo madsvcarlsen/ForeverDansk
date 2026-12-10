@@ -14,7 +14,7 @@ GameMenuFrame = {
   end,
 }
 
-client.load()
+client.load("Windows/GameMenu.lua")
 GameMenuFrame:InitButtons()
 assert(buttons[1].text == "Options", "nothing runs before Blizzard_GameMenu loads")
 
