@@ -119,6 +119,16 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Unspent Talents | Ubrugte Talentpoint | |
 | Vendor | Sælger | |
 | Wind Rider | Vindrider | |
+| Trade (byttevinduet) | Byt | "Bliver ikke byttet" |
+| Merchant / Buyback | Købmand / Tilbagekøb | |
+| Inbox / Send Mail | Indbakke / Send Post | |
+| Postage | Porto | |
+| Cash on Delivery | Efterkrav | |
+| Attachments | Vedhæftninger | |
+| Quest Objectives | Hvervmål | |
+| Recent Allies | Nylige Allierede | |
+| Track / Untrack | Spor / Stop Sporing | |
+| Train / Training Points | Træn / Træningspoint | |
 | Attack speed | Angrebstempo | |
 | Charges (genstand) | Anvendelser | "Ingen anvendelser" |
 | Skinning | Pelsfangst | |

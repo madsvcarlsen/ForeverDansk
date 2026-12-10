@@ -9,7 +9,7 @@ TradeFramePlayerEnchantText = region(TRADEFRAME_ENCHANT_SLOT_LABEL)
 client.load("Windows/TradeFrame.lua")
 client.loadAddOn("Blizzard_UIPanels_Game")
 
-assert(TradeFrameTradeButton.text == "Handl")
+assert(TradeFrameTradeButton.text == "Byt")
 assert(TradeFrameCancelButton.text == "Annuller")
 assert(TradeFramePlayerEnchantText.text == "Bliver ikke byttet")
 print("ok trade frame")
