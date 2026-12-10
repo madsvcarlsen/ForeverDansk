@@ -1,0 +1,30 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  curseforge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build zip
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          sed -i "s/^## Version: .*/## Version: $VERSION/" ForeverDansk/ForeverDansk.toc
+          zip -qr "ForeverDansk-$VERSION.zip" ForeverDansk
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+      - name: Upload to CurseForge
+        env:
+          CF_TOKEN: ${{ secrets.CURSEFORGE_API_TOKEN }}
+        run: |
+          # 88568 is CurseForge's game version type for WoW Forever.
+          GAME_VERSION=$(curl -fsS -H "X-Api-Token: $CF_TOKEN" https://wow.curseforge.com/api/game/versions \
+            | jq '[.[] | select(.gameVersionTypeID == 88568)] | max_by(.id) | .id')
+          test "$GAME_VERSION" != null
+          METADATA=$(jq -nc --arg v "$VERSION" --argjson g "$GAME_VERSION" \
+            '{displayName: ("ForeverDansk " + $v), changelog: ("Version " + $v), changelogType: "markdown", gameVersions: [$g], releaseType: "release"}')
+          curl -fsS -H "X-Api-Token: $CF_TOKEN" \
+            --form-string "metadata=$METADATA" -F "file=@ForeverDansk-$VERSION.zip" \
+            https://wow.curseforge.com/api/projects/1866135/upload-file
