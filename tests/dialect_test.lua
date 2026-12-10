@@ -1,10 +1,13 @@
 local client = dofile("tests/client.lua")
 
 ForeverDanskDB = { dialect = "vendelbo" }
+
 local ns = client.load("Windows/ItemTooltip.lua")
 
-assert(ns.ITEM_NAMES["Refreshing Spring Water"] == "Forfriskende Kildevand", "only whole words change")
-assert(ns.dialectWord("Vand og våben") == "Wøj og wåben", ns.dialectWord("Vand og våben"))
+assert(ns.ITEM_NAMES["Refreshing Spring Water"] == "Forfriskende Kildewøj", ns.ITEM_NAMES["Refreshing Spring Water"])
+assert(ns.dialectWord("Gør det muligt og hurtigt") == "Jør dæ mulig å hurtig", ns.dialectWord("Gør det muligt og hurtigt"))
+assert(ns.dialectWord("Vandånding") == "Vandånding", "only endings change inside a word")
+assert(ns.dialectWord("Vand og våben") == "Wøj å wåben", ns.dialectWord("Vand og våben"))
 assert(ns.dialectWord("Du gør det") == "Do jør dæ", ns.dialectWord("Du gør det"))
 assert(ns.dialectWord("Åndens Hånd") == "Åndens Håj", ns.dialectWord("Åndens Hånd"))
 assert(ns.dialectWord("|cFFFFFFFFHver|r %s") == "|cFFFFFFFFHwer|r %s", ns.dialectWord("|cFFFFFFFFHver|r %s"))

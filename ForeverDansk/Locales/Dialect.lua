@@ -15,9 +15,36 @@ local map = {}
 for danish, dialect in pairs(words) do
   map[danish], map[capitalize(danish)] = dialect, capitalize(dialect)
 end
+local endings = ns.DIALECTS[chosen .. "_endings"] or {}
+-- Whole words first, then word endings; the result of each word is remembered, since the same words repeat across texts.
+local seen = {}
+local function word(w)
+  local out = seen[w]
+  if out == nil then
+    out = map[w]
+    if not out then
+      for _, rule in ipairs(endings) do
+        local changed, n = w:gsub(rule[1], rule[2])
+        if n > 0 then out = changed break end
+      end
+    end
+    seen[w] = out or false
+  end
+  return out or nil
+end
 -- A colour code ("|cFFFFFFFF") is cut off from the word after it, so the word can be matched.
+-- Whole phrases ("mens du spiser") are replaced before single words; each is a plain-text search, so the cost is one pass per phrase per text at load.
+local phrases = ns.DIALECTS[chosen .. "_phrases"] or {}
 local function swap(text)
-  return (text:gsub("(|c%x%x%x%x%x%x%x%x)", "%1\1"):gsub("[%a\128-\255]+", map):gsub("\1", ""))
+  for _, rule in ipairs(phrases) do
+    local from, to = rule[1], rule[2]
+    local at = text:find(from, 1, true)
+    while at do
+      text = text:sub(1, at - 1) .. to .. text:sub(at + #from)
+      at = text:find(from, at + #to, true)
+    end
+  end
+  return (text:gsub("(|c%x%x%x%x%x%x%x%x)", "%1\1"):gsub("[%a\128-\255]+", word):gsub("\1", ""))
 end
 ns.dialectWord = swap
 

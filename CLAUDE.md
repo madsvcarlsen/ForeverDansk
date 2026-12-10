@@ -27,6 +27,7 @@ Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip
 - `ForeverDansk/Windows/*.lua`: one file per translated window, with the keys it uses. Each file is listed in the TOC.
 - `GLOSSARY.md`: the agreed Danish terms. Translation rules and the review workflow are in the `translate` skill (`.claude/skills/translate/SKILL.md`); load it before translating.
 - `/fdansk` in game lists translations whose stored English differs from the client's.
+- Dialects: `ForeverDansk/Locales/Vendelbo.lua` holds the Vendelbomål words, endings and phrases, and `ForeverDansk/Locales/Dialect.lua` applies the chosen dialect at load. Rules, sources and the review workflow are in the `vendelbo` skill.
 
 ## Skills
 - The `wow-addon-dev` plugin is enabled in `.claude/settings.json` from the fork `madsvcarlsen/WoWAddonAPIAgents` of `JBurlison/WoWAddonAPIAgents`. Use its `wow-client-targets` and `wow-api-index` skills with the `forever` target for API questions.
