@@ -13,4 +13,6 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 
 ## Sources
 - UI source: `Gethe/wow-ui-source`, branch `forever`.
+- The plugin's API catalog is pinned to one Forever build. Compare its `targets.json` `forever.version` with `gh api 'repos/Gethe/wow-ui-source/contents/version.txt?ref=forever' -H 'Accept: application/vnd.github.raw'`. If they differ, read UI code from the `forever` branch head: `gh api 'repos/Gethe/wow-ui-source/contents/<path>?ref=forever' -H 'Accept: application/vnd.github.raw'`.
+- `16001` matches `version.txt` (1.60.1) and the TOC of `zyaga/wow-forever-japanese`. Confirm it in game with `/dump select(4, GetBuildInfo())`.
 - English strings: `https://wago.tools/db2/GlobalStrings/csv?build=<build>&locale=enUS`, newest `wowf` build from `https://wago.tools/api/builds`.
