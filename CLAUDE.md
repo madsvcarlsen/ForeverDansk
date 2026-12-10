@@ -17,7 +17,7 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 ## Layout
 - `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ... }`. `en` is the English for the current build; a key whose live English differs stays English.
 - `ForeverDansk/Windows/*.lua`: one file per translated window, with the keys it uses. Each file is listed in the TOC.
-- `GLOSSARY.md`: the agreed Danish terms. New translations use them; propose new terms to the user with alternatives before committing them.
+- `GLOSSARY.md`: the agreed Danish terms. Translation rules and the review workflow are in the `translate` skill (`.claude/skills/translate/SKILL.md`); load it before translating.
 - `/fdansk` in game lists translations whose stored English differs from the client's.
 
 ## Skills
