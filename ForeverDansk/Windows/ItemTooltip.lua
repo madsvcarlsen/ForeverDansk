@@ -72,7 +72,7 @@ local function translateLine(region)
     return
   end
   if speed and text:sub(1, #SPEED + 1) == SPEED .. " " then
-    region:SetText(speed .. text:sub(#SPEED + 1))
+    region:SetText(speed .. ns.number(text:sub(#SPEED + 1)))
     return
   end
   translate(region)

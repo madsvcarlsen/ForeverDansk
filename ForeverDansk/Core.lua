@@ -58,6 +58,11 @@ function ns.formats(keys)
   return list
 end
 
+-- Numbers in Danish style: "1,240" becomes "1.240" and "3.5" becomes "3,5".
+function ns.number(text)
+  return (text:gsub("%d[%d,.]*%d", function(n) return (n:gsub("[,.]", { [","] = ".", ["."] = "," })) end))
+end
+
 -- Danish genitive of a name: an apostrophe after s, x or z ("Klaus'"), otherwise an s ("Rexxars").
 function ns.genitive(name)
   return name:find("[sxzSXZ]$") and name .. "'" or name .. "s"
@@ -77,7 +82,7 @@ function ns.reformat(text, formats, values)
         if not arg then n = n + 1 arg = n end
         local value = byArg[arg]
         if spec:sub(-1) == "G" then return ns.genitive(value) end
-        return values and values(value) or value
+        return ns.number(values and values(value) or value)
       end))
     end
   end

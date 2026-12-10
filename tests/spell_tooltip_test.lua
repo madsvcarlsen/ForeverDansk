@@ -28,7 +28,7 @@ local get = show({
   { "Reagents: Arcane Powder" },
 })
 assert(get(1) == "Ildkugle" and get(1, 2) == "Rang 3", get(1, 2))
-assert(get(2) == "3.5 sek kastetid" and get(2, 2) == "35 m rækkevidde", get(2, 2))
+assert(get(2) == "3,5 sek kastetid" and get(2, 2) == "35 m rækkevidde", get(2, 2))
 assert(get(3) == "Slynger en brændende kugle, der gør 53 til 68 Ildskade og yderligere 6 Ildskade over 6 sek.", get(3))
 assert(get(4) == "Reagenser: Arcane Powder", get(4))
 

@@ -52,7 +52,7 @@ local function describe(text)
   for _, entry in ipairs(ns.SPELL_TEXTS) do
     local found = { text:match(entry[1]) }
     if found[1] then
-      return (entry[2]:gsub("{(%d+)}", function(i) return value(found[tonumber(i)]) end))
+      return (entry[2]:gsub("{(%d+)}", function(i) return ns.number(value(found[tonumber(i)])) end))
     end
   end
 end

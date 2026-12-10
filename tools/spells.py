@@ -36,6 +36,26 @@ def template(text):
     return VALUE.sub(number, text)
 
 
+REF = re.compile(r"\$(\d{3,})[a-zA-Z]")
+
+
+def linked(ids, spells, effects):
+    """The spells in `ids` plus every spell they trigger or quote in a description, such as the buff an ability applies."""
+    triggers = {}
+    for r in effects:
+        if r.get("EffectTriggerSpell", "0") != "0":
+            triggers.setdefault(r["SpellID"], set()).add(r["EffectTriggerSpell"])
+    out, todo = set(ids), list(ids)
+    while todo:
+        spell = spells.get(todo.pop()) or {}
+        text = (spell.get("Description_lang") or "") + (spell.get("AuraDescription_lang") or "")
+        for ref in set(REF.findall(text)) | triggers.get(spell.get("ID"), set()):
+            if ref in spells and ref not in out:
+                out.add(ref)
+                todo.append(ref)
+    return out
+
+
 def list_rows(db2, lines):
     def rows(name):
         return csv.DictReader(open(os.path.join(db2, name + ".csv"), encoding="utf-8"))
@@ -43,11 +63,12 @@ def list_rows(db2, lines):
     names = {r["ID"]: r["Name_lang"] for r in rows("SpellName")}
     spells = {r["ID"]: r for r in rows("Spell")}
     seen = {}
-    for r in rows("SkillLineAbility"):
-        if r["SkillLine"] in lines and r["Spell"] in names:
-            name = names[r["Spell"]]
+    abilities = {r["Spell"] for r in rows("SkillLineAbility") if r["SkillLine"] in lines}
+    for spell_id in sorted(linked(abilities, spells, rows("SpellEffect"))):
+        if spell_id in names:
+            name = names[spell_id]
             seen.setdefault(("name", name), None)
-            spell = spells.get(r["Spell"]) or {}
+            spell = spells.get(spell_id) or {}
             for field in ("Description_lang", "AuraDescription_lang"):
                 for v in variants(spell.get(field) or ""):
                     if v and "$@" not in v:

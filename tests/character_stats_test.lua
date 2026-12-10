@@ -65,16 +65,16 @@ local function hover(owner, ...)
 end
 
 local lines = hover(dodge, "|cffffffffDodge Chance 5.0%|r", CR_DODGE_BASE_STAT_TOOLTIP:format(5.04))
-assert(lines[1].text == "|cffffffffUndvigelseschance 5.0%|r", lines[1].text)
-assert(lines[2].text:find("Øger chancen for at |cFFFFFFFFundvige|r med 5.04%\n", 1, true) == 1, lines[2].text)
+assert(lines[1].text == "|cffffffffUndvigelseschance 5,0%|r", lines[1].text)
+assert(lines[2].text:find("Øger chancen for at |cFFFFFFFFundvige|r med 5,04%\n", 1, true) == 1, lines[2].text)
 
 lines = hover(dodge, "|cffffffffFire 15|r", RESISTANCE_TOOLTIP_SUBTEXT:format(RESISTANCE_TYPE2, 18, "12"))
 assert(lines[1].text == "|cffffffffIld 15|r", lines[1].text)
 assert(lines[2].text == "Forbedrer modstanden mod ild-baserede angreb, trolddomme og evner\n\nGennemsnitlig modstand mod en fjende på niveau 18: |cffffffff12%|r", lines[2].text)
 
 lines = hover(dodge, "|cffffffffStamina 1,234|r", DEFAULT_STAMINA_TOOLTIP:format("1,234"))
-assert(lines[1].text == "|cffffffffUdholdenhed 1,234|r", lines[1].text)
-assert(lines[2].text == "Øger |cFFFFFFFFliv|r med 1,234", "values keep Blizzard's number format")
+assert(lines[1].text == "|cffffffffUdholdenhed 1.234|r", lines[1].text)
+assert(lines[2].text == "Øger |cFFFFFFFFliv|r med 1.234", lines[2].text)
 
 lines = hover({}, "|cffffffffStamina 1,234|r")
 assert(lines[1].text == "|cffffffffStamina 1,234|r", "other tooltips are untouched")

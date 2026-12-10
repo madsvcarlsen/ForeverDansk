@@ -61,7 +61,7 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
     if text:sub(1, #prefix) == prefix then
       for _, name in ipairs(names) do
         if text:sub(#prefix + 1, #prefix + #name.en) == name.en then
-          region:SetText(prefix .. name.da .. text:sub(#prefix + #name.en + 1))
+          region:SetText(prefix .. name.da .. ns.number(text:sub(#prefix + #name.en + 1)))
           return
         end
       end

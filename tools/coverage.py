@@ -22,7 +22,7 @@ spells = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(spells)
 
 TABLES = ["SpellName", "Spell", "SkillLineAbility", "SkillLine", "SkillRaceClassInfo", "ItemEffect", "ItemSubClass",
-          "CreatureType"]
+          "CreatureType", "SpellEffect"]
 CLASSES = {"1": "Kriger", "2": "Paladin", "4": "Jæger", "8": "Skurk", "16": "Præst", "64": "Shaman", "128": "Magiker",
            "256": "Heksemester", "1024": "Druide"}
 CLASS_SKILL_CATEGORY = "7"
@@ -106,7 +106,7 @@ def main(build, wanted=None):
     categories.append(("Blizzard-tekster i tips (spillets egen kode, skøn)", client, lambda k: k in translated))
 
     names = {r["ID"]: r["Name_lang"] for r in db["SpellName"]}
-    descs = {r["ID"]: r["Description_lang"] for r in db["Spell"]}
+    spell_rows_by_id = {r["ID"]: r for r in db["Spell"]}
     owner = {r["SkillID"]: CLASSES.get(r["ClassMask"]) for r in db["SkillRaceClassInfo"]}
     lines = {}
     for r in db["SkillLine"]:
@@ -114,15 +114,23 @@ def main(build, wanted=None):
             pet = r["DisplayName_lang"].startswith("Pet - ") or r["DisplayName_lang"] == "Beast Training"
             other = {"Mounts": "Ridedyr", "Companions": "Følgesvende", "Engraving": "Runer", "Runes": "Runer"}
             lines[r["ID"]] = "Kæledyr" if pet else owner.get(r["ID"]) or other.get(r["DisplayName_lang"], r["DisplayName_lang"])
-    per_line = {}
+    abilities = {}
     for r in db["SkillLineAbility"]:
-        if r["SkillLine"] in lines and r["Spell"] in names:
-            entries = per_line.setdefault(lines[r["SkillLine"]], {})
-            entries[("name", names[r["Spell"]])] = names[r["Spell"]]
-            for v in spells.variants(descs.get(r["Spell"]) or ""):
-                if v and "$@" not in v:
-                    t = spells.template(v)
-                    entries[("text", t)] = t
+        if r["SkillLine"] in lines:
+            abilities.setdefault(lines[r["SkillLine"]], set()).add(r["Spell"])
+    per_line = {}
+    for line_name, ids in abilities.items():
+        entries = per_line.setdefault(line_name, {})
+        for spell_id in spells.linked(ids, spell_rows_by_id, db["SpellEffect"]):
+            if spell_id not in names:
+                continue
+            entries[("name", names[spell_id])] = names[spell_id]
+            spell = spell_rows_by_id.get(spell_id) or {}
+            for field in ("Description_lang", "AuraDescription_lang"):
+                for v in spells.variants(spell.get(field) or ""):
+                    if v and "$@" not in v:
+                        t = spells.template(v)
+                        entries[("text", t)] = t
     for line_name in sorted(per_line):
         categories.append(("Trolddomme: " + line_name, per_line[line_name], lambda k: k in done_spells))
 
@@ -130,7 +138,7 @@ def main(build, wanted=None):
     effects = {}
     for r in db["ItemEffect"]:
         if r["TriggerType"] == EQUIP_TRIGGER:
-            for v in spells.variants(descs.get(r["SpellID"]) or ""):
+            for v in spells.variants((spell_rows_by_id.get(r["SpellID"]) or {}).get("Description_lang") or ""):
                 if v and "$@" not in v:
                     t = spells.template(v)
                     effects[t] = t
