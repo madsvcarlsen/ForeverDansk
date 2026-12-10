@@ -10,7 +10,14 @@ local KEYS = {
   "FACTION_ALLIANCE", "FACTION_HORDE",
 }
 
--- Race, class and creature type are client data, swapped word by word ("Night Elf" is one word), also inside colour codes.
+-- Race, class and creature type are client data, swapped word by word, also inside colour codes. Names of several words ("Night Elf") are swapped first, longest first.
+local phrases, danish = {}, {}
+for en, da in pairs(ns.UNIT_WORDS) do
+  if en:find(" ") then phrases[#phrases + 1] = en end
+  for word in da:gmatch("%S+") do danish[word] = true end
+end
+table.sort(phrases, function(a, b) return #a > #b end)
+
 -- With `whole`, every word must be known, so a guild or name line is never changed.
 local function swapWords(text, whole)
   local codes = {}
@@ -19,12 +26,22 @@ local function swapWords(text, whole)
     return "\1" .. #codes .. "\1"
   end)
   local known, unknown = 0, false
-  local swapped = plain:gsub("Night Elf", function() known = known + 1 return ns.UNIT_WORDS["Night Elf"] end)
+  local swapped = plain
+  for _, en in ipairs(phrases) do
+    local from = 1
+    while true do
+      local i, j = swapped:find(en, from, true)
+      if not i then break end
+      local da = ns.UNIT_WORDS[en]
+      swapped = swapped:sub(1, i - 1) .. da .. swapped:sub(j + 1)
+      known, from = known + 1, i + #da
+    end
+  end
   swapped = swapped:gsub("%a+", function(word)
     if ns.UNIT_WORDS[word] then
       known = known + 1
       return ns.UNIT_WORDS[word]
-    elseif word ~= "r" then
+    elseif word ~= "r" and not danish[word] then
       unknown = true
     end
   end)

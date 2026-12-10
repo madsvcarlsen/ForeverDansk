@@ -200,6 +200,7 @@ L.FACTION_HORDE = { en = "Horde", da = "Horden" }
 ns.UNIT_WORDS = {
   Human = "Menneske", Dwarf = "Dværg", ["Night Elf"] = "Natelver", Gnome = "Gnom",
   Orc = "Ork", Undead = "Udød", Tauren = "Tauren", Troll = "Trold",
+  Skyborne = "Himmelbåren", ["High Order Skyborne"] = "Himmelbåren af Den Høje Orden", ["Windshaper Skyborne"] = "Vindformer-Himmelbåren",
   Warrior = "Kriger", Paladin = "Paladin", Hunter = "Jæger", Rogue = "Skurk", Priest = "Præst",
   Shaman = "Shaman", Mage = "Magiker", Warlock = "Heksemester", Druid = "Druide",
   Beast = "Dyr", Humanoid = "Menneskelignende", Demon = "Dæmon", Elemental = "Elementar", Dragonkin = "Drageæt",

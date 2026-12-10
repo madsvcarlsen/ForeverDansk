@@ -52,6 +52,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Off Hand | Anden Hånd | |
 | Parry | Parering | |
 | Player vs. Player | Spiller mod Spiller | |
+| Skyborne | Himmelbåren | High Order Skyborne: Himmelbåren af Den Høje Orden; Windshaper Skyborne: Vindformer-Himmelbåren |
 | Impact | Sammenstød | Arcane Impact: Arkansammenstød |
 | Polymorph | Forheksning | |
 | Primary Attributes | Attributter | |

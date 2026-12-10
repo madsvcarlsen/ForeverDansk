@@ -46,6 +46,12 @@ assert(lines[2].text == "<Undead Mage Guild>", "a guild line is untouched")
 assert(lines[3].text == "Niveau 18 Menneske |cff3fc7ebMagiker|r (Spiller)", lines[3].text)
 assert(lines[4].text == "|cff3fc7ebMagiker|r", lines[4].text)
 
+lines = show("Rexxar", "Night Elf Mage")
+assert(lines[2].text == "Natelver Magiker", lines[2].text)
+
+lines = show("Rexxar", "Level 18 Windshaper Skyborne Mage (Player)")
+assert(lines[2].text == "Niveau 18 Vindformer-Himmelbåren Magiker (Spiller)", lines[2].text)
+
 lines = show("Player", "Player")
 assert(lines[1].text == "Player" and lines[2].text == "Spiller", "a unit named Player keeps its name")
 lines = show("Thomas Miller", "<Banker>")
