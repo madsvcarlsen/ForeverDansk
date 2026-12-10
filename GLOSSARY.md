@@ -69,7 +69,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Statistics | Statistik | |
 | Strength | Styrke | |
 | Talents | Talenter | |
-| Gun | Gevær | Gunsmith: Geværmager |
+| Gun | Gevær | Gunsmith: Geværsmed |
 | Polearm | Stagevåben | |
 | Trinket | Talisman | |
 | Vendor | Sælger | |

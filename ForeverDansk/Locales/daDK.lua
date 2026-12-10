@@ -223,7 +223,7 @@ ns.NPC_TITLES = {
   ["Tailoring Trainer"] = "Skræddertræner",
   ["General Goods"] = "Blandede Varer", ["Trade Goods"] = "Handelsvarer", ["Food & Drink"] = "Mad & Drikke",
   ["Bartender"] = "Bartender", ["Butcher"] = "Slagter", ["Baker"] = "Bager", ["Tailor"] = "Skrædder",
-  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Geværmager", ["Weaponsmith"] = "Våbensmed",
+  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Geværsmed", ["Weaponsmith"] = "Våbensmed",
   ["Armorer"] = "Rustningsmager", ["Armorer & Shieldcrafter"] = "Rustnings- & Skjoldmager",
   ["Weapon Merchant"] = "Våbenkøbmand", ["Armor Merchant"] = "Rustningskøbmand", ["Shield Merchant"] = "Skjoldkøbmand",
   ["Cloth Armor Merchant"] = "Stofrustningskøbmand", ["Leather Armor Merchant"] = "Læderrustningskøbmand",
