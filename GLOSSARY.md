@@ -59,6 +59,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Ranged Attack Power | Skydekraft | |
 | Reputation | Omdømme | |
 | Skills | Evner | |
+| Smith | Smed | Gunsmith: Geværsmed, Weaponsmith: Våbensmed |
 | Spell / Spells | Trolddom / trolddomme | Ikke "trylleformular" |
 | Spell Damage | Trolddomsskade | |
 | Spell Healing | Helbredelseskraft | |
