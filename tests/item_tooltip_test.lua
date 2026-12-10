@@ -4,6 +4,7 @@ local region = client.region
 INVTYPE_CHEST, ITEM_BIND_ON_EQUIP, ARMOR_TEMPLATE = "Chest", "Binds when equipped", "%s Armor"
 ITEM_MOD_STAMINA, ITEM_RESIST_SINGLE, DAMAGE_SCHOOL3 = "%c%s Stamina", "%c%d %s Resistance", "Fire"
 DAMAGE_TEMPLATE, DPS_TEMPLATE, SPEED = "%s - %s Damage", "(%s damage per second)", "Speed"
+SELL_PRICE = "Sell Price"
 ITEM_SPELL_TRIGGER_ONEQUIP, ITEM_MIN_LEVEL = "Equip:", "Requires Level %d"
 ITEM_MOD_SPELL_DAMAGE_DONE = "Increases damage done by magical spells and effects by up to %s."
 TOOLTIP_ITEM_STAT_SPELL_POWER_INCREASE = "Equip: Increases damage and healing done by magical spells and effects by up to %1$d."
@@ -73,4 +74,6 @@ get = show({
 assert(get(2, 1) == "Varighed: 3 |4dag:dage;", get(2, 1))
 assert(get(3, 1) == "Large Seaforium Charge", get(3, 1))
 assert(get(4, 1):sub(1, 6) == "Brug: ", get(4, 1))
+get = show({ { "Potion" }, { "Sell Price: 2 43" } })
+assert(get(2, 1) == "Salgspris: 2 43", get(2, 1))
 print("ok item tooltip")

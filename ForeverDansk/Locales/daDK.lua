@@ -719,3 +719,4 @@ L.TOOLTIP_TALENT_RANK_CURRENT_ONLY = { en = "Rank %d", da = "Rang %d" }
 
 -- Unit tooltips: lines the client writes
 L.UNITNAME_TITLE_CHARM = { en = "%s's Minion", da = "%G tjener" }
+L.SELL_PRICE = { en = "Sell Price", da = "Salgspris" }

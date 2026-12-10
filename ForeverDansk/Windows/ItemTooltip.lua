@@ -67,6 +67,9 @@ local map, formats = ns.lookup(KEYS), ns.formats(KEYS)
 local prefixes = ns.lookup(PREFIX_KEYS)
 local cooldowns = ns.formats(COOLDOWN_KEYS)
 local speed = ns.lookup({ "SPEED" })[SPEED]
+-- The sell price line is "Sell Price: " followed by coin icons.
+local sellPrice = ns.lookup({ "SELL_PRICE" })[SELL_PRICE]
+local sellPrefix = SELL_PRICE and SELL_PRICE .. ":"
 
 local function translateUncached(region)
   local text = region:GetText()
@@ -94,6 +97,10 @@ local function translateUncached(region)
   end
   if ns.ITEM_WORDS[text] then
     region:SetText(ns.ITEM_WORDS[text])
+    return
+  end
+  if sellPrice and text:sub(1, #sellPrefix) == sellPrefix then
+    region:SetText(sellPrice .. text:sub(#SELL_PRICE + 1))
     return
   end
   if speed and text:sub(1, #SPEED + 1) == SPEED .. " " then
