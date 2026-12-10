@@ -621,3 +621,11 @@ L.RECRUIT_A_FRIEND = { en = "Recruit A Friend", da = "Rekrutter En Ven" }
 L.ADD_FRIEND = { en = "Add Friend", da = "Tilføj Ven" }
 L.SEND_MESSAGE = { en = "Send Message", da = "Send Besked" }
 L.FRIENDS = { en = "Friends", da = "Venner" }
+
+-- Quest log detail buttons
+L.ABANDON_QUEST_ABBREV = { en = "Abandon", da = "Opgiv" }
+L.TRACK_QUEST_ABBREV = { en = "Track", da = "Spor" }
+L.UNTRACK_QUEST_ABBREV = { en = "Untrack", da = "Stop Sporing" }
+L.SHARE_QUEST_ABBREV = { en = "Share", da = "Del" }
+L.BACK = { en = "Back", da = "Tilbage" }
+L.REWARDS = { en = "Rewards", da = "Belønninger" }
