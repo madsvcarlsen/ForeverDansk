@@ -9,12 +9,11 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 
 | Engelsk | Dansk | Note |
 |---|---|---|
-| Alchemy | Alkemi | |
 | Achievements | Bedrifter | |
-| AddOns | AddOns | Oversættes ikke |
 | Action Bar | Handlingsbjælke | |
-| Unspent Talents | Ubrugte Talentpoint | |
+| AddOns | AddOns | Oversættes ikke |
 | Agility | Adræthed | |
+| Alchemy | Alkemi | |
 | Arcane | Arkan | Forled: Arkaneksplosion, Arkanskade |
 | Armor | Rustning | |
 | Armor Piercing | Pansergennemboring | |
@@ -25,22 +24,30 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Boss | Boss | Flertal: bosser |
 | Character | Karakter | |
 | Cloth | Stof | |
+| Combo Point | Kombopoint | |
 | Cooldown | Nedkøling | |
 | Critical Strike | Kritisk Slag | |
 | Currency | Valuta | |
 | Damage | Skade | |
 | Defense | Forsvar | |
+| Dire Bear | Urbjørn | Dire Bear Form: Urbjørneham |
 | Dodge | Undvigelse | |
+| Energy | Energi | |
 | Equip | Påtaget | "Equip:" er "Påtaget:"; Equipped: Påtaget |
 | Expertise | Våbenekspertise | |
-| Guild | Laug | |
+| Finishing Move | Afslutningsangreb | |
+| Form (Cat Form) | Ham (Katteham) | Shapeshift: Hamskifte |
 | Gryphon | Grif | |
+| Guild | Laug | |
+| Gun | Gevær | Gunsmith: Geværsmed |
 | Haste | Hast | |
 | Health | Liv | Ikke "livspoint" |
 | Herbalism | Urtebrug | |
 | Hit Chance | Træfsikkerhed | |
-| Innkeeper | Kroejer | |
 | Humanoid | Menneskelignende | |
+| Ice Barrier | Isbarriere | |
+| Impact | Sammenstød | Arcane Impact: Arkansammenstød |
+| Innkeeper | Kroejer | |
 | Intellect | Intelligens | |
 | Item | Genstand | |
 | Level | Niveau | |
@@ -50,23 +57,25 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Melee | Nærkamp | |
 | Merchant | Købmand | |
 | Modifiers | Kampegenskaber | |
+| Moonkin | Månevæsen | |
 | Movement Speed | Bevægelsesfart | |
 | Off Hand | Anden Hånd | |
 | Parry | Parering | |
 | Player vs. Player | Spiller mod Spiller | |
-| Skyborne | Himmelbåren | High Order Skyborne: Himmelbåren af Den Høje Orden; Windshaper Skyborne: Vindformer-Himmelbåren |
-| Ice Barrier | Isbarriere | |
-| Impact | Sammenstød | Arcane Impact: Arkansammenstød |
+| Polearm | Stagevåben | |
 | Polymorph | Forheksning | |
 | Primary Attributes | Attributter | |
+| Profession | Håndværk | |
+| Prowl | Snigen | |
 | Quest | Hverv | Quest Log: Hvervbog |
+| Rage | Raseri | |
 | Raid | Togt | Raid Group: togtgruppe |
 | Raid Boss | Togtboss | Flertal: togtbosser |
-| Profession | Håndværk | |
 | Ranged | Skydevåben | |
 | Ranged Attack Power | Skydekraft | |
 | Reputation | Omdømme | |
 | Skills | Evner | |
+| Skyborne | Himmelbåren | High Order Skyborne: Himmelbåren af Den Høje Orden; Windshaper Skyborne: Vindformer-Himmelbåren |
 | Smith | Smed | Gunsmith: Geværsmed, Weaponsmith: Våbensmed |
 | Spell / Spells | Trolddom / trolddomme | Ikke "trylleformular" |
 | Spell Damage | Trolddomsskade | |
@@ -78,9 +87,9 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Statistics | Statistik | |
 | Strength | Styrke | |
 | Talents | Talenter | |
-| Gun | Gevær | Gunsmith: Geværsmed |
-| Polearm | Stagevåben | |
+| Threat | Trussel | |
 | Trinket | Talisman | |
+| Unspent Talents | Ubrugte Talentpoint | |
 | Vendor | Sælger | |
 | Wind Rider | Vindrider | |
 

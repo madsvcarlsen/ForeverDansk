@@ -15,6 +15,8 @@ description: Rules and workflow for adding or changing Danish translations in Fo
 ## Wording
 
 - Use the terms in `GLOSSARY.md`. A term that is not there is new and goes through review.
+- Keep the precise meaning of the English word. Pick the Danish word that means the same, not a looser word that sounds better (Abolish is not Ophæv, Brilliance is not Klarsyn).
+- When a word is uncertain, compare Blizzard's German, French and Spanish texts for the same string (`https://wago.tools/db2/<table>/csv?build=<build>&locale=deDE`, also `frFR` and `esES`) and show them in the review table.
 - Classic, plain Danish with a role-playing tone. Loanwords that are common in Danish are fine (barriere, portal, talent, energi). Use an English word only when no good Danish word exists or players use it themselves (Boss, Bartender).
 - Capitalization follows the English text: "Food & Drink" is "Mad & Drikke". Sentences follow Danish spelling rules.
 - Noun + noun is one word (Arkaneksplosion, Ildkugle, Arkanskade, Togtboss). Adjective + noun is two words (Levende Bombe).

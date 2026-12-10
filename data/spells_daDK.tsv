@@ -285,3 +285,312 @@ text	Your next damage spell has its mana cost reduced by {1}%.	Din næste skades
 text	{1} Fire damage every {2} seconds.	{1} Ildskade hvert {2}. sekund.
 text	{1} Fire damage every {2}.	{1} Ildskade hver {2}.
 text	{1} Frost damage every {2} {3}.	{1} Frostskade hvert {2}. {3}.
+name	Abolish Poison	Afskaf Gift
+name	Abolish Poison Effect	Afskaf Gift-effekt
+name	Aquatic Form	Vandham
+name	Aquatic Form (Passive)	Vandham (Passiv)
+name	Barkskin	Barkhud
+name	Bash	Slag
+name	Bear Form	Bjørneham
+name	Bear Form (Passive)	Bjørneham (Passiv)
+name	Bear Form (Passive2)	Bjørneham (Passiv2)
+name	Berserk	Bersærk
+name	Blood Frenzy	Blodrus
+name	Brutal Impact	Brutalt Sammenstød
+name	Cat Form	Katteham
+name	Cat Form (Passive)	Katteham (Passiv)
+name	Challenging Roar	Udfordrende Brøl
+name	Claw	Klo
+name	Cower	Duk Dig
+name	Cure Poison	Helbred Gift
+name	Dash	Spurt
+name	Deeper Wilds	Dybere Vildmark
+name	Demoralizing Roar	Modløsgørende Brøl
+name	Dire Bear Form	Urbjørneham
+name	Dire Bear Form (Passive)	Urbjørneham (Passiv)
+name	Efflorescence	Opblomstring
+name	Enhanced Restoration	Forbedret Genopretning
+name	Enrage	Raserianfald
+name	Entangling Roots	Indfiltrende Rødder
+name	Faerie Fire	Feild
+name	Feline Grace	Kattens Ynde
+name	Feral Aggression	Vild Aggression
+name	Feral Charge	Vildt Stormløb
+name	Feral Charge (Bear)	Vildt Stormløb (Bjørn)
+name	Feral Instinct	Vildt Instinkt
+name	Feral Swiftness	Vild Hurtighed
+name	Ferocious Bite	Glubsk Bid
+name	Ferocity	Glubskhed
+name	Frenzied Regeneration	Rasende Regenerering
+name	Furor	Furie
+name	Gift of Nature	Naturens Gave
+name	Gift of the Wild	Vildmarkens Gave
+name	Growl	Knurren
+name	Healing Touch	Helbredende Berøring
+name	Heart of the Wild	Vildmarkens Hjerte
+name	Hibernate	Dvale
+name	Hurricane	Orkan
+name	Improved Enrage	Forbedret Raserianfald
+name	Improved Entangling Roots	Forbedrede Indfiltrende Rødder
+name	Improved Mark of the Wild	Forbedret Vildmarkens Mærke
+name	Improved Regrowth	Forbedret Genvækst
+name	Improved Rejuvenation	Forbedret Foryngelse
+name	Improved Shred	Forbedret Flænsning
+name	Improved Starfire	Forbedret Stjerneild
+name	Improved Thorns	Forbedrede Torne
+name	Improved Tranquility	Forbedret Sindsro
+name	Innervate	Opkvikning
+name	Insect Swarm	Insektsværm
+name	Lacerate	Flæng
+name	Leader of the Pack	Flokkens Leder
+name	Lifebloom	Livsblomst
+name	Living Seed	Levende Frø
+name	Mark of the Wild	Vildmarkens Mærke
+name	Maul	Lemlæst
+name	Moon and Stars	Måne og Stjerner
+name	Moonfire	Måneild
+name	Moonfury	Måneraseri
+name	Moonglow	Måneskær
+name	Moonkin Aura	Månevæsenaura
+name	Moonkin Form	Månevæsenham
+name	Moonkin Form (Passive)	Månevæsenham (Passiv)
+name	Natural Shapeshifter	Naturlig Hamskifter
+name	Natural Weapons	Naturlige Våben
+name	Naturalist	Naturkender
+name	Nature's Focus	Naturens Fokus
+name	Nature's Grace	Naturens Ynde
+name	Nature's Grasp	Naturens Greb
+name	Nature's Reach	Naturens Rækkevidde
+name	Nature's Swiftness	Naturens Hurtighed
+name	Nourish	Næring
+name	Omen of Clarity	Klarhedens Varsel
+name	Overgrowth	Overvækst
+name	Poised	Parat
+name	Pounce	Spring
+name	Pounce Bleed	Springblødning
+name	Predatory Strikes	Rovdyrslag
+name	Primal Bite	Urbid
+name	Prowl	Snigen
+name	Rake	Rivning
+name	Ravage	Hærg
+name	Rebirth	Genfødsel
+name	Reflection	Refleksion
+name	Regrowth	Genvækst
+name	Rejuvenation	Foryngelse
+name	Remove Curse	Fjern Forbandelse
+name	Revive	Genopliv
+name	Rip	Sønderrivning
+name	Savage Fury	Vildt Raseri
+name	Sharpened Claws	Slebne Kløer
+name	Shifting Power	Skiftekraft
+name	Shred	Flænsning
+name	Shredding Attacks	Flænsende Angreb
+name	Skull Bash	Kranieknusning
+name	Soothe Animal	Berolig Dyr
+name	Starfall	Stjerneregn
+name	Starfire	Stjerneild
+name	Starlight Wrath	Stjernelysets Vrede
+name	Starsurge	Stjernebølge
+name	Subtlety	Finesse
+name	Sunfire	Solild
+name	Survival Instincts	Overlevelsesinstinkt
+name	Swiftmend	Hurtigheling
+name	Swipe	Fejeslag
+name	Teleport: Moonglade	Teleportér: Moonglade
+name	Thick Hide	Tyk Hud
+name	Thorns	Torne
+name	Tiger's Fury	Tigerens Raseri
+name	Track Humanoids	Spor Menneskelignende
+name	Tranquil Spirit	Fredfyldt Sind
+name	Tranquility	Sindsro
+name	Travel Form	Rejseham
+name	Vengeance	Hævn
+name	Wild Growth	Vild Vækst
+name	Wrath	Vrede
+text	All non-periodic spell criticals grace you with a blessing of nature, increasing your spellcasting speed and reducing your global cooldown by {1}% for {2}.	Alle ikke-periodiske kritiske trolddomme velsigner dig med naturens ynde, så din kastehastighed øges og din globale nedkøling sænkes med {1}% i {2}.
+text	Allows the Druid to prowl around, but reduces your movement speed by {1}%.  Lasts until cancelled.	Lader Druiden snige sig omkring, men sænker din bevægelsesfart med {1}%.  Varer, til den annulleres.
+text	Asleep.	Sover.
+text	Attempts to cure {1} poison effect on the target, and {2} more poison effect every {3} seconds for {4}.	Forsøger at helbrede {1} gifteffekt på målet og {2} gifteffekt mere hvert {3}. sekund i {4}.
+text	Attempts to cure {1} poison every {2} seconds.	Forsøger at helbrede {1} gift hvert {2}. sekund.
+text	Bite the target, dealing {1}% normal damage plus {2} and generating a high amount of threat.	Bider målet for {1}% normal skade plus {2} og skaber megen trussel.
+text	Bleeding for {1} damage every {2} sec.	Bløder for {1} skade hvert {2}. sek.
+text	Brings a dead player back to life with {1} health and {2} mana. Cannot be cast when in combat.	Bringer en død spiller tilbage til livet med {1} liv og {2} mana. Kan ikke kastes i kamp.
+text	Burns the enemy for {1} Arcane damage and then an additional {2} Arcane damage over {3}.	Brænder fjenden for {1} Arkanskade og derefter yderligere {2} Arkanskade over {3}.
+text	Burns the enemy for {1} to {2} Nature damage and then an additional {3} Nature damage over {4}.	Brænder fjenden for {1} til {2} Naturskade og derefter yderligere {3} Naturskade over {4}.
+text	Burns the enemy for {1} to {2} Nature damage and then an additional {3} Nature damage over {4}. Awards {5} combo {6}.\n	Brænder fjenden for {1} til {2} Naturskade og derefter yderligere {3} Naturskade over {4}. Giver {5} kombopoint.\n
+text	Causes {1} Arcane damage to the target.	Gør {1} Arkanskade på målet.
+text	Causes {1} Nature damage to attackers.	Gør {1} Naturskade på angribere.
+text	Causes {1} Nature damage to the target.	Gør {1} Naturskade på målet.
+text	Chance to hit with attacks decreased by {1}% and {2} Nature damage every {3} sec.	Træfsikkerhed med angreb sænket med {1}% og {2} Naturskade hvert {3}. sek.
+text	Charge an enemy, immobilizing them and interrupting any spell they are casting for {1}.	Stormer mod en fjende, fastholder den og afbryder enhver trolddom, den kaster, i {1}.
+text	Charge to a target within 13 yards and bash the target's skull, interrupting spellcasting and preventing any spell in that school from being cast for {1}. Shares a cooldown with Feral Charge.	Stormer mod et mål inden for 13 meter og knuser målets kranie, så dets trolddom afbrydes, og ingen trolddom fra samme skole kan kastes i {1}. Deler nedkøling med Vildt Stormløb.
+text	Claw the enemy for {1}% normal damage plus {2}. Awards {3} combo {4}.	Kradser fjenden for {1}% normal skade plus {2}. Giver {3} kombopoint.
+text	Combo Point generating abilities gain {1}% increased critical strike chance.\nPrimal Bite hits up to {2} targets and has no cooldown.\nImmune to Fear effects.	Evner, der giver kombopoint, får {1}% større chance for kritisk slag.\nUrbid rammer op til {2} mål og har ingen nedkøling.\nImmun over for Frygteffekter.
+text	Converting Rage into health.	Omdanner Raseri til liv.
+text	Converts up to 10 Rage per second into health for {1}.  Each point of Rage is converted into {2}% health.	Omdanner op til 10 Raseri pr. sekund til liv i {1}.  Hvert point Raseri omdannes til {2}% liv.
+text	Cower, causing no damage but lowering your threat a large amount, making the enemy less likely to attack you.	Dukker sig, gør ingen skade, men sænker din trussel meget, så fjenden er mindre tilbøjelig til at angribe dig.
+text	Cower, causing no damage but lowering your threat a medium amount, making the enemy less likely to attack you.	Dukker sig, gør ingen skade, men sænker din trussel en del, så fjenden er mindre tilbøjelig til at angribe dig.
+text	Cower, causing no damage but lowering your threat a small amount, making the enemy less likely to attack you.	Dukker sig, gør ingen skade, men sænker din trussel lidt, så fjenden er mindre tilbøjelig til at angribe dig.
+text	Creates a violent storm in the target area causing {1} Nature damage to enemies every {2} sec, and increasing the time between attacks by {3}%. Lasts {4}. Druid must channel to maintain the spell.	Skaber en voldsom storm i området, der gør {1} Naturskade på fjender hvert {2}. sek og øger tiden mellem angreb med {3}%. Varer {4}. Druiden skal kanalisere for at holde trolddommen i gang.
+text	Creates a violent storm in the target area causing {1} Nature damage to enemies every {2} sec, and increasing the time between attacks of enemies by {3}%. Lasts {4}. Druid must channel to maintain the spell.	Skaber en voldsom storm i området, der gør {1} Naturskade på fjender hvert {2}. sek og øger tiden mellem fjenders angreb med {3}%. Varer {4}. Druiden skal kanalisere for at holde trolddommen i gang.
+text	Cures {1} poison {2} on the target.	Helbreder {1} gift på målet.
+text	Decrease the armor of the target by {1} for {2}.  While affected, the target cannot stealth or turn invisible.	Sænker målets rustning med {1} i {2}.  Imens kan målet ikke snige sig eller blive usynligt.
+text	Decreases armor by {1}.  Cannot stealth or turn invisible.	Sænker rustning med {1}.  Kan ikke snige sig eller blive usynlig.
+text	Decreases melee attack power by {1}.	Sænker angrebskraft i nærkamp med {1}.
+text	Decreases the mana cost of Mark of the Wild by {1}% and increases its duration by {2}%.	Sænker manaprisen for Vildmarkens Mærke med {1}% og øger dets varighed med {2}%.
+text	Dispels {1} Curse or Bane from a friendly target.	Fjerner {1} Forbandelse eller Forbandelsesbånd fra et venligt mål.
+text	Finishing move that causes damage over time.  Damage increases per combo point and by your Attack Power:\n   1 point  : {1} damage over {2}.\n   2 points: {3} damage over {4}.\n   3 points: {5} damage over {6}.\n   4 points: {7} damage over {8}.\n   5 points: {9} damage over {10}.	Afslutningsangreb, der gør skade over tid.  Skaden øges for hvert kombopoint og af din Angrebskraft:\n   1 point  : {1} skade over {2}.\n   2 point: {3} skade over {4}.\n   3 point: {5} skade over {6}.\n   4 point: {7} skade over {8}.\n   5 point: {9} skade over {10}.
+text	Finishing move that causes damage over time.  Damage increases per combo point and by your Attack Power:\n   1 point  : {1} damage over {2}.\n   2 points: {3} damage over {4}.\n   3 points: {5} damage over {6}.\n   4 points: {7} damage over {8}.\n   5 points: {9} damage over {10}.\n	Afslutningsangreb, der gør skade over tid.  Skaden øges for hvert kombopoint og af din Angrebskraft:\n   1 point  : {1} skade over {2}.\n   2 point: {3} skade over {4}.\n   3 point: {5} skade over {6}.\n   4 point: {7} skade over {8}.\n   5 point: {9} skade over {10}.\n
+text	Finishing move that causes damage per combo point and converts each extra point of energy into {1}.1 additional damage.  Damage is increased by your Attack Power.\n   1 point  : 152-202 damage\n   2 points: 267-317 damage\n   3 points: 382-432 damage\n   4 points: 497-547 damage\n   5 points: 612-662 damage	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1}.1 ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 152-202 skade\n   2 point: 267-317 skade\n   3 point: 382-432 skade\n   4 point: 497-547 skade\n   5 point: 612-662 skade
+text	Finishing move that causes damage per combo point and converts each extra point of energy into {1}.1 additional damage.  Damage is increased by your Attack Power.\n   1 point  : 215-279 damage\n   2 points: 375-439 damage\n   3 points: 535-599 damage\n   4 points: 695-759 damage\n   5 points: 855-919 damage	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1}.1 ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 215-279 skade\n   2 point: 375-439 skade\n   3 point: 535-599 skade\n   4 point: 695-759 skade\n   5 point: 855-919 skade
+text	Finishing move that causes damage per combo point and converts each extra point of energy into {1}.1 additional damage.  Damage is increased by your Attack Power.\n   1 point  : 245-321 damage\n   2 points: 426-502 damage\n   3 points: 607-683 damage\n   4 points: 788-864 damage\n   5 points: 969-1045 damage	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1}.1 ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 245-321 skade\n   2 point: 426-502 skade\n   3 point: 607-683 skade\n   4 point: 788-864 skade\n   5 point: 969-1045 skade
+text	Finishing move that causes damage per combo point and converts each extra point of energy into {1}.1 additional damage.  Damage is increased by your Attack Power.\n   1 point  : 40-54 damage\n   2 points: 70-84 damage\n   3 points: 100-114 damage\n   4 points: 130-144 damage\n   5 points: 160-174 damage\n	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1}.1 ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 40-54 skade\n   2 point: 70-84 skade\n   3 point: 100-114 skade\n   4 point: 130-144 skade\n   5 point: 160-174 skade\n
+text	Finishing move that causes damage per combo point and converts each extra point of energy into {1}.1 additional damage.  Damage is increased by your Attack Power.\n   1 point  : 62-82 damage\n   2 points: 107-127 damage\n   3 points: 152-177 damage\n   4 points: 197-217 damage\n   5 points: 242-262 damage\n	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1}.1 ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 62-82 skade\n   2 point: 107-127 skade\n   3 point: 152-177 skade\n   4 point: 197-217 skade\n   5 point: 242-262 skade\n
+text	Finishing move that causes damage per combo point and converts each extra point of energy into {1}.1 additional damage.  Damage is increased by your Attack Power.\n   1 point  : 99-129 damage\n   2 points: 173-203 damage\n   3 points: 247-277 damage\n   4 points: 321-351 damage\n   5 points: 395-425 damage	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1}.1 ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 99-129 skade\n   2 point: 173-203 skade\n   3 point: 247-277 skade\n   4 point: 321-351 skade\n   5 point: 395-425 skade
+text	Forces all nearby enemies to focus attacks on you for {1}.	Tvinger alle fjender i nærheden til at angribe dig i {1}.
+text	Forces the enemy target to sleep for up to {1}.  Any damage will awaken the target.  Only one target can be forced to hibernate at a time.  Only works on Beasts and Dragonkin.	Tvinger fjenden i dvale i op til {1}.  Al skade vækker målet.  Kun ét mål kan være i dvale ad gangen.  Virker kun på Dyr og Drageæt.
+text	Gain {1} rage per second. Base armor reduced.	Får {1} raseri pr. sekund. Grundrustning sænket.
+text	Gives the Gift of the Wild to all party and raid members, increasing armor by {1}, all attributes by {2} and all resistances by {3} for {4}.	Giver Vildmarkens Gave til alle gruppe- og togtmedlemmer og øger rustning med {1}, alle attributter med {2} og al modstand med {3} i {4}.
+text	Gives you a {1}% chance to gain an additional {2} Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a {3}% chance to add an additional Combo Point.	Giver dig {1}% chance for at få yderligere {2} Raseri, hver gang du laver et kritisk slag i Bjørneham eller Urbjørneham. Desuden har dine ikke-periodiske kritiske slag med Kattehamsevner, der giver kombopoint, {3}% chance for at give et ekstra kombopoint.
+text	Gives you a {1}% chance to gain {2} Rage when shapeshifting into Bear Form or Dire Bear Form. Shapeshifting into Cat Form restores {3}% of the Energy you had when last in Cat Form, plus {4} Energy per second spent outside Bear Form or Dire Bear Form, up to {5} Energy.	Giver dig {1}% chance for at få {2} Raseri, når du skifter til Bjørneham eller Urbjørneham. At skifte til Katteham genopretter {3}% af den Energi, du havde sidst i Katteham, plus {4} Energi for hvert sekund uden for Bjørneham eller Urbjørneham, op til {5} Energi.
+text	Gives your Arcane and Nature spells a {1}% chance to not lose casting time when you take damage.	Giver dine Arkan- og Naturtrolddomme {1}% chance for ikke at miste kastetid, når du tager skade.
+text	Heals a friendly target for {1} and another {2} over {3}.	Helbreder et venligt mål for {1} og yderligere {2} over {3}.
+text	Heals a friendly target for {1} to {2}. Heals for an additional 20% if you have a Rejuvenation, Regrowth, Lifebloom, or Wild Growth effect active on the target. This spell benefits from and triggers all effects associated with Healing Touch or Regrowth.	Helbreder et venligt mål for {1} til {2}. Helbreder yderligere 20%, hvis du har en Foryngelse, Genvækst, Livsblomst eller Vild Vækst aktiv på målet. Trolddommen får gavn af og udløser alle effekter knyttet til Helbredende Berøring eller Genvækst.
+text	Heals a friendly target for {1}.	Helbreder et venligt mål for {1}.
+text	Heals all party members within {1} yards of the target for {2}.	Helbreder alle gruppemedlemmer inden for {1} meter af målet for {2}.
+text	Heals nearby party members for {1} every {2} sec.	Helbreder gruppemedlemmer i nærheden for {1} hvert {2}. sek.
+text	Heals the target and their party for {1} over {2}. Party members must be within {3} yards of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.	Helbreder målet og dets gruppe for {1} over {2}. Gruppemedlemmer skal være inden for {3} meter af målet. Helbredelsen kommer hurtigt i starten og aftager, efterhånden som Vild Vækst nærmer sig sin fulde varighed.
+text	Heals the target and their party for {1} over {2}. Party members must be within {3} yds of target. The amount healed is applied quickly at first, and slows down as Wild Growth reaches its full duration.	Helbreder målet og dets gruppe for {1} over {2}. Gruppemedlemmer skal være inden for {3} meter af målet. Helbredelsen kommer hurtigt i starten og aftager, efterhånden som Vild Vækst nærmer sig sin fulde varighed.
+text	Heals the target for {1} over {2}.	Helbreder målet for {1} over {2}.
+text	Heals the target for {1} over {2}.  When Lifebloom completes its duration or is dispelled, the target instantly heals for {3} and the Druid regains half the cost of the spell.  This effect can stack up to {4} times on the same target.\n	Helbreder målet for {1} over {2}.  Når Livsblomst udløber eller fjernes, helbredes målet straks for {3}, og Druiden får halvdelen af trolddommens pris tilbage.  Effekten kan stables op til {4} gange på samme mål.\n
+text	Heals the target over 7 sec.  When Lifebloom completes its duration or is dispelled, the target instantly heals.  This effect can stack up to 3 times on the same target.	Helbreder målet over 7 sek.  Når Livsblomst udløber eller fjernes, helbredes målet straks.  Effekten kan stables op til 3 gange på samme mål.
+text	Heals {1} damage every {2} sec.	Helbreder {1} skade hvert {2}. sek.
+text	Heals {1} damage every {2} second.	Helbreder {1} skade hvert {2}. sekund.
+text	Heals {1} damage every {2} seconds.	Helbreder {1} skade hvert {2}. sekund.
+text	Heals {1} every second and {2} when effect finishes or is dispelled.	Helbreder {1} hvert sekund og {2}, når effekten slutter eller fjernes.
+text	Heals {1} every {2} seconds.	Helbreder {1} hvert {2}. sekund.
+text	Health increased by {1}% of maximum.	Liv øget med {1}% af det højeste.
+text	Immobilized.	Fastholdt.
+text	Immune to Polymorph effects.  Increases Attack Power by {1}, Armor contribution from items by {2}%, and Health by {3}.	Immun over for Forheksning.  Øger Angrebskraft med {1}, Rustning fra genstande med {2}% og Liv med {3}.
+text	Immune to Polymorph effects.  Increases swim speed by {1}% and allows underwater breathing.	Immun over for Forheksning.  Øger svømmehastigheden med {1}% og giver vejrtrækning under vand.
+text	Immune to Polymorph effects.  Movement speed increased by {1}%.	Immun over for Forheksning.  Bevægelsesfart øget med {1}%.
+text	Immune to Polymorph effects. Arcane and Nature damage done increased by {1}%. Omen of Clarity trigger chance increased. Armor contribution from items is increased by {2}%.	Immun over for Forheksning. Arkan- og Naturskade øget med {1}%. Øget chance for Klarhedens Varsel. Rustning fra genstande øget med {2}%.
+text	Immunity to Polymorph effects.  Increases Attack Power by {1} plus Agility.	Immun over for Forheksning.  Øger Angrebskraft med {1} plus Adræthed.
+text	Increases Critical Strike chance by {1}%.	Øger chancen for Kritisk Slag med {1}%.
+text	Increases Physical damage done by {1}%.	Øger Fysisk skade med {1}%.
+text	Increases all damage you deal by {1}%.	Øger al den skade, du gør, med {1}%.
+text	Increases armor by {1} and all attributes by {2}.	Øger rustning med {1} og alle attributter med {2}.
+text	Increases armor by {1}, all attributes by {2} and all resistances by {3}.	Øger rustning med {1}, alle attributter med {2} og al modstand med {3}.
+text	Increases armor by {1}.	Øger rustning med {1}.
+text	Increases damage caused by your Thorns spell by {1}%.	Øger skaden fra dine Torne med {1}%.
+text	Increases damage done by your Swipe ability by {1}% and reduces the chance enemies have to detect you while Prowling as if you were {2} {3} higher.	Øger skaden fra dit Fejeslag med {1}% og sænker fjenders chance for at opdage dig under Snigen, som var du {2} niveau højere.
+text	Increases movement speed by {1}% for {2}.  Does not break prowling.	Øger bevægelsesfarten med {1}% i {2}.  Bryder ikke Snigen.
+text	Increases movement speed by {1}%.	Øger bevægelsesfarten med {1}%.
+text	Increases swimming speed by {1}% and allow's the druid to breathe underwater.	Øger svømmehastigheden med {1}% og lader Druiden trække vejret under vand.
+text	Increases the Attack Power reduction of your Demoralizing Roar by {1}% and the damage caused by your Ferocious Bite by {2}%.	Øger nedsættelsen af Angrebskraft fra dit Modløsgørende Brøl med {1}% og skaden fra dit Glubske Bid med {2}%.
+text	Increases the critical effect chance of your Regrowth spell by {1}%.	Øger chancen for kritisk effekt med din Genvækst med {1}%.
+text	Increases the critical strike damage bonus of your Arcane and Nature spells by {1}%.	Øger bonusskaden ved kritisk slag med dine Arkan- og Naturtrolddomme med {1}%.
+text	Increases the damage and critical strike chance of your Moonfire spell by {1}% and gives your Starfire spell a {2}% chance not to lose casting time from taking damage.	Øger skaden og chancen for kritisk slag med din Måneild med {1}% og giver din Stjerneild {2}% chance for ikke at miste kastetid, når du tager skade.
+text	Increases the damage caused by your Claw, Rake, Shred, Maul, and Swipe abilities by {1}%.	Øger skaden fra dine evner Klo, Rivning, Flænsning, Lemlæst og Fejeslag med {1}%.
+text	Increases the damage done by your Arcane and Nature spells by {1}%.	Øger skaden fra dine Arkan- og Naturtrolddomme med {1}%.
+text	Increases the damage done by your Entangling Roots spell by {1}%, and its victims can take up to {2}% more damage without interrupting the effect.	Øger skaden fra dine Indfiltrende Rødder med {1}%, og ofrene kan tage op til {2}% mere skade, uden at effekten afbrydes.
+text	Increases the damage you deal with physical attacks in all forms by {1}%.	Øger den skade, du gør med fysiske angreb i alle hamme, med {1}%.
+text	Increases the druid's next attack by {1} damage.	Øger Druidens næste angreb med {1} skade.
+text	Increases the effect of all your healing spells by {1}%.	Øger effekten af alle dine helbredende trolddomme med {1}%.
+text	Increases the effect of your Rejuvenation spell by {1}%.	Øger effekten af din Foryngelse med {1}%.
+text	Increases the effects of your Mark of the Wild and Gift of the Wild spells by {1}%.	Øger effekten af dine trolddomme Vildmarkens Mærke og Vildmarkens Gave med {1}%.
+text	Increases the friendly target's armor by {1} and all attributes by {2} for {3}.	Øger det venlige mål rustning med {1} og alle attributter med {2} i {3}.
+text	Increases the friendly target's armor by {1} for {2}.	Øger det venlige mål rustning med {1} i {2}.
+text	Increases the friendly target's armor by {1}, all attributes by {2} and all resistances by {3} for {4}.	Øger det venlige mål rustning med {1}, alle attributter med {2} og al modstand med {3} i {4}.
+text	Increases the maximum number of targets you may have affected by Entangling Roots by {1}.	Øger det højeste antal mål, du kan have under Indfiltrende Rødder, med {1}.
+text	Increases the range of your offensive Balance spells by {1}% and improves your chance to hit by {2}%.	Øger rækkevidden af dine angribende Balancetrolddomme med {1}% og din træfsikkerhed med {2}%.
+text	Increases the stun duration of your Bash and Pounce abilities by {1} sec and reduces the cooldown of Bash by {2} sec.	Øger lammelsens varighed for dine evner Slag og Spring med {1} sek og sænker nedkølingen for Slag med {2} sek.
+text	Increases the target's Mana regeneration by {1}% and allows {2}% of the target's Mana regeneration to continue while casting.  Lasts {3}.	Øger målets Manaregenerering med {1}% og lader {2}% af målets Manaregenerering fortsætte under kast.  Varer {3}.
+text	Increases your Intellect by {1}%.  In addition, while in Bear Form or Dire Bear Form your Stamina is increased by {2}% and while in Cat Form your Strength is increased by {3}%.	Øger din Intelligens med {1}%.  Desuden øges din Udholdenhed med {2}% i Bjørneham eller Urbjørneham og din Styrke med {3}% i Katteham.
+text	Increases your critical strike chance while in Bear Form, Dire Bear Form, or Cat Form by {1}%.	Øger din chance for kritisk slag med {1}% i Bjørneham, Urbjørneham eller Katteham.
+text	Increases your melee Attack Power in Cat Form, Bear Form, and Dire Bear Form by {1}% of your level.	Øger din Angrebskraft i nærkamp i Katteham, Bjørneham og Urbjørneham med {1}% af dit niveau.
+text	Increases your movement speed while in Cat Form by {1}%, and increases your chance to Dodge by {2}%.	Øger din bevægelsesfart i Katteham med {1}% og din chance for at Undvige med {2}%.
+text	Instantly convert {1} Mana into {2} Energy. Shifting Power's cost is reduced by effects that reduce the cost of Shapeshifting.	Omdanner straks {1} Mana til {2} Energi. Prisen for Skiftekraft sænkes af effekter, der sænker prisen for hamskifte.
+text	Instantly generates {1} Rage and another {2} Rage over {3}, but  reduces base armor by 27% in Bear Form and 16% in Dire Bear Form. The druid is considered in combat for the duration.	Giver straks {1} Raseri og yderligere {2} Raseri over {3}, men sænker grundrustningen med 27% i Bjørneham og 16% i Urbjørneham. Druiden regnes for at være i kamp imens.
+text	Instantly grants you Energy.	Giver dig straks Energi.
+text	Instantly heals a target with your active Rejuvenation or Regrowth effect for an amount equal to the full duration of the periodic effect.	Helbreder straks et mål med din aktive Foryngelse eller Genvækst for den samlede mængde af den periodiske effekt.
+text	Lacerates the enemy target, making them bleed for {1} damage over {2} plus {3}% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to {4} times on the same target.	Flænger fjenden, så den bløder for {1} skade over {2} plus {3}% våbenskade for hver Flæng, der allerede er på målet. Skaber megen trussel. Effekten stables op til {4} gange på samme mål.
+text	Launch surging stellar energies that cause {1} to {2} Arcane damage, and increases the damage done by your next {3} Starfire {4} by {5}% for {6}.\n\nStarsurge benefits from and triggers most talents and effects that trigger or benefit from Wrath or Starfire.	Udløser bølgende stjerneenergi, der gør {1} til {2} Arkanskade og øger skaden fra din næste {3} Stjerneild med {5}% i {6}.\n\nStjernebølge får gavn af og udløser de fleste talenter og effekter, der udløses af eller gavner Vrede eller Stjerneild.
+text	Mana regeneration increased by {1}%.  {2}% Mana regeneration may continue while casting.	Manaregenerering øget med {1}%.  {2}% Manaregenerering kan fortsætte under kast.
+text	Maximum 20 stars. Lasts {1}.	Højst 20 stjerner. Varer {1}.
+text	Melee damage you take will entangle the enemy.	Nærkampsskade, du tager, vil indfiltre fjenden.
+text	Physical damage taken is reduced by {1}%. While protected, damaging attacks will not cause spellcasting delays.	Fysisk skade, der tages, er sænket med {1}%. Mens du er beskyttet, forsinker skadende angreb ikke dine trolddomme.
+text	Pounce, stunning the target for {1} and causing {2} damage over {3}.  Must be prowling and behind the target.  Awards {4} combo {5}.	Springer på målet, lammer det i {1} og gør {2} skade over {3}.  Kræver Snigen og at stå bag målet.  Giver {4} kombopoint.
+text	Rake the target for {1} damage and an additional {2} damage over {3}.  Awards {4} combo {5}.	River målet for {1} skade og yderligere {2} skade over {3}.  Giver {4} kombopoint.
+text	Ravage the target, causing {1}% damage plus {2} to the target.  Must be prowling and behind the target.  Awards {3} combo {4}.	Hærger målet og gør {1}% skade plus {2}.  Kræver Snigen og at stå bag målet.  Giver {3} kombopoint.
+text	Reduced distance at which target will attack.	Kortere afstand, hvor målet vil angribe.
+text	Reduces damage from falling.	Sænker skade fra fald.
+text	Reduces the Energy cost of your Shred ability by {1} and reduces the Rage cost of your Lacerate ability by {2}.	Sænker Energiprisen for din Flænsning med {1} og Raseriprisen for din Flæng med {2}.
+text	Reduces the Energy cost of your Shred ability by {1}.	Sænker Energiprisen for din Flænsning med {1}.
+text	Reduces the Mana cost of your damaging spells by {1}%.	Sænker Manaprisen for dine skadende trolddomme med {1}%.
+text	Reduces the cast time of your Healing Touch and Wild Growth spells by {1} sec and increases all damage you deal by {2}%.	Sænker kastetiden for din Helbredende Berøring og Vild Vækst med {1} sek og øger al den skade, du gør, med {2}%.
+text	Reduces the cast time of your Wrath and Starfire spells by {1} sec and the Mana cost of your Wrath spell by {2}%.	Sænker kastetiden for din Vrede og Stjerneild med {1} sek og Manaprisen for din Vrede med {2}%.
+text	Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by {1} Rage or Energy.	Sænker prisen for dine evner Lemlæst, Urbid, Fejeslag, Klo og Rivning med {1} Raseri eller Energi.
+text	Reduces the mana cost of all shapeshifting by {1}%.	Sænker manaprisen for alle hamskifter med {1}%.
+text	Reduces the mana cost of your Healing Touch and Tranquility spells by {1}%.	Sænker manaprisen for din Helbredende Berøring og Sindsro med {1}%.
+text	Reduces the threat generated by your Nature and Arcane spells by {1}%.	Sænker truslen fra dine Natur- og Arkantrolddomme med {1}%.
+text	Reduces threat caused by Tranquility by {1}% and its cooldown by {2}%.	Sænker truslen fra Sindsro med {1}% og dens nedkøling med {2}%.
+text	Regenerates all nearby party members within {1} yards for {2} every {3} sec for {4}.  Druid must channel to maintain the spell.	Genopretter alle gruppemedlemmer inden for {1} meter med {2} hvert {3}. sek i {4}.  Druiden skal kanalisere for at holde trolddommen i gang.
+text	Returns the spirit to the body, restoring a dead target to life with {1} health and {2} mana.	Fører ånden tilbage til kroppen og vækker et dødt mål til live med {1} liv og {2} mana.
+text	Rooted. Causes {1} Nature damage every {2} sec.	Fastgroet. Gør {1} Naturskade hvert {2}. sek.
+text	Roots the target in place and causes {1} Nature damage over {2}.  Damage caused may interrupt the effect.  You may have up to {3} {4} Rooted at a time.	Gror målet fast og gør {1} Naturskade over {2}.  Skade kan afbryde effekten.  Du kan have op til {3} mål fastgroet ad gangen.
+text	Roots the target in place and causes {1} Nature damage over {2}.  Damage caused may interrupt the effect.  You may only have 1 target Rooted at a time.	Gror målet fast og gør {1} Naturskade over {2}.  Skade kan afbryde effekten.  Du kan kun have 1 mål fastgroet ad gangen.
+text	Shapeshift into Aquatic Form, increasing swim speed by {1}% and allowing the druid to breathe underwater.  Also protects the caster from Polymorph effects.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Vandham, så svømmehastigheden øges med {1}%, og Druiden kan trække vejret under vand.  Beskytter også mod Forheksning.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
+text	Shapeshift into Bear Form, increasing Attack Power by {1}, Armor contribution from items by {2}%, and Health by {3}.  Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Bjørneham, så Angrebskraft øges med {1}, Rustning fra genstande med {2}% og Liv med {3}.  Beskytter også mod Forheksning og giver adgang til bjørneevner.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
+text	Shapeshift into Cat Form, increasing Attack Power by {1} plus Agility.  Also protects the caster from Polymorph effects and allows the use of various cat abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Katteham, så Angrebskraft øges med {1} plus Adræthed.  Beskytter også mod Forheksning og giver adgang til katteevner.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
+text	Shapeshift into Dire Bear Form, increasing Attack Power by {1}, Armor contribution from items by {2}%, and Health by {3}.  Also protects the caster from Polymorph effects and allows the use of various bear abilities.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Urbjørneham, så Angrebskraft øges med {1}, Rustning fra genstande med {2}% og Liv med {3}.  Beskytter også mod Forheksning og giver adgang til bjørneevner.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
+text	Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by {1}%, Omen of Clarity's chance to trigger by {2}%, Armor contribution from items by {3}%, and all party or raid members within {4} yards have their Critical Strike chance increased by {5}%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Månevæsenham, så Arkan- og Naturskade øges med {1}%, chancen for Klarhedens Varsel med {2}%, Rustning fra genstande med {3}%, og alle gruppe- og togtmedlemmer inden for {4} meter får {5}% større chance for Kritisk Slag. Beskytter også mod Forheksning og forhindrer brug af helbredende trolddomme.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
+text	Shapeshift into Travel Form, increasing movement speed by {1}%.  Also protects the caster from Polymorph effects.  Only useable outdoors.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Rejseham, så bevægelsesfarten øges med {1}%.  Beskytter også mod Forheksning.  Kan kun bruges udendørs.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
+text	Shows the location of all nearby humanoids on the minimap.  Only one type of thing can be tracked at a time.	Viser alle menneskelignende væsner i nærheden på minikortet.  Kun én slags kan spores ad gangen.
+text	Shred the target, causing {1}% damage plus {2} to the target.  Must be behind the target.  Awards {3} combo {4}.	Flænser målet og gør {1}% skade plus {2}.  Kræver at stå bag målet.  Giver {3} kombopoint.
+text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 40 or lower.  Lasts {2}.	Beroliger det valgte dyr, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Dyr af niveau 40 eller lavere.  Varer {2}.
+text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 55 or lower.  Lasts {2}.	Beroliger det valgte dyr, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Dyr af niveau 55 eller lavere.  Varer {2}.
+text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 70 or lower.  Lasts {2}.	Beroliger det valgte dyr, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Dyr af niveau 70 eller lavere.  Varer {2}.
+text	Stealthed.  Movement speed slowed by {1}%.	Sniger.  Bevægelsesfart sænket med {1}%.
+text	Stuns the target for {1}.	Lammer målet i {1}.
+text	Summoning stars from the sky.	Kalder stjerner ned fra himlen.
+text	Swipe nearby enemies, inflicting {1}% weapon damage and generating {2} combo {3} on your current target.	Fejer fjender i nærheden, gør {1}% våbenskade og giver {2} kombopoint på dit nuværende mål.
+text	Swipe {1} nearby enemies, inflicting {2} damage.	Fejer {1} fjender i nærheden og gør {2} skade.
+text	Taunted.	Udfordret.
+text	Taunts the target to attack you, but has no effect if the target is already attacking you.	Udfordrer målet til at angribe dig, men virker ikke, hvis målet allerede angriber dig.
+text	Teleports the caster to the Moonglade.	Teleporterer besværgeren til Moonglade.
+text	The Enrage ability instantly generates an additional {1} Rage.	Raserianfald giver straks yderligere {1} Raseri.
+text	The Enrage ability now instantly generates {1} Rage.	Raserianfald giver nu straks {1} Raseri.
+text	The druid roars, decreasing nearby enemies' melee attack power by {1}.  Lasts {2}.	Druiden brøler, så angrebskraften i nærkamp for fjender i nærheden sænkes med {1}.  Varer {2}.
+text	The enemy target is swarmed by insects, decreasing their chance to hit with attacks by {1}% and causing {2} Nature damage over {3}.	Fjenden overfaldes af insekter, så dens træfsikkerhed med angreb sænkes med {1}%, og den tager {2} Naturskade over {3}.
+text	The next {1} melee {2} that {3} the caster will afflict the attacker with Entangling Roots (Rank 1). Castable while shapeshifted. Lasts {4}.	De næste {1} nærkampsangreb, der rammer besværgeren, påfører angriberen Indfiltrende Rødder (Rang 1). Kan kastes i ham. Varer {4}.
+text	The next {1} melee {2} that {3} the caster will afflict the attacker with Entangling Roots (Rank 2). Castable while shapeshifted. Lasts {4}.	De næste {1} nærkampsangreb, der rammer besværgeren, påfører angriberen Indfiltrende Rødder (Rang 2). Kan kastes i ham. Varer {4}.
+text	The next {1} melee {2} that {3} the caster will afflict the attacker with Entangling Roots (Rank 3). Castable while shapeshifted. Lasts {4}.	De næste {1} nærkampsangreb, der rammer besværgeren, påfører angriberen Indfiltrende Rødder (Rang 3). Kan kastes i ham. Varer {4}.
+text	The next {1} melee {2} that {3} the caster will afflict the attacker with Entangling Roots (Rank 4). Castable while shapeshifted. Lasts {4}.	De næste {1} nærkampsangreb, der rammer besværgeren, påfører angriberen Indfiltrende Rødder (Rang 4). Kan kastes i ham. Varer {4}.
+text	The next {1} melee {2} that {3} the caster will afflict the attacker with Entangling Roots (Rank 5). Castable while shapeshifted. Lasts {4}.	De næste {1} nærkampsangreb, der rammer besværgeren, påfører angriberen Indfiltrende Rødder (Rang 5). Kan kastes i ham. Varer {4}.
+text	The next {1} melee {2} that {3} the caster will afflict the attacker with Entangling Roots (Rank 6). Castable while shapeshifted. Lasts {4}.	De næste {1} nærkampsangreb, der rammer besværgeren, påfører angriberen Indfiltrende Rødder (Rang 6). Kan kastes i ham. Varer {4}.
+text	Thorns sprout from the friendly target causing {1} Nature damage to attackers when hit.  Lasts {2}.	Torne spirer frem fra det venlige mål og gør {1} Naturskade på angribere, der rammer det.  Varer {2}.
+text	Tracking humanoids.	Sporer menneskelignende væsner.
+text	When activated, this grants you {1}% of your maximum health and increases all non-Physical healing you deal by {2}% for {3}. After the effect expires, the health is lost. Useable in all forms except Moonkin Form.\n\nIn addition, you regenerate {4} rage every time you dodge while in Bear Form or Dire Bear Form, {5} energy while in Cat Form, or {6}% of your maximum mana while in any other form.	Når den aktiveres, får du {1}% af dit højeste liv, og al ikke-fysisk helbredelse, du giver, øges med {2}% i {3}. Når effekten udløber, mistes livet igen. Kan bruges i alle hamme undtagen Månevæsenham.\n\nDesuden genvinder du {4} raseri, hver gang du undviger i Bjørneham eller Urbjørneham, {5} energi i Katteham eller {6}% af din højeste mana i andre hamme.
+text	When activated, your next Nature spell becomes an instant cast spell.	Når den aktiveres, kastes din næste Naturtrolddom øjeblikkeligt.
+text	While at maximum Energy, and out of combat, reduce the Energy cost of your next ability by {1}.	Ved fuld Energi og uden for kamp sænkes Energiprisen for din næste evne med {1}.
+text	While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain {1} additional base Armor per level and another {2}.2 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.	I Bjørneham, Katteham, Urbjørneham eller Månevæsenham får du {1} ekstra grundrustning pr. niveau og yderligere {2}.2 grundrustning for hvert point forsvarsfærdighed over fem gange dit niveau. Mængden kan øges yderligere af hammenes multiplikatorer.
+text	While in Cat Form, Bear Form, or Dire Bear Form, the Leader of the Pack increases the Critical Strike chance of all party or raid members within {1} yards by {2}%.	I Katteham, Bjørneham eller Urbjørneham øger Flokkens Leder chancen for Kritisk Slag for alle gruppe- og togtmedlemmer inden for {1} meter med {2}%.
+text	You summon a flurry of stars from the sky on all targets within 30 yards of the caster, each dealing {1} Arcane damage. Also causes {2} Arcane damage to all other enemies within {3} yards of the enemy target. Maximum 20 stars. Lasts {4}.	Du kalder en byge af stjerner ned fra himlen over alle mål inden for 30 meter af besværgeren, der hver gør {1} Arkanskade. Gør også {2} Arkanskade på alle andre fjender inden for {3} meter af fjenden. Højst 20 stjerner. Varer {4}.
+text	You summon a flurry of stars from the sky over {1}, striking targets within {2} yards of your location, each dealing {3} to {4} Arcane damage to its target and {5} Arcane damage to all other enemies within {6} yards. Maximum 20 stars.\n\nShapeshifting or mounting cancels the effect. Any effect which causes you to lose control of your character will suppress the Starfall effect.\n\nBenefits from and triggers most talents and effects that trigger or benefit from Moonfire.	Du kalder en byge af stjerner ned fra himlen i {1}, der rammer mål inden for {2} meter af dig og hver gør {3} til {4} Arkanskade på sit mål og {5} Arkanskade på alle andre fjender inden for {6} meter. Højst 20 stjerner.\n\nHamskifte eller at stige til hest annullerer effekten. Enhver effekt, der får dig til at miste kontrollen over din karakter, standser Stjerneregn.\n\nFår gavn af og udløser de fleste talenter og effekter, der udløses af eller gavner Måneild.
+text	Your Rejuvenation and Regrowth spells can now be active on targets affected by another Druid's Rejuvenation or Regrowth.	Din Foryngelse og Genvækst kan nu være aktive på mål, der allerede har en anden Druides Foryngelse eller Genvækst.
+text	Your Starfire spell has a {1}% chance to stun its target for {2}.\n	Din Stjerneild har {1}% chance for at lamme sit mål i {2}.\n
+text	Your next Nature spell will be an instant cast spell.	Din næste Naturtrolddom kastes øjeblikkeligt.
+text	Your next {1} Starfire {2} {3}% increased damage.	Din næste {1} Stjerneild gør {3}% mere skade.
+text	Your skin becomes as tough as bark. Physical damage taken is reduced by {1}%. While you are protected, damaging attacks will not cause spellcasting delays. Lasts {2}.	Din hud bliver hård som bark. Fysisk skade, der tages, sænkes med {1}%. Mens du er beskyttet, forsinker skadende angreb ikke dine trolddomme. Varer {2}.
+text	Your spells and attacks have a chance to grant you Clearcasting, reducing the Mana, Rage, or Energy cost of your next damage or healing spell or offensive ability by {1}%. Clearcasting is not consumed by Wrath or by spells or abilities that cost no resources.	Dine trolddomme og angreb har en chance for at give dig Klar Tanke, der sænker prisen i Mana, Raseri eller Energi for din næste skadende eller helbredende trolddom eller angrebsevne med {1}%. Klar Tanke bruges ikke af Vrede eller af trolddomme og evner, der intet koster.
+text	{1} Arcane damage every {2} sec.	{1} Arkanskade hvert {2}. sek.
+text	{1} Nature damage every {2} seconds.	{1} Naturskade hvert {2}. sekund.
+text	{1} bleed damage every {2} sec.	{1} blødningsskade hvert {2}. sek.
+text	{1} damage every {2} sec.	{1} skade hvert {2}. sek.
+text	|CFFFF2020Requires Cat Form, Bear Form, Dire Bear Form|R\nCauses your Primal Bite ability to strike up to {1} targets, removes its cooldown, and increases the critical strike chance of your Combo Point-generating abilities by {2}%. Clears and grants immunity to Fear effects for the duration. Lasts {3}.	|CFFFF2020Kræver Katteham, Bjørneham, Urbjørneham|R\nFår dit Urbid til at ramme op til {1} mål, fjerner dets nedkøling og øger chancen for kritisk slag med dine kombopointevner med {2}%. Fjerner og giver immunitet mod Frygteffekter imens. Varer {3}.
+text	|CFFFF2020Requires Cat Form|R\nIncreases Physical damage done by {1}% for {2}, and instantly grants {3} Energy.	|CFFFF2020Kræver Katteham|R\nØger Fysisk skade med {1}% i {2} og giver straks {3} Energi.
+text	|CFFFF2020Requires Cat Form|R\nIncreases Physical damage done by {1}% for {2}.	|CFFFF2020Kræver Katteham|R\nØger Fysisk skade med {1}% i {2}.
+text	|CFFFFFFFFRequires Cat Form|R\nIncreases Physical damage done by {1}% for {2}, and instantly grants {3} Energy.	|CFFFFFFFFKræver Katteham|R\nØger Fysisk skade med {1}% i {2} og giver straks {3} Energi.
+text	|CFFFFFFFFRequires Cat Form|R\nIncreases Physical damage done by {1}% for {2}.	|CFFFFFFFFKræver Katteham|R\nØger Fysisk skade med {1}% i {2}.
+text	|CFFFFFFFFReuires Cat Form, Bear Form, Dire Bear Form|R\nCauses your Primal Bite ability to strike up to {1} targets, removes its cooldown, and increases the critical strike chance of your Combo Point-generating abilities by {2}%. Clears and grants immunity to Fear effects for the duration. Lasts {3}.	|CFFFFFFFFKræver Katteham, Bjørneham, Urbjørneham|R\nFår dit Urbid til at ramme op til {1} mål, fjerner dets nedkøling og øger chancen for kritisk slag med dine kombopointevner med {2}%. Fjerner og giver immunitet mod Frygteffekter imens. Varer {3}.
