@@ -3,6 +3,7 @@ local region = client.region
 
 TOOLTIP_UNIT_LEVEL_RACE_TYPE, UNIT_TYPE_PLUS_LEVEL_TEMPLATE = "Level %s %s (%s)", "Level %d Elite %s"
 CORPSE_TOOLTIP, UNITNAME_TITLE_PET, PLAYER, PVP_ENABLED, CORPSE = "Corpse of %s", "%s's Pet", "Player", "PvP", "Corpse"
+UNITNAME_TITLE_CHARM = "%s's Minion"
 
 local postCall
 Enum = { TooltipDataType = { Unit = 2 } }
@@ -28,6 +29,8 @@ local lines = show("Rexxar", "Level 18 Night Elf Mage (Player)", "PvP")
 assert(lines[1].text == "Rexxar", "the name line is untouched")
 assert(lines[2].text == "Niveau 18 Natelver Magiker (Spiller)", lines[2].text)
 assert(lines[3].text == "PvP")
+lines = show("Defias Thug", "Klaus's Minion")
+assert(lines[2].text == "Klaus' tjener", lines[2].text)
 
 lines = show("Defias Pillager", "Level 14 Elite Humanoid")
 assert(lines[2].text == "Niveau 14 Elite Menneskelignende", lines[2].text)

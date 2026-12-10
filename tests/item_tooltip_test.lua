@@ -8,6 +8,10 @@ ITEM_SPELL_TRIGGER_ONEQUIP, ITEM_MIN_LEVEL = "Equip:", "Requires Level %d"
 ITEM_MOD_SPELL_DAMAGE_DONE = "Increases damage done by magical spells and effects by up to %s."
 TOOLTIP_ITEM_STAT_SPELL_POWER_INCREASE = "Equip: Increases damage and healing done by magical spells and effects by up to %1$d."
 TOOLTIP_ITEM_STAT_CRIT_PERCENT_INCREASE = "Equip: Improves your chance to get a critical strike by %1$.1f%%."
+ITEM_SPELL_TRIGGER_ONUSE, ITEM_COOLDOWN_TOTAL_MIN = "Use:", "(%d Min Cooldown)"
+ITEM_COOLDOWN_TOTAL_HOURS, ITEM_DURATION_DAYS = "(%d |4Hour:Hours; Cooldown)", "Duration: %d |4day:days;"
+ITEM_SPELL_CHARGES, ITEM_MIN_SKILL, ITEM_SPELL_KNOWN = "%d |4Charge:Charges;", "Requires %s (%d)", "Already known"
+ITEM_MOD_AXES, ITEM_MOD_FIRE_PENETRATION = "Increases axes skill by %s.", "Increases fire piercing by %s."
 
 local postCall
 Enum = { TooltipDataType = { Item = 0 } }
@@ -46,4 +50,20 @@ assert(get(10, 1) == "Kræver Niveau 20", get(10, 1))
 assert(get(11, 1) == "Påtaget: Øger skade fra trolddomme og magiske effekter med op til 12.", get(11, 1))
 assert(get(12, 1) == "Påtaget: Øger skade og helbredelse fra trolddomme og magiske effekter med op til 2.", get(12, 1))
 assert(get(13, 1) == "Påtaget: Øger din chance for kritisk slag med 1,0%.", get(13, 1))
+
+get = show({
+  { "Potion" }, { "Use: Does something new. (2 Min Cooldown)" }, { "Use: Does something new. (1 Hour Cooldown)" },
+  { "Use: Does something new. (3 Hours Cooldown)" }, { "Duration: 1 day" }, { "Duration: 3 days" }, { "1 Charge" },
+  { "5 Charges" }, { "Requires Tailoring (150)" }, { "Already known" }, { "Equip: Increases axes skill by 5." },
+  { "Equip: Increases fire piercing by 10." },
+})
+assert(get(2, 1) == "Brug: Does something new. (2 Min Nedkøling)", get(2, 1))
+assert(get(3, 1) == "Brug: Does something new. (1 Times Nedkøling)", get(3, 1))
+assert(get(4, 1) == "Brug: Does something new. (3 Timers Nedkøling)", get(4, 1))
+assert(get(5, 1) == "Varighed: 1 dag" and get(6, 1) == "Varighed: 3 dage", get(6, 1))
+assert(get(7, 1) == "1 Ladning" and get(8, 1) == "5 Ladninger", get(8, 1))
+assert(get(9, 1) == "Kræver Tailoring (150)", get(9, 1))
+assert(get(10, 1) == "Allerede lært", get(10, 1))
+assert(get(11, 1) == "Påtaget: Øger færdighed i økser med 5.", get(11, 1))
+assert(get(12, 1) == "Påtaget: Øger ildgennemboring med 10.", get(12, 1))
 print("ok item tooltip")

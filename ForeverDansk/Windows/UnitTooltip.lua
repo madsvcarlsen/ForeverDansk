@@ -7,7 +7,7 @@ local KEYS = {
   "UNIT_LETHAL_LEVEL_DEAD_TEMPLATE", "CORPSE_TOOLTIP", "CORPSE", "DEAD", "ELITE", "PLAYER", "PVP_ENABLED",
   "UNITNAME_TITLE_PET", "UNITNAME_TITLE_MINION", "UNITNAME_TITLE_GUARDIAN", "UNITNAME_TITLE_CREATION",
   "UNITNAME_TITLE_COMPANION", "UNIT_SKINNABLE_LEATHER", "UNIT_SKINNABLE_HERB", "UNIT_SKINNABLE_ROCK",
-  "FACTION_ALLIANCE", "FACTION_HORDE",
+  "FACTION_ALLIANCE", "FACTION_HORDE", "UNITNAME_TITLE_CHARM",
 }
 
 -- Race, class and creature type are client data, swapped word by word, also inside colour codes. Names of several words ("Night Elf") are swapped first, longest first.

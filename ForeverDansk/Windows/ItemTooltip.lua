@@ -19,7 +19,17 @@ local KEYS = {
   "ITEM_ENCHANT_DISCLAIMER", "CONTAINER_SLOTS", "CURRENTLY_EQUIPPED", "EQUIPPED", "IF_EQUIPPED_TOGETHER",
   "DAMAGE_SCHOOL2", "DAMAGE_SCHOOL3", "DAMAGE_SCHOOL4", "DAMAGE_SCHOOL5", "DAMAGE_SCHOOL6", "DAMAGE_SCHOOL7",
   "RESISTANCE_TYPE1", "RESISTANCE_TYPE2", "RESISTANCE_TYPE3", "RESISTANCE_TYPE4", "RESISTANCE_TYPE5", "RESISTANCE_TYPE6",
+  "ITEM_BIND_TO_BNETACCOUNT", "ITEM_BNETACCOUNTBOUND", "ITEM_CAN_BE_READ", "ITEM_COOLDOWN_TIME_DAYS",
+  "ITEM_COOLDOWN_TIME_HOURS", "ITEM_DISENCHANT_ANY_SKILL", "ITEM_DISENCHANT_MIN_SKILL",
+  "ITEM_DISENCHANT_NOT_DISENCHANTABLE", "ITEM_DURATION_DAYS", "ITEM_DURATION_HOURS", "ITEM_ENCHANT_TIME_LEFT_DAYS",
+  "ITEM_ENCHANT_TIME_LEFT_HOURS", "ITEM_ENCHANT_TIME_LEFT_MIN", "ITEM_ENCHANT_TIME_LEFT_SEC", "ITEM_LEVEL_RANGE_CURRENT",
+  "ITEM_LIMIT_CATEGORY", "ITEM_LIMIT_CATEGORY_MULTIPLE", "ITEM_MIN_SKILL", "ITEM_RANDOM_ENCHANT", "ITEM_REQ_ALLIANCE",
+  "ITEM_REQ_HORDE", "ITEM_SIGNABLE", "ITEM_SPELL_CHARGES", "ITEM_SPELL_KNOWN", "ITEM_VENDOR_STACK_BUY",
 }
+-- A "Use:" line ends with the item's cooldown, "(2 Min Cooldown)".
+local COOLDOWN_KEYS = { "ITEM_COOLDOWN_TOTAL_DAYS", "ITEM_COOLDOWN_TOTAL_HOURS", "ITEM_COOLDOWN_TOTAL_MIN",
+  "ITEM_COOLDOWN_TOTAL_SEC" }
+for _, key in ipairs(COOLDOWN_KEYS) do KEYS[#KEYS + 1] = key end
 -- A line that starts with one of these is followed by a stat line or by spell text, which is client data.
 local PREFIX_KEYS = { "ITEM_SPELL_TRIGGER_ONEQUIP", "ITEM_SPELL_TRIGGER_ONUSE", "ITEM_SPELL_TRIGGER_ONPROC" }
 
@@ -33,7 +43,14 @@ local STAT_KEYS = {
   "ITEM_MOD_HEALTH_REGENERATION", "ITEM_MOD_HEALTH_REGEN", "ITEM_MOD_SPELL_PENETRATION", "ITEM_MOD_BLOCK_VALUE",
   "ITEM_MOD_EXTRA_ARMOR", "ITEM_MOD_PHYSICAL_DAMAGE_DONE", "ITEM_MOD_HOLY_DAMAGE_DONE", "ITEM_MOD_FIRE_DAMAGE_DONE",
   "ITEM_MOD_NATURE_DAMAGE_DONE", "ITEM_MOD_FROST_DAMAGE_DONE", "ITEM_MOD_SHADOW_DAMAGE_DONE",
-  "ITEM_MOD_ARCANE_DAMAGE_DONE",
+  "ITEM_MOD_ARCANE_DAMAGE_DONE", "ITEM_MOD_ARCANE_PENETRATION", "ITEM_MOD_FIRE_PENETRATION", "ITEM_MOD_FROST_PENETRATION",
+  "ITEM_MOD_NATURE_PENETRATION", "ITEM_MOD_SHADOW_PENETRATION", "ITEM_MOD_SPELL_RESISTANCE_ALL_SCHOOLS", "ITEM_MOD_AXES",
+  "ITEM_MOD_BOWS", "ITEM_MOD_CROSSBOWS", "ITEM_MOD_DAGGERS", "ITEM_MOD_DUAL_WIELD", "ITEM_MOD_FIST_WEAPONS",
+  "ITEM_MOD_GUNS", "ITEM_MOD_MACES", "ITEM_MOD_POLEARMS", "ITEM_MOD_STAVES", "ITEM_MOD_SWORDS", "ITEM_MOD_THROWN",
+  "ITEM_MOD_TWOHANDED_AXES", "ITEM_MOD_TWOHANDED_MACES", "ITEM_MOD_TWOHANDED_SWORDS", "ITEM_MOD_WANDS",
+  "ITEM_MOD_ALCHEMY", "ITEM_MOD_BLACKSMITHING", "ITEM_MOD_COOKING", "ITEM_MOD_ENCHANTING", "ITEM_MOD_ENGINEERING",
+  "ITEM_MOD_FIRST_AID", "ITEM_MOD_FISHING", "ITEM_MOD_HERBALISM", "ITEM_MOD_LEATHERWORKING", "ITEM_MOD_MINING",
+  "ITEM_MOD_SKINNING", "ITEM_MOD_TAILORING",
 }
 for _, key in ipairs(STAT_KEYS) do KEYS[#KEYS + 1] = key end
 -- Whole stat lines, "Equip:" included (TOOLTIP_ITEM_STAT_*).
@@ -48,6 +65,7 @@ end
 local translate = ns.translator(KEYS, words)
 local map, formats = ns.lookup(KEYS), ns.formats(KEYS)
 local prefixes = ns.lookup(PREFIX_KEYS)
+local cooldowns = ns.formats(COOLDOWN_KEYS)
 local speed = ns.lookup({ "SPEED" })[SPEED]
 
 local function translateLine(region)
@@ -62,8 +80,11 @@ local function translateLine(region)
     if text:sub(1, #en) == en then
       local rest = text:sub(#en + 1)
       local space, body = rest:match("^(%s*)(.*)$")
+      local head, cooldown = body:match("^(.*) (%([^()]*%))$")
+      cooldown = cooldown and ns.reformat(cooldown, cooldowns)
+      if cooldown then body = head end
       body = map[body] or ns.reformat(body, formats, words) or (ns.describeSpell and ns.describeSpell(body)) or body
-      region:SetText(da .. space .. body)
+      region:SetText(da .. space .. body .. (cooldown and " " .. cooldown or ""))
       return
     end
   end

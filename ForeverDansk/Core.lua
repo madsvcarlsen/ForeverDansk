@@ -45,13 +45,21 @@ local function formatPattern(fmt)
   return table.concat(out) .. "$", args
 end
 
--- English formats among `keys` as { pattern, args, da }, longest first so a specific format wins over a short one.
+-- The singular (1) or plural (2) form of each "|4day:days;" in `text`, as the client writes it.
+local function pluralForm(text, n)
+  return (text:gsub("|4([^:;]*):([^;]*);", function(one, many) return n == 1 and one or many end))
+end
+
+-- English formats among `keys` as { pattern, args, da }, longest first so a specific format wins over a short one. A format with "|4" adds its singular and its plural form.
 function ns.formats(keys)
   local list = {}
   for en, da in pairs(ns.lookup(keys)) do
     if en:find("%", 1, true) then
-      local pattern, args = formatPattern(en)
-      list[#list + 1] = { pattern = pattern, args = args, da = da, size = #en }
+      for n = 1, en:find("|4", 1, true) and 2 or 1 do
+        local form = pluralForm(en, n)
+        local pattern, args = formatPattern(form)
+        list[#list + 1] = { pattern = pattern, args = args, da = pluralForm(da, n), size = #form }
+      end
     end
   end
   table.sort(list, function(a, b) return a.size > b.size end)

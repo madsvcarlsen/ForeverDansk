@@ -3,6 +3,7 @@ local region = client.region
 
 RANK, SPELL_CAST_TIME_SEC, SPELL_RANGE, SPELL_REAGENTS = "Rank", "%.2g sec cast", "%s yd range", "Reagents: |n"
 RAGE_COST, SPELL_REQUIRED_FORM = "%s Rage", "Requires %s"
+MANA_COST, SPELL_ON_NEXT_RANGED, SPELL_RECAST_TIME_DAYS = "%s Mana", "Attack speed", "%.2g day cooldown"
 
 local postCall, auraCall, macroCall
 Enum = { TooltipDataType = { Spell = 1, UnitAura = 7, Macro = 25 } }
@@ -54,4 +55,7 @@ assert(get(2) == "10 Raseri", get(2))
 assert(get(3) == "Kræver Bjørneham, Urbjørneham", get(3))
 get = show({ { "Shred" }, { "Shred the target, causing 225% damage plus 180 to the target.  Must be behind the target.  Awards 1 combo point." } }, macroCall)
 assert(get(1) == "Flænsning" and get(2):find("^Flænser målet"), get(2))
+get = show({ { "Auto Shot" }, { "1,240 Mana", "Attack speed" }, { "2 day cooldown" } })
+assert(get(2) == "1.240 Mana" and get(2, 2) == "Angrebshastighed", get(2, 2))
+assert(get(3) == "2 dages nedkøling", get(3))
 print("ok spell tooltip")
