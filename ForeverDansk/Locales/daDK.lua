@@ -257,3 +257,100 @@ L.SOCIAL_BUTTON = { en = "Social", da = "Venner" }
 L.WORLDMAP_BUTTON = { en = "World Map", da = "Verdenskort" }
 L.HELP_BUTTON = { en = "Customer Support", da = "Kundeservice" }
 L.FEATURE_BECOMES_AVAILABLE_AT_LEVEL = { en = "This feature becomes available at level %d.", da = "Denne funktion bliver tilgængelig på niveau %d." }
+
+-- Item tooltips
+L.INVTYPE_HEAD = { en = "Head", da = "Hoved" }
+L.INVTYPE_NECK = { en = "Neck", da = "Hals" }
+L.INVTYPE_SHOULDER = { en = "Shoulder", da = "Skulder" }
+L.INVTYPE_BODY = { en = "Shirt", da = "Skjorte" }
+L.INVTYPE_CHEST = { en = "Chest", da = "Bryst" }
+L.INVTYPE_ROBE = { en = "Chest", da = "Bryst" }
+L.INVTYPE_WAIST = { en = "Waist", da = "Talje" }
+L.INVTYPE_LEGS = { en = "Legs", da = "Ben" }
+L.INVTYPE_FEET = { en = "Feet", da = "Fødder" }
+L.INVTYPE_WRIST = { en = "Wrist", da = "Håndled" }
+L.INVTYPE_HAND = { en = "Hands", da = "Hænder" }
+L.INVTYPE_FINGER = { en = "Finger", da = "Finger" }
+L.INVTYPE_TRINKET = { en = "Trinket", da = "Talisman" }
+L.INVTYPE_CLOAK = { en = "Back", da = "Ryg" }
+L.INVTYPE_WEAPON = { en = "One-Hand", da = "Enhånds" }
+L.INVTYPE_SHIELD = { en = "Off Hand", da = "Anden Hånd" }
+L.INVTYPE_2HWEAPON = { en = "Two-Hand", da = "Tohånds" }
+L.INVTYPE_HOLDABLE = { en = "Held In Off-hand", da = "Holdes i Anden Hånd" }
+L.INVTYPE_RANGEDRIGHT = { en = "Ranged", da = "Skydevåben" }
+L.INVTYPE_THROWN = { en = "Thrown", da = "Kastevåben" }
+L.INVTYPE_RELIC = { en = "Relic", da = "Relikvie" }
+L.INVTYPE_TABARD = { en = "Tabard", da = "Våbenkjortel" }
+L.INVTYPE_BAG = { en = "Bag", da = "Taske" }
+L.INVTYPE_QUIVER = { en = "Quiver", da = "Kogger" }
+L.INVTYPE_AMMO = { en = "Ammo", da = "Ammunition" }
+L.ITEM_BIND_ON_EQUIP = { en = "Binds when equipped", da = "Bindes, når den bæres" }
+L.ITEM_BIND_ON_USE = { en = "Binds when used", da = "Bindes, når den bruges" }
+L.ITEM_BIND_ON_PICKUP = { en = "Binds when picked up", da = "Bindes, når den samles op" }
+L.ITEM_BIND_QUEST = { en = "Quest Item", da = "Hvervgenstand" }
+L.ITEM_SOULBOUND = { en = "Soulbound", da = "Sjælebundet" }
+L.ITEM_ACCOUNTBOUND = { en = "Account bound", da = "Kontobundet" }
+L.ITEM_BIND_TO_ACCOUNT = { en = "Binds to Account", da = "Bindes til Kontoen" }
+L.ITEM_UNIQUE = { en = "Unique", da = "Unik" }
+L.ITEM_UNIQUE_MULTIPLE = { en = "Unique (%d)", da = "Unik (%d)" }
+L.ITEM_UNIQUE_EQUIPPABLE = { en = "Unique-Equipped", da = "Unik-Båret" }
+L.ITEM_CONJURED = { en = "Conjured Item", da = "Fremmanet Genstand" }
+L.ITEM_STARTS_QUEST = { en = "This Item Begins a Quest", da = "Denne Genstand Begynder et Hverv" }
+L.ITEM_READABLE = { en = "<Right Click to Read>", da = "<Højreklik for at Læse>" }
+L.ITEM_OPENABLE = { en = "<Right Click to Open>", da = "<Højreklik for at Åbne>" }
+L.ITEM_UNSELLABLE = { en = "No sell price", da = "Kan ikke sælges" }
+L.ITEM_CREATED_BY = { en = "|cff00ff00<Made by %s>|r", da = "|cff00ff00<Lavet af %s>|r" }
+L.ITEM_WRAPPED_BY = { en = "|cff00ff00<Gift from %s>|r", da = "|cff00ff00<Gave fra %s>|r" }
+L.ITEM_MIN_LEVEL = { en = "Requires Level %d", da = "Kræver Niveau %d" }
+L.ITEM_LEVEL = { en = "Item Level %d", da = "Genstandsniveau %d" }
+L.ITEM_LEVEL_RANGE = { en = "Requires level %d to %d", da = "Kræver niveau %d til %d" }
+L.ITEM_REQ_SKILL = { en = "Requires %s", da = "Kræver %s" }
+L.ITEM_REQ_REPUTATION = { en = "Requires %s - %s", da = "Kræver %s - %s" }
+L.ITEM_CLASSES_ALLOWED = { en = "Classes: %s", da = "Klasser: %s" }
+L.ITEM_RACES_ALLOWED = { en = "Races: %s", da = "Racer: %s" }
+L.ITEM_MOD_STRENGTH = { en = "%c%s Strength", da = "%c%s Styrke" }
+L.ITEM_MOD_AGILITY = { en = "%c%s Agility", da = "%c%s Adræthed" }
+L.ITEM_MOD_STAMINA = { en = "%c%s Stamina", da = "%c%s Udholdenhed" }
+L.ITEM_MOD_INTELLECT = { en = "%c%s Intellect", da = "%c%s Intelligens" }
+L.ITEM_MOD_SPIRIT = { en = "%c%s Spirit", da = "%c%s Ånd" }
+L.ITEM_RESIST_SINGLE = { en = "%c%d %s Resistance", da = "%c%d %smodstand" }
+L.ITEM_RESIST_ALL = { en = "%c%d to All Resistances", da = "%c%d til Alle Modstande" }
+L.ARMOR_TEMPLATE = { en = "%s Armor", da = "%s Rustning" }
+L.SHIELD_BLOCK_TEMPLATE = { en = "%s Block", da = "%s Blokering" }
+L.DAMAGE_TEMPLATE = { en = "%s - %s Damage", da = "%s - %s Skade" }
+L.DAMAGE_TEMPLATE_WITH_SCHOOL = { en = "%s - %s %s Damage", da = "%s - %s %sskade" }
+L.SINGLE_DAMAGE_TEMPLATE = { en = "%s Damage", da = "%s Skade" }
+L.SINGLE_DAMAGE_TEMPLATE_WITH_SCHOOL = { en = "%s %s Damage", da = "%s %sskade" }
+L.PLUS_DAMAGE_TEMPLATE = { en = "+ %s - %s Damage", da = "+ %s - %s Skade" }
+L.PLUS_DAMAGE_TEMPLATE_WITH_SCHOOL = { en = "+%s - %s %s Damage", da = "+%s - %s %sskade" }
+L.DPS_TEMPLATE = { en = "(%s damage per second)", da = "(%s skade pr. sekund)" }
+L.DURABILITY_TEMPLATE = { en = "Durability %d / %d", da = "Holdbarhed %d / %d" }
+L.ITEM_DURATION_MIN = { en = "Duration: %d min", da = "Varighed: %d min" }
+L.ITEM_DURATION_SEC = { en = "Duration: %d sec", da = "Varighed: %d sek" }
+L.ITEM_COOLDOWN_TIME = { en = "Cooldown remaining: %s", da = "Nedkøling tilbage: %s" }
+L.ITEM_COOLDOWN_TIME_MIN = { en = "Cooldown remaining: %d min", da = "Nedkøling tilbage: %d min" }
+L.ITEM_COOLDOWN_TIME_SEC = { en = "Cooldown remaining: %d sec", da = "Nedkøling tilbage: %d sek" }
+L.ITEM_SPELL_CHARGES_NONE = { en = "No charges", da = "Ingen ladninger" }
+L.ITEM_SET_BONUS = { en = "Set: %s", da = "Sæt: %s" }
+L.ITEM_SET_BONUS_GRAY = { en = "(%d) Set: %s", da = "(%d) Sæt: %s" }
+L.ITEM_PROPOSED_ENCHANT = { en = "Will receive %s.", da = "Vil modtage %s." }
+L.ITEM_ENCHANT_DISCLAIMER = { en = "Item will not be traded!", da = "Genstanden bliver ikke byttet!" }
+L.CONTAINER_SLOTS = { en = "%d Slot %s", da = "%d Pladsers %s" }
+L.CURRENTLY_EQUIPPED = { en = "Currently Equipped", da = "Bæres Nu" }
+L.EQUIPPED = { en = "Equipped", da = "Båret" }
+L.IF_EQUIPPED_TOGETHER = { en = "Equipped With", da = "Båret Sammen Med" }
+L.DAMAGE_SCHOOL2 = { en = "Holy", da = "Hellig" }
+L.RESISTANCE_TYPE1 = { en = "holy", da = "hellig" }
+L.ITEM_SPELL_TRIGGER_ONEQUIP = { en = "Equip:", da = "Båret:" }
+L.ITEM_SPELL_TRIGGER_ONUSE = { en = "Use:", da = "Brug:" }
+L.ITEM_SPELL_TRIGGER_ONPROC = { en = "Chance on hit:", da = "Chance ved træf:" }
+L.SPEED = { en = "Speed", da = "Hastighed" }
+
+-- Item subclass names on the right of an item tooltip (client data, not GlobalStrings)
+ns.ITEM_WORDS = {
+  Cloth = "Stof", Leather = "Læder", Mail = "Brynje", Plate = "Plade", Shield = "Skjold",
+  Axe = "Økse", Sword = "Sværd", Mace = "Kølle", Dagger = "Dolk", Staff = "Stav", Polearm = "Stangvåben",
+  ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Bøsse", Crossbow = "Armbrøst", Wand = "Tryllestav",
+  Thrown = "Kastevåben", ["Fishing Pole"] = "Fiskestang", Miscellaneous = "Diverse", Idol = "Idol", Libram = "Libram",
+  Totem = "Totem", Arrow = "Pil", Bullet = "Kugle",
+}

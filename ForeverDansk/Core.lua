@@ -25,7 +25,7 @@ end
 local function formatPattern(fmt)
   local out, i = { "^" }, 1
   while i <= #fmt do
-    local spec, after = fmt:match("^(%%[-%d.]*[sdfg%%])()", i)
+    local spec, after = fmt:match("^(%%[-%d.]*[sdfgc%%])()", i)
     if spec then
       out[#out + 1] = spec == "%%" and "%%" or "(.-)"
       i = after
@@ -59,7 +59,7 @@ function ns.reformat(text, formats, values)
     local found = { text:find(f.pattern) }
     if found[1] then
       local n = 0
-      return (f.da:gsub("%%[-%d.]*[sdfgG%%]", function(spec)
+      return (f.da:gsub("%%[-%d.]*[sdfgcG%%]", function(spec)
         if spec == "%%" then return "%" end
         n = n + 1
         local value = found[n + 2]

@@ -20,11 +20,14 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Block Value | Blokeringsværdi | |
 | Boss | Boss | Flertal: bosser |
 | Character | Karakter | |
+| Cloth | Stof | |
+| Cooldown | Nedkøling | |
 | Critical Strike | Kritisk Slag | |
 | Currency | Valuta | |
 | Damage | Skade | |
 | Defense | Forsvar | |
 | Dodge | Undvigelse | |
+| Equip | Båret | "Equip:" er "Båret:" |
 | Expertise | Våbenekspertise | |
 | Guild | Laug | |
 | Gryphon | Grif | |
@@ -35,6 +38,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Innkeeper | Kroejer | |
 | Humanoid | Menneskelignende | |
 | Intellect | Intelligens | |
+| Item | Genstand | |
 | Level | Niveau | |
 | Main Hand | Primær Hånd | |
 | Mana Regen | Manaregenerering | |
@@ -65,6 +69,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Statistics | Statistik | |
 | Strength | Styrke | |
 | Talents | Talenter | |
+| Trinket | Talisman | |
 | Vendor | Sælger | |
 | Wind Rider | Vindrider | |
 
