@@ -40,3 +40,23 @@ events:SetScript("OnEvent", function(_, _, name)
   pending[name] = nil
   for _, fn in ipairs(fns or {}) do fn() end
 end)
+
+local tooltipOwners = setmetatable({}, { __mode = "k" })
+
+-- Translates GameTooltip's lines with `map` whenever the tooltip is shown for `frame`.
+function ns.tooltipOwner(frame, map)
+  tooltipOwners[frame] = map
+end
+
+local refitting = false
+hooksecurefunc(GameTooltip, "Show", function(tip)
+  local map = not refitting and tooltipOwners[tip:GetOwner()]
+  if not map then return end
+  for i = 1, tip:NumLines() do
+    ns.translate(_G["GameTooltipTextLeft" .. i], map)
+    ns.translate(_G["GameTooltipTextRight" .. i], map)
+  end
+  refitting = true
+  tip:Show() -- resizes the tooltip to the new text
+  refitting = false
+end)

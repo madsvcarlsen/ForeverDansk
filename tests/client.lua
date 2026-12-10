@@ -17,6 +17,15 @@ function hooksecurefunc(t, name, post)
 end
 
 -- Loads the TOC's Core and Locales files, plus the one window under test, which must be listed in the TOC.
+-- GameTooltip with numbered line globals, as in the client.
+GameTooltipTextLeft1, GameTooltipTextRight1 = client.region(nil), client.region(nil)
+GameTooltip = { shows = 0 }
+function GameTooltip:SetOwner(owner) self.owner = owner end
+function GameTooltip:GetOwner() return self.owner end
+function GameTooltip:SetText(text) GameTooltipTextLeft1:SetText(text) end
+function GameTooltip:NumLines() return 1 end
+function GameTooltip:Show() self.shows = self.shows + 1 end
+
 function client.load(window)
   local ns, listed = {}, false
   for line in io.lines("ForeverDansk/ForeverDansk.toc") do

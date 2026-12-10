@@ -69,3 +69,11 @@ L.CURRENCY = { en = "Currency", da = "Valuta" }
 L.PVP = { en = "Player vs. Player", da = "Spiller mod Spiller" }
 L.SKILLS = { en = "Skills", da = "Evner" }
 L.STATISTICS = { en = "Statistics", da = "Statistik" }
+
+-- Character window: side tab tooltips
+L.CHARACTER_FRAME_TAB_CHARACTER = { en = "Character", da = "Karakter" }
+L.CHARACTER_FRAME_TAB_REPUTATION = { en = "Reputation", da = "Omdømme" }
+L.CHARACTER_FRAME_TAB_SKILLS = { en = "Skills", da = "Evner" }
+L.CHARACTER_FRAME_TAB_PVP = { en = "Player vs. Player", da = "Spiller mod Spiller" }
+L.CHARACTER_FRAME_TAB_CURRENCY = { en = "Currency", da = "Valuta" }
+L.CHARACTER_FRAME_TAB_STATISTICS = { en = "Statistics", da = "Statistik" }
