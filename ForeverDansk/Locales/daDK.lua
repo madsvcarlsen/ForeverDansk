@@ -62,3 +62,10 @@ L.DAMAGE_SCHOOL4 = { en = "Nature", da = "Natur" }
 L.DAMAGE_SCHOOL5 = { en = "Frost", da = "Frost" }
 L.DAMAGE_SCHOOL6 = { en = "Shadow", da = "Skygge" }
 L.DAMAGE_SCHOOL7 = { en = "Arcane", da = "Arkan" }
+
+-- Character window: page titles
+L.REPUTATION = { en = "Reputation", da = "Omdømme" }
+L.CURRENCY = { en = "Currency", da = "Valuta" }
+L.PVP = { en = "Player vs. Player", da = "Spiller mod Spiller" }
+L.SKILLS = { en = "Skills", da = "Evner" }
+L.STATISTICS = { en = "Statistics", da = "Statistik" }
