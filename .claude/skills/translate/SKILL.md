@@ -15,7 +15,7 @@ description: Rules and workflow for adding or changing Danish translations in Fo
 ## Wording
 
 - Use the terms in `GLOSSARY.md`. A term that is not there is new and goes through review.
-- Classic, plain Danish with a role-playing tone. Avoid loanwords; keep one only when players use it and the Danish word sounds wrong (Boss, Bartender).
+- Classic, plain Danish with a role-playing tone. Loanwords that are common in Danish are fine (barriere, portal, talent, energi). Use an English word only when no good Danish word exists or players use it themselves (Boss, Bartender).
 - Capitalization follows the English text: "Food & Drink" is "Mad & Drikke". Sentences follow Danish spelling rules.
 - Noun + noun is one word (Arkaneksplosion, Ildkugle, Arkanskade, Togtboss). Adjective + noun is two words (Levende Bombe).
 - Genitive of a name: Xs, and X' after s, x or z. Use `%G` in a Danish format for a name the client fills in.

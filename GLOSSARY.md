@@ -2,7 +2,7 @@
 
 Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 
-- Klassisk, godt dansk frem for fremmedord. Et fremmedord bruges kun, når det danske ord ikke passer, som "Boss" og "Bartender".
+- Klassisk, godt dansk. Fremmedord og låneord, der er almindelige på dansk, er fine (barriere, portal, talent, energi). Et engelsk ord bruges kun, når der ikke findes et godt dansk ord, eller når spillerne selv bruger det (Boss, Bartender).
 - Store bogstaver følger det engelske: står der "Food & Drink", hedder det "Mad & Drikke". Sætninger følger dansk retskrivning.
 - Navneord + navneord skrives sammen: Arkaneksplosion, Ildkugle, Arkanskade. Tillægsord + navneord er to ord: Levende Bombe.
 - Genitiv: Xs, men X' efter s, x og z ("Rexxars lig", "Klaus' kæledyr").
