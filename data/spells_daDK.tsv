@@ -1,0 +1,287 @@
+name	Accelerant	Brandfremmer
+name	Amplify Magic	Forstærk Magi
+name	Arcane Barrage	Arkanbyge
+name	Arcane Blast	Arkanstød
+name	Arcane Brilliance	Arkanklogskab
+name	Arcane Concentration	Arkankoncentration
+name	Arcane Explosion	Arkaneksplosion
+name	Arcane Focus	Arkanfokus
+name	Arcane Geometry	Arkangeometri
+name	Arcane Impact	Arkansammenstød
+name	Arcane Instability	Arkanustabilitet
+name	Arcane Intellect	Arkanintelligens
+name	Arcane Meditation	Arkanmeditation
+name	Arcane Mind	Arkansind
+name	Arcane Missiles	Arkanmissiler
+name	Arcane Power	Arkankraft
+name	Arcane Resilience	Arkanmodstandskraft
+name	Arcane Shielding	Arkanafskærmning
+name	Arcane Subtlety	Arkanfinesse
+name	Arcane Surge	Arkanbølge
+name	Arcane Wrath	Arkanvrede
+name	Arctic Reach	Arktisk Rækkevidde
+name	Balefire Bolt	Fordærvsildbolt
+name	Blast Wave	Trykbølge
+name	Blink	Glimt
+name	Blizzard	Snestorm
+name	Burning Soul	Brændende Sjæl
+name	Chilled	Afkølet
+name	Clearcasting	Klar Tanke
+name	Cold Snap	Kuldeknæk
+name	Combustion	Forbrænding
+name	Cone of Cold	Kuldekegle
+name	Conjure Food	Fremman Mad
+name	Conjure Mana Agate	Fremman Manaagat
+name	Conjure Mana Citrine	Fremman Manacitrin
+name	Conjure Mana Jade	Fremman Manajade
+name	Conjure Mana Ruby	Fremman Manarubin
+name	Conjure Water	Fremman Vand
+name	Counterspell	Modtrolddom
+name	Critical Mass	Kritisk Masse
+name	Dampen Magic	Dæmp Magi
+name	Evocation	Påkaldelse
+name	Expanded Intellect	Udvidet Intelligens
+name	Felfire	Felild
+name	Fire Blast	Ildstød
+name	Fire Power	Ildkraft
+name	Fire Vulnerability	Ildsårbarhed
+name	Fire Ward	Ildværn
+name	Fireball	Ildkugle
+name	Flame Throwing	Flammekast
+name	Flamestrike	Flammeslag
+name	Frost Armor	Frostrustning
+name	Frost Channeling	Frostkanalisering
+name	Frost Nova	Frostnova
+name	Frost Ward	Frostværn
+name	Frost Warding	Frostværning
+name	Frostbite	Frostbid
+name	Frostbolt	Frostbolt
+name	Frostfire Bolt	Frostildbolt
+name	Frozen Orb	Frossen Kugle
+name	Ice Armor	Isrustning
+name	Ice Barrier	Isvold
+name	Ice Block	Isblok
+name	Ice Lance	Islanse
+name	Ice Shards	Isskår
+name	Icy Veins	Iskolde Årer
+name	Ignite	Antænd
+name	Impact	Sammenstød
+name	Improved Blizzard	Forbedret Snestorm
+name	Improved Channeling	Forbedret Kanalisering
+name	Improved Cone of Cold	Forbedret Kuldekegle
+name	Improved Counterspell	Forbedret Modtrolddom
+name	Improved Fire Blast	Forbedret Ildstød
+name	Improved Fire Ward	Forbedret Ildværn
+name	Improved Flamestrike	Forbedret Flammeslag
+name	Improved Frost Nova	Forbedret Frostnova
+name	Improved Frostbolt	Forbedret Frostbolt
+name	Improved Scorch	Forbedret Svidning
+name	Incineration	Forkulning
+name	Living Bomb	Levende Bombe
+name	Living Flame	Levende Flamme
+name	Mage Armor	Magikerrustning
+name	Magic Absorption	Magiopsugning
+name	Magic Attunement	Magisk Samklang
+name	Mana Shield	Manaskjold
+name	Mass Regeneration	Massegenoprettelse
+name	Master of Elements	Elementernes Mester
+name	Permafrost	Permafrost
+name	Piercing Ice	Gennemborende Is
+name	Polymorph	Forheksning
+name	Polymorph: Cow	Forheksning: Ko
+name	Portal: Darnassus	Portal: Darnassus
+name	Portal: Ironforge	Portal: Ironforge
+name	Portal: Orgrimmar	Portal: Orgrimmar
+name	Portal: Stormwind	Portal: Stormwind
+name	Portal: Thunder Bluff	Portal: Thunder Bluff
+name	Portal: Undercity	Portal: Undercity
+name	Precision	Præcision
+name	Presence of Mind	Åndsnærværelse
+name	Pyroblast	Ildbrag
+name	Regeneration	Genoprettelse
+name	Remove Lesser Curse	Fjern Mindre Forbandelse
+name	Rewind Time	Spol Tiden Tilbage
+name	Scorch	Svidning
+name	Shatter	Knus
+name	Slow Fall	Langsomt Fald
+name	Spellfrost Bolt	Magifrostbolt
+name	Teleport: Dalaran	Teleportér: Dalaran
+name	Teleport: Darnassus	Teleportér: Darnassus
+name	Teleport: Ironforge	Teleportér: Ironforge
+name	Teleport: Orgrimmar	Teleportér: Orgrimmar
+name	Teleport: Stormwind	Teleportér: Stormwind
+name	Teleport: Thunder Bluff	Teleportér: Thunder Bluff
+name	Teleport: Undercity	Teleportér: Undercity
+name	Wand Specialization	Tryllestavsspecialisering
+name	Winter's Chill	Vinterens Kulde
+text	A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for {1} Fire damage, and Dazing them for {2}% reduced movement speed for {3}.	En bølge af flammer udgår fra besværgeren og gør {1} Ildskade på alle fjender i eksplosionen og omtåger dem, så deres bevægelsesfart sænkes med {2}% i {3}.
+text	Absorbs {1} Fire damage and grants a {2}% chance to reflect Fire spells and effects.  Lasts {3}.	Opsuger {1} Ildskade og giver {2}% chance for at kaste Ildtrolddomme og -effekter tilbage.  Varer {3}.
+text	Absorbs {1} Fire damage.  Lasts {2}.	Opsuger {1} Ildskade.  Varer {2}.
+text	Absorbs {1} Frost damage and grants a {2}% chance to negate Frost damage.  Lasts {3}.	Opsuger {1} Frostskade og giver {2}% chance for at ophæve Frostskade.  Varer {3}.
+text	Absorbs {1} Frost damage.  Lasts {2}.	Opsuger {1} Frostskade.  Varer {2}.
+text	Absorbs {1} physical damage, draining mana instead.  Drains {2} mana per damage absorbed.  Lasts {3}.	Opsuger {1} fysisk skade og dræner mana i stedet.  Dræner {2} mana pr. opsuget skade.  Varer {3}.
+text	Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by {1}% for {2}.	Giver din Snestorm en Kuldeeffekt. Effekten sænker målets bevægelsesfart med {1}% i {2}.
+text	Allows {1}% of your Mana regeneration to continue while casting.	Lader {1}% af din manaregenerering fortsætte, mens du kaster trolddomme.
+text	Amplifies magic used against the targeted party member, increasing damage taken from spells by up to {1} and healing spells by up to {2}.  Lasts {3}.	Forstærker magi, der bruges mod det valgte gruppemedlem, så skade fra trolddomme øges med op til {1} og helbredende trolddomme med op til {2}.  Varer {3}.
+text	Blasts enemies near the caster for {1} to {2} Frost damage and freezes them in place for up to {3}.  Damage caused may interrupt the effect.	Rammer fjender nær besværgeren med {1} til {2} Frostskade og fryser dem fast i op til {3}.  Skade kan afbryde effekten.
+text	Blasts the enemy for {1} Fire damage.	Rammer fjenden med {1} Ildskade.
+text	Blasts the target with energy, dealing {1} Arcane damage. Each time you cast Arcane Blast, you gain {2}% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by {3}%. Effect stacks up to {4} times and lasts {5} from time of initial application.	Rammer målet med energi og gør {1} Arkanskade. Hver gang du kaster Arkanstød, får du {2}% af din Intelligens som Trolddomsskade, og manaprisen for Arkanstød øges med {3}%. Effekten stables op til {4} gange og varer {5} fra første gang.
+text	Calls down a pillar of fire, burning all enemies within the area for {1} Fire damage and an additional {2} Fire damage over {3}. Only one Flamestrike can be active per Mage at a time.	Kalder en søjle af ild ned, der brænder alle fjender i området for {1} Ildskade og yderligere {2} Ildskade over {3}. Hver Magiker kan kun have ét Flammeslag aktivt ad gangen.
+text	Causes an explosion of arcane magic around the caster, causing {1} Arcane damage to all targets within {2} yards.	Udløser en eksplosion af arkanmagi omkring besværgeren, der gør {1} Arkanskade på alle mål inden for {2} meter.
+text	Causes your Fire Ward to have a {1}% chance to reflect Fire spells while active.	Giver dit Ildværn {1}% chance for at kaste Ildtrolddomme tilbage, mens det er aktivt.
+text	Chills the target for {1}.	Afkøler målet i {1}.
+text	Conjures a mana agate that can be used to instantly restore {1} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner en manaagat, der straks kan genoprette {1} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures a mana citrine that can be used to instantly restore {1} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner en manacitrin, der straks kan genoprette {1} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures a mana jade that can be used to instantly restore {1} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner en manajade, der straks kan genoprette {1} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures a mana ruby that can be used to instantly restore {1} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner en manarubin, der straks kan genoprette {1} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of bread, providing the mage and {3} allies with something to eat.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} brød, så magikeren og dennes allierede har noget at spise.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of crystal water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} krystalvand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of fresh water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} friskt vand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of mineral water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} mineralvand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of mountain spring water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} bjergkildevand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of pumpernickel, providing the mage and {3} allies with something to eat.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} rugbrød, så magikeren og dennes allierede har noget at spise.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of purified water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} renset vand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of rye, providing the mage and {3} allies with something to eat.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} rugbrød, så magikeren og dennes allierede har noget at spise.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of sourdough, providing the mage and {3} allies with something to eat.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} surdejsbrød, så magikeren og dennes allierede har noget at spise.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of sparkling water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} danskvand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of spring water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} kildevand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2} of water, providing the mage and {3} allies with something to drink.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2} vand, så magikeren og dennes allierede har noget at drikke.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Conjures {1} {2}, providing the mage and {3} allies with something to eat.\n\nConjured items disappear if logged out for more than 15 minutes.	Fremmaner {1} {2}, så magikeren og dennes allierede har noget at spise.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.
+text	Counters the enemy's spellcast, preventing any spell from that school of magic from being cast for {1}.  Generates a high amount of threat.	Modvirker fjendens trolddom, så ingen trolddom fra den magiskole kan kastes i {1}.  Skaber megen trussel.
+text	Creates a portal, teleporting group members that use it to Darnassus.	Skaber en portal, der teleporterer gruppemedlemmer, som bruger den, til Darnassus.
+text	Creates a portal, teleporting group members that use it to Ironforge.	Skaber en portal, der teleporterer gruppemedlemmer, som bruger den, til Ironforge.
+text	Creates a portal, teleporting group members that use it to Orgrimmar.	Skaber en portal, der teleporterer gruppemedlemmer, som bruger den, til Orgrimmar.
+text	Creates a portal, teleporting group members that use it to Stormwind.	Skaber en portal, der teleporterer gruppemedlemmer, som bruger den, til Stormwind.
+text	Creates a portal, teleporting group members that use it to Thunder Bluff.	Skaber en portal, der teleporterer gruppemedlemmer, som bruger den, til Thunder Bluff.
+text	Creates a portal, teleporting group members that use it to Undercity.	Skaber en portal, der teleporterer gruppemedlemmer, som bruger den, til Undercity.
+text	Dampens magic used against the targeted party member, decreasing damage taken from spells by up to {1} and healing spells by up to {2}.  Lasts {3}.	Dæmper magi, der bruges mod det valgte gruppemedlem, så skade fra trolddomme sænkes med op til {1} og helbredende trolddomme med op til {2}.  Varer {3}.
+text	Deals {1} Fire damage every {2} sec.	Gør {1} Ildskade hvert {2}. sek.
+text	Deals {1} Frost damage to an enemy target. Deals {2}% increased damage to Frozen targets.	Gør {1} Frostskade på en fjende. Gør {2}% mere skade på Frosne mål.
+text	Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by {1}% and increases the resistances granted by your Mage Armor spell by {2}%.	Sænker den mana, du mister pr. skadespoint, mens dit Manaskjold er aktivt, med {1}% og øger modstanden fra din Magikerrustning med {2}%.
+text	Decreases the mana cost of Arcane Intellect by {1}% and increases its duration by {2}%.	Sænker manaprisen for Arkanintelligens med {1}% og øger dens varighed med {2}%.
+text	Finishes the remaining cooldown on all your other Frost spells.	Afslutter den resterende nedkøling på alle dine andre Frosttrolddomme.
+text	Fire spells have a chance to stun the target for {1}.	Ildtrolddomme har en chance for at lamme målet i {1}.
+text	For the next {1}, your spells deal {2}% more damage while costing {3}% more mana to cast.	I de næste {1} gør dine trolddomme {2}% mere skade, men koster {3}% mere mana.
+text	Gives you a {1}% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by {2}%.	Giver dig {1}% chance for at opnå Klar Tanke, når en skadestrolddom rammer et mål.  Klar Tanke sænker manaprisen for din næste skadestrolddom med {2}%.
+text	Gives your Arcane Missiles spell a {1}% chance and your Arcane Blast and Arcane Wrath spells a {2}% chance to not lose casting time when you take damage.	Giver dine Arkanmissiler {1}% chance og dit Arkanstød og din Arkanvrede {2}% chance for ikke at miste kastetid, når du tager skade.
+text	Gives your Chill effects a {1}% chance to Freeze the target for {2}.	Giver dine Kuldeeffekter {1}% chance for at Fryse målet i {2}.
+text	Gives your Fire spells a {1}% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by {2}%.	Giver dine Ildtrolddomme {1}% chance for ikke at miste kastetid, når du tager skade, og sænker truslen fra dine Ildtrolddomme med {2}%.
+text	Gives your Fire spells a {1}% chance to stun the target for {2}.	Giver dine Ildtrolddomme {1}% chance for at lamme målet i {2}.
+text	Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a {1}% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by {2}% and it gains an additional {3}% of your spell damage, stacking up to {4} times.	Giver din Frostbolt og din Islanse styrket af Frostfingre {1}% chance for at påføre Vinterens Kulde, så målet tager {2}% mere skade fra din næste Kuldekegle, og den får yderligere {3}% af din trolddomsskade. Stables op til {4} gange.
+text	Hastens your spellcasting, increasing spell casting speed by {1}% and reduces the pushback suffered from damaging attacks while casting by {2}%. Lasts {3}.	Fremskynder dine trolddomme, så kastehastigheden øges med {1}%, og forsinkelsen fra skadende angreb under kast sænkes med {2}%. Varer {3}.
+text	Hurls a fiery ball that causes {1} Fire damage and an additional {2} Fire damage over {3}.	Slynger en brændende kugle, der gør {1} Ildskade og yderligere {2} Ildskade over {3}.
+text	Hurls an immense fiery boulder that causes {1} Fire damage and an additional {2} Fire damage over {3}.	Slynger en vældig brændende kampesten, der gør {1} Ildskade og yderligere {2} Ildskade over {3}.
+text	Ice shards pelt the target area doing {1} Frost damage over {2}.	Isskår hagler ned over området og gør {1} Frostskade over {2}.
+text	Improves your chance to hit with Arcane spells by {1}%.	Øger din træfsikkerhed med Arkantrolddomme med {1}%.
+text	Improves your chance to hit with all spells by {1}%.	Øger din træfsikkerhed med alle trolddomme med {1}%.
+text	Increases Armor by {1} and frost resistance by {2}.   If an enemy strikes the caster, they may have their movement slowed by {3}% and the time between their attacks increased by {4}% for {5}.  Only one type of Armor spell can be active on the Mage at any time.  Lasts {6}.	Øger Rustning med {1} og frostmodstand med {2}.   Rammer en fjende besværgeren, kan dens bevægelse sænkes med {3}% og tiden mellem dens angreb øges med {4}% i {5}.  Magikeren kan kun have én slags Rustningstrolddom aktiv ad gangen.  Varer {6}.
+text	Increases Armor by {1}.  If an enemy strikes the caster, they may have their movement slowed by {2}% and the time between their attacks increased by {3}% for {4}.  Only one type of Armor spell can be active on the Mage at any time.  Lasts {5}.	Øger Rustning med {1}.  Rammer en fjende besværgeren, kan dens bevægelse sænkes med {2}% og tiden mellem dens angreb øges med {3}% i {4}.  Magikeren kan kun have én slags Rustningstrolddom aktiv ad gangen.  Varer {5}.
+text	Increases Fire damage taken from the Mage by {1}% per stack.	Øger Ildskade fra Magikeren med {1}% pr. stak.
+text	Increases all your resistances by {1} and causes all spells you fully resist to restore {2}% of your total mana. Cannot trigger more often than 1 time per sec.	Øger al din modstand med {1}, og alle trolddomme, du modstår helt, genopretter {2}% af din samlede mana. Kan ikke udløses mere end 1 gang pr. sek.
+text	Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by {1}%, gives your Frost Ward a {2}% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by {3}%.	Øger Rustningen og modstanden fra din Frostrustning og Isrustning med {1}%, giver dit Frostværn {2}% chance for at ophæve den afværgede skadestrolddom og øger mængden, din Isvold og dit Frostværn opsuger, med {3}%.
+text	Increases the critical strike chance of all your spells against Frozen targets by {1}%.	Øger chancen for kritisk slag med alle dine trolddomme mod Frosne mål med {1}%.
+text	Increases the critical strike chance of your Arcane spells by {1}%.	Øger chancen for kritisk slag med dine Arkantrolddomme med {1}%.
+text	Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by {1}%.	Øger chancen for kritisk slag med dit Ildstød, din Islanse, dit Arkanstød og din Svidning med {1}%.
+text	Increases the critical strike chance of your Fire spells by {1}%.	Øger chancen for kritisk slag med dine Ildtrolddomme med {1}%.
+text	Increases the critical strike chance of your Flamestrike spell by {1}%.	Øger chancen for kritisk slag med dit Flammeslag med {1}%.
+text	Increases the critical strike damage bonus of your Frost spells by {1}%.	Øger bonusskaden ved kritisk slag med dine Frosttrolddomme med {1}%.
+text	Increases the damage dealt by your Cone of Cold spell by {1}%.	Øger skaden fra din Kuldekegle med {1}%.
+text	Increases the damage done by your Fire spells by {1}% per your Fire effects on the target, up to a maximum increase of {2}%. Effects which mix multiple schools of magic do not qualify.	Øger skaden fra dine Ildtrolddomme med {1}% for hver af dine Ildeffekter på målet, op til højst {2}%. Effekter, der blander flere magiskoler, tæller ikke.
+text	Increases the damage done by your Frost spells by {1}%.	Øger skaden fra dine Frosttrolddomme med {1}%.
+text	Increases the damage done by your spells by {1}% and your critical strike chance by {2}%.	Øger skaden fra dine trolddomme med {1}% og din chance for kritisk slag med {2}%.
+text	Increases the duration of your Chill effects by {1}% and reduces the target's speed by an additional {2}%.	Øger varigheden af dine Kuldeeffekter med {1}% og sænker målets fart med yderligere {2}%.
+text	Increases the effect of your Amplify Magic and Dampen Magic spells by {1}%.	Øger effekten af dine trolddomme Forstærk Magi og Dæmp Magi med {1}%.
+text	Increases the range of your Arcane spells by {1} yards.	Øger rækkevidden af dine Arkantrolddomme med {1} meter.
+text	Increases the range of your Fire spells by {1} yards.	Øger rækkevidden af dine Ildtrolddomme med {1} meter.
+text	Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by {1}%.	Øger rækkevidden af din Frostbolt, din Islanse og din Snestorm og radius af din Frostnova og din Kuldekegle med {1}%.
+text	Increases the target's Intellect by {1} for {2}.	Øger målets Intelligens med {1} i {2}.
+text	Increases your Armor by an amount equal to {1}% of your Intellect.	Øger din Rustning med {1}% af din Intelligens.
+text	Increases your Intellect by {1}% and increases the critical strike damage bonus of your Arcane spells by {2}%.	Øger din Intelligens med {1}% og bonusskaden ved kritisk slag med dine Arkantrolddomme med {2}%.
+text	Increases your damage with Wands by {1}%.	Øger din skade med Tryllestave med {1}%.
+text	Increases your resistance to all magic by {1} and allows {2}% of your mana regeneration to continue while casting.  Only one type of Armor spell can be active on the Mage at any time.  Lasts {3}.	Øger din modstand mod al magi med {1} og lader {2}% af din manaregenerering fortsætte, mens du kaster trolddomme.  Magikeren kan kun have én slags Rustningstrolddom aktiv ad gangen.  Varer {3}.
+text	Infuses the target's party and raid with brilliance, increasing their Intellect by {1} for {2}.	Fylder målets gruppe og togt med klogskab og øger deres Intelligens med {1} i {2}.
+text	Launches Arcane Missiles at the enemy, causing {1} Arcane damage each second for {2}.	Sender Arkanmissiler mod fjenden, der gør {1} Arkanskade hvert sekund i {2}.
+text	Launches a bolt of frost at the enemy, causing {1} to {2}  Frost damage and slowing movement speed by {3}% for {4}.	Sender en bolt af frost mod fjenden, der gør {1} til {2}  Frostskade og sænker bevægelsesfarten med {3}% i {4}.
+text	Launches a bolt of frostfire at the enemy, causing {1} Frostfire damage, slowing movement speed by {2}% and causing an additional {3} Frostfire damage over {4}. This spell will be checked against the lower of the target's Frost and Fire resists and counts as both Frost and Fire damage.	Sender en bolt af frostild mod fjenden, der gør {1} Frostildskade, sænker bevægelsesfarten med {2}% og gør yderligere {3} Frostildskade over {4}. Trolddommen måles mod den laveste af målets Frost- og Ildmodstand og tæller som både Frost- og Ildskade.
+text	Launches a bolt of spellfrost at the enemy, causing {1} to {2} Spellfrost damage and slowing movement speed by {3}% for {4}. This spell will be checked against the lower of the target's Frost and Arcane resists and counts as both Frost and Arcane damage.	Sender en bolt af magifrost mod fjenden, der gør {1} til {2} Magifrostskade og sænker bevægelsesfarten med {3}% i {4}. Trolddommen måles mod den laveste af målets Frost- og Arkanmodstand og tæller som både Frost- og Arkanskade.
+text	Launches a projectile of pure Arcane energy at the enemy target, causing {1} Arcane damage. This spell gains additional Spell Damage equal to {2}% of your maximum Mana.	Sender et projektil af ren Arkanenergi mod fjenden, der gør {1} Arkanskade. Trolddommen får yderligere Trolddomsskade svarende til {2}% af din højeste Mana.
+text	Launches an orb of swirling ice which rapidly moves forward over {1}. While it is moving, every {2} sec the orb deals {3} Frost Damage and applies a Chill for {4}% movement speed reduction to all enemies it passes through. The first time it damages an enemy, its movement will slow and it will have a 100% chance to trigger the Fingers of Frost rune.	Sender en kugle af hvirvlende is, der bevæger sig hurtigt fremad i {1}. Mens den bevæger sig, gør kuglen hvert {2}. sek {3} Frostskade og påfører Kulde, der sænker bevægelsesfarten med {4}% for alle fjender, den passerer. Første gang den skader en fjende, bremses den og udløser med 100% chance runen Frostfingre.
+text	Launches several missiles at the enemy target, causing {1} to {2} Arcane damage. This spell also has a {3}% to trigger Missile Barrage.	Sender flere missiler mod fjenden, der gør {1} til {2} Arkanskade. Trolddommen har også {3}% chance for at udløse Missilbyge.
+text	Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by {1} sec.	Sænker kastetiden for din Ildkugle, din Frostildbolt og din Arkanvrede med {1} sek.
+text	Reduces the casting time of your Frostbolt spell by {1} sec.	Sænker kastetiden for din Frostbolt med {1} sek.
+text	Reduces the cooldown of your Fire Blast spell by {1} sec and increases its range by {2} yards.	Sænker nedkølingen for dit Ildstød med {1} sek og øger dets rækkevidde med {2} meter.
+text	Reduces the cooldown of your Frost Nova spell by {1} sec.	Sænker nedkølingen for din Frostnova med {1} sek.
+text	Reduces the mana cost of your Frost spells by {1}% and reduces the threat caused by your Frost spells by {2}%.	Sænker manaprisen for dine Frosttrolddomme med {1}% og truslen fra dem med {2}%.
+text	Reduces your target's resistance to all your spells by {1} and reduces the threat caused by your Arcane spells by {2}%.	Sænker dit måls modstand mod alle dine trolddomme med {1} og truslen fra dine Arkantrolddomme med {2}%.
+text	Removes {1} Curse or Bane from a friendly target.	Fjerner {1} Forbandelse eller Forbandelsesbånd fra et venligt mål.
+text	Restores {1} mana.	Genopretter {1} mana.
+text	Restores {1}% of total mana.	Genopretter {1}% af den samlede mana.
+text	Scorch the enemy for {1} Fire damage.	Svider fjenden for {1} Ildskade.
+text	Shield yourself, absorbing {1} damage and increasing your Frost damage by {2}% for {3}. While shielded, your Frost damage is increased by an additional {4}% and you do not lose casting time when you take damage.	Skærmer dig selv, opsuger {1} skade og øger din Frostskade med {2}% i {3}. Mens du er skærmet, øges din Frostskade med yderligere {4}%, og du mister ikke kastetid, når du tager skade.
+text	Slows falling speed for {1}.	Sænker faldhastigheden i {1}.
+text	Summons a spellfire flame that moves toward the target, leaving a trail of spellfire. This trail deals {1} Spellfire damage every second to nearby enemies. Lasts {2}.	Fremkalder en flamme af magiild, der bevæger sig mod målet og efterlader et spor af magiild. Sporet gør {1} Magiildskade hvert sekund på fjender i nærheden. Varer {2}.
+text	Targets in a cone in front of the caster take {1} to {2}  Frost damage and are slowed by {3}% for {4}. The first {5} {6} hit by this cone {7} slowed by an additional {8}% for an additional {9} sec.	Mål i en kegle foran besværgeren tager {1} til {2}  Frostskade og bremses med {3}% i {4}. De første {5} mål, keglen rammer, bremses yderligere {8}% i yderligere {9} sek.
+text	Targets in a cone in front of the caster take {1} to {2}  Frost damage and are slowed by {3}% for {4}. The first {5} {6} hit by this cone {7} slowed by an additional {8}% for an additional {9} sec.\n	Mål i en kegle foran besværgeren tager {1} til {2}  Frostskade og bremses med {3}% i {4}. De første {5} mål, keglen rammer, bremses yderligere {8}% i yderligere {9} sek.\n
+text	Teleports the caster 20 yards forward, unless something is in the way. Also frees the caster from Stuns and Immobilizes.	Teleporterer besværgeren 20 meter frem, medmindre noget er i vejen. Befrier også besværgeren fra Lammelser og Fastholdelser.
+text	Teleports the caster to Dalaran.	Teleporterer besværgeren til Dalaran.
+text	Teleports the caster to Darnassus.	Teleporterer besværgeren til Darnassus.
+text	Teleports the caster to Ironforge.	Teleporterer besværgeren til Ironforge.
+text	Teleports the caster to Orgrimmar.	Teleporterer besværgeren til Orgrimmar.
+text	Teleports the caster to Stormwind.	Teleporterer besværgeren til Stormwind.
+text	Teleports the caster to Thunder Bluff.	Teleporterer besværgeren til Thunder Bluff.
+text	Teleports the caster to Undercity.	Teleporterer besværgeren til Undercity.
+text	The target becomes a Living Bomb, taking {1} Fire damage over {2}.  After {3} or when the spell is dispelled, the target explodes dealing {4} Fire damage to all enemies within {5} yards.	Målet bliver en Levende Bombe og tager {1} Ildskade over {2}.  Efter {3}, eller når trolddommen fjernes, eksploderer målet og gør {4} Ildskade på alle fjender inden for {5} meter.
+text	The target becomes a Living Bomb, taking {1} Fire damage over {2}.  After {3} or when the spell is dispelled, the target explodes dealing {4} Fire damage to all enemies within {5} yards.\n\nLiving Bomb benefits from all talents and effects that trigger from or modify Scorch.	Målet bliver en Levende Bombe og tager {1} Ildskade over {2}.  Efter {3}, eller når trolddommen fjernes, eksploderer målet og gør {4} Ildskade på alle fjender inden for {5} meter.\n\nLevende Bombe får gavn af alle talenter og effekter, der udløses af eller ændrer Svidning.
+text	Transforms the enemy into a cow, forcing it to wander around for up to {1}.  While wandering, the cow cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en ko, der må vandre omkring i op til {1}.  Imens kan koen ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
+text	Transforms the enemy into a pig, forcing it to wander around for up to {1}.  While wandering, the pig cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en gris, der må vandre omkring i op til {1}.  Imens kan grisen ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
+text	Transforms the enemy into a sheep, forcing it to wander around for up to {1}.  While wandering, the sheep cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til et får, der må vandre omkring i op til {1}.  Imens kan fåret ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
+text	Transforms the enemy into a turtle, forcing it to wander around for up to {1}.  While wandering, the turtle cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en skildpadde, der må vandre omkring i op til {1}.  Imens kan skildpadden ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
+text	Unleash a reality-distorting burst of raw magic at your enemy, dealing {1} to {2} Chimeric damage.\n\nIncreasing your Balefire Bolt and Pyroblast damage by {3}%, decreasing your Spirit by {4}%, and stacking up to {5} times for {6}. If your Spirit reaches 0, you die.\n\nThis spell will be checked against the lower of the target's Arcane, Fire, and Frost resists.	Udløser et virkelighedsforvrængende udbrud af rå magi mod din fjende, der gør {1} til {2} Kimærisk skade.\n\nØger skaden fra din Fordærvsildbolt og dit Ildbrag med {3}%, sænker din Ånd med {4}% og stables op til {5} gange i {6}. Når din Ånd når 0, dør du.\n\nTrolddommen måles mod den laveste af målets Arkan-, Ild- og Frostmodstand.
+text	Unleash all of your remaining mana in a surge of energy focused at the target dealing {1} to {2} Arcane damage, increased by up to {3}% based on your mana remaining. Afterward, your normal mana regeneration is activated and increased by {4}% for {5}.	Udløser al din resterende mana i en bølge af energi mod målet, der gør {1} til {2} Arkanskade, øget med op til {3}% efter din resterende mana. Bagefter aktiveres din normale manaregenerering og øges med {4}% i {5}.
+text	When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by {1}%.  This effect lasts until you have caused {2} non-periodic critical strikes with Fire spells.	Når den aktiveres, øger hver træffer med dine Ildtrolddomme din chance for kritisk slag med Ildtrolddomme med {1}%.  Effekten varer, til du har gjort {2} ikke-periodiske kritiske slag med Ildtrolddomme.
+text	When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.	Når den aktiveres, kastes din næste Magikertrolddom med en kastetid under 10 sek øjeblikkeligt.
+text	While channeling this spell, your mana regeneration is active and increased by {1}%.  Lasts {2}.	Mens du kanaliserer denne trolddom, er din manaregenerering aktiv og øget med {1}%.  Varer {2}.
+text	You become encased in a block of ice, protecting you from all physical attacks and spells for {1}, but during that time you cannot attack, move, or cast spells.	Du indkapsles i en isblok, der beskytter dig mod alle fysiske angreb og trolddomme i {1}, men imens kan du ikke angribe, bevæge dig eller kaste trolddomme.
+text	Your Counterspell also Silences the target for {1} sec.	Din Modtrolddom bringer også målet til Tavshed i {1} sek.
+text	Your Fire and Frost critical strikes will refund {1}% of their base mana cost.	Dine kritiske slag med Ild og Frost giver {1}% af deres grundpris i mana tilbage.
+text	Your Scorch spell has a {1}% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by {2}% and lasts {3}, stacking up to {4} times.	Din Svidning har {1}% chance for at gøre målet sårbart over for Ildskade. Sårbarheden øger al Ildskade, du gør på målet, med {2}% og varer {3}. Stables op til {4} gange.
+text	Your critical strikes from Fire damage spells cause the target to burn for an additional {1}% of your spell's damage over {2}.	Dine kritiske slag med Ildtrolddomme får målet til at brænde for yderligere {1}% af trolddommens skade over {2}.
+text	Your current target with your Temporal Beacon instantly heals all damage taken over the last {1} seconds. Ineffective on targets that did not have a Temporal Beacon {2} seconds ago.	Dit nuværende mål med dit Tidsfyr helbredes straks for al skade taget i de sidste {1} sekunder. Virker ikke på mål, der ikke havde et Tidsfyr for {2} sekunder siden.
+text	Absorbs physical damage, draining mana instead.	Opsuger fysisk skade og dræner mana i stedet.
+text	Absorbs {1} Fire damage.	Opsuger {1} Ildskade.
+text	Absorbs {1} Fire damage. {2}% chance to reflect Fire spells and effects.	Opsuger {1} Ildskade. {2}% chance for at kaste Ildtrolddomme og -effekter tilbage.
+text	Absorbs {1} Frost damage.	Opsuger {1} Frostskade.
+text	Absorbs {1} Frost damage. {2}% chance to negate Frost damage.	Opsuger {1} Frostskade. {2}% chance for at ophæve Frostskade.
+text	Absorbs {1} damage and increases Frost damage dealt by {2}%.	Opsuger {1} skade og øger din Frostskade med {2}%.
+text	Blinking.	Glimter.
+text	Cannot attack or cast spells.  Increased regeneration.	Kan ikke angribe eller kaste trolddomme.  Øget genvinding.
+text	Casting speed of all spells increased by {1}% and pushback suffered from damaging attacks while casting reduced by {2}%.	Kastehastigheden for alle trolddomme er øget med {1}%, og forsinkelsen fra skadende angreb under kast er sænket med {2}%.
+text	Causes {1} Fire damage every {2} sec.  After {3} or when the spell is dispelled, the target explodes causing {4} Fire damage to all enemies within {5} yards.	Gør {1} Ildskade hvert {2}. sek.  Efter {3}, eller når trolddommen fjernes, eksploderer målet og gør {4} Ildskade på alle fjender inden for {5} meter.
+text	Dazed. Movement speed reduced by 50%.	Omtåget. Bevægelsesfarten er sænket med 50%.
+text	Frozen in place.	Frosset fast.
+text	Frozen.	Frosset.
+text	Healing {1} health over {2}.	Helbreder {1} liv over {2}.
+text	Healing {1} health over {2}. Movement speed increased by {3}%.	Helbreder {1} liv over {2}. Bevægelsesfarten er øget med {3}%.
+text	Immune to all attacks and spells. Cannot attack, move, or use spells.	Immun over for alle angreb og trolddomme. Kan ikke angribe, bevæge sig eller bruge trolddomme.
+text	Increased damage and mana cost for your spells.	Øget skade og manapris for dine trolddomme.
+text	Increases Armor by {1} and may slow attackers.	Øger Rustning med {1} og kan bremse angribere.
+text	Increases Armor by {1}, Frost resistance by {2} and may slow attackers.	Øger Rustning med {1} og Frostmodstand med {2} og kan bremse angribere.
+text	Increases Fire damage taken from the Mage by {1}%.	Øger Ildskade fra Magikeren med {1}%.
+text	Increases Intellect by {1}.	Øger Intelligens med {1}.
+text	Increases damage dealt by Balefire Bolt and Pyroblast by {1}% but decreases Spirit by {2}%. Reaching 0 Spirit is fatal.	Øger skaden fra Fordærvsildbolt og Ildbrag med {1}%, men sænker Ånd med {2}%. Når Ånd når 0, er det dødeligt.
+text	Increases magic damage taken by up to {1} and healing by up to {2}.	Øger magisk skade, der tages, med op til {1} og helbredelse med op til {2}.
+text	Mana regeneration increased by {1}%.	Manaregenereringen er øget med {1}%.
+text	Movement Slowed by {1}%.	Bevægelsen er bremset med {1}%.
+text	Movement slowed by {1}%.	Bevægelsen er bremset med {1}%.
+text	Movement slowed by {1}%. {2} Frostfire damage every {3} sec.	Bevægelsen er bremset med {1}%. {2} Frostildskade hvert {3}. sek.
+text	Movement speed reduced by {1}%.	Bevægelsesfarten er sænket med {1}%.
+text	Normal mana regeneration activated and increased by {1}%.	Normal manaregenerering er aktiveret og øget med {1}%.
+text	Reduces magic damage taken by up to {1} and healing by up to {2}.	Sænker magisk skade, der tages, med op til {1} og helbredelse med op til {2}.
+text	Resistance to all magic schools increased by {1} and allows {2}% of your mana regeneration to continue while casting.	Modstanden mod alle magiskoler er øget med {1}, og {2}% af din manaregenerering fortsætter, mens du kaster trolddomme.
+text	Slows falling speed.	Sænker faldhastigheden.
+text	Stunned.	Lammet.
+text	Your next Mage spell with a casting time less than 10 sec will be an instant cast spell.	Din næste Magikertrolddom med en kastetid under 10 sek kastes øjeblikkeligt.
+text	Your next damage spell has its mana cost reduced by {1}%.	Din næste skadestrolddom koster {1}% mindre mana.
+text	{1} Fire damage every {2} seconds.	{1} Ildskade hvert {2}. sekund.
+text	{1} Fire damage every {2}.	{1} Ildskade hver {2}.
+text	{1} Frost damage every {2} {3}.	{1} Frostskade hvert {2}. {3}.

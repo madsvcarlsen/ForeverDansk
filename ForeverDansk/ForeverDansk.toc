@@ -5,6 +5,7 @@
 
 Core.lua
 Locales/daDK.lua
+Locales/Spells_daDK.lua
 Windows/GameMenu.lua
 Windows/CharacterStats.lua
 Windows/CharacterPages.lua
@@ -12,3 +13,4 @@ Windows/CharacterLevel.lua
 Windows/UnitTooltip.lua
 Windows/MicroMenu.lua
 Windows/ItemTooltip.lua
+Windows/SpellTooltip.lua

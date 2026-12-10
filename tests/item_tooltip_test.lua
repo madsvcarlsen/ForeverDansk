@@ -5,6 +5,7 @@ INVTYPE_CHEST, ITEM_BIND_ON_EQUIP, ARMOR_TEMPLATE = "Chest", "Binds when equippe
 ITEM_MOD_STAMINA, ITEM_RESIST_SINGLE, DAMAGE_SCHOOL3 = "%c%s Stamina", "%c%d %s Resistance", "Fire"
 DAMAGE_TEMPLATE, DPS_TEMPLATE, SPEED = "%s - %s Damage", "(%s damage per second)", "Speed"
 ITEM_SPELL_TRIGGER_ONEQUIP, ITEM_MIN_LEVEL = "Equip:", "Requires Level %d"
+ITEM_MOD_SPELL_DAMAGE_DONE = "Increases damage done by magical spells and effects by up to %s."
 
 local postCall
 Enum = { TooltipDataType = { Item = 0 } }
@@ -26,6 +27,7 @@ local get = show({
   { "Chest", "" }, { "Binds when equipped" }, { "Chest", "Leather" }, { "120 Armor" }, { "+5 Stamina" },
   { "+10 Fire Resistance" }, { "12 - 23 Damage", "Speed 2.60" }, { "(6.7 damage per second)" },
   { "Equip: Improves your chance to hit by 1%." }, { "Requires Level 20" },
+  { "Equip: Increases damage done by magical spells and effects by up to 12." },
 })
 assert(get(1, 1) == "Chest", "the item name is untouched")
 assert(get(2, 1) == "Bindes, når den bæres", get(2, 1))
@@ -37,4 +39,5 @@ assert(get(7, 1) == "12 - 23 Skade" and get(7, 2) == "Hastighed 2.60", get(7, 2)
 assert(get(8, 1) == "(6.7 skade pr. sekund)", get(8, 1))
 assert(get(9, 1) == "Båret: Improves your chance to hit by 1%.", get(9, 1))
 assert(get(10, 1) == "Kræver Niveau 20", get(10, 1))
+assert(get(11, 1) == "Båret: Øger skade fra trolddomme og magiske effekter med op til 12.", get(11, 1))
 print("ok item tooltip")

@@ -10,6 +10,8 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 
 ## Commands
 - Verify: `make check` (runs `tests/*_test.lua` with LuaJIT against a stubbed client).
+- Coverage: `make coverage` prints translated/total per category for build `BUILD`; `make coverage CATEGORY=<name>` also lists what is missing. Sources are cached in `.cache/<build>`.
+- Spell tooltips: rows to translate come from `python3 -I tools/spells.py list <db2 dir> <skill line id>...`; Danish goes in `data/spells_daDK.tsv`, then `python3 -I tools/spells.py lua data/spells_daDK.tsv > ForeverDansk/Locales/Spells_daDK.lua`.
 - Install into the game: `make install` copies `ForeverDansk/` to `$(WOW_DIR)/Interface/AddOns/ForeverDansk`. Override the game folder with `make install WOW_DIR=...`.
 
 ## Layout

@@ -354,3 +354,66 @@ ns.ITEM_WORDS = {
   Thrown = "Kastevåben", ["Fishing Pole"] = "Fiskestang", Miscellaneous = "Diverse", Idol = "Idol", Libram = "Libram",
   Totem = "Totem", Arrow = "Pil", Bullet = "Kugle",
 }
+
+-- Spell tooltips
+L.RANK = { en = "Rank", da = "Rang" }
+L.TOOLTIP_TALENT_RANK = { en = "Rank %d/%d", da = "Rang %d/%d" }
+L.SPELL_CAST_TIME_SEC = { en = "%.2g sec cast", da = "%.2g sek kastetid" }
+L.SPELL_CAST_TIME_MIN = { en = "%.2g min cast", da = "%.2g min kastetid" }
+L.SPELL_CAST_TIME_INSTANT = { en = "Instant", da = "Øjeblikkelig" }
+L.SPELL_CAST_TIME_INSTANT_NO_MANA = { en = "Instant", da = "Øjeblikkelig" }
+L.SPELL_CAST_CHANNELED = { en = "Channeled", da = "Kanaliseret" }
+L.SPELL_RANGE = { en = "%s yd range", da = "%s m rækkevidde" }
+L.SPELL_RANGE_UNLIMITED = { en = "Unlimited range", da = "Ubegrænset rækkevidde" }
+L.SPELL_RANGE_AREA = { en = "Area around caster", da = "Området omkring besværgeren" }
+L.MELEE_RANGE = { en = "Melee Range", da = "Nærkampsrækkevidde" }
+L.SPELL_RECAST_TIME_SEC = { en = "%.2g sec cooldown", da = "%.2g sek nedkøling" }
+L.SPELL_RECAST_TIME_MIN = { en = "%.2g min cooldown", da = "%.2g min nedkøling" }
+L.SPELL_RECAST_TIME_HOURS = { en = "%.2g hour cooldown", da = "%.2g timers nedkøling" }
+L.SPELL_RECAST_TIME_INSTANT = { en = "Instant cooldown", da = "Øjeblikkelig nedkøling" }
+L.MANA_COST_PER_TIME = { en = "%s Mana, plus %s per sec", da = "%s Mana, plus %s pr. sek" }
+L.MANA_COST_PER_TIME_NO_BASE = { en = "%s Mana per sec", da = "%s Mana pr. sek" }
+L.SPELL_PASSIVE = { en = "Passive", da = "Passiv" }
+L.SPELL_PASSIVE_EFFECT = { en = "Passive", da = "Passiv" }
+L.SPELL_REQUIRED_FORM = { en = "Requires %s", da = "Kræver %s" }
+L.SPELL_ON_NEXT_SWING = { en = "Next melee", da = "Næste nærkampsslag" }
+L.SPELL_REAGENTS = { en = "Reagents: |n", da = "Reagenser: |n" }
+L.SPELL_TOTEMS = { en = "Tools: ", da = "Værktøj: " }
+
+-- Item stat lines after "Equip:"
+L.ITEM_MOD_MANA = { en = "%c%s Mana", da = "%c%s Mana" }
+L.ITEM_MOD_HEALTH = { en = "%c%s Health", da = "%c%s Liv" }
+L.ITEM_MOD_DEFENSE_SKILL_RATING = { en = "Increases defense skill by %s.", da = "Øger forsvarsfærdighed med %s." }
+L.ITEM_MOD_DODGE_RATING = { en = "Increases your dodge by %s.", da = "Øger din undvigelse med %s." }
+L.ITEM_MOD_PARRY_RATING = { en = "Increases your parry by %s.", da = "Øger din parering med %s." }
+L.ITEM_MOD_BLOCK_RATING = { en = "Increases your shield block by %s.", da = "Øger din skjoldblokering med %s." }
+L.ITEM_MOD_HIT_MELEE_RATING = { en = "Improves melee hit by %s.", da = "Øger træfsikkerhed i nærkamp med %s." }
+L.ITEM_MOD_HIT_RANGED_RATING = { en = "Improves ranged hit by %s.", da = "Øger træfsikkerhed med skydevåben med %s." }
+L.ITEM_MOD_HIT_SPELL_RATING = { en = "Improves spell hit by %s.", da = "Øger træfsikkerhed med trolddomme med %s." }
+L.ITEM_MOD_CRIT_MELEE_RATING = { en = "Improves melee critical strike by %s.", da = "Øger kritisk slag i nærkamp med %s." }
+L.ITEM_MOD_CRIT_RANGED_RATING = { en = "Improves ranged critical strike by %s.", da = "Øger kritisk slag med skydevåben med %s." }
+L.ITEM_MOD_CRIT_SPELL_RATING = { en = "Improves spell critical strike by %s.", da = "Øger kritisk slag med trolddomme med %s." }
+L.ITEM_MOD_HIT_RATING = { en = "Increases your hit by %s.", da = "Øger din træfsikkerhed med %s." }
+L.ITEM_MOD_CRIT_RATING = { en = "Increases your critical strike by %s.", da = "Øger dit kritiske slag med %s." }
+L.ITEM_MOD_HASTE_RATING = { en = "Increases your haste by %s.", da = "Øger din hast med %s." }
+L.ITEM_MOD_EXPERTISE_RATING = { en = "Increases your expertise by %s.", da = "Øger din våbenekspertise med %s." }
+L.ITEM_MOD_SPELL_HEALING_DONE = { en = "Increases healing done by magical spells and effects by up to %s.", da = "Øger helbredelse fra trolddomme og magiske effekter med op til %s." }
+L.ITEM_MOD_SPELL_DAMAGE_DONE = { en = "Increases damage done by magical spells and effects by up to %s.", da = "Øger skade fra trolddomme og magiske effekter med op til %s." }
+L.ITEM_MOD_ATTACK_POWER = { en = "Increases attack power by %s.", da = "Øger angrebskraft med %s." }
+L.ITEM_MOD_RANGED_ATTACK_POWER = { en = "Increases ranged attack power by %s.", da = "Øger skydekraft med %s." }
+L.ITEM_MOD_MANA_REGENERATION = { en = "Restores %s mana per 5 sec.", da = "Genopretter %s mana pr. 5 sek." }
+L.ITEM_MOD_FERAL_ATTACK_POWER = { en = "Increases attack power by %s in Cat, Bear, Dire Bear, and Moonkin forms only.", da = "Øger angrebskraft med %s, kun i Katte-, Bjørne-, Storbjørne- og Månevæsenham." }
+L.ITEM_MOD_ARMOR_PENETRATION_RATING = { en = "Increases your armor piercing by %s.", da = "Øger din pansergennemboring med %s." }
+L.ITEM_MOD_SPELL_POWER = { en = "Increases spell power by %s.", da = "Øger trolddomskraft med %s." }
+L.ITEM_MOD_HEALTH_REGENERATION = { en = "Restores %s health per 5 sec.", da = "Genopretter %s liv pr. 5 sek." }
+L.ITEM_MOD_HEALTH_REGEN = { en = "Restores %s health per 5 sec.", da = "Genopretter %s liv pr. 5 sek." }
+L.ITEM_MOD_SPELL_PENETRATION = { en = "Increases spell piercing by %s.", da = "Øger magigennemboring med %s." }
+L.ITEM_MOD_BLOCK_VALUE = { en = "Increases the block value of your shield by %s.", da = "Øger dit skjolds blokeringsværdi med %s." }
+L.ITEM_MOD_EXTRA_ARMOR = { en = "Increases your armor by %s.", da = "Øger din rustning med %s." }
+L.ITEM_MOD_PHYSICAL_DAMAGE_DONE = { en = "Increases physical damage done by up to %s.", da = "Øger fysisk skade med op til %s." }
+L.ITEM_MOD_HOLY_DAMAGE_DONE = { en = "Increases holy damage done by up to %s.", da = "Øger hellig skade med op til %s." }
+L.ITEM_MOD_FIRE_DAMAGE_DONE = { en = "Increases fire damage done by up to %s.", da = "Øger ildskade med op til %s." }
+L.ITEM_MOD_NATURE_DAMAGE_DONE = { en = "Increases nature damage done by up to %s.", da = "Øger naturskade med op til %s." }
+L.ITEM_MOD_FROST_DAMAGE_DONE = { en = "Increases frost damage done by up to %s.", da = "Øger frostskade med op til %s." }
+L.ITEM_MOD_SHADOW_DAMAGE_DONE = { en = "Increases shadow damage done by up to %s.", da = "Øger skyggeskade med op til %s." }
+L.ITEM_MOD_ARCANE_DAMAGE_DONE = { en = "Increases arcane damage done by up to %s.", da = "Øger arkanskade med op til %s." }

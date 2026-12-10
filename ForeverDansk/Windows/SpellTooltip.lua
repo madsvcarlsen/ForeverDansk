@@ -1,0 +1,78 @@
+local _, ns = ...
+
+local KEYS = {
+  "SPELL_CAST_TIME_SEC", "SPELL_CAST_TIME_MIN", "SPELL_CAST_TIME_INSTANT", "SPELL_CAST_TIME_INSTANT_NO_MANA",
+  "SPELL_CAST_CHANNELED", "SPELL_RANGE", "SPELL_RANGE_UNLIMITED", "SPELL_RANGE_AREA", "MELEE_RANGE",
+  "SPELL_RECAST_TIME_SEC", "SPELL_RECAST_TIME_MIN", "SPELL_RECAST_TIME_HOURS", "SPELL_RECAST_TIME_INSTANT",
+  "MANA_COST_PER_TIME", "MANA_COST_PER_TIME_NO_BASE", "SPELL_PASSIVE", "SPELL_PASSIVE_EFFECT", "SPELL_REQUIRED_FORM",
+  "SPELL_ON_NEXT_SWING", "TOOLTIP_TALENT_RANK",
+}
+-- Reagents and tools are followed by item names, which stay as written.
+local PREFIX_KEYS = { "SPELL_REAGENTS", "SPELL_TOTEMS" }
+
+local translate = ns.translator(KEYS)
+local rank = ns.lookup({ "RANK" })[RANK]
+local prefixes = {}
+for en, da in pairs(ns.lookup(PREFIX_KEYS)) do
+  prefixes[en:gsub("|n$", ""):gsub(" $", "")] = da:gsub("|n$", ""):gsub(" $", "")
+end
+
+-- Values the client writes into a description: numbers, ranges and durations.
+local UNITS = { sec = "sek", secs = "sek", second = "sekund", seconds = "sekunder", minute = "minut", minutes = "minutter",
+  hour = "time", hours = "timer", hrs = "timer", day = "dag", days = "dage" }
+
+local function value(text)
+  if UNITS[text] then return UNITS[text] end
+  return (text:gsub(" to ", " til "):gsub("(%d) sec$", "%1 sek"):gsub("(%d) hours?$", "%1 timer"):gsub("(%d) hrs?$", "%1 timer"))
+end
+
+-- An aura's time left ("29 minutes remaining", SPELL_TIME_REMAINING_*), whose plural form the client has already chosen.
+local function remaining(text)
+  local n, unit = text:match("^(%d+) (%a+) remaining$")
+  if n and UNITS[unit] then return n .. " " .. UNITS[unit] .. " tilbage" end
+end
+
+local function describe(text)
+  if not ns.SPELL_TEXTS then return end
+  for _, entry in ipairs(ns.SPELL_TEXTS) do
+    local found = { text:match(entry[1]) }
+    if found[1] then
+      return (entry[2]:gsub("{(%d+)}", function(i) return value(found[tonumber(i)]) end))
+    end
+  end
+end
+
+ns.describeSpell = describe
+
+local function translateLine(region, first)
+  local text = region:GetText()
+  if not text or (issecretvalue and issecretvalue(text)) then return end
+  local da = first and ns.SPELL_NAMES[text]
+  if not da and rank then
+    local n = text:match("^" .. RANK .. " (%d+)$")
+    da = n and (rank .. " " .. n)
+  end
+  if not da then
+    for en, prefix in pairs(prefixes) do
+      if text:sub(1, #en) == en then da = prefix .. text:sub(#en + 1) break end
+    end
+  end
+  da = da or remaining(text) or describe(text)
+  if da then region:SetText(da) else translate(region) end
+end
+
+local function translateTooltip(tooltip)
+  local name = tooltip:GetName()
+  if not name then return end
+  for i = 1, tooltip:NumLines() do
+    for _, side in ipairs({ "Left", "Right" }) do
+      local line = _G[name .. "Text" .. side .. i]
+      if line then translateLine(line, i == 1 and side == "Left") end
+    end
+  end
+end
+
+if TooltipDataProcessor and Enum.TooltipDataType then
+  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Spell, translateTooltip)
+  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.UnitAura, translateTooltip)
+end

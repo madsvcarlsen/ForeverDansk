@@ -20,14 +20,29 @@ local KEYS = {
   "DAMAGE_SCHOOL2", "DAMAGE_SCHOOL3", "DAMAGE_SCHOOL4", "DAMAGE_SCHOOL5", "DAMAGE_SCHOOL6", "DAMAGE_SCHOOL7",
   "RESISTANCE_TYPE1", "RESISTANCE_TYPE2", "RESISTANCE_TYPE3", "RESISTANCE_TYPE4", "RESISTANCE_TYPE5", "RESISTANCE_TYPE6",
 }
--- A line that starts with one of these keeps the rest as written: the spell text after it is client data.
+-- A line that starts with one of these is followed by a stat line or by spell text, which is client data.
 local PREFIX_KEYS = { "ITEM_SPELL_TRIGGER_ONEQUIP", "ITEM_SPELL_TRIGGER_ONUSE", "ITEM_SPELL_TRIGGER_ONPROC" }
+
+local STAT_KEYS = {
+  "ITEM_MOD_MANA", "ITEM_MOD_HEALTH", "ITEM_MOD_DEFENSE_SKILL_RATING", "ITEM_MOD_DODGE_RATING", "ITEM_MOD_PARRY_RATING",
+  "ITEM_MOD_BLOCK_RATING", "ITEM_MOD_HIT_MELEE_RATING", "ITEM_MOD_HIT_RANGED_RATING", "ITEM_MOD_HIT_SPELL_RATING",
+  "ITEM_MOD_CRIT_MELEE_RATING", "ITEM_MOD_CRIT_RANGED_RATING", "ITEM_MOD_CRIT_SPELL_RATING", "ITEM_MOD_HIT_RATING",
+  "ITEM_MOD_CRIT_RATING", "ITEM_MOD_HASTE_RATING", "ITEM_MOD_EXPERTISE_RATING", "ITEM_MOD_SPELL_HEALING_DONE",
+  "ITEM_MOD_SPELL_DAMAGE_DONE", "ITEM_MOD_ATTACK_POWER", "ITEM_MOD_RANGED_ATTACK_POWER", "ITEM_MOD_MANA_REGENERATION",
+  "ITEM_MOD_FERAL_ATTACK_POWER", "ITEM_MOD_ARMOR_PENETRATION_RATING", "ITEM_MOD_SPELL_POWER",
+  "ITEM_MOD_HEALTH_REGENERATION", "ITEM_MOD_HEALTH_REGEN", "ITEM_MOD_SPELL_PENETRATION", "ITEM_MOD_BLOCK_VALUE",
+  "ITEM_MOD_EXTRA_ARMOR", "ITEM_MOD_PHYSICAL_DAMAGE_DONE", "ITEM_MOD_HOLY_DAMAGE_DONE", "ITEM_MOD_FIRE_DAMAGE_DONE",
+  "ITEM_MOD_NATURE_DAMAGE_DONE", "ITEM_MOD_FROST_DAMAGE_DONE", "ITEM_MOD_SHADOW_DAMAGE_DONE",
+  "ITEM_MOD_ARCANE_DAMAGE_DONE",
+}
+for _, key in ipairs(STAT_KEYS) do KEYS[#KEYS + 1] = key end
 
 local function words(value)
   return ns.ITEM_WORDS[value] or ns.UNIT_WORDS[value]
 end
 
 local translate = ns.translator(KEYS, words)
+local map, formats = ns.lookup(KEYS), ns.formats(KEYS)
 local prefixes = ns.lookup(PREFIX_KEYS)
 local speed = ns.lookup({ "SPEED" })[SPEED]
 
@@ -36,7 +51,10 @@ local function translateLine(region)
   if not text or (issecretvalue and issecretvalue(text)) then return end
   for en, da in pairs(prefixes) do
     if text:sub(1, #en) == en then
-      region:SetText(da .. text:sub(#en + 1))
+      local rest = text:sub(#en + 1)
+      local space, body = rest:match("^(%s*)(.*)$")
+      body = map[body] or ns.reformat(body, formats, words) or (ns.describeSpell and ns.describeSpell(body)) or body
+      region:SetText(da .. space .. body)
       return
     end
   end

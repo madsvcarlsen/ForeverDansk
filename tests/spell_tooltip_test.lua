@@ -1,0 +1,44 @@
+local client = dofile("tests/client.lua")
+local region = client.region
+
+RANK, SPELL_CAST_TIME_SEC, SPELL_RANGE, SPELL_REAGENTS = "Rank", "%.2g sec cast", "%s yd range", "Reagents: |n"
+
+local postCall, auraCall
+Enum = { TooltipDataType = { Spell = 1, UnitAura = 7 } }
+TooltipDataProcessor = { AddTooltipPostCall = function(kind, fn)
+  if kind == Enum.TooltipDataType.Spell then postCall = fn elseif kind == Enum.TooltipDataType.UnitAura then auraCall = fn end
+end }
+client.load("Windows/SpellTooltip.lua")
+
+local function show(rows, call)
+  local tip = { NumLines = function() return #rows end, GetName = function() return "Tip" end }
+  local out = {}
+  for i, row in ipairs(rows) do
+    out[i] = { region(row[1]), region(row[2]) }
+    _G["TipTextLeft" .. i], _G["TipTextRight" .. i] = out[i][1], out[i][2]
+  end
+  (call or postCall)(tip)
+  return function(i, side) return out[i][side or 1].text end
+end
+
+local get = show({
+  { "Fireball", "Rank 3" }, { "3.5 sec cast", "35 yd range" },
+  { "Hurls a fiery ball that causes 53 to 68 Fire damage and an additional 6 Fire damage over 6 sec." },
+  { "Reagents: Arcane Powder" },
+})
+assert(get(1) == "Ildkugle" and get(1, 2) == "Rang 3", get(1, 2))
+assert(get(2) == "3.5 sek kastetid" and get(2, 2) == "35 m rækkevidde", get(2, 2))
+assert(get(3) == "Slynger en brændende kugle, der gør 53 til 68 Ildskade og yderligere 6 Ildskade over 6 sek.", get(3))
+assert(get(4) == "Reagenser: Arcane Powder", get(4))
+
+get = show({ { "Polymorph" }, { "Transforms the enemy into a sheep, forcing it to wander around for up to 20 sec.  While wandering, the sheep cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters." } })
+assert(get(1) == "Forheksning", get(1))
+assert(get(2):find("^Forhekser fjenden til et får, der må vandre omkring i op til 20 sek%.  Imens kan fåret"), get(2))
+
+get = show({ { "Fireball" }, { "Fireball" } })
+assert(get(2) == "Fireball", "a spell name is only swapped on line 1")
+get = show({ { "Frost Armor" }, { "Increases Armor by 30 and may slow attackers." }, { "29 minutes remaining" } }, auraCall)
+assert(get(1) == "Frostrustning", get(1))
+assert(get(2) == "Øger Rustning med 30 og kan bremse angribere.", get(2))
+assert(get(3) == "29 minutter tilbage", get(3))
+print("ok spell tooltip")

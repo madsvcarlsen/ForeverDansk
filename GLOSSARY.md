@@ -4,6 +4,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 
 - Klassisk, godt dansk frem for fremmedord. Et fremmedord bruges kun, når det danske ord ikke passer, som "Boss" og "Bartender".
 - Store bogstaver følger det engelske: står der "Food & Drink", hedder det "Mad & Drikke". Sætninger følger dansk retskrivning.
+- Navneord + navneord skrives sammen: Arkaneksplosion, Ildkugle, Arkanskade. Tillægsord + navneord er to ord: Levende Bombe.
 - Genitiv: Xs, men X' efter s, x og z ("Rexxars lig", "Klaus' kæledyr").
 
 | Engelsk | Dansk | Note |
@@ -12,6 +13,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Achievements | Bedrifter | |
 | AddOns | AddOns | Oversættes ikke |
 | Agility | Adræthed | |
+| Arcane | Arkan | Forled: Arkaneksplosion, Arkanskade |
 | Armor | Rustning | |
 | Armor Piercing | Pansergennemboring | |
 | Attack Power | Angrebskraft | |
@@ -50,6 +52,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Off Hand | Anden Hånd | |
 | Parry | Parering | |
 | Player vs. Player | Spiller mod Spiller | |
+| Impact | Sammenstød | Arcane Impact: Arkansammenstød |
+| Polymorph | Forheksning | |
 | Primary Attributes | Attributter | |
 | Quest | Hverv | Quest Log: Hvervbog |
 | Raid | Togt | Raid Group: togtgruppe |
