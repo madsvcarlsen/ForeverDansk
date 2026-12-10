@@ -77,3 +77,13 @@ L.CHARACTER_FRAME_TAB_SKILLS = { en = "Skills", da = "Evner" }
 L.CHARACTER_FRAME_TAB_PVP = { en = "Player vs. Player", da = "Spiller mod Spiller" }
 L.CHARACTER_FRAME_TAB_CURRENCY = { en = "Currency", da = "Valuta" }
 L.CHARACTER_FRAME_TAB_STATISTICS = { en = "Statistics", da = "Statistik" }
+
+-- Character window: level line
+L.PLAYER_LEVEL = { en = "Level %s |c%s%s %s|r", da = "Niveau %s |c%s%s %s|r" }
+L.PLAYER_LEVEL_NO_SPEC = { en = "Level %s |c%s%s|r", da = "Niveau %s |c%s%s|r" }
+
+-- Class names by class token (client data, not GlobalStrings)
+ns.CLASSES = {
+  WARRIOR = "Kriger", PALADIN = "Paladin", HUNTER = "Jæger", ROGUE = "Skurk", PRIEST = "Præst",
+  SHAMAN = "Shaman", MAGE = "Magiker", WARLOCK = "Heksemester", DRUID = "Druide",
+}

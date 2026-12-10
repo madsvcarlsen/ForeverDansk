@@ -8,3 +8,4 @@ Locales/daDK.lua
 Windows/GameMenu.lua
 Windows/CharacterStats.lua
 Windows/CharacterPages.lua
+Windows/CharacterLevel.lua

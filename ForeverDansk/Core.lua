@@ -21,6 +21,20 @@ function ns.translate(region, map)
   if da then region:SetText(da) end
 end
 
+-- A Lua pattern that matches text written with the format `fmt` and captures each %s or %d value.
+local function formatPattern(fmt)
+  local escaped = fmt:gsub("[%^%$%(%)%%%.%[%]%*%+%-%?]", "%%%0")
+  return "^" .. escaped:gsub("%%%%[sd]", "(.-)") .. "$"
+end
+
+-- Rewrites text made with one of the English formats in `formats` (English format to Danish format) with the Danish format and the same values. Returns nil when no format matches.
+function ns.reformat(text, formats)
+  for en, da in pairs(formats) do
+    local values = { text:match(formatPattern(en)) }
+    if #values > 0 then return da:format(unpack(values)) end
+  end
+end
+
 local pending = {}
 
 -- Runs fn once the Blizzard addon `name` is loaded, now or on its ADDON_LOADED.
