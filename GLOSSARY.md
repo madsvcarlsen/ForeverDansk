@@ -68,6 +68,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Profession | Håndværk | |
 | Prowl | Snigen | |
 | Quest | Hverv | Quest Log: Hvervbog |
+| Racial | Raceevne | Racial Passive: Passiv Raceevne |
 | Rage | Raseri | |
 | Raid | Togt | Raid Group: togtgruppe |
 | Raid Boss | Togtboss | Flertal: togtbosser |
@@ -86,8 +87,10 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Stamina | Udholdenhed | |
 | Statistics | Statistik | |
 | Strength | Styrke | |
+| Summon (undertekst) | Tilkaldelse | |
 | Talents | Talenter | |
 | Threat | Trussel | |
+| Tier | Trin | |
 | Trinket | Talisman | |
 | Unspent Talents | Ubrugte Talentpoint | |
 | Vendor | Sælger | |

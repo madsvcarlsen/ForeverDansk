@@ -28,6 +28,9 @@ for en, da in pairs(ns.lookup(PREFIX_KEYS)) do
   prefixes[en:gsub("|n$", ""):gsub(" $", "")] = da:gsub("|n$", ""):gsub(" $", "")
 end
 
+-- A spell's subtext, shown to the right of its name (Spell.NameSubtext_lang).
+local SUBTEXTS = { Shapeshift = "Hamskifte", Summon = "Tilkaldelse", Racial = "Raceevne", ["Racial Passive"] = "Passiv Raceevne" }
+
 -- Values the client writes into a description: numbers, ranges and durations.
 local UNITS = { sec = "sek", secs = "sek", second = "sekund", seconds = "sekunder", minute = "minut", minutes = "minutter",
   hour = "time", hours = "timer", hrs = "timer", day = "dag", days = "dage" }
@@ -45,6 +48,7 @@ end
 
 local function describe(text)
   if not ns.SPELL_TEXTS then return end
+  text = text:gsub("\r\n", "\n")
   for _, entry in ipairs(ns.SPELL_TEXTS) do
     local found = { text:match(entry[1]) }
     if found[1] then
@@ -59,7 +63,7 @@ local function translateLine(region, first, extra)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
   if extra and extra(region) then return end
-  local da = first and ns.SPELL_NAMES[text]
+  local da = (first and ns.SPELL_NAMES[text]) or SUBTEXTS[text] or (text:match("^Tier %d+$") and text:gsub("^Tier", "Trin"))
   if not da and rank then
     local n = text:match("^" .. RANK .. " (%d+)$")
     da = n and (rank .. " " .. n)
