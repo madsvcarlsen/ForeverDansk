@@ -2,6 +2,7 @@ local client = dofile("tests/client.lua")
 local region = client.region
 
 RANK, SPELL_CAST_TIME_SEC, SPELL_RANGE, SPELL_REAGENTS = "Rank", "%.2g sec cast", "%s yd range", "Reagents: |n"
+RAGE_COST, SPELL_REQUIRED_FORM = "%s Rage", "Requires %s"
 
 local postCall, auraCall
 Enum = { TooltipDataType = { Spell = 1, UnitAura = 7 } }
@@ -41,4 +42,8 @@ get = show({ { "Frost Armor" }, { "Increases Armor by 30 and may slow attackers.
 assert(get(1) == "Frostrustning", get(1))
 assert(get(2) == "Øger Rustning med 30 og kan bremse angribere.", get(2))
 assert(get(3) == "29 minutter tilbage", get(3))
+get = show({ { "Bash" }, { "10 Rage" }, { "Requires Bear Form, Dire Bear Form" }, { "Requires Moon Form" } })
+assert(get(1) == "Dask", get(1))
+assert(get(2) == "10 Raseri", get(2))
+assert(get(3) == "Kræver Bjørneham, Urbjørneham", get(3))
 print("ok spell tooltip")

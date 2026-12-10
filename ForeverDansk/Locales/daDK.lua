@@ -377,6 +377,18 @@ L.MANA_COST_PER_TIME_NO_BASE = { en = "%s Mana per sec", da = "%s Mana pr. sek" 
 L.SPELL_PASSIVE = { en = "Passive", da = "Passiv" }
 L.SPELL_PASSIVE_EFFECT = { en = "Passive", da = "Passiv" }
 L.SPELL_REQUIRED_FORM = { en = "Requires %s", da = "Kræver %s" }
+L.RAGE_COST = { en = "%s Rage", da = "%s Raseri" }
+L.ENERGY_COST = { en = "%s Energy", da = "%s Energi" }
+L.FOCUS_COST = { en = "%s Focus", da = "%s Fokus" }
+L.HEALTH_COST = { en = "%s Health", da = "%s Liv" }
+L.RAGE_COST_PER_TIME = { en = "%s Rage, plus %s per sec", da = "%s Raseri, plus %s pr. sek" }
+L.ENERGY_COST_PER_TIME = { en = "%s Energy, plus %s per sec", da = "%s Energi, plus %s pr. sek" }
+L.FOCUS_COST_PER_TIME = { en = "%s Focus, plus %s per sec", da = "%s Fokus, plus %s pr. sek" }
+L.HEALTH_COST_PER_TIME = { en = "%s Health, plus %s per sec", da = "%s Liv, plus %s pr. sek" }
+L.RAGE_COST_PER_TIME_NO_BASE = { en = "%s Rage per sec", da = "%s Raseri pr. sek" }
+L.ENERGY_COST_PER_TIME_NO_BASE = { en = "%s Energy per sec", da = "%s Energi pr. sek" }
+L.FOCUS_COST_PER_TIME_NO_BASE = { en = "%d Focus per sec", da = "%d Fokus pr. sek" }
+L.HEALTH_COST_PER_TIME_NO_BASE = { en = "%s Health per sec", da = "%s Liv pr. sek" }
 L.SPELL_ON_NEXT_SWING = { en = "Next melee", da = "Næste nærkampsslag" }
 L.SPELL_REAGENTS = { en = "Reagents: |n", da = "Reagenser: |n" }
 L.SPELL_TOTEMS = { en = "Tools: ", da = "Værktøj: " }

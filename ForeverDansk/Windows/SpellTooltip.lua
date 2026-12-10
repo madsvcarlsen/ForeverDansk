@@ -6,11 +6,22 @@ local KEYS = {
   "SPELL_RECAST_TIME_SEC", "SPELL_RECAST_TIME_MIN", "SPELL_RECAST_TIME_HOURS", "SPELL_RECAST_TIME_INSTANT",
   "MANA_COST_PER_TIME", "MANA_COST_PER_TIME_NO_BASE", "SPELL_PASSIVE", "SPELL_PASSIVE_EFFECT", "SPELL_REQUIRED_FORM",
   "SPELL_ON_NEXT_SWING", "TOOLTIP_TALENT_RANK",
+  "RAGE_COST", "ENERGY_COST", "FOCUS_COST", "HEALTH_COST", "RAGE_COST_PER_TIME", "ENERGY_COST_PER_TIME",
+  "FOCUS_COST_PER_TIME", "HEALTH_COST_PER_TIME", "RAGE_COST_PER_TIME_NO_BASE", "ENERGY_COST_PER_TIME_NO_BASE",
+  "FOCUS_COST_PER_TIME_NO_BASE", "HEALTH_COST_PER_TIME_NO_BASE",
 }
 -- Reagents and tools are followed by item names, which stay as written.
 local PREFIX_KEYS = { "SPELL_REAGENTS", "SPELL_TOTEMS" }
 
-local translate = ns.translator(KEYS)
+-- Required forms are spell names joined by commas ("Bear Form, Dire Bear Form").
+local translate = ns.translator(KEYS, function(text)
+  local out, all = {}, true
+  for name in (text .. ", "):gmatch("(.-), ") do
+    out[#out + 1] = ns.SPELL_NAMES[name] or name
+    all = all and ns.SPELL_NAMES[name] ~= nil
+  end
+  return all and table.concat(out, ", ") or nil
+end)
 local rank = ns.lookup({ "RANK" })[RANK]
 local prefixes = {}
 for en, da in pairs(ns.lookup(PREFIX_KEYS)) do
