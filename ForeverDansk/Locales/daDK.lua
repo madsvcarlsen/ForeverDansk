@@ -223,7 +223,7 @@ ns.NPC_TITLES = {
   ["Tailoring Trainer"] = "Skræddertræner",
   ["General Goods"] = "Blandede Varer", ["Trade Goods"] = "Handelsvarer", ["Food & Drink"] = "Mad & Drikke",
   ["Bartender"] = "Bartender", ["Butcher"] = "Slagter", ["Baker"] = "Bager", ["Tailor"] = "Skrædder",
-  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Bøssemager", ["Weaponsmith"] = "Våbensmed",
+  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Geværmager", ["Weaponsmith"] = "Våbensmed",
   ["Armorer"] = "Rustningsmager", ["Armorer & Shieldcrafter"] = "Rustnings- & Skjoldmager",
   ["Weapon Merchant"] = "Våbenkøbmand", ["Armor Merchant"] = "Rustningskøbmand", ["Shield Merchant"] = "Skjoldkøbmand",
   ["Cloth Armor Merchant"] = "Stofrustningskøbmand", ["Leather Armor Merchant"] = "Læderrustningskøbmand",
@@ -350,7 +350,7 @@ L.SPEED = { en = "Speed", da = "Hastighed" }
 ns.ITEM_WORDS = {
   Cloth = "Stof", Leather = "Læder", Mail = "Brynje", Plate = "Plade", Shield = "Skjold",
   Axe = "Økse", Sword = "Sværd", Mace = "Kølle", Dagger = "Dolk", Staff = "Stav", Polearm = "Stagevåben",
-  ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Bøsse", Crossbow = "Armbrøst", Wand = "Tryllestav",
+  ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Gevær", Crossbow = "Armbrøst", Wand = "Tryllestav",
   Thrown = "Kastevåben", ["Fishing Pole"] = "Fiskestang", Miscellaneous = "Diverse", Idol = "Idol", Libram = "Libram",
   Totem = "Totem", Arrow = "Pil", Bullet = "Kugle",
 }
