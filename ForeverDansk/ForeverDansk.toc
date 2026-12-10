@@ -6,3 +6,4 @@
 Core.lua
 Locales/daDK.lua
 Windows/GameMenu.lua
+Windows/CharacterStats.lua
