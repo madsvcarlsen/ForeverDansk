@@ -9,3 +9,4 @@ Windows/GameMenu.lua
 Windows/CharacterStats.lua
 Windows/CharacterPages.lua
 Windows/CharacterLevel.lua
+Windows/UnitTooltip.lua

@@ -48,29 +48,36 @@ function ns.formats(keys)
   return list
 end
 
--- Rewrites text made with one of `formats` in Danish, reusing the values as Blizzard wrote them; a value that is a key of `values` (such as "fire") is swapped too. Returns nil when no format matches.
+-- Danish genitive of a name: an apostrophe after s, x or z ("Klaus'"), otherwise an s ("Rexxars").
+function ns.genitive(name)
+  return name:find("[sxzSXZ]$") and name .. "'" or name .. "s"
+end
+
+-- Rewrites text made with one of `formats` in Danish (a Danish %G writes the value in the genitive), reusing the values as Blizzard wrote them; `values(value)` may return a Danish value (such as "ild" for "fire"). Returns nil when no format matches.
 function ns.reformat(text, formats, values)
   for _, f in ipairs(formats) do
     local found = { text:find(f.pattern) }
     if found[1] then
       local n = 0
-      return (f.da:gsub("%%[-%d.]*[sdfg%%]", function(spec)
+      return (f.da:gsub("%%[-%d.]*[sdfgG%%]", function(spec)
         if spec == "%%" then return "%" end
         n = n + 1
         local value = found[n + 2]
-        return values and values[value] or value
+        if spec == "%G" then return ns.genitive(value) end
+        return values and values(value) or value
       end))
     end
   end
 end
 
--- A function that translates a region whose text is one of `keys`, either the exact string or written with it as a format.
-function ns.translator(keys)
+-- A function that translates a region whose text is one of `keys`, either the exact string or written with it as a format. Values inside a format are swapped when they are one of `keys` or when `value(text)` returns Danish.
+function ns.translator(keys, value)
   local map, formats = ns.lookup(keys), ns.formats(keys)
+  local function values(text) return map[text] or (value and value(text)) end
   return function(region)
     local text = region:GetText()
     if text == nil or (issecretvalue and issecretvalue(text)) then return end
-    local da = map[text] or ns.reformat(text, formats, map)
+    local da = map[text] or ns.reformat(text, formats, values)
     if da and da ~= text then region:SetText(da) end
   end
 end

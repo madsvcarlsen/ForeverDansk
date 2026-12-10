@@ -1,36 +1,48 @@
 # Ordliste
 
-Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord. Tonen er klassisk rollespil, men ord, som danske spillere selv bruger, går forud.
+Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
+
+- Klassisk, godt dansk frem for fremmedord. Et fremmedord bruges kun, når det danske ord ikke passer, som "Boss" og "Bartender".
+- Store bogstaver følger det engelske: står der "Food & Drink", hedder det "Mad & Drikke". Sætninger følger dansk retskrivning.
+- Genitiv: Xs, men X' efter s, x og z ("Rexxars lig", "Klaus' kæledyr").
 
 | Engelsk | Dansk | Note |
 |---|---|---|
+| Alchemy | Alkemi | |
 | AddOns | AddOns | Oversættes ikke |
 | Agility | Adræthed | |
 | Armor | Rustning | |
 | Armor Piercing | Pansergennemboring | |
 | Attack Power | Angrebskraft | |
+| Bartender | Bartender | Oversættes ikke |
 | Block | Blokering | |
 | Block Value | Blokeringsværdi | |
 | Boss | Boss | Flertal: bosser |
 | Character | Karakter | |
-| Critical Strike | Kritisk slag | |
+| Critical Strike | Kritisk Slag | |
 | Currency | Valuta | |
 | Damage | Skade | |
 | Defense | Forsvar | |
 | Dodge | Undvigelse | |
 | Expertise | Våbenekspertise | |
+| Guild | Laug | |
+| Gryphon | Grif | |
 | Haste | Hast | |
 | Health | Liv | Ikke "livspoint" |
+| Herbalism | Urtebrug | |
 | Hit Chance | Træfsikkerhed | |
+| Innkeeper | Kroejer | |
+| Humanoid | Menneskelignende | |
 | Intellect | Intelligens | |
 | Level | Niveau | |
-| Main Hand | Primær hånd | |
+| Main Hand | Primær Hånd | |
 | Mana Regen | Manaregenerering | |
 | Master's (kæledyrets ejer) | herrens | |
 | Melee | Nærkamp | |
+| Merchant | Købmand | |
 | Modifiers | Kampegenskaber | |
 | Movement Speed | Bevægelsesfart | |
-| Off Hand | Anden hånd | |
+| Off Hand | Anden Hånd | |
 | Parry | Parering | |
 | Player vs. Player | Spiller mod Spiller | |
 | Primary Attributes | Attributter | |
@@ -49,6 +61,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord. Tonen e
 | Stamina | Udholdenhed | |
 | Statistics | Statistik | |
 | Strength | Styrke | |
+| Vendor | Sælger | |
+| Wind Rider | Vindrider | |
 
 ## Klasser
 

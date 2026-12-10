@@ -12,8 +12,8 @@ L.HUD_EDIT_MODE_MENU = { en = "Edit Mode", da = "Redigeringstilstand" }
 L.RATINGS_MENU = { en = "Rating", da = "Aldersgrænse" }
 L.GAMEMENU_SUPPORT = { en = "Support", da = "Hjælp" }
 L.MACROS = { en = "Macros", da = "Makroer" }
-L.LOG_OUT = { en = "Log Out", da = "Log ud" }
-L.EXIT_GAME = { en = "Exit Game", da = "Afslut spil" }
+L.LOG_OUT = { en = "Log Out", da = "Log Ud" }
+L.EXIT_GAME = { en = "Exit Game", da = "Afslut Spil" }
 L.RETURN_TO_GAME = { en = "Return to Game", da = "Tilbage til spillet" }
 
 -- Character window: stat categories
@@ -37,14 +37,14 @@ L.SPELL_STAT2_NAME = { en = "Agility", da = "Adræthed" }
 L.SPELL_STAT3_NAME = { en = "Stamina", da = "Udholdenhed" }
 L.SPELL_STAT4_NAME = { en = "Intellect", da = "Intelligens" }
 L.SPELL_STAT5_NAME = { en = "Spirit", da = "Ånd" }
-L.INVTYPE_WEAPONMAINHAND = { en = "Main Hand", da = "Primær hånd" }
-L.INVTYPE_WEAPONOFFHAND = { en = "Off Hand", da = "Anden hånd" }
+L.INVTYPE_WEAPONMAINHAND = { en = "Main Hand", da = "Primær Hånd" }
+L.INVTYPE_WEAPONOFFHAND = { en = "Off Hand", da = "Anden Hånd" }
 L.INVTYPE_RANGED = { en = "Ranged", da = "Skydevåben" }
 L.DAMAGE = { en = "Damage", da = "Skade" }
 L.STAT_ATTACK_POWER = { en = "Attack Power", da = "Angrebskraft" }
 L.RANGED_ATTACK_POWER = { en = "Ranged Attack Power", da = "Skydekraft" }
 L.STAT_HIT_CHANCE = { en = "Hit Chance", da = "Træfsikkerhed" }
-L.STAT_CRITICAL_STRIKE = { en = "Critical Strike", da = "Kritisk slag" }
+L.STAT_CRITICAL_STRIKE = { en = "Critical Strike", da = "Kritisk Slag" }
 L.STAT_HASTE = { en = "Haste", da = "Hast" }
 L.STAT_EXPERTISE = { en = "Expertise", da = "Våbenekspertise" }
 L.STAT_ARMOR_PENETRATION = { en = "Armor Piercing", da = "Pansergennemboring" }
@@ -116,7 +116,7 @@ L.RESISTANCE_GOOD = { en = "Good", da = "God" }
 L.RESISTANCE_NONE = { en = "None", da = "Ingen" }
 L.RESISTANCE_POOR = { en = "Poor", da = "Ringe" }
 L.RESISTANCE_TOOLTIP_SUBTEXT = { en = "Improves resistance to %s-based attacks, spells, and abilities\n\nAverage resistance versus a level %d enemy: |cffffffff%s%%|r", da = "Forbedrer modstanden mod %s-baserede angreb, trolddomme og evner\n\nGennemsnitlig modstand mod en fjende på niveau %d: |cffffffff%s%%|r" }
-L.RESISTANCE_VERYGOOD = { en = "Very Good", da = "Meget god" }
+L.RESISTANCE_VERYGOOD = { en = "Very Good", da = "Meget God" }
 L.ROGUE_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFAttack Power|r by %d\nIncreases |cFFFFFFFFRanged Attack Power|r by %d\nIncreases |cFFFFFFFFArmor|r by %d\nIncreases |cFFFFFFFFDodge|r chance by %.1f%%", da = "Øger chancen for |cFFFFFFFFkritisk slag|r med %.1f%%\nØger |cFFFFFFFFangrebskraft|r med %d\nØger |cFFFFFFFFskydekraft|r med %d\nØger |cFFFFFFFFrustning|r med %d\nØger chancen for |cFFFFFFFFundvigelse|r med %.1f%%" }
 L.ROGUE_INTELLECT_TOOLTIP = { en = "Increases |cFFFFFFFFWeapon Skill|r improvement rate", da = "Øger, hvor hurtigt |cFFFFFFFFvåbenfærdighed|r forbedres" }
 L.ROGUE_SPIRIT_TOOLTIP = { en = "Increases |cFFFFFFFFHealth Regeneration|r by %d per 5 sec while not in combat", da = "Øger |cFFFFFFFFlivsregenerering|r med %d pr. 5 sek. uden for kamp" }
@@ -151,7 +151,7 @@ L.CR_HIT_SPELL_TOOLTIP = { en = "Increases |cFFFFFFFFSpell|r hit chance by %.2f%
 L.CR_PET_EXPERTISE_TOOLTIP = { en = "Increase the chance |cFFFFFFFFMelee|r attacks are not |cFFFFFFFFDodged|r or |cFFFFFFFFParried|r\n\nIncreased by 100% of |cFFFFFFFFMaster's Expertise|r\n\n|cFFFF5A5ARaid Boss|r|cffBCBCBC chance to:\n  6.50%% Dodge\n16.50%% Parry\n\n|r|cFF52E31EEqual-Level Creature|r|cffBCBCBC chance to:\n  5.00%% Dodge\n  5.00%% Parry|r", da = "Øger chancen for, at |cFFFFFFFFnærkampsangreb|r ikke bliver |cFFFFFFFFundveget|r eller |cFFFFFFFFpareret|r\n\nØges med 100% af |cFFFFFFFFherrens våbenekspertise|r\n\n|cFFFF5A5ATogtboss|r|cffBCBCBC har chance for:\n  6.50%% undvigelse\n16.50%% parering\n\n|r|cFF52E31EVæsen på samme niveau|r|cffBCBCBC har chance for:\n  5.00%% undvigelse\n  5.00%% parering|r" }
 L.CR_RANGED_EXPERTISE_TOOLTIP = { en = "Increases the chance |cFFFFFFFFMelee|r attacks are not |cFFFFFFFFDodged|r or |cFFFFFFFFParried|r by %s\n\n|cFFFF5A5ARaid Boss|r|cffBCBCBC chance to:\n  6.50%% Dodge\n14.00%% Parry\n\n|r|cFF52E31EEqual-Level Creature|r|cffBCBCBC chance to:\n  5.00%% Dodge\n  5.00%% Parry|r", da = "Øger chancen for, at |cFFFFFFFFnærkampsangreb|r ikke bliver |cFFFFFFFFundveget|r eller |cFFFFFFFFpareret|r, med %s\n\n|cFFFF5A5ATogtboss|r|cffBCBCBC har chance for:\n  6.50%% undvigelse\n14.00%% parering\n\n|r|cFF52E31EVæsen på samme niveau|r|cffBCBCBC har chance for:\n  5.00%% undvigelse\n  5.00%% parering|r" }
 L.SPIRIT_STANDING_WARNING = { en = "|cffBCBCBCHealth Regeneration is increased by 33% while sitting or reclining|r", da = "|cffBCBCBCLivsregenerering øges med 33%, når du sidder eller ligger|r" }
-L.STAT_ATTACKER_LEVEL = { en = "Attacker Level", da = "Angriberens niveau" }
+L.STAT_ATTACKER_LEVEL = { en = "Attacker Level", da = "Angriberens Niveau" }
 L.STAT_CRIT_BONUS = { en = "Increased by |cFFFFFFFFAgility|r for Attacks\nIncreased by |cFFFFFFFFIntellect|r for Spells\n\n|cFFBCBCBCMelee critical strikes deal 100%% increased damage\n\nSpell and Healing critical strikes are 50%% more effective\n\nMost periodic effects can critically strike|r", da = "Øges af |cFFFFFFFFAdræthed|r for angreb\nØges af |cFFFFFFFFIntelligens|r for trolddom\n\n|cFFBCBCBCKritiske slag i nærkamp giver 100%% mere skade\n\nKritisk trolddom og helbredelse er 50%% mere effektiv\n\nDe fleste periodiske effekter kan ramme kritisk|r" }
 L.STAT_CRIT_MELEE = { en = "Increases |cFFFFFFFFMelee|r critical chance by %.2f%%", da = "Øger chancen for kritisk slag i |cFFFFFFFFnærkamp|r med %.2f%%" }
 L.STAT_CRIT_RANGED = { en = "Increases |cFFFFFFFFRanged|r critical chance by %.2f%%", da = "Øger chancen for kritisk slag med |cFFFFFFFFskydevåben|r med %.2f%%" }
@@ -165,3 +165,73 @@ L.RESISTANCE_TYPE4 = { en = "frost", da = "frost" }
 L.RESISTANCE_TYPE5 = { en = "shadow", da = "skygge" }
 L.RESISTANCE_TYPE6 = { en = "arcane", da = "arkan" }
 L.ATTACK_SPEED_SECONDS = { en = "Attack Speed (seconds)", da = "Angrebshastighed (sekunder)" }
+
+-- Unit tooltips
+L.TOOLTIP_UNIT_LEVEL = { en = "Level %s", da = "Niveau %s" }
+L.TOOLTIP_UNIT_LEVEL_TYPE = { en = "Level %s (%s)", da = "Niveau %s (%s)" }
+L.TOOLTIP_UNIT_LEVEL_RACE = { en = "Level %s %s", da = "Niveau %s %s" }
+L.TOOLTIP_UNIT_LEVEL_RACE_TYPE = { en = "Level %s %s (%s)", da = "Niveau %s %s (%s)" }
+L.UNIT_LEVEL_TEMPLATE = { en = "Level %d", da = "Niveau %d" }
+L.UNIT_TYPE_LEVEL_TEMPLATE = { en = "Level %d %s", da = "Niveau %d %s" }
+L.UNIT_PLUS_LEVEL_TEMPLATE = { en = "Level %d Elite", da = "Niveau %d Elite" }
+L.UNIT_TYPE_PLUS_LEVEL_TEMPLATE = { en = "Level %d Elite %s", da = "Niveau %d Elite %s" }
+L.UNIT_LETHAL_LEVEL_TEMPLATE = { en = "Level ??", da = "Niveau ??" }
+L.UNIT_TYPE_LETHAL_LEVEL_TEMPLATE = { en = "Level ?? %s", da = "Niveau ?? %s" }
+L.UNIT_LEVEL_DEAD_TEMPLATE = { en = "Level %d Corpse", da = "Niveau %d Lig" }
+L.UNIT_LETHAL_LEVEL_DEAD_TEMPLATE = { en = "Level ?? Corpse", da = "Niveau ?? Lig" }
+L.CORPSE_TOOLTIP = { en = "Corpse of %s", da = "%G lig" }
+L.CORPSE = { en = "Corpse", da = "Lig" }
+L.DEAD = { en = "Dead", da = "Død" }
+L.ELITE = { en = "Elite", da = "Elite" }
+L.PLAYER = { en = "Player", da = "Spiller" }
+L.PVP_ENABLED = { en = "PvP", da = "PvP" }
+L.UNITNAME_TITLE_PET = { en = "%s's Pet", da = "%G kæledyr" }
+L.UNITNAME_TITLE_MINION = { en = "%s's Minion", da = "%G tjener" }
+L.UNITNAME_TITLE_GUARDIAN = { en = "%s's Guardian", da = "%G vogter" }
+L.UNITNAME_TITLE_CREATION = { en = "%s's Creation", da = "%G skabning" }
+L.UNITNAME_TITLE_COMPANION = { en = "%s's Companion", da = "%G følgesvend" }
+L.UNIT_SKINNABLE_LEATHER = { en = "Skinnable", da = "Kan flås" }
+L.UNIT_SKINNABLE_HERB = { en = "Requires Herbalism", da = "Kræver Urtebrug" }
+L.UNIT_SKINNABLE_ROCK = { en = "Requires Mining", da = "Kræver Minedrift" }
+L.FACTION_ALLIANCE = { en = "Alliance", da = "Alliancen" }
+L.FACTION_HORDE = { en = "Horde", da = "Horden" }
+
+-- Race, class and creature type names inside unit tooltip lines (client data, not GlobalStrings)
+ns.UNIT_WORDS = {
+  Human = "Menneske", Dwarf = "Dværg", ["Night Elf"] = "Natelver", Gnome = "Gnom",
+  Orc = "Ork", Undead = "Udød", Tauren = "Tauren", Troll = "Trold",
+  Warrior = "Kriger", Paladin = "Paladin", Hunter = "Jæger", Rogue = "Skurk", Priest = "Præst",
+  Shaman = "Shaman", Mage = "Magiker", Warlock = "Heksemester", Druid = "Druide",
+  Beast = "Dyr", Humanoid = "Menneskelignende", Demon = "Dæmon", Elemental = "Elementar", Dragonkin = "Drageæt",
+  Giant = "Kæmpe", Mechanical = "Mekanisk", Critter = "Smådyr", Totem = "Totem", ["Not specified"] = "Ukendt",
+}
+
+-- NPC titles shown as "<Title>" in unit tooltips (client data, not GlobalStrings). shortcut: the common titles only; add titles as they are reported.
+ns.NPC_TITLES = {
+  ["Banker"] = "Bankmand", ["Innkeeper"] = "Kroejer", ["Auctioneer"] = "Auktionarius", ["Guild Master"] = "Laugsmester",
+  ["Tabard Vendor"] = "Våbenkjortelsælger", ["Battlemaster"] = "Kampmester", ["Weapon Master"] = "Våbenmester",
+  ["Flight Master"] = "Flyvemester", ["Gryphon Master"] = "Grifmester", ["Hippogryph Master"] = "Hippogrifmester",
+  ["Wind Rider Master"] = "Vindridermester", ["Bat Handler"] = "Flagermusefører", ["Stable Master"] = "Staldmester",
+  ["Warrior Trainer"] = "Krigertræner", ["Paladin Trainer"] = "Paladintræner", ["Hunter Trainer"] = "Jægertræner",
+  ["Rogue Trainer"] = "Skurketræner", ["Priest Trainer"] = "Præstetræner", ["Shaman Trainer"] = "Shamantræner",
+  ["Mage Trainer"] = "Magikertræner", ["Warlock Trainer"] = "Heksemestertræner", ["Druid Trainer"] = "Druidetræner",
+  ["Pet Trainer"] = "Kæledyrstræner", ["Demon Trainer"] = "Dæmontræner", ["Riding Trainer"] = "Ridetræner",
+  ["Alchemy Trainer"] = "Alkemitræner", ["Blacksmithing Trainer"] = "Smedetræner", ["Cooking Trainer"] = "Madlavningstræner",
+  ["Enchanting Trainer"] = "Fortryllelsestræner", ["Engineering Trainer"] = "Ingeniørtræner",
+  ["First Aid Trainer"] = "Førstehjælpstræner", ["Fishing Trainer"] = "Fisketræner", ["Herbalism Trainer"] = "Urtebrugstræner",
+  ["Leatherworking Trainer"] = "Lædertræner", ["Mining Trainer"] = "Minetræner", ["Skinning Trainer"] = "Flåningstræner",
+  ["Tailoring Trainer"] = "Skræddertræner",
+  ["General Goods"] = "Blandede Varer", ["Trade Goods"] = "Handelsvarer", ["Food & Drink"] = "Mad & Drikke",
+  ["Bartender"] = "Bartender", ["Butcher"] = "Slagter", ["Baker"] = "Bager", ["Tailor"] = "Skrædder",
+  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Bøssemager", ["Weaponsmith"] = "Våbensmed",
+  ["Armorer"] = "Rustningsmager", ["Armorer & Shieldcrafter"] = "Rustnings- & Skjoldmager",
+  ["Weapon Merchant"] = "Våbenkøbmand", ["Armor Merchant"] = "Rustningskøbmand", ["Shield Merchant"] = "Skjoldkøbmand",
+  ["Cloth Armor Merchant"] = "Stofrustningskøbmand", ["Leather Armor Merchant"] = "Læderrustningskøbmand",
+  ["Mail Armor Merchant"] = "Brynjekøbmand", ["Plate Armor Merchant"] = "Pladerustningskøbmand",
+  ["Bag Vendor"] = "Taskesælger", ["Reagents"] = "Reagenser", ["Reagent Vendor"] = "Reagenssælger",
+  ["Poison Supplies"] = "Giftforsyninger", ["Alchemy Supplies"] = "Alkemiforsyninger",
+  ["Blacksmithing Supplies"] = "Smedeforsyninger", ["Cooking Supplies"] = "Madlavningsforsyninger",
+  ["Enchanting Supplies"] = "Fortryllelsesforsyninger", ["Engineering Supplies"] = "Ingeniørforsyninger",
+  ["Fishing Supplies"] = "Fiskeriforsyninger", ["Leatherworking Supplies"] = "Læderforsyninger",
+  ["Tailoring Supplies"] = "Skrædderforsyninger",
+}
