@@ -1,0 +1,36 @@
+local client = dofile("tests/client.lua")
+local region = client.region
+
+MERCHANT, BUYBACK, MERCHANT_BUYBACK, MERCHANT_PAGE_NUMBER, PREV = "Merchant", "Buyback", "Merchant Buyback", "Page %s of %s", "Prev"
+REPAIR_ALL_ITEMS = "Repair All Items"
+
+local function button(label)
+  return { label = label, GetRegions = function(self) return {}, self.label end }
+end
+local title = region("")
+MerchantFrame = { GetTitleText = function() return title end }
+MerchantFrameTab1, MerchantFrameTab2 = region(MERCHANT), region(BUYBACK)
+MerchantPrevPageButton, MerchantNextPageButton = button(region(PREV)), button(region("Weiter"))
+MerchantPageText = region("")
+MerchantRepairAllButton = {}
+function MerchantFrame_UpdateMerchantInfo() title:SetText("Bob"); MerchantPageText:SetText("Page 2 of 3") end
+function MerchantFrame_UpdateBuybackInfo() title:SetText(MERCHANT_BUYBACK) end
+
+client.load("Windows/MerchantFrame.lua")
+client.loadAddOn("Blizzard_UIPanels_Game")
+
+assert(MerchantFrameTab1.text == "Købmand")
+assert(MerchantFrameTab2.text == "Tilbagekøb")
+assert(MerchantPrevPageButton.label.text == "Forrige")
+
+MerchantFrame_UpdateMerchantInfo()
+assert(MerchantPageText.text == "Side 2 af 3", MerchantPageText.text)
+assert(title.text == "Bob", "the merchant's name stays")
+MerchantFrame_UpdateBuybackInfo()
+assert(title.text == "Tilbagekøb")
+
+GameTooltip:SetOwner(MerchantRepairAllButton)
+GameTooltip:SetText(REPAIR_ALL_ITEMS)
+GameTooltip:Show()
+assert(GameTooltipTextLeft1.text == "Reparer Alle Genstande")
+print("ok merchant frame")

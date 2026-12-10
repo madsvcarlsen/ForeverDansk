@@ -580,3 +580,12 @@ L.EXPERIENCE_COLON = { en = "Experience:", da = "Erfaring:" }
 L.QUEST_DESCRIPTION = { en = "Description", da = "Beskrivelse" }
 L.QUEST_OBJECTIVES = { en = "Quest Objectives", da = "Hvervmål" }
 L.LEARN_SPELL_OBJECTIVE = { en = "Learn Spell:", da = "Lær Trolddom:" }
+
+-- Merchant window
+L.MERCHANT = { en = "Merchant", da = "Købmand" }
+L.BUYBACK = { en = "Buyback", da = "Tilbagekøb" }
+L.MERCHANT_BUYBACK = { en = "Merchant Buyback", da = "Tilbagekøb" }
+L.MERCHANT_PAGE_NUMBER = { en = "Page %s of %s", da = "Side %s af %s" }
+L.REPAIR_ALL_ITEMS = { en = "Repair All Items", da = "Reparer Alle Genstande" }
+L.REPAIR_AN_ITEM = { en = "Repair an Item", da = "Reparer en Genstand" }
+L.SELL_ALL_JUNK_ITEMS = { en = "Sell All Junk Items", da = "Sælg Alt Skrammel" }
