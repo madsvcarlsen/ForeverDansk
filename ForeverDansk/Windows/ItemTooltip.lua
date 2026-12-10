@@ -127,8 +127,8 @@ local function translateLine(region)
   end
 end
 
-if TooltipDataProcessor and Enum.TooltipDataType then
-  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Item, function(tooltip)
+if Enum and Enum.TooltipDataType then
+  ns.tooltipPostCall(Enum.TooltipDataType.Item, function(tooltip)
     local name = tooltip:GetName()
     if not name or ns.showEnglish() then return end
     local title = _G[name .. "TextLeft1"]

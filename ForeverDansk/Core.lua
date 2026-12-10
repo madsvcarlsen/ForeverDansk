@@ -141,13 +141,40 @@ function ns.showEnglish()
   return IsAltKeyDown ~= nil and IsAltKeyDown()
 end
 
+-- Tooltip post-calls by data type, so a change of the Alt key can translate a shown tooltip again.
+local postCalls = {}
+function ns.tooltipPostCall(kind, fn)
+  if not (TooltipDataProcessor and kind) then return end
+  postCalls[kind] = fn
+  TooltipDataProcessor.AddTooltipPostCall(kind, fn)
+end
+
+-- The tooltip's data keeps each line's English text and the line it was written to.
+local function switchLanguage(tip)
+  local data = tip.GetTooltipData and tip:GetTooltipData()
+  local fn = data and postCalls[data.type]
+  if not (fn and data.lines) then return end
+  if ns.showEnglish() then
+    local name = tip:GetName()
+    for i, line in ipairs(data.lines) do
+      local index = line.lineIndex or i
+      local left, right = _G[name .. "TextLeft" .. index], _G[name .. "TextRight" .. index]
+      if left and line.leftText then left:SetText(line.leftText) end
+      if right and line.rightText then right:SetText(line.rightText) end
+    end
+  else
+    fn(tip, data)
+  end
+  tip:Show()
+end
+
 local events = CreateFrame("Frame")
 events:RegisterEvent("ADDON_LOADED")
 events:RegisterEvent("MODIFIER_STATE_CHANGED")
 events:SetScript("OnEvent", function(_, event, name)
   if event == "MODIFIER_STATE_CHANGED" then
-    -- shortcut: only data tooltips (spells, items, units) rebuild; a window's own tooltip switches the next time it is shown.
-    if (name == "LALT" or name == "RALT") and GameTooltip:IsShown() and GameTooltip.RefreshData then GameTooltip:RefreshData() end
+    -- shortcut: only data tooltips (spells, items, units) switch at once; a window's own tooltip switches the next time it is shown.
+    if (name == "LALT" or name == "RALT") and GameTooltip:IsShown() then switchLanguage(GameTooltip) end
     return
   end
   local fns = pending[name]

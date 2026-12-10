@@ -57,8 +57,8 @@ local translate = ns.translator(KEYS, unitWords)
 -- Line 1 is the unit's name, except on a corpse ("Corpse of X").
 local translateTitle = ns.translator({ "CORPSE_TOOLTIP" })
 
-if TooltipDataProcessor and Enum.TooltipDataType then
-  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, function(tooltip, data)
+if Enum and Enum.TooltipDataType then
+  ns.tooltipPostCall(Enum.TooltipDataType.Unit, function(tooltip, data)
     local name = tooltip:GetName()
     if not name or ns.showEnglish() then return end
     -- An NPC's title ("<Banker>") is on line 2, where a player's guild would be.

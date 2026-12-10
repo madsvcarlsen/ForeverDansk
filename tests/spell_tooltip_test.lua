@@ -64,4 +64,20 @@ assert(get(1) == "Fireball" and get(1, 2) == "Rank 3", get(1))
 IsAltKeyDown = nil
 get = show({ { "Stealth", "Magic" } })
 assert(get(1) == "Snigen" and get(1, 2) == "Magi", get(1, 2))
+-- Alt switches a shown tooltip to its English text and back.
+local left, right = region("Stealth"), region("Magic")
+GameTooltipTextLeft1, GameTooltipTextRight1 = left, right
+GameTooltip.GetTooltipData = function() return { type = Enum.TooltipDataType.UnitAura, lines = { { leftText = "Stealth", rightText = "Magic", lineIndex = 1 } } } end
+GameTooltip.IsShown = function() return true end
+GameTooltip.NumLines = function() return 1 end
+GameTooltip.GetName = function() return "GameTooltip" end
+postCall(GameTooltip)
+assert(left.text == "Snigen", left.text)
+function IsAltKeyDown() return true end
+client.onEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
+assert(left.text == "Stealth" and right.text == "Magic", left.text)
+function IsAltKeyDown() return false end
+client.onEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
+assert(left.text == "Snigen" and right.text == "Magi", left.text)
+IsAltKeyDown = nil
 print("ok spell tooltip")

@@ -128,11 +128,10 @@ end
 
 ns.translateSpellTooltip = translateTooltip
 
-if TooltipDataProcessor and Enum.TooltipDataType then
-  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Spell, function(tooltip) translateTooltip(tooltip) end)
-  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.UnitAura, function(tooltip) translateTooltip(tooltip) end)
+if Enum and Enum.TooltipDataType then
+  local function postCall(tooltip) translateTooltip(tooltip) end
+  ns.tooltipPostCall(Enum.TooltipDataType.Spell, postCall)
+  ns.tooltipPostCall(Enum.TooltipDataType.UnitAura, postCall)
   -- A macro with #showtooltip shows its spell's tooltip under the Macro type.
-  if Enum.TooltipDataType.Macro then
-    TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Macro, function(tooltip) translateTooltip(tooltip) end)
-  end
+  ns.tooltipPostCall(Enum.TooltipDataType.Macro, postCall)
 end
