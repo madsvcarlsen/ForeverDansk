@@ -60,9 +60,9 @@ local faction = { Name = client.region("Other") }
 inits[ReputationFrame.ScrollBox](nil, faction)
 assert(faction.Name.text == "Øvrige", faction.Name.text)
 local bar = { Text = client.region("Honored"), reputationStandingText = "Honored", barProgressText = "4,401 / 12,000" }
-local entry = { Content = { Name = client.region("Darnassus"), ReputationBar = bar } }
+local entry = { Content = { Name = client.region("Argent Dawn"), ReputationBar = bar } }
 inits[ReputationFrame.ScrollBox](nil, entry)
-assert(entry.Content.Name.text == "Darnassus", "faction names stay")
+assert(entry.Content.Name.text == "Sølvdaggry", entry.Content.Name.text)
 assert(bar.Text.text == "Æret" and bar.reputationStandingText == "Æret", bar.Text.text)
 assert(bar.barProgressText == "4.401 / 12.000", bar.barProgressText)
 rep:SetPaneTitle("Darnassus", "Honored")

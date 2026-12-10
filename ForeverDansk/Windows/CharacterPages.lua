@@ -115,7 +115,10 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
   if ReputationFrame then
     rows(ReputationFrame.ScrollBox, function(frame)
       translate(frame.Name)
-      reputationBar(frame.Content and frame.Content.ReputationBar)
+      if frame.Content then
+        translate(frame.Content.Name)
+        reputationBar(frame.Content.ReputationBar)
+      end
     end)
     local pane = ReputationFrame.ReputationDetailFrame
     sidePane(pane, translate)
