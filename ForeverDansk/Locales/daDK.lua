@@ -403,7 +403,7 @@ L.ITEM_MOD_SPELL_DAMAGE_DONE = { en = "Increases damage done by magical spells a
 L.ITEM_MOD_ATTACK_POWER = { en = "Increases attack power by %s.", da = "Øger angrebskraft med %s." }
 L.ITEM_MOD_RANGED_ATTACK_POWER = { en = "Increases ranged attack power by %s.", da = "Øger skydekraft med %s." }
 L.ITEM_MOD_MANA_REGENERATION = { en = "Restores %s mana per 5 sec.", da = "Genopretter %s mana pr. 5 sek." }
-L.ITEM_MOD_FERAL_ATTACK_POWER = { en = "Increases attack power by %s in Cat, Bear, Dire Bear, and Moonkin forms only.", da = "Øger angrebskraft med %s, kun i Katte-, Bjørne-, Storbjørne- og Månevæsenham." }
+L.ITEM_MOD_FERAL_ATTACK_POWER = { en = "Increases attack power by %s in Cat, Bear, Dire Bear, and Moonkin forms only.", da = "Øger angrebskraft med %s, kun i Katte-, Bjørne-, Urbjørne- og Månevæsenham." }
 L.ITEM_MOD_ARMOR_PENETRATION_RATING = { en = "Increases your armor piercing by %s.", da = "Øger din pansergennemboring med %s." }
 L.ITEM_MOD_SPELL_POWER = { en = "Increases spell power by %s.", da = "Øger trolddomskraft med %s." }
 L.ITEM_MOD_HEALTH_REGENERATION = { en = "Restores %s health per 5 sec.", da = "Genopretter %s liv pr. 5 sek." }
@@ -424,6 +424,7 @@ L.TALENT_BUTTON_TOOLTIP_RANK_FORMAT = { en = "Rank %s/%s", da = "Rang %s/%s" }
 L.TALENT_BUTTON_TOOLTIP_RANK_NO_MAX_FORMAT = { en = "Rank %s", da = "Rang %s" }
 L.TALENT_BUTTON_TOOLTIP_NEXT_RANK = { en = "Next Rank:", da = "Næste Rang:" }
 L.TALENT_BUTTON_TOOLTIP_PURCHASE_INSTRUCTIONS = { en = "Click to learn", da = "Klik for at lære" }
+L.GENERIC_TRAIT_FRAME_EDGE_REQUIREMENTS_BUTTON_TOOLTIP = { en = "Requires all preceding talents", da = "Kræver alle foregående talenter" }
 L.TALENT_BUTTON_TOOLTIP_REFUND_INSTRUCTIONS = { en = "Right click to unlearn", da = "Højreklik for at aflære" }
 L.TALENT_BUTTON_TOOLTIP_SELECTION_INSTRUCTIONS = { en = "Click to learn", da = "Klik for at lære" }
 L.TALENT_BUTTON_TOOLTIP_SELECTION_CURRENT_INSTRUCTIONS = { en = "This is already learned", da = "Denne er allerede lært" }

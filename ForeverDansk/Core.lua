@@ -91,7 +91,10 @@ function ns.translator(keys, value)
     local text = region:GetText()
     if text == nil or (issecretvalue and issecretvalue(text)) then return end
     local da = map[text] or ns.reformat(text, formats, values)
-    if da and da ~= text then region:SetText(da) end
+    if da and da ~= text then
+      region:SetText(da)
+      return true
+    end
   end
 end
 

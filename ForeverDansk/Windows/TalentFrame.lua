@@ -8,6 +8,7 @@ local TOOLTIP_KEYS = {
   "TALENT_BUTTON_TOOLTIP_SELECTION_ERROR", "TALENT_BUTTON_TOOLTIP_SELECT_TITLE", "TALENT_BUTTON_TOOLTIP_REPLACED_BY_FORMAT",
   "TALENT_BUTTON_TOOLTIP_SELECT_INSTRUCTIONS", "TALENT_BUTTON_TOOLTIP_SELECT_CHANGE_INSTRUCTIONS",
   "TALENT_BUTTON_TOOLTIP_NOT_ON_ACTION_BAR", "TALENT_BUTTON_TOOLTIP_COST_FORMAT",
+  "GENERIC_TRAIT_FRAME_EDGE_REQUIREMENTS_BUTTON_TOOLTIP",
 }
 local STATIC_KEYS = { "UNSPENT_POINTS", "TALENT_SPEC_ACTIVE", "TALENT_SPEC_ACTIVATE", "TALENT_FRAME_APPLY_BUTTON_TEXT" }
 local TAB_KEYS = { "DUAL_SPEC_PRIMARY", "DUAL_SPEC_SECONDARY" }
@@ -16,16 +17,16 @@ local BUTTON_TOOLTIP_KEYS = { "TALENT_FRAME_DISCARD_CHANGES_BUTTON_TOOLTIP", "TA
 
 local translateTooltipLine = ns.translator(TOOLTIP_KEYS)
 
--- A requirement line ("Spend 5 more points in Arcane Talents") comes from the TraitCond table, already formatted.
+-- A requirement line ("Spend 5 more |4point:points; in Arcane |4Talent:Talents;") comes from the TraitCond table; the font string resolves the |4 plurals when drawn. Returns true when the line was translated.
 local function translateLine(region)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
-  local n, tree = text:match("^Spend (%d+) more points? in (.+) Talents?$")
+  local n, tree = text:gsub("|4[^:]*:([^;]*);", "%1"):match("^Spend (%d+) more points? in (.+) Talents?$")
   if n and ns.TREE_NAMES[tree] then
     region:SetText(("Brug %s point mere på %stalenter"):format(n, ns.TREE_NAMES[tree]))
-    return
+    return true
   end
-  translateTooltipLine(region)
+  return translateTooltipLine(region)
 end
 
 local function translateTab(tab)

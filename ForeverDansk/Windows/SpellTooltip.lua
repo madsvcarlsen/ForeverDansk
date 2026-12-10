@@ -47,6 +47,7 @@ ns.describeSpell = describe
 local function translateLine(region, first, extra)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
+  if extra and extra(region) then return end
   local da = first and ns.SPELL_NAMES[text]
   if not da and rank then
     local n = text:match("^" .. RANK .. " (%d+)$")
@@ -62,7 +63,6 @@ local function translateLine(region, first, extra)
     region:SetText(da)
   else
     translate(region)
-    if extra then extra(region) end
   end
 end
 
