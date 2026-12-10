@@ -4,10 +4,11 @@ local region = client.region
 RANK, SPELL_CAST_TIME_SEC, SPELL_RANGE, SPELL_REAGENTS = "Rank", "%.2g sec cast", "%s yd range", "Reagents: |n"
 RAGE_COST, SPELL_REQUIRED_FORM = "%s Rage", "Requires %s"
 
-local postCall, auraCall
-Enum = { TooltipDataType = { Spell = 1, UnitAura = 7 } }
+local postCall, auraCall, macroCall
+Enum = { TooltipDataType = { Spell = 1, UnitAura = 7, Macro = 25 } }
 TooltipDataProcessor = { AddTooltipPostCall = function(kind, fn)
-  if kind == Enum.TooltipDataType.Spell then postCall = fn elseif kind == Enum.TooltipDataType.UnitAura then auraCall = fn end
+  if kind == Enum.TooltipDataType.Spell then postCall = fn elseif kind == Enum.TooltipDataType.UnitAura then auraCall = fn
+  elseif kind == Enum.TooltipDataType.Macro then macroCall = fn end
 end }
 client.load("Windows/SpellTooltip.lua")
 
@@ -51,4 +52,6 @@ get = show({ { "Bash" }, { "10 Rage" }, { "Requires Bear Form, Dire Bear Form" }
 assert(get(1) == "Dask", get(1))
 assert(get(2) == "10 Raseri", get(2))
 assert(get(3) == "Kræver Bjørneham, Urbjørneham", get(3))
+get = show({ { "Shred" }, { "Shred the target, causing 225% damage plus 180 to the target.  Must be behind the target.  Awards 1 combo point." } }, macroCall)
+assert(get(1) == "Flænsning" and get(2):find("^Flænser målet"), get(2))
 print("ok spell tooltip")
