@@ -9,7 +9,7 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 - Never assign Blizzard globals (`_G.X = ...`) or replace Blizzard functions: it taints secure code on Forever.
 
 ## Performance
-Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip refresh (every second for an item on cooldown), ScrollBox hooks on every scroll. Code on these paths must be cheap.
+Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip refresh (every 0.2 seconds while an item or action button is hovered), ScrollBox hooks on every scroll. Code on these paths must be cheap.
 - Look up by key. Exact text goes in a table keyed by the English text. Text with values (numbers, ranges, durations) is normalized to its template and looked up by that key. Never scan a list of patterns for each line.
 - State the cost. A loop on a hot path needs a bound that does not grow with the data (the number of translations, spells or keys). Build indexes once at load, not per call.
 - Cache per input text where the same text repeats, including misses, and make sure translated Danish text is not translated again. A cache keyed by text the game can produce without limit needs a size bound.

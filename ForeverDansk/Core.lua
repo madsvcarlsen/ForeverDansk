@@ -24,18 +24,20 @@ end
 -- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f, %1$d and the like), and the argument number of each capture.
 -- %d only matches a number, so "%d Charges" does not match an item name like "Large Seaforium Charge".
 local NUMBER = "(%-?[%d,.]+)"
+-- A pattern capture for each format letter: %d a number, %c one character (the sign in "%c%s Stamina"), anything else text.
+local CAPTURE = { d = NUMBER, c = "(.)" }
 local function formatPattern(fmt)
   local out, args, i = { "^" }, {}, 1
   while i <= #fmt do
     local arg, kind, after = fmt:match("^%%(%d+)%$[-%d.]*([sdfgc])()", i)
     local spec = not arg and fmt:match("^%%[-%d.]*[sdfgc%%]", i)
     if arg then
-      out[#out + 1], args[#args + 1], i = kind == "d" and NUMBER or "(.-)", tonumber(arg), after
+      out[#out + 1], args[#args + 1], i = CAPTURE[kind] or "(.-)", tonumber(arg), after
     elseif spec then
       if spec == "%%" then
         out[#out + 1] = "%%"
       else
-        out[#out + 1], args[#args + 1] = spec:sub(-1) == "d" and NUMBER or "(.-)", #args + 1
+        out[#out + 1], args[#args + 1] = CAPTURE[spec:sub(-1)] or "(.-)", #args + 1
       end
       i = i + #spec
     else

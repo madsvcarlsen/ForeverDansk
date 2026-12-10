@@ -103,7 +103,7 @@ local function translateUncached(region)
   translate(region)
 end
 
--- Item tooltips are rebuilt often (every second for an item on cooldown), so each line's result is remembered by its English text.
+-- Item tooltips are rebuilt often (every 0.2 seconds while an item is hovered), so each line's result is remembered by its English text.
 local done = {}
 local function translateLine(region)
   local text = region:GetText()
