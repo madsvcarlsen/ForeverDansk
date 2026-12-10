@@ -232,10 +232,10 @@ text	Teleports the caster to Thunder Bluff.	Teleporterer besværgeren til Thunde
 text	Teleports the caster to Undercity.	Teleporterer besværgeren til Undercity.
 text	The target becomes a Living Bomb, taking {1} Fire damage over {2}.  After {3} or when the spell is dispelled, the target explodes dealing {4} Fire damage to all enemies within {5} yards.	Målet bliver en Levende Bombe og tager {1} Ildskade over {2}.  Efter {3}, eller når trolddommen fjernes, eksploderer målet og gør {4} Ildskade på alle fjender inden for {5} meter.
 text	The target becomes a Living Bomb, taking {1} Fire damage over {2}.  After {3} or when the spell is dispelled, the target explodes dealing {4} Fire damage to all enemies within {5} yards.\n\nLiving Bomb benefits from all talents and effects that trigger from or modify Scorch.	Målet bliver en Levende Bombe og tager {1} Ildskade over {2}.  Efter {3}, eller når trolddommen fjernes, eksploderer målet og gør {4} Ildskade på alle fjender inden for {5} meter.\n\nLevende Bombe får gavn af alle talenter og effekter, der udløses af eller ændrer Svidning.
-text	Transforms the enemy into a cow, forcing it to wander around for up to {1}.  While wandering, the cow cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en ko, der må vandre omkring i op til {1}.  Imens kan koen ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
-text	Transforms the enemy into a pig, forcing it to wander around for up to {1}.  While wandering, the pig cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en gris, der må vandre omkring i op til {1}.  Imens kan grisen ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
-text	Transforms the enemy into a sheep, forcing it to wander around for up to {1}.  While wandering, the sheep cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til et får, der må vandre omkring i op til {1}.  Imens kan fåret ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
-text	Transforms the enemy into a turtle, forcing it to wander around for up to {1}.  While wandering, the turtle cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en skildpadde, der må vandre omkring i op til {1}.  Imens kan skildpadden ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Dyr, Menneskelignende og Smådyr.
+text	Transforms the enemy into a cow, forcing it to wander around for up to {1}.  While wandering, the cow cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en ko, der må vandre omkring i op til {1}.  Imens kan koen ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Bæster, Menneskelignende og Smådyr.
+text	Transforms the enemy into a pig, forcing it to wander around for up to {1}.  While wandering, the pig cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en gris, der må vandre omkring i op til {1}.  Imens kan grisen ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Bæster, Menneskelignende og Smådyr.
+text	Transforms the enemy into a sheep, forcing it to wander around for up to {1}.  While wandering, the sheep cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til et får, der må vandre omkring i op til {1}.  Imens kan fåret ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Bæster, Menneskelignende og Smådyr.
+text	Transforms the enemy into a turtle, forcing it to wander around for up to {1}.  While wandering, the turtle cannot attack or cast spells but will regenerate very quickly.  Any damage will transform the target back into its normal form.  Only one target can be polymorphed at a time.  Only works on Beasts, Humanoids and Critters.	Forhekser fjenden til en skildpadde, der må vandre omkring i op til {1}.  Imens kan skildpadden ikke angribe eller kaste trolddomme, men genvinder hurtigt kræfterne.  Al skade bryder forheksningen.  Kun ét mål kan være forhekset ad gangen.  Virker kun på Bæster, Menneskelignende og Smådyr.
 text	Unleash a reality-distorting burst of raw magic at your enemy, dealing {1} to {2} Chimeric damage.\n\nIncreasing your Balefire Bolt and Pyroblast damage by {3}%, decreasing your Spirit by {4}%, and stacking up to {5} times for {6}. If your Spirit reaches 0, you die.\n\nThis spell will be checked against the lower of the target's Arcane, Fire, and Frost resists.	Udløser et virkelighedsforvrængende udbrud af rå magi mod din fjende, der gør {1} til {2} Kimærisk skade.\n\nØger skaden fra din Fordærvsildbolt og dit Ildbrag med {3}%, sænker din Ånd med {4}% og stables op til {5} gange i {6}. Når din Ånd når 0, dør du.\n\nTrolddommen måles mod den laveste af målets Arkan-, Ild- og Frostmodstand.
 text	Unleash all of your remaining mana in a surge of energy focused at the target dealing {1} to {2} Arcane damage, increased by up to {3}% based on your mana remaining. Afterward, your normal mana regeneration is activated and increased by {4}% for {5}.	Udløser al din resterende mana i en bølge af energi mod målet, der gør {1} til {2} Arkanskade, øget med op til {3}% efter din resterende mana. Bagefter aktiveres din normale manaregenerering og øges med {4}% i {5}.
 text	When activated, this spell causes each of your Fire damage spell hits to increase your critical strike chance with Fire damage spells by {1}%.  This effect lasts until you have caused {2} non-periodic critical strikes with Fire spells.	Når den aktiveres, øger hver træffer med dine Ildtrolddomme din chance for kritisk slag med Ildtrolddomme med {1}%.  Effekten varer, til du har gjort {2} ikke-periodiske kritiske slag med Ildtrolddomme.
@@ -448,7 +448,7 @@ text	Finishing move that causes damage per combo point and converts each extra p
 text	Finishing move that causes damage per combo point and converts each extra point of energy into {1} additional damage.  Damage is increased by your Attack Power.\n   1 point  : 62-82 damage\n   2 points: 107-127 damage\n   3 points: 152-177 damage\n   4 points: 197-217 damage\n   5 points: 242-262 damage\n	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1} ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 62-82 skade\n   2 point: 107-127 skade\n   3 point: 152-177 skade\n   4 point: 197-217 skade\n   5 point: 242-262 skade\n
 text	Finishing move that causes damage per combo point and converts each extra point of energy into {1} additional damage.  Damage is increased by your Attack Power.\n   1 point  : 99-129 damage\n   2 points: 173-203 damage\n   3 points: 247-277 damage\n   4 points: 321-351 damage\n   5 points: 395-425 damage	Afslutningsangreb, der gør skade pr. kombopoint og omdanner hvert ekstra energipoint til {1} ekstra skade.  Skaden øges af din Angrebskraft.\n   1 point  : 99-129 skade\n   2 point: 173-203 skade\n   3 point: 247-277 skade\n   4 point: 321-351 skade\n   5 point: 395-425 skade
 text	Forces all nearby enemies to focus attacks on you for {1}.	Tvinger alle fjender i nærheden til at angribe dig i {1}.
-text	Forces the enemy target to sleep for up to {1}.  Any damage will awaken the target.  Only one target can be forced to hibernate at a time.  Only works on Beasts and Dragonkin.	Tvinger fjenden i dvale i op til {1}.  Al skade vækker målet.  Kun ét mål kan være i dvale ad gangen.  Virker kun på Dyr og Drageæt.
+text	Forces the enemy target to sleep for up to {1}.  Any damage will awaken the target.  Only one target can be forced to hibernate at a time.  Only works on Beasts and Dragonkin.	Tvinger fjenden i dvale i op til {1}.  Al skade vækker målet.  Kun ét mål kan være i dvale ad gangen.  Virker kun på Bæster og Drageæt.
 text	Gain {1} rage per second. Base armor reduced.	Får {1} raseri pr. sekund. Grundrustning sænket.
 text	Gives the Gift of the Wild to all party and raid members, increasing armor by {1}, all attributes by {2} and all resistances by {3} for {4}.	Giver Vildmarkens Gave til alle gruppe- og togtmedlemmer og øger rustning med {1}, alle attributter med {2} og al modstand med {3} i {4}.
 text	Gives you a {1}% chance to gain an additional {2} Rage any time you get a critical strike while in Bear Form or Dire Bear Form. In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a {3}% chance to add an additional Combo Point.	Giver dig {1}% chance for at få yderligere {2} Raseri, hver gang du laver et kritisk slag i Bjørneham eller Urbjørneham. Desuden har dine ikke-periodiske kritiske slag med Kattehamsevner, der giver kombopoint, {3}% chance for at give et ekstra kombopoint.
@@ -548,9 +548,9 @@ text	Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by {
 text	Shapeshift into Travel Form, increasing movement speed by {1}%.  Also protects the caster from Polymorph effects.  Only useable outdoors.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.	Skifter til Rejseham, så bevægelsesfarten øges med {1}%.  Beskytter også mod Forheksning.  Kan kun bruges udendørs.\n\nHamskiftet befrier besværgeren fra Forheksning og effekter, der hæmmer bevægelse.
 text	Shows the location of all nearby humanoids on the minimap.  Only one type of thing can be tracked at a time.	Viser alle menneskelignende væsner i nærheden på minikortet.  Kun én slags kan spores ad gangen.
 text	Shred the target, causing {1}% damage plus {2} to the target.  Must be behind the target.  Awards {3} combo {4}.	Flænser målet og gør {1}% skade plus {2}.  Kræver at stå bag målet.  Giver {3} kombopoint.
-text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 40 or lower.  Lasts {2}.	Beroliger det valgte dyr, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Dyr af niveau 40 eller lavere.  Varer {2}.
-text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 55 or lower.  Lasts {2}.	Beroliger det valgte dyr, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Dyr af niveau 55 eller lavere.  Varer {2}.
-text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 70 or lower.  Lasts {2}.	Beroliger det valgte dyr, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Dyr af niveau 70 eller lavere.  Varer {2}.
+text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 40 or lower.  Lasts {2}.	Beroliger det valgte bæst, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Bæster af niveau 40 eller lavere.  Varer {2}.
+text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 55 or lower.  Lasts {2}.	Beroliger det valgte bæst, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Bæster af niveau 55 eller lavere.  Varer {2}.
+text	Soothes the target beast, reducing the range at which it will attack you by {1} yards.  Only affects Beast targets level 70 or lower.  Lasts {2}.	Beroliger det valgte bæst, så afstanden, hvor det angriber dig, sænkes med {1} meter.  Virker kun på Bæster af niveau 70 eller lavere.  Varer {2}.
 text	Stealthed.  Movement speed slowed by {1}%.	Sniger.  Bevægelsesfart sænket med {1}%.
 text	Stuns the target for {1}.	Lammer målet i {1}.
 text	Summoning stars from the sky.	Kalder stjerner ned fra himlen.
@@ -1101,7 +1101,7 @@ text	Sinister Strike hits {1} additional nearby target.	Lumsk Slag rammer {1} ek
 text	{1} Energy restored.	{1} Energi gendannet.
 name	Aimed Shot	Sigtet Skud
 name	Arcane Shot	Arkanskud
-name	Aspect of the Beast	Dyrets Aspekt
+name	Aspect of the Beast	Bæstets Aspekt
 name	Aspect of the Cheetah	Gepardens Aspekt
 name	Aspect of the Falcon	Falkens Aspekt
 name	Aspect of the Hawk	Høgens Aspekt
@@ -1111,7 +1111,7 @@ name	Aspect of the Viper	Hugormens Aspekt
 name	Aspect of the Wild	Vildmarkens Aspekt
 name	Auto Shot	Automatisk Skud
 name	Barrage	Spærreild
-name	Beast Lore	Dyrekundskab
+name	Beast Lore	Bæstekundskab
 name	Bestial Discipline	Dyrisk Disciplin
 name	Bestial Swiftness	Dyrisk Hurtighed
 name	Bestial Wrath	Dyrisk Vrede
@@ -1136,7 +1136,7 @@ name	Enchanted Flare	Fortryllet Blus
 name	Endurance Training	Udholdenhedstræning
 name	Entrapment	Indfangning
 name	Explosive Trap	Eksplosiv Fælde
-name	Eyes of the Beast	Dyrets Øjne
+name	Eyes of the Beast	Bæstets Øjne
 name	Feed Pet	Fodr Kæledyr
 name	Feign Death	Spil Død
 name	Flanking Strike	Flankeslag
@@ -1152,7 +1152,7 @@ name	Immolation Trap	Afbrændingsfælde
 name	Improved Arcane Shot	Forbedret Arkanskud
 name	Improved Aspect of the Monkey	Forbedret Abens Aspekt
 name	Improved Concussive Shot	Forbedret Rystende Skud
-name	Improved Eyes of the Beast	Forbedrede Dyrets Øjne
+name	Improved Eyes of the Beast	Forbedrede Bæstets Øjne
 name	Improved Feign Death	Forbedret Spil Død
 name	Improved Hunter's Mark	Forbedret Jægerens Mærke
 name	Improved Mend Pet	Forbedret Hel Kæledyr
@@ -1177,7 +1177,7 @@ name	Raptor Strike	Raptorslag
 name	Readiness	Parathed
 name	Revive Pet	Genopliv Kæledyr
 name	Savage Strikes	Vilde Slag
-name	Scare Beast	Skræm Dyr
+name	Scare Beast	Skræm Bæst
 name	Scatter Shot	Spredningsskud
 name	Scorpid Sting	Skorpidbrod
 name	Serpent Sting	Slangebrod
@@ -1188,8 +1188,8 @@ name	Summon Hawk	Tilkald Høg
 name	Surefooted	Fodfast
 name	Survival Tactics	Overlevelsestaktik
 name	Survivalist	Overlevelseskunstner
-name	Tame Beast	Tæm Dyr
-name	Track Beasts	Spor Dyr
+name	Tame Beast	Tæm Bæst
+name	Track Beasts	Spor Bæster
 name	Track Demons	Spor Dæmoner
 name	Track Dragonkin	Spor Drageæt
 name	Track Elementals	Spor Elementarer
@@ -1260,7 +1260,7 @@ text	Immobile.	Ubevægelig.
 text	Increases Attack Power by {1}.	Øger Angrebskraft med {1}.
 text	Increases Hunter's stats by {1}%.	Øger Jægerens attributter med {1}%.
 text	Increases Ranged Attack Power by {1}.	Øger Skydekraft med {1}.
-text	Increases all damage caused against Beasts, Giants and Dragonkin targets by {1}% and increases critical damage caused against Beasts, Giants and Dragonkin targets by an additional {2}%.	Øger al skade mod Dyr, Kæmper og Drageæt med {1}% og øger den kritiske skade mod Dyr, Kæmper og Drageæt med yderligere {2}%.
+text	Increases all damage caused against Beasts, Giants and Dragonkin targets by {1}% and increases critical damage caused against Beasts, Giants and Dragonkin targets by an additional {2}%.	Øger al skade mod Bæster, Kæmper og Drageæt med {1}% og øger den kritiske skade mod Bæster, Kæmper og Drageæt med yderligere {2}%.
 text	Increases all damage caused against Humanoid targets by {1}% and increases critical damage caused against Humanoid targets by an additional {2}%.	Øger al skade mod Menneskelignende mål med {1}% og øger den kritiske skade mod Menneskelignende mål med yderligere {2}%.
 text	Increases chance to dodge by {1}%.	Øger chancen for at undvige med {1}%.
 text	Increases ranged and melee attack speed by {1}% for {2}.	Øger angrebstempoet med skydevåben og i nærkamp med {1}% i {2}.
@@ -1281,7 +1281,7 @@ text	Increases the damage done by your pets and hawks by {1}%.	Øger skaden fra 
 text	Increases the damage you deal with melee weapons by {1}%.	Øger den skade, du gør med nærkampsvåben, med {1}%.
 text	Increases the damage you deal with ranged weapons by {1}%.	Øger den skade, du gør med skydevåben, med {1}%.
 text	Increases the duration of Freezing and Frost trap effects by {1}% and the damage of Immolation and Explosive trap effects by {2}%.	Øger varigheden af effekter fra Frysende Fælde og Frostfælde med {1}% og skaden fra effekter fra Afbrændingsfælde og Eksplosiv Fælde med {2}%.
-text	Increases the duration of your Eyes of the Beast by {1} sec.	Øger varigheden af dine Dyrets Øjne med {1} sek.
+text	Increases the duration of your Eyes of the Beast by {1} sec.	Øger varigheden af dine Bæstets Øjne med {1} sek.
 text	Increases the movement speed of your pets by {1}%.	Øger dine kæledyrs bevægelsesfart med {1}%.
 text	Increases the range of your ranged weapons by {1} yards.	Øger rækkevidden af dine skydevåben med {1} meter.
 text	Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by {1}%.	Øger fartbonussen fra dit Gepardens Aspekt og dit Flokkens Aspekt med {1}%.
@@ -1337,7 +1337,7 @@ text	The hunter takes on the aspects of a beast, becoming untrackable and increa
 text	The hunter takes on the aspects of a cheetah, increasing movement speed by {1}%.  If the hunter takes damage, {2} will be dazed for {3}.  Only one Aspect can be active at a time.	Jægeren antager en gepards aspekter og øger bevægelsesfarten med {1}%.  Tager jægeren skade, bliver denne omtåget i {3}.  Kun ét Aspekt kan være aktivt ad gangen.
 text	The hunter takes on the aspects of a hawk, increasing Ranged Attack Power by {1}.  Only one Aspect can be active at a time.	Jægeren antager en høgs aspekter og øger Skydekraft med {1}.  Kun ét Aspekt kan være aktivt ad gangen.
 text	The hunter takes on the aspects of a monkey, increasing chance to dodge by {1}%.  Only one Aspect can be active at a time.	Jægeren antager en abes aspekter og øger chancen for at undvige med {1}%.  Kun ét Aspekt kan være aktivt ad gangen.
-text	Tracking Beasts.	Sporer Dyr.
+text	Tracking Beasts.	Sporer Bæster.
 text	Tracking Demons.	Sporer Dæmoner.
 text	Tracking Dragonkin.	Sporer Drageæt.
 text	Tracking Elementals.	Sporer Elementarer.
@@ -1349,8 +1349,8 @@ text	Untrackable. Melee Attack Power increased by {1}.	Usporbar. Angrebskraft i 
 text	When activated, increases your Dodge and Parry chance by {1}% for {2}.	Når den aktiveres, øges din chance for Undvigelse og Parering med {1}% i {2}.
 text	When activated, this ability immediately finishes the cooldown on all your other Hunter abilities.	Når den aktiveres, afslutter denne evne straks nedkølingen på alle dine andre Jægerevner.
 text	When your traps are triggered, all affected targets are Entrapped, preventing them from moving for {1} sec.	Når dine fælder udløses, bliver alle ramte mål Indfanget og kan ikke bevæge sig i {1} sek.
-text	While Aspect of the Hawk is active, Auto Shot has a {1}% chance of increasing ranged attack speed by {2}% for {3}. While Aspect of the Beast is active, all melee auto attacks have a {4}% chance of increasing melee attack speed by {5}% for {6}.	Mens Høgens Aspekt er aktivt, har Automatisk Skud {1}% chance for at øge angrebstempoet med skydevåben med {2}% i {3}. Mens Dyrets Aspekt er aktivt, har alle automatiske nærkampsangreb {4}% chance for at øge angrebstempoet i nærkamp med {5}% i {6}.
-text	While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by {1}%.	Mens du sporer Dyr, Dæmoner, Drageæt, Elementarer, Kæmper, Menneskelignende eller Udøde, øges al skade, du gør på den sporede væsentype, med {1}%.
+text	While Aspect of the Hawk is active, Auto Shot has a {1}% chance of increasing ranged attack speed by {2}% for {3}. While Aspect of the Beast is active, all melee auto attacks have a {4}% chance of increasing melee attack speed by {5}% for {6}.	Mens Høgens Aspekt er aktivt, har Automatisk Skud {1}% chance for at øge angrebstempoet med skydevåben med {2}% i {3}. Mens Bæstets Aspekt er aktivt, har alle automatiske nærkampsangreb {4}% chance for at øge angrebstempoet i nærkamp med {5}% i {6}.
+text	While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by {1}%.	Mens du sporer Bæster, Dæmoner, Drageæt, Elementarer, Kæmper, Menneskelignende eller Udøde, øges al skade, du gør på den sporede væsentype, med {1}%.
 text	While your pet is active, you and your pet will regenerate {1}% of total health every {2} sec.	Mens dit kæledyr er aktivt, regenererer du og dit kæledyr {1}% af samlet liv hvert {2}. sek.
 text	You and your pet deal simultaneous instant {1}% melee damage. Afterward, you deal {2}% increased damage for {3}, stacking up to {4} times. Your pet's Basic attacks have a {5}% chance to reset the cooldown on Flanking Strike.	Du og dit kæledyr gør samtidig og øjeblikkeligt {1}% nærkampsskade. Bagefter gør du {2}% øget skade i {3}, og effekten stables op til {4} gange. Dit kæledyrs Basisangreb har {5}% chance for at nulstille nedkølingen på Flankeslag.
 text	You deal {1}% weapon damage, refreshing the current Sting on your target and triggering an effect:\n\nSerpent Sting - Instantly deals {2}% of the damage done by your Serpent Sting.\n\nViper Sting - Instantly restores mana to you equal to {3}% of the total amount drained by your Viper Sting.\n\nScorpid Sting - Attempts to Disarm the target for {4}. This effect cannot occur more than once per 1 minute.	Du gør {1}% våbenskade, fornyer den nuværende Brod på dit mål og udløser en effekt:\n\nSlangebrod - Gør straks {2}% af den skade, din Slangebrod har gjort.\n\nHugormebrod - Gendanner straks mana til dig svarende til {3}% af den samlede mængde, din Hugormebrod har drænet.\n\nSkorpidbrod - Forsøger at Afvæbne målet i {4}. Denne effekt kan ikke ske mere end 1 gang pr. minut.
@@ -2740,7 +2740,7 @@ text	Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bl
 name	Anguish	Kval
 name	Arcane Resistance	Arkanmodstand
 name	Avoidance	Undgåelse
-name	Beast Training	Dyretræning
+name	Beast Training	Bæstetræning
 name	Bite	Bid
 name	Blood Pact	Blodpagt
 name	Boar Charge	Ornestormløb
@@ -3479,7 +3479,7 @@ name	Engrave Bracers - Unstable Affliction	Indgravér Armskinner - Ustabil Plage
 name	Engrave Bracers - Void Zone	Indgravér Armskinner - Tomrumszone
 name	Engrave Bracers - Wrecking Crew	Indgravér Armskinner - Nedrivningshold
 name	Engrave Chest - Aegis	Indgravér Bryst - Ægide
-name	Engrave Chest - Beast Mastery	Indgravér Bryst - Dyrebeherskelse
+name	Engrave Chest - Beast Mastery	Indgravér Bryst - Bæstebeherskelse
 name	Engrave Chest - Blood Frenzy	Indgravér Bryst - Blodrus
 name	Engrave Chest - Burnout	Indgravér Bryst - Udbrændthed
 name	Engrave Chest - Cobra Strikes	Indgravér Bryst - Kobraslag
@@ -3776,7 +3776,7 @@ text	Each swing alternates your attack speed between {1}% faster and {2}% slower
 text	Each time you deal arcane damage to a target, the remaining cooldown on Presence of Mind is reduced by {1} sec.	Hver gang du gør arkanskade på et mål, sænkes den resterende nedkøling for Åndsnærværelse med {1} sek.
 text	Equip: Increases attack power by X.	Påtaget: Øger angrebskraft med X.
 text	Equipped with state of the art Creepy Censor Sensors, allowing you to see anything! \n\nDisclaimer: Goggles may not allow you to see much at all.	Udstyret med de nyeste Creepy Censor Sensors, så du kan se alt! \n\nForbehold: Brillerne lader dig måske slet ikke se ret meget.
-text	Fire Nova damage extends the duration of your Flame Shock on the target by {1} sec. Against Beasts, this duration is extended by an additional {2} sec.	Skade fra Ildnova forlænger varigheden af dit Flammechok på målet med {1} sek. Mod Dyr forlænges varigheden med yderligere {2} sek.
+text	Fire Nova damage extends the duration of your Flame Shock on the target by {1} sec. Against Beasts, this duration is extended by an additional {2} sec.	Skade fra Ildnova forlænger varigheden af dit Flammechok på målet med {1} sek. Mod Bæster forlænges varigheden med yderligere {2} sek.
 text	Fire damage taken increased by {1}%.	Modtaget Ildskade øges med {1}%.
 text	Firing a regular ranged attack at a target prepares you for battle, increasing your Defense by {1} and melee attack speed by {2}% for {3}.	Når du affyrer et almindeligt angreb med skydevåben mod et mål, gør du dig klar til kamp, så dit Forsvar øges med {1} og dit angrebstempo i nærkamp med {2}% i {3}.
 text	Flame Shock grants {1} attack power, spell damage, and healing for {2}.	Flammechok giver {1} angrebskraft, trolddomsskade og helbredelse i {2}.
@@ -3843,7 +3843,7 @@ text	Increases damage and healing done by up to {1} for all magical spells and e
 text	Increases damage dealt by your pet by 3%.	Øger skaden fra dit kæledyr med 3%.
 text	Increases damage dealt by your pet by {1}%.	Øger skaden fra dit kæledyr med {1}%.
 text	Increases damage done by Chain Lightning and Lightning Bolt by up to {1}.	Øger skaden fra Kædelyn og Lynbolt med op til {1}.
-text	Increases damage done to Beasts with physical attacks by {1}. 	Øger skaden på Dyr fra fysiske angreb med {1}. 
+text	Increases damage done to Beasts with physical attacks by {1}. 	Øger skaden på Bæster fra fysiske angreb med {1}. 
 text	Increases damage done to Undead by magical spells and effects by up to {1}.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn.	Øger skaden fra trolddomme og magiske effekter på Udøde med op til {1}.  Gør det muligt at samle Scourgestones for Argent Dawn.
 text	Increases healing done by Flash of Light by up to {1}.	Øger helbredelsen fra Lysglimt med op til {1}.
 text	Increases healing done by Lesser Healing Wave by up to {1}.	Øger helbredelsen fra Mindre Helbredende Bølge med op til {1}.
@@ -3963,7 +3963,7 @@ text	Increases your pet's critical strike chance by 2%.	Øger dit kæledyrs chan
 text	Increases your pet's maximum health by 3%.	Øger dit kæledyrs maksimale liv med 3%.
 text	Inflicts the will of the Ashbringer upon the wielder.	Påtvinger bæreren Ashbringers vilje.
 text	Invokes Thunderhorn spirits of cleansing.	Påkalder Thunderhorns rensende ånder.
-text	Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by {1} sec.	Domme mod Dyr sænker den resterende nedkøling for Helligt Slag med {1} sek.
+text	Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by {1} sec.	Domme mod Bæster sænker den resterende nedkøling for Helligt Slag med {1} sek.
 text	Killing a non-trivial enemy has a chance to raise a Skeleton from their corpse for {1}.	Når du dræber en fjende, der ikke er triviel, er der en chance for at rejse et Skelet fra dens lig i {1}.
 text	Lockpicking +{1}.	Låsedirkning +{1}.
 text	Melee and Ranged attacks have a chance to deal {1} Fire damage. Deals {2} times as much damage to Orcs.	Nærkamps- og Skydevåbenangreb har en chance for at gøre {1} Ildskade. Gør {2} gange så meget skade på Orker.
@@ -4132,7 +4132,7 @@ text	While a Shield is equipped, your melee attacks with Rockbiter Weapon restor
 text	While a Shield is equipped, your melee attacks with Rockbiter Weapon trigger your Maelstrom Weapon rune {1}% more often.	Mens et Skjold er påtaget, udløser dine nærkampsangreb med Klippebidervåben din Malstrømsvåben-rune {1}% oftere.
 text	While equipped, the wearer suffers less damage from falls.	Mens den er påtaget, tager bæreren mindre skade ved fald.
 text	While in combat, your healing spells have a chance to grant an ally {1} armor for {2}.	I kamp har dine helbredende trolddomme en chance for at give en allieret {1} rustning i {2}.
-text	Wrath critical strikes extend the duration of your Insect Swarm on the target by {1} sec. Against Beasts, this duration is extended by an additional {2} sec.	Kritiske slag med Vrede forlænger varigheden af din Insektsværm på målet med {1} sek. Mod Dyr forlænges varigheden med yderligere {2} sek.
+text	Wrath critical strikes extend the duration of your Insect Swarm on the target by {1} sec. Against Beasts, this duration is extended by an additional {2} sec.	Kritiske slag med Vrede forlænger varigheden af din Insektsværm på målet med {1} sek. Mod Bæster forlænges varigheden med yderligere {2} sek.
 text	You gain a charge of Gathering Storm each time you cause a damaging spell critical strike. When you reach {1} charges of Gathering Storm, they will release, firing an Unleashed Storm for {2} damage. Gathering Storm cannot be gained more often than once every 2 sec.	Du får en ladning Optrækkende Storm, hver gang du får et kritisk slag med en skadende trolddom. Når du når {1} ladninger Optrækkende Storm, udløses de og affyrer en Udløst Storm, der gør {2} skade. Optrækkende Storm kan ikke opnås oftere end én gang hvert 2. sek.
 text	You gain an additional {1} Rage from activating Enrage and an additional {2} Energy from activating Shifting Power.	Du får yderligere {1} Raseri ved at aktivere Raserianfald og yderligere {2} Energi ved at aktivere Skiftekraft.
 text	You have a small chance to find additional ore when mining Ooze Covered Thorium Veins.	Du har en lille chance for at finde ekstra malm, når du udvinder Ooze Covered Thorium Veins.
@@ -4435,7 +4435,7 @@ text	Begins taming an Ice Claw Bear to be your companion for 10 minutes.  If you
 text	Begins taming an Ornery Galestrider to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.	Begynder at tæmme en Ornery Galestrider, så den bliver din følgesvend i 10 min. Hvis du af en eller anden grund mister dyrets opmærksomhed, mislykkes tæmningen.
 text	Begins the final ritual summoning.	Begynder det endelige tilkaldelsesritual.
 text	Behold a vision at Je'neu's  bonfire.	Se et syn ved Je'neus  bål.
-text	Bewitch the target Beast, reducing the Physical damage it does to you by {1}%.	Fortryl det valgte Dyr, så den Fysiske skade, det gør mod dig, sænkes med {1}%.
+text	Bewitch the target Beast, reducing the Physical damage it does to you by {1}%.	Fortryl det valgte Bæst, så den Fysiske skade, det gør mod dig, sænkes med {1}%.
 text	Bind pages 1-4 into Chapter 1 of the Shredder Operating Manual.	Bind side 1-4 sammen til kapitel 1 af Shredder Operating Manual.
 text	Bind pages 5-8 into Chapter 2 of the Shredder Operating Manual.	Bind side 5-8 sammen til kapitel 2 af Shredder Operating Manual.
 text	Bind pages 9-12 into Chapter 3 of the Shredder Operating Manual.	Bind side 9-12 sammen til kapitel 3 af Shredder Operating Manual.
@@ -4522,8 +4522,8 @@ text	Casts your Summon Voidwalker spell with no mana or Soul Shard requirements.
 text	Catch a critter to be used as bait.	Fang et lille dyr, der kan bruges som madding.
 text	Catch an exotic bug, and keep it as a specimen. 	Fang et eksotisk insekt, og behold det som eksemplar. 
 text	Catch the attention of a Delirious Ancient, drawing it into combat.	Fang opmærksomheden hos en Delirious Ancient, og træk den ind i kamp.
-text	Causes all Beasts in a 5 yard radius to run away for {1}.	Får alle Dyr inden for en radius på 5 meter til at flygte i {1}.
-text	Causes all Beasts in a {1} yard radius to run away for {2}.	Får alle Dyr inden for en radius på {1} meter til at flygte i {2}.
+text	Causes all Beasts in a 5 yard radius to run away for {1}.	Får alle Bæster inden for en radius på 5 meter til at flygte i {1}.
+text	Causes all Beasts in a {1} yard radius to run away for {2}.	Får alle Bæster inden for en radius på {1} meter til at flygte i {2}.
 text	Causes nearby kobold tracks to appear on your map.	Får koboldspor i nærheden til at blive vist på dit kort.
 text	Causes nearby players to dance.	Får spillere i nærheden til at danse.
 text	Causes the imbiber to be less detectable by creatures in Winterspring for {1}. Only functions in Winterspring.	Gør drikkeren sværere at opdage for væsner i Winterspring i {1}. Virker kun i Winterspring.
@@ -4790,8 +4790,8 @@ text	Deal {1} Physical damage split between up to {2} nearby enemies. Deals {3} 
 text	Deal {1} Physical damage. Trolls and Orcs take {2} times as much damage and are horrified for {3}.	Gør {1} Fysisk skade. Trolde og Orker tager {2} gange så meget skade og bliver rædselsslagne i {3}.
 text	Deals {1} Fire damage every {2} sec for {3} to all enemies in front of you. Deals {4} times as much damage to Plants. Gets you quite drunk too!	Gør {1} Ildskade hvert {2}. sek. i {3} på alle fjender foran dig. Gør {4} gange så meget skade på Planter. Gør dig også temmelig fuld!
 text	Deals {1} Fire damage every {2} sec to all nearby enemies for {3}.	Gør {1} Ildskade hvert {2}. sek. på alle fjender i nærheden i {3}.
-text	Deals {1} Fire damage for {2} to all targets in a cone in front of the Engineer. Deals {3} times as much damage to Beasts.  That is unless it explodes.....	Gør {1} Ildskade i {2} på alle mål i en kegle foran Ingeniøren. Gør {3} gange så meget skade på Dyr.  Medmindre den eksploderer.....
-text	Deals {1} Fire damage over {2}. Demons and Beasts are Rooted in place for {3}.	Gør {1} Ildskade over {2}. Dæmoner og Dyr bliver Fastgroede i {3}.
+text	Deals {1} Fire damage for {2} to all targets in a cone in front of the Engineer. Deals {3} times as much damage to Beasts.  That is unless it explodes.....	Gør {1} Ildskade i {2} på alle mål i en kegle foran Ingeniøren. Gør {3} gange så meget skade på Bæster.  Medmindre den eksploderer.....
+text	Deals {1} Fire damage over {2}. Demons and Beasts are Rooted in place for {3}.	Gør {1} Ildskade over {2}. Dæmoner og Bæster bliver Fastgroede i {3}.
 text	Deals {1} Nature damage every {2} sec to all enemies within an {3} yard radius of the caster for {4}.	Gør {1} Naturskade hvert {2}. sek. på alle fjender inden for en radius af {3} meter fra besværgeren i {4}.
 text	Deals {1} Nature damage every {2} sec to any enemy in an {3} yard radius around the caster for {4}.	Gør {1} Naturskade hvert {2}. sek. på enhver fjende inden for en radius af {3} meter omkring besværgeren i {4}.
 text	Deals {1} Shadow damage every {2} sec for {3} and lowers their attack power by {4} for {5}.	Gør {1} Skyggeskade hvert {2}. sek. i {3} og sænker målets angrebskraft med {4} i {5}.
@@ -5110,7 +5110,7 @@ text	Increases Agility by {1} for {2}.	Øger Adræthed med {1} i {2}.
 text	Increases Agility by {1} when consumed.	Øger Adræthed med {1}, når den indtages.
 text	Increases Agility by {1} when consumed. Effect lasts for 60 minutes.	Øger Adræthed med {1}, når den indtages. Effekten varer 60 minutter.
 text	Increases Agility by {1}, chance to get a critical hit by {2}%, and Nature Resistance by {3} for {4}.	Øger Adræthed med {1}, chancen for kritisk slag med {2}% og Naturmodstand med {3} i {4}.
-text	Increases Attack Power by {1} against Beasts. Lasts {2}.	Øger Angrebskraft med {1} mod Dyr. Varer {2}.
+text	Increases Attack Power by {1} against Beasts. Lasts {2}.	Øger Angrebskraft med {1} mod Bæster. Varer {2}.
 text	Increases Attack Power by {1} against Demons.  Lasts {2}.	Øger Angrebskraft med {1} mod Dæmoner.  Varer {2}.
 text	Increases Attack Power by {1} and melee attack speed by {2}% for {3}.	Øger Angrebskraft med {1} og angrebstempo i nærkamp med {2}% i {3}.
 text	Increases Attack Power by {1} for {2}.	Øger Angrebskraft med {1} i {2}.
@@ -5286,7 +5286,7 @@ text	Increases your spell resistances by 100 for {1}. Every time a hostile spell
 text	Increases your spell resistances by {1} for {2}. Every time a hostile spell lands on you, this bonus is reduced by {3} resistance.	Øger din trolddomsmodstand med {1} i {2}. Hver gang en fjendtlig trolddom rammer dig, sænkes denne bonus med {3} modstand.
 text	Induces a Vision.	Fremkalder et Syn.
 text	Inflict {1} Fire and {2} Frost damage, slow the target by {3}% for {4}, reduce armor by {5}, and inflict {6} Nature damage every {7} sec for {8}.	Gør {1} Ild- og {2} Frostskade, bremser målet med {3}% i {4}, sænker rustning med {5} og gør {6} Naturskade hvert {7}. sek i {8}.
-text	Inflict {1} Fire damage to your current target and an additional {2} damage over {3}. Inflicts {4} times as much damage to Beast and Serpentine targets.	Gør {1} Ildskade på dit nuværende mål og yderligere {2} skade over {3}. Gør {4} gange så meget skade på Dyr og Slangeagtige mål.
+text	Inflict {1} Fire damage to your current target and an additional {2} damage over {3}. Inflicts {4} times as much damage to Beast and Serpentine targets.	Gør {1} Ildskade på dit nuværende mål og yderligere {2} skade over {3}. Gør {4} gange så meget skade på Bæster og Slangeagtige mål.
 text	Inflict {1} arcane damage on the attuned target, and lower the damage it deals by {2}%.	Gør {1} arkanskade på det afstemte mål og sænker den skade, det gør, med {2}%.
 text	Inflicts Frost damage to nearby enemies, immobilizing them for up to {1}.	Gør Frostskade på fjender i nærheden og fastholder dem i op til {1}.
 text	Inflicts between 438 and 562 damage to Undead in a 10 yard radius.	Gør mellem 438 og 562 skade på Udøde inden for en radius af 10 meter.
@@ -5413,7 +5413,7 @@ text	Open a silithid hive, unleashing the swarm.	Åbn et silithidbo, og slip sv�
 text	Open a vial and place on the ground at a high vantage point.	Åbn et hætteglas, og stil det på jorden på et højt udsigtspunkt.
 text	Open locked bar door.	Åbn den låste bardør.
 text	Open the Waterlogged Captain's Chest.	Åbn Waterlogged Captain's Chest.
-text	Open the bag of treats and palm it into your target's pocket, increasing the damage of Beasts against this target by {1}.	Åbn posen med godbidder, og stik den diskret i dit måls lomme, så Dyrs skade mod målet øges med {1}.
+text	Open the bag of treats and palm it into your target's pocket, increasing the damage of Beasts against this target by {1}.	Åbn posen med godbidder, og stik den diskret i dit måls lomme, så Bæsters skade mod målet øges med {1}.
 text	Opens Cougar Cage	Åbner Cougar Cage
 text	Opens Dead-tooth's Strongbox.	Åbner Dead-tooth's Strongbox.
 text	Opens Panther Cage	Åbner Panther Cage
@@ -5509,13 +5509,13 @@ text	Permanently enchant a Melee Weapon to add {1} to Intellect.	Fortryller perm
 text	Permanently enchant a Melee Weapon to add {1} to Spirit.	Fortryller permanent et Nærkampsvåben, så det giver {1} Ånd.
 text	Permanently enchant a Melee Weapon to add {1} to Strength.	Fortryller permanent et Nærkampsvåben, så det giver {1} Styrke.
 text	Permanently enchant a Melee Weapon to do 1 additional point of damage.	Fortryller permanent et Nærkampsvåben, så det gør 1 ekstra skade.
-text	Permanently enchant a Melee Weapon to do 2 additional points of damage to Beasts.	Fortryller permanent et Nærkampsvåben, så det gør 2 ekstra skade mod Dyr.
+text	Permanently enchant a Melee Weapon to do 2 additional points of damage to Beasts.	Fortryller permanent et Nærkampsvåben, så det gør 2 ekstra skade mod Bæster.
 text	Permanently enchant a Melee Weapon to do 2 additional points of damage.	Fortryller permanent et Nærkampsvåben, så det gør 2 ekstra skade.
 text	Permanently enchant a Melee Weapon to do 3 additional points of damage.	Fortryller permanent et Nærkampsvåben, så det gør 3 ekstra skade.
 text	Permanently enchant a Melee Weapon to do 4 additional points of damage.	Fortryller permanent et Nærkampsvåben, så det gør 4 ekstra skade.
 text	Permanently enchant a Melee Weapon to do 5 additional points of damage.	Fortryller permanent et Nærkampsvåben, så det gør 5 ekstra skade.
 text	Permanently enchant a Melee Weapon to do 6 additional damage against Elementals.	Fortryller permanent et Nærkampsvåben, så det gør 6 ekstra skade mod Elementarer.
-text	Permanently enchant a Melee Weapon to do 6 additional points of damage to Beasts.	Fortryller permanent et Nærkampsvåben, så det gør 6 ekstra skade mod Dyr.
+text	Permanently enchant a Melee Weapon to do 6 additional points of damage to Beasts.	Fortryller permanent et Nærkampsvåben, så det gør 6 ekstra skade mod Bæster.
 text	Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by {1}% for {2}.	Fortryller permanent et Nærkampsvåben, så det har en chance for at give Indsigt, når du kaster en trolddom, og øge Ånd med {1}% i {2}.
 text	Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants {1}% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.	Fortryller permanent et Nærkampsvåben, så det har en chance for at udløse Åbenbaring, når en ikke-periodisk trolddom ikke rammer kritisk. Åbenbaring giver {1}% større chance for kritisk slag med den næste ikke-periodiske trolddom. Åbenbarings chance for at blive udløst mindskes, jo højere din chance for kritisk slag er.
 text	Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for {1}% of your maximum health. Cannot occur more often than once every {2} sec.	Fortryller permanent et Nærkampsvåben, så det udløser Bedring, når du bliver Pareret eller Undveget, og helbreder dig for {1}% af dit maksimale liv. Kan ikke ske oftere end én gang hvert {2}. sek.
@@ -5795,7 +5795,7 @@ text	Place upon the skull stone near the Mausoleum in Brill.	Placeres på kranie
 text	Place within the Viewing Room of the Scholomance.	Placeres i Viewing Room i Scholomance.
 text	Places Arcanite Buoy at the Swirling Maelstrom in the Bay of Storms. This should coax Maws out of his minnow disguise. Hopefully, you brought some friends!	Placerer Arcanite Buoy ved Swirling Maelstrom i Bay of Storms. Det burde lokke Maws ud af hans elritseforklædning. Forhåbentlig har du taget nogle venner med!
 text	Places Ectoplasmic Distiller on the ground, allowing Ectoplasm to be gathered.   Requires Goblin Rocket Fuel.	Placerer Ectoplasmic Distiller på jorden, så Ectoplasm kan indsamles.   Kræver Goblin Rocket Fuel.
-text	Places a Field Guide that allows players to read it and gain Track Beasts, and provides all the benefits of a Camp Chair. Requires a Campfire nearby. \n\nMay be placed over a Camp Chair to replace it. All camping features share a cooldown of {1}.	Placerer en Field Guide, som spillere kan læse for at få Spor Dyr, og giver alle fordelene ved en Camp Chair. Kræver et Campfire i nærheden. \n\nKan placeres over en Camp Chair for at erstatte den. Alle lejrfunktioner deler en nedkøling på {1}.
+text	Places a Field Guide that allows players to read it and gain Track Beasts, and provides all the benefits of a Camp Chair. Requires a Campfire nearby. \n\nMay be placed over a Camp Chair to replace it. All camping features share a cooldown of {1}.	Placerer en Field Guide, som spillere kan læse for at få Spor Bæster, og giver alle fordelene ved en Camp Chair. Kræver et Campfire i nærheden. \n\nKan placeres over en Camp Chair for at erstatte den. Alle lejrfunktioner deler en nedkøling på {1}.
 text	Places a Fishing Hut that grants the ability to catch rare fish for {1}, provides Fishing Skill lures, and provides all of the benefits of a Fish Bowl. Requires a Campfire nearby.\n\nMay be placed over a Fish Bowl to replace it. All camping features share a cooldown of {2}.	Placerer en Fishing Hut, der giver evnen til at fange sjældne fisk i {1}, giver agn, der øger Fiskerifærdighed og giver alle fordelene ved en Fish Bowl. Kræver et Campfire i nærheden.\n\nKan placeres over en Fish Bowl for at erstatte den. Alle lejrfunktioner deler en nedkøling på {2}.
 text	Places a Fishing Rack that grants the ability to catch uncommon fish for {1}, provides Fishing Skill lures, and provides all of the benefits of a Fish Bowl. Requires a Campfire nearby.\n\nMay be placed over a Fish Bowl to replace it. All camping features share a cooldown of {2}.	Placerer en Fishing Rack, der giver evnen til at fange ualmindelige fisk i {1}, giver agn, der øger Fiskerifærdighed og giver alle fordelene ved en Fish Bowl. Kræver et Campfire i nærheden.\n\nKan placeres over en Fish Bowl for at erstatte den. Alle lejrfunktioner deler en nedkøling på {2}.
 text	Places a Greenhouse that will grow herbs over time from seeds planted, and provides all of the benefits of an Incense Candle. Requires a Campfire nearby. \n\nMay be placed over an Incense Candle to replace it. All camping features share a cooldown of {1}.	Placerer et Greenhouse, der med tiden dyrker urter fra plantede frø, og giver alle fordelene ved et Incense Candle. Kræver et Campfire i nærheden. \n\nKan placeres over et Incense Candle for at erstatte det. Alle lejrfunktioner deler en nedkøling på {1}.
@@ -6622,16 +6622,16 @@ text	Wounds the target, causing them to bleed for {1} damage over {2}.	Sårer m�
 text	You attack all nearby enemies for {1} causing weapon damage plus an additional {2} every {3} sec.	Du angriber alle fjender i nærheden i {1} og gør våbenskade plus yderligere {2} hvert {3}. sek.
 text	You turn to stone, protecting you from all physical attacks and spells for {1}, but during that time you cannot attack, move or cast spells. You can only have the effect of one flask at a time.	Du bliver til sten, som beskytter dig mod alle fysiske angreb og trolddomme i {1}, men i den tid kan du ikke angribe, bevæge dig eller kaste trolddomme. Du kan kun have effekten af én flaske ad gangen.
 text	You're in luck!  Throw into a cluster launcher!	Du er heldig!  Kastes i en klyngeaffyrer!
-text	Your Tame Beast ability also works on adders (as companion pet)	Din evne Tæm Dyr virker også på hugorme (som følgesvend)
-text	Your Tame Beast ability also works on deer (as companion pet)	Din evne Tæm Dyr virker også på hjorte (som følgesvend)
-text	Your Tame Beast ability also works on prairie dogs (as companion pet)	Din evne Tæm Dyr virker også på præriehunde (som følgesvend)
-text	Your Tame Beast ability also works on rabbits (as companion pet)	Din evne Tæm Dyr virker også på kaniner (som følgesvend)
+text	Your Tame Beast ability also works on adders (as companion pet)	Din evne Tæm Bæst virker også på hugorme (som følgesvend)
+text	Your Tame Beast ability also works on deer (as companion pet)	Din evne Tæm Bæst virker også på hjorte (som følgesvend)
+text	Your Tame Beast ability also works on prairie dogs (as companion pet)	Din evne Tæm Bæst virker også på præriehunde (som følgesvend)
+text	Your Tame Beast ability also works on rabbits (as companion pet)	Din evne Tæm Bæst virker også på kaniner (som følgesvend)
 text	Your attacks have a high chance to poison the target for {1} Nature damage every {2} sec for {3}.	Dine angreb har stor chance for at forgifte målet for {1} Naturskade hvert {2}. sek i {3}.
 text	Your attacks ignore {1} of your enemies' armor for {2}. This effect stacks up to 3 times.	Dine angreb ignorerer {1} af dine fjenders rustning i {2}. Effekten stables op til 3 gange.
 text	Your magical heals provide the target with a shield that absorbs damage equal to 15% of the amount healed for {1}.	Dine magiske helbredelser giver målet et skjold, der opsuger skade svarende til 15% af den helbredte mængde i {1}.
 text	Your next 5 damage or healing spells cast within 20 seconds will grant a bonus of up to 40 damage and up to 75 healing, stacking up to 5 times. Expires after 6 damage or healing spells or 20 seconds, whichever occurs first. 	Dine næste 5 skades- eller helbredelsestrolddomme inden for 20 sekunder giver en bonus på op til 40 skade og op til 75 helbredelse, der stables op til 5 gange. Udløber efter 6 skades- eller helbredelsestrolddomme eller 20 sekunder, alt efter hvad der sker først. 
 text	Your next Soul Shard consuming spell cost no Soul Shards to cast.	Din næste trolddom, der forbruger Sjælesplinter, koster ingen Sjælesplinter at kaste.
-text	Your next melee or ranged attack within {1} will Root the target for {2}. The duration of this effect is doubled if the target was moving. Only works against Beasts.	Dit næste nærkamps- eller skydevåbenangreb inden for {1} Gror målet fast i {2}. Effektens varighed fordobles, hvis målet var i bevægelse. Virker kun mod Dyr.
+text	Your next melee or ranged attack within {1} will Root the target for {2}. The duration of this effect is doubled if the target was moving. Only works against Beasts.	Dit næste nærkamps- eller skydevåbenangreb inden for {1} Gror målet fast i {2}. Effektens varighed fordobles, hvis målet var i bevægelse. Virker kun mod Bæster.
 text	Your next regular melee attack made within {1} deals Arcane damage equal to {2} times your spell power, and puts the target to sleep for {3}.	Dit næste almindelige nærkampsangreb inden for {1} gør Arkanskade svarende til {2} gange din trolddomskraft og får målet til at sove i {3}.
 text	Your next {1} Shots or melee abilities within {2} do not incur a cooldown.	Dine næste {1} Skud eller nærkampsevner inden for {2} udløser ingen nedkøling.
 text	Your pet's next attack is guaranteed to critically strike if that attack is capable of striking critically.	Dit kæledyrs næste angreb bliver med sikkerhed et kritisk slag, hvis angrebet kan ramme kritisk.

@@ -203,7 +203,7 @@ ns.UNIT_WORDS = {
   Skyborne = "Himmelbåren", ["High Order Skyborne"] = "Himmelbåren af Den Høje Orden", ["Windshaper Skyborne"] = "Vindformer-Himmelbåren",
   Warrior = "Kriger", Paladin = "Paladin", Hunter = "Jæger", Rogue = "Skurk", Priest = "Præst",
   Shaman = "Shaman", Mage = "Magiker", Warlock = "Heksemester", Druid = "Druide",
-  Beast = "Dyr", Humanoid = "Menneskelignende", Demon = "Dæmon", Elemental = "Elementar", Dragonkin = "Drageæt",
+  Beast = "Bæst", Humanoid = "Menneskelignende", Demon = "Dæmon", Elemental = "Elementar", Dragonkin = "Drageæt",
   Giant = "Kæmpe", Mechanical = "Mekanisk", Critter = "Smådyr", Totem = "Totem", ["Not specified"] = "Ukendt",
   ["Non-combat Pet"] = "Fredeligt Kæledyr", ["Wild Pet"] = "Vildt Kæledyr",
 }
@@ -470,7 +470,7 @@ ns.TREE_NAMES = {
   Balance = "Balance", Feral = "Vildskab", ["Feral Combat"] = "Vildskab", Restoration = "Genopretning",
   Arms = "Våben", Fury = "Raseri", Protection = "Beskyttelse",
   Assassination = "Snigmord", Combat = "Kamp", Subtlety = "Finesse",
-  ["Beast Mastery"] = "Dyrebeherskelse", Marksmanship = "Skyttekunst", Survival = "Overlevelse",
+  ["Beast Mastery"] = "Bæstebeherskelse", Marksmanship = "Skyttekunst", Survival = "Overlevelse",
   Discipline = "Disciplin", Holy = "Hellig", Shadow = "Skygge", ["Shadow Magic"] = "Skyggemagi",
   Retribution = "Gengældelse",
   Affliction = "Plage", Demonology = "Dæmonologi", Destruction = "Ødelæggelse",
@@ -549,8 +549,8 @@ L.TOOLTIP_ITEM_STAT_AP_VS_DRAGONKIN_INCREASE = { en = "Equip: +%1$d Attack Power
 L.TOOLTIP_ITEM_STAT_SD_VS_DRAGONKIN_INCREASE = { en = "Equip: Increases damage done to Dragonkin by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Drageæt fra trolddomme og magiske effekter med op til %1$d." }
 L.TOOLTIP_ITEM_STAT_AP_VS_GIANT_INCREASE = { en = "Equip: +%1$d Attack Power against Giants.", da = "Påtaget: +%1$d Angrebskraft mod Kæmper." }
 L.TOOLTIP_ITEM_STAT_SD_VS_GIANT_INCREASE = { en = "Equip: Increases damage done to Giants by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Kæmper fra trolddomme og magiske effekter med op til %1$d." }
-L.TOOLTIP_ITEM_STAT_AP_VS_BEAST_INCREASE = { en = "Equip: +%1$d Attack Power against Beasts.", da = "Påtaget: +%1$d Angrebskraft mod Dyr." }
-L.TOOLTIP_ITEM_STAT_SD_VS_BEAST_INCREASE = { en = "Equip: Increases damage done to Beasts by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Dyr fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_BEAST_INCREASE = { en = "Equip: +%1$d Attack Power against Beasts.", da = "Påtaget: +%1$d Angrebskraft mod Bæster." }
+L.TOOLTIP_ITEM_STAT_SD_VS_BEAST_INCREASE = { en = "Equip: Increases damage done to Beasts by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Bæster fra trolddomme og magiske effekter med op til %1$d." }
 L.TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_INCREASE = { en = "Equip: +%1$d Attack Power against Mechanical units.", da = "Påtaget: +%1$d Angrebskraft mod Mekaniske væsner." }
 L.TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_INCREASE = { en = "Equip: Increases damage done to Mechanical units by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Mekaniske væsner fra trolddomme og magiske effekter med op til %1$d." }
 
