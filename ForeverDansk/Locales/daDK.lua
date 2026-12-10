@@ -235,7 +235,7 @@ ns.NPC_TITLES = {
   ["Blacksmithing Supplies"] = "Smedeforsyninger", ["Cooking Supplies"] = "Madlavningsforsyninger",
   ["Enchanting Supplies"] = "Fortryllelsesforsyninger", ["Engineering Supplies"] = "Ingeniørforsyninger",
   ["Fishing Supplies"] = "Fiskeriforsyninger", ["Leatherworking Supplies"] = "Læderforsyninger",
-  ["Tailoring Supplies"] = "Skrædderforsyninger",
+  ["Tailoring Supplies"] = "Skrædderforsyninger", ["Fishing Supplier"] = "Fiskegrejshandler",
 }
 
 -- Micro menu button tooltips
