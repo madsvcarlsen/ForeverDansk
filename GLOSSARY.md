@@ -84,6 +84,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Quest | Hverv | Quest Log: Hvervbog |
 | Racial | Raceevne | Racial Passive: Passiv Raceevne |
 | Rage | Raseri | |
+| Restore(s) | Gendanne(r) | health, mana and other resources; Restoration (the talent tree) is Genopretning |
 | Raid | Togt | Raid Group: togtgruppe |
 | Raid Boss | Togtboss | Flertal: togtbosser |
 | Ranged | Skydevåben | |

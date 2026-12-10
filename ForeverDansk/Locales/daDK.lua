@@ -416,12 +416,12 @@ L.ITEM_MOD_SPELL_HEALING_DONE = { en = "Increases healing done by magical spells
 L.ITEM_MOD_SPELL_DAMAGE_DONE = { en = "Increases damage done by magical spells and effects by up to %s.", da = "Øger skade fra trolddomme og magiske effekter med op til %s." }
 L.ITEM_MOD_ATTACK_POWER = { en = "Increases attack power by %s.", da = "Øger angrebskraft med %s." }
 L.ITEM_MOD_RANGED_ATTACK_POWER = { en = "Increases ranged attack power by %s.", da = "Øger skydekraft med %s." }
-L.ITEM_MOD_MANA_REGENERATION = { en = "Restores %s mana per 5 sec.", da = "Genopretter %s mana pr. 5 sek." }
+L.ITEM_MOD_MANA_REGENERATION = { en = "Restores %s mana per 5 sec.", da = "Gendanner %s mana pr. 5 sek." }
 L.ITEM_MOD_FERAL_ATTACK_POWER = { en = "Increases attack power by %s in Cat, Bear, Dire Bear, and Moonkin forms only.", da = "Øger angrebskraft med %s, kun i Katte-, Bjørne-, Urbjørne- og Månevæsenham." }
 L.ITEM_MOD_ARMOR_PENETRATION_RATING = { en = "Increases your armor piercing by %s.", da = "Øger din pansergennemboring med %s." }
 L.ITEM_MOD_SPELL_POWER = { en = "Increases spell power by %s.", da = "Øger trolddomskraft med %s." }
-L.ITEM_MOD_HEALTH_REGENERATION = { en = "Restores %s health per 5 sec.", da = "Genopretter %s liv pr. 5 sek." }
-L.ITEM_MOD_HEALTH_REGEN = { en = "Restores %s health per 5 sec.", da = "Genopretter %s liv pr. 5 sek." }
+L.ITEM_MOD_HEALTH_REGENERATION = { en = "Restores %s health per 5 sec.", da = "Gendanner %s liv pr. 5 sek." }
+L.ITEM_MOD_HEALTH_REGEN = { en = "Restores %s health per 5 sec.", da = "Gendanner %s liv pr. 5 sek." }
 L.ITEM_MOD_SPELL_PENETRATION = { en = "Increases spell piercing by %s.", da = "Øger magigennemboring med %s." }
 L.ITEM_MOD_BLOCK_VALUE = { en = "Increases the block value of your shield by %s.", da = "Øger dit skjolds blokeringsværdi med %s." }
 L.ITEM_MOD_EXTRA_ARMOR = { en = "Increases your armor by %s.", da = "Øger din rustning med %s." }
@@ -484,8 +484,8 @@ L.TOOLTIP_ITEM_STAT_SPELL_DAMAGE_INCREASE = { en = "Equip: Increases damage done
 L.TOOLTIP_ITEM_STAT_WEAPON_DAMAGE_INCREASE = { en = "Equip: +%1$d Weapon Damage.", da = "Påtaget: +%1$d Våbenskade." }
 L.TOOLTIP_ITEM_STAT_HIT_PERCENT_INCREASE = { en = "Equip: Improves your chance to hit by %1$.1f%%.", da = "Påtaget: Øger din træfsikkerhed med %1$.1f%%." }
 L.TOOLTIP_ITEM_STAT_CRIT_PERCENT_INCREASE = { en = "Equip: Improves your chance to get a critical strike by %1$.1f%%.", da = "Påtaget: Øger din chance for kritisk slag med %1$.1f%%." }
-L.TOOLTIP_ITEM_STAT_MANA_REGEN_INCREASE = { en = "Equip: Restores %1$d Mana per 5 sec.", da = "Påtaget: Genopretter %1$d Mana pr. 5 sek." }
-L.TOOLTIP_ITEM_STAT_HEALTH_REGEN_INCREASE = { en = "Equip: Restores %1$d Health per 5 sec.", da = "Påtaget: Genopretter %1$d Liv pr. 5 sek." }
+L.TOOLTIP_ITEM_STAT_MANA_REGEN_INCREASE = { en = "Equip: Restores %1$d Mana per 5 sec.", da = "Påtaget: Gendanner %1$d Mana pr. 5 sek." }
+L.TOOLTIP_ITEM_STAT_HEALTH_REGEN_INCREASE = { en = "Equip: Restores %1$d Health per 5 sec.", da = "Påtaget: Gendanner %1$d Liv pr. 5 sek." }
 L.TOOLTIP_ITEM_STAT_DEFENSE_INCREASE = { en = "Equip: Increased Defense +%1$d.", da = "Påtaget: Øget Forsvar +%1$d." }
 L.TOOLTIP_ITEM_STAT_BLOCK_VALUE_INCREASE = { en = "Equip: Increases the Block Value of your shield by %1$d.", da = "Påtaget: Øger dit skjolds Blokeringsværdi med %1$d." }
 L.TOOLTIP_ITEM_STAT_BLOCK_CHANCE_INCREASE = { en = "Equip: Increases your chance to Block attacks with a shield by %1$.1f%%.", da = "Påtaget: Øger din chance for at Blokere angreb med et skjold med %1$.1f%%." }
