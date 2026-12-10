@@ -1,7 +1,7 @@
 {
   "extraKnownMarketplaces": {
     "wow-addon-api-agents": {
-      "source": { "source": "github", "repo": "JBurlison/WoWAddonAPIAgents" }
+      "source": { "source": "github", "repo": "madsvcarlsen/WoWAddonAPIAgents" }
     }
   },
   "enabledPlugins": {
