@@ -8,6 +8,14 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 - Must be free. Code reused from `zyaga/wow-forever-japanese` (GPL-2.0) makes this project GPL-2.0.
 - Never assign Blizzard globals (`_G.X = ...`) or replace Blizzard functions: it taints secure code on Forever.
 
+## Commands
+- Verify: `make check` (runs `tests/*_test.lua` with LuaJIT against a stubbed client).
+- Install into the game: `make install` copies `ForeverDansk/` to `$(WOW_DIR)/Interface/AddOns/ForeverDansk`. Override the game folder with `make install WOW_DIR=...`.
+
+## Layout
+- `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ... }`. `en` is the English for the current build; a key whose live English differs stays English.
+- `ForeverDansk/Windows/*.lua`: one file per translated window, with the keys it uses. Each file is listed in the TOC.
+
 ## Skills
 - The `wow-addon-dev` plugin is enabled in `.claude/settings.json` from the fork `madsvcarlsen/WoWAddonAPIAgents` of `JBurlison/WoWAddonAPIAgents`. Use its `wow-client-targets` and `wow-api-index` skills with the `forever` target for API questions.
 - To advance the fork's Forever snapshot: in a fork checkout run `npm run check:upstream`, copy the `forever` candidate from `.cache/upstream-report.json` into `plugins/wow-addon-dev/skills/wow-client-targets/references/targets.json`, run `node scripts/prepare-api-sources.mjs` and `node scripts/generate-api-references.mjs`, assign new files in `config/api-owners.json`, update the build rows in `CURRENT-REFERENCES.md`, `RETAIL-BASELINE.md` and `SOURCE-EVIDENCE.md`, run `npm run version:bump -- patch`, `npm run build`, `npm run check` and `npm test`, then open a PR in the fork. Sync upstream with `gh repo sync madsvcarlsen/WoWAddonAPIAgents`.

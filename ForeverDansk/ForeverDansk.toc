@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: ForeverDansk
+## Notes: Viser standardbrugerfladen på dansk.
+## Version: 0.1.0
+
+Core.lua
+Locales/daDK.lua
+Windows/GameMenu.lua
