@@ -635,3 +635,7 @@ L.TRAIN = { en = "Train", da = "Træn" }
 L.FILTERS = { en = "Filters", da = "Filtre" }
 L.SETTINGS = { en = "Settings", da = "Indstillinger" }
 L.TRAINING_POINTS = { en = "Training Points: %s", da = "Træningspoint: %s" }
+
+-- Trade window
+L.TRADE = { en = "Trade", da = "Handl" }
+L.TRADEFRAME_ENCHANT_SLOT_LABEL = { en = "Will not be traded", da = "Bliver ikke handlet" }
