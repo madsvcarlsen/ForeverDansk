@@ -16,9 +16,9 @@ function hooksecurefunc(t, name, post)
   t[name] = function(...) orig(...); post(...) end
 end
 
-MAINMENU_BUTTON, GAMEMENU_OPTIONS, MACROS, LOG_OUT, EXIT_GAME, RETURN_TO_GAME =
-  "Game Menu", "Options", "Macros", "Log Out", "Exit Game", "Return to Game"
-ADDONS = "Add-ons" -- changed by a patch: must stay English
+MAINMENU_BUTTON, GAMEMENU_OPTIONS, ADDONS, LOG_OUT, EXIT_GAME, RETURN_TO_GAME =
+  "Game Menu", "Options", "AddOns", "Log Out", "Exit Game", "Return to Game"
+MACROS = "Macro list" -- changed by a patch: must stay English
 
 local buttons = {}
 GameMenuFrame = {
@@ -43,8 +43,8 @@ assert(GameMenuFrame.Header.Text.text == "Spilmenu")
 
 GameMenuFrame:InitButtons()
 assert(buttons[1].text == "Indstillinger")
-assert(buttons[2].text == "Add-ons", "stale English stays untranslated")
-assert(buttons[3].text == "Makroer")
+assert(buttons[2].text == "AddOns", "AddOns stays English")
+assert(buttons[3].text == "Macro list", "stale English stays untranslated")
 assert(buttons[4].text == secret, "secret text is not touched")
 assert(buttons[5].text == "Tilbage til spillet")
 
