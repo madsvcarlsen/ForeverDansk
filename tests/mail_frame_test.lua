@@ -10,6 +10,8 @@ MailFrameTab1, MailFrameTab2 = region(INBOX), region(SENDMAIL)
 local toLabel = region(MAIL_TO_LABEL)
 SendMailNameEditBox = { GetRegions = function() return {}, toLabel end }
 SendMailMoneyText = region(AMOUNT_TO_SEND)
+SEND_MONEY = "Send Money"
+SendMailSendMoneyButtonText = region(SEND_MONEY)
 OpenMailDeleteButton = region(DELETE)
 OpenMailFrame = { Update = function() OpenMailDeleteButton:SetText(MAIL_RETURN) end }
 OpenAllMail = region(OPEN_ALL_MAIL_BUTTON)
@@ -23,6 +25,7 @@ client.loadAddOn("Blizzard_MailFrame")
 
 assert(MailFrameTab2.text == "Send Post")
 assert(toLabel.text == "Til:")
+assert(SendMailSendMoneyButtonText.text == "Send Penge")
 assert(OpenAllMail.text == "Åbn Alle")
 MailFrameTab_OnClick(nil, 2)
 assert(title.text == "Send Post")

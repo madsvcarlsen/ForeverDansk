@@ -12,6 +12,8 @@ local function translateService(button)
   end
   local n = rankDa and sub and not (issecretvalue and issecretvalue(sub)) and sub:match("^%(" .. rankEn .. " (%d+)%)$")
   if n then button.nameSubText:SetText(("(%s %s)"):format(rankDa, n)) end
+  -- Blizzard sized the name to the English text before this post-hook ran.
+  if button.UpdateNameWidth then button:UpdateNameWidth() end
 end
 
 ns.onAddOnLoaded("Blizzard_TrainerUI", function()

@@ -21,4 +21,6 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
   for _, button in ipairs({ MerchantRepairAllButton, MerchantRepairItemButton, MerchantGuildBankRepairButton, MerchantSellAllJunkButton }) do
     ns.tooltipOwner(button, tips)
   end
+  -- This button's OnEnter shows the tooltip with SetText alone, which does not call the hooked Show.
+  MerchantRepairItemButton:HookScript("OnEnter", function() GameTooltip:Show() end)
 end)

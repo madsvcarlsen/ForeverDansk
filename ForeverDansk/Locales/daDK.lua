@@ -638,4 +638,4 @@ L.TRAINING_POINTS = { en = "Training Points: %s", da = "Træningspoint: %s" }
 
 -- Trade window
 L.TRADE = { en = "Trade", da = "Handl" }
-L.TRADEFRAME_ENCHANT_SLOT_LABEL = { en = "Will not be traded", da = "Bliver ikke handlet" }
+L.TRADEFRAME_ENCHANT_SLOT_LABEL = { en = "Will not be traded", da = "Bliver ikke byttet" }

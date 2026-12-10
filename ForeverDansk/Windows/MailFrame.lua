@@ -16,8 +16,8 @@ ns.onAddOnLoaded("Blizzard_MailFrame", function()
     end
   end
 
-  translateAll(MailFrameTab1, MailFrameTab2, SendMailCancelButton, SendMailMailButton, SendMailMoneyText, OpenMailSenderLabel,
-    OpenMailSubjectLabel, OpenMailReportSpamButton, OpenMailCancelButton, OpenMailReplyButton, OpenAllMail)
+  translateAll(MailFrameTab1, MailFrameTab2, SendMailCancelButton, SendMailMailButton, SendMailMoneyText, SendMailSendMoneyButtonText,
+    OpenMailSenderLabel, OpenMailSubjectLabel, OpenMailReportSpamButton, OpenMailCancelButton, OpenMailReplyButton, OpenAllMail)
   local inbox = InboxFrame or {}
   for _, frame in ipairs({ SendMailNameEditBox, SendMailCostMoneyFrame, SendMailSubjectEditBox, SendMailMoneyButton, inbox.PrevPageButton, inbox.NextPageButton }) do
     ns.translateLabels(frame, translate)

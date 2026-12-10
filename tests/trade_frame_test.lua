@@ -11,5 +11,5 @@ client.loadAddOn("Blizzard_UIPanels_Game")
 
 assert(TradeFrameTradeButton.text == "Handl")
 assert(TradeFrameCancelButton.text == "Annuller")
-assert(TradeFramePlayerEnchantText.text == "Bliver ikke handlet")
+assert(TradeFramePlayerEnchantText.text == "Bliver ikke byttet")
 print("ok trade frame")
