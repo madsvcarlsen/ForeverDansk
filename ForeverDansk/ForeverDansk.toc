@@ -8,6 +8,7 @@ Core.lua
 Locales/daDK.lua
 Locales/Spells_daDK.lua
 Locales/Pages_daDK.lua
+Locales/Items_daDK.lua
 Windows/GameMenu.lua
 Windows/CharacterStats.lua
 Windows/CharacterPages.lua
@@ -19,6 +20,7 @@ Windows/SpellTooltip.lua
 Windows/TalentFrame.lua
 Windows/QuestFrame.lua
 Windows/MerchantFrame.lua
+Windows/LootFrame.lua
 Windows/MailFrame.lua
 Windows/FriendsFrame.lua
 Windows/QuestLog.lua

@@ -13,9 +13,20 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
   ns.translateLabels(MerchantPrevPageButton, translate)
   ns.translateLabels(MerchantNextPageButton, translate)
 
-  hooksecurefunc("MerchantFrame_UpdateMerchantInfo", function() translate(MerchantPageText) end)
+  local function itemNames()
+    for i = 1, MERCHANT_ITEMS_PER_PAGE or 12 do
+      ns.translate(_G["MerchantItem" .. i .. "Name"], ns.ITEM_NAMES)
+    end
+  end
+  hooksecurefunc("MerchantFrame_UpdateMerchantInfo", function()
+    translate(MerchantPageText)
+    itemNames()
+  end)
   -- Only the buyback page has a fixed title; the merchant page shows the NPC's name.
-  hooksecurefunc("MerchantFrame_UpdateBuybackInfo", function() translate(MerchantFrame:GetTitleText()) end)
+  hooksecurefunc("MerchantFrame_UpdateBuybackInfo", function()
+    translate(MerchantFrame:GetTitleText())
+    itemNames()
+  end)
 
   local tips = ns.lookup(TOOLTIP_KEYS)
   for _, button in ipairs({ MerchantRepairAllButton, MerchantRepairItemButton, MerchantGuildBankRepairButton, MerchantSellAllJunkButton }) do

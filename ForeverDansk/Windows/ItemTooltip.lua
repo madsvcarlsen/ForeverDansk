@@ -131,7 +131,11 @@ if TooltipDataProcessor and Enum.TooltipDataType then
   TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Item, function(tooltip)
     local name = tooltip:GetName()
     if not name or ns.showEnglish() then return end
-    -- Line 1 is the item's name.
+    local title = _G[name .. "TextLeft1"]
+    local text = title and title:GetText()
+    if text and not (issecretvalue and issecretvalue(text)) and ns.ITEM_NAMES[text] then
+      title:SetText(ns.ITEM_NAMES[text])
+    end
     for i = 2, tooltip:NumLines() do
       for _, side in ipairs({ "Left", "Right" }) do
         local line = _G[name .. "Text" .. side .. i]

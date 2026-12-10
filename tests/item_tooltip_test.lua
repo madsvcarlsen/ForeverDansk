@@ -17,7 +17,8 @@ ITEM_MOD_AXES, ITEM_MOD_FIRE_PENETRATION = "Increases axes skill by %s.", "Incre
 local postCall
 Enum = { TooltipDataType = { Item = 0 } }
 TooltipDataProcessor = { AddTooltipPostCall = function(kind, fn) if kind == Enum.TooltipDataType.Item then postCall = fn end end }
-client.load("Windows/ItemTooltip.lua")
+local ns = client.load("Windows/ItemTooltip.lua")
+ns.ITEM_NAMES["Minor Healing Potion"] = "Ringe Helbredende Drik"
 
 local function show(rows)
   local tip = { NumLines = function() return #rows end, GetName = function() return "Tip" end }
@@ -38,7 +39,7 @@ local get = show({
   { "Equip: Increases damage and healing done by magical spells and effects by up to 2." },
   { "Equip: Improves your chance to get a critical strike by 1.0%." },
 })
-assert(get(1, 1) == "Chest", "the item name is untouched")
+assert(get(1, 1) == "Chest", "an unknown item name is untouched")
 assert(get(2, 1) == "Bindes, når den tages på", get(2, 1))
 assert(get(3, 1) == "Bryst" and get(3, 2) == "Læder", get(3, 2))
 assert(get(4, 1) == "120 Rustning", get(4, 1))
@@ -76,4 +77,6 @@ assert(get(3, 1) == "Large Seaforium Charge", get(3, 1))
 assert(get(4, 1):sub(1, 6) == "Brug: ", get(4, 1))
 get = show({ { "Potion" }, { "Sell Price: 2 43" } })
 assert(get(2, 1) == "Salgspris: 2 43", get(2, 1))
+get = show({ { "Minor Healing Potion" } })
+assert(get(1, 1) == "Ringe Helbredende Drik", get(1, 1))
 print("ok item tooltip")

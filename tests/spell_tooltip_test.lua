@@ -62,4 +62,6 @@ function IsAltKeyDown() return true end
 get = show({ { "Fireball", "Rank 3" } })
 assert(get(1) == "Fireball" and get(1, 2) == "Rank 3", get(1))
 IsAltKeyDown = nil
+get = show({ { "Stealth", "Magic" } })
+assert(get(1) == "Snigen" and get(1, 2) == "Magi", get(1, 2))
 print("ok spell tooltip")

@@ -12,13 +12,16 @@ MerchantFrame = { GetTitleText = function() return title end }
 MerchantFrameTab1, MerchantFrameTab2 = region(MERCHANT), region(BUYBACK)
 MerchantPrevPageButton, MerchantNextPageButton = button(region(PREV)), button(region("Weiter"))
 MerchantPageText = region("")
+MERCHANT_ITEMS_PER_PAGE = 2
+MerchantItem1Name, MerchantItem2Name = region("Minor Healing Potion"), region("Thunderfury")
 MerchantRepairAllButton = {}
 MerchantRepairItemButton = {}
 function MerchantRepairItemButton:HookScript(_, fn) self.onEnter = fn end
 function MerchantFrame_UpdateMerchantInfo() title:SetText("Bob"); MerchantPageText:SetText("Page 2 of 3") end
 function MerchantFrame_UpdateBuybackInfo() title:SetText(MERCHANT_BUYBACK) end
 
-client.load("Windows/MerchantFrame.lua")
+local ns = client.load("Windows/MerchantFrame.lua")
+ns.ITEM_NAMES["Minor Healing Potion"] = "Ringe Helbredende Drik"
 client.loadAddOn("Blizzard_UIPanels_Game")
 
 assert(MerchantFrameTab1.text == "Købmand")
@@ -28,6 +31,7 @@ assert(MerchantPrevPageButton.label.text == "Forrige")
 MerchantFrame_UpdateMerchantInfo()
 assert(MerchantPageText.text == "Side 2 af 3", MerchantPageText.text)
 assert(title.text == "Bob", "the merchant's name stays")
+assert(MerchantItem1Name.text == "Ringe Helbredende Drik" and MerchantItem2Name.text == "Thunderfury", MerchantItem1Name.text)
 MerchantFrame_UpdateBuybackInfo()
 assert(title.text == "Tilbagekøb")
 
