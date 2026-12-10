@@ -41,7 +41,7 @@ local tip = { GetName = function() return "TalentTip" end, NumLines = function()
 created(nil, tip)
 assert(lines[1].text == "Ildkugle", lines[1].text)
 assert(lines[2].text == "Rang 1/5", lines[2].text)
-assert(lines[3].text == "Brug 5 point mere på Arkantalenter", lines[3].text)
+assert(lines[3].text == "Brug 5 point mere på talenter i Arkan", lines[3].text)
 assert(lines[4].text == "Klik for at lære", lines[4].text)
 assert(lines[5].text == "Kræver alle foregående talenter", lines[5].text)
 

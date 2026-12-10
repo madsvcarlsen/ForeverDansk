@@ -13,7 +13,7 @@ import re
 import sys
 
 # A value the client fills in: ${...}, $?cond[A][B] with no words in A or B, $/1000;S1, $<name>, $l..;, $g..;, $123s1, $d.
-VALUE = re.compile(r"\$\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}|\$\?[^\[]*\[[^\]]*\]\[[^\]]*\]|\$/\d+;\w+|\$<\w+>|\$[lgLG][^;]*;|\$\d*[a-zA-Z]+\d*")
+VALUE = re.compile(r"\$\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}(?:\.\d)?|\$\?[^\[]*\[[^\]]*\]\[[^\]]*\]|\$/\d+;\w+|\$<\w+>|\$[lgLG][^;]*;|\$\d*[a-zA-Z]+\d*")
 WORDS = re.compile(r"[A-Za-z]{2,}")
 
 
@@ -56,6 +56,20 @@ def linked(ids, spells, effects):
     return out
 
 
+def talents(lines, rows):
+    """Spells and override texts of the talent trees that belong to the skill lines `lines`."""
+    trees = {r["TraitTreeID"] for r in rows("SkillLineXTraitTree") if r["SkillLineID"] in lines}
+    nodes = {r["ID"] for r in rows("TraitNode") if r["TraitTreeID"] in trees}
+    entries = {r["TraitNodeEntryID"] for r in rows("TraitNodeXTraitNodeEntry") if r["TraitNodeID"] in nodes}
+    definitions = {r["TraitDefinitionID"] for r in rows("TraitNodeEntry") if r["ID"] in entries}
+    spells, overrides = set(), []
+    for r in rows("TraitDefinition"):
+        if r["ID"] in definitions:
+            spells.update(i for i in (r["SpellID"], r["VisibleSpellID"]) if i and i != "0")
+            overrides += [("name", r["OverrideName_lang"]), ("text", r["OverrideDescription_lang"])]
+    return spells, [(kind, text) for kind, text in overrides if text]
+
+
 def list_rows(db2, lines):
     def rows(name):
         return csv.DictReader(open(os.path.join(db2, name + ".csv"), encoding="utf-8"))
@@ -64,6 +78,12 @@ def list_rows(db2, lines):
     spells = {r["ID"]: r for r in rows("Spell")}
     seen = {}
     abilities = {r["Spell"] for r in rows("SkillLineAbility") if r["SkillLine"] in lines}
+    talent_spells, overrides = talents(lines, rows)
+    abilities |= talent_spells
+    for kind, text in overrides:
+        for v in variants(text) if kind == "text" else [text]:
+            if v and "$@" not in v:
+                seen.setdefault((kind, template(v) if kind == "text" else v), None)
     for spell_id in sorted(linked(abilities, spells, rows("SpellEffect"))):
         if spell_id in names:
             name = names[spell_id]

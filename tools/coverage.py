@@ -22,7 +22,8 @@ spells = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(spells)
 
 TABLES = ["SpellName", "Spell", "SkillLineAbility", "SkillLine", "SkillRaceClassInfo", "ItemEffect", "ItemSubClass",
-          "CreatureType", "SpellEffect"]
+          "CreatureType", "SpellEffect", "SkillLineXTraitTree", "TraitNode", "TraitNodeXTraitNodeEntry", "TraitNodeEntry",
+          "TraitDefinition"]
 CLASSES = {"1": "Kriger", "2": "Paladin", "4": "Jæger", "8": "Skurk", "16": "Præst", "64": "Shaman", "128": "Magiker",
            "256": "Heksemester", "1024": "Druide"}
 CLASS_SKILL_CATEGORY = "7"
@@ -118,9 +119,19 @@ def main(build, wanted=None):
     for r in db["SkillLineAbility"]:
         if r["SkillLine"] in lines:
             abilities.setdefault(lines[r["SkillLine"]], set()).add(r["Spell"])
+    line_ids = {}
+    for line_id, line_name in lines.items():
+        line_ids.setdefault(line_name, set()).add(line_id)
     per_line = {}
     for line_name, ids in abilities.items():
         entries = per_line.setdefault(line_name, {})
+        talent_spells, overrides = spells.talents(line_ids[line_name], lambda t: db[t])
+        ids = ids | talent_spells
+        for kind, text in overrides:
+            for v in spells.variants(text) if kind == "text" else [text]:
+                if v and "$@" not in v:
+                    t = spells.template(v) if kind == "text" else v
+                    entries[(kind, t)] = t
         for spell_id in spells.linked(ids, spell_rows_by_id, db["SpellEffect"]):
             if spell_id not in names:
                 continue

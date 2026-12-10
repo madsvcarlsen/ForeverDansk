@@ -17,26 +17,36 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Arcane | Arkan | Forled: Arkaneksplosion, Arkanskade |
 | Armor | Rustning | |
 | Armor Piercing | Pansergennemboring | |
+| Aspect | Aspekt | |
 | Attack Power | Angrebskraft | |
+| Bane | Bane | |
 | Bartender | Bartender | Oversættes ikke |
+| Blessing | Velsignelse | Blessing of Kings: Kongernes Velsignelse |
 | Block | Blokering | |
 | Block Value | Blokeringsværdi | |
 | Boss | Boss | Flertal: bosser |
 | Character | Karakter | |
+| Charge | Stormløb | Feral Charge: Vildt Stormløb |
 | Cloth | Stof | |
 | Combo Point | Kombopoint | |
 | Cooldown | Nedkøling | |
 | Critical Strike | Kritisk Slag | |
 | Currency | Valuta | |
+| Curse | Forbandelse | Curse of X: Xs Forbandelse |
 | Damage | Skade | |
 | Defense | Forsvar | |
 | Dire Bear | Urbjørn | Dire Bear Form: Urbjørneham |
+| Dispel | Fordriv | Remove: Fjern |
 | Dodge | Undvigelse | |
+| Endurance | Hårdførhed | Stamina: Udholdenhed |
 | Energy | Energi | |
+| Entangling Roots | Snærende Rødder | |
 | Equip | Påtaget | "Equip:" er "Påtaget:"; Equipped: Påtaget |
 | Expertise | Våbenekspertise | |
+| Feral (talenttræ) | Vildskab | |
 | Finishing Move | Afslutningsangreb | |
 | Form (Cat Form) | Ham (Katteham) | Shapeshift: Hamskifte |
+| Growl | Knur | |
 | Gryphon | Grif | |
 | Guild | Laug | |
 | Gun | Gevær | Gunsmith: Geværsmed |
@@ -44,12 +54,15 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Health | Liv | Ikke "livspoint" |
 | Herbalism | Urtebrug | |
 | Hit Chance | Træfsikkerhed | |
+| Holy damage | Hellig skade | |
 | Humanoid | Menneskelignende | |
 | Ice Barrier | Isbarriere | |
+| Imp | Smådjævel | |
 | Impact | Sammenstød | Arcane Impact: Arkansammenstød |
 | Innkeeper | Kroejer | |
 | Intellect | Intelligens | |
 | Item | Genstand | |
+| Judgement | Dom | |
 | Level | Niveau | |
 | Main Hand | Primær Hånd | |
 | Mana Regen | Manaregenerering | |
@@ -64,6 +77,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Player vs. Player | Spiller mod Spiller | |
 | Polearm | Stagevåben | |
 | Polymorph | Forheksning | |
+| Power Word | Kraftord | |
 | Primary Attributes | Attributter | |
 | Profession | Håndværk | |
 | Prowl | Snigen | |
@@ -75,8 +89,13 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Ranged | Skydevåben | |
 | Ranged Attack Power | Skydekraft | |
 | Reputation | Omdømme | |
+| Revenge | Revanche | Vengeance: Hævn |
+| Seal | Segl | Seal of X: Xs Segl |
+| Shadow Word | Skyggeord | |
+| Shout | Råb | |
 | Skills | Evner | |
 | Skyborne | Himmelbåren | High Order Skyborne: Himmelbåren af Den Høje Orden; Windshaper Skyborne: Vindformer-Himmelbåren |
+| Smite | Hellig Straf | |
 | Smith | Smed | Gunsmith: Geværsmed, Weaponsmith: Våbensmed |
 | Spell / Spells | Trolddom / trolddomme | Ikke "trylleformular" |
 | Spell Damage | Trolddomsskade | |
@@ -85,12 +104,17 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Spell Power | Trolddomskraft | |
 | Spirit | Ånd | |
 | Stamina | Udholdenhed | |
+| Stance | Stilling | Kampstilling |
 | Statistics | Statistik | |
+| Stealth | Snigen | |
+| Sting | Brod | |
 | Strength | Styrke | |
 | Summon (undertekst) | Tilkaldelse | |
 | Talents | Talenter | |
 | Threat | Trussel | |
 | Tier | Trin | |
+| Totem | Totem | flertal totemer |
+| Trap | Fælde | |
 | Trinket | Talisman | |
 | Unspent Talents | Ubrugte Talentpoint | |
 | Vendor | Sælger | |

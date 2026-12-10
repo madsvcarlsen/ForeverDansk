@@ -133,7 +133,7 @@ L.STAT_SPELLHEALING_TOOLTIP = { en = "Increases the healing of your |cFFFFFFFFSp
 L.STAT_SPELLPOWER_PET_TOOLTIP = { en = "Increases the damage of your |cFFFFFFFFSpells|r by up to %d\n\nIncreased by 10%% of |cFFFFFFFFMaster's Spell Damage|r\n\n|cffBCBCBCLonger cast times typically benefit more from Spell Damage|r", da = "Øger skaden fra dine |cFFFFFFFFtrolddomme|r med op til %d\n\nØges med 10%% af |cFFFFFFFFherrens trolddomsskade|r\n\n|cffBCBCBCLængere kastetider får typisk mere ud af trolddomsskade|r" }
 L.STAT_SPELLPOWER_TOOLTIP = { en = "Increases the damage of your |cFFFFFFFFSpells|r by up to %d\n\nIncreased by |cFFFFFFFFSpell Damage|r and |cFFFFFFFFSpell Power|r\n\n|cffBCBCBCLonger cast times typically benefit more from Spell Damage\n\nSpell ranks far below your current level benefit less from Spell Damage|r", da = "Øger skaden fra dine |cFFFFFFFFtrolddomme|r med op til %d\n\nØges af |cFFFFFFFFtrolddomsskade|r og |cFFFFFFFFtrolddomskraft|r\n\n|cffBCBCBCLængere kastetider får typisk mere ud af trolddomsskade\n\nTrolddomme af langt lavere rang end dit niveau får mindre ud af trolddomsskade|r" }
 L.STAT_WARLOCK_HEALTH_PET_TOOLTIP = { en = "The maximum amount of |cFFFFFFFFDamage|r this pet can endure before dying\n\nIncreased by |cFFFFFFFFMaster's Stamina|r\n\n|cFFBCBCBCEvery 1 Stamina adds 2 Health|r", da = "Den største mængde |cFFFFFFFFskade|r, dette kæledyr kan tåle, før det dør\n\nØges af |cFFFFFFFFherrens udholdenhed|r\n\n|cFFBCBCBCHver 1 udholdenhed giver 2 liv|r" }
-L.STAT_WARLOCK_PET_MANA_REGEN_TOOLTIP = { en = "The amount of |cFFFFFFFFMana|r regenerated every 5 sec\n\nIncreased by %d%% of |cFFFFFFFFMaster's Intellect|r\n\n|cFFBCBCBCImps benefit more from their Master's Intellect than other demons|r", da = "Mængden af |cFFFFFFFFmana|r, der regenereres hvert 5. sek.\n\nØges med %d%% af |cFFFFFFFFherrens intelligens|r\n\n|cFFBCBCBCImps får mere ud af herrens intelligens end andre dæmoner|r" }
+L.STAT_WARLOCK_PET_MANA_REGEN_TOOLTIP = { en = "The amount of |cFFFFFFFFMana|r regenerated every 5 sec\n\nIncreased by %d%% of |cFFFFFFFFMaster's Intellect|r\n\n|cFFBCBCBCImps benefit more from their Master's Intellect than other demons|r", da = "Mængden af |cFFFFFFFFmana|r, der regenereres hvert 5. sek.\n\nØges med %d%% af |cFFFFFFFFherrens intelligens|r\n\n|cFFBCBCBCSmådjævle får mere ud af herrens intelligens end andre dæmoner|r" }
 L.STAT_WARLOCK_PET_MANA_TOOLTIP = { en = "Resource used to cast |cFFFFFFFFSpells|r and |cFFFFFFFFAbilities|r\n\n|cFFBCBCBCReplenishes automatically after not spending Mana for 5 sec|r", da = "Ressource til at kaste |cFFFFFFFFtrolddomme|r og bruge |cFFFFFFFFevner|r\n\n|cFFBCBCBCFyldes automatisk op, når der ikke er brugt mana i 5 sek.|r" }
 L.WARRIOR_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFRanged Attack Power|r by %d\nIncreases |cFFFFFFFFArmor|r by %d\nIncreases |cFFFFFFFFDodge|r chance by %.1f%%", da = "Øger chancen for |cFFFFFFFFkritisk slag|r med %.1f%%\nØger |cFFFFFFFFskydekraft|r med %d\nØger |cFFFFFFFFrustning|r med %d\nØger chancen for |cFFFFFFFFundvigelse|r med %.1f%%" }
 L.WARRIOR_INTELLECT_TOOLTIP = { en = "Increases |cFFFFFFFFWeapon Skill|r improvement rate", da = "Øger, hvor hurtigt |cFFFFFFFFvåbenfærdighed|r forbedres" }
@@ -463,7 +463,17 @@ L.TALENT_FRAME_RESET_BUTTON_TOOLTIP = { en = "Reset All Talents", da = "Nulstil 
 L.TALENT_SPEC_LOCKED = { en = "Unlock at your class trainer", da = "Låses op hos din klassetræner" }
 
 -- Talent tree names (client data)
-ns.TREE_NAMES = { Arcane = "Arkan", Fire = "Ild", Frost = "Frost" }
+ns.TREE_NAMES = {
+  Arcane = "Arkan", Fire = "Ild", Frost = "Frost",
+  Balance = "Balance", Feral = "Vildskab", ["Feral Combat"] = "Vildskab", Restoration = "Genopretning",
+  Arms = "Våben", Fury = "Raseri", Protection = "Beskyttelse",
+  Assassination = "Snigmord", Combat = "Kamp", Subtlety = "Finesse",
+  ["Beast Mastery"] = "Dyrebeherskelse", Marksmanship = "Skyttekunst", Survival = "Overlevelse",
+  Discipline = "Disciplin", Holy = "Hellig", Shadow = "Skygge", ["Shadow Magic"] = "Skyggemagi",
+  Retribution = "Gengældelse",
+  Affliction = "Plage", Demonology = "Dæmonologi", Destruction = "Ødelæggelse",
+  Elemental = "Elementar", ["Elemental Combat"] = "Elementarkamp", Enhancement = "Forstærkning",
+}
 
 -- Item stat lines written whole by the client (TOOLTIP_ITEM_STAT_*)
 L.TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE = { en = "Equip: Increases healing done by magical spells and effects by up to %1$d.", da = "Påtaget: Øger helbredelse fra trolddomme og magiske effekter med op til %1$d." }
