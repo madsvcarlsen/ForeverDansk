@@ -8,6 +8,14 @@ A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish
 - Must be free. Code reused from `zyaga/wow-forever-japanese` (GPL-2.0) makes this project GPL-2.0.
 - Never assign Blizzard globals (`_G.X = ...`) or replace Blizzard functions: it taints secure code on Forever.
 
+## Performance
+Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip refresh (every second for an item on cooldown), ScrollBox hooks on every scroll. Code on these paths must be cheap.
+- Look up by key. Exact text goes in a table keyed by the English text. Text with values (numbers, ranges, durations) is normalized to its template and looked up by that key. Never scan a list of patterns for each line.
+- State the cost. A loop on a hot path needs a bound that does not grow with the data (the number of translations, spells or keys). Build indexes once at load, not per call.
+- Cache per input text where the same text repeats, including misses, and make sure translated Danish text is not translated again. A cache keyed by text the game can produce without limit needs a size bound.
+- No per-line garbage: no new tables, closures or string concatenations for each line when a reused local or a precomputed key does the job. Garbage causes collector stutter.
+- New hot-path code gets a LuaJIT benchmark run against `tests/client.lua` with the full data, and the numbers go in the commit message.
+
 ## Commands
 - Verify: `make check` (runs `tests/*_test.lua` with LuaJIT against a stubbed client).
 - Coverage: `make coverage` prints translated/total per category for build `BUILD`; `make coverage CATEGORY=<name>` also lists what is missing. Sources are cached in `.cache/<build>`.
