@@ -720,3 +720,37 @@ L.TOOLTIP_TALENT_RANK_CURRENT_ONLY = { en = "Rank %d", da = "Rang %d" }
 -- Unit tooltips: lines the client writes
 L.UNITNAME_TITLE_CHARM = { en = "%s's Minion", da = "%G tjener" }
 L.SELL_PRICE = { en = "Sell Price", da = "Salgspris" }
+
+-- Character pages: reputation, skills and currency
+L.FACTION_STANDING_LABEL1 = { en = "Hated", da = "Hadet" }
+L.FACTION_STANDING_LABEL2 = { en = "Hostile", da = "Fjendtlig" }
+L.FACTION_STANDING_LABEL3 = { en = "Unfriendly", da = "Uvenlig" }
+L.FACTION_STANDING_LABEL4 = { en = "Neutral", da = "Neutral" }
+L.FACTION_STANDING_LABEL5 = { en = "Friendly", da = "Venlig" }
+L.FACTION_STANDING_LABEL6 = { en = "Honored", da = "Æret" }
+L.FACTION_STANDING_LABEL7 = { en = "Revered", da = "Højagtet" }
+L.FACTION_STANDING_LABEL8 = { en = "Exalted", da = "Ophøjet" }
+L.AT_WAR = { en = "At War", da = "I Krig" }
+L.MOVE_TO_INACTIVE = { en = "Move to Inactive", da = "Flyt til Inaktive" }
+L.SHOW_FACTION_ON_MAINSCREEN = { en = "Show as Experience Bar", da = "Vis som Erfaringsbjælke" }
+L.FACTION_OTHER = { en = "Other", da = "Øvrige" }
+L.FACTION_INACTIVE = { en = "Inactive", da = "Inaktive" }
+L.REPUTATION_DETAIL_SELECT_PROMPT = { en = "Select a faction to view its details.", da = "Vælg en fraktion for at se detaljer om den." }
+L.REPUTATION_AT_WAR_DESCRIPTION = { en = "This determines how you will interact with members of this faction. If you have at war checked then your default behavior will be to attack them. If you do not have it checked you will not be able to attack them. ", da = "Dette bestemmer, hvordan du forholder dig til medlemmer af denne fraktion. Er I Krig markeret, angriber du dem som udgangspunkt. Er det ikke markeret, kan du ikke angribe dem." }
+L.REPUTATION_MOVE_TO_INACTIVE = { en = "Moves the reputation bar to the bottom of your list under the inactive heading. Useful for reputations you are no longer interested in tracking.", da = "Flytter omdømmebjælken nederst på listen under overskriften Inaktive. Nyttigt for omdømmer, du ikke længere vil følge." }
+L.REPUTATION_SHOW_AS_XP = { en = "Displays this reputation bar next to your experience bar.", da = "Viser denne omdømmebjælke ved siden af din erfaringsbjælke." }
+L.REPUTATION_TOOLTIP_ACCOUNT_WIDE_LABEL = { en = "Account Reputation", da = "Kontoomdømme" }
+L.SKILL_DETAIL_SELECT_PROMPT = { en = "Select a skill to view its details.", da = "Vælg en evne for at se detaljer om den." }
+L.WEAPON_SKILL_DETAIL_SAME_LEVEL_HEADER = { en = "|cFFFFFFFFEqual-Level Enemy|r", da = "|cFFFFFFFFFjende på Samme Niveau|r" }
+L.WEAPON_SKILL_DETAIL_BOSS_HEADER = { en = "|cFFFFFFFFAgainst Raid Bosses|r", da = "|cFFFFFFFFMod Togtbosser|r" }
+L.WEAPON_SKILL_DETAIL_SAME_LEVEL = { en = "Chance to |cFFFFFFFFHit|r, and to avoid being |cFFFFFFFFDodged|r or |cFFFFFFFFParried|r: %s\n\nChance to |cFFFFFFFFCritically Hit|r: %s", da = "Chance for at |cFFFFFFFFRamme|r og for ikke at blive |cFFFFFFFFUndveget|r eller |cFFFFFFFFPareret|r: %s\n\nChance for |cFFFFFFFFKritisk Slag|r: %s" }
+L.WEAPON_SKILL_DETAIL_SAME_LEVEL_RANGED = { en = "Chance to |cFFFFFFFFHit|r: %s\n\nChance to |cFFFFFFFFCritically Hit|r: %s", da = "Chance for at |cFFFFFFFFRamme|r: %s\n\nChance for |cFFFFFFFFKritisk Slag|r: %s" }
+L.WEAPON_SKILL_DETAIL_BOSS_RANGED = { en = "Chance to |cFFFFFFFFHit|r: %s\n\nChance to |cFFFFFFFFCritically Hit|r: %s", da = "Chance for at |cFFFFFFFFRamme|r: %s\n\nChance for |cFFFFFFFFKritisk Slag|r: %s" }
+L.WEAPON_SKILL_DETAIL_BOSS = { en = "Chance to |cFFFFFFFFHit|r, and to avoid being |cFFFFFFFFDodged|r or |cFFFFFFFFParried|r: %s\n\nChance to |cFFFFFFFFCritically Hit|r: %s\n\n|cFFFFFFFFGlancing Blows|r occur %s of the time and deal %s less damage", da = "Chance for at |cFFFFFFFFRamme|r og for ikke at blive |cFFFFFFFFUndveget|r eller |cFFFFFFFFPareret|r: %s\n\nChance for |cFFFFFFFFKritisk Slag|r: %s\n\n|cFFFFFFFFStrejfslag|r sker %s af tiden og gør %s mindre skade" }
+L.TOKEN_DETAIL_SELECT_PROMPT = { en = "Select a currency to view its details.", da = "Vælg en valuta for at se detaljer om den." }
+L.CURRENCY_DETAIL_TOTAL_CAP_LABEL = { en = "Maximum", da = "Maksimum" }
+L.CURRENCY_DETAIL_WEEKLY_CAP_LABEL = { en = "This Week", da = "Denne Uge" }
+L.UNUSED = { en = "Unused", da = "Ubrugt" }
+L.SHOW_ON_BACKPACK = { en = "Show on Backpack", da = "Vis på Rygsæk" }
+L.TOKEN_MOVE_TO_UNUSED = { en = "Moves this currency to the bottom of your list under the unused heading. Useful for currencies you are no longer interested in tracking.", da = "Flytter denne valuta nederst på listen under overskriften Ubrugt. Nyttigt for valutaer, du ikke længere vil følge." }
+L.TOKEN_SHOW_ON_BACKPACK = { en = "Checking this option will allow you to track this currency type on your backpack.\n\nYou can also shift click a currency to add or remove it from your backpack.", da = "Når dette er markeret, kan du følge denne valuta på din rygsæk.\n\nDu kan også Shift-klikke på en valuta for at tilføje den til eller fjerne den fra din rygsæk." }

@@ -1,0 +1,354 @@
+category	Weapon Skills	Våbenfærdigheder
+category	Class Skills	Klassefærdigheder
+category	Armor Proficiencies	Rustningsfærdigheder
+category	Secondary Skills	Sekundære Færdigheder
+category	Languages	Sprog
+category	Professions	Håndværk
+category	Not Displayed	Ikke Vist
+skill	Poisons	Gifte
+skilldesc	Higher poison skill allows more powerful poisons to be crafted. Reagents can be purchased from poison vendors and shady dealers, then combined into deadly concoctions that rot, weaken, and wither foes.	Højere giftfærdighed gør det muligt at fremstille stærkere gifte. Reagenser kan købes hos giftsælgere og lyssky handlende og blandes derefter til dødbringende blandinger, der får fjender til at rådne, svækkes og visne.
+skill	Swords	Sværd
+skilldesc	Higher weapon skill increases your chance to hit.	Højere våbenfærdighed øger din chance for at ramme.
+skill	Axes	Økser
+skill	Bows	Buer
+skill	Guns	Geværer
+skill	Maces	Køller
+skill	Two-Handed Swords	Tohåndssværd
+skill	Defense	Forsvar
+skilldesc	Higher defense makes you harder to hit and makes monsters less likely to land a crushing blow.	Højere forsvar gør dig sværere at ramme og gør det mindre sandsynligt, at monstre rammer dig med et knusende slag.
+skill	Language: Common	Sprog: Fællessprog
+skill	Dwarven Racial	Raceevne - Dværg
+skill	Language: Orcish	Sprog: Orkisk
+skill	Language: Dwarven	Sprog: Dværgisk
+skill	Language: Darnassian	Sprog: Darnassisk
+skill	Language: Taurahe	Sprog: Taurahe
+skill	Dual Wield	Tovåbenkamp
+skill	Tauren Racial	Raceevne - Tauren
+skill	Orc Racial	Raceevne - Ork
+skill	Night Elf Racial	Raceevne - Natelver
+skill	First Aid	Førstehjælp
+skilldesc	Higher first aid skill allows you to learn higher level first aid abilities.  First aid abilities can be found on trainers around the world as well as from quests and as drops from monsters.	Højere førstehjælpsfærdighed gør det muligt at lære førstehjælpsevner på højere niveau. Førstehjælpsevner kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skill	Staves	Stave
+skill	Language: Thalassian	Sprog: Thalassisk
+skill	Language: Draconic	Sprog: Drakonisk
+skill	Language: Demon Tongue	Sprog: Dæmonisk
+skill	Language: Titan	Sprog: Titanisk
+skill	Language: Old Tongue	Sprog: Det Gamle Sprog
+skill	Survival	Overlevelse
+skill	Horse Riding	Hesteridning
+skill	Wolf Riding	Ulveridning
+skill	Tiger Riding	Tigerridning
+skill	Ram Riding	Vædderridning
+skill	Swimming	Svømning
+skill	Two-Handed Maces	Tohåndskøller
+skill	Unarmed	Ubevæbnet
+skilldesc	Higher skill increases your chance to hit.	Højere færdighed øger din chance for at ramme.
+skill	Blacksmithing	Smedekunst
+skilldesc	Higher smithing skill allows you to learn higher level smithing plans.  Blacksmithing plans can be found on trainers around the world as well as from quests and monsters.	Højere smedefærdighed gør det muligt at lære smedeplaner på højere niveau. Smedeplaner kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Leatherworking	Læderarbejde
+skilldesc	Higher leatherworking skill allows you to learn higher level leatherworking patterns.  Leatherworking patterns can be found on trainers around the world as well as from quests and monsters.	Højere læderarbejdsfærdighed gør det muligt at lære læderarbejdsmønstre på højere niveau. Læderarbejdsmønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Alchemy	Alkemi
+skilldesc	Higher alchemy skill allows you to learn higher level alchemy recipes.  Alchemy recipes can be found on trainers around the world as well as from quests and monsters.	Højere alkemifærdighed gør det muligt at lære alkemiopskrifter på højere niveau. Alkemiopskrifter kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Two-Handed Axes	Tohåndsøkser
+skill	Daggers	Dolke
+skill	Thrown	Kastevåben
+skill	Herbalism	Urtebrug
+skilldesc	Higher herbalism skill allows you to harvest more difficult herbs around the world.  If you cannot harvest a specific herb, then increase your skill by harvesting easier to gather herbs in lower level areas.	Højere urtebrugsfærdighed gør det muligt at høste sværere urter rundt om i verden. Kan du ikke høste en bestemt urt, så øg din færdighed ved at høste lettere urter i områder på lavere niveau.
+skill	Cooking	Madlavning
+skilldesc	Higher cooking skill allows you to learn higher level cooking recipes.  Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere madlavningsfærdighed gør det muligt at lære madlavningsopskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skill	Mining	Minedrift
+skilldesc	Higher mining skill allows you to harvest more difficult minerals nodes around the world.  If you cannot harvest a specific mineral, then increase your skill by mining easier to mine minerals in lower level areas.	Højere minedriftsfærdighed gør det muligt at udvinde sværere mineralårer rundt om i verden. Kan du ikke udvinde et bestemt mineral, så øg din færdighed ved at udvinde lettere mineraler i områder på lavere niveau.
+skill	Tailoring	Skrædderi
+skilldesc	Higher tailoring skill allows you to learn higher level tailoring patterns.  Tailoring patterns can be found on trainers around the world as well as from quests and monsters.	Højere skrædderifærdighed gør det muligt at lære skrædderimønstre på højere niveau. Skrædderimønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Engineering	Ingeniørkunst
+skilldesc	Higher engineering skill allows you to learn higher level engineering schematics.  Schematics can be found on trainers around the world as well as from quests and monsters.	Højere ingeniørkunstfærdighed gør det muligt at lære ingeniørtegninger på højere niveau. Tegninger kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Racial - Undead	Raceevne - Udød
+skill	Crossbows	Armbrøster
+skill	Wands	Tryllestave
+skill	Polearms	Stagevåben
+skill	Plate Mail	Pladerustning
+skilldesc	Allows the wearing of plate armor.	Gør det muligt at bære pladerustning.
+skill	Language: Gnomish	Sprog: Gnomisk
+skill	Language: Troll	Sprog: Troldsk
+skill	Enchanting	Fortryllelse
+skilldesc	Higher enchanting skill allows you to learn more powerful formulae.  Formulae can be found on trainers around the world as well as from quests and monsters.	Højere fortryllelsesfærdighed gør det muligt at lære stærkere formler. Formler kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Fishing	Fiskeri
+skilldesc	Higher fishing skill increases your chance of catching fish in bodies of water around the world.  If you are having trouble catching fish in a given area, move to a lower level area or purchase a fishing lure and try again.	Højere fiskerifærdighed øger din chance for at fange fisk i vande rundt om i verden. Har du svært ved at fange fisk i et område, så flyt til et område på lavere niveau, eller køb fiskeagn, og prøv igen.
+skill	Skinning	Pelsfangst
+skilldesc	Higher skinning skill allows you to skin hides from higher level monsters around the world.    Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.	Højere pelsfangstfærdighed gør det muligt at flå skind af monstre på højere niveau rundt om i verden. Når din færdighed er over 100, kan du dividere den med 5 for at finde det højeste niveau af monster, du kan flå.
+skill	Mail	Brynje
+skilldesc	Allows the wearing of mail armor.	Gør det muligt at bære brynjerustning.
+skill	Leather	Læder
+skilldesc	Allows the wearing of leather armor.	Gør det muligt at bære læderrustning.
+skill	Cloth	Stof
+skilldesc	Allows the wearing of cloth armor.	Gør det muligt at bære stofrustning.
+skill	Shield	Skjold
+skilldesc	Allows the use of shields.	Gør det muligt at bruge skjolde.
+skill	Fist Weapons	Knytnævevåben
+skilldesc	Allows for the use of fist weapons.  Chance to hit is determined by the Unarmed skill.	Gør det muligt at bruge knytnævevåben. Chancen for at ramme afgøres af færdigheden Ubevæbnet.
+skill	Raptor Riding	Raptorridning
+skill	Mechanostrider Piloting	Mekanoskriderstyring
+skill	Undead Horsemanship	Udød Rytterkunst
+skill	Lockpicking	Låsedirkning
+skill	Language: Gutterspeak	Sprog: Rendestenssprog
+skill	Kodo Riding	Kodoridning
+skill	Racial - Troll	Raceevne - Trold
+skill	Racial - Gnome	Raceevne - Gnom
+skill	Racial - Human	Raceevne - Menneske
+skill	Riding	Ridning
+skilldesc	Higher riding skill allows you to ride faster and more exotic beasts.	Højere ridefærdighed gør det muligt at ride hurtigere og på mere eksotiske dyr.
+skill	Test Profession [DNT]	Test Profession [DNT]
+skilldesc	Higher skill allows you to learn higher level recipes.  Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere færdighed gør det muligt at lære opskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher skill allows you to learn higher level recipes. Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere færdighed gør det muligt at lære opskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can be found on trainers around the world as well as from quests and monsters.	Højere alkemifærdighed gør det muligt at lære alkemiopskrifter på højere niveau. Alkemiopskrifter kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans can be found on trainers around the world as well as from quests and monsters.	Højere smedefærdighed gør det muligt at lære smedeplaner på højere niveau. Smedeplaner kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be found on trainers around the world as well as from quests and as drops from monsters.	Højere madlavningsfærdighed gør det muligt at lære madlavningsopskrifter på højere niveau. Opskrifter kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found on trainers around the world as well as from quests and monsters.	Højere fortryllelsesfærdighed gør det muligt at lære stærkere formler. Formler kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher engineering skill allows you to learn higher level engineering schematics. Schematics can be found on trainers around the world as well as from quests and monsters.	Højere ingeniørkunstfærdighed gør det muligt at lære ingeniørtegninger på højere niveau. Tegninger kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher first aid skill allows you to learn higher level first aid abilities. First aid abilities can be found on trainers around the world as well as from quests and as drops from monsters.	Højere førstehjælpsfærdighed gør det muligt at lære førstehjælpsevner på højere niveau. Førstehjælpsevner kan findes hos trænere rundt om i verden, fra hverv og som bytte fra monstre.
+skilldesc	Higher fishing skill increases your chance of catching fish in bodies of water around the world. If you are having trouble catching fish in a given area, move to a lower level area or purchase a fishing lure and try again.	Højere fiskerifærdighed øger din chance for at fange fisk i vande rundt om i verden. Har du svært ved at fange fisk i et område, så flyt til et område på lavere niveau, eller køb fiskeagn, og prøv igen.
+skilldesc	Higher herbalism skill allows you to harvest more difficult herbs around the world. If you cannot harvest a specific herb, then increase your skill by harvesting easier to gather herbs in lower level areas.	Højere urtebrugsfærdighed gør det muligt at høste sværere urter rundt om i verden. Kan du ikke høste en bestemt urt, så øg din færdighed ved at høste lettere urter i områder på lavere niveau.
+skilldesc	Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leatherworking patterns can be found on trainers around the world as well as from quests and monsters.	Højere læderarbejdsfærdighed gør det muligt at lære læderarbejdsmønstre på højere niveau. Læderarbejdsmønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skilldesc	Higher mining skill allows you to harvest more difficult minerals nodes around the world. If you cannot harvest a specific mineral, then increase your skill by mining easier to mine minerals in lower level areas.	Højere minedriftsfærdighed gør det muligt at udvinde sværere mineralårer rundt om i verden. Kan du ikke udvinde et bestemt mineral, så øg din færdighed ved at udvinde lettere mineraler i områder på lavere niveau.
+skilldesc	Higher skinning skill allows you to skin hides from higher level monsters around the world. Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.	Højere pelsfangstfærdighed gør det muligt at flå skind af monstre på højere niveau rundt om i verden. Når din færdighed er over 100, kan du dividere den med 5 for at finde det højeste niveau af monster, du kan flå.
+skilldesc	Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patterns can be found on trainers around the world as well as from quests and monsters.	Højere skrædderifærdighed gør det muligt at lære skrædderimønstre på højere niveau. Skrædderimønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.
+skill	Skyborne Racial	Raceevne - Himmelbåren
+skill	Galestrider Riding	Vindskriderridning
+skill	Comprehension	Forståelse
+skilldesc	Higher comprehension skill allows more powerful magical scrolls to be deciphered. Scrolls can be found throughout the world and are consumed when read, granting a variety of beneficial effects.	Højere forståelsesfærdighed gør det muligt at tyde stærkere magiske skriftruller. Skriftruller kan findes over hele verden og forbruges, når de læses, og giver en række gavnlige effekter.
+skill	Feral Combat	Vildskab
+statcat	Statistics	Statistik
+statcat	Player vs. Player	Spiller mod Spiller
+statcat	Deaths	Dødsfald
+statcat	Battlegrounds	Slagmarker
+statcat	Dungeons and Raids	Fangehuller og Togter
+statcat	World	Verden
+statcat	Resurrection	Genoplivning
+statcat	Kills	Drab
+statcat	Character	Karakter
+statcat	Social	Socialt
+statcat	Skills	Evner
+statcat	Quests	Hverv
+statcat	Travel	Rejser
+statcat	Creatures	Væsner
+statcat	Honorable Kills	Ærefulde Drab
+statcat	Killing Blows	Dødsstød
+statcat	Wealth	Rigdom
+statcat	Combat	Kamp
+statcat	Consumables	Forbrugsvarer
+statcat	Reputation	Omdømme
+statcat	Professions	Håndværk
+statcat	Secondary Skills	Sekundære Færdigheder
+statcat	Gear	Udstyr
+statcat	Dungeons & Raids	Fangehuller & Togter
+statcat	Boss Kills	Bossdrab
+stat	Alterac Valley victories	Sejre i Alterac Valley
+stat	Arathi Basin victories	Sejre i Arathi Basin
+stat	Warsong Gulch battles	Kampe i Warsong Gulch
+stat	Alterac Valley battles	Kampe i Alterac Valley
+stat	Arathi Basin battles	Kampe i Arathi Basin
+stat	Deaths in Warsong Gulch	Dødsfald i Warsong Gulch
+stat	Deaths in Alterac Valley	Dødsfald i Alterac Valley
+stat	Deaths from Drek'Thar	Dødsfald forårsaget af Drek'Thar
+stat	Deaths in Arathi Basin	Dødsfald i Arathi Basin
+stat	Total deaths	Dødsfald i alt
+stat	Quests abandoned	Opgivne hverv
+stat	Average quests completed per day	Gennemsnitligt antal fuldførte hverv pr. dag
+stat	Quests completed	Fuldførte hverv
+stat	Warsong Gulch victories	Sejre i Warsong Gulch
+stat	Creatures killed	Dræbte væsner
+stat	Critters killed	Dræbte smådyr
+stat	Deaths from drowning	Dødsfald ved drukning
+stat	Deaths from fatigue	Dødsfald ved udmattelse
+stat	Deaths from falling	Dødsfald ved fald
+stat	Deaths from fire and lava	Dødsfald ved ild og lava
+stat	Enchanting formulae learned	Lærte fortryllelsesformler
+stat	Items disenchanted	Affortryllede genstande
+stat	Materials produced from disenchanting	Materialer fra affortryllelse
+stat	Largest heal cast	Største helbredelse udført
+stat	Largest hit dealt	Største slag uddelt
+stat	Total damage done	Samlet skade uddelt
+stat	Total healing done	Samlet helbredelse udført
+stat	First Aid skill	Førstehjælpsfærdighed
+stat	Total deaths from opposite faction	Dødsfald forårsaget af den modsatte fraktion i alt
+stat	Duels won	Vundne dueller
+stat	Duels lost	Tabte dueller
+stat	Total raid and dungeon deaths	Dødsfald i togter og fangehuller i alt
+stat	Gold from quest rewards	Guld fra hvervbelønninger
+stat	Total gold acquired	Samlet guld erhvervet
+stat	Auctions posted	Oprettede auktioner
+stat	Auction purchases	Auktionskøb
+stat	Most expensive bid on auction	Højeste bud på en auktion
+stat	Most expensive auction sold	Dyreste solgte auktion
+stat	Gold looted	Plyndret guld
+stat	Most gold ever owned	Mest guld ejet på én gang
+stat	Legendary items acquired	Erhvervede legendariske genstande
+stat	Vanity pets owned	Ejede fredelige kæledyr
+stat	Mounts owned	Ejede ridedyr
+stat	Epic items looted	Plyndrede episke genstande
+stat	Epic items acquired	Erhvervede episke genstande
+stat	Bandages used	Brugte bandager
+stat	Health potions consumed	Indtagne livsdrikke
+stat	Beverages consumed	Indtagne drikke
+stat	Food eaten	Spist mad
+stat	Flight paths taken	Benyttede flyveruter
+stat	Mage Portals taken	Benyttede magikerportaler
+stat	Number of times hearthed	Antal gange brugt hjemsten
+stat	Most factions at Exalted	Flest fraktioner på Ophøjet
+stat	Most factions at Revered or higher	Flest fraktioner på Højagtet eller højere
+stat	World Honorable Kills	Ærefulde Drab i verden
+stat	Battleground Honorable Kills	Ærefulde Drab på slagmarker
+stat	Alterac Valley towers defended	Forsvarede tårne i Alterac Valley
+stat	Alterac Valley towers captured	Erobrede tårne i Alterac Valley
+stat	Warsong Gulch flags captured	Erobrede flag i Warsong Gulch
+stat	Largest hit received	Største slag modtaget
+stat	Total damage received	Samlet skade modtaget
+stat	Most factions at Honored or higher	Flest fraktioner på Æret eller højere
+stat	Warsong Gulch flags returned	Returnerede flag i Warsong Gulch
+stat	Total Honorable Kills	Ærefulde Drab i alt
+stat	Deaths from Vanndar Stormpike	Dødsfald forårsaget af Vanndar Stormpike
+stat	Deaths from Hogger	Dødsfald forårsaget af Hogger
+stat	Average gold earned per day	Gennemsnitligt tjent guld pr. dag
+stat	Resurrected by priests	Genoplivet af præster
+stat	Rebirthed by druids	Genfødt af druider
+stat	Spirit returned to body by shamans	Ånd ført tilbage til kroppen af shamaner
+stat	Redeemed by paladins	Forløst af paladiner
+stat	Resurrected by soulstones	Genoplivet af sjælesten
+stat	Flasks consumed	Indtagne flasker
+stat	Healthstones used	Brugte livssten
+stat	Largest heal received	Største helbredelse modtaget
+stat	Total healing received	Samlet helbredelse modtaget
+stat	Battlegrounds played	Spillede slagmarker
+stat	Battlegrounds won	Vundne slagmarker
+stat	Total deaths in 10-player raids	Dødsfald i togter for 10 spillere i alt
+stat	Total deaths in 5-player dungeons	Dødsfald i fangehuller for 5 spillere i alt
+stat	Gold earned from auctions	Guld tjent på auktioner
+stat	Gold from vendors	Guld fra sælgere
+stat	Mana potions consumed	Indtagne manadrikke
+stat	Elixirs consumed	Indtagne eliksirer
+stat	Most Horde factions at Exalted	Flest Horde-fraktioner på Ophøjet
+stat	Equipped epic items in item slots	Episke genstande påtaget i genstandspladser
+stat	Extra bank slots purchased	Købte ekstra bankpladser
+stat	Total factions encountered	Mødte fraktioner i alt
+stat	Total 5-player dungeons entered	Besøgte fangehuller for 5 spillere i alt
+stat	Total 10-player raids entered	Besøgte togter for 10 spillere i alt
+stat	Total 20-player raids entered	Besøgte togter for 20 spillere i alt
+stat	Number of hugs	Antal knus
+stat	Total cheers	Jubelråb i alt
+stat	Total facepalms	Hånd for panden i alt
+stat	Total waves	Vink i alt
+stat	Total times LOL'd	Antal gange grinet højt i alt
+stat	Total times playing world's smallest violin	Antal gange spillet på verdens mindste violin i alt
+stat	Archmage Arugal kills (Shadowfang Keep)	Drab af Archmage Arugal (Shadowfang Keep)
+stat	Scarlet Commander Mograine kills (Scarlet Monastery)	Drab af Scarlet Commander Mograine (Scarlet Monastery)
+stat	Chief Ukorz Sandscalp kills (Zul'Farrak)	Drab af Chief Ukorz Sandscalp (Zul'Farrak)
+stat	Emperor Dagran Thaurissan kills (Blackrock Depths)	Drab af Emperor Dagran Thaurissan (Blackrock Depths)
+stat	General Drakkisath kills (Upper Blackrock Spire)	Drab af General Drakkisath (Upper Blackrock Spire)
+stat	Baron Rivendare kills (Stratholme)	Drab af Baron Rivendare (Stratholme)
+stat	Onyxia kills (Onyxia's Lair)	Drab af Onyxia (Onyxia's Lair)
+stat	Alterac Valley Honorable Kills	Ærefulde Drab i Alterac Valley
+stat	Arathi Basin Honorable Kills	Ærefulde Drab i Arathi Basin
+stat	Warsong Gulch Honorable Kills	Ærefulde Drab i Warsong Gulch
+stat	Bandage used most	Mest brugte bandage
+stat	Gold spent on travel	Guld brugt på rejser
+stat	Gold spent at barber shops	Guld brugt hos barberer
+stat	Gold spent on postage	Guld brugt på porto
+stat	Talent tree respecs	Omfordelinger af talenttræ
+stat	Gold spent on talent tree respecs	Guld brugt på omfordelinger af talenttræ
+stat	Total kills	Drab i alt
+stat	Total kills that grant experience or honor	Drab i alt, der giver erfaring eller ære
+stat	Professions learned	Lærte håndværk
+stat	Secondary skills at maximum skill	Sekundære færdigheder på højeste færdighed
+stat	Professions at maximum skill	Håndværk på højeste færdighed
+stat	Weapon skills at maximum skill	Våbenfærdigheder på højeste færdighed
+stat	Revived by druids	Genoplivet af druider
+stat	Creature type killed the most	Mest dræbte væsenstype
+stat	Different creature types killed	Forskellige dræbte væsenstyper
+stat	Mage portal taken most	Mest benyttede magikerportal
+stat	Fish and other things caught	Fisk og andre ting fanget
+stat	Continent with the most Honorable Kills	Kontinent med flest Ærefulde Drab
+stat	Most Alliance factions at Exalted	Flest Alliance-fraktioner på Ophøjet
+stat	Total Killing Blows	Dødsstød i alt
+stat	World Killing Blows	Dødsstød i verden
+stat	Continent with the most Killing Blows	Kontinent med flest Dødsstød
+stat	Battleground Killing Blows	Dødsstød på slagmarker
+stat	Alterac Valley Killing Blows	Dødsstød i Alterac Valley
+stat	Arathi Basin Killing Blows	Dødsstød i Arathi Basin
+stat	Warsong Gulch Killing Blows	Dødsstød i Warsong Gulch
+stat	Total deaths from other players	Dødsfald forårsaget af andre spillere i alt
+stat	Fish caught	Fangede fisk
+stat	Fishing skill	Fiskerifærdighed
+stat	Cooking skill	Madlavningsfærdighed
+stat	Cooking daily quests completed	Fuldførte daglige madlavningshverv
+stat	Fishing daily quests completed	Fuldførte daglige fiskerihverv
+stat	Highest Alchemy skill	Højeste alkemifærdighed
+stat	Highest Blacksmithing skill	Højeste smedekunstfærdighed
+stat	Highest Enchanting skill	Højeste fortryllelsesfærdighed
+stat	Highest Leatherworking skill	Højeste læderarbejdsfærdighed
+stat	Highest Mining skill	Højeste minedriftsfærdighed
+stat	Highest Herbalism skill	Højeste urtebrugsfærdighed
+stat	Highest Inscription skill	Højeste inskriptionsfærdighed
+stat	Highest Skinning skill	Højeste pelsfangstfærdighed
+stat	Highest Tailoring skill	Højeste skrædderifærdighed
+stat	Highest Engineering skill	Højeste ingeniørkunstfærdighed
+stat	Battleground with the most Killing Blows	Slagmark med flest Dødsstød
+stat	Battleground with the most Honorable Kills	Slagmark med flest Ærefulde Drab
+stat	Alchemy Recipes learned	Lærte alkemiopskrifter
+stat	Blacksmithing Plans learned	Lærte smedeplaner
+stat	Engineering Schematics learned	Lærte ingeniørtegninger
+stat	Inscriptions learned	Lærte inskriptioner
+stat	Leatherworking Patterns learned	Lærte læderarbejdsmønstre
+stat	Tailoring Patterns learned	Lærte skrædderimønstre
+stat	Cooking Recipes known	Kendte madlavningsopskrifter
+stat	First Aid Manuals learned	Lærte førstehjælpsmanualer
+stat	Dalaran Cooking Awards gained	Modtagne Dalaran-madlavningspriser
+stat	Summons accepted	Accepterede tilkaldelser
+stat	Battleground played the most	Mest spillede slagmark
+stat	Battleground won the most	Oftest vundne slagmark
+stat	Smelting Recipes learned	Lærte smelteopskrifter
+stat	Aku'mai kills (Blackfathom Deeps)	Drab af Aku'mai (Blackfathom Deeps)
+stat	Charlga Razorflank kills (Razorfen Kraul)	Drab af Charlga Razorflank (Razorfen Kraul)
+stat	Mekgineer Thermaplugg kills (Gnomeregan)	Drab af Mekgineer Thermaplugg (Gnomeregan)
+stat	Amnennar the Coldbringer kills (Razorfen Downs)	Drab af Amnennar the Coldbringer (Razorfen Downs)
+stat	Archaedas kills (Uldaman)	Drab af Archaedas (Uldaman)
+stat	Princess Theradras kills (Maraudon)	Drab af Princess Theradras (Maraudon)
+stat	Shade of Eranikus kills (Sunken Temple)	Drab af Shade of Eranikus (Sunken Temple)
+stat	Overlord Wyrmthalak kills (Lower Blackrock Spire)	Drab af Overlord Wyrmthalak (Lower Blackrock Spire)
+stat	King Gordok kills (Dire Maul)	Drab af King Gordok (Dire Maul)
+stat	High Inquisitor Whitemane kills (Scarlet Monastery)	Drab af High Inquisitor Whitemane (Scarlet Monastery)
+stat	Bazzalan kills (Ragefire Chasm)	Drab af Bazzalan (Ragefire Chasm)
+stat	Mutanus the Devourer kills (Wailing Caverns)	Drab af Mutanus the Devourer (Wailing Caverns)
+stat	Bazil Thredd kills (Stormwind Stockade)	Drab af Bazil Thredd (Stormwind Stockade)
+stat	Darkmaster Gandling kills (Scholomance)	Drab af Darkmaster Gandling (Scholomance)
+stat	Edwin VanCleef Kills (Deadmines)	Drab af Edwin VanCleef (Deadmines)
+stat	Rath'mael Kills (Ruins of Lordaeron)	Drab af Rath'mael (Ruins of Lordaeron)
+stat	Shade of the Archmage Kills (City of Dalaran)	Drab af Shade of the Archmage (City of Dalaran)
+stat	Durgen Dirgehammer Kills (Hall of Thanes)	Drab af Durgen Dirgehammer (Hall of Thanes)
+stat	Nanaya Kills (Shaper's Terrace)	Drab af Nanaya (Shaper's Terrace)
+stat	Blazeroar Kills (Alcaz Prison)	Drab af Blazeroar (Alcaz Prison)
+stat	The Wild King kills (Hyjal Summit)	Drab af The Wild King (Hyjal Summit)
+stat	Sonya Darkhallow Kills (Barrow Deeps)	Drab af Sonya Darkhallow (Barrow Deeps)
+stat	Lyn the Ignored Kills (City of Dalaran)	Drab af Lyn the Ignored (City of Dalaran)
+stat	Cinder Kills (Shaper's Terrace)	Drab af Cinder (Shaper's Terrace)
+stat	Bolt Kills (Shaper's Terrace)	Drab af Bolt (Shaper's Terrace)
+stat	Snowtalon Kills (Shaper's Terrace)	Drab af Snowtalon (Shaper's Terrace)
+stat	Darkspear Islands victories	Sejre på Darkspear Islands
+stat	Darkspear Islands battles	Kampe på Darkspear Islands
+stat	Darkspear Islands Honorable Kills	Ærefulde Drab på Darkspear Islands
+stat	Darkspear Islands Killing Blows	Dødsstød på Darkspear Islands
+stat	Deaths in Darkspear Islands	Dødsfald på Darkspear Islands
+stat	Total deaths in 20-player raids	Dødsfald i togter for 20 spillere i alt
+stat	Total 40-player raids entered	Besøgte togter for 40 spillere i alt
+stat	Total deaths in 40-player raids	Dødsfald i togter for 40 spillere i alt
+stat	Times camped	Antal gange slået lejr
+stat	Arathi Basin bases assaulted	Angrebne baser i Arathi Basin
+stat	Arathi Basin bases defended	Forsvarede baser i Arathi Basin
+stat	Darkspear Islands bases assaulted	Angrebne baser på Darkspear Islands
+stat	Darkspear Islands bases defended	Forsvarede baser på Darkspear Islands
+stat	Darkspear Islands flags captured	Erobrede flag på Darkspear Islands
+currencycat	Miscellaneous	Diverse
+currencycat	Player vs. Player	Spiller mod Spiller
+currencycat	Unused	Ubrugt
+currencycat	Dungeon and Raid	Fangehul og Togt
+currencycat	Hidden	Skjult
+currencycat	Professions & Tradeskills	Håndværk & Fagfærdigheder
