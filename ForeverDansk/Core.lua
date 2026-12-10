@@ -21,28 +21,38 @@ function ns.translate(region, map)
   if da then region:SetText(da) end
 end
 
--- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f and the like).
+-- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f, %1$d and the like), and the argument number of each capture.
 local function formatPattern(fmt)
-  local out, i = { "^" }, 1
+  local out, args, i = { "^" }, {}, 1
   while i <= #fmt do
-    local spec, after = fmt:match("^(%%[-%d.]*[sdfgc%%])()", i)
-    if spec then
-      out[#out + 1] = spec == "%%" and "%%" or "(.-)"
-      i = after
+    local arg, after = fmt:match("^%%(%d+)%$[-%d.]*[sdfgc]()", i)
+    local spec = not arg and fmt:match("^%%[-%d.]*[sdfgc%%]", i)
+    if arg then
+      out[#out + 1], args[#args + 1], i = "(.-)", tonumber(arg), after
+    elseif spec then
+      if spec == "%%" then
+        out[#out + 1] = "%%"
+      else
+        out[#out + 1], args[#args + 1] = "(.-)", #args + 1
+      end
+      i = i + #spec
     else
       local c = fmt:sub(i, i)
       out[#out + 1] = c:find("^[%^%$%(%)%%%.%[%]%*%+%-%?]") and "%" .. c or c
       i = i + 1
     end
   end
-  return table.concat(out) .. "$"
+  return table.concat(out) .. "$", args
 end
 
--- English formats among `keys` as { pattern, da }, longest first so a specific format wins over a short one.
+-- English formats among `keys` as { pattern, args, da }, longest first so a specific format wins over a short one.
 function ns.formats(keys)
   local list = {}
   for en, da in pairs(ns.lookup(keys)) do
-    if en:find("%", 1, true) then list[#list + 1] = { pattern = formatPattern(en), da = da, size = #en } end
+    if en:find("%", 1, true) then
+      local pattern, args = formatPattern(en)
+      list[#list + 1] = { pattern = pattern, args = args, da = da, size = #en }
+    end
   end
   table.sort(list, function(a, b) return a.size > b.size end)
   return list
@@ -53,17 +63,20 @@ function ns.genitive(name)
   return name:find("[sxzSXZ]$") and name .. "'" or name .. "s"
 end
 
--- Rewrites text made with one of `formats` in Danish (a Danish %G writes the value in the genitive), reusing the values as Blizzard wrote them; `values(value)` may return a Danish value (such as "ild" for "fire"). Returns nil when no format matches.
+-- Rewrites text made with one of `formats` in Danish (a Danish %G writes the value in the genitive, %2$s the second argument), reusing the values as Blizzard wrote them; `values(value)` may return a Danish value (such as "ild" for "fire"). Returns nil when no format matches.
 function ns.reformat(text, formats, values)
   for _, f in ipairs(formats) do
     local found = { text:find(f.pattern) }
     if found[1] then
+      local byArg = {}
+      for i, arg in ipairs(f.args) do byArg[arg] = found[i + 2] end
       local n = 0
-      return (f.da:gsub("%%[-%d.]*[sdfgcG%%]", function(spec)
-        if spec == "%%" then return "%" end
-        n = n + 1
-        local value = found[n + 2]
-        if spec == "%G" then return ns.genitive(value) end
+      return (f.da:gsub("%%([%d%$]*[-%d.]*[sdfgcG%%])", function(spec)
+        if spec == "%" then return "%" end
+        local arg = tonumber(spec:match("^(%d+)%$"))
+        if not arg then n = n + 1 arg = n end
+        local value = byArg[arg]
+        if spec:sub(-1) == "G" then return ns.genitive(value) end
         return values and values(value) or value
       end))
     end

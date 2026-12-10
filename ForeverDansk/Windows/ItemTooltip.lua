@@ -36,6 +36,10 @@ local STAT_KEYS = {
   "ITEM_MOD_ARCANE_DAMAGE_DONE",
 }
 for _, key in ipairs(STAT_KEYS) do KEYS[#KEYS + 1] = key end
+-- Whole stat lines, "Equip:" included (TOOLTIP_ITEM_STAT_*).
+for key in pairs(ns.L) do
+  if key:find("^TOOLTIP_ITEM_STAT_") then KEYS[#KEYS + 1] = key end
+end
 
 local function words(value)
   return ns.ITEM_WORDS[value] or ns.UNIT_WORDS[value]
@@ -49,6 +53,11 @@ local speed = ns.lookup({ "SPEED" })[SPEED]
 local function translateLine(region)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
+  local whole = map[text] or ns.reformat(text, formats, function(v) return map[v] or words(v) end)
+  if whole then
+    region:SetText(whole)
+    return
+  end
   for en, da in pairs(prefixes) do
     if text:sub(1, #en) == en then
       local rest = text:sub(#en + 1)

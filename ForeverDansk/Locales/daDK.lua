@@ -285,7 +285,7 @@ L.INVTYPE_TABARD = { en = "Tabard", da = "Våbenkjortel" }
 L.INVTYPE_BAG = { en = "Bag", da = "Taske" }
 L.INVTYPE_QUIVER = { en = "Quiver", da = "Kogger" }
 L.INVTYPE_AMMO = { en = "Ammo", da = "Ammunition" }
-L.ITEM_BIND_ON_EQUIP = { en = "Binds when equipped", da = "Bindes, når den bæres" }
+L.ITEM_BIND_ON_EQUIP = { en = "Binds when equipped", da = "Bindes, når den tages på" }
 L.ITEM_BIND_ON_USE = { en = "Binds when used", da = "Bindes, når den bruges" }
 L.ITEM_BIND_ON_PICKUP = { en = "Binds when picked up", da = "Bindes, når den samles op" }
 L.ITEM_BIND_QUEST = { en = "Quest Item", da = "Hvervgenstand" }
@@ -294,7 +294,7 @@ L.ITEM_ACCOUNTBOUND = { en = "Account bound", da = "Kontobundet" }
 L.ITEM_BIND_TO_ACCOUNT = { en = "Binds to Account", da = "Bindes til Kontoen" }
 L.ITEM_UNIQUE = { en = "Unique", da = "Unik" }
 L.ITEM_UNIQUE_MULTIPLE = { en = "Unique (%d)", da = "Unik (%d)" }
-L.ITEM_UNIQUE_EQUIPPABLE = { en = "Unique-Equipped", da = "Unik-Båret" }
+L.ITEM_UNIQUE_EQUIPPABLE = { en = "Unique-Equipped", da = "Unik-Påtaget" }
 L.ITEM_CONJURED = { en = "Conjured Item", da = "Fremmanet Genstand" }
 L.ITEM_STARTS_QUEST = { en = "This Item Begins a Quest", da = "Denne Genstand Begynder et Hverv" }
 L.ITEM_READABLE = { en = "<Right Click to Read>", da = "<Højreklik for at Læse>" }
@@ -337,12 +337,12 @@ L.ITEM_SET_BONUS_GRAY = { en = "(%d) Set: %s", da = "(%d) Sæt: %s" }
 L.ITEM_PROPOSED_ENCHANT = { en = "Will receive %s.", da = "Vil modtage %s." }
 L.ITEM_ENCHANT_DISCLAIMER = { en = "Item will not be traded!", da = "Genstanden bliver ikke byttet!" }
 L.CONTAINER_SLOTS = { en = "%d Slot %s", da = "%d Pladsers %s" }
-L.CURRENTLY_EQUIPPED = { en = "Currently Equipped", da = "Bæres Nu" }
-L.EQUIPPED = { en = "Equipped", da = "Båret" }
-L.IF_EQUIPPED_TOGETHER = { en = "Equipped With", da = "Båret Sammen Med" }
+L.CURRENTLY_EQUIPPED = { en = "Currently Equipped", da = "Påtaget Nu" }
+L.EQUIPPED = { en = "Equipped", da = "Påtaget" }
+L.IF_EQUIPPED_TOGETHER = { en = "Equipped With", da = "Påtaget Sammen Med" }
 L.DAMAGE_SCHOOL2 = { en = "Holy", da = "Hellig" }
 L.RESISTANCE_TYPE1 = { en = "holy", da = "hellig" }
-L.ITEM_SPELL_TRIGGER_ONEQUIP = { en = "Equip:", da = "Båret:" }
+L.ITEM_SPELL_TRIGGER_ONEQUIP = { en = "Equip:", da = "Påtaget:" }
 L.ITEM_SPELL_TRIGGER_ONUSE = { en = "Use:", da = "Brug:" }
 L.ITEM_SPELL_TRIGGER_ONPROC = { en = "Chance on hit:", da = "Chance ved træf:" }
 L.SPEED = { en = "Speed", da = "Hastighed" }
@@ -418,3 +418,113 @@ L.ITEM_MOD_NATURE_DAMAGE_DONE = { en = "Increases nature damage done by up to %s
 L.ITEM_MOD_FROST_DAMAGE_DONE = { en = "Increases frost damage done by up to %s.", da = "Øger frostskade med op til %s." }
 L.ITEM_MOD_SHADOW_DAMAGE_DONE = { en = "Increases shadow damage done by up to %s.", da = "Øger skyggeskade med op til %s." }
 L.ITEM_MOD_ARCANE_DAMAGE_DONE = { en = "Increases arcane damage done by up to %s.", da = "Øger arkanskade med op til %s." }
+
+-- Talent window
+L.TALENT_BUTTON_TOOLTIP_RANK_FORMAT = { en = "Rank %s/%s", da = "Rang %s/%s" }
+L.TALENT_BUTTON_TOOLTIP_RANK_NO_MAX_FORMAT = { en = "Rank %s", da = "Rang %s" }
+L.TALENT_BUTTON_TOOLTIP_NEXT_RANK = { en = "Next Rank:", da = "Næste Rang:" }
+L.TALENT_BUTTON_TOOLTIP_PURCHASE_INSTRUCTIONS = { en = "Click to learn", da = "Klik for at lære" }
+L.TALENT_BUTTON_TOOLTIP_REFUND_INSTRUCTIONS = { en = "Right click to unlearn", da = "Højreklik for at aflære" }
+L.TALENT_BUTTON_TOOLTIP_SELECTION_INSTRUCTIONS = { en = "Click to learn", da = "Klik for at lære" }
+L.TALENT_BUTTON_TOOLTIP_SELECTION_CURRENT_INSTRUCTIONS = { en = "This is already learned", da = "Denne er allerede lært" }
+L.TALENT_BUTTON_TOOLTIP_SELECTION_COST_ERROR = { en = "You can't afford this choice", da = "Du har ikke råd til dette valg" }
+L.TALENT_BUTTON_TOOLTIP_SELECTION_CHOICE_ERROR = { en = "Select another choice", da = "Vælg et andet valg" }
+L.TALENT_BUTTON_TOOLTIP_SELECTION_ERROR = { en = "This node isn't active", da = "Dette punkt er ikke aktivt" }
+L.TALENT_BUTTON_TOOLTIP_SELECT_TITLE = { en = "Talent Slot", da = "Talentplads" }
+L.TALENT_BUTTON_TOOLTIP_REPLACED_BY_FORMAT = { en = "Replaced by %s", da = "Erstattes af %s" }
+L.TALENT_BUTTON_TOOLTIP_SELECT_INSTRUCTIONS = { en = "Choose one option", da = "Vælg én mulighed" }
+L.TALENT_BUTTON_TOOLTIP_SELECT_CHANGE_INSTRUCTIONS = { en = "Right click to unlearn", da = "Højreklik for at aflære" }
+L.TALENT_BUTTON_TOOLTIP_NOT_ON_ACTION_BAR = { en = "You haven't added this to your action bars", da = "Du har ikke lagt denne på dine handlingsbjælker" }
+L.TALENT_BUTTON_TOOLTIP_COST_FORMAT = { en = "Cost: %s", da = "Pris: %s" }
+L.UNSPENT_POINTS = { en = "Unspent Talents", da = "Ubrugte Talenter" }
+L.TALENT_SPEC_ACTIVE = { en = "Active", da = "Aktiv" }
+L.TALENT_SPEC_ACTIVATE = { en = "Activate", da = "Aktivér" }
+L.TALENT_FRAME_APPLY_BUTTON_TEXT = { en = "Apply Changes", da = "Gem Ændringer" }
+L.DUAL_SPEC_PRIMARY = { en = "Primary", da = "Primær" }
+L.DUAL_SPEC_SECONDARY = { en = "Secondary", da = "Sekundær" }
+L.TALENTS = { en = "Talents", da = "Talenter" }
+L.SPELLBOOK = { en = "Spellbook", da = "Trolddomsbog" }
+L.SPECIALIZATION = { en = "Specialization", da = "Specialisering" }
+L.TALENT_FRAME_DISCARD_CHANGES_BUTTON_TOOLTIP = { en = "Undo Pending Changes", da = "Fortryd Ventende Ændringer" }
+L.TALENT_FRAME_RESET_BUTTON_TOOLTIP = { en = "Reset All Talents", da = "Nulstil Alle Talenter" }
+L.TALENT_SPEC_LOCKED = { en = "Unlock at your class trainer", da = "Låses op hos din klassetræner" }
+
+-- Talent tree names (client data)
+ns.TREE_NAMES = { Arcane = "Arkan", Fire = "Ild", Frost = "Frost" }
+
+-- Item stat lines written whole by the client (TOOLTIP_ITEM_STAT_*)
+L.TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE = { en = "Equip: Increases healing done by magical spells and effects by up to %1$d.", da = "Påtaget: Øger helbredelse fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_SPELL_POWER_INCREASE = { en = "Equip: Increases damage and healing done by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade og helbredelse fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_SPELL_DAMAGE_INCREASE = { en = "Equip: Increases damage done by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_WEAPON_DAMAGE_INCREASE = { en = "Equip: +%1$d Weapon Damage.", da = "Påtaget: +%1$d Våbenskade." }
+L.TOOLTIP_ITEM_STAT_HIT_PERCENT_INCREASE = { en = "Equip: Improves your chance to hit by %1$.1f%%.", da = "Påtaget: Øger din træfsikkerhed med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_CRIT_PERCENT_INCREASE = { en = "Equip: Improves your chance to get a critical strike by %1$.1f%%.", da = "Påtaget: Øger din chance for kritisk slag med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_MANA_REGEN_INCREASE = { en = "Equip: Restores %1$d Mana per 5 sec.", da = "Påtaget: Genopretter %1$d Mana pr. 5 sek." }
+L.TOOLTIP_ITEM_STAT_HEALTH_REGEN_INCREASE = { en = "Equip: Restores %1$d Health per 5 sec.", da = "Påtaget: Genopretter %1$d Liv pr. 5 sek." }
+L.TOOLTIP_ITEM_STAT_DEFENSE_INCREASE = { en = "Equip: Increased Defense +%1$d.", da = "Påtaget: Øget Forsvar +%1$d." }
+L.TOOLTIP_ITEM_STAT_BLOCK_VALUE_INCREASE = { en = "Equip: Increases the Block Value of your shield by %1$d.", da = "Påtaget: Øger dit skjolds Blokeringsværdi med %1$d." }
+L.TOOLTIP_ITEM_STAT_BLOCK_CHANCE_INCREASE = { en = "Equip: Increases your chance to Block attacks with a shield by %1$.1f%%.", da = "Påtaget: Øger din chance for at Blokere angreb med et skjold med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_SPELL_PENETRATION_INCREASE = { en = "Equip: Your spells pierce %1$d Magical Resistance.", da = "Påtaget: Dine trolddomme gennemborer %1$d Magisk Modstand." }
+L.TOOLTIP_ITEM_STAT_ARMOR_PENETRATION_INCREASE = { en = "Equip: Your attacks pierce up to %1$d Armor.", da = "Påtaget: Dine angreb gennemborer op til %1$d Rustning." }
+L.TOOLTIP_ITEM_STAT_ATTACK_POWER_INCREASE = { en = "Equip: +%1$d Attack Power.", da = "Påtaget: +%1$d Angrebskraft." }
+L.TOOLTIP_ITEM_STAT_RANGED_ATTACK_POWER_INCREASE = { en = "Equip: +%1$d Ranged Attack Power.", da = "Påtaget: +%1$d Skydekraft." }
+L.TOOLTIP_ITEM_STAT_EXPERTISE_PCT_INCREASE = { en = "Equip: Reduces chance to be Dodged or Parried by %1$.1f%%.", da = "Påtaget: Sænker chancen for at blive Undveget eller Pareret med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_HASTE_PCT_INCREASE = { en = "Equip: Increases your attack speed and casting speed by %1$.1f%%.", da = "Påtaget: Øger din angrebs- og kastehastighed med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_ARMOR_INCREASE = { en = "+%1$d Armor", da = "+%1$d Rustning" }
+L.TOOLTIP_ITEM_STAT_DODGE_PCT_INCREASE = { en = "Equip: Increases your chance to Dodge an attack by %1$.1f%%.", da = "Påtaget: Øger din chance for at Undvige et angreb med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_PARRY_PCT_INCREASE = { en = "Equip: Increases your chance to Parry an attack by %1$.1f%%.", da = "Påtaget: Øger din chance for at Parere et angreb med %1$.1f%%." }
+L.TOOLTIP_ITEM_STAT_SPELL_RESISTANCE_ALL_SCHOOLS_INCREASE = { en = "+%1$d to All Resistances", da = "+%1$d til Alle Modstande" }
+L.TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_INCREASE = { en = "Equip: Increases healing done by up to %1$d and damage done by up to %2$d for all magical spells and effects.", da = "Påtaget: Øger helbredelse med op til %1$d og skade med op til %2$d for alle trolddomme og magiske effekter." }
+L.TOOLTIP_ITEM_STAT_HOLY_DAMAGE_INCREASE = { en = "Equip: Increases damage done by Holy spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra hellige trolddomme og effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_FIRE_DAMAGE_INCREASE = { en = "Equip: Increases damage done by Fire spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra Ildtrolddomme og -effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_FIRE_PENETRATION_INCREASE = { en = "Equip: Your spells pierce %1$d Fire Resistance.", da = "Påtaget: Dine trolddomme gennemborer %1$d Ildmodstand." }
+L.TOOLTIP_ITEM_STAT_NATURE_DAMAGE_INCREASE = { en = "Equip: Increases damage done by Nature spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra Naturtrolddomme og -effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_NATURE_PENETRATION_INCREASE = { en = "Equip: Your spells pierce %1$d Nature Resistance.", da = "Påtaget: Dine trolddomme gennemborer %1$d Naturmodstand." }
+L.TOOLTIP_ITEM_STAT_FROST_DAMAGE_INCREASE = { en = "Equip: Increases damage done by Frost spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra Frosttrolddomme og -effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_FROST_PENETRATION_INCREASE = { en = "Equip: Your spells pierce %1$d Frost Resistance.", da = "Påtaget: Dine trolddomme gennemborer %1$d Frostmodstand." }
+L.TOOLTIP_ITEM_STAT_ARCANE_DAMAGE_INCREASE = { en = "Equip: Increases damage done by Arcane spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra Arkantrolddomme og -effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_ARCANE_PENETRATION_INCREASE = { en = "Equip: Your spells pierce %1$d Arcane Resistance.", da = "Påtaget: Dine trolddomme gennemborer %1$d Arkanmodstand." }
+L.TOOLTIP_ITEM_STAT_SHADOW_DAMAGE_INCREASE = { en = "Equip: Increases damage done by Shadow spells and effects by up to %1$d.", da = "Påtaget: Øger skade fra Skyggetrolddomme og -effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_SHADOW_PENETRATION_INCREASE = { en = "Equip: Your spells pierce %1$d Shadow Resistance.", da = "Påtaget: Dine trolddomme gennemborer %1$d Skyggemodstand." }
+L.TOOLTIP_ITEM_STAT_SKILL_SWORDS_INCREASE = { en = "Equip: Increased Swords +%1$d.", da = "Påtaget: Øget Sværd +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_MACES_INCREASE = { en = "Equip: Increased Maces +%1$d.", da = "Påtaget: Øget Køller +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_AXES_INCREASE = { en = "Equip: Increased Axes +%1$d.", da = "Påtaget: Øget Økser +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_FIST_WEAPONS_INCREASE = { en = "Equip: Increased Fist Weapons +%1$d.", da = "Påtaget: Øget Knytnævevåben +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_DAGGERS_INCREASE = { en = "Equip: Increased Daggers +%1$d.", da = "Påtaget: Øget Dolke +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_STAVES_INCREASE = { en = "Equip: Increased Staves +%1$d.", da = "Påtaget: Øget Stave +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_POLEARMS_INCREASE = { en = "Equip: Increased Polearms +%1$d.", da = "Påtaget: Øget Stagevåben +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_BOWS_INCREASE = { en = "Equip: Increased Bows +%1$d.", da = "Påtaget: Øget Buer +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_CROSSBOWS_INCREASE = { en = "Equip: Increased Crossbows +%1$d.", da = "Påtaget: Øget Armbrøster +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_GUNS_INCREASE = { en = "Equip: Increased Guns +%1$d.", da = "Påtaget: Øget Geværer +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_WANDS_INCREASE = { en = "Equip: Increased Wands +%1$d.", da = "Påtaget: Øget Tryllestave +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_THROWN_WEAPONS_INCREASE = { en = "Equip: Increased Thrown Weapons +%1$d.", da = "Påtaget: Øget Kastevåben +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_ALCHEMY_INCREASE = { en = "Equip: Increased Alchemy +%1$d.", da = "Påtaget: Øget Alkemi +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_DUAL_WIELDING_INCREASE = { en = "Equip: Increased Dual Wielding +%1$d.", da = "Påtaget: Øget Tovåbenkamp +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_JEWELCRAFTING_INCREASE = { en = "Equip: Increased Jewelcrafting +%1$d.", da = "Påtaget: Øget Juvelerkunst +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_BLACKSMITHING_INCREASE = { en = "Equip: Increased Blacksmithing +%1$d.", da = "Påtaget: Øget Smedekunst +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_ENCHANTING_INCREASE = { en = "Equip: Increased Enchanting +%1$d.", da = "Påtaget: Øget Fortryllelse +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_ENGINEERING_INCREASE = { en = "Equip: Increased Engineering +%1$d.", da = "Påtaget: Øget Ingeniørkunst +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_LEATHERWORKING_INCREASE = { en = "Equip: Increased Leatherworking +%1$d.", da = "Påtaget: Øget Læderarbejde +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_HERBALISM_INCREASE = { en = "Equip: Increased Herbalism +%1$d.", da = "Påtaget: Øget Urtebrug +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_MINING_INCREASE = { en = "Equip: Increased Mining +%1$d.", da = "Påtaget: Øget Minedrift +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_SKINNING_INCREASE = { en = "Equip: Increased Skinning +%1$d.", da = "Påtaget: Øget Flåning +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_COOKING_INCREASE = { en = "Equip: Increased Cooking +%1$d.", da = "Påtaget: Øget Madlavning +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_FIRST_AID_INCREASE = { en = "Equip: Increased First Aid +%1$d.", da = "Påtaget: Øget Førstehjælp +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_FISHING_INCREASE = { en = "Equip: Increased Fishing +%1$d.", da = "Påtaget: Øget Fiskeri +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_TAILORING_INCREASE = { en = "Equip: Increased Tailoring +%1$d.", da = "Påtaget: Øget Skrædderi +%1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_HUMANOID_INCREASE = { en = "Equip: +%1$d Attack Power against Humanoids.", da = "Påtaget: +%1$d Angrebskraft mod Menneskelignende." }
+L.TOOLTIP_ITEM_STAT_SD_VS_HUMANOID_INCREASE = { en = "Equip: Increases damage done to Humanoids by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Menneskelignende fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_ELEMENTAL_INCREASE = { en = "Equip: +%1$d Attack Power against Elementals.", da = "Påtaget: +%1$d Angrebskraft mod Elementarer." }
+L.TOOLTIP_ITEM_STAT_SD_VS_ELEMENTAL_INCREASE = { en = "Equip: Increases damage done to Elementals by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Elementarer fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_DEMON_INCREASE = { en = "Equip: +%1$d Attack Power against Demons.", da = "Påtaget: +%1$d Angrebskraft mod Dæmoner." }
+L.TOOLTIP_ITEM_STAT_SD_VS_DEMON_INCREASE = { en = "Equip: Increases damage done to Demons by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Dæmoner fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_UNDEAD_INCREASE = { en = "Equip: +%1$d Attack Power against Undead.", da = "Påtaget: +%1$d Angrebskraft mod Udøde." }
+L.TOOLTIP_ITEM_STAT_SD_VS_UNDEAD_INCREASE = { en = "Equip: Increases damage done to Undead by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Udøde fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_DRAGONKIN_INCREASE = { en = "Equip: +%1$d Attack Power against Dragonkin.", da = "Påtaget: +%1$d Angrebskraft mod Drageæt." }
+L.TOOLTIP_ITEM_STAT_SD_VS_DRAGONKIN_INCREASE = { en = "Equip: Increases damage done to Dragonkin by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Drageæt fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_GIANT_INCREASE = { en = "Equip: +%1$d Attack Power against Giants.", da = "Påtaget: +%1$d Angrebskraft mod Kæmper." }
+L.TOOLTIP_ITEM_STAT_SD_VS_GIANT_INCREASE = { en = "Equip: Increases damage done to Giants by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Kæmper fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_BEAST_INCREASE = { en = "Equip: +%1$d Attack Power against Beasts.", da = "Påtaget: +%1$d Angrebskraft mod Dyr." }
+L.TOOLTIP_ITEM_STAT_SD_VS_BEAST_INCREASE = { en = "Equip: Increases damage done to Beasts by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Dyr fra trolddomme og magiske effekter med op til %1$d." }
+L.TOOLTIP_ITEM_STAT_AP_VS_MECHANICAL_INCREASE = { en = "Equip: +%1$d Attack Power against Mechanical units.", da = "Påtaget: +%1$d Angrebskraft mod Mekaniske væsner." }
+L.TOOLTIP_ITEM_STAT_SD_VS_MECHANICAL_INCREASE = { en = "Equip: Increases damage done to Mechanical units by magical spells and effects by up to %1$d.", da = "Påtaget: Øger skade mod Mekaniske væsner fra trolddomme og magiske effekter med op til %1$d." }

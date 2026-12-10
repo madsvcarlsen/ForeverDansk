@@ -44,7 +44,7 @@ end
 
 ns.describeSpell = describe
 
-local function translateLine(region, first)
+local function translateLine(region, first, extra)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
   local da = first and ns.SPELL_NAMES[text]
@@ -58,21 +58,29 @@ local function translateLine(region, first)
     end
   end
   da = da or remaining(text) or describe(text)
-  if da then region:SetText(da) else translate(region) end
+  if da then
+    region:SetText(da)
+  else
+    translate(region)
+    if extra then extra(region) end
+  end
 end
 
-local function translateTooltip(tooltip)
+-- `extra` translates lines that are not spell text, such as a talent tooltip's own lines.
+local function translateTooltip(tooltip, extra)
   local name = tooltip:GetName()
   if not name then return end
   for i = 1, tooltip:NumLines() do
     for _, side in ipairs({ "Left", "Right" }) do
       local line = _G[name .. "Text" .. side .. i]
-      if line then translateLine(line, i == 1 and side == "Left") end
+      if line then translateLine(line, i == 1 and side == "Left", extra) end
     end
   end
 end
 
+ns.translateSpellTooltip = translateTooltip
+
 if TooltipDataProcessor and Enum.TooltipDataType then
-  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Spell, translateTooltip)
-  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.UnitAura, translateTooltip)
+  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Spell, function(tooltip) translateTooltip(tooltip) end)
+  TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.UnitAura, function(tooltip) translateTooltip(tooltip) end)
 end

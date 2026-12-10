@@ -27,15 +27,17 @@ function GameTooltip:SetText(text) GameTooltipTextLeft1:SetText(text) end
 function GameTooltip:NumLines() return 1 end
 function GameTooltip:Show() self.shows = self.shows + 1 end
 
-function client.load(window)
-  local ns, listed = {}, false
+-- Loads Core, the locales and the given windows, in TOC order.
+function client.load(...)
+  local ns, wanted = {}, {}
+  for _, window in ipairs({ ... }) do wanted[window] = true end
   for line in io.lines("ForeverDansk/ForeverDansk.toc") do
-    if line == window then listed = true end
-    if line:match("%.lua$") and (not line:match("^Windows/") or line == window) then
+    if line:match("%.lua$") and (not line:match("^Windows/") or wanted[line]) then
+      wanted[line] = nil
       assert(loadfile("ForeverDansk/" .. line))("ForeverDansk", ns)
     end
   end
-  assert(listed, window .. " is not in the TOC")
+  assert(next(wanted) == nil, tostring(next(wanted)) .. " is not in the TOC")
   return ns
 end
 

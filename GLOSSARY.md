@@ -12,6 +12,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Alchemy | Alkemi | |
 | Achievements | Bedrifter | |
 | AddOns | AddOns | Oversættes ikke |
+| Action Bar | Handlingsbjælke | |
 | Agility | Adræthed | |
 | Arcane | Arkan | Forled: Arkaneksplosion, Arkanskade |
 | Armor | Rustning | |
@@ -29,7 +30,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Damage | Skade | |
 | Defense | Forsvar | |
 | Dodge | Undvigelse | |
-| Equip | Båret | "Equip:" er "Båret:" |
+| Equip | Påtaget | "Equip:" er "Påtaget:"; Equipped: Påtaget |
 | Expertise | Våbenekspertise | |
 | Guild | Laug | |
 | Gryphon | Grif | |
