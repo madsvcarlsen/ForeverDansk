@@ -9,6 +9,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Engelsk | Dansk | Note |
 |---|---|---|
 | Alchemy | Alkemi | |
+| Achievements | Bedrifter | |
 | AddOns | AddOns | Oversættes ikke |
 | Agility | Adræthed | |
 | Armor | Rustning | |
@@ -46,8 +47,10 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Parry | Parering | |
 | Player vs. Player | Spiller mod Spiller | |
 | Primary Attributes | Attributter | |
+| Quest | Hverv | Quest Log: Hvervbog |
 | Raid | Togt | Raid Group: togtgruppe |
 | Raid Boss | Togtboss | Flertal: togtbosser |
+| Profession | Håndværk | |
 | Ranged | Skydevåben | |
 | Ranged Attack Power | Skydekraft | |
 | Reputation | Omdømme | |
@@ -61,6 +64,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Stamina | Udholdenhed | |
 | Statistics | Statistik | |
 | Strength | Styrke | |
+| Talents | Talenter | |
 | Vendor | Sælger | |
 | Wind Rider | Vindrider | |
 

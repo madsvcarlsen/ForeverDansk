@@ -228,10 +228,32 @@ ns.NPC_TITLES = {
   ["Weapon Merchant"] = "Våbenkøbmand", ["Armor Merchant"] = "Rustningskøbmand", ["Shield Merchant"] = "Skjoldkøbmand",
   ["Cloth Armor Merchant"] = "Stofrustningskøbmand", ["Leather Armor Merchant"] = "Læderrustningskøbmand",
   ["Mail Armor Merchant"] = "Brynjekøbmand", ["Plate Armor Merchant"] = "Pladerustningskøbmand",
-  ["Bag Vendor"] = "Taskesælger", ["Reagents"] = "Reagenser", ["Reagent Vendor"] = "Reagenssælger",
+  ["Bag Vendor"] = "Taskesælger", ["Bread Vendor"] = "Brødsælger", ["Reagents"] = "Reagenser", ["Reagent Vendor"] = "Reagenssælger",
   ["Poison Supplies"] = "Giftforsyninger", ["Alchemy Supplies"] = "Alkemiforsyninger",
   ["Blacksmithing Supplies"] = "Smedeforsyninger", ["Cooking Supplies"] = "Madlavningsforsyninger",
   ["Enchanting Supplies"] = "Fortryllelsesforsyninger", ["Engineering Supplies"] = "Ingeniørforsyninger",
   ["Fishing Supplies"] = "Fiskeriforsyninger", ["Leatherworking Supplies"] = "Læderforsyninger",
   ["Tailoring Supplies"] = "Skrædderforsyninger",
 }
+
+-- Micro menu button tooltips
+L.CHARACTER_BUTTON = { en = "Character Info", da = "Karakteroplysninger" }
+L.PROFESSIONS_BUTTON = { en = "Professions", da = "Håndværk" }
+L.SPELLBOOK_BUTTON = { en = "Spellbook", da = "Trolddomsbog" }
+L.SPELLBOOK_ABILITIES_BUTTON = { en = "Spellbook & Professions", da = "Trolddomsbog & Håndværk" }
+L.PLAYERSPELLS_BUTTON = { en = "Talents", da = "Talenter" }
+L.TALENTS_BUTTON = { en = "Specialization & Talents", da = "Specialisering & Talenter" }
+L.ACHIEVEMENT_BUTTON = { en = "Achievements", da = "Bedrifter" }
+L.QUESTLOG_BUTTON = { en = "Quest Log", da = "Hvervbog" }
+L.GUILD = { en = "Guild", da = "Laug" }
+L.GUILD_AND_COMMUNITIES = { en = "Guild & Communities", da = "Laug & Fællesskaber" }
+L.LOOKINGFORGUILD = { en = "Guild Finder", da = "Laugssøgning" }
+L.DUNGEONS_BUTTON = { en = "Group Finder", da = "Gruppesøgning" }
+L.COLLECTIONS = { en = "Account Collections", da = "Kontosamlinger" }
+L.ENCOUNTER_JOURNAL = { en = "Dungeon Journal", da = "Fangehulsdagbog" }
+L.ADVENTURE_JOURNAL = { en = "Adventure Guide", da = "Eventyrguide" }
+L.LEGACY_BUTTON = { en = "Legacy", da = "Arv" }
+L.SOCIAL_BUTTON = { en = "Social", da = "Venner" }
+L.WORLDMAP_BUTTON = { en = "World Map", da = "Verdenskort" }
+L.HELP_BUTTON = { en = "Customer Support", da = "Kundeservice" }
+L.FEATURE_BECOMES_AVAILABLE_AT_LEVEL = { en = "This feature becomes available at level %d.", da = "Denne funktion bliver tilgængelig på niveau %d." }
