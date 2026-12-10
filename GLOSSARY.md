@@ -119,6 +119,27 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Unspent Talents | Ubrugte Talentpoint | |
 | Vendor | Sælger | |
 | Wind Rider | Vindrider | |
+| Attack speed | Angrebstempo | |
+| Charges (genstand) | Anvendelser | "Ingen anvendelser" |
+| Skinning | Pelsfangst | |
+| Mind Flay | Sindsflåning | |
+| Rend and Tear | Riv og Flå | dansk udtryk |
+| Savage Rend | Vild Flåning | |
+| Skill (våben eller fag) | færdighed | sammensat: øksefærdighed |
+| Already known | Allerede lært | |
+| Alliance Only / Horde Only | Kun Alliance / Kun Horde | ubestemt som på engelsk |
+| Mount | Ridedyr | |
+| Companion | Følgesvend | |
+| Felguard | Felvagt | |
+| Avoidance | Undgåelse | Dodge er Undvigelse |
+| Whelpling | Dragehvalp | |
+| Beacon of Light | Lysets Fyrtårn | |
+| Mangle | Rådbræk | Maul er Lemlæst |
+| Kill Shot | Drabsskud | |
+| Engrave | Indgravér | |
+| Equip a … item (sætning) | Bær en genstand … | etiketten "Equip:" er "Påtaget:" |
+| Cosmetic / Exotic / Spear / Warglaives | Kosmetisk / Eksotisk / Spyd / Krigsglaiver | |
+| Non-combat Pet / Wild Pet | Fredeligt Kæledyr / Vildt Kæledyr | |
 
 ## Klasser
 

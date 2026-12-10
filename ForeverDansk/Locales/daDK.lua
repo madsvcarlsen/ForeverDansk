@@ -141,8 +141,8 @@ L.WARRIOR_SPIRIT_TOOLTIP = { en = "Increases |cFFFFFFFFHealth Regeneration|r by 
 L.WARRIOR_STRENGTH_TOOLTIP = { en = "Increases |cFFFFFFFFAttack Power|r by %d\nIncreases |cFFFFFFFFBlock Value|r by %d", da = "Øger |cFFFFFFFFangrebskraft|r med %d\nØger |cFFFFFFFFblokeringsværdi|r med %d" }
 L.CR_DEFAULT_HIT_CAP_TOOLTIP = { en = "\n|cffBCBCBCTo never miss|r |cFFFF5A5ARaid Bosses|r|cffBCBCBC:\n  8.00%% Melee\n17.00%% Spells\n\nTo never miss|r |cFF52E31ELvl %d Targets/Players|r|cffBCBCBC:\n  5.00%% Melee\n  4.00%% Spells|r", da = "\n|cffBCBCBCFor aldrig at misse|r |cFFFF5A5Atogtbosser|r|cffBCBCBC:\n  8.00%% nærkamp\n17.00%% trolddom\n\nFor aldrig at misse|r |cFF52E31Emål/spillere på niveau %d|r|cffBCBCBC:\n  5.00%% nærkamp\n  4.00%% trolddom|r" }
 L.CR_EXPERTISE_TOOLTIP = { en = "Increase the chance |cFFFFFFFFMelee|r attacks are not |cFFFFFFFFDodged|r or |cFFFFFFFFParried|r by %s\n\n|cFFFF5A5ARaid Boss|r|cffBCBCBC chance to:\n  6.50%% Dodge\n16.50%% Parry\n\n|r|cFF52E31EEqual-Level Creature|r|cffBCBCBC chance to:\n  5.00%% Dodge\n  5.00%% Parry|r", da = "Øger chancen for, at |cFFFFFFFFnærkampsangreb|r ikke bliver |cFFFFFFFFundveget|r eller |cFFFFFFFFpareret|r, med %s\n\n|cFFFF5A5ATogtboss|r|cffBCBCBC har chance for:\n  6.50%% undvigelse\n16.50%% parering\n\n|r|cFF52E31EVæsen på samme niveau|r|cffBCBCBC har chance for:\n  5.00%% undvigelse\n  5.00%% parering|r" }
-L.CR_HASTE_MELEE_TOOLTIP = { en = "Increases |cFFFFFFFFMelee|r attack speed by %.2f%%", da = "Øger angrebshastigheden i |cFFFFFFFFnærkamp|r med %.2f%%" }
-L.CR_HASTE_RANGED_TOOLTIP = { en = "Increases |cFFFFFFFFRanged|r attack speed by %.2f%%", da = "Øger angrebshastigheden med |cFFFFFFFFskydevåben|r med %.2f%%" }
+L.CR_HASTE_MELEE_TOOLTIP = { en = "Increases |cFFFFFFFFMelee|r attack speed by %.2f%%", da = "Øger angrebstempoet i |cFFFFFFFFnærkamp|r med %.2f%%" }
+L.CR_HASTE_RANGED_TOOLTIP = { en = "Increases |cFFFFFFFFRanged|r attack speed by %.2f%%", da = "Øger angrebstempoet med |cFFFFFFFFskydevåben|r med %.2f%%" }
 L.CR_HASTE_SPELL_TOOLTIP = { en = "Increases |cFFFFFFFFSpell|r casting speed by %.2f%%", da = "Øger kastehastigheden for |cFFFFFFFFtrolddom|r med %.2f%%" }
 L.CR_HIT_MELEE_TOOLTIP = { en = "Increases |cFFFFFFFFMelee|r hit chance by %.2f%%", da = "Øger træfsikkerheden i |cFFFFFFFFnærkamp|r med %.2f%%" }
 L.CR_HIT_OFFHAND_TOOLTIP = { en = "Increases |cFFFFFFFFOff-Hand Melee|r hit chance by %.2f%%", da = "Øger træfsikkerheden i |cFFFFFFFFnærkamp med anden hånd|r med %.2f%%" }
@@ -164,7 +164,7 @@ L.RESISTANCE_TYPE3 = { en = "nature", da = "natur" }
 L.RESISTANCE_TYPE4 = { en = "frost", da = "frost" }
 L.RESISTANCE_TYPE5 = { en = "shadow", da = "skygge" }
 L.RESISTANCE_TYPE6 = { en = "arcane", da = "arkan" }
-L.ATTACK_SPEED_SECONDS = { en = "Attack Speed (seconds)", da = "Angrebshastighed (sekunder)" }
+L.ATTACK_SPEED_SECONDS = { en = "Attack Speed (seconds)", da = "Angrebstempo (sekunder)" }
 
 -- Unit tooltips
 L.TOOLTIP_UNIT_LEVEL = { en = "Level %s", da = "Niveau %s" }
@@ -205,6 +205,7 @@ ns.UNIT_WORDS = {
   Shaman = "Shaman", Mage = "Magiker", Warlock = "Heksemester", Druid = "Druide",
   Beast = "Dyr", Humanoid = "Menneskelignende", Demon = "Dæmon", Elemental = "Elementar", Dragonkin = "Drageæt",
   Giant = "Kæmpe", Mechanical = "Mekanisk", Critter = "Smådyr", Totem = "Totem", ["Not specified"] = "Ukendt",
+  ["Non-combat Pet"] = "Fredeligt Kæledyr", ["Wild Pet"] = "Vildt Kæledyr",
 }
 
 -- NPC titles shown as "<Title>" in unit tooltips (client data, not GlobalStrings). shortcut: the common titles only; add titles as they are reported.
@@ -220,7 +221,7 @@ ns.NPC_TITLES = {
   ["Alchemy Trainer"] = "Alkemitræner", ["Blacksmithing Trainer"] = "Smedetræner", ["Cooking Trainer"] = "Madlavningstræner",
   ["Enchanting Trainer"] = "Fortryllelsestræner", ["Engineering Trainer"] = "Ingeniørtræner",
   ["First Aid Trainer"] = "Førstehjælpstræner", ["Fishing Trainer"] = "Fisketræner", ["Herbalism Trainer"] = "Urtebrugstræner",
-  ["Leatherworking Trainer"] = "Lædertræner", ["Mining Trainer"] = "Minetræner", ["Skinning Trainer"] = "Flåningstræner",
+  ["Leatherworking Trainer"] = "Lædertræner", ["Mining Trainer"] = "Minetræner", ["Skinning Trainer"] = "Pelsfangsttræner",
   ["Tailoring Trainer"] = "Skræddertræner",
   ["General Goods"] = "Blandede Varer", ["Trade Goods"] = "Handelsvarer", ["Food & Drink"] = "Mad & Drikke",
   ["Bartender"] = "Bartender", ["Butcher"] = "Slagter", ["Baker"] = "Bager", ["Tailor"] = "Skrædder",
@@ -353,7 +354,8 @@ ns.ITEM_WORDS = {
   Axe = "Økse", Sword = "Sværd", Mace = "Kølle", Dagger = "Dolk", Staff = "Stav", Polearm = "Stagevåben",
   ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Gevær", Crossbow = "Armbrøst", Wand = "Tryllestav",
   Thrown = "Kastevåben", ["Fishing Pole"] = "Fiskestang", Miscellaneous = "Diverse", Idol = "Idol", Libram = "Libram",
-  Totem = "Totem", Arrow = "Pil", Bullet = "Kugle",
+  Totem = "Totem", Arrow = "Pil", Bullet = "Kugle", Cosmetic = "Kosmetisk", Exotic = "Eksotisk", Spear = "Spyd",
+  Warglaives = "Krigsglaiver",
 }
 
 -- Spell tooltips
@@ -530,7 +532,7 @@ L.TOOLTIP_ITEM_STAT_SKILL_ENGINEERING_INCREASE = { en = "Equip: Increased Engine
 L.TOOLTIP_ITEM_STAT_SKILL_LEATHERWORKING_INCREASE = { en = "Equip: Increased Leatherworking +%1$d.", da = "Påtaget: Øget Læderarbejde +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_HERBALISM_INCREASE = { en = "Equip: Increased Herbalism +%1$d.", da = "Påtaget: Øget Urtebrug +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_MINING_INCREASE = { en = "Equip: Increased Mining +%1$d.", da = "Påtaget: Øget Minedrift +%1$d." }
-L.TOOLTIP_ITEM_STAT_SKILL_SKINNING_INCREASE = { en = "Equip: Increased Skinning +%1$d.", da = "Påtaget: Øget Flåning +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_SKINNING_INCREASE = { en = "Equip: Increased Skinning +%1$d.", da = "Påtaget: Øget Pelsfangst +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_COOKING_INCREASE = { en = "Equip: Increased Cooking +%1$d.", da = "Påtaget: Øget Madlavning +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_FIRST_AID_INCREASE = { en = "Equip: Increased First Aid +%1$d.", da = "Påtaget: Øget Førstehjælp +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_FISHING_INCREASE = { en = "Equip: Increased Fishing +%1$d.", da = "Påtaget: Øget Fiskeri +%1$d." }
