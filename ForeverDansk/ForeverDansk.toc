@@ -20,3 +20,4 @@ Windows/MerchantFrame.lua
 Windows/MailFrame.lua
 Windows/FriendsFrame.lua
 Windows/QuestLog.lua
+Windows/TrainerFrame.lua

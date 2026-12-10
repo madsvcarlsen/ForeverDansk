@@ -629,3 +629,9 @@ L.UNTRACK_QUEST_ABBREV = { en = "Untrack", da = "Stop Sporing" }
 L.SHARE_QUEST_ABBREV = { en = "Share", da = "Del" }
 L.BACK = { en = "Back", da = "Tilbage" }
 L.REWARDS = { en = "Rewards", da = "Belønninger" }
+
+-- Trainer window
+L.TRAIN = { en = "Train", da = "Træn" }
+L.FILTERS = { en = "Filters", da = "Filtre" }
+L.SETTINGS = { en = "Settings", da = "Indstillinger" }
+L.TRAINING_POINTS = { en = "Training Points: %s", da = "Træningspoint: %s" }
