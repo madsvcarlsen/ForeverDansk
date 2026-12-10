@@ -61,9 +61,16 @@ assert(get(2, 1) == "Brug: Does something new. (2 Min Nedkøling)", get(2, 1))
 assert(get(3, 1) == "Brug: Does something new. (1 Times Nedkøling)", get(3, 1))
 assert(get(4, 1) == "Brug: Does something new. (3 Timers Nedkøling)", get(4, 1))
 assert(get(5, 1) == "Varighed: 1 dag" and get(6, 1) == "Varighed: 3 dage", get(6, 1))
-assert(get(7, 1) == "1 Ladning" and get(8, 1) == "5 Ladninger", get(8, 1))
+assert(get(7, 1) == "1 Anvendelse" and get(8, 1) == "5 Anvendelser", get(8, 1))
 assert(get(9, 1) == "Kræver Tailoring (150)", get(9, 1))
 assert(get(10, 1) == "Allerede lært", get(10, 1))
-assert(get(11, 1) == "Påtaget: Øger færdighed i økser med 5.", get(11, 1))
+assert(get(11, 1) == "Påtaget: Øger øksefærdighed med 5.", get(11, 1))
 assert(get(12, 1) == "Påtaget: Øger ildgennemboring med 10.", get(12, 1))
+
+get = show({
+  { "Potion" }, { "Duration: 3 |4day:days;" }, { "Large Seaforium Charge" }, { "Use: Something. (5 sec)" },
+})
+assert(get(2, 1) == "Varighed: 3 |4dag:dage;", get(2, 1))
+assert(get(3, 1) == "Large Seaforium Charge", get(3, 1))
+assert(get(4, 1):sub(1, 6) == "Brug: ", get(4, 1))
 print("ok item tooltip")

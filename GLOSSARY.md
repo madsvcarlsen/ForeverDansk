@@ -119,6 +119,9 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Unspent Talents | Ubrugte Talentpoint | |
 | Vendor | Sælger | |
 | Wind Rider | Vindrider | |
+| Disenchant | Affortryl | "Kan affortrylles" |
+| Piercing (modstand) | gennemboring | ildgennemboring |
+| Random additional stats | Tilfældige ekstra egenskaber | |
 | Trade (byttevinduet) | Byt | "Bliver ikke byttet" |
 | Merchant / Buyback | Købmand / Tilbagekøb | |
 | Inbox / Send Mail | Indbakke / Send Post | |

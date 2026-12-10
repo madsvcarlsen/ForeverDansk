@@ -22,18 +22,20 @@ function ns.translate(region, map)
 end
 
 -- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f, %1$d and the like), and the argument number of each capture.
+-- %d only matches a number, so "%d Charges" does not match an item name like "Large Seaforium Charge".
+local NUMBER = "(%-?[%d,.]+)"
 local function formatPattern(fmt)
   local out, args, i = { "^" }, {}, 1
   while i <= #fmt do
-    local arg, after = fmt:match("^%%(%d+)%$[-%d.]*[sdfgc]()", i)
+    local arg, kind, after = fmt:match("^%%(%d+)%$[-%d.]*([sdfgc])()", i)
     local spec = not arg and fmt:match("^%%[-%d.]*[sdfgc%%]", i)
     if arg then
-      out[#out + 1], args[#args + 1], i = "(.-)", tonumber(arg), after
+      out[#out + 1], args[#args + 1], i = kind == "d" and NUMBER or "(.-)", tonumber(arg), after
     elseif spec then
       if spec == "%%" then
         out[#out + 1] = "%%"
       else
-        out[#out + 1], args[#args + 1] = "(.-)", #args + 1
+        out[#out + 1], args[#args + 1] = spec:sub(-1) == "d" and NUMBER or "(.-)", #args + 1
       end
       i = i + #spec
     else
@@ -45,8 +47,9 @@ local function formatPattern(fmt)
   return table.concat(out) .. "$", args
 end
 
--- The singular (1) or plural (2) form of each "|4day:days;" in `text`, as the client writes it.
+-- The singular (1) or plural (2) form of each "|4day:days;" in `text`; 0 keeps the raw code, which a font string resolves only when drawn.
 local function pluralForm(text, n)
+  if n == 0 then return text end
   return (text:gsub("|4([^:;]*):([^;]*);", function(one, many) return n == 1 and one or many end))
 end
 
@@ -55,7 +58,7 @@ function ns.formats(keys)
   local list = {}
   for en, da in pairs(ns.lookup(keys)) do
     if en:find("%", 1, true) then
-      for n = 1, en:find("|4", 1, true) and 2 or 1 do
+      for n = en:find("|4", 1, true) and 0 or 1, en:find("|4", 1, true) and 2 or 1 do
         local form = pluralForm(en, n)
         local pattern, args = formatPattern(form)
         list[#list + 1] = { pattern = pattern, args = args, da = pluralForm(da, n), size = #form }

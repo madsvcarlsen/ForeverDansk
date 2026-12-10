@@ -332,7 +332,7 @@ L.ITEM_DURATION_SEC = { en = "Duration: %d sec", da = "Varighed: %d sek" }
 L.ITEM_COOLDOWN_TIME = { en = "Cooldown remaining: %s", da = "Nedkøling tilbage: %s" }
 L.ITEM_COOLDOWN_TIME_MIN = { en = "Cooldown remaining: %d min", da = "Nedkøling tilbage: %d min" }
 L.ITEM_COOLDOWN_TIME_SEC = { en = "Cooldown remaining: %d sec", da = "Nedkøling tilbage: %d sek" }
-L.ITEM_SPELL_CHARGES_NONE = { en = "No charges", da = "Ingen ladninger" }
+L.ITEM_SPELL_CHARGES_NONE = { en = "No charges", da = "Ingen anvendelser" }
 L.ITEM_SET_BONUS = { en = "Set: %s", da = "Sæt: %s" }
 L.ITEM_SET_BONUS_GRAY = { en = "(%d) Set: %s", da = "(%d) Sæt: %s" }
 L.ITEM_PROPOSED_ENCHANT = { en = "Will receive %s.", da = "Vil modtage %s." }
@@ -663,10 +663,10 @@ L.ITEM_LIMIT_CATEGORY = { en = "Unique: %s (%d)", da = "Unik: %s (%d)" }
 L.ITEM_LIMIT_CATEGORY_MULTIPLE = { en = "Unique-Equipped: %s (%d)", da = "Unik-Påtaget: %s (%d)" }
 L.ITEM_MIN_SKILL = { en = "Requires %s (%d)", da = "Kræver %s (%d)" }
 L.ITEM_RANDOM_ENCHANT = { en = "<Random additional stats>", da = "<Tilfældige ekstra egenskaber>" }
-L.ITEM_REQ_ALLIANCE = { en = "Alliance Only", da = "Kun Alliancen" }
-L.ITEM_REQ_HORDE = { en = "Horde Only", da = "Kun Horden" }
+L.ITEM_REQ_ALLIANCE = { en = "Alliance Only", da = "Kun Alliance" }
+L.ITEM_REQ_HORDE = { en = "Horde Only", da = "Kun Horde" }
 L.ITEM_SIGNABLE = { en = "<Right Click for Details>", da = "<Højreklik for Detaljer>" }
-L.ITEM_SPELL_CHARGES = { en = "%d |4Charge:Charges;", da = "%d |4Ladning:Ladninger;" }
+L.ITEM_SPELL_CHARGES = { en = "%d |4Charge:Charges;", da = "%d |4Anvendelse:Anvendelser;" }
 L.ITEM_SPELL_KNOWN = { en = "Already known", da = "Allerede lært" }
 L.ITEM_VENDOR_STACK_BUY = { en = "<Shift click to buy a different amount>", da = "<Shift-klik for at købe et andet antal>" }
 
@@ -677,42 +677,42 @@ L.ITEM_MOD_FROST_PENETRATION = { en = "Increases frost piercing by %s.", da = "�
 L.ITEM_MOD_NATURE_PENETRATION = { en = "Increases nature piercing by %s.", da = "Øger naturgennemboring med %s." }
 L.ITEM_MOD_SHADOW_PENETRATION = { en = "Increases shadow piercing by %s.", da = "Øger skyggegennemboring med %s." }
 L.ITEM_MOD_SPELL_RESISTANCE_ALL_SCHOOLS = { en = "Increases spell resistance by %s.", da = "Øger trolddomsmodstand med %s." }
-L.ITEM_MOD_AXES = { en = "Increases axes skill by %s.", da = "Øger færdighed i økser med %s." }
-L.ITEM_MOD_BOWS = { en = "Increases bows skill by %s.", da = "Øger færdighed i buer med %s." }
-L.ITEM_MOD_CROSSBOWS = { en = "Increases crossbows skill by %s.", da = "Øger færdighed i armbrøster med %s." }
-L.ITEM_MOD_DAGGERS = { en = "Increases daggers skill by %s.", da = "Øger færdighed i dolke med %s." }
-L.ITEM_MOD_DUAL_WIELD = { en = "Increases dual wield skill by %s.", da = "Øger færdighed i tovåbenkamp med %s." }
-L.ITEM_MOD_FIST_WEAPONS = { en = "Increases fist weapons skill by %s.", da = "Øger færdighed i knytnævevåben med %s." }
-L.ITEM_MOD_GUNS = { en = "Increases guns skill by %s.", da = "Øger færdighed i geværer med %s." }
-L.ITEM_MOD_MACES = { en = "Increases maces skill by %s.", da = "Øger færdighed i køller med %s." }
-L.ITEM_MOD_POLEARMS = { en = "Increases polearms skill by %s.", da = "Øger færdighed i stagevåben med %s." }
-L.ITEM_MOD_STAVES = { en = "Increases staves skill by %s.", da = "Øger færdighed i stave med %s." }
-L.ITEM_MOD_SWORDS = { en = "Increases swords skill by %s.", da = "Øger færdighed i sværd med %s." }
-L.ITEM_MOD_THROWN = { en = "Increases thrown skill by %s.", da = "Øger færdighed i kastevåben med %s." }
-L.ITEM_MOD_TWOHANDED_AXES = { en = "Increases two-handed axes skill by %s.", da = "Øger færdighed i tohåndsøkser med %s." }
-L.ITEM_MOD_TWOHANDED_MACES = { en = "Increases two-handed maces skill by %s.", da = "Øger færdighed i tohåndskøller med %s." }
-L.ITEM_MOD_TWOHANDED_SWORDS = { en = "Increases two-handed swords skill by %s.", da = "Øger færdighed i tohåndssværd med %s." }
-L.ITEM_MOD_WANDS = { en = "Increases wands skill by %s.", da = "Øger færdighed i tryllestave med %s." }
-L.ITEM_MOD_ALCHEMY = { en = "Increases alchemy skill by %s.", da = "Øger færdighed i alkemi med %s." }
-L.ITEM_MOD_BLACKSMITHING = { en = "Increases blacksmithing skill by %s.", da = "Øger færdighed i smedekunst med %s." }
-L.ITEM_MOD_COOKING = { en = "Increases cooking skill by %s.", da = "Øger færdighed i madlavning med %s." }
-L.ITEM_MOD_ENCHANTING = { en = "Increases enchanting skill by %s.", da = "Øger færdighed i fortryllelse med %s." }
-L.ITEM_MOD_ENGINEERING = { en = "Increases engineering skill by %s.", da = "Øger færdighed i ingeniørkunst med %s." }
-L.ITEM_MOD_FIRST_AID = { en = "Increases first aid skill by %s.", da = "Øger færdighed i førstehjælp med %s." }
-L.ITEM_MOD_FISHING = { en = "Increases fishing skill by %s.", da = "Øger færdighed i fiskeri med %s." }
-L.ITEM_MOD_HERBALISM = { en = "Increases herbalism skill by %s.", da = "Øger færdighed i urtebrug med %s." }
-L.ITEM_MOD_LEATHERWORKING = { en = "Increases leatherworking skill by %s.", da = "Øger færdighed i læderarbejde med %s." }
-L.ITEM_MOD_MINING = { en = "Increases mining skill by %s.", da = "Øger færdighed i minedrift med %s." }
-L.ITEM_MOD_SKINNING = { en = "Increases skinning skill by %s.", da = "Øger færdighed i flåning med %s." }
-L.ITEM_MOD_TAILORING = { en = "Increases tailoring skill by %s.", da = "Øger færdighed i skrædderi med %s." }
+L.ITEM_MOD_AXES = { en = "Increases axes skill by %s.", da = "Øger øksefærdighed med %s." }
+L.ITEM_MOD_BOWS = { en = "Increases bows skill by %s.", da = "Øger buefærdighed med %s." }
+L.ITEM_MOD_CROSSBOWS = { en = "Increases crossbows skill by %s.", da = "Øger armbrøstfærdighed med %s." }
+L.ITEM_MOD_DAGGERS = { en = "Increases daggers skill by %s.", da = "Øger dolkfærdighed med %s." }
+L.ITEM_MOD_DUAL_WIELD = { en = "Increases dual wield skill by %s.", da = "Øger tovåbenkampfærdighed med %s." }
+L.ITEM_MOD_FIST_WEAPONS = { en = "Increases fist weapons skill by %s.", da = "Øger knytnævevåbenfærdighed med %s." }
+L.ITEM_MOD_GUNS = { en = "Increases guns skill by %s.", da = "Øger geværfærdighed med %s." }
+L.ITEM_MOD_MACES = { en = "Increases maces skill by %s.", da = "Øger køllefærdighed med %s." }
+L.ITEM_MOD_POLEARMS = { en = "Increases polearms skill by %s.", da = "Øger stagevåbenfærdighed med %s." }
+L.ITEM_MOD_STAVES = { en = "Increases staves skill by %s.", da = "Øger stavfærdighed med %s." }
+L.ITEM_MOD_SWORDS = { en = "Increases swords skill by %s.", da = "Øger sværdfærdighed med %s." }
+L.ITEM_MOD_THROWN = { en = "Increases thrown skill by %s.", da = "Øger kastevåbenfærdighed med %s." }
+L.ITEM_MOD_TWOHANDED_AXES = { en = "Increases two-handed axes skill by %s.", da = "Øger tohåndsøksefærdighed med %s." }
+L.ITEM_MOD_TWOHANDED_MACES = { en = "Increases two-handed maces skill by %s.", da = "Øger tohåndskøllefærdighed med %s." }
+L.ITEM_MOD_TWOHANDED_SWORDS = { en = "Increases two-handed swords skill by %s.", da = "Øger tohåndssværdfærdighed med %s." }
+L.ITEM_MOD_WANDS = { en = "Increases wands skill by %s.", da = "Øger tryllestavfærdighed med %s." }
+L.ITEM_MOD_ALCHEMY = { en = "Increases alchemy skill by %s.", da = "Øger alkemifærdighed med %s." }
+L.ITEM_MOD_BLACKSMITHING = { en = "Increases blacksmithing skill by %s.", da = "Øger smedekunstfærdighed med %s." }
+L.ITEM_MOD_COOKING = { en = "Increases cooking skill by %s.", da = "Øger madlavningsfærdighed med %s." }
+L.ITEM_MOD_ENCHANTING = { en = "Increases enchanting skill by %s.", da = "Øger fortryllelsesfærdighed med %s." }
+L.ITEM_MOD_ENGINEERING = { en = "Increases engineering skill by %s.", da = "Øger ingeniørkunstfærdighed med %s." }
+L.ITEM_MOD_FIRST_AID = { en = "Increases first aid skill by %s.", da = "Øger førstehjælpsfærdighed med %s." }
+L.ITEM_MOD_FISHING = { en = "Increases fishing skill by %s.", da = "Øger fiskerifærdighed med %s." }
+L.ITEM_MOD_HERBALISM = { en = "Increases herbalism skill by %s.", da = "Øger urtebrugsfærdighed med %s." }
+L.ITEM_MOD_LEATHERWORKING = { en = "Increases leatherworking skill by %s.", da = "Øger læderarbejdsfærdighed med %s." }
+L.ITEM_MOD_MINING = { en = "Increases mining skill by %s.", da = "Øger minedriftsfærdighed med %s." }
+L.ITEM_MOD_SKINNING = { en = "Increases skinning skill by %s.", da = "Øger pelsfangstfærdighed med %s." }
+L.ITEM_MOD_TAILORING = { en = "Increases tailoring skill by %s.", da = "Øger skrædderifærdighed med %s." }
 
 -- Spell tooltips: lines the client writes
 L.MANA_COST = { en = "%s Mana", da = "%s Mana" }
 L.MANA_COST_LARGE = { en = "%s Mana", da = "%s Mana" }
 L.MANA_COST_LARGE_PER_TIME = { en = "%s Mana, plus %s per sec", da = "%s Mana, plus %s pr. sek" }
 L.MANA_COST_LARGE_PER_TIME_NO_BASE = { en = "%s Mana per sec", da = "%s Mana pr. sek" }
-L.SPELL_CAST_TIME_RANGED = { en = "Attack speed +%.2g sec", da = "Angrebshastighed +%.2g sek" }
-L.SPELL_ON_NEXT_RANGED = { en = "Attack speed", da = "Angrebshastighed" }
+L.SPELL_CAST_TIME_RANGED = { en = "Attack speed +%.2g sec", da = "Angrebstempo +%.2g sek" }
+L.SPELL_ON_NEXT_RANGED = { en = "Attack speed", da = "Angrebstempo" }
 L.SPELL_PASSIVE_SECOND = { en = "Passive", da = "Passiv" }
 L.SPELL_RECAST_TIME_DAYS = { en = "%.2g day cooldown", da = "%.2g dages nedkøling" }
 L.TOOLTIP_TALENT_RANK_CURRENT_ONLY = { en = "Rank %d", da = "Rang %d" }

@@ -72,6 +72,10 @@ local function translateLine(region)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
   local whole = map[text] or ns.reformat(text, formats, function(v) return map[v] or words(v) end)
+  for en, da in pairs(prefixes) do
+    -- A whole-line format such as "%s (%d sec)" must not take a "Use:" line and leave "Use:" in English.
+    if whole and text:sub(1, #en) == en and whole:sub(1, #da) ~= da then whole = nil end
+  end
   if whole then
     region:SetText(whole)
     return
