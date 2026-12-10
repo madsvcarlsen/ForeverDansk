@@ -3,6 +3,7 @@ local region = client.region
 
 STAT_FORMAT = "%s:"
 STAT_CATEGORY_DEFENSE, DEFENSE, SPELL_STAT1_NAME, DAMAGE_SCHOOL3 = "Defense", "Defense", "Strength", "Fire"
+PAPERDOLLFRAME_TOOLTIP_FORMAT, STAT_SPELL_PENETRATION = "%s", "Spell Piercing"
 
 local function scrollBox()
   local box = { callbacks = {} }
@@ -28,6 +29,8 @@ PaperDollFrame_SetLabelAndText(row, DEFENSE)
 assert(row.Label.text == "Forsvar:", row.Label.text)
 PaperDollFrame_SetLabelAndText(row, SPELL_STAT1_NAME)
 assert(row.Label.text == "Styrke:")
+PaperDollFrame_SetLabelAndText(row, PAPERDOLLFRAME_TOOLTIP_FORMAT:format(STAT_SPELL_PENETRATION))
+assert(row.Label.text == "Magigennemboring:", row.Label.text)
 
 local resistance = { Label = region(STAT_FORMAT:format(DAMAGE_SCHOOL3)) }
 initPlayer(resistance)

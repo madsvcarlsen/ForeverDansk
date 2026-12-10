@@ -18,9 +18,9 @@ L.RETURN_TO_GAME = { en = "Return to Game", da = "Tilbage til spillet" }
 
 -- Character window: stat categories
 L.STAT_CATEGORY_GENERAL = { en = "General", da = "Generelt" }
-L.STAT_CATEGORY_PRIMARY_ATTRIBUTES = { en = "Primary Attributes", da = "Primære egenskaber" }
+L.STAT_CATEGORY_PRIMARY_ATTRIBUTES = { en = "Primary Attributes", da = "Attributter" }
 L.STAT_CATEGORY_WEAPONS = { en = "Weapons", da = "Våben" }
-L.STAT_CATEGORY_MODIFIERS = { en = "Modifiers", da = "Modifikatorer" }
+L.STAT_CATEGORY_MODIFIERS = { en = "Modifiers", da = "Kampegenskaber" }
 L.STAT_CATEGORY_DEFENSE = { en = "Defense", da = "Forsvar" }
 L.STAT_CATEGORY_COMBAT = { en = "Combat", da = "Kamp" }
 L.STAT_CATEGORY_RESISTANCE = { en = "Resistances", da = "Modstand" }
@@ -31,26 +31,27 @@ L.MANA = { en = "Mana", da = "Mana" }
 L.RAGE = { en = "Rage", da = "Raseri" }
 L.ENERGY = { en = "Energy", da = "Energi" }
 L.FOCUS = { en = "Focus", da = "Fokus" }
-L.STAT_MOVEMENT_SPEED = { en = "Movement Speed", da = "Fart" }
+L.STAT_MOVEMENT_SPEED = { en = "Movement Speed", da = "Bevægelsesfart" }
 L.SPELL_STAT1_NAME = { en = "Strength", da = "Styrke" }
 L.SPELL_STAT2_NAME = { en = "Agility", da = "Adræthed" }
 L.SPELL_STAT3_NAME = { en = "Stamina", da = "Udholdenhed" }
 L.SPELL_STAT4_NAME = { en = "Intellect", da = "Intelligens" }
 L.SPELL_STAT5_NAME = { en = "Spirit", da = "Ånd" }
-L.INVTYPE_WEAPONMAINHAND = { en = "Main Hand", da = "Hovedhånd" }
+L.INVTYPE_WEAPONMAINHAND = { en = "Main Hand", da = "Primær hånd" }
 L.INVTYPE_WEAPONOFFHAND = { en = "Off Hand", da = "Anden hånd" }
-L.INVTYPE_RANGED = { en = "Ranged", da = "Afstand" }
+L.INVTYPE_RANGED = { en = "Ranged", da = "Skydevåben" }
 L.DAMAGE = { en = "Damage", da = "Skade" }
 L.STAT_ATTACK_POWER = { en = "Attack Power", da = "Angrebskraft" }
-L.RANGED_ATTACK_POWER = { en = "Ranged Attack Power", da = "Afstandskraft" }
-L.STAT_HIT_CHANCE = { en = "Hit Chance", da = "Træfchance" }
+L.RANGED_ATTACK_POWER = { en = "Ranged Attack Power", da = "Skydekraft" }
+L.STAT_HIT_CHANCE = { en = "Hit Chance", da = "Træfsikkerhed" }
 L.STAT_CRITICAL_STRIKE = { en = "Critical Strike", da = "Kritisk slag" }
-L.STAT_HASTE = { en = "Haste", da = "Hurtighed" }
-L.STAT_EXPERTISE = { en = "Expertise", da = "Ekspertise" }
-L.STAT_ARMOR_PENETRATION = { en = "Armor Piercing", da = "Panserbrydning" }
-L.STAT_SPELLPOWER = { en = "Spell Damage", da = "Magisk skade" }
-L.STAT_SPELLHEALING = { en = "Spell Healing", da = "Helbredelse" }
-L.MANA_REGEN = { en = "Mana Regen", da = "Managendannelse" }
+L.STAT_HASTE = { en = "Haste", da = "Hast" }
+L.STAT_EXPERTISE = { en = "Expertise", da = "Våbenekspertise" }
+L.STAT_ARMOR_PENETRATION = { en = "Armor Piercing", da = "Pansergennemboring" }
+L.STAT_SPELLPOWER = { en = "Spell Damage", da = "Trolddomsskade" }
+L.STAT_SPELLHEALING = { en = "Spell Healing", da = "Helbredelseskraft" }
+L.STAT_SPELL_PENETRATION = { en = "Spell Piercing", da = "Magigennemboring" }
+L.MANA_REGEN = { en = "Mana Regen", da = "Manaregenerering" }
 L.DEFENSE = { en = "Defense", da = "Forsvar" }
 L.STAT_DODGE = { en = "Dodge", da = "Undvigelse" }
 L.STAT_BLOCK = { en = "Block", da = "Blokering" }
