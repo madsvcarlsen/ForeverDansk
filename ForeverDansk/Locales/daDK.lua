@@ -33,7 +33,7 @@ L.ENERGY = { en = "Energy", da = "Energi" }
 L.FOCUS = { en = "Focus", da = "Fokus" }
 L.STAT_MOVEMENT_SPEED = { en = "Movement Speed", da = "Fart" }
 L.SPELL_STAT1_NAME = { en = "Strength", da = "Styrke" }
-L.SPELL_STAT2_NAME = { en = "Agility", da = "Smidighed" }
+L.SPELL_STAT2_NAME = { en = "Agility", da = "Adræthed" }
 L.SPELL_STAT3_NAME = { en = "Stamina", da = "Udholdenhed" }
 L.SPELL_STAT4_NAME = { en = "Intellect", da = "Intelligens" }
 L.SPELL_STAT5_NAME = { en = "Spirit", da = "Ånd" }
