@@ -67,7 +67,7 @@ def locale():
     out = subprocess.run(["luajit", "tools/dump_locale.lua"], cwd=ROOT, check=True, capture_output=True, text=True).stdout
     L, words = {}, {}
     for line in out.splitlines():
-        kind, key, en, da = line.split("\t")
+        kind, key, en, da = line.split("\t")[:4]
         en = en.replace("\\n", "\n").replace("\\t", "\t")
         if kind == "L":
             L[key] = en

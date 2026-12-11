@@ -1,0 +1,225 @@
+ForeverDansk coverage, build 1.60.1.71346, manifest sha256 75a4bc29d731
+Unit: unique non-empty English strings per table column. A string counts as translated when the addon's
+tables hold a Danish text for it; this measures the data, not whether a window shows it.
+Spell texts with $@ references count as untranslated. Columns the addon has no lookup for count as 0.
+
+UI source: Gethe/wow-ui-source commit 733304ddcbc8 (literal text outside GlobalStrings, and Blizzard addon titles).
+Server text: EG Link output commit 4168be383450 (all recorded Forever builds) and cmangos classic-db commit 4dbc9f7dcd42.
+A string counts once; "on Forever" is how many of them Forever players have recorded. The rest are Classic text
+that Forever most likely sends too, unconfirmed.
+
+                                                          done    total    pct on Forever  note
+TOTAL                                                     9964   166587   6.0%
+Client data                                               9964   100686   9.9%
+Server text                                                  0    65901   0.0%
+
+Translations by author (rows in the translation files):
+  unknown                      9645
+
+Client data (wago.tools, build 1.60.1.71346)
+Achievement.Description_lang                                 0      321   0.0%             no lookup
+Achievement.Reward_lang                                      0        1   0.0%             no lookup
+Achievement.Title_lang                                     204      427  47.8%             
+Achievement_Category.Name_lang                              31       53  58.5%             
+AreaConditionalData.AreaName_lang                            0        2   0.0%             no lookup
+AreaPOI.Description_lang                                     0       40   0.0%             no lookup
+AreaPOI.Name_lang                                            0      257   0.0%             no lookup
+AreaPOIState.Description_lang                                0        4   0.0%             no lookup
+AreaTable.AreaName_lang                                      0     1174   0.0%             no lookup
+AuctionHouse.Name_lang                                       0        8   0.0%             no lookup
+AvailableSuperDistrict.Description_lang                      0        5   0.0%             no lookup
+AvailableSuperDistrict.DisplayName_lang                      0        6   0.0%             no lookup
+BarberShopStyle.DisplayName_lang                             0      579   0.0%             no lookup
+BattlemasterList.LongDescription_lang                        0        5   0.0%             no lookup
+BattlemasterList.Name_lang                                   0        9   0.0%             no lookup
+BattlemasterList.ShortDescription_lang                       0        4   0.0%             no lookup
+BattlepayCurrency.FormatLong_lang                            0       34   0.0%             no lookup
+BattlepayCurrency.FormatShort_lang                           0       34   0.0%             no lookup
+BattlepayCurrency.LicenseAcceptText_lang                     0        5   0.0%             no lookup
+BroadcastText.Text_lang                                      0       12   0.0%             no lookup
+Cfg_Categories.Name_lang                                     0       72   0.0%             no lookup
+Cfg_DatacenterLocality.Name_lang                             0        9   0.0%             no lookup
+Cfg_Regions.Name_lang                                        0       14   0.0%             no lookup
+CharTitles.Name1_lang                                        0       40   0.0%             no lookup
+CharTitles.Name_lang                                         0       40   0.0%             no lookup
+CharacterServiceInfo.FlowTitle_lang                          0        9   0.0%             no lookup
+CharacterServiceInfo.PopupDescription_lang                   0        5   0.0%             no lookup
+CharacterServiceInfo.PopupTitle_lang                         0        9   0.0%             no lookup
+ChatChannels.Name_lang                                       0       20   0.0%             no lookup
+ChatChannels.Shortcut_lang                                   0       15   0.0%             no lookup
+ChrClasses.Description_lang                                  0        9   0.0%             no lookup
+ChrClasses.Hyphenated_name_female_lang                       0        9   0.0%             no lookup
+ChrClasses.Hyphenated_name_male_lang                         0        9   0.0%             no lookup
+ChrClasses.Name_lang                                         9        9 100.0%             
+ChrClasses.Name_male_lang                                    9        9 100.0%             
+ChrCustomization.Name_lang                                   0       27   0.0%             no lookup
+ChrCustomizationCategory.CategoryName_lang                   0       62   0.0%             no lookup
+ChrCustomizationChoice.Name_lang                             0     1419   0.0%             no lookup
+ChrCustomizationOption.Name_lang                             0      191   0.0%             no lookup
+ChrCustomizationReq.ReqSource_lang                           0        1   0.0%             no lookup
+ChrRaceRacialAbility.DescriptionShort_lang                   0       37   0.0%             no lookup
+ChrRaceRacialAbility.Description_lang                        0       37   0.0%             no lookup
+ChrRaceRacialAbility.Name_lang                               0       40   0.0%             no lookup
+ChrRaces.LoreDescription_lang                                0       30   0.0%             no lookup
+ChrRaces.Lore_name_lang                                      0       30   0.0%             no lookup
+ChrRaces.Lore_name_lower_lang                                0       21   0.0%             no lookup
+ChrRaces.Name_female_lang                                    0        9   0.0%             no lookup
+ChrRaces.Name_female_lowercase_lang                          0        9   0.0%             no lookup
+ChrRaces.Name_lang                                           0       51   0.0%             no lookup
+ChrRaces.Name_lowercase_lang                                 0       46   0.0%             no lookup
+ChrRaces.Short_name_lang                                     0       15   0.0%             no lookup
+ChrRaces.Short_name_lower_lang                               0       15   0.0%             no lookup
+ChrSpecialization.Description_lang                           0        1   0.0%             no lookup
+ChrSpecialization.FemaleName_lang                            0       10   0.0%             no lookup
+ChrSpecialization.Name_lang                                  0       10   0.0%             no lookup
+ConfigurationWarning.Warning_lang                            0        8   0.0%             no lookup
+Covenant.Description_lang                                    0        1   0.0%             no lookup
+Covenant.Name_lang                                           0        2   0.0%             no lookup
+Creature.Name_lang                                           0      183   0.0%             no lookup
+Creature.Title_lang                                          0        1   0.0%             
+CreatureFamily.Name_lang                                     0       27   0.0%             no lookup
+CreatureType.Name_lang                                      13       13 100.0%             
+CriteriaTree.Description_lang                                0     2683   0.0%             no lookup
+CurrencyCategory.Name_lang                                   6        6 100.0%             
+CurrencyTypes.Description_lang                               0        8   0.0%             no lookup
+CurrencyTypes.Name_lang                                      0        9   0.0%             no lookup
+Difficulty.Name_lang                                         0        9   0.0%             no lookup
+DungeonEncounter.Name_lang                                   0      351   0.0%             no lookup
+EmotesTextData.Text_lang                                     0     1315   0.0%             no lookup
+Exhaustion.Name_lang                                         0        4   0.0%             no lookup
+Faction.Description_lang                                    53       58  91.4%             
+Faction.Name_lang                                           50      252  19.8%             
+FactionGroup.Name_lang                                       0        2   0.0%             no lookup
+FriendshipReputation.Description_lang                        0        1   0.0%             no lookup
+FriendshipReputation.StandingModified_lang                   0        1   0.0%             no lookup
+GMSurveyAnswers.Answer_lang                                  0       27   0.0%             no lookup
+GMSurveyQuestions.Question_lang                              0       25   0.0%             no lookup
+GameObjects.Name_lang                                        0      263   0.0%             no lookup
+GameTips.Text_lang                                           0       71   0.0%             no lookup
+GlobalStrings.TagText_lang                                 642    22389   2.9%             
+GroupFinderActivity.FullName_lang                            0       95   0.0%             no lookup
+GroupFinderActivity.ShortName_lang                           0       95   0.0%             no lookup
+GroupFinderActivityGrp.Name_lang                             0        7   0.0%             no lookup
+GroupFinderCategory.Name_lang                                0        5   0.0%             no lookup
+HolidayDescriptions.Description_lang                         0       17   0.0%             no lookup
+HolidayNames.Name_lang                                       0       16   0.0%             no lookup
+ItemBagFamily.Name_lang                                      0       24   0.0%             no lookup
+ItemClass.ClassName_lang                                     0       17   0.0%             no lookup
+ItemLimitCategory.Name_lang                                  0       32   0.0%             no lookup
+ItemNameDescription.Description_lang                         0       87   0.0%             no lookup
+ItemPetFood.Name_lang                                        0        8   0.0%             no lookup
+ItemSearchName.Display_lang                                  0     6485   0.0%             no lookup
+ItemSet.Name_lang                                            0      413   0.0%             no lookup
+ItemSparse.Description_lang                                  0     3377   0.0%             no lookup
+ItemSparse.Display_lang                                   1685    18599   9.1%             
+ItemSubClass.DisplayName_lang                               28       86  32.6%             
+ItemSubClass.VerboseName_lang                                8       36  22.2%             
+ItemSubClassMask.Name_lang                                   0        3   0.0%             no lookup
+LFGDungeons.Name_lang                                        0       76   0.0%             no lookup
+Languages.Name_lang                                          0       16   0.0%             no lookup
+Locale.Name_lang                                             0       11   0.0%             no lookup
+LockType.Name_lang                                           0       22   0.0%             no lookup
+LockType.ResourceName_lang                                   0       12   0.0%             no lookup
+LockType.Verb_lang                                           0       11   0.0%             no lookup
+MailTemplate.Body_lang                                       0       56   0.0%             no lookup
+Map.MapDescription0_lang                                     0        6   0.0%             no lookup
+Map.MapDescription1_lang                                     0        6   0.0%             no lookup
+Map.MapName_lang                                             0       79   0.0%             no lookup
+Map.PvpLongDescription_lang                                  0        1   0.0%             no lookup
+Map.PvpShortDescription_lang                                 0        1   0.0%             no lookup
+MapDifficulty.Message_lang                                   0       17   0.0%             no lookup
+MapDifficultyXCondition.FailureDescription_lang              0        7   0.0%             no lookup
+Mount.Name_lang                                              0      137   0.0%             no lookup
+PVPScoreboardColumnHeader.Field_10_1_0_48776_002_lang        0        9   0.0%             no lookup
+PVPScoreboardColumnHeader.Name_lang                          0        9   0.0%             no lookup
+PVPScoreboardColumnHeader.Tooltip_lang                       0        9   0.0%             no lookup
+PVPStat.Description_lang                                     0        9   0.0%             no lookup
+PetLoyalty.Name_lang                                         0        8   0.0%             no lookup
+PlayerCondition.Failure_description_lang                     0       89   0.0%             no lookup
+QuestInfo.InfoName_lang                                      0        7   0.0%             no lookup
+QuestLine.Name_lang                                          0        3   0.0%             no lookup
+QuestSort.SortName_lang                                      0       39   0.0%             no lookup
+RenownRewards.Description_lang                               0       21   0.0%             no lookup
+RenownRewards.Name_lang                                      0       17   0.0%             no lookup
+RenownRewards.ToastDescription_lang                          0       21   0.0%             no lookup
+Resistances.Name_lang                                        0        7   0.0%             no lookup
+RolodexType.Description_lang                                 0       21   0.0%             no lookup
+RolodexType.Field_11_2_5_62687_001_lang                      0       16   0.0%             no lookup
+ServerMessages.Text_lang                                     0       15   0.0%             no lookup
+SharedString.String_lang                                     0       32   0.0%             no lookup
+SkillLine.Description_lang                                  38       42  90.5%             
+SkillLine.DisplayName_lang                                  74      134  55.2%             
+SkillLineCategory.Name_lang                                  7        9  77.8%             
+Spell.AuraDescription_lang                                 674     3647  18.5%             
+Spell.Description_lang                                    4619    10569  43.7%             
+Spell.NameSubtext_lang                                      25       80  31.2%             
+SpellCategory.Name_lang                                      0      269   0.0%             no lookup
+SpellDiminish.Name_lang                                      0       12   0.0%             no lookup
+SpellDispelType.Name_lang                                    4       11  36.4%             
+SpellFlyout.Description_lang                                 0       17   0.0%             no lookup
+SpellFlyout.Name_lang                                        0       17   0.0%             no lookup
+SpellFocusObject.Name_lang                                   0      239   0.0%             no lookup
+SpellItemEnchantment.Name_lang                               0     2032   0.0%             no lookup
+SpellMechanic.StateName_lang                                 0       33   0.0%             no lookup
+SpellName.Name_lang                                       1761    17660  10.0%             
+SpellOverrideName.OverrideName_lang                          0        4   0.0%             no lookup
+SpellRange.DisplayNameShort_lang                             0       45   0.0%             no lookup
+SpellRange.DisplayName_lang                                  0       58   0.0%             no lookup
+SpellShapeshiftForm.Name_lang                                0       21   0.0%             no lookup
+TalentTab.Name_lang                                         24       24 100.0%             
+TaxiNodes.Name_lang                                          0       91   0.0%             no lookup
+TotemCategory.Name_lang                                      0       29   0.0%             no lookup
+Toy.SourceText_lang                                          0        1   0.0%             no lookup
+TradeSkillCategory.Name_lang                                 0      177   0.0%             no lookup
+TraitCurrencySource.Requirement_lang                         0      122   0.0%             no lookup
+TraitDefinition.OverrideName_lang                            0        1   0.0%             
+TransmogOutfitEntry.Name_lang                                0        3   0.0%             no lookup
+TransmogOutfitSlotOption.Name_lang                           0        9   0.0%             no lookup
+TransmogSet.Name_lang                                        0        9   0.0%             no lookup
+TransmogSetGroup.Name_lang                                   0        2   0.0%             no lookup
+TransmogSituation.Name_lang                                  0       30   0.0%             no lookup
+TransmogSituationTrigger.Description_lang                    0        5   0.0%             no lookup
+TransmogSituationTrigger.Name_lang                           0        7   0.0%             no lookup
+UI.addonNotes                                                0       16   0.0%             no lookup
+UI.addonTitle                                                0      348   0.0%             no lookup
+UI.luaText                                                   0       23   0.0%             no lookup
+UI.xmlText                                                   0       70   0.0%             no lookup
+UIEventToast.SubIcon_lang                                    0        2   0.0%             no lookup
+UIEventToast.Subtitle_lang                                   0        1   0.0%             no lookup
+UIEventToast.Title_lang                                      0        2   0.0%             no lookup
+UIExpansionDisplayInfoIcon.FeatureDescription_lang           0        3   0.0%             no lookup
+UiMap.Name_lang                                              0       57   0.0%             no lookup
+UiWidgetStringSource.Value_lang                              0       87   0.0%             no lookup
+Vignette.Name_lang                                           0        2   0.0%             no lookup
+WMOAreaTable.AreaName_lang                                   0     1446   0.0%             no lookup
+
+Server text (EG Link and cmangos Classic)
+Book.text                                                    0     1451   0.0%        273  no lookup
+Book.title                                                   0       87   0.0%         87  no lookup
+BroadcastText.text                                           0    11184   0.0%       1601  no lookup
+Creature.name                                                0    12436   0.0%       9380  no lookup
+Creature.title                                               0     1037   0.0%        788  no lookup
+Gossip.gossip                                                0     3530   0.0%        908  no lookup
+Gossip.greeting                                              0      273   0.0%        137  no lookup
+Gossip.option                                                0     1131   0.0%        445  no lookup
+Item.name (server only)                                      0     5571   0.0%       5571  no lookup
+MapPin.name                                                  0      242   0.0%          0  no lookup
+Object.name                                                  0     4118   0.0%       2487  no lookup
+PetName.part                                                 0      243   0.0%          0  no lookup
+Quest.description                                            0     5162   0.0%       4602  no lookup
+Quest.endText                                                0      192   0.0%          0  no lookup
+Quest.objectiveLine                                          0      122   0.0%          0  no lookup
+Quest.objectivesText                                         0     5051   0.0%       4452  no lookup
+Quest.title                                                  0     4702   0.0%       4172  no lookup
+QuestWindow.complete                                         0     5102   0.0%       1903  no lookup
+QuestWindow.progress                                         0     3384   0.0%       1220  no lookup
+ServerMessage.text                                           0      883   0.0%          0  no lookup
+
+Not counted: DeclinedWord (not fetched: HTTP Error 400: Bad Request)
+Not counted: DeclinedWordCases (not fetched: HTTP Error 400: Bad Request)
+Not counted: server hotfix rows of TraitCurrencySource (text is not at the start of the row)
+Not counted: server hotfix rows of TraitDefinition (text is not at the start of the row)
+Not measurable here:
+  Server text that is only in Forever and no Forever player running EG Link has recorded yet
+  Server error and system messages that are not GlobalStrings
+  Text from other addons and from players

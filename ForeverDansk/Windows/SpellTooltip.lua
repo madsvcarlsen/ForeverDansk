@@ -32,7 +32,7 @@ end
 
 -- A spell's subtext, shown to the right of its name (Spell.NameSubtext_lang).
 -- An aura tooltip shows the dispel type at the right of its first line.
-local SUBTEXTS = { Magic = "Magi", Curse = "Forbandelse", Disease = "Sygdom", Poison = "Gift", Shapeshift = "Hamskifte", Summon = "Tilkaldelse", Racial = "Raceevne", ["Racial Passive"] = "Passiv Raceevne" }
+local SUBTEXTS = ns.SPELL_SUBTEXTS
 
 -- Values the client writes into a description: numbers, ranges and durations.
 local UNITS = { sec = "sek", secs = "sek", second = "sekund", seconds = "sekunder", minute = "minut", minutes = "minutter",

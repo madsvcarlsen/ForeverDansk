@@ -465,6 +465,8 @@ L.TALENT_FRAME_RESET_BUTTON_TOOLTIP = { en = "Reset All Talents", da = "Nulstil 
 L.TALENT_SPEC_LOCKED = { en = "Unlock at your class trainer", da = "Låses op hos din klassetræner" }
 
 -- Talent tree names (client data)
+ns.SPELL_SUBTEXTS = { Magic = "Magi", Curse = "Forbandelse", Disease = "Sygdom", Poison = "Gift", Shapeshift = "Hamskifte", Summon = "Tilkaldelse", Racial = "Raceevne", ["Racial Passive"] = "Passiv Raceevne" }
+
 ns.TREE_NAMES = {
   Arcane = "Arkan", Fire = "Ild", Frost = "Frost",
   Balance = "Balance", Feral = "Vildskab", ["Feral Combat"] = "Vildskab", Restoration = "Genopretning",

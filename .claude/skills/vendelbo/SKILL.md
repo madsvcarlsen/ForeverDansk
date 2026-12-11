@@ -19,6 +19,8 @@ The user understands Vendelbomål from their grandparents but does not speak it.
 
 The step is done when every word in the table is attested, derived or open, and the user has accepted the table.
 
+Whole texts translated into Vendelbo by agents follow "Translating with agents" in the `translate` skill.
+
 ## How the dialect is applied
 
 - `ForeverDansk/Locales/Vendelbo.lua` holds three tables:

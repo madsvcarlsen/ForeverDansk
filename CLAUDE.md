@@ -1,6 +1,6 @@
 # ForeverDansk
 
-A World of Warcraft: Forever addon that shows the standard Blizzard UI in Danish: menus, buttons, panels, stats and system messages. Quest text and dialogue are out of scope.
+A World of Warcraft: Forever addon that shows World of Warcraft: Forever in Danish: menus, buttons, panels, stats, system messages, and the text the server sends (quests, gossip, books, NPC and object names). Player chat and other addons' text stay as written.
 
 ## Constraints
 - Addon only (Lua, XML, TOC). Never modify game files.
@@ -19,11 +19,12 @@ Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip
 ## Commands
 - Verify: `make check` (runs `tests/*_test.lua` with LuaJIT against a stubbed client).
 - Coverage: `make coverage` prints translated/total per category for build `BUILD`; `make coverage CATEGORY=<name>` also lists what is missing. Sources are cached in `.cache/<build>`.
+- Full coverage: `make report` counts every English string against the addon's tables: the client data of build `BUILD` (GlobalStrings and every DB2 text column) and the server text Forever players have recorded (quests, gossip, books, NPC and object names). `make report COLUMN=<column>` also lists the untranslated strings. `data/coverage/<build>.tsv` and `data/coverage/server.tsv` fix the sources and their hashes; `python3 -I tools/report.py fetch <build>` and `python3 -I tools/report.py fetch-server <commit>` write them.
 - Spell tooltips: rows to translate come from `python3 -I tools/spells.py list <db2 dir> <skill line id>...`; Danish goes in `data/spells_daDK.tsv`, then `python3 -I tools/spells.py lua data/spells_daDK.tsv > ForeverDansk/Locales/Spells_daDK.lua`.
 - Install into the game: `make install` copies `ForeverDansk/` to `$(WOW_DIR)/Interface/AddOns/ForeverDansk`. Override the game folder with `make install WOW_DIR=...`.
 
 ## Layout
-- `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ... }`. `en` is the English for the current build; a key whose live English differs stays English.
+- `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ..., by = ... }`. `en` is the English for the current build; a key whose live English differs stays English. `by` names who made the translation (see the `translate` skill); the addon does not read it.
 - `ForeverDansk/Windows/*.lua`: one file per translated window, with the keys it uses. Each file is listed in the TOC.
 - `GLOSSARY.md`: the agreed Danish terms. Translation rules and the review workflow are in the `translate` skill (`.claude/skills/translate/SKILL.md`); load it before translating.
 - `/fdansk` in game lists translations whose stored English differs from the client's.
@@ -38,3 +39,4 @@ Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip
 - The plugin's API catalog is pinned to one Forever build. Compare its `targets.json` `forever.version` with `gh api 'repos/Gethe/wow-ui-source/contents/version.txt?ref=forever' -H 'Accept: application/vnd.github.raw'`. If they differ, read UI code from the `forever` branch head: `gh api 'repos/Gethe/wow-ui-source/contents/<path>?ref=forever' -H 'Accept: application/vnd.github.raw'`.
 - `16001` is confirmed in game: `/dump select(4, GetBuildInfo())` returns 16001.
 - English strings: `https://wago.tools/db2/GlobalStrings/csv?build=<build>&locale=enUS`, newest `wowf` build from `https://wago.tools/api/builds`.
+- Server text: EG Link output (`JIVESCORP/eg-link-output-wowf`, CC BY 4.0, data from Efficient Games), recorded by Forever players' clients, one folder per build. Credit it wherever its data is used. Quest text keeps the client's tokens (`$n`, `$c`, `$r`, `$b`, `$g…;`), so it holds no player names.

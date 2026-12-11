@@ -12,6 +12,16 @@ description: Rules and workflow for adding or changing Danish translations in Fo
 3. Install with the `test-ingame` skill so the user can see the text. Commit and push only after the user has accepted the table.
 4. Every agreed term goes in `GLOSSARY.md` in the same change.
 
+## Translating with agents
+
+A translation agent is a translator: it reads each row, understands it in context and writes the Danish itself. Word swaps by rule already exist in the addon (`ForeverDansk/Locales/Dialect.lua`), so text produced by a script adds nothing.
+
+- Split the rows into chunks of at most 150 short rows or 60 long texts (spell and item descriptions), so an agent can write every row in one session.
+- Give every agent the same terms: `GLOSSARY.md`, and `sources.md` for Vendelbo. Consistency comes from the shared terms.
+- Put this paragraph in every brief: "Translate every row yourself, one row at a time, and write the output file with the Write tool. Word maps, regular expressions and generator scripts do not count as translation and the chunk will be rerun. The only script you may run is a check that ids, column count and placeholders match the input. List the rows you are unsure of in your report."
+- When merging a chunk, write the model ID of the agent you launched (for example `claude-haiku-5-5`) in the `by` field of every row it translated. The orchestrator writes `by`, because it knows which model it launched.
+- When a chunk comes back, check ids and placeholders, and read 20 rows. A chunk whose report or output shows a script (the same mechanical change on every row, a script file in the scratchpad) is rerun with the same brief.
+
 ## Wording
 
 - Use the terms in `GLOSSARY.md`. A term that is not there is new and goes through review.
@@ -26,10 +36,12 @@ description: Rules and workflow for adding or changing Danish translations in Fo
 
 ## Where text comes from
 
+- Every translation records who made it in a `by` field: the model ID, `user` for a word the user wrote or chose, or `unknown`. In `data/*_daDK.tsv` it is the fourth column; in `daDK.lua` it is `L.KEY = { en = ..., da = ..., by = ... }`. A changed translation gets the new author. `make report` counts translations per author.
+
 - GlobalStrings: add `L.KEY = { en = ..., da = ... }` to `ForeverDansk/Locales/daDK.lua` with `en` copied from the wago.tools GlobalStrings CSV for the current build. A key whose live English differs stays English; `/fdansk` lists such keys in game.
 - Client data (race, class, creature type, item subclass, NPC title): word tables in `daDK.lua` (`ns.UNIT_WORDS`, `ns.ITEM_WORDS`, `ns.NPC_TITLES`, `ns.CLASSES`).
 - Spell names, spell descriptions, aura descriptions and item effects: DB2 data. List rows with `python3 -I tools/spells.py list .cache/<build> <skill line id>...`, add the Danish to `data/spells_daDK.tsv` with the same `{n}` values, and regenerate `ForeverDansk/Locales/Spells_daDK.lua` with `tools/spells.py lua`.
-- `make coverage` shows translated/total per category; `make coverage CATEGORY=<name>` lists what is missing.
+- `make coverage` shows translated/total per tooltip category; `make coverage CATEGORY=<name>` lists what is missing. `make report` counts every English string in the client data; `make report COLUMN=<Table.Column>` lists what is missing there.
 
 ## Code
 
