@@ -6,7 +6,17 @@ function client.region(text)
 end
 
 function CreateFrame()
-  return { RegisterEvent = function() end, SetScript = function(_, _, fn) client.onEvent = fn end }
+  return {
+    RegisterEvent = function() end,
+    SetScript = function(_, name, fn)
+      if name == "OnUpdate" then
+        client.onUpdate = fn
+      else
+        client.onEvent = client.onEvent or fn -- the first frame is Core's
+        client.lastEvent = fn
+      end
+    end,
+  }
 end
 SlashCmdList = {}
 C_AddOns = { IsAddOnLoaded = function(name) return client.loaded[name] == true end }

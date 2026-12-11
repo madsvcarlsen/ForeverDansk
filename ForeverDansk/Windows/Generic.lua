@@ -1,7 +1,12 @@
 local _, ns = ...
 
--- Windows listed in WindowKeys.lua: when one opens, every font string under it whose text is a translated GlobalString is swapped. The window's translator is built the first time it opens.
+-- Windows listed in WindowKeys.lua: when one opens, every font string under it whose text is a translated GlobalString is swapped. A window's text also changes while it is open (buttons and labels Blizzard writes after OnShow), so each open window is swept again every half second. The window's translator is built the first time it opens.
 ns.windowStatus = {}
+
+local INTERVAL = 0.5
+local open = {}
+
+local function pageText(text) return (ns.PAGE_TEXT and ns.PAGE_TEXT[text]) or (ns.PLACE_NAMES and ns.PLACE_NAMES[text]) end
 
 local function hookWindow(addon, name, keys)
   local status = { addon = addon, name = name, shows = 0, changed = 0 }
@@ -22,13 +27,26 @@ local function hookWindow(addon, name, keys)
       misses[text], missCount = true, missCount + 1
     end
   end
+  local function sweep()
+    translate = translate or ns.translator(keys, pageText)
+    ns.sweep(frame, count)
+  end
   frame:HookScript("OnShow", function(self)
     status.shows = status.shows + 1
     status.secure = ns.isSecure(self)
-    translate = translate or ns.translator(keys)
-    ns.sweep(self, count)
+    open[frame] = sweep
+    sweep()
   end)
+  frame:HookScript("OnHide", function() open[frame] = nil end)
 end
+
+local elapsed = 0
+CreateFrame("Frame"):SetScript("OnUpdate", function(_, dt)
+  elapsed = elapsed + dt
+  if elapsed < INTERVAL then return end
+  elapsed = 0
+  for _, sweep in pairs(open) do sweep() end
+end)
 
 local function split(keys)
   local list = {}

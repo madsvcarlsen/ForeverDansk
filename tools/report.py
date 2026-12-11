@@ -377,7 +377,7 @@ def translations():
             if key not in TSV_TABLES:
                 AUTHORS[by] = AUTHORS.get(by, 0) + 1
     texts = set()
-    for name in ("spells", "pages", "items"):
+    for name in ("spells", "pages", "items", "places"):
         for line in open(os.path.join(ROOT, "data", name + "_daDK.tsv"), encoding="utf-8"):
             kind, en, da, by = (line.rstrip("\n").split("\t") + ["", "", "unknown"])[:4]
             if da and da != en:
@@ -390,7 +390,7 @@ def translations():
 # Translations per author, from the "by" field: a model ID, "user", or "unknown". Counted once per translation row.
 AUTHORS = {}
 # Word tables generated from data/*_daDK.tsv; their rows are counted from the TSV, which holds the "by" column.
-TSV_TABLES = {"SPELL_NAMES", "PAGE_TEXT", "ITEM_NAMES"}
+TSV_TABLES = {"SPELL_NAMES", "PAGE_TEXT", "ITEM_NAMES", "PLACE_NAMES"}
 
 
 def spell_text(texts):
@@ -431,6 +431,10 @@ def lookups(L, words, texts):
         ("SkillLine", "Description_lang"): page,
         ("SkillLineCategory", "Name_lang"): page,
         ("CurrencyCategory", "Name_lang"): page,
+        ("AreaTable", "AreaName_lang"): w("PLACE_NAMES"),
+        ("Map", "MapName_lang"): w("PLACE_NAMES"),
+        ("UiMap", "Name_lang"): w("PLACE_NAMES"),
+        ("WMOAreaTable", "AreaName_lang"): w("PLACE_NAMES"),
         ("Achievement", "Title_lang"): page,
         ("Achievement_Category", "Name_lang"): page,
     }

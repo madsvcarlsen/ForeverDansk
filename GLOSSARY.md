@@ -169,6 +169,13 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Alliance Only / Horde Only | Kun Alliance / Kun Horde | ubestemt som på engelsk |
 | Mount | Mount (pl. Mounts) | låneord, "en mount"; verbet "Mount" på en knap er "Sadl op" |
 | Stack (navneord) / Stack (udsagnsord) | Stak / stakke | "Stacks" er "stakke"; "stackable" er "kan stakkes" |
+| Ironforge | Jernsmedje | stednavne følger den danske Ringenes Herre: ord oversættes, opfundne navne bliver stående |
+| Stormwind / Stormwind City | Stormvind | |
+| Thunder Bluff | Tordenklint | |
+| Undercity | Underbyen | |
+| Orgrimmar, Darnassus, Teldrassil | Orgrimmar, Darnassus, Teldrassil | opfundne navne bliver stående |
+| Eastern Kingdoms | Østlige Kongeriger | |
+| "The" + navneord i stednavn | navneord + bestemt endelse | The Cauldron er Kedlen |
 | Realm | Rige (pl. riger) | "riget" |
 | Renown | Renommé | intetkøn: "renomméet" |
 | Great Vault | Det Store Skatkammer | |

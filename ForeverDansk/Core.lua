@@ -132,13 +132,21 @@ local function isSecure(frame)
 end
 ns.isSecure = isSecure
 
--- Runs `translate` on every font string under `frame`, skipping secure frames, whose text Blizzard may read on a protected path. For a window's fixed text when it opens: one pass over its regions.
-function ns.sweep(frame, translate)
-  if isSecure(frame) then return end
-  for _, region in ipairs({ frame:GetRegions() }) do
+-- Runs `translate` on every font string under `frame`, skipping secure frames, whose text Blizzard may read on a protected path. Varargs keep the walk free of tables, so it can repeat while a window is open.
+local sweepChildren
+local function sweepRegions(translate, ...)
+  for i = 1, select("#", ...) do
+    local region = select(i, ...)
     if region.GetText then translate(region) end
   end
-  for _, child in ipairs({ frame:GetChildren() }) do ns.sweep(child, translate) end
+end
+function ns.sweep(frame, translate)
+  if isSecure(frame) then return end
+  sweepRegions(translate, frame:GetRegions())
+  sweepChildren(translate, frame:GetChildren())
+end
+function sweepChildren(translate, ...)
+  for i = 1, select("#", ...) do ns.sweep((select(i, ...)), translate) end
 end
 
 local pending = {}

@@ -14446,9 +14446,9 @@ L.CHARACTER_BOOST_NO_CHARACTERS_WARNING_DIALOG_TEXT = { en = "If you're new to W
 L.CHARACTER_CREATE_ACCEPT = { en = "Accept", da = "Accepter", by = "claude-haiku-5-5" }
 L.CHARACTER_NAME = { en = "Character Name", da = "Karakternavn", by = "claude-haiku-5-5" }
 L.CHARACTER_PROFESSION_ALCHEMY = { en = "Alchemy", da = "Alkemi", by = "claude-haiku-5-5" }
-L.CHARACTER_PROFESSION_BLACKSMITHING = { en = "Blacksmithing", da = "Smedning", by = "claude-haiku-5-5" }
+L.CHARACTER_PROFESSION_BLACKSMITHING = { en = "Blacksmithing", da = "Smedekunst", by = "claude-haiku-5-5" }
 L.CHARACTER_PROFESSION_ENCHANTING = { en = "Enchanting", da = "Fortryllelse", by = "claude-haiku-5-5" }
-L.CHARACTER_PROFESSION_ENGINEERING = { en = "Engineering", da = "Ingeniørarbejde", by = "claude-haiku-5-5" }
+L.CHARACTER_PROFESSION_ENGINEERING = { en = "Engineering", da = "Ingeniørkunst", by = "claude-haiku-5-5" }
 L.CHARACTER_PROFESSION_FIRST_AID = { en = "First Aid", da = "Førstehjælp", by = "claude-haiku-5-5" }
 L.CHARACTER_PROFESSION_HERBALISM = { en = "Herbalism", da = "Urtebrug", by = "claude-haiku-5-5" }
 L.CHARACTER_PROFESSION_INSCRIPTION = { en = "Inscription", da = "Indskrift", by = "claude-haiku-5-5" }
@@ -25868,10 +25868,10 @@ L.GUNS = { en = "Guns", da = "Geværer", by = "claude-haiku-5-5" }
 L.WANDS = { en = "Wands", da = "Tryllestave", by = "claude-haiku-5-5" }
 L.THROWN = { en = "Thrown", da = "Kastevåben", by = "claude-haiku-5-5" }
 L.ALCHEMY = { en = "Alchemy", da = "Alkemi", by = "claude-haiku-5-5" }
-L.BLACKSMITHING = { en = "Blacksmithing", da = "Smedning", by = "claude-haiku-5-5" }
+L.BLACKSMITHING = { en = "Blacksmithing", da = "Smedekunst", by = "claude-haiku-5-5" }
 L.ENCHANTING = { en = "Enchanting", da = "Fortryllelse", by = "claude-haiku-5-5" }
 L.ENGINEERING = { en = "Engineering", da = "Ingeniørkunst", by = "claude-haiku-5-5" }
-L.LEATHERWORKING = { en = "Leatherworking", da = "Lædersløjd", by = "claude-haiku-5-5" }
+L.LEATHERWORKING = { en = "Leatherworking", da = "Læderarbejde", by = "claude-haiku-5-5" }
 L.HERBALISM = { en = "Herbalism", da = "Urtebrug", by = "claude-haiku-5-5" }
 L.MINING = { en = "Mining", da = "Minedrift", by = "claude-haiku-5-5" }
 L.SKINNING = { en = "Skinning", da = "Pelsfangst", by = "claude-haiku-5-5" }
@@ -25879,7 +25879,7 @@ L.COOKING = { en = "Cooking", da = "Madlavning", by = "claude-haiku-5-5" }
 L.FIRST_AID = { en = "First Aid", da = "Førstehjælp", by = "claude-haiku-5-5" }
 L.FISHING = { en = "Fishing", da = "Fiskeri", by = "claude-haiku-5-5" }
 L.TAILORING = { en = "Tailoring", da = "Skrædderi", by = "claude-haiku-5-5" }
-L.JEWELCRAFTING = { en = "Jewelcrafting", da = "Juvelérfærdighed", by = "claude-haiku-5-5" }
+L.JEWELCRAFTING = { en = "Jewelcrafting", da = "Juvelérkunst", by = "claude-haiku-5-5" }
 L.DUAL_WIELD = { en = "Dual Wield", da = "Tohåndsbevæbning", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_2613 = { en = "That herb has already been cultivated.", da = "Den urt er allerede blevet dyrket.", by = "claude-haiku-5-5" }
 L.ERR_FOLLOWER_DUNGEON_INVALID_TRANSFER_REQUEST = { en = "You aren't allowed to go there from a follower dungeon", da = "Du må ikke gå derhen fra et følgerfangehul.", by = "claude-haiku-5-5" }

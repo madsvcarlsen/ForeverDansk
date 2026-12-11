@@ -32,7 +32,13 @@ A translation agent is a translator: it reads each row, understands it in contex
 - Noun + noun is one word (Arkaneksplosion, Ildkugle, Arkanskade, Togtboss). Adjective + noun is two words (Levende Bombe).
 - Genitive of a name: Xs, and X' after s, x or z. Use `%G` in a Danish format for a name the client fills in.
 - Units in values: yards become meter, sec becomes sek, hours become timer.
-- Place names and the names of people stay English.
+- Names of people stay English.
+- Place names follow the Danish translation of Ringenes Herre: a name made of ordinary words is translated (Rivendell is Kløvedal, Misty Mountains is Tågebjergene), and an invented name stays (Mordor, Orgrimmar, Teldrassil).
+  - A name without "The" has no ending: Ironforge is Jernsmedje, as Rivendell is Kløvedal.
+  - "The X" takes the definite ending on the noun: The Cauldron is Kedlen, The Dragonmurk is Dragemørket.
+  - An adjective with a noun keeps its article: Den Svidende Kløft, De Golde Sletter.
+  - A proper name plus an ordinary noun is one word with a hyphen: Elwynn-skoven, Arathi-højlandet, Stormvind-havnen. A name of a person in the genitive has no hyphen: Featherbeards Hytte.
+  - A name that the game uses in a text with other words (a quest, a spell) follows the same table.
 
 ## Where text comes from
 
