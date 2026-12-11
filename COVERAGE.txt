@@ -9,14 +9,16 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    10074   166587   6.0%
-Client data                                              10074   100686  10.0%
+TOTAL                                                    31007   166587  18.6%
+Client data                                              31007   100686  30.8%
 Server text                                                  0    65901   0.0%
 
 Translations by author (rows in the translation files):
-  unknown                      9645
-  claude-sonnet-5-5              78
-  claude-opus-5-5                58
+  claude-haiku-5-5            25789
+  unknown                      9544
+  madsvcarlsen                  116
+  claude-sonnet-5-5              71
+  claude-opus-5-5                50
 
 Client data (wago.tools, build 1.60.1.71346)
 Achievement.Description_lang                                 0      321   0.0%             no lookup
@@ -98,7 +100,7 @@ GMSurveyAnswers.Answer_lang                                  0       27   0.0%  
 GMSurveyQuestions.Question_lang                              0       25   0.0%             no lookup
 GameObjects.Name_lang                                        0      263   0.0%             no lookup
 GameTips.Text_lang                                           0       71   0.0%             no lookup
-GlobalStrings.TagText_lang                                 752    22389   3.4%             
+GlobalStrings.TagText_lang                               21685    22389  96.9%             
 GroupFinderActivity.FullName_lang                            0       95   0.0%             no lookup
 GroupFinderActivity.ShortName_lang                           0       95   0.0%             no lookup
 GroupFinderActivityGrp.Name_lang                             0        7   0.0%             no lookup

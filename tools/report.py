@@ -368,7 +368,7 @@ def translations():
     L, words = {}, {}
     for line in out.splitlines():
         kind, key, en, da, by = line.split("\t")
-        en = en.replace("\\n", "\n").replace("\\t", "\t")
+        en = en.replace("\\r", "\r").replace("\\n", "\n").replace("\\t", "\t")
         if kind == "L":
             L[key] = en
             AUTHORS[by] = AUTHORS.get(by, 0) + 1

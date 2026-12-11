@@ -184,7 +184,7 @@ stat	Gold looted	Plyndret guld	unknown
 stat	Most gold ever owned	Mest guld ejet på én gang	unknown
 stat	Legendary items acquired	Erhvervede legendariske genstande	unknown
 stat	Vanity pets owned	Ejede fredelige kæledyr	unknown
-stat	Mounts owned	Ejede mounts	unknown
+stat	Mounts owned	Ejede mounts	madsvcarlsen
 stat	Epic items looted	Plyndrede episke genstande	unknown
 stat	Epic items acquired	Erhvervede episke genstande	unknown
 stat	Bandages used	Brugte bandager	unknown
@@ -193,7 +193,7 @@ stat	Beverages consumed	Indtagne drikke	unknown
 stat	Food eaten	Spist mad	unknown
 stat	Flight paths taken	Benyttede flyveruter	unknown
 stat	Mage Portals taken	Benyttede magikerportaler	unknown
-stat	Number of times hearthed	Antal gange brugt hjemsten	unknown
+stat	Number of times hearthed	Antal gange brugt arnesten	madsvcarlsen
 stat	Most factions at Exalted	Flest fraktioner på Ophøjet	unknown
 stat	Most factions at Revered or higher	Flest fraktioner på Højagtet eller højere	unknown
 stat	World Honorable Kills	Ærefulde Drab i verden	unknown
@@ -406,10 +406,10 @@ faction	PvP Rank Points	PvP-rangpoint	unknown
 factiondesc	This booming coastal city is run by Baron Revilgaz of the Blackwater Raiders.  Mortal enemies of the Bloodsail Buccaneers and part of the Steamwheedle Cartel.	Denne blomstrende kystby styres af Baron Revilgaz fra Blackwater Raiders.  Dødsfjender af Bloodsail-piraterne og en del af Steamwheedle-kartellet.	unknown
 factiondesc	This Alliance capital is the pride of the Dun Morogh dwarves.  Home to King Magni.	Denne hovedstad i Alliancen er Dun Morogh-dværgenes stolthed.  Hjem for Kong Magni.	unknown
 factiondesc	The former denizens of Gnomeregan, now living in exile in Ironforge and in league with the Alliance.	De tidligere indbyggere i Gnomeregan, som nu lever i landflygtighed i Ironforge og står i forbund med Alliancen.	unknown
-factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Blackrock Mountains hemmeligheder.	unknown
+factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Blackrock Mountains hemmeligheder.	madsvcarlsen
 factiondesc	Led by Sylvanas Windrunner, the Forsaken have joined a tenuous alliance with the Horde and established this capital in the vast depths under the Ruins of Lordaeron.	Under ledelse af Sylvanas Windrunner har De Forladte indgået en skrøbelig alliance med Horden og grundlagt denne hovedstad i de store dybder under Ruins of Lordaeron.	unknown
 factiondesc	The Alliance capital is populated by Night Elves and is located in the island of Teldrassil.  Ruled by the Priestess of the Moon, Tyrande Whisperwind.	Denne hovedstad i Alliancen er befolket af Natelvere og ligger på øen Teldrassil.  Styres af Månens Præstinde, Tyrande Whisperwind.	unknown
-factiondesc	A primarily human criminal organization that operates mostly out of the Alterac Mountains and Hillsbrad Foothills.	En kriminel organisation, der hovedsageligt består af mennesker og mest opererer fra Alterac Mountains og Hillsbrad Foothills.	unknown
+factiondesc	A primarily human criminal organization that operates mostly out of the Alterac Mountains and Hillsbrad Foothills.	En kriminel organisation, der hovedsageligt består af mennesker og mest opererer fra Alterac Mountains og Hillsbrad Foothills.	madsvcarlsen
 factiondesc	One of the last bastions of human power, this Alliance capital is ruled by the child king, Anduin Wrynn.	Denne hovedstad i Alliancen er en af de sidste bastioner for menneskenes magt og styres af barnekongen, Anduin Wrynn.	unknown
 factiondesc	Founded by Thrall, this Horde capital city is home to many of the proud orc clans of Durotar.	Denne hovedstad i Horden blev grundlagt af Thrall og er hjem for mange af de stolte orkklaner fra Durotar.	unknown
 factiondesc	Cairne Bloodhoof leads his people, the Proud Tauren, from this mighty Horde capital.	Cairne Bloodhoof leder sit folk, de stolte tauren, fra denne mægtige hovedstad i Horden.	unknown
@@ -445,7 +445,7 @@ factiondesc	The Cenarion Scouts are young nature enthusiasts dedicated to explor
 factiondesc	An elite cadre of the most powerful wizards in the world and the ruling conclave of magi that leads the magical nation of Dalaran.	En elitekreds af verdens mægtigste troldmænd og det styrende magikerkonklave, der leder den magiske nation Dalaran.	unknown
 factiondesc	The Barkskin are among the few furbolg tribes untouched by corruption, and dedicate themselves to safeguarding their spiritual heritage to bring harmony back to Hyjal.	Barkskin er blandt de få furbolgstammer, som fordærvelsen ikke har rørt, og de har viet sig til at værne om deres åndelige arv for at bringe harmonien tilbage til Hyjal.	unknown
 factiondesc	The secretive druids of the Shadowgale Forest. They operate independently, apart from any other faction on Zephras Isle.	De hemmelighedsfulde druider fra Shadowgale Forest. De arbejder selvstændigt, adskilt fra alle andre fraktioner på Zephras Isle.	unknown
-factiondesc	Charged with the protection and preservation of Mount Hyjal, this splinter faction of the Cenarion Circle welcomes any who are willing to push back the forces of evil.	Denne udbrydergruppe fra Cenarius' Cirkel har til opgave at beskytte og bevare Mount Hyjal og byder alle velkommen, der vil drive ondskabens styrker tilbage.	unknown
+factiondesc	Charged with the protection and preservation of Mount Hyjal, this splinter faction of the Cenarion Circle welcomes any who are willing to push back the forces of evil.	Denne udbrydergruppe fra Cenarius' Cirkel har til opgave at beskytte og bevare Mount Hyjal og byder alle velkommen, der vil drive ondskabens styrker tilbage.	madsvcarlsen
 factiondesc	The Windshapers are shamanistic spiritual leaders of the Skyborne people on Zephras Isle. They honor the elements and seek to gain a better understanding of the nature of the elemental plane to protect the shen'dorei way of life within Skywall.	Vindformerne er de shamanistiske, åndelige ledere af det himmelbårne folk på Zephras Isle. De ærer elementerne og søger en bedre forståelse af elementarplanets natur for at beskytte shen'doreiernes levevis i Skywall.	unknown
 factiondesc	The High Order are the Skyborne descendants of the Highborne magisters of Eldre'Thalas. Having spent the past 10,000 years in the realm of Skywall, members of the High Order seek to reclaim the ancient arcane knowledge of their forebears.	Den Høje Orden er de himmelbårne efterkommere af de højbårne magistre fra Eldre'Thalas. Efter at have tilbragt de sidste 10.000 år i riget Skywall søger medlemmerne af Den Høje Orden at genvinde deres forfædres gamle arkane viden.	unknown
 factiondesc	Exiled for betraying their false prophets, these former members of the Twilight's Hammer seek to forge their own path.	Disse tidligere medlemmer af Twilight's Hammer blev forvist for at forråde deres falske profeter og søger nu at bane deres egen vej.	unknown

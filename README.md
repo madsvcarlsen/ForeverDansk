@@ -10,8 +10,8 @@ A World of Warcraft: Forever addon that shows the game in Danish: menus, windows
 <!-- coverage -->
 | | Translated | Total | % |
 |---|---:|---:|---:|
-| All English text | 10,074 | 166,587 | 6.0% |
-| Client data | 10,074 | 100,686 | 10.0% |
+| All English text | 31,007 | 166,587 | 18.6% |
+| Client data | 31,007 | 100,686 | 30.8% |
 | Server text | 0 | 65,901 | 0.0% |
 <!-- /coverage -->
 

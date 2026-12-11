@@ -19,7 +19,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 - Split the rows into chunks of at most 150 short rows or 60 long texts (spell and item descriptions), so an agent can write every row in one session.
 - Give every agent the same terms: `GLOSSARY.md`, and `sources.md` for Vendelbo. Consistency comes from the shared terms.
 - Put this paragraph in every brief: "Translate every row yourself, one row at a time, and write the output file with the Write tool. Word maps, regular expressions and generator scripts do not count as translation and the chunk will be rerun. The only script you may run is a check that ids, column count and placeholders match the input. List the rows you are unsure of in your report."
-- When merging a chunk, write the model ID of the agent you launched (for example `claude-haiku-5-5`) in the `by` field of every row it translated. The orchestrator writes `by`, because it knows which model it launched.
+- When merging a chunk, write the model ID of the agent you launched (for example `claude-haiku-5-5`) in the `by` field of every row it translated, unless the user changes the row (see the provenance rule above).
 - When a chunk comes back, check ids and placeholders, and read 20 rows. A chunk whose report or output shows a script (the same mechanical change on every row, a script file in the scratchpad) is rerun with the same brief.
 
 ## Wording
@@ -36,7 +36,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 
 ## Where text comes from
 
-- Every translation records who made it in a `by` field: the model ID, `user` for a word the user wrote or chose, or `unknown`. In `data/*_daDK.tsv` it is the fourth column; in `daDK.lua` it is `L.KEY = { en = ..., da = ..., by = ... }`. A changed translation gets the new author. `make report` counts translations per author.
+- Every translation records its source in a `by` field, which names where the wording came from, not who typed it into the file: the GitHub username of the user (for example `madsvcarlsen`) when the user wrote, chose or corrected the word, even if an agent entered it; the model ID (for example `claude-haiku-5-5`) when a model produced the wording and the user did not change it; `unknown` when neither is known. In `data/*_daDK.tsv` it is the fourth column; in `daDK.lua` it is `L.KEY = { en = ..., da = ..., by = ... }`. A changed translation gets the new source. `make report` counts translations per source.
 
 - GlobalStrings: add `L.KEY = { en = ..., da = ... }` to `ForeverDansk/Locales/daDK.lua` with `en` copied from the wago.tools GlobalStrings CSV for the current build. A key whose live English differs stays English; `/fdansk` lists such keys in game.
 - Client data (race, class, creature type, item subclass, NPC title): word tables in `daDK.lua` (`ns.UNIT_WORDS`, `ns.ITEM_WORDS`, `ns.NPC_TITLES`, `ns.CLASSES`).

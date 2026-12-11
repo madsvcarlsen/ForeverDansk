@@ -167,7 +167,25 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Skill (våben eller fag) | færdighed | sammensat: øksefærdighed |
 | Already known | Allerede lært | |
 | Alliance Only / Horde Only | Kun Alliance / Kun Horde | ubestemt som på engelsk |
-| Mount | Mount (pl. Mounts) | låneord, "en mount"; verbet "Mount" på en knap er "Sid op" |
+| Mount | Mount (pl. Mounts) | låneord, "en mount"; verbet "Mount" på en knap er "Sadl op" |
+| Stack (navneord) / Stack (udsagnsord) | Stak / stakke | "Stacks" er "stakke"; "stackable" er "kan stakkes" |
+| Realm | Rige (pl. riger) | "riget" |
+| Renown | Renommé | intetkøn: "renomméet" |
+| Great Vault | Det Store Skatkammer | |
+| Delve | Dyb (pl. dyb) | intetkøn: "et dyb", "dybet", "dybene" |
+| Soul Shard | Sjæleskår (pl. sjæleskår) | |
+| Decor | Dekoration | |
+| Neighborhood | Nabolag | |
+| Blueprint | Tegning | |
+| Hearthstone | Arnesten | |
+| Mythic / Mythic+ | Mytisk / Mytisk+ | |
+| Buff / Debuff | Styrkelse / Svækkelse | |
+| Shop | Butik | |
+| Outfit | Antræk | |
+| Greed (udbytte) | Grådighed | |
+| War Mode | Krigstilstand | |
+| Inscription | Indskrift | |
+| Skyriding | Himmelridning | |
 | Companion | Følgesvend | |
 | Felguard | Felvagt | |
 | Avoidance | Undgåelse | Dodge er Undvigelse |

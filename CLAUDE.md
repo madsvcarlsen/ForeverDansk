@@ -24,7 +24,7 @@ Hooks run inside the game's frame loop: tooltip post-calls fire on every tooltip
 - Install into the game: `make install` copies `ForeverDansk/` to `$(WOW_DIR)/Interface/AddOns/ForeverDansk`. Override the game folder with `make install WOW_DIR=...`.
 
 ## Layout
-- `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ..., by = ... }`. `en` is the English for the current build; a key whose live English differs stays English. `by` names who made the translation (see the `translate` skill); the addon does not read it.
+- `ForeverDansk/Locales/daDK.lua`: `L.KEY = { en = ..., da = ..., by = ... }`. `en` is the English for the current build; a key whose live English differs stays English. `by` names the source of the wording (see the `translate` skill); the addon does not read it.
 - `ForeverDansk/Windows/*.lua`: one file per translated window, with the keys it uses. Each file is listed in the TOC.
 - `GLOSSARY.md`: the agreed Danish terms. Translation rules and the review workflow are in the `translate` skill (`.claude/skills/translate/SKILL.md`); load it before translating.
 - `/fdansk` in game lists translations whose stored English differs from the client's.
