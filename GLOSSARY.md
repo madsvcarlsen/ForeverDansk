@@ -188,7 +188,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Great Vault | Det Store Skatkammer | |
 | Delve | Dyb (pl. dyb) | intetkøn: "et dyb", "dybet", "dybene" |
 | Soul Shard | Sjæleskår (pl. sjæleskår) | |
-| Scourge (de udøde) | Scourge (egennavn) | Scourgens Kraft, Scourgefæstningen, Scourgeslag |
+| Scourge (de udøde) | Svøbet | Genitiv Svøbets; i sammensætninger Svøbe-: Svøbets Kraft, Svøbefæstningen, Svøbeslag, Scourgestone er Svøbesten |
 | Hallow's End | Allehelgensaften | |
 | Well Fed | Mæt | |
 | Bloodlust | Blodtørst | Blood Frenzy er Blodrus |
@@ -197,6 +197,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Coven | Heksekreds | Mannoroc Coven er Mannoroc-heksekredsen; Covenant er Pagt |
 | Cenarion Circle | Cenarion-kredsen | Fraktionen; Cenarion Circle reputation er omdømme hos Cenarion-kredsen |
 | Mageweave | Magivævet | Tillægsord: Mageweave Cloth er Magivævet Stof; Red Mageweave Gloves er Røde Magivævede Handsker |
+| Argent Dawn | Sølvdaggryet | Fraktionen; genitiv Sølvdaggryets. Andre Argent-navne forbliver engelske |
 | Squall | Stormstød | The Crimson Squall er Den Blodrøde Bølge |
 | Might | Vælde (undtagen Blessing of Might: Magtens Velsignelse) | Might of Stormwind er Stormvinds Vælde; Power er Kraft, Strength er Styrke |
 | Wrath | Vrede | Bestial Wrath er Dyrisk Vrede |

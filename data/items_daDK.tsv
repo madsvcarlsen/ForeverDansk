@@ -1078,7 +1078,7 @@
 5/0	Runes of the Sorcerer-Kings	Troldmandskongernes Runer	unknown
 5/0	RwlRwlRwlRwl!	RwlRwlRwlRwl!	unknown
 5/0	Sanguine Sorcery	Blodig Trolddom	unknown
-5/0	Scourge: Undead Menace or Misunderstood?	Scourge: Udød Trussel eller Misforstået?	unknown
+5/0	Scourge: Undead Menace or Misunderstood?	Svøbet: Udød Trussel eller Misforstået?	unknown
 5/0	Secrets of the Dreamers	Drømmernes Hemmeligheder	unknown
 5/0	Stonewrought Design	Stonewrought-Design	unknown
 5/0	Tear of Theradras	Theradras' Tåre	unknown
@@ -3565,8 +3565,8 @@
 9/4	Plans: Blazing Rapier	Smedeplan: Flammende Rapir	claude-haiku-5-5
 9/4	Plans: Serenity	Smedeplan: Ro	claude-haiku-5-5
 9/4	Plans: Volcanic Hammer	Smedeplan: Vulkansk Hammer	claude-haiku-5-5
-12/0	Corruptor's Scourgestone	Fordærverens Scourgestone	claude-haiku-5-5
-12/0	Argent Dawn Valor Token	Argentumdæmringens Tapperhedsmærke	claude-haiku-5-5
+12/0	Corruptor's Scourgestone	Fordærverens Svøbesten	claude-haiku-5-5
+12/0	Argent Dawn Valor Token	Sølvdaggryets Tapperhedsmærke	claude-haiku-5-5
 12/0	Demon Kissed Sack	Dæmonkysset Sæk	claude-haiku-5-5
 15/0	Quartermaster Zigris' Footlocker	Forsyningsmester Zigris' Kiste	claude-haiku-5-5
 9/1	Pattern: Raptor Hide Harness	Mønster: Raptorhudssele	claude-haiku-5-5
@@ -6546,7 +6546,7 @@
 13/0	Ward of the Defiler	Forurenerens Værn	claude-haiku-5-5
 12/0	Severed Horn of the Defiler	Vanhelligerens Afhuggede Horn	claude-haiku-5-5
 12/0	Manual of Engineering Disciplines	Håndbog i Ingeniørdiscipliner	claude-haiku-5-5
-12/0	Gnome Engineer Membership Card	Gnom-ingeniørens Medlemskort	claude-haiku-5-5
+12/0	Gnome Engineer Membership Card	Gnomingeniørens Medlemskort	claude-haiku-5-5
 12/0	Goblin Engineer Membership Card	Goblin-ingeniørens Medlemskort	claude-haiku-5-5
 12/0	Nixx's Pledge of Secrecy	Nixx' Tavshedsløfte	claude-haiku-5-5
 12/0	Overspark's Pledge of Secrecy	Oversparks Tavshedsløfte	claude-haiku-5-5
@@ -6644,3 +6644,981 @@
 12/0	Unloaded Zapper	Uladet Krymper	claude-haiku-5-5
 12/0	Bloodpetal Zapper	Blodblomstkrymper	claude-haiku-5-5
 0/8	Dark Iron Ale Mug	Mørkjernsølkrus	claude-haiku-5-5
+4/0	Tabard of Stormwind	Tabard af Stormvind	claude-haiku-5-5
+12/0	Helendis Riverhorn's Letter	Helendis Riverhorns Brev	claude-haiku-5-5
+12/0	Solomon's Plea to Bolvar	Solomons Anmodning til Bolvar	claude-haiku-5-5
+12/0	Bolvar's Decree	Bolvars Dekret	claude-haiku-5-5
+12/0	Evil Bat Eye	Ond Flagermusøje	claude-haiku-5-5
+0/8	Giant Silver Vein	Kæmpe Sølvåre	claude-haiku-5-5
+12/0	Torn Bear Pelt	Revet Bjørnepels	claude-haiku-5-5
+12/0	Nagmara's Vial	Nagmaras Phiole	claude-haiku-5-5
+0/8	Nagmara's Filled Vial	Nagmaras Fyldte Phiole	claude-haiku-5-5
+15/0	Goblin Engineer's Renewal Gift	Goblin-ingeniørens Fornyelsesgave	claude-haiku-5-5
+15/0	Gnome Engineer's Renewal Gift	Gnomingeniørens Fornyelsesgave	claude-haiku-5-5
+15/0	Stormwind Deputy Kit	Stormvind-vicesherifsæt	claude-haiku-5-5
+12/0	Flute of the Ancients	De Oldtidiges Fløjte	claude-haiku-5-5
+12/0	Discarded Knife	Kasseret Kniv	claude-haiku-5-5
+12/0	Marshal Windsor's Lost Information	Marskal Windsors Tabte Informationer	claude-haiku-5-5
+12/0	Raschal's Report	Raschals Rapport	claude-haiku-5-5
+12/0	Blackrock Medallion	Blackrock-medaljon	claude-haiku-5-5
+12/0	Dark Iron Fanny Pack	Mørkjernshoftetaske	claude-haiku-5-5
+12/0	Tablet Transcript	Tavleafskrift	claude-haiku-5-5
+12/0	Fragile Sprite Darter Egg	Skrøbeligt Feeflitteræg	claude-haiku-5-5
+12/0	Silvermane Stalker Flank	Sølvmanke-pirskerflanke	claude-haiku-5-5
+15/0	Sprite Darter Egg	Feeflitteræg	claude-haiku-5-5
+4/1	Wine-stained Cloak	Vinplettet Kappe	claude-haiku-5-5
+12/0	U'cha's Pelt	U'chas Pels	claude-haiku-5-5
+12/0	White Ravasaur Claw	Hvid Ravasaurklo	claude-haiku-5-5
+12/0	Un'Goro Gorilla Pelt	Un'Goro-gorillapels	claude-haiku-5-5
+12/0	Un'Goro Stomper Pelt	Un'Goro-stamperpels	claude-haiku-5-5
+12/0	Un'Goro Thunderer Pelt	Un'Goro-tordenerpels	claude-haiku-5-5
+12/0	Crystal Pylon User's Manual	Krystalpylonens Brugerhåndbog	claude-haiku-5-5
+12/0	Blood Amber	Blodrav	claude-haiku-5-5
+12/0	Piece of Threshadon Carcass	Stykke af Threshadonkadaver	claude-haiku-5-5
+12/0	Spotted Hyena Pelt	Plettet Hyænepels	claude-haiku-5-5
+4/1	Gamemaster's Slippers	Spilmesterens Tøfler	claude-haiku-5-5
+12/0	Ravasaur Pheromone Gland	Ravasaurferomonkirtel	claude-haiku-5-5
+12/0	Lar'korwi's Head	Lar'korwis Hoved	claude-haiku-5-5
+12/0	Cenarion Beacon	Cenarion-fyrtårn	claude-haiku-5-5
+12/0	Patch of Tainted Skin	Lap af Besmittet Hud	claude-haiku-5-5
+12/0	Tainted Vitriol	Besmittet Vitriol	claude-haiku-5-5
+12/0	Fel Creep	Fæl Krybling	claude-haiku-5-5
+12/0	Corrupted Soul Shard	Fordærvet Sjæleskår	claude-haiku-5-5
+12/0	Cenarion Plant Salve	Cenarion-plantesalve	claude-haiku-5-5
+4/0	Silver Totem of Aquementas	Sølvtotem af Aquementas	claude-haiku-5-5
+12/0	Crystal Restore	Gendannelseskrystal	claude-haiku-5-5
+12/0	Crystal Force	Krystalkraft	claude-haiku-5-5
+12/0	Crystal Ward	Krystalværn	claude-haiku-5-5
+12/0	Crystal Yield	Krystalsvækkelse	claude-haiku-5-5
+12/0	Crystal Charge	Krystalladning	claude-haiku-5-5
+12/0	Crystal Spire	Krystalspir	claude-haiku-5-5
+15/0	Torwa's Pouch	Torwas Pung	claude-haiku-5-5
+12/0	Preserved Threshadon Meat	Konserveret Threshadonkød	claude-haiku-5-5
+12/0	Preserved Pheromone Mixture	Konserveret Feromonblanding	claude-haiku-5-5
+15/0	Fel Salve	Fælsalve	claude-haiku-5-5
+12/0	Cactus Apple	Kaktusæble	claude-haiku-5-5
+13/0	Grim Guzzler Key	Nøgle til Den Dystre Sluger	claude-haiku-5-5
+12/0	Eridan's Supplies	Eridans Forsyninger	claude-haiku-5-5
+12/0	Jadefire Felbind	Jadeild-fællænke	claude-haiku-5-5
+12/0	Eridan's Vial	Eridans Phiole	claude-haiku-5-5
+12/0	Goodsteel's Balanced Flameberge	Goodsteels Afbalancerede Flamberg	claude-haiku-5-5
+12/0	Overdue Package	Forsinket Pakke	claude-haiku-5-5
+12/0	Solid Crystal Leg Shaft	Massiv Krystalbenskaft	claude-haiku-5-5
+12/0	Goodsteel Ledger	Goodsteel-hovedbog	claude-haiku-5-5
+12/0	Burning Essence	Brændende Essens	claude-haiku-5-5
+12/0	Black Blood of the Tormented	De Pintes Sorte Blod	claude-haiku-5-5
+12/0	Eye of Kajal	Kajals Øje	claude-haiku-5-5
+12/0	Spraggle's Canteen	Spraggles Feltflaske	claude-haiku-5-5
+12/0	Un'Goro Ash	Un'Goro-aske	claude-haiku-5-5
+12/0	Webbed Diemetradon Scale	Indspundet Diemetradonskæl	claude-haiku-5-5
+12/0	Webbed Pterrordax Scale	Indspundet Pterrordaxskæl	claude-haiku-5-5
+12/0	Gorishi Queen Lure	Gorishi-dronningens Lokkemiddel	claude-haiku-5-5
+12/0	Super Sticky Tar	Superklistret Tjære	claude-haiku-5-5
+12/0	Gorishi Queen Brain	Gorishi-dronningens Hjerne	claude-haiku-5-5
+12/0	Gorishi Scent Gland	Gorishiduftkirtel	claude-haiku-5-5
+4/0	Master Builder's Shirt	Bygmesterens Skjorte	claude-haiku-5-5
+12/0	Bank Voucher	Bankkupon	claude-haiku-5-5
+12/0	Pestlezugg's Un'Goro Report	Pestlezuggs Un'Goro-rapport	claude-haiku-5-5
+4/1	Battered Cloak	Medtaget Kappe	claude-haiku-5-5
+4/1	Flax Belt	Hørbælte	claude-haiku-5-5
+4/3	Rustmetal Bracers	Rustne Armskinner	claude-haiku-5-5
+4/1	Short Duskbat Cape	Kort Skumringsflagermuskappe	claude-haiku-5-5
+4/2	Scavenger Tunic	Aasædertunika	claude-haiku-5-5
+4/3	Roamer's Leggings	Landstrygerens Benklæder	claude-haiku-5-5
+15/0	A Dingy Fanny Pack	En Snavset Hoftetaske	claude-haiku-5-5
+12/0	Shadowforge Torch	Shadowforge-fakkel	claude-haiku-5-5
+12/0	Urgent Message	Hastemeddelelse	claude-haiku-5-5
+15/0	Cenarion Circle Cache	Cenarion-kredsens Beholder	claude-haiku-5-5
+15/2	Cat Carrier (Corrupted Kitten)	Katteransportbur (Fordærvet Killing)	claude-haiku-5-5
+15/0	Package of Empty Ooze Containers	Pakke med Tomme Slambeholdere	claude-haiku-5-5
+0/8	Empty Cursed Ooze Jar	Tom Forbandet Slamkrukke	claude-haiku-5-5
+15/0	Fat Sack of Coins	Tyk Sæk med Mønter	claude-haiku-5-5
+15/0	Sack of Gems	Sæk med Ædelsten	claude-haiku-5-5
+12/0	Filled Cursed Ooze Jar	Fyldt Forbandet Slamkrukke	claude-haiku-5-5
+0/8	Empty Tainted Ooze Jar	Tom Besmittet Slamkrukke	claude-haiku-5-5
+12/0	Filled Tainted Ooze Jar	Fyldt Besmittet Slamkrukke	claude-haiku-5-5
+0/8	Empty Pure Sample Jar	Tom Ren Prøvekrukke	claude-haiku-5-5
+12/0	Filled Pure Sample Jar	Fyldt Ren Prøvekrukke	claude-haiku-5-5
+15/0	Bag of Empty Ooze Containers	Pose med Tomme Slambeholdere	claude-haiku-5-5
+15/0	Small Sack of Coins	Lille Sæk med Mønter	claude-haiku-5-5
+15/0	Thaurissan Family Jewels	Thaurissan-familiens Juveler	claude-haiku-5-5
+12/0	Shindrell's Note	Shindrells Notits	claude-haiku-5-5
+4/1	Gamemaster Hood	Spilmesterhætte	claude-haiku-5-5
+13/0	Dragonspine Key	Drageryggens Nøgle	claude-haiku-5-5
+13/0	Eggscilloscope	Æggeskilloskop	claude-haiku-5-5
+9/4	Plans: Hardened Iron Shortsword	Smedeplan: Hærdet Jernkortsværd	claude-haiku-5-5
+9/4	Plans: Moonsteel Broadsword	Smedeplan: Bredsværd af Månestål	claude-haiku-5-5
+9/4	Plans: Massive Iron Axe	Smedeplan: Massiv Jernøkse	claude-haiku-5-5
+12/0	Silver Dawning's Lockbox	Silver Dawnings Låsekasse	claude-haiku-5-5
+12/0	Mist Veil's Lockbox	Mist Veils Låsekasse	claude-haiku-5-5
+12/0	Unadorned Seal of Ascension	Usmykket Ophøjelsessegl	claude-haiku-5-5
+12/0	Intact Elemental Bracer	Intakt Elementararmskinne	claude-haiku-5-5
+2/20	Blump Family Fishing Pole	Blump-familiens Fiskestang	claude-haiku-5-5
+9/5	Recipe: Crispy Bat Wing	Opskrift: Sprød Flagermusvinge	claude-haiku-5-5
+9/5	Recipe: Lean Wolf Steak	Opskrift: Mager Ulvebøf	claude-haiku-5-5
+9/5	Recipe: Roast Raptor	Opskrift: Stegt Raptor	claude-haiku-5-5
+9/5	Recipe: Hot Wolf Ribs	Opskrift: Stærke Ulveribben	claude-haiku-5-5
+12/0	Felwood Slime Sample	Fæl-skovens Slamprøve	claude-haiku-5-5
+9/5	Recipe: Jungle Stew	Opskrift: Junglegryde	claude-haiku-5-5
+9/5	Recipe: Carrion Surprise	Opskrift: Aasoverraskelse	claude-haiku-5-5
+9/5	Recipe: Mystery Stew	Opskrift: Mysteriegryde	claude-haiku-5-5
+12/0	Corrupted Felwood Sample	Fordærvet Fæl-skovsprøve	claude-haiku-5-5
+12/0	Un'Goro Slime Sample	Un'Goro-Slamprøve	claude-haiku-5-5
+12/0	Pure Un'Goro Sample	Ren Un'Goro-Prøve	claude-haiku-5-5
+12/0	Fine Crab Chunks	Fine Krabbestykker	claude-haiku-5-5
+9/5	Recipe: Dragonbreath Chili	Opskrift: Drageåndechili	claude-haiku-5-5
+9/5	Recipe: Heavy Kodo Stew	Opskrift: Tyk Kodogryde	claude-haiku-5-5
+12/0	Collected Dragon Egg	Indsamlet Drageæg	claude-haiku-5-5
+12/0	Sea Creature Bones	Havskabningsknogler	claude-haiku-5-5
+12/0	Empty Worg Pup Cage	Tom Worgvalpebur	claude-haiku-5-5
+12/0	Caged Worg Pup	Worgvalp i Bur	claude-haiku-5-5
+15/0	Worg Carrier	Worgtransportbur	claude-haiku-5-5
+12/0	Broodling Essence	Yngelessens	claude-haiku-5-5
+12/0	Eggscilloscope Prototype	Æggeskilloskop-Prototype	claude-haiku-5-5
+12/0	Collectronic Module	Collectronic-Modul	claude-haiku-5-5
+12/0	Encased Corrupt Ooze	Indkapslet Fordærvet Slam	claude-haiku-5-5
+12/0	Sea Turtle Remains	Havskildpaddelevninger	claude-haiku-5-5
+12/0	Merged Ooze Sample	Sammensmeltet Slamprøve	claude-haiku-5-5
+12/0	Strangely Marked Box	Mærkeligt Mærket Kasse	claude-haiku-5-5
+4/1	Netted Gloves	Maskede Handsker	claude-haiku-5-5
+12/0	Orb of Draconic Energy	Kugle af Drakonisk Energi	claude-haiku-5-5
+13/0	Bamboo Cage Key	Nøgle til Bambusburet	claude-haiku-5-5
+12/0	Unforged Seal of Ascension	Uformet Ophøjelsessegl	claude-haiku-5-5
+12/0	Forged Seal of Ascension	Smedet Ophøjelsessegl	claude-haiku-5-5
+12/0	Frostmaul Shards	Frostmaul-splinter	claude-haiku-5-5
+12/0	Vaelan's Gift	Vaelans Gave	claude-haiku-5-5
+12/0	Blackwood Fruit Sample	Sortskov-frugtprøve	claude-haiku-5-5
+12/0	Blackwood Grain Sample	Sortskov-kornprøve	claude-haiku-5-5
+12/0	Blackwood Nut Sample	Sortskov-nøddeprøve	claude-haiku-5-5
+12/0	Bijou's Belongings	Bijous Ejendele	claude-haiku-5-5
+12/0	Empty Cleansing Bowl	Tom Renselsesskål	claude-haiku-5-5
+12/0	Filled Cleansing Bowl	Fyldt Renselsesskål	claude-haiku-5-5
+12/0	Cliffspring River Sample	Cliffspring-flodprøve	claude-haiku-5-5
+12/0	Empty Sampling Tube	Tom Prøverør	claude-haiku-5-5
+12/0	Doomrigger's Clasp	Doomriggers Spænde	claude-haiku-5-5
+12/0	Talisman of Corruption	Fordærvelsens Talisman	claude-haiku-5-5
+12/0	Highperch Wyvern Egg	Højsædets Wyvernæg	claude-haiku-5-5
+12/0	Darkstone Tablet	Darkstone-tavle	claude-haiku-5-5
+12/0	Thick Yeti Fur	Tyk Yetipels	claude-haiku-5-5
+12/0	Pristine Yeti Horn	Ubeskadiget Yetihorn	claude-haiku-5-5
+12/0	Dawn's Gambit	Daggryets Gambit	claude-haiku-5-5
+12/0	Scepter of Vectus	Vectus' Scepter	claude-haiku-5-5
+12/0	Moontouched Feather	Månepræget Fjer	claude-haiku-5-5
+12/0	Cache of Mau'ari	Mau'aris Skjul	claude-haiku-5-5
+12/0	Ancient Egg	Oldtidsæg	claude-haiku-5-5
+12/0	Third Mosh'aru Tablet	Tredje Mosh'aru-tavle	claude-haiku-5-5
+12/0	Fourth Mosh'aru Tablet	Fjerde Mosh'aru-tavle	claude-haiku-5-5
+12/0	Frostsaber E'ko	Frostsabel-E'ko	claude-haiku-5-5
+12/0	Winterfall E'ko	Vinterfald-E'ko	claude-haiku-5-5
+12/0	Shardtooth E'ko	Splintertand-E'ko	claude-haiku-5-5
+12/0	Wildkin E'ko	Vildkin-E'ko	claude-haiku-5-5
+12/0	Chillwind E'ko	Chillwind-E'ko	claude-haiku-5-5
+12/0	Ice Thistle E'ko	Isdistel-E'ko	claude-haiku-5-5
+12/0	Frostmaul E'ko	Frostmaul-E'ko	claude-haiku-5-5
+12/0	Ridgewell's Crate	Ridgewells Kasse	claude-haiku-5-5
+12/0	Tinkee's Letter	Tinkees Brev	claude-haiku-5-5
+12/0	Uncracked Chillwind Horn	Uknækket Chillwind-horn	claude-haiku-5-5
+12/0	Felnok's Package	Felnoks Pakke	claude-haiku-5-5
+2/3	Anvilmar Musket	Anvilmar-musket	claude-haiku-5-5
+2/2	Thistlewood Bow	Thistlewood-bue	claude-haiku-5-5
+2/3	Light Hunting Rifle	Let Jagtgevær	claude-haiku-5-5
+2/2	Primitive Bow	Primitiv Bue	claude-haiku-5-5
+12/0	Juju Flurry	Juju-hagl	claude-haiku-5-5
+12/0	Juju Power	Juju-kraft	claude-haiku-5-5
+12/0	Juju Ember	Juju-glød	claude-haiku-5-5
+12/0	Juju Chill	Juju-kulde	claude-haiku-5-5
+12/0	Juju Guile	Juju-list	claude-haiku-5-5
+12/0	Juju Escape	Juju-flugt	claude-haiku-5-5
+12/0	Juju Might	Juju-vælde	claude-haiku-5-5
+12/0	Krakle's Thermometer	Krakles Termometer	claude-haiku-5-5
+12/0	Blue-feathered Amulet	Blåfjeret Amulet	claude-haiku-5-5
+12/0	Jaron's Supplies	Jarons Forsyninger	claude-haiku-5-5
+12/0	Spire Spider Egg	Tårnedderkoppeæg	claude-haiku-5-5
+0/8	Roughshod Pike	Beslået Pike	claude-haiku-5-5
+12/0	Omokk's Head	Omokks Hoved	claude-haiku-5-5
+12/0	Important Blackrock Documents	Vigtige Blackrock-dokumenter	claude-haiku-5-5
+15/0	Winna's Kitten Carrier	Winnas Kattungekurv	claude-haiku-5-5
+12/0	Hardened Flasket	Hærdet Kolbe	claude-haiku-5-5
+12/0	Filled Flasket	Fyldt Kolbe	claude-haiku-5-5
+15/0	Stormwind Medallion	Stormvind-medaljon	claude-haiku-5-5
+0/8	Immature Venom Sac	Umoden Giftsæk	claude-haiku-5-5
+12/0	Shardtooth Meat	Splintertandkød	claude-haiku-5-5
+12/0	Chillwind Meat	Chillwind-kød	claude-haiku-5-5
+12/0	Temporal Displacer	Tidsforskyder	claude-haiku-5-5
+12/0	Head of Rend Blackhand	Rend Blackhands Hoved	claude-haiku-5-5
+12/0	Andorhal Watch	Andorhal-ur	claude-haiku-5-5
+12/0	Cleansed Infernal Orb	Renset Infernalkugle	claude-haiku-5-5
+12/0	Infus Emerald	Infus-smaragd	claude-haiku-5-5
+12/0	Felhas Ruby	Felhas-rubin	claude-haiku-5-5
+12/0	Imprisoned Felhound Spirit	Fængslet Fælhundeånd	claude-haiku-5-5
+12/0	Imprisoned Infernal Spirit	Fængslet Infernalånd	claude-haiku-5-5
+0/8	Attuned Dampener	Indstillet Dæmper	claude-haiku-5-5
+12/0	Bijou's Reconnaissance Report	Bijous Rekognosceringsrapport	claude-haiku-5-5
+12/0	Glyphed Oaken Branch	Glyferet Egegren	claude-haiku-5-5
+12/0	Crossroads' Supply Crates	Crossroads' Forsyningskasser	claude-haiku-5-5
+12/0	Glowing Hunk of the Beast's Flesh	Lysende Stykke af Bestiens Kød	claude-haiku-5-5
+0/8	Warosh's Mojo	Waroshs Mojo	claude-haiku-5-5
+12/0	Good Luck Half-Charm	Halv Lykkebringer	claude-haiku-5-5
+12/0	Good Luck Other-Half-Charm	Anden Halv Lykkebringer	claude-haiku-5-5
+12/0	Good Luck Charm	Lykkebringer	claude-haiku-5-5
+12/0	Janice's Parcel	Janices Pakke	claude-haiku-5-5
+12/0	Warosh's Scroll	Waroshs Skriftrulle	claude-haiku-5-5
+12/0	Incendia Agave	Incendia-agave	claude-haiku-5-5
+12/0	Sacred Frostsaber Meat	Hellig Frostsabelkød	claude-haiku-5-5
+12/0	Enchanted Scarlet Thread	Fortryllet Skarlagentråd	claude-haiku-5-5
+12/0	Frostwhisper's Embalming Fluid	Frostwhispers Balsameringsvæske	claude-haiku-5-5
+12/0	Gloom Weed	Mørkeurt	claude-haiku-5-5
+12/0	Dalson Outhouse Key	Dalsons Udhusnøgle	claude-haiku-5-5
+12/0	Dalson Cabinet Key	Dalsons Skabsnøgle	claude-haiku-5-5
+12/0	Fifth Mosh'aru Tablet	Femte Mosh'aru-tavle	claude-haiku-5-5
+12/0	Sixth Mosh'aru Tablet	Sjette Mosh'aru-tavle	claude-haiku-5-5
+12/0	Secrecy of Plans	Planernes Hemmelighed	claude-haiku-5-5
+12/0	Secret Note #1	Hemmelig Note #1	claude-haiku-5-5
+12/0	Secret Note #2	Hemmelig Note #2	claude-haiku-5-5
+12/0	Secret Note #3	Hemmelig Note #3	claude-haiku-5-5
+12/0	Bijou's Information	Bijous Informationer	claude-haiku-5-5
+12/0	Document Chest	Dokumentkiste	claude-haiku-5-5
+12/0	Incendia Powder	Incendia-pulver	claude-haiku-5-5
+12/0	Scourge Banner	Svøbebanner	claude-haiku-5-5
+12/0	Flask of Mystery Goo	Kolbe med Mystisk Slim	claude-haiku-5-5
+12/0	Flame in a Bottle	Flamme på Flaske	claude-haiku-5-5
+12/0	Beacon Torch	Signalfakkel	claude-haiku-5-5
+12/0	Toxic Horror Droplet	Giftig Rædseldråbe	claude-haiku-5-5
+9/4	Plans: Huge Thorium Battleaxe	Smedeplan: Kæmpe Thoriumstridsøkse	claude-haiku-5-5
+12/0	Winterfall Crate	Vinterfald-kiste	claude-haiku-5-5
+9/4	Plans: Corruption	Smedeplan: Fordærvelse	claude-haiku-5-5
+12/0	Minion's Scourgestone	Håndlangerens Svøbesten	claude-haiku-5-5
+12/0	Invader's Scourgestone	Indtrængerens Svøbesten	claude-haiku-5-5
+12/0	Medallion of Faith	Troens Medaljon	claude-haiku-5-5
+4/0	Argent Dawn Commission	Sølvdaggryets Brev	claude-haiku-5-5
+12/0	Soul Stained Pike	Sjæleplettet Pike	claude-haiku-5-5
+12/0	Blood Stained Pike	Blodplettet Pike	claude-haiku-5-5
+0/8	Arnak's Hoof	Arnaks Hov	claude-haiku-5-5
+0/8	Pamela's Doll	Pamelas Dukke	claude-haiku-5-5
+0/8	Pamela's Doll's Head	Pamelas Dukkehoved	claude-haiku-5-5
+12/0	Pamela's Doll's Left Side	Pamelas Dukke, venstre side	claude-haiku-5-5
+12/0	Pamela's Doll's Right Side	Pamelas Dukke, højre side	claude-haiku-5-5
+12/0	Jaron's Pick	Jarons Hakke	claude-haiku-5-5
+0/8	Joseph's Wedding Ring	Josephs Vielsesring	claude-haiku-5-5
+12/0	First Relic Fragment	Første Relikfragment	claude-haiku-5-5
+12/0	Second Relic Fragment	Andet Relikfragment	claude-haiku-5-5
+12/0	Third Relic Fragment	Tredje Relikfragment	claude-haiku-5-5
+12/0	Fourth Relic Fragment	Fjerde Relikfragment	claude-haiku-5-5
+12/0	Annals of Darrowshire	Darrowshires Annaler	claude-haiku-5-5
+12/0	Purified Moonwell Water	Renset Vand fra Månebrønden	claude-haiku-5-5
+12/0	Corrupt Moonwell Water	Fordærvet Vand fra Månebrønden	claude-haiku-5-5
+0/8	Empty Canteen	Tom Feltflaske	claude-haiku-5-5
+12/0	Awbee's Scale	Awbees Skæl	claude-haiku-5-5
+0/8	Ritual Candle	Ritualelys	claude-haiku-5-5
+12/0	Arikara Serpent Skin	Arikaras Slangehud	claude-haiku-5-5
+12/0	Umi's Mechanical Yeti	Umis Mekaniske Yeti	claude-haiku-5-5
+12/0	Blood of Heroes	Helteblod	claude-haiku-5-5
+12/0	Panther Cage Key	Panterburens Nøgle	claude-haiku-5-5
+12/0	Hypercapacitor Gizmo	Hyperkondensator-prylen	claude-haiku-5-5
+12/0	Davil's Libram	Davils Libram	claude-haiku-5-5
+12/0	Redpath's Shield	Redpaths Skjold	claude-haiku-5-5
+12/0	Skull of Horgus	Horgus' Kranie	claude-haiku-5-5
+12/0	Shattered Sword of Marduk	Marduks Splintrede Sværd	claude-haiku-5-5
+9/6	Recipe: Transmute Arcanite	Opskrift: Transmutér Arkanit	claude-haiku-5-5
+13/0	Scarlet Cannonball	Skarlagen Kanonkugle	claude-haiku-5-5
+0/8	Eldarathian Tome of Summoning Vol. 1	Eldarathisk Foliant om Tilkaldelse Bd. 1	claude-haiku-5-5
+0/8	The Mystic Studies of Hor'ank	Hor'anks Mystiske Studier	claude-haiku-5-5
+0/8	The Story With No Conclusion	Historien uden Ende	claude-haiku-5-5
+0/8	Tome of Mal'cin Vorail	Mal'cin Vorails Foliant	claude-haiku-5-5
+0/8	Jael'marin's Studies of the Arcane	Jael'marins Studier af Arkan	claude-haiku-5-5
+0/8	Resonating Skull	Resonerende Kranie	claude-haiku-5-5
+0/8	Mystic Crystal	Mystisk Krystal	claude-haiku-5-5
+12/0	Fetid Skull	Stinkende Kranie	claude-haiku-5-5
+12/0	Words of the High Chief	Overhøvdingens Ord	claude-haiku-5-5
+12/0	Bone Dust	Knoglestøv	claude-haiku-5-5
+12/0	Grimm's Premium Tobacco	Grimms Premium Tobak	claude-haiku-5-5
+12/0	Plagued Flesh Sample	Pestbefængt Kødprøve	claude-haiku-5-5
+12/0	Scourge Data	Svøbedata	claude-haiku-5-5
+12/0	Stratholme Holy Water	Stratholme, Helligt Vand	claude-haiku-5-5
+12/0	Empty Felstone Field Bottle	Tom Flaske: Felstone-marken	claude-haiku-5-5
+12/0	Empty Dalson's Tears Bottle	Tom Flaske: Dalsons Tårer	claude-haiku-5-5
+12/0	Empty Writhing Haunt Bottle	Tom Flaske: Det Vrikkende Tilholdssted	claude-haiku-5-5
+12/0	Empty Gahrron's Withering Bottle	Tom Flaske: Gahrrons Visnen	claude-haiku-5-5
+12/0	Filled Felstone Field Bottle	Fyldt Flaske: Felstone-marken	claude-haiku-5-5
+12/0	Filled Dalson's Tears Bottle	Fyldt Flaske: Dalsons Tårer	claude-haiku-5-5
+12/0	Filled Writhing Haunt Bottle	Fyldt Flaske: Det Vrikkende Tilholdssted	claude-haiku-5-5
+12/0	Filled Gahrron's Withering Bottle	Fyldt Flaske: Gahrrons Visnen	claude-haiku-5-5
+12/0	Felstone Field Cauldron Key	Kedelnøgle: Felstone-marken	claude-haiku-5-5
+12/0	Dalson's Tears Cauldron Key	Kedelnøgle: Dalsons Tårer	claude-haiku-5-5
+12/0	Gahrron's Withering Cauldron Key	Kedelnøgle: Gahrrons Visnen	claude-haiku-5-5
+12/0	Writhing Haunt Cauldron Key	Kedelnøgle: Det Vrikkende Tilholdssted	claude-haiku-5-5
+12/0	Extended Annals of Darrowshire	Udvidede Annaler fra Darrowshire	claude-haiku-5-5
+12/0	Shadow Lord Fel'dan's Head	Skyggelord Fel'dans Hoved	claude-haiku-5-5
+12/0	Stratholme Courier's Pouch	Stratholme, Kurerpung	claude-haiku-5-5
+12/0	Head of Baron Rivendare	Baron Rivendares Hoved	claude-haiku-5-5
+12/0	Egan's Blaster	Egans Blaster	claude-haiku-5-5
+13/0	Market Row Postbox Key	Markedsgyden, Postkassenøgle	claude-haiku-5-5
+13/0	Crusaders' Square Postbox Key	Korsfarernes Plads, Postkassenøgle	claude-haiku-5-5
+13/0	Festival Lane Postbox Key	Festivalstien, Postkassenøgle	claude-haiku-5-5
+13/0	Elders' Square Postbox Key	De Ældres Plads, Postkassenøgle	claude-haiku-5-5
+13/0	King's Square Postbox Key	Kongens torv, Postkassenøgle	claude-haiku-5-5
+13/0	Ezra Grimm's Postbox Key	Ezra Grimms Postkassenøgle	claude-haiku-5-5
+9/3	Schematic: Ice Deflector	Tegning: Isafleder	claude-haiku-5-5
+9/3	Schematic: Lovingly Crafted Boomstick	Tegning: Kærligt Håndlavet Haglbøsse	claude-haiku-5-5
+9/3	Schematic: Accurate Scope	Tegning: Præcis Sigtekikkert	claude-haiku-5-5
+9/3	Schematic: Mechanical Dragonling	Tegning: Mekanisk Drageunge	claude-haiku-5-5
+12/0	Sacred Highborne Writings	Hellige Højfødte Skrifter	claude-haiku-5-5
+12/0	Arcane Quickener	Arkanfremskynder	claude-haiku-5-5
+15/2	Pet Fish	Kæledyrsfisk	claude-haiku-5-5
+15/2	Pet Stone	Kæledyrssten	claude-haiku-5-5
+12/0	Insignia of the Black Guard	Den Sorte Vagts Insignie	claude-haiku-5-5
+12/0	Crimson Hammersmith's Apron	Crimson Hammersmiths Forklæde	claude-haiku-5-5
+12/0	Vosh'gajin's Snakestone	Vosh'gajins Slangesten	claude-haiku-5-5
+12/0	Ectoplasmic Resonator	Ektoplasmisk Resonator	claude-haiku-5-5
+12/0	Somatic Intensifier	Somatisk Forstærker	claude-haiku-5-5
+12/0	Osseous Agitator	Knoglet Agitator	claude-haiku-5-5
+12/0	Vitreous Focuser	Glasagtig Fokuserer	claude-haiku-5-5
+12/0	The Deed to Caer Darrow	Skødet til Caer Darrow	claude-haiku-5-5
+12/0	The Deed to Southshore	Skødet til Sydkysten	claude-haiku-5-5
+12/0	The Deed to Tarren Mill	Skødet til Tarren-mølle	claude-haiku-5-5
+12/0	Head of Weldon Barov	Weldon Barovs Hoved	claude-haiku-5-5
+12/0	Head of Alexi Barov	Alexi Barovs Hoved	claude-haiku-5-5
+12/0	The Deed to Brill	Skødet til Brill	claude-haiku-5-5
+9/6	Recipe: Superior Mana Potion	Opskrift: Overlegen Manadrik	claude-haiku-5-5
+9/6	Recipe: Elixir of Superior Defense	Opskrift: Eliksir af Overlegent Forsvar	claude-haiku-5-5
+9/6	Recipe: Alchemist's Stone	Opskrift: Alkemistens Sten	claude-haiku-5-5
+12/0	Blood of Innocents	De Uskyldiges Blod	claude-haiku-5-5
+12/0	Horn of Awakening	Vækkelsens Horn	claude-haiku-5-5
+12/0	Demon Box	Dæmonkasse	claude-haiku-5-5
+12/0	Shellfish	Skaldyr	claude-haiku-5-5
+0/8	Remains of Trey Lightforge	Trey Lightforges Rester	claude-haiku-5-5
+12/0	Keepsake of Remembrance	Erindringens Minde	claude-haiku-5-5
+4/0	Greater Spellstone	Større Trolddomssten	claude-haiku-5-5
+4/0	Major Spellstone	Mægtig Trolddomssten	claude-haiku-5-5
+12/0	Soulbound Keepsake	Sjælbundet Minde	claude-haiku-5-5
+12/0	Human Head of Ras Frostwhisper	Ras Frostwhispers Menneskehoved	claude-haiku-5-5
+4/0	Firestone	Ildsten	claude-haiku-5-5
+4/0	Greater Firestone	Større Ildsten	claude-haiku-5-5
+4/0	Major Firestone	Mægtig Ildsten	claude-haiku-5-5
+12/0	Doom Weed	Fordømmelsesurt	claude-haiku-5-5
+0/8	Kodo Bone	Kodoknogle	claude-haiku-5-5
+13/0	Skeleton Key	Skelettnøgle	claude-haiku-5-5
+12/0	Krastinov's Bag of Horrors	Krastinovs Rædselstaske	claude-haiku-5-5
+0/8	Frozen Eggs	Frosne Æg	claude-haiku-5-5
+12/0	Some Rune	Vilkårlig Rune	claude-haiku-5-5
+15/0	Fall/Winter Morning	Efterår/Vinter-Morgen	claude-haiku-5-5
+15/0	Fall/Winter Afternoon	Efterår/Vinter-Eftermiddag	claude-haiku-5-5
+15/0	Fall/Winter Evening	Efterår/Vinter-Aften	claude-haiku-5-5
+15/0	Fall/Winter Night	Efterår/Vinter-Nat	claude-haiku-5-5
+15/0	Spring/Summer Morning	Forår/Sommer-Morgen	claude-haiku-5-5
+15/0	Spring/Summer Afternoon	Forår/Sommer-Eftermiddag	claude-haiku-5-5
+15/0	Spring/Summer Evening	Forår/Sommer-Aften	claude-haiku-5-5
+15/0	Spring/Summer Night	Forår/Sommer-Nat	claude-haiku-5-5
+12/0	Rumbleshot's Ammo	Rumbleshots Ammunition	claude-haiku-5-5
+12/0	The Grand Crusader's Command	Storkorsfarerens Befaling	claude-haiku-5-5
+12/0	Slab of Carrion Worm Meat	Skive Ådselormekød	claude-haiku-5-5
+12/0	Bundle of Wood	Træbundt	claude-haiku-5-5
+13/0	Viewing Room Key	Nøgle til Udsigtsrummet	claude-haiku-5-5
+15/4	Heavy Crate	Tung Kasse	claude-haiku-5-5
+15/0	Ironbound Locked Chest	Jernbeslået Låst Kiste	claude-haiku-5-5
+12/0	Raw Plated Armorfish	Rå Pansret Panserfisk	claude-haiku-5-5
+4/0	Formal Dangui	Højtidelig Dangui	claude-haiku-5-5
+4/0	Dark Green Wedding Hanbok	Mørkegrøn Brylluphanbok	claude-haiku-5-5
+4/0	White Traditional Hanbok	Hvid Traditionel Hanbok	claude-haiku-5-5
+4/0	Royal Dangui	Kongelig Dangui	claude-haiku-5-5
+4/0	Red Traditional Hanbok	Rød Traditionel Hanbok	claude-haiku-5-5
+4/0	Green Wedding Hanbok	Grøn Bryllupshanbok	claude-haiku-5-5
+15/0	Reinforced Locked Chest	Forstærket Låst Kiste	claude-haiku-5-5
+9/5	Recipe: Spotted Yellowtail	Opskrift: Plettet Gulhale	claude-haiku-5-5
+9/5	Recipe: Cooked Glossy Mightfish	Opskrift: Kogt Blank Magtfisk	claude-haiku-5-5
+9/5	Recipe: Filet of Redgill	Opskrift: Rødgællefilet	claude-haiku-5-5
+9/5	Recipe: Grilled Squid	Opskrift: Grillet Blæksprutte	claude-haiku-5-5
+9/5	Recipe: Hot Smoked Bass	Opskrift: Varmrøget Aborre	claude-haiku-5-5
+9/5	Recipe: Nightfin Soup	Opskrift: Natfinnesuppe	claude-haiku-5-5
+9/5	Recipe: Poached Sunscale Salmon	Opskrift: Pocheret Solskælslaks	claude-haiku-5-5
+9/5	Recipe: Lobster Stew	Opskrift: Hummergryde	claude-haiku-5-5
+9/5	Recipe: Mightfish Steak	Opskrift: Magtfiskebøf	claude-haiku-5-5
+9/5	Recipe: Baked Salmon	Opskrift: Bagt Laks	claude-haiku-5-5
+12/0	Empty Water Tube	Tomt Vandrør	claude-haiku-5-5
+12/0	Moonwell Water Tube	Månebrøndens Vandrør	claude-haiku-5-5
+12/0	Grimtotem Satchel	Grimtotem-Ransel	claude-haiku-5-5
+4/1	Durability Chestpiece	Holdbar Brystplade	claude-haiku-5-5
+4/1	Durability Bracers	Holdbare Armskinner	claude-haiku-5-5
+4/1	Durability Boots	Holdbare Støvler	claude-haiku-5-5
+4/1	Durability Cloak	Holdbar Kappe	claude-haiku-5-5
+4/1	Durability Hat	Holdbar Hat	claude-haiku-5-5
+4/1	Durability Gloves	Holdbare Handsker	claude-haiku-5-5
+4/1	Durability Leggings	Holdbare Benklæder	claude-haiku-5-5
+4/1	Durability Belt	Holdbart Bælte	claude-haiku-5-5
+2/7	Durability Sword	Holdbart Sværd	claude-haiku-5-5
+2/10	Durability Staff	Holdbar Stav	claude-haiku-5-5
+4/6	Durability Shield	Holdbart Skjold	claude-haiku-5-5
+2/2	Durability Bow	Holdbar Bue	claude-haiku-5-5
+12/0	Spells of Shadow	Trolddomme af Skygge	claude-haiku-5-5
+12/0	Incantations from the Nether	Besværgelser fra Nether	claude-haiku-5-5
+9/2	Pattern: Runecloth Bag	Mønster: Runestoftaske	claude-haiku-5-5
+9/2	Pattern: Runecloth Robe	Mønster: Runestofkåbe	claude-haiku-5-5
+9/2	Pattern: Runecloth Cloak	Mønster: Runestofkappe	claude-haiku-5-5
+9/2	Pattern: Runecloth Gloves	Mønster: Runestofhandsker	claude-haiku-5-5
+9/2	Pattern: Felcloth Pants	Mønster: Fælstofbukser	claude-haiku-5-5
+9/2	Pattern: Runecloth Boots	Mønster: Runestofstøvler	claude-haiku-5-5
+12/0	Demon Pick	Dæmonhakke	claude-haiku-5-5
+9/2	Pattern: Mooncloth	Mønster: Månestof	claude-haiku-5-5
+12/0	Taragaman the Hungerer's Heart	Taragaman the Hungerers Hjerte	claude-haiku-5-5
+0/8	Kravel's Crate	Kravels Kasse	claude-haiku-5-5
+12/0	Lieutenant's Insignia	Løjtnantens Insignie	claude-haiku-5-5
+12/0	Roon's Kodo Horn	Roons Kodohorn	claude-haiku-5-5
+12/0	Hand of Iruxos	Iruxos' Hånd	claude-haiku-5-5
+12/0	Araj's Scarab	Arajs Skarabæ	claude-haiku-5-5
+12/0	Taelan's Hammer	Taelans Hammer	claude-haiku-5-5
+4/0	Sawbones Shirt	Sawbones' Skjorte	claude-haiku-5-5
+12/0	Skeletal Fragments	Skeletfragmenter	claude-haiku-5-5
+12/0	Symbol of Lost Honor	Symbol af Tabt Ære	claude-haiku-5-5
+9/2	Pattern: Bright Yellow Shirt	Mønster: Lys Gul Skjorte	claude-haiku-5-5
+12/0	Imbued Skeletal Fragments	Besjælede Skeletfragmenter	claude-haiku-5-5
+9/2	Pattern: Enchanter's Cowl	Mønster: Fortryllerens Hætte	claude-haiku-5-5
+9/1	Pattern: Gem-studded Leather Belt	Mønster: Ædelstensbesat Læderbælte	claude-haiku-5-5
+9/3	Schematic: Minor Recombobulator	Tegning: Ringe Rekombobulator	claude-haiku-5-5
+12/0	Unfinished Skeleton Key	Ufærdig Skeletdirke	claude-haiku-5-5
+12/0	Of Love and Family	Om Kærlighed og Familie	claude-haiku-5-5
+12/0	Tirion's Gift	Tirions Gave	claude-haiku-5-5
+0/8	Lily Root	Liljerod	claude-haiku-5-5
+12/0	Nimboya's Pike	Nimboyas Pike	claude-haiku-5-5
+12/0	Empty Termite Jar	Tom Termitkrukke	claude-haiku-5-5
+12/0	Plagueland Termites	Termitter fra Pestlandene	claude-haiku-5-5
+12/0	Barrel of Plagueland Termites	Tønde med Termitter fra Pestlandene	claude-haiku-5-5
+4/0	Private's Tabard	Menigens Tabard	claude-haiku-5-5
+4/0	Scout's Tabard	Spejderens Tabard	claude-haiku-5-5
+4/0	Knight's Colors	Ridderens Farver	claude-haiku-5-5
+4/0	Stone Guard's Herald	Stone Guards Herold	claude-haiku-5-5
+12/0	Cenarion Moondust	Cenarion-månestøv	claude-haiku-5-5
+12/0	Relic Bundle	Relikbundt	claude-haiku-5-5
+0/8	Bundle of Relics	Bundt Relikter	claude-haiku-5-5
+12/0	Joseph's Key	Josephs Nøgle	claude-haiku-5-5
+4/1	Sandcomber Boots	Sandcomber-Støvler	claude-haiku-5-5
+4/3	Clamshell Bracers	Muslingeskal-Armskinner	claude-haiku-5-5
+12/0	Living Rot	Levende Råd	claude-haiku-5-5
+12/0	Coagulated Rot	Størknet Råd	claude-haiku-5-5
+12/0	Mortar and Pestle	Morter og Stødel	claude-haiku-5-5
+12/0	Fast-growing Flower	Hurtigtvoksende Blomst	claude-haiku-5-5
+12/0	Magic Beans	Magiske Bønner	claude-haiku-5-5
+12/0	Ruined Tome	Ødelagt Foliant	claude-haiku-5-5
+15/0	Small Brown-wrapped Package	Lille Pakke i Brunt Papir	claude-haiku-5-5
+12/0	Cenarion Lunardust	Cenarion-lunarstøv	claude-haiku-5-5
+9/1	Pattern: Heavy Scorpid Bracers	Mønster: Tunge Skorpidarmskinner	claude-haiku-5-5
+9/1	Pattern: Wicked Leather Gauntlets	Mønster: Onde Panserhandsker af Læder	claude-haiku-5-5
+9/1	Pattern: Green Dragonscale Breastplate	Mønster: Brystplade af Grønt Drageskæl	claude-haiku-5-5
+9/1	Pattern: Chimeric Gloves	Mønster: Kimærhandsker	claude-haiku-5-5
+9/1	Pattern: Living Shoulders	Mønster: Levende Skulderstykker	claude-haiku-5-5
+9/1	Pattern: Ironfeather Shoulders	Mønster: Jernfjerskulderstykker	claude-haiku-5-5
+12/0	Smokey's Special Compound	Smokeys Specialpræparat	claude-haiku-5-5
+9/1	Pattern: Frostsaber Boots	Mønster: Frostsabelstøvler	claude-haiku-5-5
+9/1	Pattern: Stormshroud Pants	Mønster: Stormslørbukser	claude-haiku-5-5
+9/1	Pattern: Warbear Harness	Mønster: Krigsbjørnesele	claude-haiku-5-5
+12/0	Sceptre of Light	Lysets Scepter	claude-haiku-5-5
+9/1	Pattern: Blue Dragonscale Breastplate	Mønster: Brystplade af Blåt Drageskæl	claude-haiku-5-5
+9/1	Pattern: Runic Leather Headband	Mønster: Runeristet Læderpandebånd	claude-haiku-5-5
+9/1	Pattern: Devilsaur Gauntlets	Mønster: Djævelsaurpanserhandsker	claude-haiku-5-5
+9/1	Pattern: Black Dragonscale Breastplate	Mønster: Brystplade af Sort Drageskæl	claude-haiku-5-5
+9/1	Pattern: Heavy Scorpid Helm	Mønster: Tung Skorpidhjelm	claude-haiku-5-5
+12/0	Gem of the Serpent	Slangens Ædelsten	claude-haiku-5-5
+12/0	Hameya's Key	Hameyas Nøgle	claude-haiku-5-5
+12/0	Zaeldarr's Head	Zaeldarrs Hoved	claude-haiku-5-5
+12/0	Everlook Report	Everlook-rapport	claude-haiku-5-5
+12/0	Studies in Spirit Speaking	Studier i Åndstale	claude-haiku-5-5
+12/0	Book of the Ancients	De Gamles Bog	claude-haiku-5-5
+12/0	Curative Animal Salve	Helbredende Dyresalve	claude-haiku-5-5
+12/0	Empty Dreadmist Peak Sampler	Tom Frygttågetinden-prøveflaske	claude-haiku-5-5
+12/0	Filled Dreadmist Peak Sampler	Fyldt Frygttågetinden-prøveflaske	claude-haiku-5-5
+12/0	Empty Cliffspring Falls Sampler	Tom Cliffspring-fossene-prøveflaske	claude-haiku-5-5
+12/0	Filled Cliffspring Falls Sampler	Fyldt Cliffspring-fossene-prøveflaske	claude-haiku-5-5
+12/0	Quel'Thalas Registry	Quel'Thalas-registret	claude-haiku-5-5
+12/0	Crate of Ghost Magnets	Kasse med Spøgelsesmagneter	claude-haiku-5-5
+12/0	Ghost-o-plasm	Spøgelse-o-plasma	claude-haiku-5-5
+12/0	Patch of Duskwing's Fur	Lap af Skumringsvinges Pels	claude-haiku-5-5
+12/0	Lunar Fungus	Lunarsvamp	claude-haiku-5-5
+12/0	Kodo Horn	Kodohorn	claude-haiku-5-5
+13/0	Soft-shelled Clam	Blødskallet Musling	claude-haiku-5-5
+12/0	Rotten Apple	Rådden Æble	claude-haiku-5-5
+12/0	Nathanos' Chest	Nathanos' Kiste	claude-haiku-5-5
+12/0	Shrine Bauble	Helligdomsprydnad	claude-haiku-5-5
+12/0	Rackmore's Silver Key	Rackmores Sølvnøgle	claude-haiku-5-5
+12/0	Overlord Ror's Claw	Overherre Rors Klo	claude-haiku-5-5
+12/0	Head of Ramstein the Gorger	Hovedet af Ramstein Slugeren	claude-haiku-5-5
+12/0	Half Pendant of Aquatic Endurance	Halvt Vedhæng af Akvatisk Hårdførhed	claude-haiku-5-5
+12/0	Half Pendant of Aquatic Agility	Halvt Vedhæng af Akvatisk Adræthed	claude-haiku-5-5
+12/0	Augustus' Receipt Book	Augustus' Kvitteringsbog	claude-haiku-5-5
+12/0	Pendant of the Sea Lion	Søløvens Vedhæng	claude-haiku-5-5
+15/0	A Crazy Grab Bag	En Skør Lykkepose	claude-haiku-5-5
+12/0	Taming Rod	Tæmmestav	claude-haiku-5-5
+12/0	Soft-shelled Clam Meat	Blødskallet Muslingekød	claude-haiku-5-5
+15/2	Lifelike Mechanical Toad	Livagtig Mekanisk Tudse	claude-haiku-5-5
+12/0	Lewis' Note	Lewis' Seddel	claude-haiku-5-5
+12/0	SI:7 Insignia (Fredo)	SI:7-Insignie (Fredo)	claude-haiku-5-5
+12/0	SI:7 Insignia (Turyen)	SI:7-Insignie (Turyen)	claude-haiku-5-5
+12/0	SI:7 Insignia (Rutger)	SI:7-Insignie (Rutger)	claude-haiku-5-5
+4/4	PVP Plate Helm Alliance	PVP Pladehjelm Alliance	claude-haiku-5-5
+4/4	PVP Plate Breastplate Alliance	PVP Brystplade Alliance	claude-haiku-5-5
+4/4	PVP Plate Legplates Alliance	PVP Benplader Alliance	claude-haiku-5-5
+4/4	PVP Plate Gauntlets Alliance	PVP Panserhandsker Alliance	claude-haiku-5-5
+4/4	PVP Plate Boots Alliance	PVP Pladestøvler Alliance	claude-haiku-5-5
+4/4	PVP Plate Shoulder Alliance	PVP Skulderplade Alliance	claude-haiku-5-5
+4/4	PVP Plate Wrist Alliance	PVP Håndledsplade Alliance	claude-haiku-5-5
+4/0	PVP Plate Cloak Alliance	PVP Pladekappe Alliance	claude-haiku-5-5
+4/4	PVP Cloth Helm Horde	PVP Stofhjelm Horde	claude-haiku-5-5
+4/0	PVP Cloth Robe Horde	PVP Stofkåbe Horde	claude-haiku-5-5
+4/0	PVP Cloth Legs Horde	PVP Stofbenklæder Horde	claude-haiku-5-5
+4/4	PVP Cloth Shoulder Horde	PVP Stofskulderstykke Horde	claude-haiku-5-5
+9/3	Schematic: Thorium Grenade	Tegning: Thoriumgranat	claude-haiku-5-5
+9/3	Schematic: Thorium Widget	Tegning: Thoriumapparat	claude-haiku-5-5
+9/3	Schematic: Masterwork Target Dummy	Tegning: Mesterværk Målfigur	claude-haiku-5-5
+9/3	Schematic: Thorium Tube	Tegning: Thoriumrør	claude-haiku-5-5
+9/3	Schematic: Delicate Arcanite Converter	Tegning: Ømtålelig Arkanitomformer	claude-haiku-5-5
+4/0	Common Brown Shirt	Almindelig Brun Skjorte	claude-haiku-5-5
+4/0	Common White Shirt	Almindelig Hvid Skjorte	claude-haiku-5-5
+9/5	Expert Cookbook	Ekspertkogebog	claude-haiku-5-5
+9/7	Expert First Aid - Under Wraps	Ekspert i Førstehjælp - Under Bandagerne	claude-haiku-5-5
+9/5	Recipe: Monster Omelet	Opskrift: Monsteromelet	claude-haiku-5-5
+9/5	Recipe: Spiced Chili Crab	Opskrift: Krydret Chilikrabbe	claude-haiku-5-5
+9/7	Manual: Heavy Silk Bandage	Håndbog: Kraftigt Silkebandage	claude-haiku-5-5
+9/7	Manual: Mageweave Bandage	Håndbog: Magivævet Bandage	claude-haiku-5-5
+12/0	Foreman's Blackjack	Formandens Blackjack	claude-haiku-5-5
+12/0	Osric's Crate	Osrics Kasse	claude-haiku-5-5
+12/0	Maggran's Reserve Letter	Maggrans Reservebrev	claude-haiku-5-5
+12/0	Bloodfury Ripper's Remains	Blodfurie-flåerens Levninger	claude-haiku-5-5
+12/0	Ornate Mirror	Forziret Spejl	claude-haiku-5-5
+12/0	Besseleth's Fang	Besseleths Hugtand	claude-haiku-5-5
+12/0	Gaea Seed	Gaea-frø	claude-haiku-5-5
+12/0	Enchanted Gaea Seeds	Fortryllede Gaea-frø	claude-haiku-5-5
+12/0	Podrig's Order	Podrigs Ordre	claude-haiku-5-5
+12/0	Gordon's Crate	Gordons Kasse	claude-haiku-5-5
+9/8	Formula: Enchant Shield - Greater Stamina	Formel: Fortryl Skjold - Større Udholdenhed	claude-haiku-5-5
+9/8	Formula: Enchant Chest - Major Stamina	Formel: Fortryl Bryst - Mægtig Udholdenhed	claude-haiku-5-5
+9/8	Formula: Enchant Cloak - Superior Defense	Formel: Fortryl Kappe - Overlegent Forsvar	claude-haiku-5-5
+9/8	Formula: Runed Arcanite Rod	Formel: Runeristet Arkanitstav	claude-haiku-5-5
+12/0	Nessa's Collection	Nessas Samling	claude-haiku-5-5
+12/0	Laird's Response	Lairds Svar	claude-haiku-5-5
+0/8	Bundle of Hides	Bundt Huder	claude-haiku-5-5
+12/0	Ahanu's Leather Goods	Ahanus Lædervarer	claude-haiku-5-5
+12/0	Zargh's Meats	Zarghs Kød	claude-haiku-5-5
+12/0	Gryshka's Letter	Gryshkas Brev	claude-haiku-5-5
+13/0	Northridge Crowbar	Northridge-Brækjern	claude-haiku-5-5
+12/0	Brock's List	Brocks Liste	claude-haiku-5-5
+12/0	Honorary Picks	Æreshakker	claude-haiku-5-5
+12/0	Incendrites	Incendrit	claude-haiku-5-5
+12/0	Felix's Chest	Felix' Kiste	claude-haiku-5-5
+12/0	Felix's Bucket of Bolts	Felix' Spand med Bolte	claude-haiku-5-5
+12/0	Thazz'ril's Pick	Thazz'rils Hakke	claude-haiku-5-5
+12/0	Samuel's Remains	Samuels Levninger	claude-haiku-5-5
+12/0	Resonite Crystal	Resonitkrystal	claude-haiku-5-5
+12/0	Troll Charm	Trollamulet	claude-haiku-5-5
+12/0	Enchanted Resonite Crystal	Fortryllet Resonitkrystal	claude-haiku-5-5
+12/0	Shredder Operating Manual - Chapter 1	Betjeningsvejledning til Shredder - Kapitel 1	claude-haiku-5-5
+12/0	Shredder Operating Manual - Chapter 2	Betjeningsvejledning til Shredder - Kapitel 2	claude-haiku-5-5
+12/0	Shredder Operating Manual - Chapter 3	Betjeningsvejledning til Shredder - Kapitel 3	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 1	Betjeningsvejledning til Shredder - Side 1	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 2	Betjeningsvejledning til Shredder - Side 2	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 3	Betjeningsvejledning til Shredder - Side 3	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 4	Betjeningsvejledning til Shredder - Side 4	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 5	Betjeningsvejledning til Shredder - Side 5	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 6	Betjeningsvejledning til Shredder - Side 6	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 7	Betjeningsvejledning til Shredder - Side 7	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 8	Betjeningsvejledning til Shredder - Side 8	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 9	Betjeningsvejledning til Shredder - Side 9	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 10	Betjeningsvejledning til Shredder - Side 10	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 11	Betjeningsvejledning til Shredder - Side 11	claude-haiku-5-5
+12/0	Shredder Operating Manual - Page 12	Betjeningshåndbog til Makulator - Side 12	claude-haiku-5-5
+12/0	Fragment of the Dragon's Eye	Fragment af Drageøjet	claude-haiku-5-5
+12/0	Blood of the Black Dragon Champion	Blod fra Den Sorte Drages Helt	claude-haiku-5-5
+12/0	Warsong Saw Blades	Warsong-savklinger	claude-haiku-5-5
+12/0	Logging Rope	Tømmerhuggerreb	claude-haiku-5-5
+12/0	Warsong Oil	Warsong-olie	claude-haiku-5-5
+12/0	Warsong Axe Shipment	Warsong-økseforsendelse	claude-haiku-5-5
+12/0	Warsong Report	Warsong-rapport	claude-haiku-5-5
+12/0	Fathom Core	Dybdekerne	claude-haiku-5-5
+12/0	Warsong Runner Update	Warsong-løberopdatering	claude-haiku-5-5
+12/0	Warsong Scout Update	Warsong-spejderopdatering	claude-haiku-5-5
+12/0	Warsong Outrider Update	Warsong-forrytteropdatering	claude-haiku-5-5
+9/5	Recipe: Undermine Clam Chowder	Opskrift: Undermine-Muslingesuppe	claude-haiku-5-5
+12/0	Bundle of Reports	Bundt af Rapporter	claude-haiku-5-5
+12/0	Sapphire of Aku'Mai	Aku'mais Safir	claude-haiku-5-5
+12/0	Black Dragonspawn Eye	Sort Draconidøje	claude-haiku-5-5
+12/0	Amulet of Draconic Subversion	Amulet af Drakonisk Undergravning	claude-haiku-5-5
+12/0	The Skull of Scryer	Spåmandens Kranie	claude-haiku-5-5
+12/0	The Skull of Somnus	Somnus' Kranie	claude-haiku-5-5
+12/0	The Skull of Chronalis	Chronalis' Kranie	claude-haiku-5-5
+12/0	The Skull of Axtroz	Axtrozs Kranie	claude-haiku-5-5
+15/0	Battered Junkbox	Medtaget Skrammelkasse	claude-haiku-5-5
+15/0	Worn Junkbox	Slidt Skrammelkasse	claude-haiku-5-5
+15/0	Sturdy Junkbox	Solid Skrammelkasse	claude-haiku-5-5
+15/0	Heavy Junkbox	Tung Skrammelkasse	claude-haiku-5-5
+12/0	Dull Drakefire Amulet	Sløv Drageildsamulet	claude-haiku-5-5
+0/8	Lesser Soulstone	Mindre Sjælesten	claude-haiku-5-5
+0/8	Soulstone	Sjælesten	claude-haiku-5-5
+0/8	Greater Soulstone	Større Sjælesten	claude-haiku-5-5
+0/8	Major Soulstone	Mægtig Sjælesten	claude-haiku-5-5
+15/0	Feralas Ahi	Feralas-tun	claude-haiku-5-5
+12/0	Sar'theris Striker	Sar'theris' Angriber	claude-haiku-5-5
+12/0	Savage Coast Blue Sailfin	Blå Sejlfinne fra Den Vilde Kyst	claude-haiku-5-5
+12/0	Misty Reed Mahi Mahi	Tågerør-mahimahi	claude-haiku-5-5
+12/0	Karang's Banner	Karangs Banner	claude-haiku-5-5
+12/0	Vial of Dire Water	Flakon med Frygtelig Vand	claude-haiku-5-5
+12/0	Empty Water Vial	Tom Vandflakon	claude-haiku-5-5
+12/0	Murgut's Totem	Murguts Totem	claude-haiku-5-5
+12/0	Triage Bandage	Triagebandage	claude-haiku-5-5
+12/0	Ambassador Malcin's Head	Ambassadør Malcins Hoved	claude-haiku-5-5
+9/2	Pattern: Flarecore Mantle	Mønster: Flarecore-kappe	claude-haiku-5-5
+9/2	Pattern: Flarecore Gloves	Mønster: Flarecore-handsker	claude-haiku-5-5
+9/1	Pattern: Corehound Boots	Mønster: Kernehundestøvler	claude-haiku-5-5
+9/1	Pattern: Molten Helm	Mønster: Glødende Hjelm	claude-haiku-5-5
+9/1	Pattern: Black Dragonscale Boots	Mønster: Sorte Drageskælsstøvler	claude-haiku-5-5
+0/8	Rumsey Rum	Rumsey Rom	claude-haiku-5-5
+9/5	Recipe: Mithril Head Trout	Opskrift: Mithrilhovedørred	claude-haiku-5-5
+12/0	Araj's Phylactery Shard	Arajs Fylakteriefragment	claude-haiku-5-5
+12/0	Rat Catcher's Flute	Rottefangerens Fløjte	claude-haiku-5-5
+12/0	Carton of Mystery Meat	Karton med Mystisk Kød	claude-haiku-5-5
+12/0	Syndicate Emblem	Syndikatets Emblem	claude-haiku-5-5
+15/3	Holiday Spices	Festkrydderier	claude-haiku-5-5
+9/5	Recipe: Gingerbread Cookie	Opskrift: Brunkage	claude-haiku-5-5
+9/5	Recipe: Egg Nog	Opskrift: Æggepunch	claude-haiku-5-5
+15/3	Snowball	Snebold	claude-haiku-5-5
+13/0	Key to Salem's Chest	Nøgle til Salems Kiste	claude-haiku-5-5
+13/0	James' Key	James' Nøgle	claude-haiku-5-5
+0/8	Blue Ribboned Holiday Gift	Festgave med Blåt Bånd	claude-haiku-5-5
+0/8	Green Ribboned Wrapping Paper	Indpakningspapir med Grønt Bånd	claude-haiku-5-5
+0/8	Green Ribboned Holiday Gift	Festgave med Grønt Bånd	claude-haiku-5-5
+0/8	Purple Ribboned Wrapping Paper	Indpakningspapir med Lilla Bånd	claude-haiku-5-5
+0/8	Purple Ribboned Holiday Gift	Festgave med Lilla Bånd	claude-haiku-5-5
+12/0	Discordant Bracers	Dissonante Armskinner	claude-haiku-5-5
+12/0	Aspect of Neptulon	Neptulons Aspekt	claude-haiku-5-5
+12/0	Eye of the Emberseer	Emberseerens Øje	claude-haiku-5-5
+12/0	Mulverick's Beacon	Mulvericks Signalfyr	claude-haiku-5-5
+12/0	Guse's Beacon	Guses Signalfyr	claude-haiku-5-5
+12/0	Jeztor's Beacon	Jeztors Signalfyr	claude-haiku-5-5
+12/0	Stormpike Lieutenant's Flesh	Stormpike-løjtnantens Kød	claude-haiku-5-5
+12/0	Stormpike Commander's Flesh	Stormpike-kommandørens Kød	claude-haiku-5-5
+12/0	Hand of Lucifron	Lucifrons Hånd	claude-haiku-5-5
+12/0	Hand of Sulfuron	Sulfurons Hånd	claude-haiku-5-5
+12/0	Hand of Gehennas	Gehennas' Hånd	claude-haiku-5-5
+12/0	Hand of Shazzrah	Shazzrahs Hånd	claude-haiku-5-5
+12/0	Aqual Quintessence	Aqual-kvintessens	claude-haiku-5-5
+12/0	Silithid Goo	Silithidslim	claude-haiku-5-5
+12/0	Encrusted Silithid Object	Skorpet Silithidgenstand	claude-haiku-5-5
+12/0	Stormpike Assault Orders	Stormpike-angrebsordrer	claude-haiku-5-5
+12/0	Master Ryson's All Seeing Eye	Mester Rysons Allseende Øje	claude-haiku-5-5
+12/0	Rabine's Letter	Rabines Brev	claude-haiku-5-5
+12/0	Ryson's Beacon	Rysons Signalfyr	claude-haiku-5-5
+0/5	Steamwheedle Fizzy Spirits	Steamwheedle Brusende Brændevin	claude-haiku-5-5
+12/0	Steamsaw	Dampsav	claude-haiku-5-5
+12/0	Armor Scraps	Rustningsrester	claude-haiku-5-5
+12/0	Storm Crystal	Stormkrystal	claude-haiku-5-5
+12/0	Frostwolf Assault Orders	Frostwolf-angrebsordrer	claude-haiku-5-5
+12/0	Frostwolf Lieutenant's Medal	Frostwolf-løjtnantens Medalje	claude-haiku-5-5
+12/0	Frostwolf Commander's Medal	Frostwolf-kommandørens Medalje	claude-haiku-5-5
+12/0	Ichman's Beacon	Ichmans Signalfyr	claude-haiku-5-5
+12/0	Vipore's Beacon	Vipores Signalfyr	claude-haiku-5-5
+12/0	Slidore's Beacon	Slidores Signalfyr	claude-haiku-5-5
+12/0	Irondeep Supplies	Irondeep-forsyninger	claude-haiku-5-5
+12/0	Frostwolf Muzzle	Frostwolf-mundkurv	claude-haiku-5-5
+12/0	Alterac Ram Hide	Alterac-væderskind	claude-haiku-5-5
+12/0	Frostwolf Hide	Frostwolf-skind	claude-haiku-5-5
+12/0	Stolen Treats	Stjålne Godter	claude-haiku-5-5
+12/0	Theradric Crystal Carving	Theradrics Krystalskulptur	claude-haiku-5-5
+15/0	Smokywood Pastures Sampler	Smokywood Pastures-udvalg	claude-haiku-5-5
+12/0	Stormpike Training Collar	Stormpike-træningshalsbånd	claude-haiku-5-5
+12/0	Coated Cerulean Vial	Belagt Cerulæn Flakon	claude-haiku-5-5
+12/0	Filled Cerulean Vial	Fyldt Himmelblå Flakon	claude-haiku-5-5
+12/0	Celebrian Rod	Celebrian-stav	claude-haiku-5-5
+12/0	Celebrian Diamond	Celebrian-diamant	claude-haiku-5-5
+9/6	Recipe: Elixir of Frost Power	Opskrift: Frostkraftseliksir	claude-haiku-5-5
+4/0	Green Holiday Shirt	Grøn Festskjorte	claude-haiku-5-5
+9/2	Pattern: Green Holiday Shirt	Mønster: Grøn Festskjorte	claude-haiku-5-5
+15/0	Smokywood Pastures Special Gift	Smokywood Pastures Særgave	claude-haiku-5-5
+15/0	Smokywood Pastures Gift Pack	Smokywood Pastures Gavepakke	claude-haiku-5-5
+12/0	Scroll of Celebras	Skriftrulle med Celebras	claude-haiku-5-5
+15/0	The Feast of Winter Veil	Vintersløret-festen	claude-haiku-5-5
+12/0	Shadowshard Fragment	Shadowshard-fragment	claude-haiku-5-5
+12/0	Amulet of Spirits	Åndernes Amulet	claude-haiku-5-5
+12/0	Amulet of Union	Foreningens Amulet	claude-haiku-5-5
+12/0	Seed of Life	Livets Frø	claude-haiku-5-5
+12/0	Gem of the First Khan	Den Første Khans Ædelsten	claude-haiku-5-5
+12/0	Gem of the Second Khan	Den Anden Khans Ædelsten	claude-haiku-5-5
+12/0	Gem of the Third Khan	Den Tredje Khans Ædelsten	claude-haiku-5-5
+12/0	Gem of the Fourth Khan	Den Fjerde Khans Ædelsten	claude-haiku-5-5
+12/0	Gem of the Fifth Khan	Den Femte Khans Ædelsten	claude-haiku-5-5
+12/0	The Pariah's Instructions	Pariahens Anvisninger	claude-haiku-5-5
+12/0	Frostwolf Maps	Frostwolf-kort	claude-haiku-5-5
+12/0	Stormpike Battle Plans	Stormpike-slagplaner	claude-haiku-5-5
+12/0	Stormpike Banner	Stormpike-banner	claude-haiku-5-5
+12/0	Frostwolf Banner	Frostwolf-banner	claude-haiku-5-5
+9/5	Recipe: Tender Wolf Steak	Opskrift: Mør Ulvebøf	claude-haiku-5-5
+12/0	Filled Amethyst Phial	Fyldt Amethystflakon	claude-haiku-5-5
+0/8	Blizzard Stationery	Blizzard-brevpapir	claude-haiku-5-5
+12/0	Dwarf Spine	Dværgrygrad	claude-haiku-5-5
+12/0	Orc Tooth	Orktand	claude-haiku-5-5
+0/8	Energized Sparkplug	Energiladet Tændrør	claude-haiku-5-5
+9/3	Schematic: Field Repair Bot 74A	Tegning: Feltreparationsrobot 74A	claude-haiku-5-5
+9/1	Pattern: Shadowskin Gloves	Mønster: Skyggehudhandsker	claude-haiku-5-5
+13/0	Crescent Key	Halvmånenøgle	claude-haiku-5-5
+12/0	Book of Incantations	Besværgelsesbog	claude-haiku-5-5
+13/0	Gordok Courtyard Key	Gordok-gårdsnøgle	claude-haiku-5-5
+13/0	Gordok Inner Door Key	Indre Gordok-dørnøgle	claude-haiku-5-5
+12/0	Hydrospawn Essence	Hydrobrutessens	claude-haiku-5-5
+12/0	Gauntlet of Gordok Might	Gordok-vældens Panserhandsker	claude-haiku-5-5
+12/0	Core Fragment	Kernefragment	claude-haiku-5-5
+12/0	Lethtendris's Web	Lethtendris' Spindelvæv	claude-haiku-5-5
+9/2	Pattern: Mooncloth Robe	Mønster: Månestofskåbe	claude-haiku-5-5
+12/0	Felvine Shard	Fælrankesplinter	claude-haiku-5-5
+12/0	Reliquary of Purity	Renhedens Relikvieskrin	claude-haiku-5-5
+12/0	Sealed Reliquary of Purity	Forseglet Renhedens Relikvieskrin	claude-haiku-5-5
+4/0	Goblin Jumper Cables XL	Goblin-startkabler XL	claude-haiku-5-5
+12/0	Raging Beast's Blood	Rasende Bæsts Blod	claude-haiku-5-5
+12/0	Case of Blood	Blodkasse	claude-haiku-5-5
+15/0	Orcish Orphan Whistle	Orkisk Forældreløsefløjte	claude-haiku-5-5
+15/0	Human Orphan Whistle	Menneskelig Forældreløsefløjte	claude-haiku-5-5
+12/0	Glowing Crystal Prison	Glødende Krystalfængsel	claude-haiku-5-5
+12/0	Satyr Blood	Satyrblod	claude-haiku-5-5
+12/0	Tears of the Hederine	Hederines Tårer	claude-haiku-5-5
+12/0	Imprisoned Doomguard	Fængslet Doomguard	claude-haiku-5-5
+0/8	Alliance Battle Standard	Alliancens Slagstandart	claude-haiku-5-5
+0/8	Horde Battle Standard	Hordens Slagstandart	claude-haiku-5-5
+12/0	Flawless Fel Essence (Jaedenar)	Fejlfri Fælessens (Jaedenar)	claude-haiku-5-5
+12/0	Flawless Fel Essence (Dark Portal)	Fejlfri Fælessens (Den Mørke Portal)	claude-haiku-5-5
+12/0	Flawless Fel Essence (Azshara)	Fejlfri Fælessens (Azshara)	claude-haiku-5-5
+12/0	Kroshius' Infernal Core	Kroshius' Infernalkerne	claude-haiku-5-5
+12/0	Fel Fire	Fælild	claude-haiku-5-5
+12/0	Gong of Dethmoora	Dethmooras Gong	claude-haiku-5-5
+12/0	Black Lodestone	Sort Magnetsten	claude-haiku-5-5
+12/0	Doomsday Flare	Dommedagsfakkel	claude-haiku-5-5
+12/0	Jaina's Autograph	Jainas Autograf	claude-haiku-5-5
+12/0	Cairne's Hoofprint	Cairnes Hovaftryk	claude-haiku-5-5
+9/3	Schematic: Red Firework	Tegning: Rødt Fyrværkeri	claude-haiku-5-5
+9/3	Schematic: Green Firework	Tegning: Grønt Fyrværkeri	claude-haiku-5-5
+9/3	Schematic: Blue Firework	Tegning: Blåt Fyrværkeri	claude-haiku-5-5
+9/3	Schematic: EZ-Thro Dynamite II	Tegning: Ez-Thro Dynamit II	claude-haiku-5-5
+9/3	Schematic: Truesilver Transformer	Tegning: Sandsølvsomformer	claude-haiku-5-5
+9/3	Schematic: Gyrofreeze Ice Reflector	Tegning: Gyrofrost-isreflektor	claude-haiku-5-5
+9/3	Schematic: Powerful Seaforium Charge	Tegning: Kraftfuld Seaforiumladning	claude-haiku-5-5
+12/0	J'eevee's Jar	J'eevees Krukke	claude-haiku-5-5
+15/0	A Treatise on Military Ranks	En Afhandling om Militære Grader	claude-haiku-5-5
+12/0	Xorothian Glyphs	Xorothiske Glyffer	claude-haiku-5-5
+15/0	Military Ranks of the Horde & Alliance	Hordens & Alliancens Militære Grader	claude-haiku-5-5
+12/0	Xorothian Stardust	Xorothisk Stjernestøv	claude-haiku-5-5
+12/0	Imp in a Jar	Smådjævel i en Krukke	claude-haiku-5-5
+12/0	The Traitor's Heart	Forræderens Hjerte	claude-haiku-5-5
+9/1	Pattern: Heavy Leather Ball	Mønster: Tungt Læderbold	claude-haiku-5-5
+12/0	Divination Scryer	Spådomsskuer	claude-haiku-5-5
+12/0	Charger's Lost Soul	Stridshestens Tabte Sjæl	claude-haiku-5-5
+12/0	Exorcism Censer	Eksorcismens Røgelseskar	claude-haiku-5-5
+12/0	Arcanite Barding	Arkanithestepanser	claude-haiku-5-5
+12/0	Manna-Enriched Horse Feed	Mannaberiget Hestefoder	claude-haiku-5-5
+12/0	Blessed Arcanite Barding	Velsignet Arkanithestepanser	claude-haiku-5-5
+12/0	Charger's Redeemed Soul	Stridshestens Forløste Sjæl	claude-haiku-5-5
+12/0	Shadowy Potion	Skyggefuld Drik	claude-haiku-5-5
+12/0	Lord Grayson's Satchel	Lord Graysons Taske	claude-haiku-5-5
+12/0	Mor'zul's Instructions	Mor'zuls Anvisninger	claude-haiku-5-5
+12/0	Rohan's Exorcism Censer	Rohans Eksorcismens Røgelseskar	claude-haiku-5-5
+12/0	Darkreaver's Head	Darkreavers Hoved	claude-haiku-5-5
+12/0	Zorbin's Ultra-Shrinker	Zorbins Ultra-krymper	claude-haiku-5-5
+12/0	Secret Plans: Fiery Flux	Hemmelig Smedeplan: Brændende Flux	claude-haiku-5-5
+12/0	Fiery Flux	Brændende Flux	claude-haiku-5-5
+12/0	Dark Iron Pillow	Mørkjernspude	claude-haiku-5-5
+12/0	Incendosaur Scale	Incendosaur-skæl	claude-haiku-5-5
+12/0	Dark Iron Residue	Mørkjernsrester	claude-haiku-5-5
+12/0	Head of Overseer Maltorius	Opsynsmand Maltorius' Hoved	claude-haiku-5-5
+12/0	Rage Scar Yeti Hide	Raseriarr-yetihud	claude-haiku-5-5
+9/1	Pattern: Barbaric Bracers	Mønster: Barbariske Armskinner	claude-haiku-5-5
+12/0	Simone's Head	Simones Hoved	claude-haiku-5-5
+12/0	Klinfran's Head	Klinfrans Hoved	claude-haiku-5-5
+12/0	Solenor's Head	Solenors Hoved	claude-haiku-5-5
+12/0	Artorius's Head	Artorius' Hoved	claude-haiku-5-5
+12/0	Miniaturization Residue	Miniaturiseringsrester	claude-haiku-5-5
+12/0	Water Elemental Core	Vandelementar-kerne	claude-haiku-5-5
+12/0	Smithing Tuyere	Smedeblæsedyse	claude-haiku-5-5
+12/0	Lookout's Spyglass	Udkigsmands Kikkert	claude-haiku-5-5
+12/0	Zukk'ash Carapace	Zukk'ash-panser	claude-haiku-5-5
+12/0	Stinglasher's Glands	Stikpiskers Kirtler	claude-haiku-5-5
+15/2	Turtle Egg (Albino)	Skildpaddeæg (Albino)	claude-haiku-5-5
+15/2	Turtle Egg (Loggerhead)	Skildpaddeæg (Loggerhead)	claude-haiku-5-5
+15/2	Turtle Egg (Hawksbill)	Skildpaddeæg (Hawksbill)	claude-haiku-5-5
+15/2	Turtle Egg (Leatherback)	Skildpaddeæg (Leatherback)	claude-haiku-5-5
+15/2	Turtle Egg (Olive)	Skildpaddeæg (Olive)	claude-haiku-5-5
+12/0	Camp Mojache Zukk'ash Report	Zukk'ash-rapport fra Mojache-lejren	claude-haiku-5-5
+12/0	Katoom's Best Lure	Katooms Bedste Lokkemad	claude-haiku-5-5
+12/0	Skylord Plume	Himmelsherrens Fjerbusk	claude-haiku-5-5
+0/8	Snake Burst Firework	Slangeeksplosionsfyrværkeri	claude-haiku-5-5
+9/3	Schematic: Snake Burst Firework	Tegning: Slangeeksplosionsfyrværkeri	claude-haiku-5-5
+4/0	Frostwolf Battle Tabard	Frostwolf-kamptabard	claude-haiku-5-5
+4/0	Stormpike Battle Tabard	Stormpike-kamptabard	claude-haiku-5-5
+12/0	Slagtree's Lost Tools	Slagtrees Tabte Værktøj	claude-haiku-5-5
+12/0	Lard's Lunch	Lards Frokost	claude-haiku-5-5
+12/0	Final Message to the Wildhammer	Sidste Budskab til Vildhammerklanen	claude-haiku-5-5
+15/0	Red Dragon Orb	Rød Dragekugle	claude-haiku-5-5
+15/0	Green Dragon Orb	Grøn Dragekugle	claude-haiku-5-5
+12/0	Huntsman Malkhor's Skull	Jægermester Malkhors Kranie	claude-haiku-5-5
+12/0	Huntsman Malkhor's Bones	Jægermester Malkhors Knogler	claude-haiku-5-5
+12/0	Vessel of Tainted Blood	Beholder med Besmittet Blod	claude-haiku-5-5
+0/8	Sentinel Basic Care Package	Vagtens Grundlæggende Forsyningspakke	claude-haiku-5-5
+0/8	Sentinel Standard Care Package	Vagtens Standard Forsyningspakke	claude-haiku-5-5
+0/8	Sentinel Advanced Care Package	Vagtens Avancerede Forsyningspakke	claude-haiku-5-5
+0/8	Outrider Advanced Care Package	Forpostrytterens Avancerede Forsyningspakke	claude-haiku-5-5
+0/8	Outrider Basic Care Package	Forpostrytterens Grundlæggende Forsyningspakke	claude-haiku-5-5
+0/8	Outrider Standard Care Package	Forpostrytterens Standard Forsyningspakke	claude-haiku-5-5
+0/8	Hourglass Sand	Timeglassand	claude-haiku-5-5
+9/1	Pattern: Heavy Timbermaw Belt	Mønster: Tungt Tømmergab-bælte	claude-haiku-5-5
+9/4	Plans: Girdle of the Dawn	Smedeplan: Daggryets Bælte	claude-haiku-5-5
+9/1	Pattern: Heavy Timbermaw Boots	Mønster: Tunge Tømmergab-støvler	claude-haiku-5-5
+9/4	Plans: Gloves of the Dawn	Smedeplan: Daggryets Handsker	claude-haiku-5-5
+9/4	Plans: Dark Iron Helm	Smedeplan: Mørkjernshjelm	claude-haiku-5-5
+9/4	Plans: Dark Iron Gauntlets	Smedeplan: Mørkjernspanserhandsker	claude-haiku-5-5
+9/4	Plans: Black Amnesty	Smedeplan: Sort Amnesti	claude-haiku-5-5
+9/4	Plans: Blackfury	Smedeplan: Sortfurie	claude-haiku-5-5
+9/4	Plans: Ebon Hand	Smedeplan: Ebenholthånd	claude-haiku-5-5
+9/4	Plans: Blackguard	Smedeplan: Sortgarde	claude-haiku-5-5
+9/4	Plans: Nightfall	Smedeplan: Nattefald	claude-haiku-5-5
+9/2	Pattern: Wisdom of the Timbermaw	Mønster: Tømmergabs Visdom	claude-haiku-5-5
+9/2	Pattern: Argent Boots	Mønster: Argentumstøvler	claude-haiku-5-5
+9/2	Pattern: Argent Shoulders	Mønster: Argentumskulderstykker	claude-haiku-5-5
+9/2	Pattern: Flarecore Robe	Mønster: Flarecore-kåbe	claude-haiku-5-5
+9/2	Pattern: Flarecore Leggings	Mønster: Flarecore-benklæder	claude-haiku-5-5
+15/0	Sayge's Fortune #1	Sayges Spådom Nr. 1	claude-haiku-5-5
+15/0	Sayge's Fortune #19	Sayges Spådom Nr. 19	claude-haiku-5-5
+15/0	Sayge's Fortune #3	Sayges Spådom Nr. 3	claude-haiku-5-5
+15/0	Sayge's Fortune #4	Sayges Spådom Nr. 4	claude-haiku-5-5
+15/0	Sayge's Fortune #5	Sayges Spådom Nr. 5	claude-haiku-5-5
+15/0	Sayge's Fortune #6	Sayges Spådom Nr. 6	claude-haiku-5-5
+15/0	Sayge's Fortune #7	Sayges Spådom Nr. 7	claude-haiku-5-5
+15/0	Sayge's Fortune #8	Sayges Spådom Nr. 8	claude-haiku-5-5
+15/0	Sayge's Fortune #9	Sayges Spådom Nr. 9	claude-haiku-5-5
+15/0	Sayge's Fortune #10	Sayges Spådom Nr. 10	claude-haiku-5-5
+15/0	Sayge's Fortune #11	Sayges Spådom Nr. 11	claude-haiku-5-5
+15/0	Sayge's Fortune #12	Sayges Spådom Nr. 12	claude-haiku-5-5
+15/0	Sayge's Fortune #13	Sayges Spådom Nr. 13	claude-haiku-5-5
+15/0	Sayge's Fortune #14	Sayges Spådom Nr. 14	claude-haiku-5-5
+15/0	Sayge's Fortune #15	Sayges Spådom Nr. 15	claude-haiku-5-5
+15/0	Sayge's Fortune #16	Sayges Spådom Nr. 16	claude-haiku-5-5
+15/0	Sayge's Fortune #18	Sayges Spådom Nr. 18	claude-haiku-5-5
+15/0	Sayge's Fortune #17	Sayges Spådom Nr. 17	claude-haiku-5-5
+15/0	Sayge's Fortune #21	Sayges Spådom Nr. 21	claude-haiku-5-5
+15/0	Sayge's Fortune #22	Sayges Spådom Nr. 22	claude-haiku-5-5
+15/0	Sayge's Fortune #2	Sayges Spådom Nr. 2	claude-haiku-5-5
+15/0	Sayge's Fortune #20	Sayges Spådom Nr. 20	claude-haiku-5-5
+4/0	Darkmoon Flower	Mørkemåne-blomst	claude-haiku-5-5
+9/1	Pattern: Might of the Timbermaw	Mønster: Tømmergabs Vælde	claude-haiku-5-5
+9/1	Pattern: Timbermaw Brawlers	Mønster: Tømmergab-kamphandsker	claude-haiku-5-5
+9/1	Pattern: Dawn Treaders	Mønster: Daggrygængere	claude-haiku-5-5
+9/1	Pattern: Lava Belt	Mønster: Lavabælte	claude-haiku-5-5
+9/1	Pattern: Chromatic Gauntlets	Mønster: Kromatiske Panserhandsker	claude-haiku-5-5
+9/1	Pattern: Corehound Belt	Mønster: Kernehundbælte	claude-haiku-5-5
+9/1	Pattern: Molten Belt	Mønster: Smeltet Bælte	claude-haiku-5-5
+12/0	Free Ticket Voucher	Gratis Billetgavekort	claude-haiku-5-5
+12/0	Darkmoon Faire Fortune	Mørkemåne-markedets Spådom	claude-haiku-5-5
+0/8	Powerful Anti-Venom	Kraftig Modgift	claude-haiku-5-5
+9/7	Formula: Powerful Anti-Venom	Formel: Kraftig Modgift	claude-haiku-5-5
+9/8	Formula: Enchant Weapon - Strength	Formel: Fortryl Våben - Styrke	claude-haiku-5-5
+9/8	Formula: Enchant Weapon - Agility	Formel: Fortryl Våben - Adræthed	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Mana Regeneration	Formel: Fortryl Armskinne - Manaregenerering	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Healing	Formel: Fortryl Armskinne - Helbredelse	claude-haiku-5-5
+9/8	Formula: Enchant Weapon - Mighty Spirit	Formel: Fortryl Våben - Vældig Ånd	claude-haiku-5-5
+9/8	Formula: Enchant Weapon - Mighty Intellect	Formel: Fortryl Våben - Vældig Intelligens	claude-haiku-5-5
+15/2	A Jubling's Tiny Home	Et Jublings Lille Hjem	claude-haiku-5-5
+15/0	Sayge's Fortune #26	Sayges Spådom Nr. 26	claude-haiku-5-5
+15/0	Sayge's Fortune #28	Sayges Spådom Nr. 28	claude-haiku-5-5
+15/0	Sayge's Fortune #29	Sayges Spådom Nr. 29	claude-haiku-5-5
+15/0	Unhatched Jubling Egg	Uklækket Jubling-æg	claude-haiku-5-5
+12/0	LeCraft Rabbit Pelt	LeCraft-kaninpels	claude-haiku-5-5
+15/0	Peeling the Onion	Skræl Løget	claude-haiku-5-5
+15/0	The Frostwolf Artichoke	Frostwolf-artiskok	claude-haiku-5-5
+4/0	Warsong Battle Tabard	Warsong-kamptabard	claude-haiku-5-5
+4/0	Silverwing Battle Tabard	Sølvvinge-kamptabard	claude-haiku-5-5
+12/0	iCoke Prize Voucher	iCoke-præmiekupon	claude-haiku-5-5
+4/0	Bounty of the Harvest	Høstens Overflod	claude-haiku-5-5
+12/0	Arathi Resource Crate	Arathi-ressourcekiste	claude-haiku-5-5
+9/2	Pattern: Bloodvine Vest	Mønster: Blodrankevest	claude-haiku-5-5
+9/2	Pattern: Bloodvine Leggings	Mønster: Blodrankebenklæder	claude-haiku-5-5
+9/2	Pattern: Bloodvine Boots	Mønster: Blodrankestøvler	claude-haiku-5-5
+9/1	Pattern: Primal Batskin Jerkin	Mønster: Urflagermusskindswams	claude-haiku-5-5
+9/1	Pattern: Primal Batskin Gloves	Mønster: Urflagermusskindshandsker	claude-haiku-5-5
+9/1	Pattern: Primal Batskin Bracers	Mønster: Urflagermusskindsarmskinner	claude-haiku-5-5
+9/1	Pattern: Blood Tiger Breastplate	Mønster: Blodtigerbrystplade	claude-haiku-5-5
+9/1	Pattern: Blood Tiger Shoulders	Mønster: Blodtigerskulderstykker	claude-haiku-5-5
+15/0	Sealed Azure Bag	Forseglet Azurblå Taske	claude-haiku-5-5
+9/4	Plans: Bloodsoul Breastplate	Smedeplan: Blodsjælbrystplade	claude-haiku-5-5
+9/4	Plans: Bloodsoul Shoulders	Smedeplan: Blodsjælskulderstykker	claude-haiku-5-5
+9/4	Plans: Bloodsoul Gauntlets	Smedeplan: Blodsjælpanserhandsker	claude-haiku-5-5
+9/4	Plans: Darksoul Breastplate	Smedeplan: Mørksjælbrystplade	claude-haiku-5-5
+9/4	Plans: Darksoul Leggings	Smedeplan: Mørksjælbenklæder	claude-haiku-5-5
+9/4	Plans: Darksoul Shoulders	Smedeplan: Mørksjælskulderstykker	claude-haiku-5-5
+15/4	Speckled Tastyfish	Plettet Lækkerfisk	claude-haiku-5-5
+12/0	Uther's Tribute	Uthers Tribut	claude-haiku-5-5
+12/0	Grom's Tribute	Groms Tribut	claude-haiku-5-5
+12/0	Gurubashi Head Collection	Gurubashi-hovedsamling	claude-haiku-5-5
+12/0	Channeler's Head	Kanaliseerens Hoved	claude-haiku-5-5
+12/0	The Hexxer's Head	Forhekserens Hoved	claude-haiku-5-5
+12/0	Sacred Cord	Hellig Snor	claude-haiku-5-5
+15/0	Whipweed Heart	Piskeurtshjerte	claude-haiku-5-5
+15/0	Glowing Scorpid Blood	Lysende Skorpidblod	claude-haiku-5-5
+12/0	Crystalized Honey	Krystalliseret Honning	claude-haiku-5-5
+12/0	Nat's Measuring Tape	Nats Målebånd	claude-haiku-5-5
+12/0	Mudskunk Lure	Mudderskunk-lokkemad	claude-haiku-5-5
+12/0	Zulian Mudskunk	Zulisk Mudderskunk	claude-haiku-5-5
+15/0	Fishing Tournament!	Fiskeriturnering!	claude-haiku-5-5
+0/8	Harvest Nectar	Høstnektar	claude-haiku-5-5
+9/3	Schematic: Bloodvine Goggles	Tegning: Blodrankebriller	claude-haiku-5-5
+9/3	Schematic: Bloodvine Lens	Tegning: Blodrankelinse	claude-haiku-5-5
+12/0	For the Light!	For Lyset!	claude-haiku-5-5
+12/0	The Horde's Hellscream	Hordens Hellscream	claude-haiku-5-5
+9/6	Recipe: Mageblood Elixir	Opskrift: Magiblodeliksir	claude-haiku-5-5
+9/6	Recipe: Greater Dreamless Sleep	Opskrift: Større Drømmeløs Søvn	claude-haiku-5-5
+9/6	Recipe: Living Action Potion	Opskrift: Levende Handlingsdrik	claude-haiku-5-5
+9/6	Recipe: Major Troll's Blood Elixir	Opskrift: Mægtig Trollblodseliksir	claude-haiku-5-5
+15/0	Perfect Courser Antler	Perfekt Rennergevir	claude-haiku-5-5
+12/0	Angerclaw Grizzly Hide	Arrigklo-grizzlyskind	claude-haiku-5-5
+15/0	Tooth of Morphaz	Morphaz' Tand	claude-haiku-5-5
+12/0	Bundle of Goods	Vareknippe	claude-haiku-5-5
+15/0	Azure Key	Azurblå Nøgle	claude-haiku-5-5
+12/0	Encoded Fragment	Kodet Fragment	claude-haiku-5-5
+12/0	Putrid Bile Duct	Råddent Galdegang	claude-haiku-5-5
+12/0	Blood of Morphaz	Morphaz' Blod	claude-haiku-5-5
+12/0	Rotting Flesh	Rådnende Kød	claude-haiku-5-5
+12/0	Healthy Courser Gland	Sund Rennerkirtel	claude-haiku-5-5
+12/0	Glittering Dust	Glitrende Støv	claude-haiku-5-5
+12/0	Enchanted Coral	Fortryllet Koral	claude-haiku-5-5
+9/4	Plans: Dark Iron Boots	Smedeplan: Mørkjernsstøvler	claude-haiku-5-5
+9/5	Recipe: Heavy Crocolisk Stew	Opskrift: Tyk Krokoliskgryde	claude-haiku-5-5
+15/0	Arcane Shard	Arkanskår	claude-haiku-5-5
+15/0	Wavethrasher Scales	Bølgeslagerskæl	claude-haiku-5-5
+4/0	Battle Tabard of the Defilers	Vanhelligernes Kamptabard	claude-haiku-5-5
+4/0	Arathor Battle Tabard	Arathor-kamptabard	claude-haiku-5-5
+0/8	Defiler's Advanced Care Package	Vanhelligers Avanceret Plejepakke	claude-haiku-5-5
+0/8	Defiler's Basic Care Package	Vanhelligers Grundlæggende Plejepakke	claude-haiku-5-5
+0/8	Defiler's Standard Care Package	Vanhelligers Almindelig Plejepakke	claude-haiku-5-5
+0/8	Arathor Advanced Care Package	Arathors Avanceret Plejepakke	claude-haiku-5-5
+0/8	Arathor Basic Care Package	Arathors Grundlæggende Plejepakke	claude-haiku-5-5
+0/8	Arathor Standard Care Package	Arathors Almindelig Plejepakke	claude-haiku-5-5
+9/1	Pattern: Warbear Woolies	Mønster: Krigsbjørneundertøj	claude-haiku-5-5
+0/8	Gnome Head on a Stick	Gnomhoved på en Pind	claude-haiku-5-5
+15/0	Blue Murloc Egg	Blåt Murlocæg	claude-haiku-5-5
+12/0	Stonelash Scorpid Stinger	Stenpisk Skorpidbrod	claude-haiku-5-5
+12/0	Stonelash Pincer Stinger	Stenpisk Klobrod	claude-haiku-5-5
+12/0	Stonelash Flayer Stinger	Stenpisk Flåerbrod	claude-haiku-5-5
+12/0	Sand Skitterer Fang	Sandglidergifttand	claude-haiku-5-5
+12/0	Rock Stalker Fang	Klippepirskergifttand	claude-haiku-5-5
+12/0	Noggle's Satchel	Noggles Taske	claude-haiku-5-5
+12/0	Silithid Carapace Fragment	Silithidpanserfragment	claude-haiku-5-5
+12/0	Deathclasp's Pincer	Deathclasps Klo	claude-haiku-5-5
+12/0	Forsaken Stink Bomb Cluster	De Forladtes Stinkbombeklynge	claude-haiku-5-5
+0/8	Candy Corn	Slikmajs	claude-haiku-5-5
+4/0	Flimsy Male Gnome Mask	Skrøbelig Mandlig Gnommaske	claude-haiku-5-5
+4/0	Flimsy Female Gnome Mask	Skrøbelig Kvindelig Gnommaske	claude-haiku-5-5
+15/0	Treat Bag	Slikpose	claude-haiku-5-5
+12/0	Twilight Lexicon - Chapter 1	Tusmørkets Leksikon - Kapitel 1	claude-haiku-5-5
+12/0	Twilight Lexicon - Chapter 2	Tusmørkets Leksikon - Kapitel 2	claude-haiku-5-5
+12/0	Twilight Lexicon - Chapter 3	Tusmørkets Leksikon - Kapitel 3	claude-haiku-5-5
+0/8	Hallowed Wand - Pirate	Hellig Tryllestav - Pirat	claude-haiku-5-5
+0/8	Hallowed Wand - Ninja	Hellig Tryllestav - Ninja	claude-haiku-5-5
+0/8	Hallowed Wand - Leper Gnome	Hellig Tryllestav - Spedalsk Gnom	claude-haiku-5-5
+12/0	Restored Twilight Tablet	Genoprettet Tusmørketavle	claude-haiku-5-5
+12/0	Encrypted Twilight Text	Krypteret Tusmørketekst	claude-haiku-5-5
+12/0	Decoded Tablet Transcription	Dekodet Tavleafskrift	claude-haiku-5-5
+0/8	Hallowed Wand - Ghost	Hellig Tryllestav - Spøgelse	claude-haiku-5-5
+0/8	Hallowed Wand - Bat	Hellig Tryllestav - Flagermus	claude-haiku-5-5
+0/8	Hallowed Wand - Skeleton	Hellig Tryllestav - Skelet	claude-haiku-5-5
+0/8	Hallowed Wand - Random	Hellig Tryllestav - Tilfældig	claude-haiku-5-5
+0/8	Hallowed Wand - Wisp	Hellig Tryllestav - Irlys	claude-haiku-5-5
+15/0	The War of the Shifting Sands	Krigen om De Skiftende Sande	claude-haiku-5-5

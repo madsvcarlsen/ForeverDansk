@@ -58,6 +58,27 @@ local function value(text)
   if n > 0 and money ~= text then return money end
 end
 
+-- The bracketed name inside a link; the link data after |H is left as it is, so the link still opens its tooltip.
+local function recipe(name)
+  local skill, rest = name:match("^(.-): (.+)$")
+  if not skill then return ns.SPELL_NAMES[name] or ns.ITEM_NAMES[name] end
+  local da = ns.SPELL_NAMES[rest] or ns.ITEM_NAMES[rest]
+  if da then return (ns.PAGE_TEXT[skill] or skill) .. ": " .. da end
+end
+local LINKS = {
+  item = function(name) return ns.ITEM_NAMES[name] end,
+  spell = function(name) return ns.SPELL_NAMES[name] end,
+  talent = function(name) return ns.SPELL_NAMES[name] end,
+  enchant = recipe,
+  trade = recipe,
+}
+local function links(text)
+  return (text:gsub("(|H(%a+):[^|]*|h)%[(.-)%](|h)", function(link, kind, name, close)
+    local da = LINKS[kind] and LINKS[kind](name)
+    if da then return link .. "[" .. da .. "]" .. close end
+  end))
+end
+
 -- Messages repeat (the same loot, the same rested message), so each result is cached; the cache is emptied when it grows large because names and amounts vary without limit.
 local LIMIT = 500
 local cache, size = {}, 0
@@ -67,7 +88,9 @@ local function filter(formats, exact)
     if type(message) ~= "string" or (issecretvalue and issecretvalue(message)) then return false end
     local da = cache[message]
     if da == nil then
-      da = exact[message] or ns.reformat(message, formats, value) or false
+      da = exact and (exact[message] or ns.reformat(message, formats, value)) or message
+      if message:find("|H", 1, true) then da = links(da) end
+      if da == message then da = false end
       if size >= LIMIT then cache, size = {}, 0 end
       cache[message], size = da, size + 1
     end
@@ -76,8 +99,20 @@ local function filter(formats, exact)
   end
 end
 
+-- Players' own words stay as written; only the names inside their links are translated.
+local PLAYER_EVENTS = {
+  "CHAT_MSG_SAY", "CHAT_MSG_YELL", "CHAT_MSG_EMOTE", "CHAT_MSG_WHISPER", "CHAT_MSG_WHISPER_INFORM", "CHAT_MSG_PARTY",
+  "CHAT_MSG_PARTY_LEADER", "CHAT_MSG_RAID", "CHAT_MSG_RAID_LEADER", "CHAT_MSG_RAID_WARNING", "CHAT_MSG_INSTANCE_CHAT",
+  "CHAT_MSG_INSTANCE_CHAT_LEADER", "CHAT_MSG_GUILD", "CHAT_MSG_OFFICER", "CHAT_MSG_CHANNEL", "CHAT_MSG_BN_WHISPER",
+  "CHAT_MSG_BN_WHISPER_INFORM", "CHAT_MSG_COMMUNITIES_CHANNEL",
+}
+
 if ChatFrame_AddMessageEventFilter then
   for event, keys in pairs(EVENTS) do
     ChatFrame_AddMessageEventFilter(event, filter(ns.formats(keys), ns.lookup(keys)))
+  end
+  local playerFilter = filter()
+  for _, event in ipairs(PLAYER_EVENTS) do
+    ChatFrame_AddMessageEventFilter(event, playerFilter)
   end
 end

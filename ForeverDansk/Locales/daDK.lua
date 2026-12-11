@@ -11076,7 +11076,7 @@ L.DK_UNHOLY_CORE_ABILITY_1 = { en = "Melee attack that causes your enemy to gain
 L.DK_UNHOLY_CORE_ABILITY_2 = { en = "Melee attack that causes 1 Festering Wound on the target to burst for additional damage.", da = "Nærkampsangreb, der får 1 Varende sår på målet til at eksplodere for ekstra skade.", by = "claude-haiku-5-5" }
 L.DK_UNHOLY_CORE_ABILITY_3 = { en = "Ranged attack with a short cooldown that infects your enemy with a disease.", da = "Angreb på afstand med kort nedkøling, der smitter din fjende med en sygdom.", by = "claude-haiku-5-5" }
 L.DK_UNHOLY_CORE_ABILITY_4 = { en = "Ranged attack that spends Runic Power.", da = "Angreb på afstand, der bruger runekraft.", by = "claude-haiku-5-5" }
-L.DK_UNHOLY_CORE_ABILITY_5 = { en = "Area attack with a cooldown that deals damage over time in the target area, and causes Scourge Strike to hit multiple targets.", da = "Områdeangreb med nedkøling, der giver skade over tid i målområdet og får Scourgestød til at ramme flere mål.", by = "claude-haiku-5-5" }
+L.DK_UNHOLY_CORE_ABILITY_5 = { en = "Area attack with a cooldown that deals damage over time in the target area, and causes Scourge Strike to hit multiple targets.", da = "Områdeangreb med nedkøling, der giver skade over tid i målområdet og får Svøbestød til at ramme flere mål.", by = "claude-haiku-5-5" }
 L.DK_UNHOLY_CORE_ABILITY_6 = { en = "Causes an undead ghoul to follow you and assist you in combat.", da = "Får et udødt ghoul til at følge dig og hjælpe dig i kamp.", by = "claude-haiku-5-5" }
 L.DRUID_BALANCE_CORE_ABILITY_2 = { en = "Ranged attack that generates Astral Power, dealing damage to the primary target and lesser damage to other nearby enemies.", da = "Afstandsangreb, der genererer Astralkraft og giver skade til hovedmålet og mindre skade til andre fjender i nærheden.", by = "claude-haiku-5-5" }
 L.DRUID_BALANCE_CORE_ABILITY_4 = { en = "Ranged attack that deals damage over time.", da = "Afstandsangreb, der giver skade over tid.", by = "claude-haiku-5-5" }
@@ -14177,7 +14177,7 @@ L.BOOST2_PRIESTDISC_PLEA = { en = "Use |cFFFFFFFFPlea|r to heal your wounds.", d
 L.BOOST2_DEATHKNIGHTUNHOLY_RAISEDEAD = { en = "Use |cFFFFFFFFRaise Dead|r to summon a minion.", da = "Brug |cFFFFFFFFRejs de døde|r for at kalde en tjener.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_OUTBREAK = { en = "Use |cFFFFFFFFOutbreak|r.", da = "Brug |cFFFFFFFFUdbrud|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_FESTERINGSTRIKE = { en = "Use |cFFFFFFFFFestering Strike|r to inflict |cFFFFFFFFFestering Wounds|r.", da = "Brug |cFFFFFFFFVæddende slag|r for at påføre |cFFFFFFFFVæddende sår|r.", by = "claude-haiku-5-5" }
-L.BOOST2_DEATHKNIGHTUNHOLY_SCOURGESTRIKE = { en = "Use |cFFFFFFFFScourge Strike|r to burst a |cFFFFFFFFFestering Wound|r.", da = "Brug |cFFFFFFFFScourgeslag|r for at sprænge et |cFFFFFFFFVæddende sår|r.", by = "claude-haiku-5-5" }
+L.BOOST2_DEATHKNIGHTUNHOLY_SCOURGESTRIKE = { en = "Use |cFFFFFFFFScourge Strike|r to burst a |cFFFFFFFFFestering Wound|r.", da = "Brug |cFFFFFFFFSvøbeslag|r for at sprænge et |cFFFFFFFFVæddende sår|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_DEATHCOIL = { en = "Use |cFFFFFFFFDeath Coil|r.\n\n|cFFFFFFFFDeath Coil|r re-energizes your ghoul.", da = "Brug |cFFFFFFFFDødsspiral|r.\n\n|cFFFFFFFFDødsspiral|r genoplader din ghoul.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_DEATHGRIP = { en = "Use |cFFFFFFFFDeath Grip|r to pull your target to melee range.", da = "Brug |cFFFFFFFFDødsgreb|r for at trække dit mål ind i nærkamp.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_ARMYOFTHEDEAD = { en = "Use |cFFFFFFFFArmy of the Dead|r when you need support in combat.", da = "Brug |cFFFFFFFFDe dødes hær|r, når du har brug for støtte i kamp.", by = "claude-haiku-5-5" }
@@ -15597,7 +15597,7 @@ L.CLASS_TRIAL_CREATE_RESULT_ERROR_NOT_FRESH_CHARACTER = { en = "Unable to create
 L.BOOST2_DEATHKNIGHTUNHOLY_REMIND_RAISEDEAD = { en = "Use |cFFFFFFFFRaise Dead|r.", da = "Brug |cFFFFFFFFRejs de døde|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_REMIND_OUTBREAK = { en = "Use |cFFFFFFFFOutbreak|r.", da = "Brug |cFFFFFFFFUdbrud|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_REMIND_FESTERINGSTRIKE = { en = "Use |cFFFFFFFFFestering Strike|r.", da = "Brug |cFFFFFFFFVæddende slag|r.", by = "claude-haiku-5-5" }
-L.BOOST2_DEATHKNIGHTUNHOLY_REMIND_SCOURGESTRIKE = { en = "Use |cFFFFFFFFScourge Strike|r.", da = "Brug |cFFFFFFFFScourgeslag|r.", by = "claude-haiku-5-5" }
+L.BOOST2_DEATHKNIGHTUNHOLY_REMIND_SCOURGESTRIKE = { en = "Use |cFFFFFFFFScourge Strike|r.", da = "Brug |cFFFFFFFFSvøbeslag|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_REMIND_DEATHCOIL = { en = "Use |cFFFFFFFFDeath Coil|r.", da = "Brug |cFFFFFFFFDødsspiral|r.", by = "claude-haiku-5-5" }
 L.CLASS_TRIAL_SELECT_SPEC_TITLE = { en = "Specialization", da = "Specialisering", by = "claude-haiku-5-5" }
 L.CLASS_TRIAL_SELECT_FACTION_TITLE = { en = "Faction", da = "Fraktion", by = "claude-haiku-5-5" }
@@ -21494,7 +21494,7 @@ L["Tests Iacobellis"] = { en = "Hello", da = "Hej", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_05_FALLING_SAND"] = { en = "Catch the falling sand!", da = "Fang det faldende sand!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06A_SELECT_MATCHING_MURLOC"] = { en = "Find the murlocs!", da = "Find murlocs!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06B_SELECT_MATCHING_TITAN"] = { en = "Find the titan-imbued beasts and plants!", da = "Find de titanbesjælede bæster og planter!", by = "claude-haiku-5-5" }
-L["10_1_5_TIME_RIFTS_MINIGAME_06C_SELECT_MATCHING_SCOURGE"] = { en = "Find the Scourge creatures!", da = "Find Scourge-væsnerne!", by = "claude-haiku-5-5" }
+L["10_1_5_TIME_RIFTS_MINIGAME_06C_SELECT_MATCHING_SCOURGE"] = { en = "Find the Scourge creatures!", da = "Find Svøbevæsnerne!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06D_SELECT_MATCHING_DEMON"] = { en = "Find the demons!", da = "Find dæmonerne!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06E_SELECT_MATCHING_BLACK_EMPIRE"] = { en = "Find the Old God minions!", da = "Find Old God-håndlangerne!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06F_SELECT_MATCHING_HvA"] = { en = "Find the Horde and Alliance units!", da = "Find enhederne fra Horde og Alliance!", by = "claude-haiku-5-5" }

@@ -1,23 +1,33 @@
 Din Arnesten	Dej Arnesten
+Din Bristning	Dej Bristning
 Din Cursed	Dej Cursed
+Din Dom giver	Dej Dom giver
 Din Dæmoniske	Dej Dæmoniske
 Din Foryngelse	Dej Foryngelse
 Din Genvækst	Dej Genvækst
 Din Helbredende	Dej Helbredende
+Din Hengivenhedsaura	Dej Hengivenhedsaura
+Din Ildnova	Dej Ildnova
+Din Indvielse	Dej Indvielse
 Din Intelligens	Dej Intelligens
 Din Iron	Dej Iron
 Din Lynbolt	Dej Lynbolt
+Din Lysets	Dej Lysets
 Din Mount	Dej Mount
 Din Mytisk	Dej Mytisk
 Din Præcisionsørn	Dej Præcisionsørn
 Din Sjæleild	Dej Sjæleild
+Din Skyggebolt	Dej Skyggebolt
 Din Skyggeskade	Dej Skyggeskade
 Din Spræt	Dej Spræt
+Din Spøgelsesulv	Dej Spøgelsesulv
 Din Stjerneild	Dej Stjerneild
+Din Stormslag	Dej Stormslag
 Din Styrke	Dej Styrke
 Din Svidning	Dej Svidning
 Din Sviende	Dej Sviende
 Din Timerunner	Dej Timerunner
+Din Udforskersmådjævel	Dej Udforskersmådjævel
 Din aktive	Dej aktive
 Din andel	Dej andel
 Din angrebsrating	Dej angrebsrating
@@ -34,6 +44,7 @@ Din billettekst	Dej billettekst
 Din bonusrulle	Dej bonusrulle
 Din budforøgelse	Dej budforøgelse
 Din butler	Dej butler
+Din chance	Dej chance
 Din computer	Dej computer
 Din dekorationsopbevaring	Dej dekorationsopbevaring
 Din død	Dej død
@@ -45,6 +56,7 @@ Din figur	Dej figur
 Din fisk	Dej fisk
 Din forudbetalte	Dej forudbetalte
 Din fraktion	Dej fraktion
+Din fysiske	Dej fysiske
 Din følgesvend	Dej følgesvend
 Din første fremstilling	Dej første fremstilling
 Din første sejr	Dej første sejr
@@ -89,6 +101,7 @@ Din laugsmester	Dej laugsmester
 Din ledsager	Dej ledsager
 Din matchmaking	Dej matchmaking
 Din modstand	Dej modstand
+Din naturlige	Dej naturlige
 Din nuværende	Dej nuværende
 Din næste	Dej næste
 Din nøglering	Dej nøglering
@@ -122,6 +135,7 @@ Din stewardledsager	Dej stewardledsager
 Din størrelse	Dej størrelse
 Din talentspecialisering	Dej talentspecialisering
 Din taske	Dej taske
+Din tilstedeværelse	Dej tilstedeværelse
 Din tjener	Dej tjener
 Din udsigt	Dej udsigt
 Din ugentlige	Dej ugentlige
@@ -156,6 +170,7 @@ din Blood	dej Blood
 din Bristning	dej Bristning
 din Collector	dej Collector
 din Discord	dej Discord
+din Dom med	dej Dom med
 din Domesticated	dej Domesticated
 din Dræn	dej Dræn
 din Dyriske	dej Dyriske
@@ -232,6 +247,7 @@ din Malstrømsvåben	dej Malstrømsvåben
 din Manaregenerering	dej Manaregenerering
 din Mechanical	dej Mechanical
 din Mekaniske	dej Mekaniske
+din Mindre Helbredende	dej Mindre Helbredende
 din Minfernal	dej Minfernal
 din Mithril	dej Mithril
 din Mount	dej Mount
@@ -335,6 +351,7 @@ din base	dej base
 din bedømmelse	dej bedømmelse
 din beholdning	dej beholdning
 din belønning	dej belønning
+din berøring	dej berøring
 din besiddelse	dej besiddelse
 din besked	dej besked
 din betalingsmetode	dej betalingsmetode
@@ -405,6 +422,7 @@ din frostmodstand	dej frostmodstand
 din frø	dej frø
 din fugl	dej fugl
 din furbolg	dej furbolg
+din fysiske	dej fysiske
 din følger	dej følger
 din følgesvend	dej følgesvend
 din første kampressource	dej første kampressource
@@ -773,6 +791,7 @@ en deserterdebuff	jej deserterdebuff
 en drik	jej drik
 en dæmon	jej dæmon
 en død	jej død
+en egen nedkøling	jej egen nedkøling
 en eksisterende	jej eksisterende
 en eller anden	jej eller anden
 en evne	jej evne
@@ -955,9 +974,12 @@ sin meddelelse	sej meddelelse
 sin mount	sej mount
 sin normale	sej normale
 sin nuværende	sej nuværende
+sin oprindelige	sej oprindelige
+sin placering	sej placering
 sin pris	sej pris
 sin rustningsværdi	sej rustningsværdi
 sin side	sej side
+sin skade	sej skade
 sin skikkelse	sej skikkelse
 sin skyggemagi	sej skyggemagi
 sin tidligere	sej tidligere
