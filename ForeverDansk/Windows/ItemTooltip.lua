@@ -111,21 +111,7 @@ local function translateUncached(region)
 end
 
 -- Item tooltips are rebuilt often (every 0.2 seconds while an item is hovered), so each line's result is remembered by its English text.
-local done = {}
-local function translateLine(region)
-  local text = region:GetText()
-  if not text or (issecretvalue and issecretvalue(text)) then return end
-  local cached = done[text]
-  if cached == nil then
-    translateUncached(region)
-    local after = region:GetText()
-    cached = after ~= text and after
-    done[text] = cached
-    if cached then done[cached] = false end
-  elseif cached then
-    region:SetText(cached)
-  end
-end
+local translateLine = ns.cachedLine(translateUncached)
 
 if Enum and Enum.TooltipDataType then
   ns.tooltipPostCall(Enum.TooltipDataType.Item, function(tooltip)
@@ -136,11 +122,10 @@ if Enum and Enum.TooltipDataType then
     if text and not (issecretvalue and issecretvalue(text)) and ns.ITEM_NAMES[text] then
       title:SetText(ns.ITEM_NAMES[text])
     end
+    local left, right = ns.tooltipLines(name)
     for i = 2, tooltip:NumLines() do
-      for _, side in ipairs({ "Left", "Right" }) do
-        local line = _G[name .. "Text" .. side .. i]
-        if line then translateLine(line) end
-      end
+      if left[i] then translateLine(left[i]) end
+      if right[i] then translateLine(right[i]) end
     end
   end)
 end

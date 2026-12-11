@@ -17,8 +17,11 @@ local function show(rows, call)
   local tip = { NumLines = function() return #rows end, GetName = function() return "Tip" end }
   local out = {}
   for i, row in ipairs(rows) do
-    out[i] = { region(row[1]), region(row[2]) }
-    _G["TipTextLeft" .. i], _G["TipTextRight" .. i] = out[i][1], out[i][2]
+    -- A tooltip keeps its line regions, as in the client.
+    _G["TipTextLeft" .. i] = _G["TipTextLeft" .. i] or region(nil)
+    _G["TipTextRight" .. i] = _G["TipTextRight" .. i] or region(nil)
+    out[i] = { _G["TipTextLeft" .. i], _G["TipTextRight" .. i] }
+    out[i][1].text, out[i][2].text = row[1], row[2]
   end
   (call or postCall)(tip)
   return function(i, side) return out[i][side or 1].text end

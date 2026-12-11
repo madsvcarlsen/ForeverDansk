@@ -8,13 +8,24 @@ local open = {}
 
 local function pageText(text) return (ns.PAGE_TEXT and ns.PAGE_TEXT[text]) or (ns.PLACE_NAMES and ns.PLACE_NAMES[text]) end
 
+local windows = setmetatable({}, { __mode = "k" })
+
 local function hookWindow(addon, name, keys)
   local status = { addon = addon, name = name, shows = 0, changed = 0 }
   ns.windowStatus[#ns.windowStatus + 1] = status
   local frame = _G[name]
   if not (frame and frame.HookScript) then return end
   status.hooked = true
-  local translate
+  local translateKey
+  -- A region whose text is a translated GlobalString, a name from the page tables, or a place name.
+  local function translate(region)
+    if translateKey(region) then return true end
+    local da = pageText(region:GetText())
+    if da then
+      region:SetText(da)
+      return true
+    end
+  end
   -- Text that is not a translated GlobalString (names, numbers) is looked up once per window; the cache is bounded.
   local misses, missCount = {}, 0
   local function count(region)
@@ -28,16 +39,33 @@ local function hookWindow(addon, name, keys)
     end
   end
   local function sweep()
-    translate = translate or ns.translator(keys, pageText)
+    translateKey = translateKey or ns.translator(keys, pageText)
     ns.sweep(frame, count)
   end
-  frame:HookScript("OnShow", function(self)
+  local function onShow(self)
     status.shows = status.shows + 1
     status.secure = ns.isSecure(self)
     open[frame] = sweep
+    windows[frame] = windows[frame] or function(region)
+      translateKey = translateKey or ns.translator(keys, pageText)
+      return translate(region)
+    end
     sweep()
-  end)
+  end
+  frame:HookScript("OnShow", onShow)
   frame:HookScript("OnHide", function() open[frame] = nil end)
+  -- A window that is always on screen (the damage meter) was shown before this hook.
+  if frame.IsShown and frame:IsShown() then onShow(frame) end
+end
+
+-- The translator of the hooked window that contains `owner`, for a tooltip a control in that window shows.
+function ns.windowTooltip(owner)
+  for _ = 1, 12 do
+    if not owner then return end
+    local translate = windows[owner]
+    if translate then return translate end
+    owner = owner.GetParent and owner:GetParent()
+  end
 end
 
 local elapsed = 0

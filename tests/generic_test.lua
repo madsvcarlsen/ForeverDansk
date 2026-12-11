@@ -39,4 +39,6 @@ local status
 for _, s in ipairs(ns.windowStatus) do if s.name == "CollectionsJournal" then status = s end end
 assert(status and status.hooked and status.shows == 1 and status.changed == 3, "window status")
 assert(#ns.WINDOWS > 50, "windows are listed")
+assert(ns.windowTooltip(CollectionsJournal), "a tooltip from a hooked window is translated")
+assert(ns.windowTooltip({}) == nil)
 print("ok generic")

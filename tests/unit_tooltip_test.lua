@@ -18,8 +18,9 @@ local function show(...)
   local tip = { NumLines = function() return count end, GetName = function() return "Tip" end }
   local lines = {}
   for i = 1, select("#", ...) do
-    lines[i] = region((select(i, ...)))
-    _G["TipTextLeft" .. i] = lines[i]
+    _G["TipTextLeft" .. i] = _G["TipTextLeft" .. i] or region(nil)
+    lines[i] = _G["TipTextLeft" .. i]
+    lines[i].text = (select(i, ...))
   end
   postCall(tip, { guid = guid })
   return lines
@@ -29,6 +30,27 @@ local lines = show("Rexxar", "Level 18 Night Elf Mage (Player)", "PvP")
 assert(lines[1].text == "Rexxar", "the name line is untouched")
 assert(lines[2].text == "Niveau 18 Natelver Magiker (Spiller)", lines[2].text)
 assert(lines[3].text == "PvP")
+lines = show("Courier Hammerfall")
+assert(lines[1].text == "Kurer Hammerfall", lines[1].text)
+guid = "Player-1"
+lines = show("Courier Hammerfall")
+assert(lines[1].text == "Courier Hammerfall", "a player's name is untouched")
+guid = "Creature-1"
+guid = client.secret
+lines = show("Courier Hammerfall", "<Fruit Vendor>")
+assert(lines[1].text == "Kurer Hammerfall" and lines[2].text == "<Frugtsælger>", lines[2].text)
+lines = show("Lord Rexxar", "<Fruit Vendor>", "Level 18 Human Mage (Player)")
+assert(lines[1].text == "Lord Rexxar" and lines[2].text == "<Fruit Vendor>", "a player's guild stays")
+lines = show("Bimble Longberry", "Fruit Vendor", "Level 30", "Gnomeregan Exiles", "PvP")
+assert(lines[2].text == "Frugtsælger" and lines[4].text == "Gnomeregan-eksilerne", lines[2].text)
+lines = show("Thief Catcher Shadowdelve", "Level 60 (Elite)", "Ironforge")
+assert(lines[1].text == "Tyvefanger Shadowdelve", lines[1].text)
+lines = show("Ironforge Guard", "Level 55", "Ironforge", "PvP")
+assert(lines[1].text == "Jernsmedjevagt", lines[1].text)
+assert(lines[3].text == "Jernsmedje", lines[3].text)
+lines = show("Theramore Emissary")
+assert(lines[1].text == "Theramore-udsending", lines[1].text)
+guid = "Creature-1"
 lines = show("Defias Thug", "Klaus's Minion")
 assert(lines[2].text == "Klaus' tjener", lines[2].text)
 

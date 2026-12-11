@@ -10,6 +10,8 @@ RESISTANCE_TYPE2 = "fire"
 DEFAULT_STAMINA_TOOLTIP = "Increases |cFFFFFFFFHealth|r by %s"
 STAT_CATEGORY_DEFENSE, DEFENSE, SPELL_STAT1_NAME, DAMAGE_SCHOOL3 = "Defense", "Defense", "Strength", "Fire"
 PAPERDOLLFRAME_TOOLTIP_FORMAT, STAT_SPELL_PENETRATION = "%s", "Spell Piercing"
+INVTYPE_WEAPONMAINHAND, STAT_DPS_SHORT = "Main Hand", "DPS"
+STAT_MANA_TOOLTIP = "Resource used to cast |cFFFFFFFFSpells|r and |cFFFFFFFFAbilities|r\n\nMaximum increased by |cFFFFFFFFIntellect|r\nRegeneration increased by |cFFFFFFFFSpirit|r\n\n|cFFBCBCBCReplenishes automatically after not spending Mana for 5 sec\n\nEvery 1 Intellect adds 15 Mana|r"
 
 local function scrollBox()
   local box = { callbacks = {} }
@@ -78,4 +80,10 @@ assert(lines[2].text == "Øger |cFFFFFFFFliv|r med 1.234", lines[2].text)
 
 lines = hover({}, "|cffffffffStamina 1,234|r")
 assert(lines[1].text == "|cffffffffStamina 1,234|r", "other tooltips are untouched")
+lines = hover(dodge, "Main Hand", "Daggers:")
+assert(lines[1].text == "Primær Hånd", lines[1].text)
+assert(lines[2].text == "Dolke:", lines[2].text)
+lines = hover(dodge, "DPS:", STAT_MANA_TOOLTIP)
+assert(lines[1].text == "DPS:" or lines[1].text:find(":$"), lines[1].text)
+assert(not lines[2].text:find("Resource used"), lines[2].text)
 print("ok character stats")

@@ -113,7 +113,7 @@ skilldesc	Higher mining skill allows you to harvest more difficult minerals node
 skilldesc	Higher skinning skill allows you to skin hides from higher level monsters around the world. Once your skill is above 100, you can divide your skill by 5 to determine the highest level of monster you can skin.	Højere pelsfangstfærdighed gør det muligt at flå skind af monstre på højere niveau rundt om i verden. Når din færdighed er over 100, kan du dividere den med 5 for at finde det højeste niveau af monster, du kan flå.	unknown
 skilldesc	Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patterns can be found on trainers around the world as well as from quests and monsters.	Højere skrædderifærdighed gør det muligt at lære skrædderimønstre på højere niveau. Skrædderimønstre kan findes hos trænere rundt om i verden, fra hverv og fra monstre.	unknown
 skill	Skyborne Racial	Raceevne - Himmelbåren	unknown
-skill	Galestrider Riding	Vindskriderridning	unknown
+skill	Galestrider Riding	Stormløberridning	madsvcarlsen
 skill	Comprehension	Forståelse	unknown
 skilldesc	Higher comprehension skill allows more powerful magical scrolls to be deciphered. Scrolls can be found throughout the world and are consumed when read, granting a variety of beneficial effects.	Højere forståelsesfærdighed gør det muligt at tyde stærkere magiske skriftruller. Skriftruller kan findes over hele verden og forbruges, når de læses, og giver en række gavnlige effekter.	unknown
 skill	Feral Combat	Vildskab	unknown
@@ -214,7 +214,7 @@ stat	Rebirthed by druids	Genfødt af druider	unknown
 stat	Spirit returned to body by shamans	Ånd ført tilbage til kroppen af shamaner	unknown
 stat	Redeemed by paladins	Forløst af paladiner	unknown
 stat	Resurrected by soulstones	Genoplivet af sjælesten	unknown
-stat	Flasks consumed	Indtagne flasker	unknown
+stat	Flasks consumed	Indtagne kolber	madsvcarlsen
 stat	Healthstones used	Brugte livssten	unknown
 stat	Largest heal received	Største helbredelse modtaget	unknown
 stat	Total healing received	Samlet helbredelse modtaget	unknown
@@ -332,20 +332,20 @@ stat	Lyn the Ignored Kills (City of Dalaran)	Drab af Lyn the Ignored (City of Da
 stat	Cinder Kills (Shaper's Terrace)	Drab af Cinder (Shaper's Terrace)	unknown
 stat	Bolt Kills (Shaper's Terrace)	Drab af Bolt (Shaper's Terrace)	unknown
 stat	Snowtalon Kills (Shaper's Terrace)	Drab af Snowtalon (Shaper's Terrace)	unknown
-stat	Darkspear Islands victories	Sejre på Darkspear Islands	unknown
-stat	Darkspear Islands battles	Kampe på Darkspear Islands	unknown
-stat	Darkspear Islands Honorable Kills	Ærefulde Drab på Darkspear Islands	unknown
-stat	Darkspear Islands Killing Blows	Dødsstød på Darkspear Islands	unknown
-stat	Deaths in Darkspear Islands	Dødsfald på Darkspear Islands	unknown
+stat	Darkspear Islands victories	Sejre på Mørkspydsøerne	madsvcarlsen
+stat	Darkspear Islands battles	Kampe på Mørkspydsøerne	madsvcarlsen
+stat	Darkspear Islands Honorable Kills	Ærefulde Drab på Mørkspydsøerne	madsvcarlsen
+stat	Darkspear Islands Killing Blows	Dødsstød på Mørkspydsøerne	madsvcarlsen
+stat	Deaths in Darkspear Islands	Dødsfald på Mørkspydsøerne	madsvcarlsen
 stat	Total deaths in 20-player raids	Dødsfald i togter for 20 spillere i alt	unknown
 stat	Total 40-player raids entered	Besøgte togter for 40 spillere i alt	unknown
 stat	Total deaths in 40-player raids	Dødsfald i togter for 40 spillere i alt	unknown
 stat	Times camped	Antal gange slået lejr	unknown
 stat	Arathi Basin bases assaulted	Angrebne baser i Arathi Basin	unknown
 stat	Arathi Basin bases defended	Forsvarede baser i Arathi Basin	unknown
-stat	Darkspear Islands bases assaulted	Angrebne baser på Darkspear Islands	unknown
-stat	Darkspear Islands bases defended	Forsvarede baser på Darkspear Islands	unknown
-stat	Darkspear Islands flags captured	Erobrede flag på Darkspear Islands	unknown
+stat	Darkspear Islands bases assaulted	Angrebne baser på Mørkspydsøerne	madsvcarlsen
+stat	Darkspear Islands bases defended	Forsvarede baser på Mørkspydsøerne	madsvcarlsen
+stat	Darkspear Islands flags captured	Erobrede flag på Mørkspydsøerne	madsvcarlsen
 currencycat	Miscellaneous	Diverse	unknown
 currencycat	Player vs. Player	Spiller mod Spiller	unknown
 currencycat	Unused	Ubrugt	unknown
@@ -361,14 +361,14 @@ faction	Brood of Nozdormu	Nozdormus Afkom	unknown
 faction	Steamwheedle Cartel	Steamwheedle-kartellet	unknown
 faction	Thorium Brotherhood	Thoriumbroderskabet	unknown
 faction	Hydraxian Waterlords	Hydraxiske Vandherrer	unknown
-faction	Bloodsail Buccaneers	Bloodsail-piraterne	unknown
+faction	Bloodsail Buccaneers	Blodsejlspiraterne	madsvcarlsen
 faction	Zandalar Tribe	Zandalarstammen	unknown
 faction	Darkmoon Faire	Darkmoon-markedet	unknown
-faction	Darkspear Trolls	Darkspear-trolde	unknown
-faction	Darkspear Raiders	Darkspear-plyndrere	unknown
-faction	Shatterspear Trolls	Shatterspear-trolde	unknown
+faction	Darkspear Trolls	Mørkspydstroldene	madsvcarlsen
+faction	Darkspear Raiders	Mørkspydsplyndrere	madsvcarlsen
+faction	Shatterspear Trolls	Knusspydstroldene	madsvcarlsen
 faction	Gnomeregan Exiles	Gnomeregans Landflygtige	unknown
-faction	Wildhammer Clan	Wildhammer-klanen	unknown
+faction	Wildhammer Clan	Vildhammerklanen	madsvcarlsen
 faction	Frostwolf Clan	Frostwolf-klanen	unknown
 faction	Stormpike Guard	Stormpike-garden	unknown
 faction	Warsong Outriders	Warsong Outriders	unknown
@@ -403,7 +403,7 @@ faction	Leatherworking - Tribal	Læderarbejde - Stamme	unknown
 faction	Engineering - Gnome	Ingeniørkunst - Gnom	unknown
 faction	Engineering - Goblin	Ingeniørkunst - Goblin	unknown
 faction	PvP Rank Points	PvP-rangpoint	unknown
-factiondesc	This booming coastal city is run by Baron Revilgaz of the Blackwater Raiders.  Mortal enemies of the Bloodsail Buccaneers and part of the Steamwheedle Cartel.	Denne blomstrende kystby styres af Baron Revilgaz fra Blackwater Raiders.  Dødsfjender af Bloodsail-piraterne og en del af Steamwheedle-kartellet.	unknown
+factiondesc	This booming coastal city is run by Baron Revilgaz of the Blackwater Raiders.  Mortal enemies of the Bloodsail Buccaneers and part of the Steamwheedle Cartel.	Denne blomstrende kystby styres af Baron Revilgaz fra Blackwater Raiders.  Dødsfjender af Blodsejlspiraterne og en del af Steamwheedle-kartellet.	madsvcarlsen
 factiondesc	This Alliance capital is the pride of the Dun Morogh dwarves.  Home to King Magni.	Denne hovedstad i Alliancen er Dun Morogh-dværgenes stolthed.  Hjem for Kong Magni.	unknown
 factiondesc	The former denizens of Gnomeregan, now living in exile in Ironforge and in league with the Alliance.	De tidligere indbyggere i Gnomeregan, som nu lever i landflygtighed i Ironforge og står i forbund med Alliancen.	unknown
 factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Blackrock Mountains hemmeligheder.	madsvcarlsen
@@ -414,12 +414,12 @@ factiondesc	One of the last bastions of human power, this Alliance capital is ru
 factiondesc	Founded by Thrall, this Horde capital city is home to many of the proud orc clans of Durotar.	Denne hovedstad i Horden blev grundlagt af Thrall og er hjem for mange af de stolte orkklaner fra Durotar.	unknown
 factiondesc	Cairne Bloodhoof leads his people, the Proud Tauren, from this mighty Horde capital.	Cairne Bloodhoof leder sit folk, de stolte tauren, fra denne mægtige hovedstad i Horden.	unknown
 factiondesc	These bloodthirsty corsairs are the bane of many a merchant in the high seas.  Sworn enemies of Booty Bay.	Disse blodtørstige korsarer er mangen en købmands plage på det åbne hav.  Svorne fjender af Booty Bay.	unknown
-factiondesc	These centaur have made their home in the southern region of Desolace.  Mortal enemies of the Magram Centaur.	Disse kentaurer har slået sig ned i den sydlige del af Desolace.  Dødsfjender af Magramkentaurerne.	unknown
-factiondesc	These centaur have made their home in the eastern region of Desolace.  Mortal enemies of the Gelkis Centaur.	Disse kentaurer har slået sig ned i den østlige del af Desolace.  Dødsfjender af Gelkiskentaurerne.	unknown
+factiondesc	These centaur have made their home in the southern region of Desolace.  Mortal enemies of the Magram Centaur.	Disse kentaurer har slået sig ned i den sydlige del af Ødetrøst.  Dødsfjender af Magramkentaurerne.	madsvcarlsen
+factiondesc	These centaur have made their home in the eastern region of Desolace.  Mortal enemies of the Gelkis Centaur.	Disse kentaurer har slået sig ned i den østlige del af Ødetrøst.  Dødsfjender af Gelkiskentaurerne.	madsvcarlsen
 factiondesc	These trolls have come to Yojamba Isle in an effort to recruit help against the resurrected Blood God and his Atal'ai Priests in Zul'Gurub.	Disse trolde er kommet til Yojamba Isle for at hverve hjælp mod den genopstandne Blodgud og hans Atal'ai-præster i Zul'Gurub.	unknown
 factiondesc	This guild of thieves and assassins welcomes only those of extraordinary prowess into its fold.  Sworn rivals of the Syndicate.	Dette laug af tyve og snigmordere byder kun dem med enestående evner velkommen i sine rækker.  Syndikatets svorne rivaler.	unknown
 factiondesc	Capital of the Steamwheedle Cartel and home to goblinhood's finest engineers, alchemists and merchants.	Hovedstad for Steamwheedle-kartellet og hjem for goblinfolkets bedste ingeniører, alkymister og købmænd.	unknown
-factiondesc	Part of the Steamwheedle Cartel, this goblin city provides a neutral haven for those that wish to trade goods and services in the Barrens.	Denne goblinby er en del af Steamwheedle-kartellet og er et neutralt fristed for dem, der vil handle med varer og tjenester i Barrens.	unknown
+factiondesc	Part of the Steamwheedle Cartel, this goblin city provides a neutral haven for those that wish to trade goods and services in the Barrens.	Denne goblinby er en del af Steamwheedle-kartellet og er et neutralt fristed for dem, der vil handle med varer og tjenester i Barlandet.	madsvcarlsen
 factiondesc	Though not a part of the Alliance, the dwarves of Aerie Peak have opened their doors to it and hold the Horde as enemies.	Selvom dværgene fra Aerie Peak ikke er en del af Alliancen, har de åbnet deres døre for den og betragter Horden som fjender.	unknown
 factiondesc	The League of Arathor seeks to reclaim lost land of Arathi Basin for their benefactors in Stormwind.	Arathorforbundet søger at generobre det tabte land i Arathi Basin for sine velyndere i Stormwind.	unknown
 factiondesc	The Defilers seek to claim Arathi Basin's valuable resources for the Horde.	Vanhelligerne søger at erobre Arathi Basins værdifulde ressourcer for Horden.	unknown
@@ -435,7 +435,7 @@ factiondesc	The Stormpike Dwarves have set up residence in Alterac Valley, where
 factiondesc	These elementals have made their home on the islands east of Azshara.  Sworn enemies of the armies of Ragnaros.	Disse elementarer har slået sig ned på øerne øst for Azshara.  Svorne fjender af Ragnaros' hære.	unknown
 factiondesc	A remnant of the once powerful elves living in Dire Maul, yet still wise and knowledgeable about great secrets.	En rest af de engang så mægtige elvere, der lever i Dire Maul, men som stadig er vise og kender til store hemmeligheder.	unknown
 factiondesc	Fierce orcs of the Warsong Clan, locked in battle against the Silverwing Sentinels in Warsong Gulch.	Grumme orker fra Warsong-klanen, fastlåst i kamp mod Silverwing-vagterne i Warsong Gulch.	unknown
-factiondesc	Staunch defenders of Ashenvale, locked in battle against the Warsong Outriders in Warsong Gulch.	Standhaftige forsvarere af Ashenvale, fastlåst i kamp mod Warsong Outriders i Warsong Gulch.	unknown
+factiondesc	Staunch defenders of Ashenvale, locked in battle against the Warsong Outriders in Warsong Gulch.	Standhaftige forsvarere af Askdal, fastlåst i kamp mod Warsong Outriders i Warsong Gulch.	madsvcarlsen
 factiondesc	A traveling fair that showcases the weird and the extraordinary.  Often spotted in Elwynn Forest and Mulgore.	Et omrejsende marked, der fremviser det sære og det usædvanlige.  Ses ofte i Elwynn Forest og Mulgore.	unknown
 factiondesc	The descendants of the Bronze Dragonflight are the guardians of time and care little for the mortal races.	Bronze Dragonflights efterkommere er tidens vogtere og bekymrer sig ikke meget om de dødelige racer.	unknown
 factiondesc	Originally commissioned to facilitate trade across the Eastern Kingdoms, the ACA now maintains supply routes to Alliance forces worldwide.	Azeroths Handelsmyndighed blev oprindeligt oprettet for at fremme handel i Eastern Kingdoms og opretholder nu forsyningsruter til Alliancens styrker over hele verden.	unknown
@@ -450,9 +450,75 @@ factiondesc	The Windshapers are shamanistic spiritual leaders of the Skyborne pe
 factiondesc	The High Order are the Skyborne descendants of the Highborne magisters of Eldre'Thalas. Having spent the past 10,000 years in the realm of Skywall, members of the High Order seek to reclaim the ancient arcane knowledge of their forebears.	Den Høje Orden er de himmelbårne efterkommere af de højbårne magistre fra Eldre'Thalas. Efter at have tilbragt de sidste 10.000 år i riget Skywall søger medlemmerne af Den Høje Orden at genvinde deres forfædres gamle arkane viden.	unknown
 factiondesc	Exiled for betraying their false prophets, these former members of the Twilight's Hammer seek to forge their own path.	Disse tidligere medlemmer af Twilight's Hammer blev forvist for at forråde deres falske profeter og søger nu at bane deres egen vej.	unknown
 factiondesc	The Earthen Ring is a loose collective of Horde-aligned shamans and druids who seek to maintain and nurture the balance of nature on Azeroth.	Jordringen er en løs sammenslutning af shamaner og druider på Hordens side, der søger at bevare og pleje naturens balance på Azeroth.	unknown
-factiondesc	Loyal to the troll nation, the Darkspear Raiders battle the Theramore Expeditionary Force for control of their ancestral Darkspear Islands.	Darkspear-plyndrerne er loyale over for troldenationen og kæmper mod Theramores Ekspeditionsstyrke om kontrollen over deres forfædres Darkspear Islands.	unknown
-factiondesc	Loyal partisans for their city, the Theramore Expeditionary Force battles the Darkspear Raiders for control of the so-called Darkspear Islands.	Theramores Ekspeditionsstyrke er loyale partisaner for sin by og kæmper mod Darkspear-plyndrerne om kontrollen over de såkaldte Darkspear Islands.	unknown
+factiondesc	Loyal to the troll nation, the Darkspear Raiders battle the Theramore Expeditionary Force for control of their ancestral Darkspear Islands.	Mørkspydsplyndrerne er loyale over for troldenationen og kæmper mod Theramores Ekspeditionsstyrke om kontrollen over deres forfædres Mørkspydsøerne.	madsvcarlsen
+factiondesc	Loyal partisans for their city, the Theramore Expeditionary Force battles the Darkspear Raiders for control of the so-called Darkspear Islands.	Theramores Ekspeditionsstyrke er loyale partisaner for sin by og kæmper mod Mørkspydsplyndrerne om kontrollen over de såkaldte Mørkspydsøerne.	madsvcarlsen
 factiondesc	Will it break? Let's find out!	Holder den? Lad os finde ud af det!	unknown
 factiondesc	An order of powerful jailers and marshals of night elf society. They stand vigilant to ensure that no threat can ever escape their extensive underground network of prisons.	En orden af mægtige fangevogtere og marskaller i natelvernes samfund. De holder vagt for at sikre, at ingen trussel nogensinde slipper ud af deres omfattende underjordiske net af fængsler.	unknown
 factiondesc	Outcast members of Stormwind's cavalry, these former riders started anew in the unexplored lands along the eastern coast, establishing their home, new relationships, and trade routes.	Disse tidligere ryttere er udstødte medlemmer af Stormwinds kavaleri og begyndte forfra i de uudforskede lande langs østkysten, hvor de skabte deres hjem, nye forbindelser og handelsruter.	unknown
 factiondesc	A strong arm of the Steamwheedle Cartel, this port is home to seafaring sailors and back-alley dealers spanning the eastern sea trading routes.	Denne havn er en stærk arm af Steamwheedle-kartellet og er hjem for søfarende sømænd og lyssky handlende fra handelsruterne på det østlige hav.	unknown
+mail	Alliance Auction House	Alliancens Auktionshus	madsvcarlsen
+mail	Horde Auction House	Hordens Auktionshus	madsvcarlsen
+currency	Darkmoon Prize Ticket	Mørkemåne-præmiebillet	madsvcarlsen
+currency	Honor Points	Ærepoint	madsvcarlsen
+currency	Merchant's Favor	Købmandsgunst	madsvcarlsen
+currency	Rank Points	Rangpoint	madsvcarlsen
+currency	Tarnished Undermine Real	Anløben Undermine-real	madsvcarlsen
+currency	Renown - PvP Rank	Renommé - PvP-rang	madsvcarlsen
+currency	Renown - Legacy Rank	Renommé - Arverang	madsvcarlsen
+currency	Awarded for winning games or doing favors at the Darkmoon Faire.	Gives for at vinde spil eller gøre tjenester på Mørkemåne-markedet.	madsvcarlsen
+currency	Honor is gained by killing members of the opposite faction in PvP combat. You can use honor points to purchase special items.	Ære opnås ved at dræbe medlemmer af den modsatte fraktion i PvP-kamp. Du kan bruge ærepoint til at købe særlige genstande.	madsvcarlsen
+currency	Worth a considerable amount of gold and thus used as an interim currency among high-traffic merchant organizations. Members of the Durotar Supply and Logistics or Azeroth Commerce Authority would be willing to trade for this.	Er en betydelig mængde guld værd og bruges derfor som midlertidig valuta blandt travle købmandsorganisationer. Medlemmer af Durotar Supply and Logistics eller Azeroth Commerce Authority vil gerne handle for dette.	madsvcarlsen
+currency	Rank points are gained by completing tasks given in Gadgetzan or participating in battlegrounds. Rank points increase your PvP Rank which grants you access to purchase special items.	Rangpoint opnås ved at fuldføre opgaver fra Gadgetzan eller deltage på slagmarker. Rangpoint hæver din PvP-rang, som giver adgang til at købe særlige genstande.	madsvcarlsen
+currency	This currency is slowly being phased out of circulation, but it still enjoys a very favorable exchange rate at goblin towns throughout the Eastern Kingdoms and Kalimdor.	Denne valuta bliver langsomt trukket ud af omløb, men har stadig en meget gunstig vekselkurs i goblinbyer i hele det Østlige Kongeriger og Kalimdor.	madsvcarlsen
+faction	Stormwind	Stormvind	madsvcarlsen
+faction	Powderfuse	Pulverlunte	madsvcarlsen
+faction	Alliance	Alliancen	madsvcarlsen
+faction	Horde	Horden	claude-opus-5-5
+reward	Faction Tabard	Fraktionstabard	madsvcarlsen
+reward	Insignia Trinket	Insignietalisman	madsvcarlsen
+reward	Faction Cloak	Fraktionskappe	madsvcarlsen
+reward	Faction Necklace	Fraktionshalskæde	madsvcarlsen
+reward	Combat Potions	Kampdrikke	madsvcarlsen
+reward	Elite Faction Tabard	Elite-fraktionstabard	madsvcarlsen
+reward	Battle Standard	Kampbanner	madsvcarlsen
+reward	Elite Wrist Upgrade	Elite-opgradering af håndled	madsvcarlsen
+reward	Elite Boot Upgrade	Elite-opgradering af støvler	madsvcarlsen
+reward	Elite Glove Upgrade	Elite-opgradering af handsker	madsvcarlsen
+reward	Black War Mounts	Sorte krigsridedyr	madsvcarlsen
+reward	Elite Leg Upgrade	Elite-opgradering af ben	madsvcarlsen
+reward	Elite Chest Upgrade	Elite-opgradering af bryst	madsvcarlsen
+reward	Weapon Arsenal	Våbenarsenal	madsvcarlsen
+reward	Elite Waist Upgrade	Elite-opgradering af talje	madsvcarlsen
+reward	Elite Shoulder Upgrade	Elite-opgradering af skuldre	madsvcarlsen
+reward	Elite Helmet Upgrade	Elite-opgradering af hjelm	madsvcarlsen
+reward	Faction Tabard Unlocked	Fraktionstabard låst op	madsvcarlsen
+reward	Insignia Trinket Unlocked	Insignietalisman låst op	madsvcarlsen
+reward	Cloak Unlocked	Kappe låst op	madsvcarlsen
+reward	Necklace Unlocked	Halskæde låst op	madsvcarlsen
+reward	Access to Combat Potions Unlocked	Adgang til kampdrikke låst op	madsvcarlsen
+reward	Elite Faction Tabard Unlocked	Elite-fraktionstabard låst op	madsvcarlsen
+reward	Battle Standard Unlocked	Kampbanner låst op	madsvcarlsen
+reward	Elite Wrist Upgrades Unlocked	Elite-opgraderinger af håndled låst op	madsvcarlsen
+reward	Elite Boot Upgrade Unlocked	Elite-opgradering af støvler låst op	madsvcarlsen
+reward	Elite Glove Upgrade Unlocked	Elite-opgradering af handsker låst op	madsvcarlsen
+reward	Faction Black War Mounts Unlocked	Sorte krigsridedyr låst op	madsvcarlsen
+reward	Elite Leg Upgrades Unlocked	Elite-opgraderinger af ben låst op	madsvcarlsen
+reward	Elite Chest Upgrades Unlocked	Elite-opgraderinger af bryst låst op	madsvcarlsen
+reward	Weapon Arsenal Unlocked	Våbenarsenal låst op	madsvcarlsen
+reward	Elite Waist Upgrades Unlocked	Elite-opgraderinger af talje låst op	madsvcarlsen
+reward	Elite Shoulder Upgrades Unlocked	Elite-opgraderinger af skuldre låst op	madsvcarlsen
+reward	Elite Helmet Upgrades Unlocked	Elite-opgraderinger af hjelm låst op	madsvcarlsen
+reward	Rank 1 Rewards	Belønninger for rang 1	madsvcarlsen
+reward	Rank 2 Rewards	Belønninger for rang 2	madsvcarlsen
+reward	Rank 3 Rewards	Belønninger for rang 3	madsvcarlsen
+reward	Rank 4 Rewards	Belønninger for rang 4	madsvcarlsen
+reward	Rank 5 Rewards	Belønninger for rang 5	madsvcarlsen
+reward	Rank 6 Rewards	Belønninger for rang 6	madsvcarlsen
+reward	Rank 7 Rewards	Belønninger for rang 7	madsvcarlsen
+reward	Rank 8 Rewards	Belønninger for rang 8	madsvcarlsen
+reward	Rank 9 Rewards	Belønninger for rang 9	madsvcarlsen
+reward	Rank 10 Rewards	Belønninger for rang 10	madsvcarlsen
+reward	Rank 11 Rewards	Belønninger for rang 11	madsvcarlsen
+reward	Rank 12 Rewards	Belønninger for rang 12	madsvcarlsen
+reward	Rank 13 Rewards	Belønninger for rang 13	madsvcarlsen
+reward	Rank 14 Rewards	Belønninger for rang 14	madsvcarlsen

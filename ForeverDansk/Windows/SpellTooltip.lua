@@ -25,6 +25,7 @@ local translate = ns.translator(KEYS, function(text)
   return all and table.concat(out, ", ") or nil
 end)
 local rank = ns.lookup({ "RANK" })[RANK]
+local rankPattern = RANK and "^" .. RANK .. " (%d+)$"
 local prefixes = {}
 for en, da in pairs(ns.lookup(PREFIX_KEYS)) do
   prefixes[en:gsub("|n$", ""):gsub(" $", "")] = da:gsub("|n$", ""):gsub(" $", "")
@@ -71,7 +72,7 @@ local function index()
 end
 
 -- Tooltips are rebuilt often, so each text is matched once and remembered (false when it has no translation).
-local described = {}
+local described, describedCount = {}, 0
 local function describe(text)
   if not ns.SPELL_TEXTS then return end
   local cached = described[text]
@@ -86,7 +87,8 @@ local function describe(text)
       break
     end
   end
-  described[text] = result
+  if describedCount >= 2000 then described, describedCount = {}, 0 end
+  described[text], describedCount = result, describedCount + 1
   return result or nil
 end
 
@@ -98,7 +100,7 @@ local function translateLine(region, first, extra)
   if extra and extra(region) then return end
   local da = (first and ns.SPELL_NAMES[text]) or SUBTEXTS[text] or (text:match("^Tier %d+$") and text:gsub("^Tier", "Trin"))
   if not da and rank then
-    local n = text:match("^" .. RANK .. " (%d+)$")
+    local n = text:match(rankPattern)
     da = n and (rank .. " " .. n)
   end
   if not da then
@@ -114,14 +116,22 @@ local function translateLine(region, first, extra)
   end
 end
 
--- `extra` translates lines that are not spell text, such as a talent tooltip's own lines.
+-- Tooltips are rebuilt every 0.2 seconds while hovered, so each line's result is remembered by its English text.
+local nameLine = ns.cachedLine(function(region) translateLine(region, true) end)
+local textLine = ns.cachedLine(function(region) translateLine(region, false) end)
+
+-- `extra` translates lines that are not spell text, such as a talent tooltip's own lines; those tooltips skip the cache.
 local function translateTooltip(tooltip, extra)
   local name = tooltip:GetName()
   if not name or ns.showEnglish() then return end
+  local left, right = ns.tooltipLines(name)
   for i = 1, tooltip:NumLines() do
-    for _, side in ipairs({ "Left", "Right" }) do
-      local line = _G[name .. "Text" .. side .. i]
-      if line then translateLine(line, i == 1 and side == "Left", extra) end
+    if extra then
+      if left[i] then translateLine(left[i], i == 1, extra) end
+      if right[i] then translateLine(right[i], false, extra) end
+    else
+      if left[i] then (i == 1 and nameLine or textLine)(left[i]) end
+      if right[i] then textLine(right[i]) end
     end
   end
 end

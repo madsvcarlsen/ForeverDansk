@@ -9,18 +9,18 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    32354   166587  19.4%
-Client data                                              32354   100686  32.1%
+TOTAL                                                    33513   166587  20.1%
+Client data                                              33513   100686  33.3%
 Server text                                                  0    65901   0.0%
-GlobalStrings in a hooked window                          8218    22389  36.7%
+GlobalStrings in a hooked window                          8245    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            26722
-  unknown                      9544
-  claude-sonnet-5-5             168
-  madsvcarlsen                  116
-  claude-opus-5-5                50
+  claude-haiku-5-5            28755
+  unknown                      9417
+  madsvcarlsen                  353
+  claude-sonnet-5-5             166
+  claude-opus-5-5                54
 
 Client data (wago.tools, build 1.60.1.71346)
 Achievement.Description_lang                                 0      321   0.0%             no lookup
@@ -31,7 +31,7 @@ AreaConditionalData.AreaName_lang                            0        2   0.0%  
 AreaPOI.Description_lang                                     0       40   0.0%             no lookup
 AreaPOI.Name_lang                                            0      257   0.0%             no lookup
 AreaPOIState.Description_lang                                0        4   0.0%             no lookup
-AreaTable.AreaName_lang                                   1011     1174  86.1%             
+AreaTable.AreaName_lang                                   1033     1174  88.0%             
 AuctionHouse.Name_lang                                       0        8   0.0%             no lookup
 AvailableSuperDistrict.Description_lang                      0        5   0.0%             no lookup
 AvailableSuperDistrict.DisplayName_lang                      0        6   0.0%             no lookup
@@ -82,7 +82,7 @@ ConfigurationWarning.Warning_lang                            0        8   0.0%  
 Covenant.Description_lang                                    0        1   0.0%             no lookup
 Covenant.Name_lang                                           0        2   0.0%             no lookup
 Creature.Name_lang                                           0      183   0.0%             no lookup
-Creature.Title_lang                                          0        1   0.0%             
+Creature.Title_lang                                          1        1 100.0%             
 CreatureFamily.Name_lang                                     0       27   0.0%             no lookup
 CreatureType.Name_lang                                      13       13 100.0%             
 CriteriaTree.Description_lang                                0     2683   0.0%             no lookup
@@ -94,7 +94,7 @@ DungeonEncounter.Name_lang                                   0      351   0.0%  
 EmotesTextData.Text_lang                                     0     1315   0.0%             no lookup
 Exhaustion.Name_lang                                         0        4   0.0%             no lookup
 Faction.Description_lang                                    53       58  91.4%             
-Faction.Name_lang                                           50      252  19.8%             
+Faction.Name_lang                                           54      252  21.4%             
 FactionGroup.Name_lang                                       0        2   0.0%             no lookup
 FriendshipReputation.Description_lang                        0        1   0.0%             no lookup
 FriendshipReputation.StandingModified_lang                   0        1   0.0%             no lookup
@@ -102,7 +102,7 @@ GMSurveyAnswers.Answer_lang                                  0       27   0.0%  
 GMSurveyQuestions.Question_lang                              0       25   0.0%             no lookup
 GameObjects.Name_lang                                        0      263   0.0%             no lookup
 GameTips.Text_lang                                           0       71   0.0%             no lookup
-GlobalStrings.TagText_lang                               21685    22389  96.9%             
+GlobalStrings.TagText_lang                               21687    22389  96.9%             
 GroupFinderActivity.FullName_lang                            0       95   0.0%             no lookup
 GroupFinderActivity.ShortName_lang                           0       95   0.0%             no lookup
 GroupFinderActivityGrp.Name_lang                             0        7   0.0%             no lookup
@@ -130,7 +130,7 @@ LockType.Verb_lang                                           0       11   0.0%  
 MailTemplate.Body_lang                                       0       56   0.0%             no lookup
 Map.MapDescription0_lang                                     0        6   0.0%             no lookup
 Map.MapDescription1_lang                                     0        6   0.0%             no lookup
-Map.MapName_lang                                            61       79  77.2%             
+Map.MapName_lang                                            62       79  78.5%             
 Map.PvpLongDescription_lang                                  0        1   0.0%             no lookup
 Map.PvpShortDescription_lang                                 0        1   0.0%             no lookup
 MapDifficulty.Message_lang                                   0       17   0.0%             no lookup
@@ -167,7 +167,7 @@ SpellFlyout.Name_lang                                        0       17   0.0%  
 SpellFocusObject.Name_lang                                   0      239   0.0%             no lookup
 SpellItemEnchantment.Name_lang                               0     2032   0.0%             no lookup
 SpellMechanic.StateName_lang                                 0       33   0.0%             no lookup
-SpellName.Name_lang                                       1761    17660  10.0%             
+SpellName.Name_lang                                       1762    17660  10.0%             
 SpellOverrideName.OverrideName_lang                          0        4   0.0%             no lookup
 SpellRange.DisplayNameShort_lang                             0       45   0.0%             no lookup
 SpellRange.DisplayName_lang                                  0       58   0.0%             no lookup
@@ -194,10 +194,10 @@ UIEventToast.SubIcon_lang                                    0        2   0.0%  
 UIEventToast.Subtitle_lang                                   0        1   0.0%             no lookup
 UIEventToast.Title_lang                                      0        2   0.0%             no lookup
 UIExpansionDisplayInfoIcon.FeatureDescription_lang           0        3   0.0%             no lookup
-UiMap.Name_lang                                             40       57  70.2%             
+UiMap.Name_lang                                             43       57  75.4%             
 UiWidgetStringSource.Value_lang                              0       87   0.0%             no lookup
 Vignette.Name_lang                                           0        2   0.0%             no lookup
-WMOAreaTable.AreaName_lang                                 235     1446  16.3%             
+WMOAreaTable.AreaName_lang                                1360     1446  94.1%             
 
 Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup

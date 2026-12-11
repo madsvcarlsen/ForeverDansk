@@ -35,7 +35,10 @@ local TOOLTIP_KEYS = {
   "CR_HIT_SPELL_TOOLTIP", "CR_PET_EXPERTISE_TOOLTIP", "CR_RANGED_EXPERTISE_TOOLTIP", "SPIRIT_STANDING_WARNING",
   "STAT_ATTACKER_LEVEL", "STAT_CRIT_BONUS", "STAT_CRIT_MELEE", "STAT_CRIT_RANGED", "STAT_CRIT_SPELL", "MELEE",
   "RANGED", "PET", "RESISTANCE_TYPE2", "RESISTANCE_TYPE3", "RESISTANCE_TYPE4", "RESISTANCE_TYPE5",
-  "RESISTANCE_TYPE6", "ATTACK_SPEED_SECONDS",
+  "RESISTANCE_TYPE6", "ATTACK_SPEED_SECONDS", "STAT_DPS_SHORT",
+  "STAT_MANA_TOOLTIP", "STAT_ENERGY_TOOLTIP", "STAT_RAGE_TOOLTIP", "STAT_FOCUS_TOOLTIP",
+  "STAT_MOVEMENT_GROUND_TOOLTIP", "STAT_MOVEMENT_SWIM_TOOLTIP", "STAT_MOVEMENT_FLIGHT_TOOLTIP", "CR_SPEED_TOOLTIP",
+  "ROGUE_MELEE_ATTACK_POWER_TOOLTIP", "HUNTER_MELEE_ATTACK_POWER_TOOLTIP", "DRUID_MELEE_ATTACK_POWER_TOOLTIP",
 }
 
 -- Rows are pooled and re-initialized by the scroll box; stat updates also rewrite labels through PaperDollFrame_SetLabelAndText.
@@ -54,6 +57,10 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
   end
   table.sort(names, function(a, b) return #a.en > #b.en end)
   local describe = ns.translator(TOOLTIP_KEYS)
+  -- "Main Hand" (a tooltip title), "DPS:" and "Daggers:" (weapon lines: a stat or weapon skill and a colon).
+  local words = ns.lookup(LABEL_KEYS)
+  for en, da in pairs(ns.lookup(TOOLTIP_KEYS)) do words[en] = da end
+  local function word(text) return words[text] or (ns.PAGE_TEXT and ns.PAGE_TEXT[text]) end
   local function translateTooltipLine(region)
     local text = region:GetText()
     if text == nil or (issecretvalue and issecretvalue(text)) then return end
@@ -68,8 +75,10 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
     end
     if labels[text] then
       region:SetText(labels[text])
-    else
-      describe(region)
+    elseif not describe(region) then
+      local name = text:match("^(.-):$")
+      local da = word(name or text)
+      if da then region:SetText(name and STAT_FORMAT:format(da) or da) end
     end
   end
 

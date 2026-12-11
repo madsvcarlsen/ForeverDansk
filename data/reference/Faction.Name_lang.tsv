@@ -1,0 +1,254 @@
+ID	enUS	deDE	frFR
+1	PLAYER, Human	SPIELER, Mensch	JOUEUR, Humain
+2	PLAYER, Orc	SPIELER, Orc	JOUEUR, Orc
+3	PLAYER, Dwarf	SPIELER, Zwerg	JOUEUR, Nain
+4	PLAYER, Night Elf	SPIELER, Nachtelf	JOUEUR, Elfe de la nuit
+5	PLAYER, Undead	SPIELER, Untoter	JOUEUR, Mort-vivant
+6	PLAYER, Tauren 	SPIELER, Tauren	JOUEUR, Tauren
+7	Creature	Kreatur	Créature
+8	PLAYER, Gnome	SPIELER, Gnom	JOUEUR, Gnome
+9	PLAYER, Troll	SPIELER, Troll	JOUEUR, Troll
+14	Monster	Monster	Monstre
+15	Defias Brotherhood	Bruderschaft der Defias	Confrérie défias
+16	Gnoll - Riverpaw	Gnoll - Flusspfoten	Gnoll - Rivepatte
+17	Gnoll - Redridge	Gnoll - Rotkammgebirge	Gnoll - Carmines
+18	Gnoll - Shadowhide	Gnoll - Schattenfelle	Gnoll - Sombrepoil
+19	Murloc	Murloc	Murloc
+20	Undead, Scourge	Untoter, Geißel	Mort-vivant, Fléau
+21	Booty Bay	Booty Bay	Baie-du-Butin
+22	Beast - Spider	Wildtier - Spinne	Bête - Araignée
+23	Beast - Boar	Wildtier - Eber	Bête - Sanglier
+24	Worgen	Worg	Worgen
+25	Kobold	Kobold	Kobold
+26	Troll, Bloodscalp	Troll, Bloodscalp	Troll, Bloodscalp
+27	Troll, Skullsplitter	Troll, Skullsplitter	Troll, Skullsplitter
+28	Prey	Beute	Proie
+29	Beast - Wolf	Wildtier - Wolf	Bête - Loup
+30	Defias Brotherhood Traitor	Verräter der Bruderschaft der Defias	Traître de la Confrérie défias
+31	Friendly	Befreundet	Bienveillant
+32	Trogg	Trogg	Trogg
+33	Troll, Frostmane	Troll, Frostmane	Troll, Frostmane
+34	Orc, Blackrock	Orc, Blackrock	Orc, Rochenoire
+35	Villain	Bösewicht	Crapule
+36	Victim	Opfer	Victime
+37	Beast - Bear	Wildtier - Bär	Bête - Ours
+38	Ogre	Oger	Ogre
+39	Kurzen's Mercenaries	Kurzens Söldner	Mercenaires de Kurzen
+40	Escortee	Eskortierter	Escorteur
+41	Venture Company	Venture Company	La KapitalRisk
+42	Beast - Raptor	Wildtier - Raptor	Bête - Raptor
+43	Basilisk	Basilisk	Basilic
+44	Dragonflight, Green	Drachenschwarm, Grün	Vol vert
+45	Lost Ones	Verirrte	Perdus
+46	Blacksmithing - Armorsmithing	Schmiedekunst - Rüstungsschmiedekunst	Forge – Fabrication d’armure
+47	Ironforge	Ironforge	Forgefer
+48	Dark Iron Dwarves	Dunkeleisenzwerge	Nains Sombrefer
+49	Human, Night Watch	Mensch, Nachtwache	Humain, Veilleur
+50	Dragonflight, Red	Drachenschwarm, Rot	Vol rouge
+51	Gnoll - Mosshide	Gnoll - Moosfelle	Gnoll - Poil-moussu
+52	Orc, Dragonmaw	Orc, Dragonmaw	Orc, Dragonmaw
+53	Gnome - Leper	Gnom - Lepra	Gnome - Lépreux
+54	Gnomeregan Exiles	Gnomeregangnome	Exilés de Gnomeregan
+55	Leopard	Leopard	Léopard
+56	Scarlet Crusade	Scharlachroter Kreuzzug	Croisade écarlate
+57	Gnoll - Rothide	Gnoll - Moderfelle	Gnoll - Poils-putrides
+58	Beast - Gorilla	Wildtier - Gorilla	Bête - Gorille
+59	Thorium Brotherhood	Thoriumbruderschaft	Confrérie du thorium
+60	Naga	Naga	Naga
+61	Dalaran	Dalaran	Dalaran
+62	Forlorn Spirit	Unglückseliger Geist	Esprit mélancolique
+63	Darkhowl	Darkhowl	Darkhowl
+64	Grell	Grell	Grell
+65	Furbolg	Furbolg	Furbolg
+66	Horde Generic	Horde, Standard	Horde Générique
+67	Horde	Horde	Horde
+68	Undercity	Undercity	Fossoyeuse
+69	Darnassus	Darnassus	Darnassus
+70	Syndicate	Syndikat	Syndicat
+71	Hillsbrad Militia	Hillsbradmiliz	Milice d'Hillsbrad
+72	Stormwind	Stormwind	Stormwind
+73	Demon	Dämon	Démon
+74	Elemental	Elementar	Elémentaire
+75	Spirit	Geist	Esprit
+76	Orgrimmar	Orgrimmar	Orgrimmar
+77	Treasure	Schatz	Trésor
+78	Gnoll - Mudsnout	Gnoll - Morastschnauzen	Gnoll - Fangemufle
+79	HIllsbrad, Southshore Mayor	Hillsbrad, Hauptstadt von Southshore	Hillsbrad, maire d’Austrivage
+80	Dragonflight, Black	Drachenschwarm, Schwarz	Vol Noir
+81	Thunder Bluff	Thunder Bluff	Thunder Bluff
+82	Troll, Witherbark	Troll, Witherbark	Troll, Witherbark
+83	Leatherworking - Elemental	Lederverarbeitung - Elementar	Travail du cuir - Élémentaire
+84	Quilboar, Razormane	Stacheleber, Grimmhauer	Huran, Tranchecrin
+85	Quilboar, Bristleback	Stacheleber, Borstennacken	Huran, Dos-hirsute
+86	Leatherworking - Dragonscale	Lederverarbeitung - Drachen	Travail du cuir - Écailles de dragon
+87	Bloodsail Buccaneers	Blutsegelbukaniere	La Voile sanglante
+88	Blackfathom	Blackfathom	Brassenoire
+89	Makrura	Makrura	Makrura
+90	Centaur, Kolkar	Zentaur, Kolkar	Centaures (Kolkar)
+91	Centaur, Galak	Zentaur, Galak	Centaures (Galak)
+92	Gelkis Clan Centaur	Gelkisklan	Centaures (Gelkis)
+93	Magram Clan Centaur	Magramklan	Centaures (Magram)
+94	Maraudine	Maraudine	Maraudine
+108	Theramore	Theramore	Theramore
+109	Quilboar, Razorfen	Stacheleber, Razorfen	Huran, Tranchebauge
+110	Quilboar, Razormane 2	Stacheleber, Grimmhauer 2	Huran, Tranchecrin 2
+111	Quilboar, Deathshead	Stacheleber, Totenkopf	Huran, Tête de mort
+128	Enemy	Feind	Ennemi
+148	Ambient	Umgebung	Ambiant
+168	Nethergarde Caravan	Karawane von Nethergarde	Caravane de Rempart-du-Néant
+169	Steamwheedle Cartel	Steamwheedle-Kartell	Cartel Gentepression
+189	Alliance Generic	Allianz Allgemein	Alliance (Générique)
+209	Nethergarde	Nethergarde	Rempart-du-Néant
+229	Wailing Caverns	Die Höhlen des Wehklagens	Cavernes des lamentations
+249	Silithid	Sillithid	Silithides
+269	Silvermoon Remnant	Überlebende aus Silbermond	Survivants de Lune-d'argent
+270	Zandalar Tribe	Stamm der Zandalar	Tribu Zandalar
+289	Blacksmithing - Weaponsmithing	Schmiedekunst - Waffenschmiedekunst	Forge – Fabrication d’armes
+309	Scorpid	Skorpid	Scorpide
+310	Beast - Bat	Wildtier - Fledermaus	Bête - Chauve-souris
+311	Titan	Titanisch	Titan
+329	Taskmaster Fizzule	Zuchtmeister Fizzule	Sous-chef Fizzule
+349	Ravenholdt	Ravenholdt	Ravenholdt
+369	Gadgetzan	Gadgetzan	Gadgetzan
+389	Gnomeregan Bug	Gnomeregan-Bug	Insecte de Gnomeregan
+409	Harpy	Harpyie	Harpie
+429	Burning Blade	Burning Blade	Lame ardente
+449	Shadowsilk Poacher	Schattenseidewilderer	Braconnier Ombresoie
+450	Searing Spider	Sengende Spinne	Araignée des Vents brûlants
+469	Alliance	Allianz	Alliance
+470	Ratchet	Ratchet	Cabestan
+471	Wildhammer Clan	Wildhammerklan	Clan Wildhammer
+489	Goblin, Dark Iron Bar Patron	Goblin, Dunkeleisen (Bargast)	Gobelin, client du bar sombrefer
+509	The League of Arathor	Der Bund von Arathor	La Ligue d'Arathor
+510	The Defilers	Die Entweihten	Les Profanateurs
+511	Giant	Riese	Géant
+529	Argent Dawn	Argentumdämmerung	Aube d'argent
+530	Darkspear Trolls	Darkspear	Trolls Darkspear
+531	Dragonflight, Bronze	Drachenschwarm, Bronze	Vol de bronze
+532	Dragonflight, Blue	Drachenschwarm, Blau	Vol bleu
+549	Leatherworking - Tribal	Lederverarbeitung - Stamm	Travail du cuir - Tribal
+550	Engineering - Goblin	Ingenieurskunst - Goblin	Ingénieur - Gobelin
+551	Engineering - Gnome	Ingenieurskunst - Gnom	Ingénieur - Gnome
+569	Blacksmithing - Hammersmithing	Schmiedekunst - Hammerschmiedekunst	Forge - Fabricant de marteaux
+570	Blacksmithing - Axesmithing	Schmiedekunst - Axtschmiedekunst	Forge - Fabricant de haches
+571	Blacksmithing - Swordsmithing	Schmiedekunst - Schwertschmiedekunst	Forge - Fabricant d’épées
+572	Troll, Vilebranch	Troll, Vilebranch	Troll, Vilebranch
+573	Southsea Freebooters	Südmeerfreibeuter	Flibustiers des Mers du sud
+574	Caer Darrow	Caer Darrow	Caer Darrow
+575	Furbolg, Uncorrupted	Furbolg, nicht verderbt	Furbolg, non corrompu
+576	Timbermaw Hold	Holzschlundfeste	Les Grumegueules
+577	Everlook	Everlook	Long-Guet
+589	Wintersaber Trainers	Wintersäblerausbilder	Éleveurs de sabres-d'hiver
+609	Cenarion Circle	Zirkel des Cenarius	Cercle cénarien
+629	Shatterspear Trolls	Shatterspear	Trolls Shatterspear
+630	Ravasaur Trainers	Ravasaurusausbilder	Eleveurs de ravasaures
+649	Majordomo Executus	Majordomus Executus	Chambellan Executus
+669	Beast - Carrion Bird	Wildtier - Aasvogel	Bête - Charognard
+670	Beast - Cat	Wildtier - Katze	Bête - Chat
+671	Beast - Crab	Wildtier - Krebs	Bête - Crabe
+672	Beast - Crocilisk	Wildtier - Krokilisk	Bête - Crocilisque
+673	Beast - Hyena	Wildtier - Hyäne	Bête - Hyène
+674	Beast - Owl	Wildtier - Eule	Bête - Chouette
+675	Beast - Scorpid	Wildtier - Skorpid	Bête - Scorpide
+676	Beast - Tallstrider	Wildtier - Weitschreiter	Bête - Haut-trotteur
+677	Beast - Turtle	Wildtier - Schildkröte	Bête - Tortue
+678	Beast - Wind Serpent	Wildtier - Windnatter	Bête - Serpent du vent
+679	Training Dummy	Trainingsattrappe	Mannequin d’entraînement
+689	Dragonflight, Black - Bait	Drachenschwarm, schwarz - Köder	Vol noir - Appât
+709	Battleground Neutral	Schlachtfeld, neutral	Neutres des Champs de bataille
+729	Frostwolf Clan	Frostwolfklan	Clan Loup-de-Givre
+730	Stormpike Guard	Stormpikegarde	Garde Foudrepique
+749	Hydraxian Waterlords	Hydraxianer	Les Hydraxiens
+750	Sulfuron Firelords	Sulfuronfeuerlords	Seigneurs du feu de Sulfuron
+769	Gizlock's Dummy	Gizlocks Attrappe	Mannequin de Gizlock
+770	Gizlock's Charm	Gizlocks Glücksbringer	Amulette de Gizlock
+771	Gizlock	Gizlock	Gizlock
+789	Moro'gai	Moro'gai	Moro'gai
+790	Spirit Guide - Alliance	Geisterführer - Allianz	Guide spirituel - Alliance
+809	Shen'dralar	Shen'dralar	Shen'dralar
+829	Ogre (Captain Kromcrush)	Oger (Captain Kromcrush)	Ogre (capitaine Kromcrush)
+849	Spirit Guide - Horde	Geisterführer - Horde	Guide spirituel - Horde
+869	Jaedenar	Jaedenar	Jaedenar
+889	Warsong Outriders	Warsongvorhut	Voltigeurs chanteguerres
+890	Silverwing Sentinels	Schildwachen der Silverwing	Sentinelles d'Aile-argent
+891	Alliance Forces	Streitkräfte der Allianz	Forces de l'Alliance
+892	Horde Forces	Streitkräfte der Horde	Forces de la Horde
+893	Revantusk Trolls	Revantusk	Trolls Revantusk
+909	Darkmoon Faire	Dunkelmond-Jahrmarkt	Foire de Sombrelune
+910	Brood of Nozdormu	Brut Nozdormus	Progéniture de Nozdormu
+912	Might of Kalimdor	Macht von Kalimdor	Puissance de Kalimdor
+915	Armies of C'Thun	Armeen von C'Thun	Armées de C'Thun
+916	Silithid Attackers	Silithidenaggressoren	Attaquants silithides
+917	The Ironforge Brigade	Die Ironforgebrigade	Brigade de Forgefer
+918	RC Enemies	RC Enemies	RC Enemies
+919	RC Objects	RC Objects	RC Objects
+920	Red	Rot	Rouge
+921	Blue	Blau	Bleu
+928	Scourge Invaders	Geißelinvasoren	Envahisseurs du Fléau
+931	Test Faction (not a real faction)	Test Faction (not a real faction)	Test Faction (not a real faction)
+950	ToWoW - Flag	ToWoW - Flag	ToWoW - Flag
+951	ToWoW - Flag Trigger Alliance (DND)	ToWoW - Flag Trigger Alliance (DND)	ToWoW - Flag Trigger Alliance (DND)
+954	ToWoW - Flag Trigger Horde (DND)	ToWoW - Flag Trigger Horde (DND)	ToWoW - Flag Trigger Horde (DND)
+1041	Frenzy	Raserei	Frénésie
+2402	CTF - Flag - Horde	CTF - Flagge - Horde	JdD - Drapeau - Horde
+2403	CTF - Flag - Alliance	CTF - Flagge - Allianz	JdD - Drapeau - Alliance
+2505	Dragonflight, Chromatic	Drachenschwarm, chromatisch	Vol draconique, chromatique
+2586	Azeroth Commerce Authority	Handelskommission von Azeroth	Administration commerciale d’Azeroth
+2587	Durotar Supply and Logistics	Versorgung und Logistik Durotar	Transports logistiques Durotar
+2588	S03 - Scarlet Crusade Disguise	S03 - Verkleidung des Scharlachroten Kreuzzugs	S03 – Déguisement de la Croisade écarlate
+2634	Blood Moon	Blutmond	Lune de sang
+2641	Emerald Wardens	Smaragdwärter	Gardiens d’émeraude
+2646	S03 - 50 - Tanaris Arena Opponent	S03 - 50 - Tanaris Arenagegner	S03 – 50 – Adversaire d’arène de Tanaris
+2650	S03 - 60 - Western Plaguelands - Mage Runecarving	S03 - 60 - Westliche Pestländer - Runenschnitzen (Magier)	S03 - 60 - Maleterres de l’ouest - Gravure runique de mage
+2660	Elemental (The Molten Core Adds)	Elementar (Monster im Geschmolzenen Kern)	Elémentaire (monstres du Cœur du Magma)
+2661	Hydraxian (The Molten Core Adds)	Hydraxianer (Monster im Geschmolzenen Kern)	Hydraxien (monstres du Cœur du Magma)
+2679	Order of the Silver Hand	Orden der Silbernen Hand	Ordre de la Main d’argent
+2686	S03 - Scourge Disguise	S03 - Geißelverkleidung	S03 – Déguisement du Fléau
+2687	Hunter Quest Boss (Tamed Beast)	Questboss für Jäger (Gezähmtes Wildtier)	Boss de quête de chasseur ou chasseuse (bête apprivoisée)
+2719	Cenarion Scouts	Cenarische Späher	Éclaireurs et éclaireuses du Cercle cénarien
+2721	S03 - Scarlet Crusade	S03 - Scharlachroter Kreuzzug	S03 – Croisade écarlate
+2723	S03 - New Avalon - Scarlet Crusade - Disguise	S03 - Neu-Avalon - Scharlachroter Kreuzzug - Verkleidung	S03 – Nouvelle-Avalon – Croisade écarlate – Déguisement
+2724	S03 - New Avalon - Scarlet Crusade - Patrollers	S03 - Neu-Avalon - Scharlachroter Kreuzzug - Patrouillen	S03 – Nouvelle-Avalon – Croisade écarlate – Patrouilles
+2730	1.50.0 - Hyjal Attunement - Leyara	1.50.0 - Hyjal Attunement - Leyara	1.50.0 - Hyjal Attunement - Leyara
+2731	1.50.0 - Hyjal Attunement - Gol'gere	1.50.0 - Hyjal Attunement - Gol'gere	1.50.0 - Hyjal Attunement - Gol'gere
+2740	Kirin Tor	Kirin Tor	Kirin Tor
+2741	Kirin Tor - Broken	Kirin Tor - Zerbrochen	Kirin Tor – Roués
+2745	Timbermaw Hold - Unbound Spirit - Enemies	Holzschlundfeste - Ungebundene Geister - Gegner	Repaire des Grumegueules – Esprit délié – Adversaires
+2746	Timbermaw Hold - Unbound Spirit - Allies	Holzschlundfeste - Ungebundene Geister - Verbündete	Repaire des Grumegueules – Esprit délié – Alliés
+2747	Barkskin Burrow	Bau der Baumrindenfurbolgs	Terrier des Peau-d’écorce
+2748	Shen'dorei	Shen'dorei	Shen’dorei
+2749	Al'Aketh	Al'Aketh	Al’Aketh
+2753	Deadwood Furbolg	Furbolgs der Totenwaldfelle	Furbolgs mort-bois
+2754	CTF - Flag - Neutral	CTF - Flagge - Neutral	JdD – Drapeau – Neutre
+2756	Hyjal Skunk	Hyjalstinktier	Mouffette d’Hyjal
+2757	Zephras Peacekeepers	Friedensbewahrer von Zephras	Garde-paix de Zéphras
+2758	Nightclaw Druids	Druiden der Nachtklaue	Druides et druidesses de la Noctegriffe
+2759	Neutral Can Attack	Neutral, kann angreifen	Les personnages neutres peuvent attaquer
+2760	Neutral Both But Horde Can Attack	Neutral für beide, aber Horde kann angreifen	Neutre, mais les membres de la Horde peuvent attaquer
+2761	Fenwick	Fenwick	Fenwick
+2765	Guardians of Hyjal	Wächter des Hyjal	Gardiens et gardiennes d’Hyjal
+2768	The Blackthorne Pact	Der Blackthorne-Pakt	Pacte Noirépine
+2769	Gelkis Outcasts	Ausgestoßene der Gelkis	Parias gelkis
+2777	Beast - Predatory Stag	Wildtier - Raubtierhafter Hirsch	Bête – Cerf prédateur
+2778	Windshapers	Windformer	Sculpte-vents
+2779	High Order	Der Hohe Orden	Ordre suprême
+2782	Bolder'ok Clan	Klan der Bolder'ok	Clan de Bolder’ok
+2785	Cenarion Circle (Legendary Event)	Zirkel des Cenarius (Legendäres Ereignis)	Cercle cénarien (évènement légendaire)
+2786	Replace	Ersetzen	Remplacer
+2787	Earthen Ring	Der Irdene Ring	Cercle terrestre
+2788	Ashen Reign	Ascheherrschaft	Règne des cendres
+2789	Ashen Reign - Warlock Disguise	Ascheherrschaft - Hexenmeisterverkleidung	Règne des cendres – Déguisement de démoniste
+2794	PLAYER, Windshaper Skyborne	SPIELERCHARAKTER, Himmelsgeborener der Windformer	PERSONNAGE-JOUEUR, Éolide sculpte-vents
+2795	PLAYER, High Order Skyborne	SPIELERCHARAKTER, Himmelsgeborener des Hohen Ordens	PERSONNAGE-JOUEUR, Éolide de l’Ordre suprême
+2797	OLD	ALT	OBSOLÈTE
+2798	Darkspear Raiders	Darkspear-Räuber	Chevaucheurs et chevaucheuses sombrelances
+2799	Theramore Expeditionary Force	Expeditionskorps von Theramore	Troupe d’intervention de Theramore
+2800	PvP Rank Points	PvP-Rangpunkte	Cote en JcJ
+2801	Neutral Both But Alliance Can Attack	Neutral für beide, aber Allianz kann angreifen	Neutre, mais les membres de l’Alliance peuvent attaquer
+2802	Legacy Track	Vermächtnisstrecke	Parcours Héritage
+2807	DNT Test Reputation	DNT Test Reputation	DNT Test Reputation
+2813	Syndicate Disguise	Syndikatsverkleidung	Déguisement de membre du Syndicat
+2819	The Watchers	Die Behüter	Les Guetteurs
+2826	Brotherhood of the Horse	Bruderschaft des Pferds	Confrérie du cheval
+2827	Powderfuse	Powderfuse	Poudremèche
+2790	CTF - Flag - Neutral	CTF - Flagge - Neutral	JdD – Drapeau – Neutre

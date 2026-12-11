@@ -12,6 +12,7 @@ Locales/Spells_daDK.lua
 Locales/Pages_daDK.lua
 Locales/Items_daDK.lua
 Locales/Places_daDK.lua
+Locales/Titles_daDK.lua
 Locales/Vendelbo.lua
 Locales/Dialect.lua
 Windows/GameMenu.lua
@@ -37,5 +38,8 @@ Windows/QuestLog.lua
 Windows/TrainerFrame.lua
 Windows/TradeFrame.lua
 Windows/Places.lua
+Windows/Minimap.lua
+Windows/Menus.lua
+Windows/Currency.lua
 Windows/WindowKeys.lua
 Windows/Generic.lua

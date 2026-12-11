@@ -18,14 +18,14 @@ function ns.translate(region, map)
   local text = region:GetText()
   if text == nil or (issecretvalue and issecretvalue(text)) then return end
   local da = map[text]
-  if da then region:SetText(da) end
+  if da then region:SetText(da) return true end
 end
 
 -- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f, %1$d and the like), and the argument number of each capture.
 -- %d only matches a number, so "%d Charges" does not match an item name like "Large Seaforium Charge".
 local NUMBER = "(%-?[%d,.]+)"
--- A pattern capture for each format letter: %d a number, %c one character (the sign in "%c%s Stamina"), anything else text.
-local CAPTURE = { d = NUMBER, c = "(.)" }
+-- A pattern capture for each format letter: %d, %f and %g a number, %c one character (the sign in "%c%s Stamina"), anything else text.
+local CAPTURE = { d = NUMBER, f = NUMBER, g = NUMBER, c = "(.)" }
 local function formatPattern(fmt)
   local out, args, i = { "^" }, {}, 1
   while i <= #fmt do
@@ -63,7 +63,7 @@ function ns.formats(keys)
       for n = en:find("|4", 1, true) and 0 or 1, en:find("|4", 1, true) and 2 or 1 do
         local form = pluralForm(en, n)
         local pattern, args = formatPattern(form)
-        list[#list + 1] = { pattern = pattern, args = args, da = pluralForm(da, n), size = #form }
+        list[#list + 1] = { pattern = pattern, args = args, da = pluralForm(da, n), size = #form, short = form:find("^%a") and #form:gsub("%%[%d$]*[-%d.]*[sdfgc]", "") < 8 }
       end
     end
   end
@@ -82,9 +82,17 @@ function ns.genitive(name)
 end
 
 -- Rewrites text made with one of `formats` in Danish (a Danish %G writes the value in the genitive, %2$s the second argument), reusing the values as Blizzard wrote them; `values(value)` may return a Danish value (such as "ild" for "fire"). Returns nil when no format matches.
+local NONE = {}
 function ns.reformat(text, formats, values)
   for _, f in ipairs(formats) do
-    local found = { text:find(f.pattern) }
+    -- The capture table is only built for a format that matches, so a miss costs no garbage.
+    local found = text:find(f.pattern) and { text:find(f.pattern) } or NONE
+    -- A format that starts with a little fixed text ("Honor %s") also matches plain names ("Honor Points"), so it applies only when every word value has a translation.
+    if found[1] and f.short then
+      for i = 3, #found do
+        if found[i]:find("%a") and not (values and values(found[i])) then found[1] = nil break end
+      end
+    end
     if found[1] then
       local byArg = {}
       for i, arg in ipairs(f.args) do byArg[arg] = found[i + 2] end
@@ -94,22 +102,69 @@ function ns.reformat(text, formats, values)
         local arg = tonumber(spec:match("^(%d+)%$"))
         if not arg then n = n + 1 arg = n end
         local value = byArg[arg]
-        if spec:sub(-1) == "G" then return ns.genitive(value) end
+        if spec:sub(-1) == "G" then return ns.genitive(values and values(value) or value) end
         return ns.number(values and values(value) or value)
       end))
     end
   end
 end
 
+-- Wraps `translate(region)` so each English text is translated once and its result (or a miss) is remembered; the Danish result is remembered as a miss, so it is never translated again. The cache is emptied when it holds `limit` texts.
+function ns.cachedLine(translate, limit)
+  limit = limit or 2000
+  local done, count = {}, 0
+  return function(region)
+    local text = region:GetText()
+    if text == nil or (issecretvalue and issecretvalue(text)) then return end
+    local cached = done[text]
+    if cached == nil then
+      translate(region)
+      local after = region:GetText()
+      cached = after ~= text and after or false
+      if count >= limit then done, count = {}, 0 end
+      done[text], count = cached, count + 1
+      if cached then done[cached], count = false, count + 1 end
+    elseif cached then
+      region:SetText(cached)
+    end
+    return cached and true or nil
+  end
+end
+
+-- The left and right line regions of a tooltip by line number, looked up once per name instead of building the global name for each line.
+local tooltipLines = {}
+function ns.tooltipLines(name)
+  local lines = tooltipLines[name]
+  if not lines then
+    local function side(prefix)
+      return setmetatable({}, { __index = function(t, i)
+        local region = _G[prefix .. i]
+        if region then rawset(t, i, region) end
+        return region
+      end })
+    end
+    lines = { side(name .. "TextLeft"), side(name .. "TextRight") }
+    tooltipLines[name] = lines
+  end
+  return lines[1], lines[2]
+end
+
 -- A function that translates a region whose text is one of `keys`, either the exact string or written with it as a format. Values inside a format are swapped when they are one of `keys` or when `value(text)` returns Danish.
 function ns.translator(keys, value)
   local map, formats = ns.lookup(keys), ns.formats(keys)
   local function values(text) return map[text] or (value and value(text)) end
+  local done, count = {}, 0
   return function(region)
     local text = region:GetText()
     if text == nil or (issecretvalue and issecretvalue(text)) then return end
-    local da = map[text] or ns.reformat(text, formats, values)
-    if da and da ~= text then
+    local da = map[text] or done[text]
+    if da == nil then
+      da = ns.reformat(text, formats, values) or false
+      if da == text then da = false end
+      if count >= 2000 then done, count = {}, 0 end
+      done[text], count = da, count + 1
+    end
+    if da then
       region:SetText(da)
       return true
     end
@@ -223,13 +278,13 @@ end
 
 local refitting = false
 hooksecurefunc(GameTooltip, "Show", function(tip)
-  local translate = not refitting and not ns.showEnglish() and tooltipOwners[tip:GetOwner()]
+  local owner = tip:GetOwner()
+  local translate = not refitting and not ns.showEnglish() and (tooltipOwners[owner] or (ns.windowTooltip and ns.windowTooltip(owner)))
   if not translate then return end
+  local left, right = ns.tooltipLines("GameTooltip")
   for i = 1, tip:NumLines() do
-    for _, side in ipairs({ "Left", "Right" }) do
-      local line = _G["GameTooltipText" .. side .. i]
-      if line then translate(line) end
-    end
+    if left[i] then translate(left[i]) end
+    if right[i] then translate(right[i]) end
   end
   refitting = true
   tip:Show() -- resizes the tooltip to the new text

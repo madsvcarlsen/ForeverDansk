@@ -366,6 +366,8 @@ def load(build, entry):
 def translations():
     out = subprocess.run(["luajit", "tools/dump_locale.lua"], cwd=ROOT, check=True, capture_output=True, text=True).stdout
     L, words = {}, {}
+    # NPC titles from data/titles_daDK.tsv are counted from the TSV below, which holds the "by" column.
+    tsv_titles = {line.split("\t")[1] for line in open(os.path.join(ROOT, "data", "titles_daDK.tsv"), encoding="utf-8") if "\t" in line}
     for line in out.splitlines():
         kind, key, en, da, by = line.split("\t")
         en = en.replace("\\r", "\r").replace("\\n", "\n").replace("\\t", "\t")
@@ -374,10 +376,10 @@ def translations():
             AUTHORS[by] = AUTHORS.get(by, 0) + 1
         else:
             words.setdefault(key, set()).add(en)
-            if key not in TSV_TABLES:
+            if key not in TSV_TABLES and not (key == "NPC_TITLES" and en in tsv_titles):
                 AUTHORS[by] = AUTHORS.get(by, 0) + 1
     texts = set()
-    for name in ("spells", "pages", "items", "places"):
+    for name in ("spells", "pages", "items", "places", "titles"):
         for line in open(os.path.join(ROOT, "data", name + "_daDK.tsv"), encoding="utf-8"):
             kind, en, da, by = (line.rstrip("\n").split("\t") + ["", "", "unknown"])[:4]
             if da and da != en:

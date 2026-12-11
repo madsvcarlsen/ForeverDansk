@@ -132,7 +132,7 @@
 0/1	Superior Mana Potion	Overlegen Manadrik	unknown
 0/1	Superior Mender's Potion	Overlegen Lægedrik	unknown
 0/1	Superior Spellblasting Potion	Overlegen Magisprængningsdrik	unknown
-0/1	Swiftness Potion	Hurtighedsdrik	unknown
+0/1	Swiftness Potion	Hastdrik	madsvcarlsen
 0/1	Swim Speed Potion	Svømmefartsdrik	unknown
 0/1	Tessa's Tonic	Tessas Tonikum	unknown
 0/1	The McWeaksauce Classic	Den Klassiske McWeaksauce	unknown
@@ -256,15 +256,15 @@
 0/2	Potion of Predatory Senses	Rovdyrsansedrik	unknown
 0/2	Troll's Blood Elixir	Troldeblodseliksir	unknown
 0/2	Winterfall Firewater	Winterfall-Ildvand	unknown
-0/3	Flask of Chromatic Resistance	Flaske med Kromatisk Modstand	unknown
-0/3	Flask of Distilled Wisdom	Flaske med Destilleret Visdom	unknown
-0/3	Flask of Natural Accuracy	Flaske med Naturlig Nøjagtighed	unknown
-0/3	Flask of Natural Aggression	Flaske med Naturlig Aggression	unknown
-0/3	Flask of Natural Precision	Flaske med Naturlig Præcision	unknown
-0/3	Flask of Natural Swiftness	Flaske med Naturlig Hurtighed	unknown
-0/3	Flask of Petrification	Forstenelsesflaske	unknown
-0/3	Flask of Supreme Power	Flaske med Suveræn Kraft	unknown
-0/3	Flask of the Titans	Titanernes Flaske	unknown
+0/3	Flask of Chromatic Resistance	Kolbe med Kromatisk Modstand	madsvcarlsen
+0/3	Flask of Distilled Wisdom	Kolbe med Destilleret Visdom	madsvcarlsen
+0/3	Flask of Natural Accuracy	Kolbe med Naturlig Nøjagtighed	madsvcarlsen
+0/3	Flask of Natural Aggression	Kolbe med Naturlig Aggression	madsvcarlsen
+0/3	Flask of Natural Precision	Kolbe med Naturlig Præcision	madsvcarlsen
+0/3	Flask of Natural Swiftness	Kolbe med Naturlig Ilen	madsvcarlsen
+0/3	Flask of Petrification	Forstenelseskolbe	madsvcarlsen
+0/3	Flask of Supreme Power	Kolbe med Suveræn Kraft	madsvcarlsen
+0/3	Flask of the Titans	Titanernes Kolbe	madsvcarlsen
 0/4	Scroll: CHAP BALK WELLES	Skriftrulle: CHAP BALK WELLES	unknown
 0/4	Scroll: CWAL	Skriftrulle: CWAL	unknown
 0/4	Scroll: DOST OREM	Skriftrulle: DOST OREM	unknown
@@ -435,7 +435,7 @@
 0/5	Fissure Plant	Kløftplante	unknown
 0/5	Flagon of Dwarven Honeymead	Krus Dværgehonningmjød	unknown
 0/5	Flank au Poivre	Flanke au Poivre	unknown
-0/5	Flask of Stormwind Tawny	Flaske Stormwind Tawny	unknown
+0/5	Flask of Stormwind Tawny	Kolbe Stormwind Tawny	madsvcarlsen
 0/5	Forest Mushroom Cap	Skovsvampehat	unknown
 0/5	Fresh Gustberry Bread	Friskt Vindstødsbærbrød	unknown
 0/5	Freshly Baked Bread	Nybagt Brød	unknown
@@ -443,7 +443,7 @@
 0/5	Frog Leg Stew	Frølårsgryde	unknown
 0/5	Fruit Platter	Frugtfad	unknown
 0/5	Full Moonshine	Fuld Måneskinsdunk	unknown
-0/5	Galestrider Jerky	Vindskridertørkød	unknown
+0/5	Galestrider Jerky	Stormløbertørkød	madsvcarlsen
 0/5	Galeswept Forestshroom	Vindpisket Skovsvamp	unknown
 0/5	Garnished Rice Cake	Pyntet Riskage	unknown
 0/5	Giant Clam Scorcho	Kæmpemuslingeglød	unknown
@@ -627,7 +627,7 @@
 0/5	Venomous Smoothie	Giftig Smoothie	unknown
 0/5	Versicolor Treat	Mangefarvet Godbid	unknown
 0/5	Watered-down Beer	Udvandet Øl	unknown
-0/5	Westfall Stew	Westfall-Gryde	unknown
+0/5	Westfall Stew	Vestfaldgryde	madsvcarlsen
 0/5	Whipper Root Tuber	Piskerodsknold	unknown
 0/5	Wicked Smoothie	Ond Smoothie	unknown
 0/5	Wild Hog Shank	Vildsvineskank	unknown
@@ -842,9 +842,9 @@
 0/7	Arathi Basin Runecloth Bandage	Arathi Basin-Runestofforbinding	unknown
 0/7	Arathi Basin Silk Bandage	Arathi Basin-Silkeforbinding	unknown
 0/7	Crystal Infused Bandage	Krystalindgydt Forbinding	unknown
-0/7	Darkspear Islands Mageweave Bandage	Darkspear Islands-Magivævsforbinding	unknown
-0/7	Darkspear Islands Runecloth Bandage	Darkspear Islands-Runestofforbinding	unknown
-0/7	Darkspear Islands Silk Bandage	Darkspear Islands-Silkeforbinding	unknown
+0/7	Darkspear Islands Mageweave Bandage	Mørkspydsøernes Magivævsforbinding	madsvcarlsen
+0/7	Darkspear Islands Runecloth Bandage	Mørkspydsøernes Runestofforbinding	madsvcarlsen
+0/7	Darkspear Islands Silk Bandage	Mørkspydsøernes Silkeforbinding	madsvcarlsen
 0/7	Defiler's Mageweave Bandage	Vanhelligers Magivævsforbinding	unknown
 0/7	Defiler's Runecloth Bandage	Vanhelligers Runestofforbinding	unknown
 0/7	Defiler's Silk Bandage	Vanhelligers Silkeforbinding	unknown
@@ -1029,7 +1029,7 @@
 15/1	Scented Candle	Duftlys	unknown
 15/1	Shiny Fish Scales	Skinnende Fiskeskæl	unknown
 15/1	Soul Shard	Sjælesplint	unknown
-15/1	Stranglethorn Seed	Stranglethorn-Frø	unknown
+15/1	Stranglethorn Seed	Kvæletornsfrø	madsvcarlsen
 15/1	Symbol of Divinity	Guddommelighedens Symbol	unknown
 15/1	Symbol of Kings	Kongernes Symbol	unknown
 15/1	Thieves' Tools	Tyveværktøj	unknown
@@ -1131,7 +1131,7 @@
 7/1	EZ-Thro Shell	EZ-Thro Hylster	unknown
 7/1	EZ-Thro Tru-Trigger	EZ-Thro Tru-Udløser	unknown
 7/1	EZ-Thro Wrap	EZ-Thro Indpakning	unknown
-7/1	Flask of Oil	Flaske med Olie	unknown
+7/1	Flask of Oil	Kolbe med Olie	madsvcarlsen
 7/1	Flight Log	Flyvelog	unknown
 7/1	Fused Wiring	Sammensmeltede Ledninger	unknown
 7/1	Gnomeregan Fallout	Gnomeregan-Nedfald	unknown
@@ -1219,8 +1219,8 @@
 7/11	Firelands Ember	Firelands-Glød	unknown
 7/11	Fire Oil	Ildolie	unknown
 7/11	Fist-sized Spinneret	Knytnævestor Spindevorte	unknown
-7/11	Flask of Big Mojo	Flaske med Stor Mojo	unknown
-7/11	Flask of Mojo	Flaske med Mojo	unknown
+7/11	Flask of Big Mojo	Kolbe med Stor Mojo	madsvcarlsen
+7/11	Flask of Mojo	Kolbe med Mojo	madsvcarlsen
 7/11	Flint and Tinder	Flint og Tønder	unknown
 7/11	Frozen Rune	Frossen Rune	unknown
 7/11	Ghost Dye	Spøgelsesfarvestof	unknown

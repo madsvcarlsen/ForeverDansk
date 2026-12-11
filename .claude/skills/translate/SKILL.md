@@ -26,7 +26,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 
 - Use the terms in `GLOSSARY.md`. A term that is not there is new and goes through review.
 - Keep the precise meaning of the English word. Pick the Danish word that means the same, not a looser word that sounds better (Abolish is not Ophæv, Brilliance is not Klarsyn).
-- When a word is uncertain, compare Blizzard's German, French and Spanish texts for the same string (`https://wago.tools/db2/<table>/csv?build=<build>&locale=deDE`, also `frFR` and `esES`) and show them in the review table.
+- Compare Blizzard's German and French texts for the same row and show them in the review table. `data/reference/<Table>.<Column>.tsv` holds the English, German and French side by side (written by `python3 -I tools/reference.py <build> [Table.Column ...]`; add a column to `COLUMNS` in that script to get another table). Every batch of names or titles given to an agent carries the German and French text beside each English line, and the agent uses them for the meaning (Forlorn Cavern is "düstere" and "lugubre", not abandoned).
 - Classic, plain Danish with a role-playing tone. Loanwords that are common in Danish are fine (barriere, portal, talent, energi). Use an English word only when no good Danish word exists or players use it themselves (Boss, Bartender).
 - Capitalization follows the English text: "Food & Drink" is "Mad & Drikke". Sentences follow Danish spelling rules.
 - Noun + noun is one word (Arkaneksplosion, Ildkugle, Arkanskade, Togtboss). Adjective + noun is two words (Levende Bombe).

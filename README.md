@@ -10,10 +10,10 @@ A World of Warcraft: Forever addon that shows the game in Danish: menus, windows
 <!-- coverage -->
 | | Translated | Total | % |
 |---|---:|---:|---:|
-| All English text | 32,354 | 166,587 | 19.4% |
-| Client data | 32,354 | 100,686 | 32.1% |
+| All English text | 33,513 | 166,587 | 20.1% |
+| Client data | 33,513 | 100,686 | 33.3% |
 | Server text | 0 | 65,901 | 0.0% |
-| GlobalStrings in a hooked window | 8,218 | 22,389 | 36.7% |
+| GlobalStrings in a hooked window | 8,245 | 22,389 | 36.8% |
 <!-- /coverage -->
 
 Unique English strings in the game's client data and in the text the server sends. [COVERAGE.txt](COVERAGE.txt) has the count per table and column, made with `make report`.

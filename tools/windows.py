@@ -10,9 +10,9 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDENT = re.compile(r"\b[A-Z][A-Z0-9_]{2,}\b")
-NOT_FRAMES = {"Script", "Include", "Font", "FontFamily", "Texture", "FontString", "Line", "Animations", "Actor", "Scripts"}
+NOT_FRAMES = {"Script", "Include", "Font", "FontFamily", "Texture", "FontString", "Line", "Animations", "Actor", "Scripts", "Binding", "ModifiedClick", "ModifiedClickAction"}
 # Windows that are not hidden in the XML and sit in an addon that is not load-on-demand.
-EXTRA = {"Blizzard_WorldMap": ["WorldMapFrame"]}
+EXTRA = {"Blizzard_WorldMap": ["WorldMapFrame"], "Blizzard_DamageMeter": ["DamageMeter"]}
 # Tooltips are translated by their own hooks, and these frames show and hide all the time.
 SKIP = re.compile(r"Tooltip|Nameplate|^Compact|ActionButton|^GameMenu|^Minimap|^ChatFrame|^PlayerFrame|^TargetFrame|^FocusFrame")
 

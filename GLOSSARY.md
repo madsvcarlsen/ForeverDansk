@@ -176,6 +176,12 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Orgrimmar, Darnassus, Teldrassil | Orgrimmar, Darnassus, Teldrassil | opfundne navne bliver stående |
 | Eastern Kingdoms | Østlige Kongeriger | |
 | "The" + navneord i stednavn | navneord + bestemt endelse | The Cauldron er Kedlen |
+| Great (i stednavn) | Stor- (ét ord) | The Great Forge er Storsmedjen |
+| Ward (bydel) | kvarter, ét ord | The Mystic Ward er Mystikerkvarteret, The Military Ward er Militærkvarteret |
+| Hall (stednavn) | Sal | Hall of Explorers er Udforskernes Sal |
+| Forlorn | trøstesløs | The Forlorn Cavern er Den Trøstesløse Hule |
+| Tinker (gnom) | nørkler | Tinker Town er Nørklerbyen |
+| Quartermaster | Forsyningsmester | |
 | Realm | Rige (pl. riger) | "riget" |
 | Renown | Renommé | intetkøn: "renomméet" |
 | Great Vault | Det Store Skatkammer | |
@@ -218,3 +224,33 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Mage | Magiker |
 | Warlock | Heksemester |
 | Druid | Druide |
+| Galestrider | Stormløber | gale = storm; en løber, ikke en der glider |
+| Empyrean | Empyræisk | ikke Himmelsk |
+| Swift, Swiftness, Swiftmend, Swiftness Potion | Hastig, Ilen, Hastheling, Hastdrik | ikke Hurtig |
+| Flask | Kolbe | ikke Flaske |
+| Nature's Swiftness | Naturens Ilen | |
+| Bait and Tackle | Agn og Grej | |
+| Alliance/Horde Auction House | Alliancens/Hordens Auktionshus | |
+| Explorers' League | Udforskerligaen | Explorer = Udforsker |
+| Courier (foran navn) | Kurer | Courier Hammerfall er Kurer Hammerfall |
+| NPC-rang foran navn | Captain = Kaptajn, Sergeant = Sergent, Lieutenant = Løjtnant, Commander = Kommandant, Marshal = Marskal, General = General, Corporal = Korporal, Private = Menig, Footman = Fodsoldat, Scout = Spejder, Deputy = Vicesherif, Mayor = Borgmester, Magistrate = Magistrat, Archmage = Ærkemagiker, Warlord = Krigsherre, Overseer = Opsynsmand, Foreman = Formand, Elder = Ældste, Brother = Broder, Sister = Søster, Father = Fader, Mother = Moder, Apprentice = Lærling, King = Kong, Queen = Dronning, Prince = Prins, Princess = Prinsesse, Lord = Herre, Lady = Frue | |
+| Grunt | Grunt | uændret; udtales på dansk |
+| Honor Points / Rank Points | Ærepoint / Rangpoint | |
+| Merchant's Favor | Købmandsgunst | |
+| Tarnished Undermine Real | Anløben Undermine-real | |
+| Darkmoon (Faire) | Mørkemåne(-markedet) | |
+| Thief Catcher (rang) | Tyvefanger | |
+| Gnomeregan Exiles | Gnomeregan-eksilerne | ikke Landflygtige |
+| Darkspear Trolls | Mørkspydstroldene | |
+| Darkspear (stednavn) | Mørkspyds- | Mørkspydsøerne, Mørkspydsstranden; uden bindestreg |
+| Shatterspear / Wildhammer / Bloodsail | Knusspyds / Vildhammer / Blodsejl | Knusspydstroldene, Vildhammerklanen, Blodsejlspiraterne; sammensat uden bindestreg |
+| Powderfuse | Pulverlunte | Pulverluntehavnen |
+| Stranglethorn (Vale) | Kvæletorn(sdalen) | Kap Kvæletorn, Kvæletornsfrø |
+| Westfall | Vestfald | Vestfaldfyrtårnet, Vestfaldgryde |
+| Dustwallow (Marsh) | Støvsøle(sumpen) | Støvsølebugten |
+| Desolace | Ødetrøst | |
+| Ashenvale | Askdal | |
+| The Barrens | Barlandet | De Nordlige/Sydlige Barlande |
+| Guard / Emissary (efter sted i NPC-navn) | Vagt / Udsending | sammensat: Jernsmedjevagt, Theramore-udsending (bindestreg efter engelsk navn) |
+| Tabard | Tabard | ikke Våbenkjortel; Fraktionstabard |
+| Damage Done / Healing Done | Skade gjort / Helbredelse gjort | |

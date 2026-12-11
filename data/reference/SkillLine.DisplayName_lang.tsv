@@ -1,0 +1,155 @@
+ID	enUS	deDE	frFR
+6	Frost	Frost	Givre
+8	Fire	Feuer	Feu
+26	Arms	Waffen	Armes
+38	Combat	Kampf	Combat
+39	Subtlety	Feingefühl	Finesse
+40	Poisons	Gifte	Poisons
+43	Swords	Schwerter	Epées
+44	Axes	Äxte	Haches
+45	Bows	Bogen	Arcs
+46	Guns	Schusswaffen	Armes à feu
+50	Beast Mastery	Tierherrschaft	Maîtrise des bêtes
+51	Survival	Überleben	Survie
+54	Maces	Streitkolben	Masse
+55	Two-Handed Swords	Zweihandschwerter	Epées à deux mains
+56	Holy	Heilig	Sacré
+78	Shadow Magic	Schattenmagie	Magie de l'ombre
+95	Defense	Verteidigung	Défense
+98	Language: Common	Sprache: Gemeinsprache	Langue : commun
+101	Dwarven Racial	Zwergenvolk	Raciale nain
+109	Language: Orcish	Sprache: Orcisch	Langue : orc
+111	Language: Dwarven	Sprache: Zwergisch	Langue : nain
+113	Language: Darnassian	Sprache: Darnassisch	Langue : darnassien
+115	Language: Taurahe	Sprache: Taurisch	Langue : taurahe
+118	Dual Wield	Beidhändigkeit	Ambidextrie
+124	Tauren Racial	Taurenvolk	Raciale tauren
+125	Orc Racial	Orcvolk	Raciale orc
+126	Night Elf Racial	Nachtelfenvolk	Raciale elfe de la nuit
+129	First Aid	Erste Hilfe	Secourisme
+134	Feral Combat	Wilder Kampf	Combat farouche
+136	Staves	Stäbe	Bâtons
+137	Language: Thalassian	Sprache: Thalassisch	Langue : thalassien
+138	Language: Draconic	Sprache: Drachisch	Langue : draconique
+139	Language: Demon Tongue	Sprache: Dämonisch	Langue : démoniaque
+140	Language: Titan	Sprache: Titanisch	Langue : titan
+141	Language: Old Tongue	Sprache: Alte Sprache	Langue : langue ancienne
+142	Survival	Überlebenskunst	Survie
+148	Horse Riding	Pferdreiten	Equitation
+149	Wolf Riding	Wolfreiten	Monte de loup
+150	Tiger Riding	Tigerreiten	Monte de tigre
+152	Ram Riding	Widderreiten	Monte de bélier
+155	Swimming	Schwimmen	Natation
+160	Two-Handed Maces	Zweihandstreitkolben	Masses à deux mains
+162	Unarmed	Unbewaffnet	Mains nues
+163	Marksmanship	Treffsicherheit	Précision
+164	Blacksmithing	Schmiedekunst	Forge
+165	Leatherworking	Lederverarbeitung	Travail du cuir
+171	Alchemy	Alchimie	Alchimie
+172	Two-Handed Axes	Zweihandäxte	Haches à deux mains
+173	Daggers	Dolche	Dagues
+176	Thrown	Wurfwaffen	Armes de jet
+182	Herbalism	Kräuterkunde	Herboristerie
+183	GENERIC (DND)	GENERIC (DND)	GENERIC (DND)
+184	Retribution	Vergeltung	Vindicte
+185	Cooking	Kochkunst	Cuisine
+186	Mining	Bergbau	Minage
+188	Pet - Imp	Tier - Wichtel	Familier - diablotin
+189	Pet - Felhunter	Tier - Teufelsjäger	Familier – Chasseur corrompu
+197	Tailoring	Schneiderei	Couture
+202	Engineering	Ingenieurskunst	Ingénierie
+203	Pet - Spider	Tier - Spinne	Familier - araignée
+204	Pet - Voidwalker	Tier - Leerwandler	Familier - Marcheur du Vide
+205	Pet - Succubus	Tier - Sukkubus	Familier - Succube
+206	Pet - Infernal	Tier - Höllenbestie	Familier - Infernal
+207	Pet - Doomguard	Tier - Verdammniswache	Familier - garde funeste
+208	Pet - Wolf	Tier - Wolf	Familier - loup
+209	Pet - Cat	Tier - Katze	Familier - félin
+210	Pet - Bear	Tier - Bär	Familier - ours
+211	Pet - Boar	Tier - Eber	Familier - sanglier
+212	Pet - Crocilisk	Tier - Krokilisk	Familier - crocilisque
+213	Pet - Carrion Bird	Tier - Aasvogel	Familier - charognard
+214	Pet - Crab	Tier - Krebs	Familier - crabe
+215	Pet - Gorilla	Tier - Gorilla	Familier - gorille
+217	Pet - Raptor	Tier - Raptor	Familier - raptor
+218	Pet - Tallstrider	Tier - Weitschreiter	Familier - haut-trotteur
+220	Racial - Undead	Volk - Untote	Racial - morts-vivants
+226	Crossbows	Armbrüste	Arbalètes
+228	Wands	Zauberstäbe	Baguettes
+229	Polearms	Stangenwaffen	Armes d'hast
+236	Pet - Scorpid	Tier - Skorpid	Familier - scorpide
+237	Arcane	Arkan	Arcane
+251	Pet - Turtle	Tier - Schildkröte	Familier - tortue
+253	Assassination	Meucheln	Assassinat
+256	Fury	Furor	Fureur
+257	Protection	Schutz	Protection
+261	Beast Training	Wildtierausbildung	Dressage des bêtes
+267	Protection	Schutz	Protection
+270	Pet - Generic	Tier - Allgemein	Familier - générique
+293	Plate Mail	Plattenpanzer	Armure en plaques
+313	Language: Gnomish	Sprache: Gnomisch	Langue : gnome
+315	Language: Troll	Sprache: Trollisch	Langue : troll
+333	Enchanting	Verzauberkunst	Enchantement
+354	Demonology	Dämonologie	Démonologie
+355	Affliction	Gebrechen	Affliction
+356	Fishing	Angeln	Pêche
+373	Enhancement	Verstärkung	Amélioration
+374	Restoration	Wiederherstellung	Restauration
+375	Elemental Combat	Elementarkampf	Combat élémentaire
+393	Skinning	Kürschnerei	Dépeçage
+413	Mail	Schwere Rüstung	Mailles
+414	Leather	Leder	Cuir
+415	Cloth	Stoff	Tissu
+433	Shield	Schild	Bouclier
+473	Fist Weapons	Faustwaffen	Armes de pugilat
+533	Raptor Riding	Raptorreiten	Monte de raptor
+553	Mechanostrider Piloting	Roboschreiterlenken	Pilotage de mécanotrotteur
+554	Undead Horsemanship	Untotenreitkunst	Monte de cheval squelette
+573	Restoration	Wiederherstellung	Restauration
+574	Balance	Gleichgewicht	Equilibre
+593	Destruction	Zerstörung	Destruction
+594	Holy	Heilig	Sacré
+613	Discipline	Disziplin	Discipline
+633	Lockpicking	Schlossknacken	Crochetage
+653	Pet - Bat	Tier - Fledermaus	Familier - chauve-souris
+654	Pet - Hyena	Tier - Hyäne	Familier - hyène
+655	Pet - Bird of Prey	Tier - Raubvogel	Familier - oiseau de proie
+656	Pet - Wind Serpent	Tier - Windnatter	Familier - serpent des vents
+673	Language: Gutterspeak	Sprache: Gossensprache	Langue : bas-parler
+713	Kodo Riding	Kodoreiten	Monte de kodo
+733	Racial - Troll	Volk - Trolle	Racial - troll
+753	Racial - Gnome	Volk - Gnome	Racial - gnome
+754	Racial - Human	Volk - Menschen	Racial - humain
+758	Pet - Event - Remote Control	Tier  - Ereignis Ferngesteuert	Familier - Evénement - Télécommande
+762	Riding	Reiten	Monte
+777	Mounts	Reittiere	Montures
+778	Companions	Begleiter	Compagnons
+934	All - Specializations	Alle - Spezialisierungen	Tous - Spécialisations
+2851	Engraving	Runenschnitzen	Gravure
+2853	Runes	Runen	Runes
+2885	Meditation	Meditation	Méditation
+2887	Pet - Felguard	Diener - Teufelswache	Familier – gangregarde
+2897	Pet - Core Hound	Begleiter - Kernhund	Familier – Chien du Magma
+2898	Explorer Imp	Wichtelforscher	Diablotin explorateur
+2904	Astral Perfect Victory	Perfekter Astralsieg	Victoire astrale parfaite
+2933	Test Profession [DNT]	Test Profession [DNT]	Test Profession [DNT]
+2934	Test Profession [DNT]	Test Profession [DNT]	Test Profession [DNT]
+2937	Alchemy	Alchimie	Alchimie
+2938	Blacksmithing	Schmiedekunst	Forge
+2939	Cooking	Kochkunst	Cuisine
+2940	Enchanting	Verzauberkunst	Enchantement
+2941	Engineering	Ingenieurskunst	Ingénierie
+2942	First Aid	Erste Hilfe	Secourisme
+2943	Fishing	Angeln	Pêche
+2944	Herbalism	Kräuterkunde	Herboristerie
+2945	Leatherworking	Lederverarbeitung	Travail du cuir
+2946	Mining	Bergbau	Minage
+2947	Skinning	Kürschnerei	Dépeçage
+2948	Tailoring	Schneiderei	Couture
+2980	Skyborne Racial	Himmelsgeborenenvolk	Raciale éolide
+2988	Poisons	Gifte	Poisons
+3011	Galestrider Riding	Windschreiterreiten	Monte de trotteur des trombes
+3012	Comprehension	Verständnis	Compréhension
+3014	Feral Combat	Wilder Kampf	Combat farouche
+3015	Pet - Bat	Haustier - Fledermaus	Familier - chauve-souris
+3016	Pet - Fox	Haustier - Fuchs	Familier - renard

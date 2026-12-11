@@ -318,7 +318,7 @@ name	Feral Aggression	Vild Aggression	unknown
 name	Feral Charge	Vildt Stormløb	unknown
 name	Feral Charge (Bear)	Vildt Stormløb (Bjørn)	unknown
 name	Feral Instinct	Vildt Instinkt	unknown
-name	Feral Swiftness	Vild Hurtighed	unknown
+name	Feral Swiftness	Vild Ilen	madsvcarlsen
 name	Ferocious Bite	Glubsk Bid	unknown
 name	Ferocity	Glubskhed	unknown
 name	Frenzied Regeneration	Rasende Regenerering	unknown
@@ -361,7 +361,7 @@ name	Nature's Focus	Naturens Fokus	unknown
 name	Nature's Grace	Naturens Ynde	unknown
 name	Nature's Grasp	Naturens Greb	unknown
 name	Nature's Reach	Naturens Rækkevidde	unknown
-name	Nature's Swiftness	Naturens Hurtighed	unknown
+name	Nature's Swiftness	Naturens Ilen	madsvcarlsen
 name	Nourish	Næring	unknown
 name	Omen of Clarity	Klarhedens Varsel	unknown
 name	Overgrowth	Overvækst	unknown
@@ -394,7 +394,7 @@ name	Starsurge	Stjernebølge	unknown
 name	Subtlety	Finesse	unknown
 name	Sunfire	Solild	unknown
 name	Survival Instincts	Overlevelsesinstinkt	unknown
-name	Swiftmend	Hurtigheling	unknown
+name	Swiftmend	Hastheling	madsvcarlsen
 name	Swipe	Fejeslag	unknown
 name	Teleport: Moonglade	Teleportér: Moonglade	unknown
 name	Thick Hide	Tyk Hud	unknown
@@ -1113,7 +1113,7 @@ name	Auto Shot	Automatisk Skud	unknown
 name	Barrage	Spærreild	unknown
 name	Beast Lore	Bæstekundskab	unknown
 name	Bestial Discipline	Dyrisk Disciplin	unknown
-name	Bestial Swiftness	Dyrisk Hurtighed	unknown
+name	Bestial Swiftness	Dyrisk Ilen	madsvcarlsen
 name	Bestial Wrath	Dyrisk Vrede	unknown
 name	Black Arrow	Sort Pil	unknown
 name	Call Pet	Kald Kæledyr	unknown
@@ -1773,7 +1773,7 @@ name	Sense Undead	Fornem Udøde	unknown
 name	Shadow Resistance Aura	Skyggemodstandsaura	unknown
 name	Shield of Righteousness	Retskaffenhedens Skjold	unknown
 name	Spiritual Focus	Åndeligt Fokus	unknown
-name	Swift Judgement	Hurtig Dom	unknown
+name	Swift Judgement	Hastig Dom	madsvcarlsen
 name	Templar's Bulwark	Tempelridderens Bolværk	unknown
 name	Turn Undead	Fordriv Udøde	unknown
 name	Unsealed Wrath	Uforseglet Vrede	unknown
@@ -2947,14 +2947,14 @@ name	Death	Død	unknown
 name	Dire Wolf	Urulv	unknown
 name	Divine Steed	Guddommelig Ganger	unknown
 name	Emerald Raptor	Smaragdgrøn Raptor	unknown
-name	Empyrean Galestrider	Himmelsk Vindskrider	unknown
+name	Empyrean Galestrider	Empyræisk Stormløber	madsvcarlsen
 name	Famine	Hungersnød	unknown
 name	Festival Lantern	Festlygte	unknown
 name	Fluorescent Green Mechanostrider	Fluorescerende Grøn Mekanoskrider	unknown
 name	Frost Ram	Frostvæder	unknown
 name	Frostsaber	Frostsabel	unknown
 name	Frostwolf Howler	Frostwolf-Hyler	unknown
-name	Galestrider Chick	Vindskriderkylling	unknown
+name	Galestrider Chick	Stormløberkylling	madsvcarlsen
 name	Gill'el	Gill'el	unknown
 name	Golden Sabercat	Gylden Sabelkat	unknown
 name	Gray Druid Moose Mount	Gråt Druide-elg-mount	madsvcarlsen
@@ -2998,7 +2998,7 @@ name	Red Mechanostrider	Rød Mekanoskrider	unknown
 name	Red Skeletal Horse	Rød Skelethest	unknown
 name	Red Skeletal Warhorse	Rød Skeletkrigshest	unknown
 name	Red Wolf	Rød Ulv	unknown
-name	Regal Galestrider	Kongelig Vindskrider	unknown
+name	Regal Galestrider	Kongelig Stormløber	madsvcarlsen
 name	Reindeer	Rensdyr	unknown
 name	Riding Kodo	Ridekodo	unknown
 name	Riding Turtle	Rideskildpadde	unknown
@@ -3014,7 +3014,7 @@ name	Spotted Frostsaber	Plettet Frostsabel	unknown
 name	Spotted Panther	Plettet Panter	unknown
 name	Steel Mechanostrider	Stålmekanoskrider	unknown
 name	Stormpike Battle Charger	Stormpike-Stridsvæder	unknown
-name	Stormy Galestrider	Stormfuld Vindskrider	unknown
+name	Stormy Galestrider	Stormfuld Stormløber	madsvcarlsen
 name	Striped Dawnsaber	Stribet Daggrysabel	unknown
 name	Striped Frostsaber	Stribet Frostsabel	unknown
 name	Striped Nightsaber	Stribet Natsabel	unknown
@@ -3149,37 +3149,37 @@ name	Summon Worg Pup	Tilkald Worghvalp	unknown
 name	Summon Yellow Ent Pet	Tilkald Gult Entkæledyr	unknown
 name	Summon Yellow Qiraji Battle Tank	Tilkald Gul Qirajikampvogn	unknown
 name	Summon Zergling	Tilkald Zergling	unknown
-name	Swift Blue Raptor	Hurtig Blå Raptor	unknown
-name	Swift Brown Ram	Hurtig Brun Væder	unknown
-name	Swift Brown Steed	Hurtig Brun Ganger	unknown
-name	Swift Brown Wolf	Hurtig Brun Ulv	unknown
-name	Swift Dawnsaber	Hurtig Daggrysabel	unknown
-name	Swift Empyrean Galestrider	Hurtig Himmelsk Vindskrider	unknown
-name	Swift Frostsaber	Hurtig Frostsabel	unknown
-name	Swift Gray Ram	Hurtig Grå Væder	unknown
-name	Swift Gray Wolf	Hurtig Grå Ulv	unknown
-name	Swift Green Mechanostrider	Hurtig Grøn Mekanoskrider	unknown
-name	Swift Mistsaber	Hurtig Tågesabel	unknown
-name	Swift Olive Raptor	Hurtig Olivengrøn Raptor	unknown
-name	Swift Orange Raptor	Hurtig Orange Raptor	unknown
-name	Swift Palomino	Hurtig Palomino	unknown
-name	Swift Razzashi Raptor	Hurtig Razzashi-Raptor	unknown
-name	Swift Regal Galestrider	Hurtig Kongelig Vindskrider	unknown
-name	Swift Spectral Tiger	Hurtig Spektral Tiger	unknown
-name	Swift Stormsaber	Hurtig Stormsabel	unknown
-name	Swift Stormy Galestrider	Hurtig Stormfuld Vindskrider	unknown
-name	Swift Timber Wolf	Hurtig Skovulv	unknown
-name	Swift Umber Galestrider	Hurtig Umbrabrun Vindskrider	unknown
-name	Swift White Mechanostrider	Hurtig Hvid Mekanoskrider	unknown
-name	Swift White Ram	Hurtig Hvid Væder	unknown
-name	Swift White Steed	Hurtig Hvid Ganger	unknown
-name	Swift Yellow Mechanostrider	Hurtig Gul Mekanoskrider	unknown
-name	Swift Zulian Tiger	Hurtig Zuliansk Tiger	unknown
+name	Swift Blue Raptor	Hastig Blå Raptor	madsvcarlsen
+name	Swift Brown Ram	Hastig Brun Væder	madsvcarlsen
+name	Swift Brown Steed	Hastig Brun Ganger	madsvcarlsen
+name	Swift Brown Wolf	Hastig Brun Ulv	madsvcarlsen
+name	Swift Dawnsaber	Hastig Daggrysabel	madsvcarlsen
+name	Swift Empyrean Galestrider	Hastig Empyræisk Stormløber	madsvcarlsen
+name	Swift Frostsaber	Hastig Frostsabel	madsvcarlsen
+name	Swift Gray Ram	Hastig Grå Væder	madsvcarlsen
+name	Swift Gray Wolf	Hastig Grå Ulv	madsvcarlsen
+name	Swift Green Mechanostrider	Hastig Grøn Mekanoskrider	madsvcarlsen
+name	Swift Mistsaber	Hastig Tågesabel	madsvcarlsen
+name	Swift Olive Raptor	Hastig Olivengrøn Raptor	madsvcarlsen
+name	Swift Orange Raptor	Hastig Orange Raptor	madsvcarlsen
+name	Swift Palomino	Hastig Palomino	madsvcarlsen
+name	Swift Razzashi Raptor	Hastig Razzashi-Raptor	madsvcarlsen
+name	Swift Regal Galestrider	Hastig Kongelig Stormløber	madsvcarlsen
+name	Swift Spectral Tiger	Hastig Spektral Tiger	madsvcarlsen
+name	Swift Stormsaber	Hastig Stormsabel	madsvcarlsen
+name	Swift Stormy Galestrider	Hastig Stormfuld Stormløber	madsvcarlsen
+name	Swift Timber Wolf	Hastig Skovulv	madsvcarlsen
+name	Swift Umber Galestrider	Hastig Umbrabrun Stormløber	madsvcarlsen
+name	Swift White Mechanostrider	Hastig Hvid Mekanoskrider	madsvcarlsen
+name	Swift White Ram	Hastig Hvid Væder	madsvcarlsen
+name	Swift White Steed	Hastig Hvid Ganger	madsvcarlsen
+name	Swift Yellow Mechanostrider	Hastig Gul Mekanoskrider	madsvcarlsen
+name	Swift Zulian Tiger	Hastig Zuliansk Tiger	madsvcarlsen
 name	Tawny Sabercat	Gulbrun Sabelkat	unknown
 name	Teal Kodo	Blågrøn Kodo	unknown
 name	Tiger	Tiger	unknown
 name	Turquoise Raptor	Turkis Raptor	unknown
-name	Umber Galestrider	Umbrabrun Vindskrider	unknown
+name	Umber Galestrider	Umbrabrun Stormløber	madsvcarlsen
 name	Unpainted Mechanostrider	Umalet Mekanoskrider	unknown
 name	Venomhide Ravasaur	Gifthudravasaur	unknown
 name	Verdant Sea Turtle	Frodiggrøn Havskildpadde	unknown
@@ -3209,7 +3209,7 @@ text	Right Click to summon and dismiss Whiskers the rat.	Højreklik for at tilka
 text	Right Click to summon and dismiss a lashling.	Højreklik for at tilkalde og hjemsende en piskling.	unknown
 text	Right Click to summon and dismiss your Blossoming Ancient.  This pet changes with the seasons.	Højreklik for at tilkalde og hjemsende dit Blomstrende Urtræ.  Dette kæledyr skifter med årstiderne.	unknown
 text	Right Click to summon and dismiss your Festival Lantern.	Højreklik for at tilkalde og hjemsende din Festlygte.	unknown
-text	Right Click to summon and dismiss your Galestrider Chick.	Højreklik for at tilkalde og hjemsende din Vindskriderkylling.	unknown
+text	Right Click to summon and dismiss your Galestrider Chick.	Højreklik for at tilkalde og hjemsende din Stormløberkylling.	madsvcarlsen
 text	Right Click to summon and dismiss your Gurky.	Højreklik for at tilkalde og hjemsende din Gurky.	unknown
 text	Right Click to summon and dismiss your Jubling.	Højreklik for at tilkalde og hjemsende din Jubling.	unknown
 text	Right Click to summon and dismiss your Lunar Lantern.	Højreklik for at tilkalde og hjemsende din Månelygte.	unknown
@@ -3271,18 +3271,18 @@ text	Summons a Charger, which serves as a mount.	Tilkalder en Stridshest, der tj
 text	Summons a Dreadsteed, which serves as a mount for the caster.	Tilkalder en Rædselsganger, der tjener som mount for besværgeren.	madsvcarlsen
 text	Summons a Felsteed, which serves as a mount for the caster.	Tilkalder en Felganger, der tjener som mount for besværgeren.	madsvcarlsen
 text	Summons a Forsaken Charger, which serves as a mount.	Tilkalder De Forladtes Stridshest, der tjener som mount.	madsvcarlsen
-text	Summons a Trainee's Outrider Wolf. Only usable in Ashenvale.	Tilkalder en Lærlings Forriderulv. Kan kun bruges i Ashenvale.	unknown
-text	Summons a Trainee's Sentinel Nightsaber. Only usable in Ashenvale.	Tilkalder en Lærlings Skildvagtnatsabel. Kan kun bruges i Ashenvale.	unknown
+text	Summons a Trainee's Outrider Wolf. Only usable in Ashenvale.	Tilkalder en Lærlings Forriderulv. Kan kun bruges i Askdal.	madsvcarlsen
+text	Summons a Trainee's Sentinel Nightsaber. Only usable in Ashenvale.	Tilkalder en Lærlings Skildvagtnatsabel. Kan kun bruges i Askdal.	madsvcarlsen
 text	Summons a warhorse, which serves as a mount.	Tilkalder en krigshest, der tjener som mount.	madsvcarlsen
 text	Summons and dismisses Baron Rivendare's steed.  This is a very fast mount.	Tilkalder og hjemsender Baron Rivendares ganger.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses Conquest.  This is a very fast mount.	Tilkalder og hjemsender Erobring.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses Death.  This is a very fast mount.	Tilkalder og hjemsender Død.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses Famine.  This is a very fast mount.	Tilkalder og hjemsender Hungersnød.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses War.  This is a very fast mount.	Tilkalder og hjemsender Krig.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a Swift Green Mechanostrider.   This is a very fast mount.	Tilkalder og hjemsender en Hurtig Grøn Mekanoskrider.   Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a Swift Spectral Tiger.   This is a very fast mount.	Tilkalder og hjemsender en Hurtig Spektral Tiger.   Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a Swift White Mechanostrider.   This is a very fast mount.	Tilkalder og hjemsender en Hurtig Hvid Mekanoskrider.   Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a Swift Yellow Mechanostrider.   This is a very fast mount.	Tilkalder og hjemsender en Hurtig Gul Mekanoskrider.   Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a Swift Green Mechanostrider.   This is a very fast mount.	Tilkalder og hjemsender en Hastig Grøn Mekanoskrider.   Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a Swift Spectral Tiger.   This is a very fast mount.	Tilkalder og hjemsender en Hastig Spektral Tiger.   Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a Swift White Mechanostrider.   This is a very fast mount.	Tilkalder og hjemsender en Hastig Hvid Mekanoskrider.   Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a Swift Yellow Mechanostrider.   This is a very fast mount.	Tilkalder og hjemsender en Hastig Gul Mekanoskrider.   Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a reindeer mount.	Tilkalder og hjemsender et rensdyr som mount.	madsvcarlsen
 text	Summons and dismisses a rideable Animated Lobster Molt.	Tilkalder og hjemsender en ridbar Levendegjort Hummerskal.	unknown
 text	Summons and dismisses a rideable Bengal Tiger.	Tilkalder og hjemsender en ridbar Bengalsk Tiger.	unknown
@@ -3294,7 +3294,7 @@ text	Summons and dismisses a rideable Brown Wolf.	Tilkalder og hjemsender en rid
 text	Summons and dismisses a rideable Chestnut Mare.	Tilkalder og hjemsender en ridbar Kastanjebrun Hoppe.	unknown
 text	Summons and dismisses a rideable Chromatic Drake.  This is a very fast mount. You wish!	Tilkalder og hjemsender en ridbar Kromatisk Drage.  Dette er en meget hurtig mount. Gid det var så vel!	madsvcarlsen
 text	Summons and dismisses a rideable Dire Wolf.	Tilkalder og hjemsender en ridbar Urulv.	unknown
-text	Summons and dismisses a rideable Empyrean Galestrider.	Tilkalder og hjemsender en ridbar Himmelsk Vindskrider.	unknown
+text	Summons and dismisses a rideable Empyrean Galestrider.	Tilkalder og hjemsender en ridbar Empyræisk Stormløber.	madsvcarlsen
 text	Summons and dismisses a rideable Frostsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Frostsabel.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable Frostwolf Howler.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Frostwolf-Hyler.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable Golden Saber Cat.	Tilkalder og hjemsender en ridbar Gylden Sabelkat.	unknown
@@ -3305,20 +3305,20 @@ text	Summons and dismisses a rideable Purple Skeletal Horse. This is a very fast
 text	Summons and dismisses a rideable Qiraji battle tank. This is a very fast mount.	Tilkalder og hjemsender en ridbar Qirajikampvogn. Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable Raptor.	Tilkalder og hjemsender en ridbar Raptor.	unknown
 text	Summons and dismisses a rideable Raptor.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Raptor.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Regal Galestrider.	Tilkalder og hjemsender en ridbar Kongelig Vindskrider.	unknown
+text	Summons and dismisses a rideable Regal Galestrider.	Tilkalder og hjemsender en ridbar Kongelig Stormløber.	madsvcarlsen
 text	Summons and dismisses a rideable Sabre Cat.	Tilkalder og hjemsender en ridbar Sabelkat.	unknown
 text	Summons and dismisses a rideable Scarlet Steed.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Skarlagenrød Ganger.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable Spotted Frostsaber	Tilkalder og hjemsender en ridbar Plettet Frostsabel.	unknown
 text	Summons and dismisses a rideable Stormpike Battle Charger.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Stormpike-Stridsvæder.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Stormy Galestrider.	Tilkalder og hjemsender en ridbar Stormfuld Vindskrider.	unknown
+text	Summons and dismisses a rideable Stormy Galestrider.	Tilkalder og hjemsender en ridbar Stormfuld Stormløber.	madsvcarlsen
 text	Summons and dismisses a rideable Striped Frostsaber.	Tilkalder og hjemsender en ridbar Stribet Frostsabel.	unknown
-text	Summons and dismisses a rideable Swift Brown Steed.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Brun Ganger.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Swift Dawnsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Daggrysabel.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Swift Frostsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Frostsabel.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Swift Mistsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Tågesabel.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Swift Palomino.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Palomino.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Swift Stormsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Stormsabel.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable Swift White Steed.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hurtig Hvid Ganger.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift Brown Steed.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Brun Ganger.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift Dawnsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Daggrysabel.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift Frostsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Frostsabel.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift Mistsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Tågesabel.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift Palomino.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Palomino.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift Stormsaber.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Stormsabel.  Dette er en meget hurtig mount.	madsvcarlsen
+text	Summons and dismisses a rideable Swift White Steed.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Hastig Hvid Ganger.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable Tawny Saber Cat.	Tilkalder og hjemsender en ridbar Gulbrun Sabelkat.	unknown
 text	Summons and dismisses a rideable Tiger.  This is a very fast mount.	Tilkalder og hjemsender en ridbar Tiger.  Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable Timber Wolf.	Tilkalder og hjemsender en ridbar Skovulv.	unknown
@@ -3342,7 +3342,7 @@ text	Summons and dismisses a rideable crane. This is a very fast mount.	Tilkalde
 text	Summons and dismisses a rideable dark skeletal horse. This is a very fast mount.	Tilkalder og hjemsender en ridbar mørk skelethest. Dette er en meget hurtig mount.	madsvcarlsen
 text	Summons and dismisses a rideable devilsaur.	Tilkalder og hjemsender en ridbar djævlesaurus.	unknown
 text	Summons and dismisses a rideable frost ram.  This is a very fast mount.	Tilkalder og hjemsender en ridbar frostvæder.  Dette er en meget hurtig mount.	madsvcarlsen
-text	Summons and dismisses a rideable galestrider crane.	Tilkalder og hjemsender en ridbar vindskridertrane.	unknown
+text	Summons and dismisses a rideable galestrider crane.	Tilkalder og hjemsender en ridbar stormløbertrane.	madsvcarlsen
 text	Summons and dismisses a rideable gray kodo.	Tilkalder og hjemsender en ridbar grå kodo.	unknown
 text	Summons and dismisses a rideable gray ram.	Tilkalder og hjemsender en ridbar grå væder.	unknown
 text	Summons and dismisses a rideable gray wolf.	Tilkalder og hjemsender en ridbar grå ulv.	unknown
@@ -3771,7 +3771,7 @@ text	Detect large objects beneath the sand.	Opdager store genstande under sandet
 text	Dying heals all party members within {1} yds for {2}.	Når du dør, helbredes alle gruppemedlemmer inden for {1} meter for {2}.	unknown
 text	Dying inflicts {1} Holy damage to all enemies within {2} yds.	Når du dør, gøres {1} Hellig skade på alle fjender inden for {2} meter.	unknown
 text	Each melee hit grants you a stack of Improving Form. At 30 stacks perfect your form, inflicting {1} Physical damage to your current target and increasing all your stats by {2} for {3}.	Hvert nærkampstræf giver dig en stak Forbedrende Form. Ved 30 stakke fuldender du din form, gør {1} Fysisk skade på dit nuværende mål og øger alle dine attributter med {2} i {3}.	unknown
-text	Each of your heal over time effects on the target reduces the remaining cooldown on Swiftmend by {1} sec when you cast it.	Hver af dine helbredelser over tid på målet sænker den resterende nedkøling for Hurtigheling med {1} sek, når du kaster den.	unknown
+text	Each of your heal over time effects on the target reduces the remaining cooldown on Swiftmend by {1} sec when you cast it.	Hver af dine helbredelser over tid på målet sænker den resterende nedkøling for Hastheling med {1} sek, når du kaster den.	madsvcarlsen
 text	Each swing alternates your attack speed between {1}% faster and {2}% slower.	Hvert slag skifter dit angrebstempo mellem {1}% hurtigere og {2}% langsommere.	unknown
 text	Each time you deal arcane damage to a target, the remaining cooldown on Presence of Mind is reduced by {1} sec.	Hver gang du gør arkanskade på et mål, sænkes den resterende nedkøling for Åndsnærværelse med {1} sek.	unknown
 text	Equip: Increases attack power by X.	Påtaget: Øger angrebskraft med X.	unknown
@@ -3865,11 +3865,11 @@ text	Increases mount speed by {1}% in Desert areas.	Øger ridefarten med {1}% i 
 text	Increases mount speed by {1}%.	Øger ridefarten med {1}%.	unknown
 text	Increases movement speed by {1}% and restores {2} health every {3}.	Øger bevægelsesfarten med {1}% og gendanner {2} liv hvert {3}.	unknown
 text	Increases movement speed by {1}% in Duskwood.	Øger bevægelsesfarten med {1}% i Duskwood.	unknown
-text	Increases movement speed by {1}% in Dustwallow Marsh and Swamp of Sorrows.	Øger bevægelsesfarten med {1}% i Dustwallow Marsh og Swamp of Sorrows.	unknown
+text	Increases movement speed by {1}% in Dustwallow Marsh and Swamp of Sorrows.	Øger bevægelsesfarten med {1}% i Støvsølesumpen og Sorgernes Sump.	madsvcarlsen
 text	Increases movement speed by {1}% in Mount Hyjal.	Øger bevægelsesfarten med {1}% i Mount Hyjal.	madsvcarlsen
 text	Increases movement speed by {1}% in Silverpine Forest and Hillsbrad Foothills.	Øger bevægelsesfarten med {1}% i Silverpine Forest og Hillsbrad Foothills.	unknown
-text	Increases movement speed by {1}% in Stranglethorn Vale and Riverglades.	Øger bevægelsesfarten med {1}% i Stranglethorn Vale og Riverglades.	unknown
-text	Increases movement speed by {1}% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.	Øger bevægelsesfarten med {1}% i The Barrens, Thousand Needles, Razorfen Kraul og Razorfen Downs.	unknown
+text	Increases movement speed by {1}% in Stranglethorn Vale and Riverglades.	Øger bevægelsesfarten med {1}% i Kvæletornsdalen og Riverglades.	madsvcarlsen
+text	Increases movement speed by {1}% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.	Øger bevægelsesfarten med {1}% i Barlandet, Tusind Nåle, Razorfen-kraalen og Razorfen-bakkerne.	madsvcarlsen
 text	Increases movement speed by {1}% in Tirisfal Glades, Silverpine Forest, and Shadowfang Keep.	Øger bevægelsesfarten med {1}% i Tirisfal Glades, Silverpine Forest og Shadowfang Keep.	unknown
 text	Increases movement speed while mounted by {1}% in Winterspring.	Øger bevægelsesfarten, mens du rider, med {1}% i Winterspring.	unknown
 text	Increases movement speed while mounted by {1}%. This effect does not stack with similar effects.	Øger bevægelsesfarten, mens du rider, med {1}%. Denne effekt kan ikke stables med lignende effekter.	unknown
@@ -3979,7 +3979,7 @@ text	Minor increase to running and swimming speed. Does not stack with similar e
 text	Misses with Rumination have a {1}% chance to strike again.	Når Rumination ikke rammer, er der {1}% chance for, at den slår igen.	unknown
 text	Movement can generate Static Electricity.	Bevægelse kan skabe Statisk Elektricitet.	unknown
 text	Movement speed Increased by {1}%.	Bevægelsesfart Øget med {1}%.	unknown
-text	Movement speed increased by {1}% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines.	Bevægelsesfart øget med {1}% i Elwynn Forest, Westfall, Redridge Mountains og Deadmines.	madsvcarlsen
+text	Movement speed increased by {1}% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines.	Bevægelsesfart øget med {1}% i Elwynn-skoven, Vestfald, Rødkamsbjergene og Dødeminerne.	madsvcarlsen
 text	Movement speed increased by {1}% in Forest and Grassland areas.	Bevægelsesfart øget med {1}% i Skov- og Græslandsområder.	unknown
 text	Movement speed increased by {1}% in Snowy areas.	Bevægelsesfart øget med {1}% i Snedækkede områder.	unknown
 text	Nearby Gahz'ridian appears on the minimap.	Gahz'ridian i nærheden vises på minikortet.	unknown
@@ -4010,8 +4010,8 @@ text	Reduces the cooldown of Grounding Totem by {1} sec.	Sænker nedkølingen fo
 text	Reduces the cooldown of your Fade ability by {1} sec.	Sænker nedkølingen for din evne Fortoning med {1} sek.	unknown
 text	Reduces the cooldown of your Felguard's Cleave spell by {1} sec.	Sænker nedkølingen for din Felvagts Kløvning med {1} sek.	unknown
 text	Reduces the cooldown of your Shifting Power ability by {1} sec.	Sænker nedkølingen for din evne Skiftekraft med {1} sek.	unknown
-text	Reduces the cooldown of your Swift Judgement talent by {1} sec.	Sænker nedkølingen for dit talent Hurtig Dom med {1} sek.	unknown
-text	Reduces the cooldown of your Swiftmend spell by {1} sec.	Sænker nedkølingen for din Hurtigheling med {1} sek.	unknown
+text	Reduces the cooldown of your Swift Judgement talent by {1} sec.	Sænker nedkølingen for dit talent Hastig Dom med {1} sek.	madsvcarlsen
+text	Reduces the cooldown of your Swiftmend spell by {1} sec.	Sænker nedkølingen for din Hastheling med {1} sek.	madsvcarlsen
 text	Reduces the cooldown on your Decoy Totem spell by {1} sec.	Sænker nedkølingen for dit Lokketotem med {1} sek.	unknown
 text	Reduces the cooldown on your Frozen Orb spell by {1} sec.	Sænker nedkølingen for din Frosne Kugle med {1} sek.	unknown
 text	Reduces the cost of your Hamstring ability by {1} rage points.	Sænker prisen for din evne Haseskæring med {1} raseri.	unknown
@@ -4461,7 +4461,7 @@ text	Blasts up to 3 targets for {1} Nature damage.	Rammer op til 3 mål med {1} 
 text	Blasts up to 3 targets for {1} Nature damage. Each target after the first takes less damage.	Rammer op til 3 mål med {1} Naturskade. Hvert mål efter det første tager mindre skade.	unknown
 text	Blasts your enemy with lightning, dealing {1} Nature damage and then jumping to additional nearby enemies.  Each jump reduces that victim's Nature resistance by {2}. Affects {3} targets. Your primary target is also consumed by a cyclone, slowing its attack speed by {4}% for {5}.	Rammer din fjende med lyn, gør {1} Naturskade og springer derefter videre til flere fjender i nærheden.  Hvert spring sænker offerets Naturmodstand med {2}. Påvirker {3} mål. Dit primære mål opsluges også af en cyklon, der sænker dets angrebstempo med {4}% i {5}.	unknown
 text	Bless the grenade with the Light.	Velsign granaten med Lyset.	unknown
-text	Blessing from the Holy Spring of Stranglethorn Vale.	Velsignelse fra Holy Spring i Stranglethorn Vale.	unknown
+text	Blessing from the Holy Spring of Stranglethorn Vale.	Velsignelse fra Holy Spring i Kvæletornsdalen.	madsvcarlsen
 text	Blow near Echeyakee's Lair.	Blæs nær Echeyakee's Lair.	unknown
 text	Blow on the whistle to let Fizzule know you're an ally.	Blæs i fløjten, så Fizzule ved, at du er en allieret.	unknown
 text	Bludgeon the target, dealing {1} Physical damage. Canines and Hyaenidae are stunned and sit for {2}.	Tæsk målet og gør {1} Fysisk skade. Hunde og Hyæner lammes og sætter sig i {2}.	unknown
@@ -4812,7 +4812,7 @@ text	Delivers a fatal wound for {1} Physical damage. Deals {2}% increased damage
 text	Delivers a fatal wound for {1} Physical damage. Deals {2}% increased damage to targets below {3}% health.	Påfører et dødeligt sår for {1} Fysisk skade. Gør {2}% mere skade på mål under {3}% liv.	unknown
 text	Delivers a fatal wound for {1} damage.	Påfører et dødeligt sår for {1} skade.	unknown
 text	Demon Pick to Destroy Demon Crystal.	Demon Pick til at ødelægge Demon Crystal.	unknown
-text	Deploy a banner representing your chosen faction in the Desolace centaur war for {1}.	Rejser et banner for din valgte fraktion i kentaurkrigen i Desolace i {1}.	unknown
+text	Deploy a banner representing your chosen faction in the Desolace centaur war for {1}.	Rejser et banner for din valgte fraktion i kentaurkrigen i Ødetrøst i {1}.	madsvcarlsen
 text	Deploy an emergency hiding spot. Most enemies will be less likely to notice you while you stand near it. Observant foes may not be so easily fooled.\n\nCannot be cast in combat.	Opretter et skjulested i nødstilfælde. De fleste fjender er mindre tilbøjelige til at bemærke dig, mens du står nær det. Opmærksomme fjender lader sig måske ikke narre så let.\n\nKan ikke kastes i kamp.	unknown
 text	Deputize a party member, sharing this quest with them so they can complete it with you.	Udnævner et gruppemedlem til stedfortræder og deler dette hverv med vedkommende, så I kan fuldføre det sammen.	unknown
 text	Descend into madness, increasing attack speed by {1}% as well as increasing the threat you generate for {2}. 	Synker ned i vanvid, så angrebstempoet øges med {1}%, og den trussel, du skaber, øges i {2}. 	unknown
@@ -4940,7 +4940,7 @@ text	Fill at the orange crystal pool in Maraudon.	Fyldes ved den orange krystalp
 text	Fill in the Temple of the Moon.	Fyldes i Temple of the Moon.	unknown
 text	Fill me at a Festive Keg.	Fyld mig ved en Festive Keg.	unknown
 text	Fill the Amethyst Phial at the Oracle Glade moonwell.	Fylder Amethyst Phial ved månebrønden i Oracle Glade.	unknown
-text	Fill the Etched Phial at the Ashenvale moonwell.	Fylder Etched Phial ved månebrønden i Ashenvale.	unknown
+text	Fill the Etched Phial at the Ashenvale moonwell.	Fylder Etched Phial ved månebrønden i Askdal.	madsvcarlsen
 text	Fill the Jade Phial at the Starbreeze moonwell.	Fylder Jade Phial ved månebrønden i Starbreeze.	unknown
 text	Fill the Tourmaline Phial at the Pools of Arlithrien moonwell.	Fylder Tourmaline Phial ved månebrønden i Pools of Arlithrien.	unknown
 text	Fill the Untapped Dowsing Widget at the Sandsorrow Watch water hole.	Fylder Untapped Dowsing Widget ved vandhullet ved Sandsorrow Watch.	unknown
@@ -5035,7 +5035,7 @@ text	Heals {1} damage over {2}, assuming you don't bite down on a poison sac.	He
 text	Heals {1} damage over {2}.	Helbreder {1} skade over {2}.	unknown
 text	Heals {1} damage over {2}.  Usable only inside Arathi Basin.	Helbreder {1} skade over {2}.  Kan kun bruges i Arathi Basin.	unknown
 text	Heals {1} damage over {2}.  Usable only inside Warsong Gulch.	Helbreder {1} skade over {2}.  Kan kun bruges i Warsong Gulch.	unknown
-text	Heals {1} damage over {2}. Usable only inside Darkspear Islands.	Helbreder {1} skade over {2}. Kan kun bruges på Darkspear Islands.	unknown
+text	Heals {1} damage over {2}. Usable only inside Darkspear Islands.	Helbreder {1} skade over {2}. Kan kun bruges på Mørkspydsøerne.	madsvcarlsen
 text	Helps gather termites from a termite mound in Eastern Plaguelands.	Hjælper med at samle termitter fra et termitbo i Eastern Plaguelands.	unknown
 text	Hexes yourself to be a bit harder to detect in Sunken Temple.	Behekser dig selv, så du er lidt sværere at opdage i Sunken Temple.	unknown
 text	Hold forth the Torch of Eternal Flame.	Holder Torch of Eternal Flame frem.	unknown
@@ -5401,7 +5401,7 @@ text	Negates the next Knockback effect taken within {1}, but prevents jumping wh
 text	Next spell cast within {1} will cast instantly.	Den næste trolddom, der kastes inden for {1}, kastes øjeblikkeligt.	unknown
 text	Nullify a nearby Naga power stone.	Neutralisér en Naga-kraftsten i nærheden.	unknown
 text	Occasionally belch flame at enemies struck in melee for the next {1}.	Spyr af og til ild mod fjender, du rammer i nærkamp, i de næste {1}.	unknown
-text	Offer a tribute at Grom Hellscream's monument in Ashenvale.	Bring en hyldest ved Grom Hellscreams monument i Ashenvale.	unknown
+text	Offer a tribute at Grom Hellscream's monument in Ashenvale.	Bring en hyldest ved Grom Hellscreams monument i Askdal.	madsvcarlsen
 text	Offer a tribute at Uther Lightbringer's tomb in Western Plaguelands.	Bring en hyldest ved Uther Lightbringers grav i Western Plaguelands.	unknown
 text	Offer at the Temple of the Moon fountain.	Ofr ved springvandet i Temple of the Moon.	unknown
 text	Offer the echo.	Ofr ekkoet.	unknown
@@ -5967,7 +5967,7 @@ text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating
 text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.  Usable only inside Arathi Basin.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende, mens du spiser.  Kan kun bruges i Arathi Basin.	unknown
 text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.  Usable only inside Warsong Gulch.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende, mens du spiser.  Kan kun bruges i Warsong Gulch.	unknown
 text	Restores {1} health and {2} mana over {3}. Must remain seated while eating.	Gendanner {1} liv og {2} mana over {3}. Skal forblive siddende, mens du spiser.	unknown
-text	Restores {1} health and {2} mana over {3}. Must remain seated while eating. Usable only inside Darkspear Islands.	Gendanner {1} liv og {2} mana over {3}. Skal forblive siddende, mens du spiser. Kan kun bruges i Darkspear Islands.	unknown
+text	Restores {1} health and {2} mana over {3}. Must remain seated while eating. Usable only inside Darkspear Islands.	Gendanner {1} liv og {2} mana over {3}. Skal forblive siddende, mens du spiser. Kan kun bruges i Mørkspydsøerne.	madsvcarlsen
 text	Restores {1} health and {2} mana over {3}. Tastes even better inside of Naxxramas, restoring {4}% health and {5}% mana over {6} instead. Must remain seated while eating.	Gendanner {1} liv og {2} mana over {3}. Smager endnu bedre i Naxxramas, hvor den i stedet gendanner {4}% liv og {5}% mana over {6}. Skal forblive siddende, mens du spiser.	unknown
 text	Restores {1} health and {2} mana.	Gendanner {1} liv og {2} mana.	unknown
 text	Restores {1} health and {2} mana. Requires Lei of Lillies to be equipped to consume.	Gendanner {1} liv og {2} mana. Lei of Lillies skal være påtaget, før den kan indtages.	unknown
@@ -6215,7 +6215,7 @@ text	Swap places with your Mirage.	Bytter plads med din Luftspejling.	unknown
 text	Swat a Young Paletusk, sending them back to Bolder'ok.	Slår en Young Paletusk væk og sender den tilbage til Bolder'ok.	unknown
 text	Taints Essence of Water, transmuting it into Essence of Undeath.	Besmitter Essence of Water og transmuterer den til Essence of Undeath.	unknown
 text	Take a reading of the temperature at a hot spot.	Måler temperaturen på et varmt sted.	unknown
-text	Take a water sample from a well at a Westfall farm.	Tager en vandprøve fra en brønd på en gård i Westfall.	unknown
+text	Take a water sample from a well at a Westfall farm.	Tager en vandprøve fra en brønd på en gård i Vestfald.	madsvcarlsen
 text	Take on the aspect of the Swarmguard, attacking nearby enemies in a whirlwind of blades that lasts {1}.	Antager Swarmguards aspekt og angriber fjender i nærheden i en hvirvelvind af klinger, der varer {1}.	unknown
 text	Take on the guise of a ninja assassin.	Antager skikkelse af en ninjasnigmorder.	unknown
 text	Tap your mind, restoring {1} mana over {2}, but reducing Intellect by {3} for {4}.	Tapper dit sind og gendanner {1} mana over {2}, men sænker Intelligens med {3} i {4}.	unknown
@@ -6399,7 +6399,7 @@ text	These boots significantly increase your run speed for {1}.  WARNING:  Their
 text	These dangerous looking boots significantly increase your run speed for {1}.  They are prone to explode however, so use with caution.	Disse farligt udseende støvler øger din løbefart betydeligt i {1}.  De har dog en tilbøjelighed til at eksplodere, så brug dem med forsigtighed.	unknown
 text	This container needs to be filled with water from Stonewatch Falls in Redridge Mountains.	Denne beholder skal fyldes med vand fra Stonewatch Falls i Redridge Mountains.	madsvcarlsen
 text	This container needs to be filled with water from the brackish lake near the southern Wetlands waterfall.	Denne beholder skal fyldes med vand fra den brakke sø ved vandfaldet i det sydlige Wetlands.	unknown
-text	This container needs to be filled with water from the watering hole near Brine's hut in the Barrens.	Denne beholder skal fyldes med vand fra vandhullet ved Brines hytte i Barrens.	unknown
+text	This container needs to be filled with water from the watering hole near Brine's hut in the Barrens.	Denne beholder skal fyldes med vand fra vandhullet ved Brines hytte i Barlandet.	madsvcarlsen
 text	This container needs to be filled with water from the well in Tarren Mill.	Denne beholder skal fyldes med vand fra brønden i Tarren Mill.	unknown
 text	This container should be filled from the body of water around Astranaar.	Denne beholder bør fyldes fra vandet omkring Astranaar.	unknown
 text	This container should be filled with water from the Ruins of Stardust well.	Denne beholder bør fyldes med vand fra brønden ved Ruins of Stardust.	unknown
@@ -6447,7 +6447,7 @@ text	Transform Rae'lar into Gla'sir.	Forvandler Rae'lar til Gla'sir.	unknown
 text	Transform all enemies within {1} yds into scarabs, slowing movement speed by {2}% for {3}. Qiraji and Silithid targets are stunned for {4}.	Forvandler alle fjender inden for {1} m til skarabæer og sænker deres bevægelsesfart med {2}% i {3}. Qiraji- og Silithidmål lammes i {4}.	unknown
 text	Transform into a Moonstalker and become invisible for {1}.	Forvandler dig til en Moonstalker og gør dig usynlig i {1}.	unknown
 text	Transform into a Scarlet Cannon for {1}, causing your ranged attacks to explode for {2} Fire damage to all enemies within {3} yards of your target.	Forvandler dig til en Scarlet Cannon i {1}, så dine angreb med skydevåben eksploderer og gør {2} Ildskade på alle fjender inden for {3} meter af dit mål.	unknown
-text	Transform into a centaur for {1} or until you enter combat.\n\nWhile in Desolace, your movement speed is also increased by {2}% and this transformation persists through combat.	Forvandler dig til en kentaur i {1}, eller indtil du går i kamp.\n\nI Desolace øges din bevægelsesfart også med {2}%, og forvandlingen varer ved under kamp.	unknown
+text	Transform into a centaur for {1} or until you enter combat.\n\nWhile in Desolace, your movement speed is also increased by {2}% and this transformation persists through combat.	Forvandler dig til en kentaur i {1}, eller indtil du går i kamp.\n\nI Ødetrøst øges din bevægelsesfart også med {2}%, og forvandlingen varer ved under kamp.	madsvcarlsen
 text	Transform into a frenzy fish which grants water breathing and increases your swim speed by {1}%.\n\nCan only be used while swimming. Some combat actions may break this effect.	Forvandler dig til en vanvidsfisk, der giver undervandsånding og øger din svømmefart med {1}%.\n\nKan kun bruges, mens du svømmer. Visse kamphandlinger kan bryde effekten.	unknown
 text	Transforms Shadowstrike into Thunderstrike.	Forvandler Shadowstrike til Thunderstrike.	unknown
 text	Transforms Thunderstrike into Shadowstrike.	Forvandler Thunderstrike til Shadowstrike.	unknown
@@ -6640,3 +6640,4 @@ text	Zap a Feralas giant into a more manageable form.	Rammer en kæmpe i Feralas
 text	Zap nearby enemies dealing {1} damage to them.  Will affect up to {2} targets.	Giver fjender i nærheden et stød, der gør {1} skade på dem.  Rammer op til {2} mål.	unknown
 text	Zaps pests dead.	Dræber skadedyr med et stød.	unknown
 name	Hearthstone	Arnesten	madsvcarlsen
+name	Bait and Tackle	Agn og Grej	madsvcarlsen
