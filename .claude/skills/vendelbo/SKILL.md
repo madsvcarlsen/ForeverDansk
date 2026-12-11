@@ -24,8 +24,8 @@ Whole texts translated into Vendelbo by agents follow "Translating with agents" 
 ## How the dialect is applied
 
 - `ForeverDansk/Locales/Vendelbo.lua` holds three tables:
-  - `ns.DIALECTS.vendelbo`: whole words, lower case (`vand = "wøj"`). The capitalized form follows by itself (Vand → Wøj).
-  - `ns.DIALECTS.vendelbo_endings`: word endings as Lua patterns, applied when the whole word has no entry (`{ "vand$", "wøj" }` turns Kildevand into Kildewøj).
+  - `ns.DIALECTS.vendelbo`: whole words, lower case (`vand = "wåj"`). The capitalized form follows by itself (Vand → Wåj).
+  - `ns.DIALECTS.vendelbo_endings`: word endings as Lua patterns, applied when the whole word has no entry (`{ "vand$", "wåj" }` turns Kildevand into Kildewåj).
   - `ns.DIALECTS.vendelbo_phrases`: whole phrases in standard Danish, replaced before the words, as plain text (`{ "mens du spiser", "…" }`). The result still goes through the word list.
 - `ForeverDansk/Locales/Dialect.lua` runs once at load, after all locale files and before the windows. It rewrites every Danish string in `ns.L`, the name tables and `SPELL_TEXTS`, so lookups while playing are unchanged. Colour codes and `%s`/`{1}` values are kept.
 - The setting lives in `ForeverDanskDB.dialect`, a SavedVariable that the TOC loads before the addon's files (`LoadSavedVariablesFirst`).
