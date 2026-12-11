@@ -3,6 +3,7 @@ Din Cursed	Dej Cursed
 Din Dæmoniske	Dej Dæmoniske
 Din Foryngelse	Dej Foryngelse
 Din Genvækst	Dej Genvækst
+Din Helbredende	Dej Helbredende
 Din Intelligens	Dej Intelligens
 Din Iron	Dej Iron
 Din Lynbolt	Dej Lynbolt
@@ -11,7 +12,9 @@ Din Mytisk	Dej Mytisk
 Din Præcisionsørn	Dej Præcisionsørn
 Din Sjæleild	Dej Sjæleild
 Din Skyggeskade	Dej Skyggeskade
+Din Spræt	Dej Spræt
 Din Stjerneild	Dej Stjerneild
+Din Styrke	Dej Styrke
 Din Svidning	Dej Svidning
 Din Sviende	Dej Sviende
 Din Timerunner	Dej Timerunner
@@ -42,6 +45,7 @@ Din figur	Dej figur
 Din fisk	Dej fisk
 Din forudbetalte	Dej forudbetalte
 Din fraktion	Dej fraktion
+Din følgesvend	Dej følgesvend
 Din første fremstilling	Dej første fremstilling
 Din første sejr	Dej første sejr
 Din garnison	Dej garnison
@@ -84,6 +88,7 @@ Din lauglederer	Dej lauglederer
 Din laugsmester	Dej laugsmester
 Din ledsager	Dej ledsager
 Din matchmaking	Dej matchmaking
+Din modstand	Dej modstand
 Din nuværende	Dej nuværende
 Din næste	Dej næste
 Din nøglering	Dej nøglering
@@ -127,6 +132,7 @@ Din verden	Dej verden
 Din våbenhånd	Dej våbenhånd
 Din væbner	Dej væbner
 Din Ånd	Dej Ånd
+Din ånd	Dej ånd
 Min Konto	Mej Konto
 Min Nedkøling	Mej Nedkøling
 Min mana	Mej mana
@@ -163,6 +169,7 @@ din Flænsning	dej Flænsning
 din Fordriv	dej Fordriv
 din Fordærvelse	dej Fordærvelse
 din Fordærvsildbolt	dej Fordærvsildbolt
+din Forny med	dej Forny med
 din Forsvarsevne	dej Forsvarsevne
 din Fortærende	dej Fortærende
 din Foryngelse	dej Foryngelse
@@ -191,6 +198,7 @@ din Hengivenhedsaura	dej Hengivenhedsaura
 din Himmelridnings	dej Himmelridnings
 din Hot Rod	dej Hot Rod
 din Hugormebrod	dej Hugormebrod
+din Hurtig Ild	dej Hurtig Ild
 din Hvervbog	dej Hvervbog
 din Hvirvelvind	dej Hvirvelvind
 din Højskriderunge	dej Højskriderunge
@@ -210,6 +218,7 @@ din Kløvning	dej Kløvning
 din Koncentrationsaura	dej Koncentrationsaura
 din Korsfarerens	dej Korsfarerens
 din Kædehelbredelse	dej Kædehelbredelse
+din Kædelyn	dej Kædelyn
 din Legetøjskiste	dej Legetøjskiste
 din Livsaftapning	dej Livsaftapning
 din Livssten	dej Livssten
@@ -222,6 +231,7 @@ din Magtens	dej Magtens
 din Malstrømsvåben	dej Malstrømsvåben
 din Manaregenerering	dej Manaregenerering
 din Mechanical	dej Mechanical
+din Mekaniske	dej Mekaniske
 din Minfernal	dej Minfernal
 din Mithril	dej Mithril
 din Mount	dej Mount
@@ -267,6 +277,9 @@ din Smådjævel	dej Smådjævel
 din Smådjævels	dej Smådjævels
 din Snapjaw	dej Snapjaw
 din Snestorm	dej Snestorm
+din Snigen	dej Snigen
+din Snit	dej Snit
+din Spræt	dej Spræt
 din Spøgelsesulv	dej Spøgelsesulv
 din Stagger	dej Stagger
 din Stjerneild	dej Stjerneild
@@ -373,6 +386,7 @@ din fantasi	dej fantasi
 din fejl	dej fejl
 din figur	dej figur
 din fine	dej fine
+din fisk	dej fisk
 din fiskestang	dej fiskestang
 din fjende	dej fjende
 din flåde	dej flåde
@@ -426,6 +440,7 @@ din hjemplacering	dej hjemplacering
 din hjælper	dej hjælper
 din holdkammerat	dej holdkammerat
 din hovedrolle	dej hovedrolle
+din hud	dej hud
 din husskatkiste	dej husskatkiste
 din husstand	dej husstand
 din hverdag	dej hverdag
@@ -587,6 +602,7 @@ din saldo	dej saldo
 din samlede	dej samlede
 din samling	dej samling
 din sans	dej sans
+din sekundære	dej sekundære
 din seneste	dej seneste
 din server	dej server
 din side	dej side
@@ -693,12 +709,14 @@ en Discord	jej Discord
 en Dæmon	jej Dæmon
 en Ed	jæn Ed
 en Foryngelse	jej Foryngelse
+en Frostbolt	jej Frostbolt
 en Furbolg	jej Furbolg
 en Genstand	jej Genstand
 en Ghoul	jej Ghoul
 en Hammer of	jej Hammer of
 en Helbredende	jej Helbredende
 en Hot Rod	jej Hot Rod
+en Ildnova	jej Ildnova
 en Iron	jej Iron
 en Ironforge	jej Ironforge
 en Jubling	jej Jubling
@@ -711,6 +729,7 @@ en Mithril	jej Mithril
 en Mount	jej Mount
 en Mytisk	jej Mytisk
 en Nøglesten	jej Nøglesten
+en Paladins	jej Paladins
 en Real	jej Real
 en Replica	jej Replica
 en Skyggebolt	jej Skyggebolt
@@ -719,6 +738,7 @@ en Spøgelsesulv	jej Spøgelsesulv
 en Stridshest	jej Stridshest
 en Større	jej Større
 en Sukkubus	jej Sukkubus
+en Sviende	jej Sviende
 en Timerunner	jej Timerunner
 en Trolddomssten	jej Trolddomssten
 en Velsignelse	jej Velsignelse
@@ -759,6 +779,8 @@ en evne	jej evne
 en fejl	jej fejl
 en figur	jej figur
 en finte	jæn finte
+en fisk	jej fisk
+en fiskestang	jej fiskestang
 en fjende	jej fjende
 en for	jej for
 en forbandelse	jej forbandelse
@@ -768,6 +790,7 @@ en fraktion	jej fraktion
 en fremstilling	jej fremstilling
 en frostbolt	jej frostbolt
 en frø	jej frø
+en furbolg	jej furbolg
 en følger	jej følger
 en følgesvend	jej følgesvend
 en garnison	jej garnison
@@ -777,7 +800,9 @@ en grund	jej grund
 en gruppe	jej gruppe
 en gruppeinvitation	jej gruppeinvitation
 en grænse	jæn grænse
+en hammer mod	jej hammer mod
 en handlingsbjælke	jej handlingsbjælke
+en helbredelse	jej helbredelse
 en helbredende	jej helbredende
 en helt	jej helt
 en henvendelse	jej henvendelse
@@ -788,6 +813,7 @@ en hvervgiver	jej hvervgiver
 en hvirvelvind	jej hvirvelvind
 en hånd	jej hånd
 en håndværksordre	jej håndværksordre
+en høne	jej høne
 en idé	jej idé
 en ild	jej ild
 en ildkugle	jæn ildkugle
@@ -796,6 +822,7 @@ en instans	jej instans
 en instansgruppe	jej instansgruppe
 en invitation	jej invitation
 en kamp	jej kamp
+en kappe med	jej kappe med
 en karakter	jej karakter
 en karakterboost	jej karakterboost
 en karakters	jej karakters
@@ -858,6 +885,9 @@ en skadende	jej skadende
 en skadestrolddom	jæn skadestrolddom
 en skyggebolt	jej skyggebolt
 en slagmark	jej slagmark
+en slange	jej slange
+en smedje	jej smedje
+en snemand	jej snemand
 en specialisering	jej specialisering
 en spiller	jej spiller
 en startoplevelse	jej startoplevelse
@@ -877,8 +907,11 @@ en togt	jej togt
 en togtgruppe	jej togtgruppe
 en trolddom	jæn trolddom
 en trussel	jej trussel
+en udøde	jej udøde
 en undersøgelse	jej undersøgelse
 en vagt	jej vagt
+en ved	jej ved
+en velsignelse	jej velsignelse
 en ven	jej ven
 en venneanmodning	jej venneanmodning
 en verden	jej verden
@@ -906,6 +939,7 @@ min øl	mej øl
 sin Discord	sej Discord
 sin Energipris	sej Energipris
 sin aggression	sej aggression
+sin død	sej død
 sin egen gemte	sej egen gemte
 sin egen lejrplads	sej egen lejrplads
 sin egen ressource	sej egen ressource
@@ -914,12 +948,16 @@ sin finder	sej finder
 sin fraktion	sej fraktion
 sin ild	sej ild
 sin kastetid	sej kastetid
+sin kraft	sej kraft
 sin legendariske	sej legendariske
 sin maksimale	sej maksimale
 sin meddelelse	sej meddelelse
+sin mount	sej mount
 sin normale	sej normale
 sin nuværende	sej nuværende
 sin pris	sej pris
+sin rustningsværdi	sej rustningsværdi
+sin side	sej side
 sin skikkelse	sej skikkelse
 sin skyggemagi	sej skyggemagi
 sin tidligere	sej tidligere

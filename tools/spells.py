@@ -115,7 +115,8 @@ def lua(tsv):
     for line in open(tsv, encoding="utf-8"):
         kind, en, da = (line.rstrip("\n").split("\t") + ["", ""])[:3]
         en, da = en.replace("\\n", "\n"), da.replace("\\n", "\n")
-        if not da:
+        # A row without words would match any text.
+        if not da or not re.search(r"[A-Za-z]", en):
             continue
         if kind == "name":
             names.append("  [%s] = %s," % (lua_string(en), lua_string(da)))

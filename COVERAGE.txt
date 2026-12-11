@@ -9,20 +9,20 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    35689   166587  21.4%
-Client data                                              35689   100686  35.4%
+TOTAL                                                    48349   166587  29.0%
+Client data                                              48349   100686  48.0%
 Server text                                                  0    65901   0.0%
 GlobalStrings in a hooked window                          8246    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              15718    20895  75.2%
+Vendelbomål                                              19425    27630  70.3%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            30722
-  unknown                     26241
+  claude-haiku-5-5            43428
+  unknown                     29986
   madsvcarlsen                  354
   claude-sonnet-5-5             166
-  claude-opus-5-5                54
+  claude-opus-5-5                60
 
 Client data (wago.tools, build 1.60.1.71346)
 Achievement.Description_lang                                 0      321   0.0%             no lookup
@@ -119,7 +119,7 @@ ItemPetFood.Name_lang                                        0        8   0.0%  
 ItemSearchName.Display_lang                                  0     6485   0.0%             no lookup
 ItemSet.Name_lang                                            0      413   0.0%             no lookup
 ItemSparse.Description_lang                                  0     3377   0.0%             no lookup
-ItemSparse.Display_lang                                   1685    18599   9.1%             
+ItemSparse.Display_lang                                   6636    18599  35.7%             
 ItemSubClass.DisplayName_lang                               28       86  32.6%             
 ItemSubClass.VerboseName_lang                                8       36  22.2%             
 ItemSubClassMask.Name_lang                                   0        3   0.0%             no lookup
@@ -158,8 +158,8 @@ SharedString.String_lang                                     0       32   0.0%  
 SkillLine.Description_lang                                  38       42  90.5%             
 SkillLine.DisplayName_lang                                  74      134  55.2%             
 SkillLineCategory.Name_lang                                  7        9  77.8%             
-Spell.AuraDescription_lang                                 963     3647  26.4%             
-Spell.Description_lang                                    5089    10569  48.2%             
+Spell.AuraDescription_lang                                2044     3647  56.0%             
+Spell.Description_lang                                    7066    10569  66.9%             
 Spell.NameSubtext_lang                                      25       80  31.2%             
 SpellCategory.Name_lang                                      0      269   0.0%             no lookup
 SpellDiminish.Name_lang                                      0       12   0.0%             no lookup
@@ -169,7 +169,7 @@ SpellFlyout.Name_lang                                        0       17   0.0%  
 SpellFocusObject.Name_lang                                   0      239   0.0%             no lookup
 SpellItemEnchantment.Name_lang                               0     2032   0.0%             no lookup
 SpellMechanic.StateName_lang                                 0       33   0.0%             no lookup
-SpellName.Name_lang                                       3179    17660  18.0%             
+SpellName.Name_lang                                       7830    17660  44.3%             
 SpellOverrideName.OverrideName_lang                          0        4   0.0%             no lookup
 SpellRange.DisplayNameShort_lang                             0       45   0.0%             no lookup
 SpellRange.DisplayName_lang                                  0       58   0.0%             no lookup

@@ -193,7 +193,16 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Well Fed | Mæt | |
 | Bloodlust | Blodtørst | Blood Frenzy er Blodrus |
 | Fury | Furie | Tiger's Fury er Tigerens Furie; Rage er Raseri, Wrath er Vrede |
+| Crimson | Blodrød | Crimson Tempest er Blodrød Storm; Scarlet er Skarlagen |
+| Coven | Heksekreds | Mannoroc Coven er Mannoroc-heksekredsen; Covenant er Pagt |
+| Cenarion Circle | Cenarion-kredsen | Fraktionen; Cenarion Circle reputation er omdømme hos Cenarion-kredsen |
+| Mageweave | Magivævet | Tillægsord: Mageweave Cloth er Magivævet Stof; Red Mageweave Gloves er Røde Magivævede Handsker |
+| Squall | Stormstød | The Crimson Squall er Den Blodrøde Bølge |
+| Might | Vælde (undtagen Blessing of Might: Magtens Velsignelse) | Might of Stormwind er Stormvinds Vælde; Power er Kraft, Strength er Styrke |
 | Wrath | Vrede | Bestial Wrath er Dyrisk Vrede |
+| Deviate | Deviant | Deviate Fish er Deviant Fisk; Deviate Scale Gloves er Deviante Skælhandsker |
+| Savory | Pikant | Smagen, der er salt og krydret; Savory Turtle Stew er Pikant Skildpaddegryde |
+| Anger | Arrigskab | Furious Anger er Rasende Arrigskab; Anger Management er Vredeshåndtering |
 | Frenzy | Vanvid | |
 | Mastery | Mestring | Sword Mastery er Sværdmestring |
 | Siphon | Hævert | Siphon Life er Livshævert |
@@ -215,6 +224,17 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Decor | Dekoration | |
 | Neighborhood | Nabolag | |
 | Blueprint | Tegning | |
+| Plans | Smedeplan | Plans: Titanic Leggings er Smedeplan: Titaniske Benklæder |
+| Schematic | Tegning | Som Blueprint |
+| Pattern | Mønster | |
+| Formula | Formel | |
+| Recipe | Opskrift | |
+| Manual | Håndbog | |
+| Leggings | Benklæder | Legguards og Greaves er Benskinner |
+| Gauntlets | Panserhandsker | |
+| Sash | Skærf | |
+| Robe | Kåbe | |
+| Hauberk | Brynje | |
 | Hearthstone | Arnesten | |
 | Mythic / Mythic+ | Mytisk / Mytisk+ | |
 | Buff / Debuff | Styrkelse / Svækkelse | |

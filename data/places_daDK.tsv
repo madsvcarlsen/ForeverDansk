@@ -140,7 +140,7 @@ name	Broken Spear Village	Brudtspydlandsbyen	claude-haiku-5-5
 name	Bronzebeard Encampment	Bronzebeard-lejren	claude-haiku-5-5
 name	Browman Mill	Browmans Mølle	claude-haiku-5-5
 name	Bucklebree Farm	Bucklebree-gården	claude-haiku-5-5
-name	Burning Blade Coven	Burning Blade-kredsen	claude-haiku-5-5
+name	Burning Blade Coven	Burning Blade-heksekredsen	claude-haiku-5-5
 name	Burning of Andorhal	Afbrændingen af Andorhal	claude-haiku-5-5
 name	Camp	Lejr	claude-haiku-5-5
 name	Camp Aparaje	Aparaje-lejren	claude-haiku-5-5
@@ -454,7 +454,7 @@ name	Magram Front	Magram-fronten	claude-haiku-5-5
 name	Magram Village	Magram-landsbyen	claude-haiku-5-5
 name	Malden's Orchard	Maldens Frugthave	claude-haiku-5-5
 name	Malorne's Retreat	Malornes Tilflugt	claude-haiku-5-5
-name	Mannoroc Coven	Mannoroc-kredsen	claude-haiku-5-5
+name	Mannoroc Coven	Mannoroc-heksekredsen	claude-haiku-5-5
 name	Manor Mistmantle	Mistmantle-herregården	claude-haiku-5-5
 name	Mantle Rock	Mantle-klippen	claude-haiku-5-5
 name	Mardenholde Keep	Mardenholde-borgen	claude-haiku-5-5
@@ -766,7 +766,7 @@ name	The Burning of Andorhal	Andorhals brand	claude-haiku-5-5
 name	The Cape of Stranglethorn	Kap Kvæletorn	madsvcarlsen
 name	The Charred Vale	Den Forkullede Dal	claude-haiku-5-5
 name	The Creeping Ruin	Den Krybende Ruin	claude-haiku-5-5
-name	The Crimson Veil	Det Karmosinrøde Slør	claude-haiku-5-5
+name	The Crimson Veil	Det Blodrøde Slør	claude-haiku-5-5
 name	The Damsel's Luck	Jomfrus Held	claude-haiku-5-5
 name	The Dark Portal	Den Mørke Portal	claude-haiku-5-5
 name	The Darkened Bank	Det Formørkede Ufer	claude-haiku-5-5
@@ -1462,7 +1462,7 @@ name	Hall of the Watchers	Vagternes Sal	claude-haiku-5-5
 name	Halls of Anguish	Pinens Saler	claude-haiku-5-5
 name	Halls of Awakening	Opvågningens Saler	claude-haiku-5-5
 name	Halls of Flesh-Shaping	Kødformningens Saler	claude-haiku-5-5
-name	Halls of Might	Magtens Saler	claude-haiku-5-5
+name	Halls of Might	Vældens Saler	claude-haiku-5-5
 name	Halls of Mourning	Sorgens Saler	claude-haiku-5-5
 name	Halls of Origination	Oprindelsens Saler	claude-haiku-5-5
 name	Halls of Silence	Stilhedens Saler	claude-haiku-5-5
@@ -1963,12 +1963,12 @@ name	The Conservatory of Life	Livets Drivhus	claude-haiku-5-5
 name	The Construct Quarter	Det Konstrukte Kvarter	claude-haiku-5-5
 name	The Coreway	Kernevejen	claude-haiku-5-5
 name	The Corridors of Ingenuity	Genialitetens Korridorer	claude-haiku-5-5
-name	The Coven	Kredsen	claude-haiku-5-5
-name	The Coven 	Kredsen	claude-haiku-5-5
-name	The Crimson Apse	Den Purpurrøde Apsis	claude-haiku-5-5
-name	The Crimson Dawn	Den Purpurrøde Daggry	claude-haiku-5-5
-name	The Crimson Squall	Den Purpurrøde Byge	claude-haiku-5-5
-name	The Crimson Throne	Den Purpurrøde Trone	claude-haiku-5-5
+name	The Coven	Heksekredsen	claude-haiku-5-5
+name	The Coven 	Heksekredsen	claude-haiku-5-5
+name	The Crimson Apse	Den Blodrøde Apsis	claude-haiku-5-5
+name	The Crimson Dawn	Det Blodrøde Daggry	claude-haiku-5-5
+name	The Crimson Squall	Den Blodrøde Bølge	claude-haiku-5-5
+name	The Crimson Throne	Den Blodrøde Trone	claude-haiku-5-5
 name	The Crown of Shadows	Skyggernes Krone	claude-haiku-5-5
 name	The Crucible	Digelen	claude-haiku-5-5
 name	The Curious Octopus	Den Nysgerrige Blæksprutte	claude-haiku-5-5

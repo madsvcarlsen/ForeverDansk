@@ -11350,7 +11350,7 @@ L.DUNGEON_FLOOR_NEWTINKERTOWN8 = { en = "Frostmane Hold", da = "Frostmane Hold",
 L.DUNGEON_FLOOR_DUNMOROGH10 = { en = "Gnomeregan", da = "Gnomeregan", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DUNMOROGH11 = { en = "Gol'Bolar Quarry", da = "Gol'Bolar Quarry", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DUNMOROGH7 = { en = "The Grizzled Den", da = "The Grizzled Den", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUROTAR8 = { en = "Burning Blade Coven", da = "Burning Blade Coven", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DUROTAR8 = { en = "Burning Blade Coven", da = "Burning Blade-heksekredsen", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DUROTAR19 = { en = "Dustwind Cave", da = "Dustwind Cave", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DUROTAR12 = { en = "Skull Rock", da = "Skull Rock", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DUROTAR10 = { en = "Tiragarde Keep", da = "Tiragarde Keep", by = "claude-haiku-5-5" }
@@ -11398,7 +11398,7 @@ L.DUNGEON_FLOOR_KUNLAIPASSSCENARIO1 = { en = "Brewmoon Festival", da = "Brygmån
 L.DUNGEON_FLOOR_MOGUSHANVAULTS1 = { en = "Dais of Conquerors", da = "Erobrernes podie", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MOGUSHANVAULTS2 = { en = "The Repository", da = "Arkivet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MOGUSHANVAULTS3 = { en = "Forge of the Endless", da = "De eviges smedje", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_MOGUSHANPALACE1 = { en = "The Crimson Assembly Hall", da = "Den karmesinrøde forsamlingssal", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_MOGUSHANPALACE1 = { en = "The Crimson Assembly Hall", da = "Den blodrøde forsamlingssal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MOGUSHANPALACE2 = { en = "Vaults of Kings Past", da = "Fortidens kongers hvælv", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MOGUSHANPALACE3 = { en = "Throne of Ancient Conquerors", da = "De gamle erobreres trone", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HEARTOFFEAR1 = { en = "Oratorium of the Voice", da = "Oratorium of the Voice", by = "claude-haiku-5-5" }
@@ -24363,7 +24363,7 @@ L.COMBAT_WARNINGS_SOUND_VOLUME_TOOLTIP = { en = "Adjusts boss warning sound volu
 L.COMBAT_WARNINGS_SETTINGS = { en = "Boss Warning Settings", da = "Indstillinger for bossadvarsler", by = "claude-haiku-5-5" }
 L.BINDING_NAME_HOUSING_REMOVEDECOR = { en = "Remove Decor", da = "Fjern dekoration", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_2511 = { en = "Requires the achievement Midnight Pathfinder to use in this area.", da = "Kræver præstationen Midnight Pathfinder for at bruge det i dette område.", by = "claude-haiku-5-5" }
-L.HOUSING_EXTERIOR_CUSTOMIZATION_COLOR_RED = { en = "Crimson", da = "Karmin", by = "claude-haiku-5-5" }
+L.HOUSING_EXTERIOR_CUSTOMIZATION_COLOR_RED = { en = "Crimson", da = "Blodrød", by = "claude-haiku-5-5" }
 L.HOUSING_EXTERIOR_CUSTOMIZATION_COLOR_GREEN = { en = "Forest", da = "Skov", by = "claude-haiku-5-5" }
 L.HOUSING_EXTERIOR_CUSTOMIZATION_COLOR_PURPLE = { en = "Violet", da = "Violet", by = "claude-haiku-5-5" }
 L.HOUSING_EXTERIOR_CUSTOMIZATION_COLOR_ORANGE = { en = "Rust", da = "Rust", by = "claude-haiku-5-5" }
