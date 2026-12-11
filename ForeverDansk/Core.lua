@@ -124,9 +124,17 @@ function ns.translateLabels(frame, translate)
   end
 end
 
+-- True for a secure frame itself. A parent of a secure frame is protected only implicitly (the second value of IsProtected is false); its own text is safe to change.
+local function isSecure(frame)
+  if not frame.IsProtected then return false end
+  local protected, explicit = frame:IsProtected()
+  return explicit or (protected and explicit == nil)
+end
+ns.isSecure = isSecure
+
 -- Runs `translate` on every font string under `frame`, skipping secure frames, whose text Blizzard may read on a protected path. For a window's fixed text when it opens: one pass over its regions.
 function ns.sweep(frame, translate)
-  if frame.IsProtected and frame:IsProtected() then return end
+  if isSecure(frame) then return end
   for _, region in ipairs({ frame:GetRegions() }) do
     if region.GetText then translate(region) end
   end
@@ -253,6 +261,11 @@ SlashCmdList.FOREVERDANSK = function(arg)
       return
     end
     print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect or "standard") .. ". Skriv /reload for at skifte.")
+    return
+  end
+  if arg == "windows" then
+    print("ForeverDansk: vinduer")
+    if ns.printWindowStatus then ns.printWindowStatus() end
     return
   end
   if arg == "debug" then

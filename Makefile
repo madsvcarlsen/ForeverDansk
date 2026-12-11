@@ -2,7 +2,7 @@ WOW_DIR ?= /home/vestgard/Games/battlenet/drive_c/Program Files (x86)/World of W
 ADDONS_DIR = $(WOW_DIR)/Interface/AddOns
 BUILD ?= 1.60.1.71346
 
-.PHONY: check install coverage report
+.PHONY: check install coverage report windows
 
 check:
 	for t in tests/*_test.lua; do luajit $$t || exit 1; done
@@ -18,3 +18,6 @@ coverage:
 
 report:
 	python3 -I tools/report.py $(BUILD) $(COLUMN)
+
+windows:
+	python3 -I tools/windows.py $(BUILD) > ForeverDansk/Windows/WindowKeys.lua

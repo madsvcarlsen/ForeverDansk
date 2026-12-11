@@ -35,3 +35,5 @@ Windows/Collections.lua
 Windows/QuestLog.lua
 Windows/TrainerFrame.lua
 Windows/TradeFrame.lua
+Windows/WindowKeys.lua
+Windows/Generic.lua

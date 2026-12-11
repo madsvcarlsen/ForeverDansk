@@ -1,6 +1,6 @@
 ForeverDansk coverage, build 1.60.1.71346, manifest sha256 75a4bc29d731
 Unit: unique non-empty English strings per table column. A string counts as translated when the addon's
-tables hold a Danish text for it; this measures the data, not whether a window shows it.
+tables hold a Danish text for it. The line "GlobalStrings in a hooked window" counts those a window module can show.
 Spell texts with $@ references count as untranslated. Columns the addon has no lookup for count as 0.
 
 UI source: Gethe/wow-ui-source commit 733304ddcbc8 (literal text outside GlobalStrings, and Blizzard addon titles).
@@ -12,6 +12,8 @@ that Forever most likely sends too, unconfirmed.
 TOTAL                                                    31007   166587  18.6%
 Client data                                              31007   100686  30.8%
 Server text                                                  0    65901   0.0%
+GlobalStrings in a hooked window                          8218    22389  36.7%
+(A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
 
 Translations by author (rows in the translation files):
   claude-haiku-5-5            25789

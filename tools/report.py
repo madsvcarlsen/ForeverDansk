@@ -436,6 +436,21 @@ def lookups(L, words, texts):
     }
 
 
+def hooked_tags():
+    """GlobalStrings tags a window module can show: the tags of every window in Windows/WindowKeys.lua and every tag
+    written as a quoted string in the other Windows/*.lua files."""
+    tags = set()
+    folder = os.path.join(ROOT, "ForeverDansk", "Windows")
+    for name in os.listdir(folder):
+        text = open(os.path.join(folder, name), encoding="utf-8").read()
+        if name == "WindowKeys.lua":
+            for keys in re.findall(r'keys = "([^"]*)"', text):
+                tags.update(keys.split())
+        else:
+            tags.update(re.findall(r'"([A-Z][A-Z0-9_]{2,})"', text))
+    return tags
+
+
 def count(rows, column, done):
     """Unique non-empty strings of one column: (translated, total, untranslated strings sorted)."""
     seen = {}
@@ -449,10 +464,12 @@ def count(rows, column, done):
 
 def report(build, wanted=None):
     entries, digest = manifest(build)
-    table_of = lookups(*translations())
+    translated = translations()
+    L_of = translated[0]
+    table_of = lookups(*translated)
     print("ForeverDansk coverage, build %s, manifest sha256 %s" % (build, digest[:12]))
     print("Unit: unique non-empty English strings per table column. A string counts as translated when the addon's")
-    print("tables hold a Danish text for it; this measures the data, not whether a window shows it.")
+    print("tables hold a Danish text for it. The line \"GlobalStrings in a hooked window\" counts those a window module can show.")
     print("Spell texts with $@ references count as untranslated. Columns the addon has no lookup for count as 0.")
     print()
     lines, missing_out, skipped, client_items = [], None, [], set()
@@ -480,7 +497,10 @@ def report(build, wanted=None):
                 lines.append(("client", entry["table"] + "." + column, n, total, "" if done else "no lookup"))
             if wanted == entry["table"] + "." + column:
                 missing_out = missing
-    global_tags = {r["BaseTag"] for r in load(build, next(e for e in entries if e["table"] == "GlobalStrings"))}
+    global_rows = load(build, next(e for e in entries if e["table"] == "GlobalStrings"))
+    global_tags = {r["BaseTag"] for r in global_rows}
+    hooked = hooked_tags()
+    shown = count(global_rows, "TagText_lang", lambda text, row: row["BaseTag"] in hooked and L_of.get(row["BaseTag"]) == text)
     ui, ui_commit = ui_columns(global_tags)
     for column, texts in sorted(ui.items()):
         n, total, missing = count([{"t": t} for t in sorted(texts)], "t", None)
@@ -510,6 +530,8 @@ def report(build, wanted=None):
     for label, part in (("TOTAL", "all"), ("Client data", "client"), ("Server text", "server")):
         n, total = total_of(part)
         print("%-*s %8d %8d %5.1f%%" % (width, label, n, total, 100.0 * n / max(total, 1)))
+    print("%-*s %8d %8d %5.1f%%" % (width, "GlobalStrings in a hooked window", shown[0], shown[1], 100.0 * shown[0] / max(shown[1], 1)))
+    print("(A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)")
     print()
     print("Translations by author (rows in the translation files):")
     for by, n in sorted(AUTHORS.items(), key=lambda a: (-a[1], a[0])):

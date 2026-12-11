@@ -7,7 +7,7 @@ local function frame(regions, children, protected)
   return {
     GetRegions = function() return unpack(regions or {}) end,
     GetChildren = function() return unpack(children or {}) end,
-    IsProtected = function() return protected end,
+    IsProtected = function() return protected, protected end,
   }
 end
 

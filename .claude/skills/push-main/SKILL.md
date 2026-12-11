@@ -11,7 +11,7 @@ ForeverDansk takes finished work straight on main, without a PR, by the user's c
 2. Run `make check`. Every test passes before the next step.
 3. Refresh the coverage numbers:
    - `make -s report > COVERAGE.txt`
-   - In `README.md`, replace the table between `<!-- coverage -->` and `<!-- /coverage -->` with the `TOTAL`, `Client data` and `Server text` lines from the top of `COVERAGE.txt`: translated, total and percent.
+   - In `README.md`, replace the table between `<!-- coverage -->` and `<!-- /coverage -->` with the `TOTAL`, `Client data`, `Server text` and `GlobalStrings in a hooked window` lines from the top of `COVERAGE.txt`: translated, total and percent.
    - When the report stops because a source file does not match its manifest, ask the user before running a `fetch` step: a new source changes the totals.
 4. Commit with a message that states what changed.
 5. `git push origin HEAD:main`. When main has moved and the push fails, go back to step 1; the push is always a fast-forward.
