@@ -21,7 +21,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Attack Power | Angrebskraft | |
 | Bane | Bane | |
 | Bartender | Bartender | Oversættes ikke |
-| Beast | Bæst (pl. Bæster) | creature type and spells such as Tæm Bæst; pets and mounts stay kæledyr and ridedyr |
+| Beast | Bæst (pl. Bæster) | creature type and spells such as Tæm Bæst; pets and mounts stay kæledyr and mount |
 | Blessing | Velsignelse | Blessing of Kings: Kongernes Velsignelse |
 | Block | Blokering | |
 | Block Value | Blokeringsværdi | |
@@ -144,6 +144,13 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | last online … ago | sidst online for … siden | |
 | Ignore List / Ignored / Blocked | Ignoreringsliste / Ignoreret / Blokeret | |
 | Broadcast (Battle.net) | Meddelelse | |
+| Pet Journal | Kæledyrsjournal | |
+| Toy Box | Legetøjskiste | |
+| Heirlooms | Arvestykker | |
+| Appearances (Wardrobe) | Udseender | |
+| Summon / Dismiss (ridedyr, kæledyr) | Tilkald / Afvis | |
+| Set / Remove Favorite | Gør til favorit / Fjern favorit | |
+| Collected / Not Collected | Samlet / Ikke samlet | |
 | Apprentice / Journeyman / Expert | Lærling / Svend / Ekspert | håndværksrang, som tysk Lehrling / Geselle / Experte |
 | Artisan / Master / Grand Master | Fagmand / Mester / Stormester | håndværksrang, som tysk Fachmann / Meister / Großmeister |
 | First / Second Profession | Første / Andet Håndværk | |
@@ -160,7 +167,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Skill (våben eller fag) | færdighed | sammensat: øksefærdighed |
 | Already known | Allerede lært | |
 | Alliance Only / Horde Only | Kun Alliance / Kun Horde | ubestemt som på engelsk |
-| Mount | Ridedyr | |
+| Mount | Mount (pl. Mounts) | låneord, "en mount"; verbet "Mount" på en knap er "Sid op" |
 | Companion | Følgesvend | |
 | Felguard | Felvagt | |
 | Avoidance | Undgåelse | Dodge er Undvigelse |

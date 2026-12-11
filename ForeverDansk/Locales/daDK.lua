@@ -850,7 +850,7 @@ L.ERR_LEARN_ABILITY_S = { en = "You have learned a new ability: %s.", da = "Du h
 L.ERR_LEARN_PASSIVE_S = { en = "You have learned a new passive effect: %s.", da = "Du har lært en ny passiv effekt: %s." }
 L.ERR_LEARN_RECIPE_S = { en = "You have learned how to create a new item: %s.", da = "Du har lært at fremstille en ny genstand: %s." }
 L.ERR_LEARN_COMPANION_S = { en = "You have added the pet %s to your collection.", da = "Du har føjet kæledyret %s til din samling." }
-L.ERR_LEARN_MOUNT_S = { en = "You have added the mount %s to your collection.", da = "Du har føjet ridedyret %s til din samling." }
+L.ERR_LEARN_MOUNT_S = { en = "You have added the mount %s to your collection.", da = "Du har føjet mounten %s til din samling." }
 L.ERR_ZONE_EXPLORED = { en = "Discovered: %s", da = "Opdaget: %s" }
 L.ERR_ZONE_EXPLORED_XP = { en = "Discovered %s: %d experience gained", da = "Opdaget %s: %d erfaring optjent" }
 L.ERR_QUEST_ACCEPTED_S = { en = "Quest accepted: %s", da = "Hverv accepteret: %s" }
@@ -905,3 +905,83 @@ L.EXPERT = { en = "Expert", da = "Ekspert", by = "claude-opus-5-5" }
 L.ARTISAN = { en = "Artisan", da = "Fagmand", by = "claude-opus-5-5" }
 L.MASTER = { en = "Master", da = "Mester", by = "claude-opus-5-5" }
 L.GRAND_MASTER = { en = "Grand Master", da = "Stormester", by = "claude-opus-5-5" }
+
+-- Collections window (mounts, pets, toys, heirlooms, appearances)
+L.MOUNTS = { en = "Mounts", da = "Mounts", by = "claude-sonnet-5-5" }
+L.PET_JOURNAL = { en = "Pet Journal", da = "Kæledyrsjournal", by = "claude-sonnet-5-5" }
+L.TOY_BOX = { en = "Toy Box", da = "Legetøjskiste", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS = { en = "Heirlooms", da = "Arvestykker", by = "claude-sonnet-5-5" }
+L.WARDROBE = { en = "Appearances", da = "Udseender", by = "claude-sonnet-5-5" }
+L.WARDROBE_ITEMS = { en = "Items", da = "Genstande", by = "claude-sonnet-5-5" }
+L.WARDROBE_SETS = { en = "Sets", da = "Sæt", by = "claude-sonnet-5-5" }
+L.COLLECTED = { en = "Collected", da = "Samlet", by = "claude-sonnet-5-5" }
+L.NOT_COLLECTED = { en = "Not Collected", da = "Ikke samlet", by = "claude-sonnet-5-5" }
+L.COLLECTION_PAGE_NUMBER = { en = "Page %d / %d", da = "Side %d / %d", by = "claude-sonnet-5-5" }
+L.SOURCES = { en = "Sources", da = "Kilder", by = "claude-sonnet-5-5" }
+L.SEARCH_LOADING_TEXT = { en = "Loading...", da = "Indlæser...", by = "claude-sonnet-5-5" }
+L.SEARCH_PROGRESS_BAR_TEXT = { en = "Searching", da = "Søger", by = "claude-sonnet-5-5" }
+L.CHECK_ALL = { en = "Check All", da = "Vælg alle", by = "claude-sonnet-5-5" }
+L.UNCHECK_ALL = { en = "Uncheck All", da = "Fravælg alle", by = "claude-sonnet-5-5" }
+L.EXPANSION_FILTER_TEXT = { en = "Expansion", da = "Udvidelse", by = "claude-sonnet-5-5" }
+L.UPGRADE = { en = "Upgrade", da = "Opgrader", by = "claude-sonnet-5-5" }
+L.MOUNT = { en = "Mount", da = "Sid op", by = "claude-sonnet-5-5" }
+L.SUMMON = { en = "Summon", da = "Tilkald", by = "claude-sonnet-5-5" }
+L.PET_DISMISS = { en = "Dismiss", da = "Afvis", by = "claude-sonnet-5-5" }
+L.MOUNT_SUMMON_TOOLTIP = { en = "Summons or dismisses your selected mount.", da = "Tilkalder eller afviser din valgte mount.", by = "claude-sonnet-5-5" }
+L.MOUNT_UNWRAP_TOOLTIP = { en = "Open to receive your new mount.", da = "Åbn for at få din nye mount.", by = "claude-sonnet-5-5" }
+L.UNWRAP = { en = "Unwrap", da = "Pak ud", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_FILTER_TYPE = { en = "Type", da = "Type", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_FILTER_GROUND = { en = "Ground", da = "Land", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_FILTER_FLYING = { en = "Flying", da = "Flyvende", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_FILTER_AQUATIC = { en = "Aquatic", da = "Vand", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_FILTER_RIDEALONG = { en = "Ride Along", da = "Medrejsende", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_FILTER_UNUSABLE = { en = "Unusable", da = "Ubrugelige", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_PLAYER = { en = "Show Character", da = "Vis karakter", by = "claude-sonnet-5-5" }
+L.MOUNT_JOURNAL_SUMMON_RANDOM_FAVORITE_MOUNT = { en = "Summon Random\\nFavorite Mount", da = "Tilkald tilfældigt\nfavorit-mount", by = "claude-sonnet-5-5" }
+L.TOTAL_MOUNTS = { en = "Total Mounts", da = "Mounts i alt", by = "claude-sonnet-5-5" }
+L.ERR_NO_RIDING_SKILL = { en = "You can learn riding and obtain a mount from your riding trainer at level 10", da = "Du kan lære at ride og få en mount hos din ridelærer på niveau 10", by = "claude-sonnet-5-5" }
+L.BATTLE_PET_SUMMON = { en = "Summon", da = "Tilkald", by = "claude-sonnet-5-5" }
+L.BATTLE_PETS_SUMMON_TOOLTIP = { en = "Summons or dismisses your selected pet.", da = "Tilkalder eller afviser dit valgte kæledyr.", by = "claude-sonnet-5-5" }
+L.BATTLE_PETS_UNWRAP_TOOLTIP = { en = "Open to receive your new pet.", da = "Åbn for at få dit nye kæledyr.", by = "claude-sonnet-5-5" }
+L.BATTLE_PET_FAVORITE = { en = "Set Favorite", da = "Gør til favorit", by = "claude-sonnet-5-5" }
+L.BATTLE_PET_UNFAVORITE = { en = "Remove Favorite", da = "Fjern favorit", by = "claude-sonnet-5-5" }
+L.BATTLE_PET_NOT_TRADABLE = { en = "This pet is not tradeable.", da = "Dette kæledyr kan ikke handles.", by = "claude-sonnet-5-5" }
+L.BATTLE_PET_RELEASE = { en = "Release", da = "Slip fri", by = "claude-sonnet-5-5" }
+L.BATTLE_PETS_TOTAL_PETS = { en = "Total Pets", da = "Kæledyr i alt", by = "claude-sonnet-5-5" }
+L.BATTLE_PETS_TOTAL_PETS_TOOLTIP = { en = "Total number of pets owned.", da = "Det samlede antal kæledyr, du ejer.", by = "claude-sonnet-5-5" }
+L.PET_JOURNAL_CARD_NAME_DEFAULT = { en = "Select a pet from the list on the left.", da = "Vælg et kæledyr på listen til venstre.", by = "claude-sonnet-5-5" }
+L.PET_JOURNAL_SUMMON_RANDOM_FAVORITE_PET = { en = "Summon Random\\nFavorite Pet", da = "Tilkald tilfældigt\nfavoritkæledyr", by = "claude-sonnet-5-5" }
+L.PET_JOURNAL_FILTER_USABLE_ONLY = { en = "Usable Only", da = "Kun brugbare", by = "claude-sonnet-5-5" }
+L.PET_JOURNAL_READONLY = { en = "Locked", da = "Låst", by = "claude-sonnet-5-5" }
+L.TOTAL_TOYS = { en = "Total Toys", da = "Legetøj i alt", by = "claude-sonnet-5-5" }
+L.TOYBOX_FAVORITE_HELP = { en = "Right-click to favorite a toy. Favorite toys are pinned to the first page.", da = "Højreklik for at gøre legetøj til favorit. Favoritter sidder fast på første side.", by = "claude-sonnet-5-5" }
+L.TOYBOX_MOUSEWHEEL_PAGING_HELP = { en = "Tip: You can use your mouse wheel to quickly page through the Toy Box.", da = "Tip: Brug musehjulet til hurtigt at bladre gennem legetøjskisten.", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_HEAD = { en = "Head", da = "Hoved", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_SHOULDER = { en = "Shoulder", da = "Skuldre", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_CHEST = { en = "Chest", da = "Bryst", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_BACK = { en = "Back", da = "Ryg", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_LEGS = { en = "Legs", da = "Ben", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_TRINKETS_RINGS_AND_NECKLACES = { en = "Trinkets, Rings & Necklaces", da = "Smykker, ringe og halskæder", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_CATEGORY_WEAPON = { en = "Weapons", da = "Våben", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_JOURNAL_TUTORIAL_UPGRADE = { en = "This is the max level of the heirloom. You can raise this level by using special upgrade tokens.", da = "Dette er arvestykkets højeste niveau. Du kan hæve niveauet med særlige opgraderingsmærker.", by = "claude-sonnet-5-5" }
+L.HEIRLOOMS_PVP = { en = "PvP", da = "PvP", by = "claude-sonnet-5-5" }
+L.TRANSMOG_ITEM_SET_FAVORITE = { en = "Set Favorite", da = "Gør til favorit", by = "claude-sonnet-5-5" }
+L.TRANSMOG_ITEM_UNSET_FAVORITE = { en = "Remove Favorite", da = "Fjern favorit", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SETS_FAVORITE_WITH_DESCRIPTION = { en = "Set Favorite (%s)", da = "Gør til favorit (%s)", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SETS_UNFAVORITE_WITH_DESCRIPTION = { en = "Remove Favorite (%s)", da = "Fjern favorit (%s)", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SETS_TAB_TUTORIAL = { en = "View all the appearance sets you can collect for your class here.", da = "Her kan du se alle udseendesæt, du kan samle til din klasse.", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SET_GRANTS_PRECEDING_VARIANTS = { en = "Completing this appearance set unlocks all preceding set variants.", da = "Når du fuldfører dette udseendesæt, låses alle tidligere varianter af sættet op.", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SET_PVE = { en = "PvE", da = "PvE", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SET_PVP = { en = "PvP", da = "PvP", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SHOW_ALL_FACTIONS = { en = "All Factions", da = "Alle fraktioner", by = "claude-sonnet-5-5" }
+L.TRANSMOG_SHOW_ALL_RACES = { en = "All Races", da = "Alle racer", by = "claude-sonnet-5-5" }
+L.WARDROBE_NO_SEARCH = { en = "Search is not available for this category.", da = "Søgning er ikke tilgængelig for denne kategori.", by = "claude-sonnet-5-5" }
+L.WARDROBE_TRACKING_TUTORIAL = { en = "You have not collected this appearance yet! Shift Click to begin tracking it.", da = "Du har ikke samlet dette udseende endnu! Skift-klik for at begynde at spore det.", by = "claude-sonnet-5-5" }
+L.ITEM_SET_NAME = { en = "%s (%d/%d)", da = "%s (%d/%d)", by = "claude-sonnet-5-5" }
+L.HEADSLOT = { en = "Head", da = "Hoved", by = "claude-sonnet-5-5" }
+L.SHOULDERSLOT = { en = "Shoulders", da = "Skuldre", by = "claude-sonnet-5-5" }
+L.BACKSLOT = { en = "Back", da = "Ryg", by = "claude-sonnet-5-5" }
+L.HANDSSLOT = { en = "Hands", da = "Hænder", by = "claude-sonnet-5-5" }
+L.MAINHANDSLOT = { en = "Main Hand", da = "Primær Hånd", by = "claude-sonnet-5-5" }
+L.LEFTSHOULDERSLOT = { en = "Left Shoulder", da = "Venstre Skulder", by = "claude-sonnet-5-5" }
+L.RIGHTSHOULDERSLOT = { en = "Right Shoulder", da = "Højre Skulder", by = "claude-sonnet-5-5" }

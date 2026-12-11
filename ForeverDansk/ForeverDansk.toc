@@ -31,6 +31,7 @@ Windows/MailFrame.lua
 Windows/FriendsFrame.lua
 Windows/SocialUI.lua
 Windows/Professions.lua
+Windows/Collections.lua
 Windows/QuestLog.lua
 Windows/TrainerFrame.lua
 Windows/TradeFrame.lua
