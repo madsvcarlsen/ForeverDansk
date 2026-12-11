@@ -201,7 +201,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Inscription | Indskrift | |
 | Skyriding | Himmelridning | |
 | Companion | Følgesvend | |
-| Felguard | Felvagt | |
+| Felguard | Fælvagt | |
+| Fel | Fæl | Also in compounds: Fælild, Fæljæger, Fælenergi, Fælvitalitet. English names that stay as written keep Fel. |
 | Avoidance | Undgåelse | Dodge er Undvigelse |
 | Whelpling | Dragehvalp | |
 | Beacon of Light | Lysets Fyrtårn | |

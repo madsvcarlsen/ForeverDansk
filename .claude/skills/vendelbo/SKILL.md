@@ -51,6 +51,7 @@ The user hears the dialect in game and reports forms that sound wrong. Each find
 - nd > j does not cross a compound or prefix boundary: Gendanner = gen + danner → Jendanner.
 - Words that look like a word-list word without being one keep their own form: vandre and forvandle are not vand.
 - NPC ranks and roles are translated (Malmsøger, not Prospektør).
+- The genitive and the suffixed article are dialect too, by the noun's gender (R16, R19, R34): masculine -i / -is (præstens → præjstis, Naturens → Naturis), feminine -en / -ens, neuter -e / -es (husets → huvses), definite plural -en / -ern (pigerne → pigern). The gender comes from `data/vendelbo_gender.tsv` and the compound's last part; -hed and -dom are feminine; otherwise masculine. Participles in -et (pakket) and Latin -ens words (intelligens, licens) are not definite forms. A new word on -en, -ens, -et, -ets, -ene or -erne gets these endings in review.
 - Every word gets dialect, UI terms included; leave a word standard only when it is a name or an English game word. "No rule matched" is not a reason: check every rule, the vowel rules included, against every word.
 
 ## Rules and words
@@ -63,7 +64,7 @@ Decisions the sources and the user made:
 - -ig, -igt, -lig, -ligt end in -i, -li (muligt → muli); sigt and krig keep their ending.
 - "mens du spiser" is "mæn do eer" (æde, printed by Jensen); the present tense of spise is not printed anywhere.
 - det is de; dæ is der. vil is wel; wil is the past tense.
-- The article and possessives follow the noun's gender (R17, R21): et, mit, dit, sit are jet, met, det, set; den is dæj; mine, dine, sine are min, din, sin. en, min, din and sin take jej/jæn/jet, mej/min/met, dej/din/det, sej/sin/set by the gender of the noun after them. The suffixed article stays as written.
+- The article and possessives follow the noun's gender (R17, R21): et, mit, dit, sit are jet, met, det, set; den is dæj; mine, dine, sine are min, din, sin. en, min, din and sin take jej/jæn/jet, mej/min/met, dej/din/det, sej/sin/set by the gender of the noun after them. The suffixed article follows the gender too (see the findings).
 - Present participles end in -i (R27: stående → stoi, levende → lævi), adjectives and nouns from participles too (følgende → følgi). Words where -ende is not a participle (fjende, sende, hende, følgesvende) keep it through keep rules in the endings table.
 - The user wants dialect on every string, including UI terms: a word without a source form gets the sound rules rather than staying standard Danish.
 

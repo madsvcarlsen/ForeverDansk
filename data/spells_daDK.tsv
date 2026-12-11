@@ -41,7 +41,7 @@ name	Critical Mass	Kritisk Masse	unknown
 name	Dampen Magic	Dæmp Magi	unknown
 name	Evocation	Påkaldelse	unknown
 name	Expanded Intellect	Udvidet Intelligens	unknown
-name	Felfire	Felild	unknown
+name	Felfire	Fælild	unknown
 name	Fire Blast	Ildstød	unknown
 name	Fire Power	Ildkraft	unknown
 name	Fire Vulnerability	Ildsårbarhed	unknown
@@ -2002,10 +2002,10 @@ name	Emberstorm	Gløderstorm	unknown
 name	Explorer Imp	Udforskersmådjævel	unknown
 name	Eye of Kilrogg	Kilroggs Øje	unknown
 name	Fear	Frygt	unknown
-name	Fel Armor	Felrustning	unknown
-name	Fel Concentration	Felkoncentration	unknown
-name	Fel Domination	Felherredømme	unknown
-name	Fel Vitality	Felvitalitet	unknown
+name	Fel Armor	Fælrustning	unknown
+name	Fel Concentration	Fælkoncentration	unknown
+name	Fel Domination	Fælherredømme	unknown
+name	Fel Vitality	Fælvitalitet	unknown
 name	Grim Reach	Grum Rækkevidde	unknown
 name	Grimoire of Synergy	Synergiens Trolddomsbog	unknown
 name	Health Funnel	Livstragt	unknown
@@ -2063,7 +2063,7 @@ name	Soul Harvest	Sjælehøst	unknown
 name	Soul Link	Sjælebånd	unknown
 name	Soul Siphon	Sjælehævert	unknown
 name	Subjugate Demon	Undertving Dæmon	unknown
-name	Summon Felhunter	Tilkald Feljæger	unknown
+name	Summon Felhunter	Tilkald Fæljæger	unknown
 name	Summon Imp	Tilkald Smådjævel	unknown
 name	Summon Incubus	Tilkald Inkubus	unknown
 name	Summon Succubus	Tilkald Sukkubus	unknown
@@ -2147,11 +2147,11 @@ text	Horrified.	Rædselsslagen.	unknown
 text	Howl, causing {1} enemies within {2} yds to flee in terror for {3}.  Damage caused may interrupt the effect.	Hyler, så {1} fjender inden for {2} meter flygter i rædsel i {3}.  Skade kan afbryde effekten.	unknown
 text	Ignites a target that is already afflicted by your Immolate spell, dealing {1} Fire damage and consuming your Immolate effect.	Antænder et mål, der allerede er ramt af din Offerbrand, gør {1} Ildskade og opbruger din Offerbrand-effekt.	unknown
 text	Ignites the area surrounding the caster, causing {1} Fire damage to {2} and {3} Fire damage to all nearby enemies every {4} sec.  Lasts {5}.	Antænder området omkring besværgeren og gør {1} Ildskade på besværgeren selv og {3} Ildskade på alle fjender i nærheden hvert {4}. sek.  Varer {5}.	unknown
-text	Imp, Voidwalker, Succubus, Incubus, and Fellhunter casting time reduced by {1} sec.  Mana cost reduced by {2}%.	Kastetiden for Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Feljæger er sænket med {1} sek.  Manaprisen er sænket med {2}%.	unknown
+text	Imp, Voidwalker, Succubus, Incubus, and Fellhunter casting time reduced by {1} sec.  Mana cost reduced by {2}%.	Kastetiden for Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Fæljæger er sænket med {1} sek.  Manaprisen er sænket med {2}%.	unknown
 text	Improves your chance to hit by {1}% and reduces all threat you generate by {2}%.	Øger din træfsikkerhed med {1}% og sænker al den trussel, du skaber, med {2}%.	unknown
 text	Increases Fire damage done by {1}%.	Øger Ildskaden med {1}%.	unknown
 text	Increases Shadow damage done by {1}%.	Øger Skyggeskaden med {1}%.	unknown
-text	Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by {1}%.	Øger al skade fra dine kæledyr Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Feljæger med {1}%.	unknown
+text	Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by {1}%.	Øger al skade fra dine kæledyr Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Fæljæger med {1}%.	unknown
 text	Increases armor by {1} and increases health regeneration by {2} health per 5 sec.	Øger rustning med {1} og livsregenerering med {2} liv pr. 5 sek.	unknown
 text	Increases armor by {1}, Shadow resistance by {2} and increases health regeneration by {3} health per 5 sec.	Øger rustning med {1}, Skyggemodstand med {2} og livsregenerering med {3} liv pr. 5 sek.	unknown
 text	Increases effect for your next Curse of Weakness or Bane of Agony by {1}%, or your next Curse of Exhaustion by {2}%.	Øger effekten af din næste Svaghedens Forbandelse eller Pinens Bane med {1}% eller af din næste Udmattelsens Forbandelse med {2}%.	unknown
@@ -2175,7 +2175,7 @@ text	Increases the effect of your next Curse of Weakness or Bane of Agony by {1}
 text	Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by {1}%.	Øger virkningen af din Tomrumsvandrers Kval, Fortær Skygger, Offer og Lidelse med {1}%.	unknown
 text	Increases the initial damage of your Immolate spell by {1}% and your Conflagrate spell has a {2}% chance to Daze the target, reducing the target's movement speed by {3}% for {4}.	Øger startskaden fra din Offerbrand med {1}%, og din Storbrand har {2}% chance for at Omtåge målet, så målets bevægelsesfart sænkes med {3}% i {4}.	unknown
 text	Increases the initial damage of your Immolate spell by {1}%.	Øger startskaden fra din Offerbrand med {1}%.	unknown
-text	Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by {1}%, and increases your maximum Mana by {2}%.	Øger det maksimale liv og Mana for din Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Feljæger med {1}% og din maksimale Mana med {2}%.	unknown
+text	Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by {1}%, and increases your maximum Mana by {2}%.	Øger det maksimale liv og Mana for din Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Fæljæger med {1}% og din maksimale Mana med {2}%.	unknown
 text	Increases the range of your Affliction spells by {1}%.	Øger rækkevidden af dine Plagetrolddomme med {1}%.	unknown
 text	Increases the range of your Destruction spells by {1}%.	Øger rækkevidden af dine Ødelæggelsestrolddomme med {1}%.	unknown
 text	Increases the speed reduction of your Curse of Exhaustion by {1}%.	Øger fartnedsættelsen fra din Udmattelsens Forbandelse med {1}%.	unknown
@@ -2203,7 +2203,7 @@ text	Reduces the Attack Speed and Casting Speed penalty of your Subjugate Demon 
 text	Reduces the Mana cost of your Destruction spells by {1}%.	Sænker manaprisen for dine Ødelæggelsestrolddomme med {1}%.	unknown
 text	Reduces the casting time of your Corruption spell by {1} sec and increases the damage it deals by {2}%.	Sænker kastetiden for din Fordærvelse med {1} sek og øger dens skade med {2}%.	unknown
 text	Reduces the casting time of your Imp's Firebolt spell by {1} sec.	Sænker kastetiden for din Smådjævels Ildbolt med {1} sek.	unknown
-text	Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by {1} sec and the Mana cost by {2}%.	Sænker kastetiden for dine tilkaldelsestrolddomme for Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Feljæger med {1} sek og manaprisen med {2}%.	unknown
+text	Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by {1} sec and the Mana cost by {2}%.	Sænker kastetiden for dine tilkaldelsestrolddomme for Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus og Fæljæger med {1} sek og manaprisen med {2}%.	unknown
 text	Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by {1} sec and your Soul Fire spell by {2} sec.	Sænker kastetiden for din Skyggebolt, Offerbrand og Forbrænd med {1} sek og for din Sjæleild med {2} sek.	unknown
 text	Reduces the cooldown of your Succubus' and Incubus' Lash of Pain spell by {1} sec.	Sænker nedkølingen for din Sukkubus' og Inkubus' Smertepisk med {1} sek.	unknown
 text	Reduces the target's movement speed by {1}% for {2}.  Only one Curse per Warlock can be active on any one target.	Sænker målets bevægelsesfart med {1}% i {2}.  Hver Heksemester kan kun have én Forbandelse aktiv på hvert mål.	unknown
@@ -2214,15 +2214,15 @@ text	Speaking Demonic increasing casting time by {1}%.	Taler Dæmonisk, så kast
 text	Strikes fear in the enemy, causing it to run in fear for up to {1}.  Damage caused may interrupt the effect.  Only 1 target can be feared at a time.	Indgyder fjenden frygt, så den flygter i frygt i op til {1}.  Skade kan afbryde effekten.  Kun 1 mål kan være ramt af frygt ad gangen.	unknown
 text	Subjugates the target demon, up to level {1}, forcing it to do your bidding.  While subjugated, the time between the demon's attacks is increased by {2}% and its casting speed is slowed by {3}%.  Lasts up to {4}.  If you repeatedly subjugate the same demon, it will become more difficult to control with each attempt.	Undertvinger den valgte dæmon op til niveau {1} og tvinger den til at adlyde dig.  Mens den er undertvunget, øges tiden mellem dæmonens angreb med {2}%, og dens kastehastighed sænkes med {3}%.  Varer op til {4}.  Undertvinger du den samme dæmon igen og igen, bliver den sværere at styre for hvert forsøg.	unknown
 text	Summon your Explorer Imp. Though it cannot fight, it can travel through portals to explore other worlds and bring back treasures.	Tilkalder din Udforskersmådjævel. Den kan ikke kæmpe, men den kan rejse gennem portaler for at udforske andre verdener og bringe skatte med tilbage.	unknown
-text	Summons a Felhunter under the command of the Warlock.	Tilkalder en Feljæger under Heksemesterens kommando.	unknown
+text	Summons a Felhunter under the command of the Warlock.	Tilkalder en Fæljæger under Heksemesterens kommando.	unknown
 text	Summons a Succubus under the command of the Warlock.	Tilkalder en Sukkubus under Heksemesterens kommando.	unknown
 text	Summons a Voidwalker under the command of the Warlock.	Tilkalder en Tomrumsvandrer under Heksemesterens kommando.	unknown
 text	Summons a meteor from the Twisting Nether, causing {1} Fire damage and stunning all enemy targets in the area for {2}.  An Infernal rises from the crater, under the command of the caster for {3}.  Once control is lost, the Infernal must be Subjugated to maintain control.  Can only be used outdoors.	Tilkalder en meteor fra Twisting Nether, der gør {1} Ildskade og lammer alle fjendtlige mål i området i {2}.  En Infernal rejser sig fra krateret under besværgerens kommando i {3}.  Når kontrollen mistes, skal Infernalen Undertvinges for at bevare kontrollen.  Kan kun bruges udendørs.	unknown
 text	Summons an Eye of Kilrogg and binds your vision to it.  The eye moves quickly but is very fragile.	Tilkalder Kilroggs Øje og binder dit syn til det.  Øjet bevæger sig hurtigt, men er meget skrøbeligt.	unknown
 text	Summons an Imp under the command of the Warlock.	Tilkalder en Smådjævel under Heksemesterens kommando.	unknown
 text	Summons an Incubus under the command of the Warlock.	Tilkalder en Inkubus under Heksemesterens kommando.	unknown
-text	Surge with fel energy, increasing your pet's and your own dodge chance by {1}%, and your chance to critically strike with all attacks by {2}%. Lasts {3}.	Fylder dig med felenergi, så dit kæledyrs og din egen chance for undvigelse øges med {1}%, og din chance for kritisk slag med alle angreb med {2}%. Varer {3}.	unknown
-text	Surrounds the caster with fel energy, increasing spell damage and healing by {1} plus additional spell damage and healing equal to {2}% of your Spirit. In addition, you regain {3}% of your maximum health every 5 sec. Only one type of Armor spell can be active on the Warlock at any time.  Lasts {4}.\n	Omgiver besværgeren med felenergi, der øger trolddomsskade og helbredelse med {1} plus yderligere trolddomsskade og helbredelse svarende til {2}% af din Ånd. Desuden genvinder du {3}% af dit maksimale liv hvert 5. sek. Heksemesteren kan kun have én slags Rustningstrolddom aktiv ad gangen.  Varer {4}.\n	unknown
+text	Surge with fel energy, increasing your pet's and your own dodge chance by {1}%, and your chance to critically strike with all attacks by {2}%. Lasts {3}.	Fylder dig med fælenergi, så dit kæledyrs og din egen chance for undvigelse øges med {1}%, og din chance for kritisk slag med alle angreb med {2}%. Varer {3}.	unknown
+text	Surrounds the caster with fel energy, increasing spell damage and healing by {1} plus additional spell damage and healing equal to {2}% of your Spirit. In addition, you regain {3}% of your maximum health every 5 sec. Only one type of Armor spell can be active on the Warlock at any time.  Lasts {4}.\n	Omgiver besværgeren med fælenergi, der øger trolddomsskade og helbredelse med {1} plus yderligere trolddomsskade og helbredelse svarende til {2}% af din Ånd. Desuden genvinder du {3}% af dit maksimale liv hvert 5. sek. Heksemesteren kan kun have én slags Rustningstrolddom aktiv ad gangen.  Varer {4}.\n	unknown
 text	Taking {1}% of all damage done by the Warlock to other targets.	Tager {1}% af al skade, Heksemesteren gør på andre mål.	unknown
 text	Tears the target apart from within for {1}, inflicting {2} Shadow damage every {3} sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage {4}% faster.	River målet i stykker indefra i {1} og gør {2} Skyggeskade hvert {3}. sek. Mens du kanaliserer, gør dine effekter Livshævert, Fordærvelse og Pinens Bane på målet deres periodiske skade {4}% hurtigere.	unknown
 text	Transferring Life.	Overfører liv.	unknown
@@ -2235,17 +2235,17 @@ text	Transfers {1} health from the target to the caster every {2} sec.  Lasts {3
 text	Underwater Breathing.	Vejrtrækning under vand.	unknown
 text	When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts {1}. The effect is canceled if any Demon is summoned.\n\nImp: Increases your Shadow damage by {2}%.\n\nVoidwalker: Restores {3}% of your total Mana every {4} sec.\n\nSuccubus/Incubus: Increases your Fire damage by {5}%.\n\nFelhunter: Restores {6}% of your total Health every {7} sec.	Når den aktiveres, ofres din tilkaldte Dæmon for at styrke det modsatte aspekt af din kraft, og du får en effekt, der varer {1}. Effekten ophæves, hvis en Dæmon tilkaldes.\n\nSmådjævel: Øger din Skyggeskade med {2}%.\n\nTomrumsvandrer: Gendanner {3}% af din samlede Mana hvert {4}. sek.\n\nSukkubus/Inkubus: Øger din Ildskade med {5}%.\n\nFeljæger: Gendanner {6}% af dit samlede Liv hvert {7}. sek.	unknown
 text	When activated, this ability temporarily grants you a {1}% increase to your maximum health for {2}. After the effect expires, the health is lost. Additionally, while in Metamorphosis, Vengeance causes your wings to slow your falling speed.	Når den aktiveres, giver evnen dig midlertidigt {1}% mere maksimalt liv i {2}. Når effekten udløber, mistes livet igen. Desuden får Hævn dine vinger til at bremse dit fald, mens du er i Metamorfose.	unknown
-text	When active, {1}% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter Demon instead. In addition, both the Demon and the master will inflict {2}% more damage. Lasts as long as the Demon is active.	Mens den er aktiv, tages {1}% af al skade, besværgeren tager, i stedet af din Dæmon (Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus eller Feljæger). Desuden gør både Dæmonen og herren {2}% mere skade. Varer, så længe Dæmonen er aktiv.	unknown
+text	When active, {1}% of all damage taken by the caster is taken by your Imp, Voidwalker, Succubus, Incubus, or Felhunter Demon instead. In addition, both the Demon and the master will inflict {2}% more damage. Lasts as long as the Demon is active.	Mens den er aktiv, tages {1}% af al skade, besværgeren tager, i stedet af din Dæmon (Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus eller Fæljæger). Desuden gør både Dæmonen og herren {2}% mere skade. Varer, så længe Dæmonen er aktiv.	unknown
 text	You and your demon pet gain dodge chance equal to {1}% of your spell critical strike chance each time you deal a critical strike to an enemy, and also both regain {2}% of maximum mana.	Du og dit dæmonkæledyr får chance for undvigelse svarende til {1}% af din chance for kritisk slag med trolddomme, hver gang du laver et kritisk slag mod en fjende, og I genvinder begge {2}% af jeres maksimale mana.	unknown
 text	Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by {1}% for {2}.	Dine kritiske slag med Skyggebolt øger den Skyggeskade, målet tager fra dine angreb, med {1}% i {2}.	unknown
-text	Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by {1} sec and its Mana cost reduced by {2}%.	Din næste tilkaldelsestrolddom for Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus eller Feljæger får kastetiden sænket med {1} sek og manaprisen sænket med {2}%.	unknown
+text	Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by {1} sec and its Mana cost reduced by {2}%.	Din næste tilkaldelsestrolddom for Smådjævel, Tomrumsvandrer, Sukkubus, Inkubus eller Fæljæger får kastetiden sænket med {1} sek og manaprisen sænket med {2}%.	unknown
 text	Your non-periodic critical strikes with your Fire spells increase your Shadow damage done by {1}% for {2}, and your non-periodic critical strikes with your Shadow spells increase your Fire damage done by {3}% for {4}.	Dine ikke-periodiske kritiske slag med Ildtrolddomme øger din Skyggeskade med {1}% i {2}, og dine ikke-periodiske kritiske slag med Skyggetrolddomme øger din Ildskade med {3}% i {4}.	unknown
 text	{1} Shadow damage over {2}.	{1} Skyggeskade over {2}.	unknown
 text	{1} Shadowflame damage every {2} seconds.	{1} Skyggeflammeskade hvert {2}. sekund.	unknown
 name	Burning Shadow	Brændende Skygge	unknown
 name	Defender's Resolve	Forsvarerens Beslutsomhed	unknown
-name	Fel Energy	Felenergi	unknown
-name	Fel Stamina	Feludholdenhed	unknown
+name	Fel Energy	Fælenergi	unknown
+name	Fel Stamina	Fæludholdenhed	unknown
 name	Greater Healthstone	Større Livssten	unknown
 name	Healthstone	Livssten	unknown
 name	Increase Fire Dam	Øg Ildskade	unknown
@@ -2695,7 +2695,7 @@ name	Demonic Pact	Dæmonisk Pagt	unknown
 name	Fire and Brimstone	Ild og Svovl	unknown
 name	Flame	Flamme	unknown
 name	Improved Drains	Forbedrede Dræn	unknown
-name	Improved Felhunter	Forbedret Feljæger	unknown
+name	Improved Felhunter	Forbedret Fæljæger	unknown
 name	Malevolence	Ondsindethed	unknown
 name	Molten Skin	Smeltet Hud	unknown
 name	Pandemic	Pandemi	unknown
@@ -2706,7 +2706,7 @@ text	Hitting an enemy with Conflagrate increases all Shadow damage you deal by {
 text	Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by {1}%.	Øger det drænede Liv, skaden eller den drænede Mana fra dine trolddomme Dræn Liv, Dræn Sjæl og Dræn Mana med {1}%.	unknown
 text	Increases all Fire damage done by {1}%.	Øger al Ildskade med {1}%.	unknown
 text	Increases all Shadow damage done by {1}%.	Øger al Skyggeskade med {1}%.	unknown
-text	Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by {1}%, and reduces the cooldown of its Spell Lock by {2} sec.	Øger din Feljægers sænkning af Angrebskraft fra Besmittet Blod, helbredelsen fra dens Fortær Magi og opdagelsesniveauet for dens Paranoia med {1}% og sænker nedkølingen for dens Trolddomslås med {2} sek.	unknown
+text	Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by {1}%, and reduces the cooldown of its Spell Lock by {2} sec.	Øger din Fæljægers sænkning af Angrebskraft fra Besmittet Blod, helbredelsen fra dens Fortær Magi og opdagelsesniveauet for dens Paranoia med {1}% og sænker nedkølingen for dens Trolddomslås med {2} sek.	unknown
 text	Increases the critical effect chance of your Shadow spells by {1}%.	Øger chancen for kritisk effekt med dine Skyggetrolddomme med {1}%.	unknown
 text	Increases the critical strike chance of your Conflagrate spell by {1}%.	Øger chancen for kritisk slag med din Storbrand med {1}%.	unknown
 text	Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by {1}%.	Øger bonusskaden ved kritisk slag med dine trolddomme Fordærvelse, Pinens Bane, Undergangens Bane, Dræn Sjæl, Dræn Liv, Livshævert og Pinsel med {1}%.	unknown
@@ -2800,7 +2800,7 @@ name	Torment	Plage	unknown
 name	Trickster's Dance	Bedragerens Dans	unknown
 name	Warlock Pet Scaling	Heksemesterkæledyrsskalering	unknown
 name	Web	Spind	unknown
-text	A sweeping attack that does the Felguard's weapon damage plus {1} to the target and his nearest ally.	Et fejende angreb, der gør Felvagtens våbenskade plus {1} på målet og dets nærmeste allierede.	unknown
+text	A sweeping attack that does the Felguard's weapon damage plus {1} to the target and his nearest ally.	Et fejende angreb, der gør Fælvagtens våbenskade plus {1} på målet og dets nærmeste allierede.	unknown
 text	An instant attack that lashes the target, causing {1} Shadow damage.	Et øjeblikkeligt angreb, der pisker målet og gør {1} Skyggeskade.	unknown
 text	Armor increased by {1}.	Rustning øget med {1}.	unknown
 text	Attack speed decreased by {1}%.	Angrebstempo sænket med {1}%.	unknown
@@ -2851,7 +2851,7 @@ text	Increases the damage done by the pet by {1}.	Øger kæledyrets skade med {1
 text	Increases the health of the pet by {1}.	Øger kæledyrets liv med {1}.	unknown
 text	Increases the pet's Spirit by {1}.  Must be trained using beast training.	Øger kæledyrets Ånd med {1}.  Skal læres med dyretræning.	unknown
 text	Increases the pets Resistance to all Magic Schools by {1}.	Øger kæledyrets Modstand mod alle Magiskoler med {1}.	unknown
-text	Increases the stealth detection of all party members within {1} yds of the Felhunter as if they were {2} levels higher.	Øger evnen til at opdage snigende for alle gruppemedlemmer inden for {1} meter af Feljægeren, som om de var {2} niveauer højere.	unknown
+text	Increases the stealth detection of all party members within {1} yds of the Felhunter as if they were {2} levels higher.	Øger evnen til at opdage snigende for alle gruppemedlemmer inden for {1} meter af Fæljægeren, som om de var {2} niveauer højere.	unknown
 text	Increases your pet's chance to Dodge by {1}% and decreases the time between your pet's attacks by {2}% for {3}.	Øger dit kæledyrs chance for at Undvige med {1}% og sænker tiden mellem dit kæledyrs angreb med {2}% i {3}.	unknown
 text	Inflicts {1} Nature damage over {2}. Effect can stack up to 5 times on a single target.	Gør {1} Naturskade over {2}. Effekten kan stables op til 5 gange på et enkelt mål.	unknown
 text	Invisible.	Usynlig.	unknown
@@ -2860,7 +2860,7 @@ text	Max Health increased by {1}%.	Maksimalt Liv øget med {1}%.	unknown
 text	Movement slowed by {1}%. {2} Bleed damage every {3} sec.	Bevægelsen er bremset med {1}%. {2} Blødningsskade hvert {3}. sek.	unknown
 text	Party members within {1} yards receive an extra {2} damage to their next Physical attack.  Lasts {3}.	Gruppemedlemmer inden for {1} meter gør {2} ekstra skade med deres næste Fysiske angreb.  Varer {3}.	unknown
 text	Pinches an enemy's legs for {1} damage and reduces movement speed by {2}% for {3}.	Kniber en fjende i benene for {1} skade og sænker bevægelsesfarten med {2}% i {3}.	unknown
-text	Purges {1} harmful magic {2} from a friend or {3} beneficial magic {4} from an enemy.  If an effect is devoured, the Felhunter will be healed for {5}.	Renser {1} skadelig magisk effekt fra en ven eller {3} gavnlig magisk effekt fra en fjende.  Hvis en effekt bliver opslugt, helbredes Feljægeren for {5}.	unknown
+text	Purges {1} harmful magic {2} from a friend or {3} beneficial magic {4} from an enemy.  If an effect is devoured, the Felhunter will be healed for {5}.	Renser {1} skadelig magisk effekt fra en ven eller {3} gavnlig magisk effekt fra en fjende.  Hvis en effekt bliver opslugt, helbredes Fæljægeren for {5}.	unknown
 text	Puts your pet in stealth mode, but slows its movement speed by {1}%. The first attack from stealth receives a {2}% bonus to damage.  Lasts until cancelled.	Sætter dit kæledyr i snigetilstand, men sænker dets bevægelsesfart med {1}%. Det første angreb fra snigen gør {2}% mere skade.  Varer, til den annulleres.	unknown
 text	Puts your pet in stealth mode, but slows its movement to {1}% of normal. The first attack from stealth receives a {2}% bonus to damage.  Lasts until cancelled.	Sætter dit kæledyr i snigetilstand, men sænker dets bevægelse til {1}% af det normale. Det første angreb fra snigen gør {2}% mere skade.  Varer, til den annulleres.	unknown
 text	Reduces all damage your pet takes by {1}% and increases the time between your pet's attacks by {2}%, but deals more damage with each attack. Lasts {3}.	Sænker al skade, dit kæledyr tager, med {1}% og øger tiden mellem dit kæledyrs angreb med {2}%, men det gør mere skade med hvert angreb. Varer {3}.	unknown
@@ -2883,13 +2883,13 @@ text	Stealthed.\nMovement speed slowed by {1}%.	Sniger.\nBevægelsesfart sænket
 text	Surrounds the target in a shield of fire.  Every strike against the target causes {1} Fire damage to the attacker.  Lasts {2}.  Your pet cannot cast Fire Shield on itself.	Omgiver målet med et skjold af ild.  Hvert slag mod målet gør {1} Ildskade på angriberen.  Varer {2}.  Dit kæledyr kan ikke kaste Ildskjold på sig selv.	unknown
 text	Surrounds the target in a shield of fire. Every strike against the target causes {1} Fire damage to the attacker. Lasts {2}.  Your pet cannot cast Fire Shield on itself.	Omgiver målet med et skjold af ild. Hvert slag mod målet gør {1} Ildskade på angriberen. Varer {2}.  Dit kæledyr kan ikke kaste Ildskjold på sig selv.	unknown
 text	Swipe {1} nearby enemies, inflicting {2} damage.\n	Fejer {1} fjender i nærheden og gør {2} skade.\n	unknown
-text	Taints the Felhunter's blood for {1}.  When the Felhunter is hit with a melee attack, the attacker will lose {2} melee attack power for {3}.  Stacks up to 5 times on a single target.	Besmitter Feljægerens blod i {1}.  Når Feljægeren rammes af et nærkampsangreb, mister angriberen {2} angrebskraft i nærkamp i {3}.  Stables op til 5 gange på et enkelt mål.	unknown
+text	Taints the Felhunter's blood for {1}.  When the Felhunter is hit with a melee attack, the attacker will lose {2} melee attack power for {3}.  Stacks up to 5 times on a single target.	Besmitter Fæljægerens blod i {1}.  Når Fæljægeren rammes af et nærkampsangreb, mister angriberen {2} angrebskraft i nærkamp i {3}.  Stables op til 5 gange på et enkelt mål.	unknown
 text	Taunt the target, increasing the likelihood the creature will focus attacks on you.	Udfordrer målet og øger sandsynligheden for, at væsnet retter sine angreb mod dig.	unknown
 text	Taunts all enemies within {1} yards, increasing the chance that they will attack the Voidwalker.	Udfordrer alle fjender inden for {1} meter og øger chancen for, at de angriber Tomrumsvandreren.	unknown
 text	Taunts all enemies within {1} yards, increasing the chance that they will attack the Voidwalker.  More effective than Suffering (Rank 1).	Udfordrer alle fjender inden for {1} meter og øger chancen for, at de angriber Tomrumsvandreren.  Mere effektiv end Lidelse (Rang 1).	unknown
 text	Taunts all enemies within {1} yards, increasing the chance that they will attack the Voidwalker.  More effective than Suffering (Rank 2).	Udfordrer alle fjender inden for {1} meter og øger chancen for, at de angriber Tomrumsvandreren.  Mere effektiv end Lidelse (Rang 2).	unknown
 text	Taunts all enemies within {1} yards, increasing the chance that they will attack the Voidwalker.  More effective than Suffering (Rank 3).	Udfordrer alle fjender inden for {1} meter og øger chancen for, at de angriber Tomrumsvandreren.  Mere effektiv end Lidelse (Rang 3).	unknown
-text	Taunts the creature, increasing the chance that it will attack the Felguard.	Udfordrer væsnet og øger chancen for, at det angriber Felvagten.	unknown
+text	Taunts the creature, increasing the chance that it will attack the Felguard.	Udfordrer væsnet og øger chancen for, at det angriber Fælvagten.	unknown
 text	Taunts the creature, increasing the chance that it will attack the Voidwalker.	Udfordrer væsnet og øger chancen for, at det angriber Tomrumsvandreren.	unknown
 text	Taunts the creature, increasing the chance that it will attack the Voidwalker.  More effective than Torment (Rank 1).	Udfordrer væsnet og øger chancen for, at det angriber Tomrumsvandreren.  Mere effektiv end Plage (Rang 1).	unknown
 text	Taunts the creature, increasing the chance that it will attack the Voidwalker.  More effective than Torment (Rank 2).	Udfordrer væsnet og øger chancen for, at det angriber Tomrumsvandreren.  Mere effektiv end Plage (Rang 2).	unknown
@@ -3059,7 +3059,7 @@ name	Summon Elven Wisp	Tilkald Elverirlys	unknown
 name	Summon Emerald Whelpling	Tilkald Smaragdgrøn Dragehvalp	unknown
 name	Summon Excitable Slime	Tilkald Pirrelig Slim	unknown
 name	Summon Farm Chicken	Tilkald Gårdhøne	unknown
-name	Summon Felsteed	Tilkald Felganger	unknown
+name	Summon Felsteed	Tilkald Fælganger	unknown
 name	Summon Flawless Blue Qiraji Battle Tank	Tilkald Fejlfri Blå Qirajikampvogn	unknown
 name	Summon Flawless Green Qiraji Battle Tank	Tilkald Fejlfri Grøn Qirajikampvogn	unknown
 name	Summon Flawless Red Qiraji Battle Tank	Tilkald Fejlfri Rød Qirajikampvogn	unknown
@@ -3269,7 +3269,7 @@ text	Summon Climhazzard, Mount of the High Commander.  Speed is increased by {1}
 text	Summons a Bitter Baitling.	Tilkalder en Bitter Madding.	unknown
 text	Summons a Charger, which serves as a mount.	Tilkalder en Stridshest, der tjener som mount.	madsvcarlsen
 text	Summons a Dreadsteed, which serves as a mount for the caster.	Tilkalder en Rædselsganger, der tjener som mount for besværgeren.	madsvcarlsen
-text	Summons a Felsteed, which serves as a mount for the caster.	Tilkalder en Felganger, der tjener som mount for besværgeren.	madsvcarlsen
+text	Summons a Felsteed, which serves as a mount for the caster.	Tilkalder en Fælganger, der tjener som mount for besværgeren.	madsvcarlsen
 text	Summons a Forsaken Charger, which serves as a mount.	Tilkalder De Forladtes Stridshest, der tjener som mount.	madsvcarlsen
 text	Summons a Trainee's Outrider Wolf. Only usable in Ashenvale.	Tilkalder en Lærlings Forriderulv. Kan kun bruges i Askdal.	madsvcarlsen
 text	Summons a Trainee's Sentinel Nightsaber. Only usable in Ashenvale.	Tilkalder en Lærlings Skildvagtnatsabel. Kan kun bruges i Askdal.	madsvcarlsen
@@ -3470,7 +3470,7 @@ name	Engrave Bracers - Rewind Time	Indgravér Armskinner - Spol Tiden Tilbage	un
 name	Engrave Bracers - Riptide	Indgravér Armskinner - Returstrøm	unknown
 name	Engrave Bracers - Rolling Thunder	Indgravér Armskinner - Rullende Torden	unknown
 name	Engrave Bracers - Static Shock	Indgravér Armskinner - Statisk Chok	unknown
-name	Engrave Bracers - Summon Felguard	Indgravér Armskinner - Tilkald Felvagt	unknown
+name	Engrave Bracers - Summon Felguard	Indgravér Armskinner - Tilkald Fælvagt	unknown
 name	Engrave Bracers - Surge of Light	Indgravér Armskinner - Lysbølge	unknown
 name	Engrave Bracers - Sword and Board	Indgravér Armskinner - Sværd og Skjold	unknown
 name	Engrave Bracers - T.N.T.	Indgravér Armskinner - T.N.T.	unknown
@@ -4008,7 +4008,7 @@ text	Reduces the chance for your attacks to be dodged or parried by {1}%.	Sænke
 text	Reduces the cooldown of Counterspell by {1} sec.	Sænker nedkølingen for Modtrolddom med {1} sek.	unknown
 text	Reduces the cooldown of Grounding Totem by {1} sec.	Sænker nedkølingen for Jordingstotem med {1} sek.	unknown
 text	Reduces the cooldown of your Fade ability by {1} sec.	Sænker nedkølingen for din evne Fortoning med {1} sek.	unknown
-text	Reduces the cooldown of your Felguard's Cleave spell by {1} sec.	Sænker nedkølingen for din Felvagts Kløvning med {1} sek.	unknown
+text	Reduces the cooldown of your Felguard's Cleave spell by {1} sec.	Sænker nedkølingen for din Fælvagts Kløvning med {1} sek.	unknown
 text	Reduces the cooldown of your Shifting Power ability by {1} sec.	Sænker nedkølingen for din evne Skiftekraft med {1} sek.	unknown
 text	Reduces the cooldown of your Swift Judgement talent by {1} sec.	Sænker nedkølingen for dit talent Hastig Dom med {1} sek.	madsvcarlsen
 text	Reduces the cooldown of your Swiftmend spell by {1} sec.	Sænker nedkølingen for din Hastheling med {1} sek.	madsvcarlsen
@@ -4083,7 +4083,7 @@ text	Thrown attacks explode on impact, causing {1} Fire damage to nearby enemies
 text	Unable to be tracked.	Kan ikke spores.	unknown
 text	Underwater Breath lasts {1}% longer than normal.	Vejrtrækning under vand varer {1}% længere end normalt.	unknown
 text	Underwater breath lasts {1}% longer than normal.	Vejrtrækning under vand varer {1}% længere end normalt.	unknown
-text	Wards the bearer against the fel glamours surrounding Demon Fall Canyon.	Beskytter bæreren mod de felblændværker, der omgiver Demon Fall Canyon.	unknown
+text	Wards the bearer against the fel glamours surrounding Demon Fall Canyon.	Beskytter bæreren mod de fælblændværker, der omgiver Demon Fall Canyon.	unknown
 text	Water breathing lasts {1}% longer than normal.	Vejrtrækning under vand varer {1}% længere end normalt.	unknown
 text	When Improved Scorch is talented, targets hit by your Blast Wave will also have {1} stacks of Fire Vulnerability applied to them.	Når Forbedret Svidning er valgt som talent, får mål ramt af din Trykbølge også {1} stakke Ildsårbarhed.	unknown
 text	When damaged, has a chance to grant you {1} armor for {2}.	Når du tager skade, er der en chance for, at du får {1} rustning i {2}.	unknown
@@ -4489,7 +4489,7 @@ text	Bury at Marla's Grave.	Begrav ved Marla's Grave.	unknown
 text	Call a Sentinel to monitor an area.	Kald en Sentinel til at overvåge et område.	unknown
 text	Call down a pillar of fire, burning all enemies within the area for {1} Fire damage and an additional {2} Fire damage every {3} for {4}.	Kald en ildsøjle ned, der brænder alle fjender i området for {1} Ildskade og yderligere {2} Ildskade hvert {3} i {4}.	unknown
 text	Call forth Timbermaw reinforcements to face Prince Halanox.	Kald Timbermaw-forstærkninger frem mod Prince Halanox.	unknown
-text	Call forth a felhunter using the summoning circle.	Kald en feljæger frem med tilkaldelsescirklen.	unknown
+text	Call forth a felhunter using the summoning circle.	Kald en fæljæger frem med tilkaldelsescirklen.	unknown
 text	Call forth a succubus using the summoning circle.	Kald en sukkubus frem med tilkaldelsescirklen.	unknown
 text	Call forth a voidwalker using the summoning circle.	Kald en tomrumsvandrer frem med tilkaldelsescirklen.	unknown
 text	Call forth an incubus using the summoning circle.	Kald en inkubus frem med tilkaldelsescirklen.	unknown
@@ -4547,8 +4547,8 @@ text	Clean up a stink bomb found in Southshore.	Ryd op efter en stinkbombe funde
 text	Cleans your weapon. Removing all temporary enchants. Good as new!	Renser dit våben. Fjerner alle midlertidige fortryllelser. Så godt som nyt!	unknown
 text	Cloaks the user in a stealth field for up to {1}. Cannot be used in combat. The field lasts for up to {2} sec after moving.	Indhyller brugeren i et snigefelt i op til {1}. Kan ikke bruges i kamp. Feltet varer i op til {2} sek, efter at du har bevæget dig.	unknown
 text	Close Demon Portals.	Luk Dæmonportaler.	unknown
-text	Close a targeted Fel portal. May draw unwanted attention from the other side.	Luk en valgt Felportal. Kan tiltrække uønsket opmærksomhed fra den anden side.	unknown
-text	Close a targeted small Fel portal. May draw unwanted attention from the other side.	Luk en valgt lille Felportal. Kan tiltrække uønsket opmærksomhed fra den anden side.	unknown
+text	Close a targeted Fel portal. May draw unwanted attention from the other side.	Luk en valgt Fælportal. Kan tiltrække uønsket opmærksomhed fra den anden side.	unknown
+text	Close a targeted small Fel portal. May draw unwanted attention from the other side.	Luk en valgt lille Fælportal. Kan tiltrække uønsket opmærksomhed fra den anden side.	unknown
 text	Coat in ichor.	Dæk med ikor.	unknown
 text	Coats a sword or dagger with poison that lasts for 30 minutes.\nEach strike has a chance of poisoning the enemy which instantly inflicts 10-30 damage.	Dækker et sværd eller en dolk med gift, der varer i 30 minutter.\nHvert slag har en chance for at forgifte fjenden, som straks tager 10-30 skade.	unknown
 text	Coats a weapon with poison that lasts for 30 minutes. Each strike has a {1}% chance of poisoning the enemy for {2} Nature damage over {3} and causing the enemy to take {4}% increased Arcane, Fire, Frost, Nature, and Shadow damage.  Stacks up to {5} times on a single target.\n\nOccult Poison counts as Deadly Poison and benefits from all talents and effects that trigger from or modify Deadly Poison.\n	Dækker et våben med gift, der varer i 30 minutter. Hvert slag har {1}% chance for at forgifte fjenden for {2} Naturskade over {3} og få fjenden til at tage {4}% øget Arkan-, Ild-, Frost-, Natur- og Skyggeskade.  Stables op til {5} gange på et enkelt mål.\n\nOccult Poison tæller som Dødelig Gift og får gavn af alle talenter og effekter, der udløses af eller ændrer Dødelig Gift.\n	unknown
@@ -4768,7 +4768,7 @@ text	Cremate the target for {1} Fire damage.	Forbrænder målet for {1} Ildskade
 text	Cripples the target, reducing movement speed by {1}%, increasing time between melee attacks by {2}% and increasing time between ranged attacks by {3}%.  Lasts {4}.	Krøbler målet, så bevægelsesfarten sænkes med {1}%, tiden mellem nærkampsangreb øges med {2}%, og tiden mellem angreb med skydevåben øges med {3}%.  Varer {4}.	unknown
 text	Crush the orb, increasing the amount of lesser deathstones absorbed from Kel'Thuzad's minions by {1}% for {2}.	Knuser kuglen, så mængden af mindre dødssten, der opsuges fra Kel'Thuzads håndlangere, øges med {1}% i {2}.	unknown
 text	Cure a creature of Satyr corruption.	Helbreder et væsen for satyrfordærvelse.	unknown
-text	Cure a sickly animal afflicted by fel taint.	Helbreder et sygt dyr, der er ramt af felbesmittelse.	unknown
+text	Cure a sickly animal afflicted by fel taint.	Helbreder et sygt dyr, der er ramt af fælbesmittelse.	unknown
 text	Cure a sickly animal afflicted by the taint of poisoning.	Helbreder et sygt dyr, der er ramt af giftbesmittelse.	unknown
 text	Cure for the Touch of Zanzil.	Kur mod Touch of Zanzil.	unknown
 text	Cures diseases and neutralizes poisons up to level 35.	Helbreder sygdomme og neutraliserer gifte op til niveau 35.	unknown
@@ -4902,7 +4902,7 @@ text	Emit a high-pitched sonar frequency.	Udsender en højfrekvent sonarlyd.	unk
 text	Emits a short blast of sound that can only be heard by animals, beasts, and non-speaking beings.	Udsender et kort lydstød, som kun dyr, bæster og ikke-talende væsner kan høre.	unknown
 text	Empowers Kel'Thuzad and his lieutenants with necromantic energy, granting them increased health and damage. Empowered foes will yield additional rewards upon defeat.\n\nThis effect stacks and lasts for an entire week.	Styrker Kel'Thuzad og hans løjtnanter med nekromantisk energi, så de får mere liv og skade. Styrkede fjender giver ekstra belønninger, når de besejres.\n\nEffekten stables og varer en hel uge.	unknown
 text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell does not affect temporary pets or Subjugated Demons.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker ikke midlertidige kæledyr eller Undertvungne Dæmoner.	unknown
-text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell will only affect an Imp, Succubus, Incubus, Voidwalker, or Felhunter.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker kun en Smådjævel, Sukkubus, Inkubus, Tomrumsvandrer eller Feljæger.	unknown
+text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell will only affect an Imp, Succubus, Incubus, Voidwalker, or Felhunter.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker kun en Smådjævel, Sukkubus, Inkubus, Tomrumsvandrer eller Fæljæger.	unknown
 text	Empty the contents of the leather-bound flask into the shallows of the pool of water inside Deadwood Den.	Tømmer indholdet af den læderindbundne flaske i det lave vand i bassinet inde i Deadwood Den.	unknown
 text	Empty to create a Charm Pouch.	Tømmes for at lave en Charm Pouch.	unknown
 text	Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.	Fortryller et stykke brystrustning, så det har 2% chance pr. træffer for at give dig et skjold, der opsuger 10 skade. Kan ikke ske mere end én gang hvert 5. sek.	unknown
@@ -5363,7 +5363,7 @@ text	Launch a magic severing bolt at the target, dealing {1} Physical damage and
 text	Launches a bolt of frost at the enemy causing {1} Frost damage and slowing movement speed by {2}% for {3}.	Affyrer en frostbolt mod fjenden, der gør {1} Frostskade og sænker bevægelsesfarten med {2}% i {3}.	unknown
 text	Launches a sawblade at the target, inflicting {1} damage and causing them to bleed for {2} damage over {3}.	Affyrer en savklinge mod målet, der gør {1} skade og får det til at bløde for {2} skade over {3}.	unknown
 text	Lay out Cookie's Feast that contains Stamina-boosting food. \n\nRequires a Cooking Fire nearby. All camping features share a cooldown of {1}.	Dækker op til Cookie's Feast med mad, der øger Udholdenhed. \n\nKræver et Madlavningsbål i nærheden. Alle lejrfunktioner deler en nedkøling på {1}.	unknown
-text	Learn Summon Felhunter.	Lær Tilkald Feljæger.	unknown
+text	Learn Summon Felhunter.	Lær Tilkald Fæljæger.	unknown
 text	Learn Summon Imp.	Lær Tilkald Smådjævel.	unknown
 text	Learn Summon Succubus.	Lær Tilkald Sukkubus.	unknown
 text	Learn Summon Voidwalker.	Lær Tilkald Tomrumsvandrer.	unknown
@@ -6190,7 +6190,7 @@ text	Summons a Skeleton that will protect you for {1}.	Tilkalder et Skelet, der 
 text	Summons a Timberling to protect you for {1}.	Tilkalder en Timberling, der beskytter dig i {1}.	unknown
 text	Summons a Vanquished Tentacle to your aid for {1}.	Tilkalder en Vanquished Tentacle, der hjælper dig i {1}.	unknown
 text	Summons a cannon that will fire at enemies in front of it that are attacking you.	Tilkalder en kanon, der skyder på fjender foran den, som angriber dig.	unknown
-text	Summons a guardian felhunter that will protect you for {1}.	Tilkalder en vogtende feljæger, der beskytter dig i {1}.	unknown
+text	Summons a guardian felhunter that will protect you for {1}.	Tilkalder en vogtende fæljæger, der beskytter dig i {1}.	unknown
 text	Summons a mechanical Greench that will protect you for {1}.	Tilkalder en mekanisk Greench, der beskytter dig i {1}.	unknown
 text	Summons a mechanical yeti that will protect you for {1}.	Tilkalder en mekanisk yeti, der beskytter dig i {1}.	unknown
 text	Summons a skeletal hitching post.\n\nParty members may use the post to acquire a Skeletal Steed.\n	Tilkalder en tøjrestolpe af knogler.\n\nGruppemedlemmer kan bruge stolpen til at få en Skeletganger.\n	unknown
@@ -6248,16 +6248,16 @@ text	Teaches Divine Escape (Rank 1).	Lærer Guddommelig Flugt (Rang 1).	unknown
 text	Teaches Ethereal Form (Rank 1).	Lærer Æterisk Ham (Rang 1).	unknown
 text	Teaches Ethereal Form (Rank 2).	Lærer Æterisk Ham (Rang 2).	unknown
 text	Teaches Faerie Fire (Rank 3).	Lærer Feild (Rang 3).	unknown
-text	Teaches Felhunter Devour Magic (Rank 2).	Lærer Feljæger Opslug Magi (Rang 2).	unknown
-text	Teaches Felhunter Devour Magic (Rank 3).	Lærer Feljæger Opslug Magi (Rang 3).	unknown
-text	Teaches Felhunter Devour Magic (Rank 4).	Lærer Feljæger Opslug Magi (Rang 4).	unknown
-text	Teaches Felhunter Paranoia.	Lærer Feljæger Paranoia.	unknown
-text	Teaches Felhunter Spell Lock (Rank 1).	Lærer Feljæger Trolddomslås (Rang 1).	unknown
-text	Teaches Felhunter Spell Lock (Rank 2).	Lærer Feljæger Trolddomslås (Rang 2).	unknown
-text	Teaches Felhunter Tainted Blood (Rank 1).	Lærer Feljæger Besmittet Blod (Rang 1).	unknown
-text	Teaches Felhunter Tainted Blood (Rank 2).	Lærer Feljæger Besmittet Blod (Rang 2).	unknown
-text	Teaches Felhunter Tainted Blood (Rank 3).	Lærer Feljæger Besmittet Blod (Rang 3).	unknown
-text	Teaches Felhunter Tainted Blood (Rank 4).	Lærer Feljæger Besmittet Blod (Rang 4).	unknown
+text	Teaches Felhunter Devour Magic (Rank 2).	Lærer Fæljæger Opslug Magi (Rang 2).	unknown
+text	Teaches Felhunter Devour Magic (Rank 3).	Lærer Fæljæger Opslug Magi (Rang 3).	unknown
+text	Teaches Felhunter Devour Magic (Rank 4).	Lærer Fæljæger Opslug Magi (Rang 4).	unknown
+text	Teaches Felhunter Paranoia.	Lærer Fæljæger Paranoia.	unknown
+text	Teaches Felhunter Spell Lock (Rank 1).	Lærer Fæljæger Trolddomslås (Rang 1).	unknown
+text	Teaches Felhunter Spell Lock (Rank 2).	Lærer Fæljæger Trolddomslås (Rang 2).	unknown
+text	Teaches Felhunter Tainted Blood (Rank 1).	Lærer Fæljæger Besmittet Blod (Rang 1).	unknown
+text	Teaches Felhunter Tainted Blood (Rank 2).	Lærer Fæljæger Besmittet Blod (Rang 2).	unknown
+text	Teaches Felhunter Tainted Blood (Rank 3).	Lærer Fæljæger Besmittet Blod (Rang 3).	unknown
+text	Teaches Felhunter Tainted Blood (Rank 4).	Lærer Fæljæger Besmittet Blod (Rang 4).	unknown
 text	Teaches Fire Resistance.	Lærer Ildmodstand.	unknown
 text	Teaches Frost Shield (Rank 1).	Lærer Frostskjold (Rang 1).	unknown
 text	Teaches Frost Shield (Rank 2).	Lærer Frostskjold (Rang 2).	unknown
@@ -6552,7 +6552,7 @@ text	Use on the Secure Safe in the Lower Vault	Bruges på Secure Safe i Lower Va
 text	Use on the fallen body of Rageclaw.	Bruges på Rageclaws faldne krop.	unknown
 text	Use on the remains of Bael'Gar to capture his fiery essence.	Bruges på Bael'Gars rester for at indfange hans brændende essens.	unknown
 text	Use on unique fish to prepare them in a special way.	Bruges på unikke fisk for at tilberede dem på en særlig måde.	unknown
-text	Use the Concoction of Cleansing on animals that have been experimented on with fel ash.	Brug Concoction of Cleansing på dyr, der er blevet udsat for forsøg med felaske.	unknown
+text	Use the Concoction of Cleansing on animals that have been experimented on with fel ash.	Brug Concoction of Cleansing på dyr, der er blevet udsat for forsøg med fælaske.	unknown
 text	Use the ancient flames created from the branches of Nordassil to heat the blade. 	Brug de ældgamle flammer, der er skabt af Nordassils grene, til at opvarme klingen. 	unknown
 text	Use the blade on the Altar of the Tides.	Brug klingen på Altar of the Tides.	unknown
 text	Use the branch to call an Ancient of War to assist you in fighting Silithids.	Brug grenen til at kalde en Ancient of War, der hjælper dig i kampen mod Silithider.	unknown

@@ -14,7 +14,7 @@ name	Thousand Needles	Tusind Nåle	claude-sonnet-5-5
 name	Duskwood	Skumringsskoven	claude-sonnet-5-5
 name	Silverpine Forest	Sølvfyrskoven	claude-sonnet-5-5
 name	Tirisfal Glades	Tirisfal-lysningerne	claude-sonnet-5-5
-name	Felwood	Fel-skoven	claude-sonnet-5-5
+name	Felwood	Fæl-skoven	claude-sonnet-5-5
 name	Moonglade	Månelysningen	claude-sonnet-5-5
 name	Winterspring	Vinterkilden	claude-sonnet-5-5
 name	Deadwind Pass	Dødevindspasset	claude-sonnet-5-5
@@ -277,11 +277,11 @@ name	Farholde Keep	Farholde-borgen	claude-haiku-5-5
 name	Farm	Gården	claude-haiku-5-5
 name	Featherbeard's Hovel	Featherbeards Hytte	claude-haiku-5-5
 name	Feathermoon Stronghold	Feathermoon-fæstningen	claude-haiku-5-5
-name	Fel Grove	Fel-lunden	claude-haiku-5-5
-name	Fel Rock	Fel-klippen	claude-haiku-5-5
+name	Fel Grove	Fæl-lunden	claude-haiku-5-5
+name	Fel Rock	Fæl-klippen	claude-haiku-5-5
 name	Felblood Scar	Felblood-arret	claude-haiku-5-5
 name	Felfire Hill	Felfire-højen	claude-haiku-5-5
-name	Felpaw Village	Felpote-landsbyen	claude-haiku-5-5
+name	Felpaw Village	Fælpote-landsbyen	claude-haiku-5-5
 name	Felstone Field	Felstone-marken	claude-haiku-5-5
 name	Fenris Isle	Fenris-øen	claude-haiku-5-5
 name	Fenris Keep	Fenris-borgen	claude-haiku-5-5
@@ -1994,7 +1994,7 @@ name	The Everbloom	Evigblomsten	claude-haiku-5-5
 name	The Eye's Overlook	Øjets Udsigtspunkt	claude-haiku-5-5
 name	The Fallen Course	Den Faldne Bane	claude-haiku-5-5
 name	The Fearstalker's Lodge	Fearstalkers Hytte	claude-haiku-5-5
-name	The Fel Breach	Fel-bruddet	claude-haiku-5-5
+name	The Fel Breach	Fæl-bruddet	claude-haiku-5-5
 name	The Firehawk	Ildfalken	claude-haiku-5-5
 name	The Font of Fury	Raseriets Kilde	claude-haiku-5-5
 name	The Font of Night	Nattens Kilde	claude-haiku-5-5

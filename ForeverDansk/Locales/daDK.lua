@@ -10515,7 +10515,7 @@ L.WILL_BE_TRANSMOGRIFIED_HEADER = { en = "To be transmogrified to:", da = "Vil b
 L.TRANSMOGRIFY_TOOLTIP_REVERT = { en = "To be reverted", da = "Skal nulstilles", by = "claude-haiku-5-5" }
 L.ERR_TRANSMOGRIFY_SAME_ITEM = { en = "You cannot transmogrify an item with the same item.", da = "Du kan ikke transmogrificere en genstand med den samme genstand.", by = "claude-haiku-5-5" }
 L.TRANSMOGRIFY = { en = "Transmogrify", da = "Transmogrificer", by = "claude-haiku-5-5" }
-L.POWER_TYPE_FEL_ENERGY = { en = "Fel Energy", da = "Felenergi", by = "claude-haiku-5-5" }
+L.POWER_TYPE_FEL_ENERGY = { en = "Fel Energy", da = "Fælenergi", by = "claude-haiku-5-5" }
 L.SHOW_ALL_ENEMY_DEBUFFS_TEXT = { en = "Show All Enemy Debuffs", da = "Vis alle fjendens svækkelser", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_SHOW_ALL_ENEMY_DEBUFFS = { en = "Show all debuffs on enemy targets instead of just those deemed relevant to you.", da = "Vis alle svækkelser på fjendtlige mål i stedet for kun dem, der er relevante for dig.", by = "claude-haiku-5-5" }
 L.GUILD_NAME_ALERT = { en = "Guild Name Change Alert", da = "Advarsel om ændring af laugsnavn", by = "claude-haiku-5-5" }
@@ -11940,7 +11940,7 @@ L.INVITE_TEAM_MEMBERS = { en = "Invite Team Members", da = "Inviter holdmedlemme
 L.PVP_CURRENT_RATING = { en = "Current Rating:", da = "Nuværende rating:", by = "claude-haiku-5-5" }
 L.PVP_BEST_RATING = { en = "Best Rating: ", da = "Bedste rating:", by = "claude-haiku-5-5" }
 L.PVP_INVITE_TEAM_TOOLTIP = { en = "Right-Click to invite team members", da = "Højreklik for at invitere holdmedlemmer", by = "claude-haiku-5-5" }
-L.POWER_TYPE_FEL_FURY = { en = "Fel Fury", da = "Felraseri", by = "claude-haiku-5-5" }
+L.POWER_TYPE_FEL_FURY = { en = "Fel Fury", da = "Fælraseri", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID8 = { en = "Hidden Cell", da = "Skjult celle", by = "claude-haiku-5-5" }
 L.SPELL_CHARGEUP_TIME = { en = "Current progress: %s", da = "Nuværende fremskridt: %s", by = "claude-haiku-5-5" }
 L.SPELL_CHARGEUP_TIME_DAYS = { en = "Current progress: %d |4day:days;", da = "Nuværende fremskridt: %d |4dag:dage;", by = "claude-haiku-5-5" }
@@ -13508,7 +13508,7 @@ L.TOKEN_CURRENT_AUCTION_VALUE = { en = "Current Auction Value: |cffffffff%s|r|n(
 L.TOKEN_REDEEM_GAME_TIME_BUTTON_LABEL_MINUTES = { en = "2700 Minutes of Game Time", da = "2700 minutters spilletid", by = "claude-haiku-5-5" }
 L.TOKEN_CONFIRM_GAME_TIME_DESCRIPTION_MINUTES = { en = "2700 minutes of game time will be added to your World of Warcraft account.  This game time is nonrefundable.", da = "2700 minutters spilletid lægges til din World of Warcraft-konto. Denne spilletid kan ikke refunderes.", by = "claude-haiku-5-5" }
 L.TOKEN_COMPLETE_GAME_TIME_DESCRIPTION_MINUTES = { en = "2700 minutes of game time will be added to your World of Warcraft account.  You will receive a confirmation email shortly.", da = "2700 minutters spilletid lægges til din World of Warcraft-konto. Du modtager snart en bekræftelsesmail.", by = "claude-haiku-5-5" }
-L.POWER_TYPE_FEL_RADIANCE = { en = "Fel Radiance", da = "Felglans", by = "claude-haiku-5-5" }
+L.POWER_TYPE_FEL_RADIANCE = { en = "Fel Radiance", da = "Fælglans", by = "claude-haiku-5-5" }
 L.TOKEN_REDEEM_GAME_TIME_EXPIRATION_FORMAT_MINUTES = { en = "Current Game Time Remaining: |cffffffff%s|r|nNew Game Time Remaining: |cffffffff%s|r", da = "Aktuel resterende spilletid: |cffffffff%s|r|nNy resterende spilletid: |cffffffff%s|r", by = "claude-haiku-5-5" }
 L.WEEKS_ABBR = { en = "%d |4Week:Weeks;", da = "%d |4uge:uger;", by = "claude-haiku-5-5" }
 L.GARRISON_SHIPYARD_TITLE = { en = "Naval Operations", da = "Flådeoperationer", by = "claude-haiku-5-5" }
@@ -13623,7 +13623,7 @@ L.SPLASH_NEW_6_2_FEATURE2_TITLE = { en = "Garrison Naval Missions", da = "Garnis
 L.SPLASH_NEW_6_2_FEATURE2_DESC = { en = "Construct your Shipyard, build ships, and send them on naval missions.", da = "Opbyg dit værft, byg skibe og send dem på flådemissioner.", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_6_2_RIGHT_TITLE = { en = "Hellfire Citadel", da = "Hellfire Citadel", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_6_2_RIGHT_DESC = { en = "Assault the Iron Horde's seat of power and stop the impending invasion of Azeroth.", da = "Angrib Iron Horde-magtens sæde, og stop den forestående invasion af Azeroth.", by = "claude-haiku-5-5" }
-L.POWER_TYPE_FEL_AMMO = { en = "Felfire Munitions", da = "Felild-ammunition", by = "claude-haiku-5-5" }
+L.POWER_TYPE_FEL_AMMO = { en = "Felfire Munitions", da = "Fælild-ammunition", by = "claude-haiku-5-5" }
 L.GARRISON_SHIP_RENAME_LABEL = { en = "Enter desired name:", da = "Indtast ønsket navn:", by = "claude-haiku-5-5" }
 L.GARRISON_SHIP_RENAME_DEFAULT_LABEL = { en = "Default", da = "Standard", by = "claude-haiku-5-5" }
 L.XREALM_PVP_ALERT = { en = "Your group is now on a PvP realm.", da = "Din gruppe er nu på et PvP-rige.", by = "claude-haiku-5-5" }
@@ -13750,7 +13750,7 @@ L.ARTIFACT_POWER = { en = "Artifact Power", da = "Artefaktkraft", by = "claude-h
 L.RELIC_SLOT_TYPE_IRON = { en = "Iron", da = "Jern", by = "claude-haiku-5-5" }
 L.RELIC_SLOT_TYPE_BLOOD = { en = "Blood", da = "Blod", by = "claude-haiku-5-5" }
 L.RELIC_SLOT_TYPE_SHADOW = { en = "Shadow", da = "Skygge", by = "claude-haiku-5-5" }
-L.RELIC_SLOT_TYPE_FEL = { en = "Fel", da = "Fel", by = "claude-haiku-5-5" }
+L.RELIC_SLOT_TYPE_FEL = { en = "Fel", da = "Fæl", by = "claude-haiku-5-5" }
 L.RELIC_SLOT_TYPE_ARCANE = { en = "Arcane", da = "Arkan", by = "claude-haiku-5-5" }
 L.RELIC_SLOT_TYPE_FROST = { en = "Frost", da = "Frost", by = "claude-haiku-5-5" }
 L.RELIC_SLOT_TYPE_FIRE = { en = "Fire", da = "Ild", by = "claude-haiku-5-5" }
@@ -14665,9 +14665,9 @@ L.CLASS_DEATHKNIGHT_SPELLNAME2 = { en = "Death and Decay", da = "Død og Forfald
 L.CLASS_DEATHKNIGHT_SPELLNAME3 = { en = "Death Grip", da = "Dødsgreb", by = "claude-haiku-5-5" }
 L.CLASS_DEMONHUNTER = { en = "Demon Hunters are a hero class, which means they start at a high level.  Demon Hunters are dark outcasts that use forbidden demonic magic to hunt and kill their enemies.", da = "Dæmonjægere er en heltklasse, hvilket betyder, at de starter på et højt niveau.  Dæmonjægere er mørke udstødte, der bruger forbudt dæmonmagi til at jage og dræbe deres fjender.", by = "claude-haiku-5-5" }
 L.CLASS_DEMONHUNTER_SPELLDESC1 = { en = "Quickly rush forward, burning enemies in your path.", da = "Storm hurtigt frem og brænd fjender på din vej.", by = "claude-haiku-5-5" }
-L.CLASS_DEMONHUNTER_SPELLDESC2 = { en = "Unleash a beam of raw fel magic, incinerating all enemies in front of you.", da = "Slip en stråle af rå fel-magi løs og brænd alle fjender foran dig til aske.", by = "claude-haiku-5-5" }
+L.CLASS_DEMONHUNTER_SPELLDESC2 = { en = "Unleash a beam of raw fel magic, incinerating all enemies in front of you.", da = "Slip en stråle af rå fæl-magi løs og brænd alle fjender foran dig til aske.", by = "claude-haiku-5-5" }
 L.CLASS_DEMONHUNTER_SPELLDESC3 = { en = "Transform into a demon with a leap attack, gaining powerful attacks after landing.", da = "Forvandl dig til en dæmon med et springangreb, og få kraftfulde angreb efter landingen.", by = "claude-haiku-5-5" }
-L.CLASS_DEMONHUNTER_SPELLNAME1 = { en = "Fel Rush", da = "Fel-stormløb", by = "claude-haiku-5-5" }
+L.CLASS_DEMONHUNTER_SPELLNAME1 = { en = "Fel Rush", da = "Fæl-stormløb", by = "claude-haiku-5-5" }
 L.CLASS_DEMONHUNTER_SPELLNAME2 = { en = "Eye Beam", da = "Øjenstråle", by = "claude-haiku-5-5" }
 L.CLASS_DEMONHUNTER_SPELLNAME3 = { en = "Metamorphosis", da = "Metamorfose", by = "claude-haiku-5-5" }
 L.CLASS_DISABLED = { en = "To play this class, choose one of these races:", da = "Hvis du vil spille denne klasse, skal du vælge en af disse racer:", by = "claude-haiku-5-5" }
@@ -15980,7 +15980,7 @@ L.POSTMASTER_PIPE_BROKEN_ISLES = { en = "Broken Isles", da = "Broken Isles", by 
 L.SLASH_API1 = { en = "/api", da = "/api", by = "claude-haiku-5-5" }
 L.SLASH_API2 = { en = "/api", da = "/api", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_329 = { en = "You've reached the maximum number of Artifact Research Notes available.", da = "Du har nået det maksimale antal Artifact Research Notes.", by = "claude-haiku-5-5" }
-L.TOMB_RAID_DRAGON_INFERNAL = { en = "Fel Energy", da = "Fel-energi", by = "claude-haiku-5-5" }
+L.TOMB_RAID_DRAGON_INFERNAL = { en = "Fel Energy", da = "Fæl-energi", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_330 = { en = "You don't have enough Nethershards.", da = "Du har ikke nok Nethershards.", by = "claude-haiku-5-5" }
 L.ERR_COMPLETED_TRANSMOG_SET_S = { en = "You've completed the set %s.", da = "Du har fuldført sættet %s.", by = "claude-haiku-5-5" }
 L.AUTO_ACCEPT_QUICK_JOIN_TEXT = { en = "Auto Accept Quick Join Requests", da = "Accepter hurtig-gruppeanmodninger automatisk", by = "claude-haiku-5-5" }
@@ -16086,7 +16086,7 @@ L.DUNGEON_FLOOR_TOMBRAID2 = { en = "The Abyssal Throne", da = "The Abyssal Thron
 L.DUNGEON_FLOOR_TOMBRAID3 = { en = "Terrace of the Moon", da = "Månens terrasse", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TOMBRAID4 = { en = "The Guardian's Sanctum", da = "Vogterens helligdom", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TOMBRAID5 = { en = "Chamber of the Avatar", da = "Avatarens kammer", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TOMBRAID6 = { en = "Felstorm's Breach", da = "Felstorm's Breach", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TOMBRAID6 = { en = "Felstorm's Breach", da = "Fælstorm's Breach", by = "claude-haiku-5-5" }
 L.SPELL_MAX_CHARGES = { en = "Max %d Charges", da = "Maks. %d ladninger", by = "claude-haiku-5-5" }
 L.CONTRIBUTION_BUTTON_ONLY_WHEN_UNDER_CONSTRUCTION_TOOLTIP = { en = "You can only contribute when the building is under construction.", da = "Du kan kun bidrage, når bygningen er under opførelse.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TOMBRAID7 = { en = "The Twisting Nether", da = "The Twisting Nether", by = "claude-haiku-5-5" }
@@ -22299,7 +22299,7 @@ L["20th_ANNIVERSARY_THEME_01_05"] = { en = "Theme: From Rags to Ragnaros", da = 
 L["20th_ANNIVERSARY_THEME_02_01"] = { en = "Theme: Draenor Drab", da = "Tema: Draenors triste stil", by = "claude-haiku-5-5" }
 L["20th_ANNIVERSARY_THEME_02_02"] = { en = "Theme: Off to the Outlands", da = "Tema: Afsted til Outland", by = "claude-haiku-5-5" }
 L["20th_ANNIVERSARY_THEME_02_03"] = { en = "Theme: Lookin' Grand in Nagrand", da = "Tema: Flot i Nagrand", by = "claude-haiku-5-5" }
-L["20th_ANNIVERSARY_THEME_02_04"] = { en = "Theme: The Fel and the Furious", da = "Tema: Fel og rasende", by = "claude-haiku-5-5" }
+L["20th_ANNIVERSARY_THEME_02_04"] = { en = "Theme: The Fel and the Furious", da = "Tema: Fæl og rasende", by = "claude-haiku-5-5" }
 L["20th_ANNIVERSARY_THEME_02_05"] = { en = "Theme: Warlord", da = "Tema: Krigsherre", by = "claude-haiku-5-5" }
 L.POWER_TYPE_ACID = { en = "Acid Power", da = "Syrekraft", by = "claude-haiku-5-5" }
 L.PROF_CRAFTING_ORDER_TYPE_NPC = { en = "npc", da = "npc", by = "claude-haiku-5-5" }
@@ -23044,7 +23044,7 @@ L.CINEMATIC_SUBTITLES_BACKGROUND_OPTION_DARK = { en = "Dark", da = "Mørk", by =
 L.CINEMATIC_SUBTITLES_BACKGROUND_OPTION_LIGHT = { en = "Light", da = "Lys", by = "claude-haiku-5-5" }
 L.CINEMATIC_SUBTITLES_BACKGROUND_COLOR_OPTION_LABEL = { en = "Subtitles Background", da = "Baggrund for undertekster", by = "claude-haiku-5-5" }
 L.CINEMATIC_SUBTITLES_BACKGROUND_OPACITY_OPTION_LABEL = { en = "Background Opacity", da = "Baggrundens gennemsigtighed", by = "claude-haiku-5-5" }
-L.POWER_TYPE_FEL_INFUSION = { en = "Fel Infusion", da = "Felinfusion", by = "claude-haiku-5-5" }
+L.POWER_TYPE_FEL_INFUSION = { en = "Fel Infusion", da = "Fælinfusion", by = "claude-haiku-5-5" }
 L.UNIT_TELEPORT_TO_HOUSE = { en = "Teleport to House", da = "Teleporter til bolig", by = "claude-haiku-5-5" }
 L.VIDEO_OPTIONS_INTEL_XELL = { en = "Intel XeLL", da = "Intel XeLL", by = "claude-haiku-5-5" }
 L.GUILDCONTROL_DISCORD_SETTINGS = { en = "%s Discord Settings", da = "%s Discord-indstillinger", by = "claude-haiku-5-5" }
@@ -24164,7 +24164,7 @@ L.UNIT_NAMEPLATES_STACK_FRIENDLY_UNITS_TOOLTIP = { en = "Stack nameplates for fr
 L.UNIT_NAMEPLATES_STACK_NONE = { en = "None", da = "Ingen", by = "claude-haiku-5-5" }
 L.EXILESREACH_SKIP_CONFIRM = { en = "You will miss crucial information on how to play the game if you skip Exile's Reach.|n|nAre you sure?", da = "Du går glip af vigtige oplysninger om, hvordan du spiller spillet, hvis du springer Exile's Reach over.|n|nEr du sikker?", by = "claude-haiku-5-5" }
 L.HOUSING_ENDEAVORS_DISABLED = { en = "Endeavors are currently disabled.", da = "Foretagender er deaktiveret lige nu.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_2508 = { en = "You do not have a sufficient mastery of fel magic.", da = "Du har ikke tilstrækkelig beherskelse af fel-magi.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_2508 = { en = "You do not have a sufficient mastery of fel magic.", da = "Du har ikke tilstrækkelig beherskelse af fæl-magi.", by = "claude-haiku-5-5" }
 L.HOUSING_DASHBOARD_NEIGHBORHOOD_FAVOR_LABEL = { en = "House XP", da = "Hus-XP", by = "claude-haiku-5-5" }
 L.RPE_ASSISTED_HIGHLIGHT_TURN_OFF = { en = "Turn Off", da = "Slå fra", by = "claude-haiku-5-5" }
 L.RPE_ASSISTED_HIGHLIGHT_KEEP_ON = { en = "Keep On", da = "Behold", by = "claude-haiku-5-5" }
