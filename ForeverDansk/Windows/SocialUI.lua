@@ -41,14 +41,6 @@ local function translate(region)
   if da and da ~= plain then region:SetText(color and color .. da .. "|r" or da) end
 end
 
--- Every font string under `frame`; runs when the window opens, so its cost is one pass over the window's regions.
-local function sweep(frame)
-  for _, region in ipairs({ frame:GetRegions() }) do
-    if region.GetText then translate(region) end
-  end
-  for _, child in ipairs({ frame:GetChildren() }) do sweep(child) end
-end
-
 local function after(mixin, method, fn)
   if mixin and mixin[method] then hooksecurefunc(mixin, method, fn) end
 end
@@ -83,6 +75,6 @@ ns.onAddOnLoaded("Blizzard_SocialUI", function()
   if not SocialUIFrame then return end
   setup()
   hooksecurefunc(SocialUIFrame, "RefreshTitle", function(self) translate(self:GetTitleText()) end)
-  SocialUIFrame:HookScript("OnShow", sweep)
+  SocialUIFrame:HookScript("OnShow", function(self) ns.sweep(self, translate) end)
   translate(SocialUIFrame:GetTitleText())
 end)

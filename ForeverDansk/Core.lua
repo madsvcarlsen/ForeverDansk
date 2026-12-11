@@ -124,6 +124,15 @@ function ns.translateLabels(frame, translate)
   end
 end
 
+-- Runs `translate` on every font string under `frame`, skipping secure frames, whose text Blizzard may read on a protected path. For a window's fixed text when it opens: one pass over its regions.
+function ns.sweep(frame, translate)
+  if frame.IsProtected and frame:IsProtected() then return end
+  for _, region in ipairs({ frame:GetRegions() }) do
+    if region.GetText then translate(region) end
+  end
+  for _, child in ipairs({ frame:GetChildren() }) do ns.sweep(child, translate) end
+end
+
 local pending = {}
 
 -- Runs fn once the Blizzard addon `name` is loaded, now or on its ADDON_LOADED.

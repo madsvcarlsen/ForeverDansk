@@ -144,6 +144,11 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | last online … ago | sidst online for … siden | |
 | Ignore List / Ignored / Blocked | Ignoreringsliste / Ignoreret / Blokeret | |
 | Broadcast (Battle.net) | Meddelelse | |
+| Apprentice / Journeyman / Expert | Lærling / Svend / Ekspert | håndværksrang, som tysk Lehrling / Geselle / Experte |
+| Artisan / Master / Grand Master | Fagmand / Mester / Stormester | håndværksrang, som tysk Fachmann / Meister / Großmeister |
+| First / Second Profession | Første / Andet Håndværk | |
+| Unlearn (håndværk) | Aflær | |
+| gathering / production profession | indsamlingshåndværk / produktionshåndværk | |
 | Track / Untrack | Spor / Stop Sporing | |
 | Train / Training Points | Træn / Træningspoint | |
 | Attack speed | Angrebstempo | |

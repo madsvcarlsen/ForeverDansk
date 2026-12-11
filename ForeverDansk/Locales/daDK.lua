@@ -883,3 +883,25 @@ L.TRACKER_HEADER_ACHIEVEMENTS = { en = "Achievements", da = "Bedrifter" }
 L.TRACKER_HEADER_OBJECTIVE = { en = "Objectives", da = "Mål" }
 L.TRACKER_HEADER_DUNGEON = { en = "Dungeon", da = "Fangehul" }
 L.TRACKER_HEADER_BONUS_OBJECTIVES = { en = "Bonus Objectives", da = "Bonusmål" }
+
+-- Professions window: book page (K)
+L.TRADE_SKILLS = { en = "Professions", da = "Håndværk", by = "claude-opus-5-5" }
+L.PROFESSIONS_FIRST_PROFESSION = { en = "First Profession", da = "Første Håndværk", by = "claude-opus-5-5" }
+L.PROFESSIONS_SECOND_PROFESSION = { en = "Second Profession", da = "Andet Håndværk", by = "claude-opus-5-5" }
+L.PROFESSIONS_MISSING_PROFESSION = { en = "Visit a profession trainer in a major city to learn a new profession. You may have two professions. You may have any combination of gathering and production professions.", da = "Besøg en håndværkslærer i en storby for at lære et nyt håndværk. Du kan have to håndværk i enhver kombination af indsamlings- og produktionshåndværk.", by = "claude-opus-5-5" }
+L.PROFESSIONS_COOKING = { en = "Cooking", da = "Madlavning", by = "claude-opus-5-5" }
+L.PROFESSIONS_COOKING_MISSING = { en = "Visit a trainer to learn cooking. Cooking lets you learn recipes to create food that heals you out of combat and grants you temporary buffs.", da = "Besøg en lærer for at lære madlavning. Med madlavning lærer du opskrifter på mad, der heler dig uden for kamp og giver midlertidige forstærkninger.", by = "claude-opus-5-5" }
+L.PROFESSIONS_FIRST_AID = { en = "First Aid", da = "Førstehjælp", by = "claude-opus-5-5" }
+L.PROFESSIONS_FIRST_AID_MISSING = { en = "Visit a trainer to learn first aid.  First aid lets you turn cloth into bandages for healing yourself and others.", da = "Besøg en lærer for at lære førstehjælp. Med førstehjælp laver du stof om til bandager, der heler dig selv og andre.", by = "claude-opus-5-5" }
+L.PROFESSIONS_FISHING = { en = "Fishing", da = "Fiskeri", by = "claude-opus-5-5" }
+L.PROFESSIONS_FISHING_MISSING = { en = "Visit a trainer to learn fishing.  Fishing lets you catch fish and other strange things from water.  Fish can be cooked into delicious meals with the Cooking skill.", da = "Besøg en lærer for at lære fiskeri. Med fiskeri fanger du fisk og andre mærkelige ting op af vandet. Fisk kan tilberedes til lækre måltider med madlavning.", by = "claude-opus-5-5" }
+L.PROFESSIONS_HELP_1 = { en = "You can learn two primary professions from trainers found in settlements and cities.\\n\\nOne gathering and one crafting profession is recommended for new players.", da = "Du kan lære to primære håndværk hos lærere i bosættelser og byer.\n\nNye spillere anbefales ét indsamlingshåndværk og ét produktionshåndværk.", by = "claude-opus-5-5" }
+L.PROFESSIONS_HELP_2 = { en = "Everyone can learn these professions.\n\nYou can find trainers for them in some settlements and cities.", da = "Alle kan lære disse håndværk.\n\nDu finder lærere til dem i nogle bosættelser og byer.", by = "claude-opus-5-5" }
+L.UNLEARN_SKILL_TOOLTIP = { en = "Unlearn this profession.", da = "Aflær dette håndværk.", by = "claude-opus-5-5" }
+L.CAP_REACHED_TRIAL = { en = "Free Trial cap reached.", da = "Grænsen for prøveversionen er nået.", by = "claude-opus-5-5" }
+L.APPRENTICE = { en = "Apprentice", da = "Lærling", by = "claude-opus-5-5" }
+L.JOURNEYMAN = { en = "Journeyman", da = "Svend", by = "claude-opus-5-5" }
+L.EXPERT = { en = "Expert", da = "Ekspert", by = "claude-opus-5-5" }
+L.ARTISAN = { en = "Artisan", da = "Fagmand", by = "claude-opus-5-5" }
+L.MASTER = { en = "Master", da = "Mester", by = "claude-opus-5-5" }
+L.GRAND_MASTER = { en = "Grand Master", da = "Stormester", by = "claude-opus-5-5" }

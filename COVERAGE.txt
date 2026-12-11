@@ -9,13 +9,13 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                     9996   166587   6.0%
-Client data                                               9996   100686   9.9%
+TOTAL                                                    10013   166587   6.0%
+Client data                                              10013   100686   9.9%
 Server text                                                  0    65901   0.0%
 
 Translations by author (rows in the translation files):
   unknown                      9645
-  claude-opus-5-5                38
+  claude-opus-5-5                58
 
 Client data (wago.tools, build 1.60.1.71346)
 Achievement.Description_lang                                 0      321   0.0%             no lookup
@@ -97,7 +97,7 @@ GMSurveyAnswers.Answer_lang                                  0       27   0.0%  
 GMSurveyQuestions.Question_lang                              0       25   0.0%             no lookup
 GameObjects.Name_lang                                        0      263   0.0%             no lookup
 GameTips.Text_lang                                           0       71   0.0%             no lookup
-GlobalStrings.TagText_lang                                 674    22389   3.0%             
+GlobalStrings.TagText_lang                                 691    22389   3.1%             
 GroupFinderActivity.FullName_lang                            0       95   0.0%             no lookup
 GroupFinderActivity.ShortName_lang                           0       95   0.0%             no lookup
 GroupFinderActivityGrp.Name_lang                             0        7   0.0%             no lookup
