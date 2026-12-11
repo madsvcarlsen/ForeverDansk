@@ -18,12 +18,15 @@ local BUTTON_TOOLTIP_KEYS = { "TALENT_FRAME_DISCARD_CHANGES_BUTTON_TOOLTIP", "TA
 local translateTooltipLine = ns.translator(TOOLTIP_KEYS)
 
 -- A requirement line ("Spend 5 more |4point:points; in Arcane |4Talent:Talents;") comes from the TraitCond table; the font string resolves the |4 plurals when drawn. Returns true when the line was translated.
+local spendText = "Brug %s point mere på talenter i %s"
+if ns.dialectWord then spendText = ns.dialectWord(spendText) end
+
 local function translateLine(region)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
   local n, tree = text:gsub("|4[^:]*:([^;]*);", "%1"):match("^Spend (%d+) more points? in (.+) Talents?$")
   if n and ns.TREE_NAMES[tree] then
-    region:SetText(("Brug %s point mere på talenter i %s"):format(n, ns.TREE_NAMES[tree]))
+    region:SetText(spendText:format(n, ns.TREE_NAMES[tree]))
     return true
   end
   return translateTooltipLine(region)

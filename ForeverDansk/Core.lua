@@ -21,6 +21,15 @@ function ns.translate(region, map)
   if da then region:SetText(da) return true end
 end
 
+-- The Danish for text found in map, also when Blizzard wraps it in a colour code and adds more after it ("|cff..Guild|r (/5)").
+function ns.colored(text, map)
+  local da = map[text]
+  if da then return da end
+  local color, inner, rest = text:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r.*)$")
+  da = inner and map[inner]
+  if da then return color .. da .. rest end
+end
+
 -- A Lua pattern for text written with the format `fmt`, capturing each value (%s, %d, %.2f, %1$d and the like), and the argument number of each capture.
 -- %d only matches a number, so "%d Charges" does not match an item name like "Large Seaforium Charge".
 local NUMBER = "(%-?[%d,.]+)"
@@ -317,13 +326,13 @@ SlashCmdList.FOREVERDANSK = function(arg)
     ForeverDanskDB = ForeverDanskDB or {}
     if ns.DIALECTS and ns.DIALECTS[dialect] then
       ForeverDanskDB.dialect = dialect
-    elseif dialect == "standard" then
+    elseif dialect == "rigsdansk" or dialect == "standard" then
       ForeverDanskDB.dialect = nil
     else
-      print("ForeverDansk: /fdansk dialekt vendelbo eller /fdansk dialekt standard")
+      print("ForeverDansk: /fdansk dialekt vendelbo eller /fdansk dialekt rigsdansk")
       return
     end
-    print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect or "standard") .. ". Skriv /reload for at skifte.")
+    print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect or "rigsdansk") .. ". Skriv /reload for at skifte.")
     return
   end
   if arg == "windows" then

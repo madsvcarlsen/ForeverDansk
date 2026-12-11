@@ -7,7 +7,7 @@ local map
 local function translate(region)
   local text = region:GetText()
   if text == nil or (issecretvalue and issecretvalue(text)) then return end
-  local da = map[text]
+  local da = ns.colored(text, map)
   if not da or da == text then da = ns.PLACE_NAMES[text] end
   if da then region:SetText(da) end
 end

@@ -2,7 +2,7 @@ WOW_DIR ?= /home/vestgard/Games/battlenet/drive_c/Program Files (x86)/World of W
 ADDONS_DIR = $(WOW_DIR)/Interface/AddOns
 BUILD ?= 1.60.1.71346
 
-.PHONY: check install coverage report windows
+.PHONY: check install coverage report windows vendelbo
 
 check:
 	for t in tests/*_test.lua; do luajit $$t || exit 1; done
@@ -21,3 +21,7 @@ report:
 
 windows:
 	python3 -I tools/windows.py $(BUILD) > ForeverDansk/Windows/WindowKeys.lua
+
+vendelbo:
+	luajit tools/vendelbo.lua
+	python3 -I tools/spells.py vendelbo data/vendelbo_daDK.tsv > ForeverDansk/Locales/VendelboWords.lua

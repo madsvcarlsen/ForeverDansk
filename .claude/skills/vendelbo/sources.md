@@ -235,6 +235,13 @@ Examples: mej' kat 'min kat', mi'n skåw'l 'min skovl', met longkläj 'mit lomme
 
 **R33. Adverb comparison.** (J §746 p. 229.) il' 'ilde': wę'r, wæst; ja'n 'gerne': hel'ər, helst; læŋ' 'længe': læŋər, læŋst; ne'r 'nær': ne'rər, ne'rəst; tit: tijər, tijəst; wal 'vel': be'r 'bedre', bæst.
 
+### 2.7 Genitive
+
+**R34. Genitive -s on nouns, or a possessive pronoun after the noun.** (J §457–462 pp. 161–164; G p. 272.)
+- A noun with no word before it takes -s, as in standard Danish: ma'ns hat 'mandens hat', jæn's hus 'Jens's hus' (J §458 p. 162). Grønborg: Lise Jens 'Lises Jens' beside Jeps Jørgen (G p. 272); Préjstis pus 'præstens pose' (G p. 249).
+- With a word before the noun, a possessive pronoun follows it instead: dæj ma'j hans hat 'den mands hat', dæj ku'n hi'əs hat 'den kones hat' (J §461 p. 163). Adjectives the same: den bitte hans hat 'den lilles hat' (J §525 pp. 183–184).
+- Old -sens forms survive in set phrases: bysens, gårdsens (J §460 pp. 162–163). te + -s only in set phrases: te bjens 'til bens' (J §459 p. 162). Place names take no marker (J §462 p. 164).
+
 ## 3. Word list
 
 Columns: standard Danish | form as printed | source and page | notation (Dania = Jensen's or JO's phonetic script, G = Grønborg's semi-phonetic spelling, T = Thise's ordinary-letter spelling, N = Nielsen's simplified Dania) | readable spelling (derived by the rule in section 4; "—" where no readable form is offered).

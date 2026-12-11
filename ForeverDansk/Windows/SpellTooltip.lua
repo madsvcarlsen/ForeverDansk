@@ -41,6 +41,7 @@ local UNITS = { sec = "sek", secs = "sek", second = "sekund", seconds = "sekunde
 
 local function value(text)
   if UNITS[text] then return UNITS[text] end
+  if ns.PLACE_NAMES and ns.PLACE_NAMES[text] then return ns.PLACE_NAMES[text] end
   return (text:gsub(" to ", " til "):gsub("(%d) sec$", "%1 sek"):gsub("^1 hours?$", "1 time"):gsub("^1 hrs?$", "1 time")
     :gsub("(%d) hours?$", "%1 timer"):gsub("(%d) hrs?$", "%1 timer"))
 end

@@ -27,8 +27,10 @@ local KEYS = {
   "ITEM_REQ_HORDE", "ITEM_SIGNABLE", "ITEM_SPELL_CHARGES", "ITEM_SPELL_KNOWN", "ITEM_VENDOR_STACK_BUY",
 }
 -- A "Use:" line ends with the item's cooldown, "(2 Min Cooldown)".
+-- Forever writes "(1 Hr Cooldown)": ITEM_COOLDOWN_TOTAL with an abbreviated time.
 local COOLDOWN_KEYS = { "ITEM_COOLDOWN_TOTAL_DAYS", "ITEM_COOLDOWN_TOTAL_HOURS", "ITEM_COOLDOWN_TOTAL_MIN",
-  "ITEM_COOLDOWN_TOTAL_SEC" }
+  "ITEM_COOLDOWN_TOTAL_SEC", "ITEM_COOLDOWN_TOTAL" }
+local ABBR_KEYS = { "DAYS_ABBR", "HOURS_ABBR", "MINUTES_ABBR", "SECONDS_ABBR" }
 for _, key in ipairs(COOLDOWN_KEYS) do KEYS[#KEYS + 1] = key end
 -- A line that starts with one of these is followed by a stat line or by spell text, which is client data.
 local PREFIX_KEYS = { "ITEM_SPELL_TRIGGER_ONEQUIP", "ITEM_SPELL_TRIGGER_ONUSE", "ITEM_SPELL_TRIGGER_ONPROC" }
@@ -65,7 +67,8 @@ end
 local translate = ns.translator(KEYS, words)
 local map, formats = ns.lookup(KEYS), ns.formats(KEYS)
 local prefixes = ns.lookup(PREFIX_KEYS)
-local cooldowns = ns.formats(COOLDOWN_KEYS)
+local cooldowns, abbreviations = ns.formats(COOLDOWN_KEYS), ns.formats(ABBR_KEYS)
+local function duration(value) return ns.reformat(value, abbreviations) end
 local speed = ns.lookup({ "SPEED" })[SPEED]
 -- The sell price line is "Sell Price: " followed by coin icons.
 local sellPrice = ns.lookup({ "SELL_PRICE" })[SELL_PRICE]
@@ -88,7 +91,7 @@ local function translateUncached(region)
       local rest = text:sub(#en + 1)
       local space, body = rest:match("^(%s*)(.*)$")
       local head, cooldown = body:match("^(.*) (%([^()]*%))$")
-      cooldown = cooldown and ns.reformat(cooldown, cooldowns)
+      cooldown = cooldown and ns.reformat(cooldown, cooldowns, duration)
       if cooldown then body = head end
       body = map[body] or ns.reformat(body, formats, words) or (ns.describeSpell and ns.describeSpell(body)) or body
       region:SetText(da .. space .. body .. (cooldown and " " .. cooldown or ""))

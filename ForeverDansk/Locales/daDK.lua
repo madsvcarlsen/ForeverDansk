@@ -211,6 +211,7 @@ ns.UNIT_WORDS = {
 -- NPC titles shown as "<Title>" in unit tooltips (client data, not GlobalStrings). shortcut: the common titles only; add titles as they are reported.
 -- A rank word in front of an NPC's own name ("Courier Hammerfall"); the name itself stays.
 ns.NPC_RANKS = {
+  ["Auctioneer"] = "Auktionarius",
   ["Courier"] = "Kurer",
   ["Captain"] = "Kaptajn",
   ["Sergeant"] = "Sergent",
@@ -242,12 +243,19 @@ ns.NPC_RANKS = {
   ["Lord"] = "Herre",
   ["Lady"] = "Frue",
   ["Thief Catcher"] = "Tyvefanger",
+  ["High Explorer"] = "Overudforsker",
+  ["Librarian"] = "Bibliotekar",
+  ["Prospector"] = "Malmsøger",
+  ["Curator"] = "Kurator",
+  ["Advisor"] = "Rådgiver",
+  ["Historian"] = "Historiker",
 }
 
 -- A role word after a place in an NPC's name ("Ironforge Guard" is "Jernsmedjevagt").
 ns.NPC_ROLES = {
   ["Guard"] = "Vagt",
   ["Emissary"] = "Udsending",
+  ["Crier"] = "Udråber",
 }
 
 -- Faction names on an NPC's tooltip; city factions use the place names.
@@ -16845,7 +16853,7 @@ L.COMMUNITIES_CHAT_TAB_TOOLTIP = { en = "Chat", da = "Chat", by = "claude-haiku-
 L.COMMUNITIES_ROSTER_TAB_TOOLTIP = { en = "Roster", da = "Medlemsliste", by = "claude-haiku-5-5" }
 L.COMMUNITIES_GUILD_BENEFITS_TAB_TOOLTIP = { en = "Perks", da = "Fordele", by = "claude-haiku-5-5" }
 L.COMMUNITIES_GUILD_INFO_TAB_TOOLTIP = { en = "Info", da = "Info", by = "claude-haiku-5-5" }
-L.COMMUNITIES_JOIN_COMMUNITY = { en = "Join or Create Community", da = "Deltag eller opret fællesskab", by = "claude-haiku-5-5" }
+L.COMMUNITIES_JOIN_COMMUNITY = { en = "Join or Create Community", da = "Find eller opret et fællesskab", by = "madsvcarlsen" }
 L.WAR_CAMPAIGN_CHAPTER_REWARD_TEXT = { en = "Completing this chapter will reward you with:", da = "Når du fuldfører dette kapitel, belønnes du med:", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLECHANNELS_UNUSED = { en = "Toggle Channels", da = "Skift kanaler", by = "claude-haiku-5-5" }
 L.VOICE_CHAT_CHANNEL_MEMBER_COUNT_ACTIVE = { en = "%d |4player:players; in channel.", da = "%d |4spiller:spillere; i kanalen.", by = "claude-haiku-5-5" }
@@ -25374,7 +25382,7 @@ L.RADIAL_LABEL_SPELLBOOK = { en = "Spellbook", da = "Trolddomsbog", by = "claude
 L.RADIAL_LABEL_EDIT_CROSSBARS = { en = "Edit Crossbar", da = "Rediger krydsbjælke", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_MACROS = { en = "Macros", da = "Makroer", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_SOCIAL = { en = "Social", da = "Socialt", by = "claude-haiku-5-5" }
-L.RADIAL_LABEL_COMMUNITIES = { en = "Guild", da = "Fællesskaber", by = "claude-haiku-5-5" }
+L.RADIAL_LABEL_COMMUNITIES = { en = "Guild", da = "Laug", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_EDIT_RADIALS = { en = "Edit Radials", da = "Rediger radialmenuer", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_FULL_MAP = { en = "Full Map", da = "Fuldt kort", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_SHOP = { en = "Shop", da = "Butik", by = "claude-haiku-5-5" }

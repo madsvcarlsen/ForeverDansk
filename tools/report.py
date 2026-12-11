@@ -538,6 +538,12 @@ def report(build, wanted=None):
         print("%-*s %8d %8d %5.1f%%" % (width, label, n, total, 100.0 * n / max(total, 1)))
     print("%-*s %8d %8d %5.1f%%" % (width, "GlobalStrings in a hooked window", shown[0], shown[1], 100.0 * shown[0] / max(shown[1], 1)))
     print("(A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)")
+    keep = set(open(os.path.join(ROOT, "data", "vendelbo_keep.txt"), encoding="utf-8").read().split())
+    words = [l.rstrip("\n").split("\t") for l in open(os.path.join(ROOT, "data", "vendelbo_daDK.tsv"), encoding="utf-8")]
+    words = [w for w in words if w[0] not in keep]
+    dialect = sum(1 for w in words if w[0] != w[1])
+    print("%-*s %8d %8d %5.1f%%" % (width, "Vendelbomål", dialect, len(words), 100.0 * dialect / max(len(words), 1)))
+    print("(Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)")
     print()
     print("Translations by author (rows in the translation files):")
     for by, n in sorted(AUTHORS.items(), key=lambda a: (-a[1], a[0])):

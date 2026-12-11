@@ -11,6 +11,7 @@ TOOLTIP_ITEM_STAT_SPELL_POWER_INCREASE = "Equip: Increases damage and healing do
 TOOLTIP_ITEM_STAT_CRIT_PERCENT_INCREASE = "Equip: Improves your chance to get a critical strike by %1$.1f%%."
 ITEM_SPELL_TRIGGER_ONUSE, ITEM_COOLDOWN_TOTAL_MIN = "Use:", "(%d Min Cooldown)"
 ITEM_COOLDOWN_TOTAL_HOURS, ITEM_DURATION_DAYS = "(%d |4Hour:Hours; Cooldown)", "Duration: %d |4day:days;"
+ITEM_COOLDOWN_TOTAL, HOURS_ABBR = "(%s Cooldown)", "%d |4Hr:Hr;"
 ITEM_SPELL_CHARGES, ITEM_MIN_SKILL, ITEM_SPELL_KNOWN = "%d |4Charge:Charges;", "Requires %s (%d)", "Already known"
 ITEM_MOD_AXES, ITEM_MOD_FIRE_PENETRATION = "Increases axes skill by %s.", "Increases fire piercing by %s."
 
@@ -60,8 +61,9 @@ get = show({
   { "Potion" }, { "Use: Does something new. (2 Min Cooldown)" }, { "Use: Does something new. (1 Hour Cooldown)" },
   { "Use: Does something new. (3 Hours Cooldown)" }, { "Duration: 1 day" }, { "Duration: 3 days" }, { "1 Charge" },
   { "5 Charges" }, { "Requires Tailoring (150)" }, { "Already known" }, { "Equip: Increases axes skill by 5." },
-  { "Equip: Increases fire piercing by 10." },
+  { "Equip: Increases fire piercing by 10." }, { "Use: Does something new. (1 Hr Cooldown)" },
 })
+assert(get(13, 1) == "Brug: Does something new. (1 t nedkøling)", get(13, 1))
 assert(get(2, 1) == "Brug: Does something new. (2 Min Nedkøling)", get(2, 1))
 assert(get(3, 1) == "Brug: Does something new. (1 Times Nedkøling)", get(3, 1))
 assert(get(4, 1) == "Brug: Does something new. (3 Timers Nedkøling)", get(4, 1))

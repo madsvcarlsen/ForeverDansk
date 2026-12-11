@@ -12,13 +12,15 @@ that Forever most likely sends too, unconfirmed.
 TOTAL                                                    33513   166587  20.1%
 Client data                                              33513   100686  33.3%
 Server text                                                  0    65901   0.0%
-GlobalStrings in a hooked window                          8245    22389  36.8%
+GlobalStrings in a hooked window                          8246    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
+Vendelbomål                                              14206    19758  71.9%
+(Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            28755
-  unknown                      9417
-  madsvcarlsen                  353
+  claude-haiku-5-5            28754
+  unknown                     24724
+  madsvcarlsen                  354
   claude-sonnet-5-5             166
   claude-opus-5-5                54
 

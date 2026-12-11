@@ -50,6 +50,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Growl | Knur | |
 | Gryphon | Grif | |
 | Guild | Laug | |
+| Community | Fællesskab | "Join or Create Community" is "Find eller opret et fællesskab". |
 | Gun | Gevær | Gunsmith: Geværsmed |
 | Haste | Hast | |
 | Health | Liv | Ikke "livspoint" |
@@ -233,6 +234,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Alliance/Horde Auction House | Alliancens/Hordens Auktionshus | |
 | Explorers' League | Udforskerligaen | Explorer = Udforsker |
 | Courier (foran navn) | Kurer | Courier Hammerfall er Kurer Hammerfall |
+| High Explorer / Librarian / Prospector / Curator / Advisor / Historian / Auctioneer (foran navn) | Overudforsker / Bibliotekar / Malmsøger / Kurator / Rådgiver / Historiker / Auktionarius | Prospector Ironband er Malmsøger Ironband |
 | NPC-rang foran navn | Captain = Kaptajn, Sergeant = Sergent, Lieutenant = Løjtnant, Commander = Kommandant, Marshal = Marskal, General = General, Corporal = Korporal, Private = Menig, Footman = Fodsoldat, Scout = Spejder, Deputy = Vicesherif, Mayor = Borgmester, Magistrate = Magistrat, Archmage = Ærkemagiker, Warlord = Krigsherre, Overseer = Opsynsmand, Foreman = Formand, Elder = Ældste, Brother = Broder, Sister = Søster, Father = Fader, Mother = Moder, Apprentice = Lærling, King = Kong, Queen = Dronning, Prince = Prins, Princess = Prinsesse, Lord = Herre, Lady = Frue | |
 | Grunt | Grunt | uændret; udtales på dansk |
 | Honor Points / Rank Points | Ærepoint / Rangpoint | |
@@ -251,6 +253,6 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Desolace | Ødetrøst | |
 | Ashenvale | Askdal | |
 | The Barrens | Barlandet | De Nordlige/Sydlige Barlande |
-| Guard / Emissary (efter sted i NPC-navn) | Vagt / Udsending | sammensat: Jernsmedjevagt, Theramore-udsending (bindestreg efter engelsk navn) |
+| Guard / Emissary / Crier (efter sted i NPC-navn) | Vagt / Udsending / Udråber | sammensat: Jernsmedjevagt, Theramore-udsending (bindestreg efter engelsk navn) |
 | Tabard | Tabard | ikke Våbenkjortel; Fraktionstabard |
 | Damage Done / Healing Done | Skade gjort / Helbredelse gjort | |
