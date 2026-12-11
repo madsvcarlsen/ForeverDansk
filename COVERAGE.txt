@@ -9,17 +9,17 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    33513   166587  20.1%
-Client data                                              33513   100686  33.3%
+TOTAL                                                    35689   166587  21.4%
+Client data                                              35689   100686  35.4%
 Server text                                                  0    65901   0.0%
 GlobalStrings in a hooked window                          8246    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              15089    19793  76.2%
+Vendelbomål                                              15718    20895  75.2%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            28754
-  unknown                     25605
+  claude-haiku-5-5            30722
+  unknown                     26241
   madsvcarlsen                  354
   claude-sonnet-5-5             166
   claude-opus-5-5                54
@@ -158,8 +158,8 @@ SharedString.String_lang                                     0       32   0.0%  
 SkillLine.Description_lang                                  38       42  90.5%             
 SkillLine.DisplayName_lang                                  74      134  55.2%             
 SkillLineCategory.Name_lang                                  7        9  77.8%             
-Spell.AuraDescription_lang                                 674     3647  18.5%             
-Spell.Description_lang                                    4619    10569  43.7%             
+Spell.AuraDescription_lang                                 963     3647  26.4%             
+Spell.Description_lang                                    5089    10569  48.2%             
 Spell.NameSubtext_lang                                      25       80  31.2%             
 SpellCategory.Name_lang                                      0      269   0.0%             no lookup
 SpellDiminish.Name_lang                                      0       12   0.0%             no lookup
@@ -169,7 +169,7 @@ SpellFlyout.Name_lang                                        0       17   0.0%  
 SpellFocusObject.Name_lang                                   0      239   0.0%             no lookup
 SpellItemEnchantment.Name_lang                               0     2032   0.0%             no lookup
 SpellMechanic.StateName_lang                                 0       33   0.0%             no lookup
-SpellName.Name_lang                                       1762    17660  10.0%             
+SpellName.Name_lang                                       3179    17660  18.0%             
 SpellOverrideName.OverrideName_lang                          0        4   0.0%             no lookup
 SpellRange.DisplayNameShort_lang                             0       45   0.0%             no lookup
 SpellRange.DisplayName_lang                                  0       58   0.0%             no lookup

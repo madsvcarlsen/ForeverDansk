@@ -3,6 +3,7 @@ Din Cursed	Dej Cursed
 Din Dæmoniske	Dej Dæmoniske
 Din Foryngelse	Dej Foryngelse
 Din Genvækst	Dej Genvækst
+Din Intelligens	Dej Intelligens
 Din Iron	Dej Iron
 Din Lynbolt	Dej Lynbolt
 Din Mount	Dej Mount
@@ -125,6 +126,7 @@ Din ven	Dej ven
 Din verden	Dej verden
 Din våbenhånd	Dej våbenhånd
 Din væbner	Dej væbner
+Din Ånd	Dej Ånd
 Min Konto	Mej Konto
 Min Nedkøling	Mej Nedkøling
 Min mana	Mej mana
@@ -168,6 +170,7 @@ din Frihedens	dej Frihedens
 din Frosne	dej Frosne
 din Frostbolt	dej Frostbolt
 din Frostildbolt	dej Frostildbolt
+din Frostmodstand	dej Frostmodstand
 din Frostnova	dej Frostnova
 din Frostrustning	dej Frostrustning
 din Frostskade	dej Frostskade
@@ -191,6 +194,7 @@ din Hugormebrod	dej Hugormebrod
 din Hvervbog	dej Hvervbog
 din Hvirvelvind	dej Hvirvelvind
 din Højskriderunge	dej Højskriderunge
+din Ildmodstand	dej Ildmodstand
 din Ildnova	dej Ildnova
 din Ildregn	dej Ildregn
 din Ildskade	dej Ildskade
@@ -256,6 +260,7 @@ din Skamfer	dej Skamfer
 din Skjoldblokering	dej Skjoldblokering
 din Skjoldmur	dej Skjoldmur
 din Skyggebolt	dej Skyggebolt
+din Skyggemagi	dej Skyggemagi
 din Skyggeskade	dej Skyggeskade
 din Slangebrod	dej Slangebrod
 din Smådjævel	dej Smådjævel
@@ -497,6 +502,7 @@ din liste	dej liste
 din livagtige	dej livagtige
 din livsbjælke	dej livsbjælke
 din livskraft	dej livskraft
+din livsregenerering	dej livsregenerering
 din log	dej log
 din lumske græskarling	dej lumske græskarling
 din lydydeevne	dej lydydeevne
@@ -918,4 +924,5 @@ sin skikkelse	sej skikkelse
 sin skyggemagi	sej skyggemagi
 sin tidligere	sej tidligere
 sin underskrift	sej underskrift
+sin vej	sej vej
 sin vugge	sej vugge

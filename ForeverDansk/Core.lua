@@ -190,6 +190,7 @@ end
 
 -- True for a secure frame itself. A parent of a secure frame is protected only implicitly (the second value of IsProtected is false); its own text is safe to change.
 local function isSecure(frame)
+  if frame.IsForbidden and frame:IsForbidden() then return true end
   if not frame.IsProtected then return false end
   local protected, explicit = frame:IsProtected()
   return explicit or (protected and explicit == nil)

@@ -380,7 +380,7 @@ name	Rejuvenation	Foryngelse	unknown
 name	Remove Curse	Fjern Forbandelse	unknown
 name	Revive	Genopliv	unknown
 name	Rip	Sønderrivning	unknown
-name	Savage Fury	Vildt Raseri	unknown
+name	Savage Fury	Vild Furie	unknown
 name	Sharpened Claws	Slebne Kløer	unknown
 name	Shifting Power	Skiftekraft	unknown
 name	Shred	Flænsning	unknown
@@ -399,7 +399,7 @@ name	Swipe	Fejeslag	unknown
 name	Teleport: Moonglade	Teleportér: Moonglade	unknown
 name	Thick Hide	Tyk Hud	unknown
 name	Thorns	Torne	unknown
-name	Tiger's Fury	Tigerens Raseri	unknown
+name	Tiger's Fury	Tigerens Furie	unknown
 name	Track Humanoids	Spor Menneskelignende	unknown
 name	Tranquil Spirit	Fredfyldt Sind	unknown
 name	Tranquility	Sindsro	unknown
@@ -620,7 +620,7 @@ text	Roots the target in place and causes {1} Nature damage over {2}.  Damage ca
 text	Spell damage increased by {1}% of Intellect and mana cost of Arcane Blast increased by {2}%.	Trolddomsskade øget med {1}% af Intelligens, og manaprisen for Arkanstød øget med {2}%.	unknown
 text	Stuns for {1}.	Lammer i {1}.	unknown
 text	Taking {1}% increased damage and {2}% increased spell power coefficient from the caster's next Cone of Cold spell.	Tager {1}% mere skade og {2}% højere trolddomskraftkoefficient fra besværgerens næste Kuldekegle.	unknown
-text	Tiger's Fury now instantly grants you {1} Energy.	Tigerens Raseri giver dig nu straks {1} Energi.	unknown
+text	Tiger's Fury now instantly grants you {1} Energy.	Tigerens Furie giver dig nu straks {1} Energi.	unknown
 text	You bash the target's skull, interrupting spellcasting and preventing any spell in that school from being cast for {1}.	Du knuser målets kranie, så dets trolddom afbrydes, og ingen trolddom fra samme skole kan kastes i {1}.	unknown
 text	Your next Energy ability has its Energy cost reduced by {1}.	Din næste Energievne har sin Energipris sænket med {1}.	unknown
 text	Your next damage or healing spell or offensive ability has its mana, rage or energy cost reduced by {1}%.	Din næste skadende eller helbredende trolddom eller angrebsevne har sin pris i mana, raseri eller energi sænket med {1}%.	unknown
@@ -1198,7 +1198,7 @@ name	Track Hidden	Spor Skjulte	unknown
 name	Track Undead	Spor Udøde	unknown
 name	Tranquilizing Shot	Beroligende Skud	unknown
 name	Trueshot Aura	Fuldtræfferaura	unknown
-name	Unleashed Fury	Udløst Raseri	unknown
+name	Unleashed Fury	Udløst Furie	unknown
 name	Viper Sting	Hugormebrod	unknown
 name	Volley	Salve	unknown
 name	Wing Clip	Vingeklip	unknown
@@ -1389,7 +1389,7 @@ name	Desperate Prayer	Desperat Bøn	unknown
 name	Devouring Plague	Fortærende Pest	unknown
 name	Dispel Magic	Fordriv Magi	unknown
 name	Dispersion	Spredning	unknown
-name	Divine Fury	Guddommeligt Raseri	unknown
+name	Divine Fury	Guddommelig Furie	unknown
 name	Divine Grace	Guddommelig Nåde	unknown
 name	Divine Spirit	Guddommelig Ånd	unknown
 name	Elune's Grace	Elunes Ynde	unknown
@@ -1730,14 +1730,14 @@ name	Improved Flash of Light	Forbedret Lysglimt	unknown
 name	Improved Hammer of Justice	Forbedret Retfærdighedens Hammer	unknown
 name	Improved Judgement	Forbedret Dom	unknown
 name	Improved Retribution Aura	Forbedret Gengældelsesaura	unknown
-name	Improved Righteous Fury	Forbedret Retskaffent Raseri	unknown
-name	Improved Seal of Fury	Forbedret Raseriets Segl	unknown
+name	Improved Righteous Fury	Forbedret Retskaffen Furie	unknown
+name	Improved Seal of Fury	Forbedret Furiens Segl	unknown
 name	Improved Seal of the Crusader	Forbedret Korsfarerens Segl	unknown
 name	Improved Seals	Forbedrede Segl	unknown
 name	Inspiration Exemplar	Inspirationsforbillede	unknown
 name	Judgement	Dom	unknown
 name	Judgement of Command	Befalingens Dom	unknown
-name	Judgement of Fury	Raseriets Dom	unknown
+name	Judgement of Fury	Furiens Dom	unknown
 name	Judgement of Justice	Retfærdighedens Dom	unknown
 name	Judgement of Light	Lysets Dom	unknown
 name	Judgement of Martyrdom	Martyriets Dom	unknown
@@ -1757,12 +1757,12 @@ name	Redemption	Forløsning	unknown
 name	Redoubt	Skanse	unknown
 name	Repentance	Anger	unknown
 name	Retribution Aura	Gengældelsesaura	unknown
-name	Righteous Fury	Retskaffent Raseri	unknown
+name	Righteous Fury	Retskaffen Furie	unknown
 name	Righteous Judgement	Retskaffen Dom	unknown
 name	Sacred Shield	Indviet Skjold	unknown
 name	Sanctified Judgement	Helliget Dom	unknown
 name	Seal of Command	Befalingens Segl	unknown
-name	Seal of Fury	Raseriets Segl	unknown
+name	Seal of Fury	Furiens Segl	unknown
 name	Seal of Justice	Retfærdighedens Segl	unknown
 name	Seal of Light	Lysets Segl	unknown
 name	Seal of Martyrdom	Martyriets Segl	unknown
@@ -1923,17 +1923,17 @@ text	The targeted undead enemy will be compelled to flee for up to {1}.  Damage 
 text	Transfers {1} damage taken per hit to the paladin.	Overfører {1} af den skade, der tages pr. træffer, til paladinen.	unknown
 text	Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect.	Udløser energien fra en Segltrolddom mod en fjende. Bruger ikke Seglet op. Se de enkelte Segl for Dommens effekt.	unknown
 text	Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability.	Udløser energien fra en Segltrolddom mod en fjende. Bruger ikke Seglet op. Se de enkelte Segl for Dommens effekt. Deler ikke nedkøling med din evne Dom.	unknown
-text	When Seal of Fury's shield is fully absorbed, restore {1} Mana, increased by {2}% per level the attacker is above you, up to {3}%.	Når skjoldet fra Raseriets Segl er helt opbrugt, gendannes {1} Mana, øget med {2}% for hvert niveau, angriberen er over dig, op til {3}%.	unknown
+text	When Seal of Fury's shield is fully absorbed, restore {1} Mana, increased by {2}% per level the attacker is above you, up to {3}%.	Når skjoldet fra Furiens Segl er helt opbrugt, gendannes {1} Mana, øget med {2}% for hvert niveau, angriberen er over dig, op til {3}%.	unknown
 text	When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a {1}% critical effect chance.	Når den aktiveres, giver den dit næste Lysglimt, Hellige Lys eller Hellige Chok {1}% chance for kritisk effekt.	unknown
 text	When activated, this ability grants you an absorb shield equal to {1}% of your maximum health for {2}. Applies Forbearance for {3}. Cannot be cast while Forbearance is active.	Når den aktiveres, giver evnen dig et opsugningsskjold svarende til {1}% af dit højeste liv i {2}. Påfører Overbærenhed i {3}. Kan ikke kastes, mens Overbærenhed er aktiv.	unknown
-text	While Righteous Fury is active, all damage taken is reduced by {1}%.	Mens Retskaffent Raseri er aktivt, sænkes al skade, du tager, med {1}%.	unknown
+text	While Righteous Fury is active, all damage taken is reduced by {1}%.	Mens Retskaffen Furie er aktiv, sænkes al skade, du tager, med {1}%.	unknown
 text	You are protected from all physical attacks and spells for {1}, but during that time you cannot attack or use physical abilities yourself.  Applies Forbearance for {2}. Cannot be cast while Forbearance is active.	Du er beskyttet mod alle fysiske angreb og trolddomme i {1}, men kan imens ikke selv angribe eller bruge fysiske evner.  Påfører Overbærenhed i {2}. Kan ikke kastes, mens Overbærenhed er aktiv.	unknown
 text	Your inspiring presence periodically dispels Fear and Sleep effects on nearby party members.	Dit inspirerende nærvær fjerner jævnligt Frygt- og Søvneffekter fra gruppemedlemmer i nærheden.	unknown
 text	Your melee attacks store a copy of your active Seal for {1}, stacking up to {2} times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.	Dine nærkampsangreb gemmer en kopi af dit aktive Segl i {1}, stablet op til {2} gange. Rammer du med et andet Segl, bruges alle stabler, og det gemte Segl får sin normale chance for at udløses én gang pr. stabel.	unknown
 text	{1}% of all damage taken by party members redirected to the Paladin.	{1}% af al skade, gruppemedlemmer tager, omdirigeres til Paladinen.	unknown
 text	{1}% of all damage taken by party members within {2} yards is redirected to the Paladin for {3}. Damage which reduces the Paladin below {4}% health will break the effect and grant the paladin {5}% increased damage and healing done for {6}. Divine Sacrifice cannot be used while you are under the effects of Blessing of Protection, Divine Shield, or Divine Protection, and prevents you from being targeted by those abilities while it is active.	{1}% af al skade, gruppemedlemmer inden for {2} meter tager, omdirigeres til Paladinen i {3}. Skade, der bringer Paladinen under {4}% liv, bryder effekten og øger paladinens skade og helbredelse med {5}% i {6}. Guddommelig Opofrelse kan ikke bruges, mens du er påvirket af Beskyttelsens Velsignelse, Guddommeligt Skjold eller Guddommelig Beskyttelse, og forhindrer, at disse evner kan rettes mod dig, mens den er aktiv.	unknown
 name	Dummy Trigger	Dummyudløser	unknown
-name	Echo of Fury	Raseriets Ekko	unknown
+name	Echo of Fury	Furiens Ekko	unknown
 name	Forbearance	Overbærenhed	unknown
 name	Judgement of Light Intermediate	Lysets Dom Mellemtrin	unknown
 name	Judgement of Wisdom Intermediate	Visdommens Dom Mellemtrin	unknown
@@ -1948,7 +1948,7 @@ text	Cannot be made invulnerable by Divine Shield, Divine Protection, Blessing o
 text	Damage and healing increased after your sacrifice.	Skade og helbredelse øget efter din opofrelse.	unknown
 text	Deals additional Holy damage on melee attack.	Gør ekstra Hellig skade ved nærkampsangreb.	unknown
 text	Each time the target takes damage they gain a Sacred Shield, absorbing {1} damage and increasing the paladin's chance to critically hit with Flash of Light by {2}% for up to {3}.  They cannot gain this effect more than once every 6 sec.  Lasts {4}.\n	Hver gang målet tager skade, får det et Indviet Skjold, der opsuger {1} skade og øger paladinens chance for kritisk slag med Lysglimt med {2}% i op til {3}.  Målet kan højst få denne effekt én gang hvert 6. sek.  Varer {4}.\n	unknown
-text	Empowers your next melee attack without Seal of Fury active with {1} instances of Seal of Fury.	Styrker dit næste nærkampsangreb uden aktivt Raseriets Segl med {1} forekomster af Raseriets Segl.	unknown
+text	Empowers your next melee attack without Seal of Fury active with {1} instances of Seal of Fury.	Styrker dit næste nærkampsangreb uden aktivt Furiens Segl med {1} forekomster af Furiens Segl.	unknown
 text	Gaining mana from damage received by the Paladin.	Får mana fra skade, som Paladinen tager.	unknown
 text	Grants extra attacks after blocking or being critically hit.	Giver ekstra angreb efter blokering, eller når du rammes af et kritisk slag.	unknown
 text	Heals {1} damage.	Helbreder {1} skade.	unknown
@@ -2122,14 +2122,14 @@ text	Damage done by you or your summoned demon has a {1}% chance to increase the
 text	Damages self and all nearby enemies.	Skader sig selv og alle fjender i nærheden.	unknown
 text	Deals {1} Fire damage to your target and an additional {2}% damage if the target is afflicted by Immolate.	Gør {1} Ildskade på dit mål og yderligere {2}% skade, hvis målet er ramt af Offerbrand.	unknown
 text	Deals {1} Fire damage.	Gør {1} Ildskade.	unknown
-text	Death will grant the Warlock a Soul Shard.	Døden giver Heksemesteren en Sjælesplint.	unknown
+text	Death will grant the Warlock a Soul Shard.	Døden giver Heksemesteren en Sjæleskår.	unknown
 text	Decreases armor by {1}. Target will not flee and will ignore Fear and Horror effects.	Sænker rustning med {1}. Målet flygter ikke og ignorerer Frygt- og Rædselseffekter.	unknown
 text	Detect Invisibility.	Opdager usynlighed.	unknown
 text	Detect greater invisibility.	Opdager større usynlighed.	unknown
 text	Detect lesser invisibility.	Opdager mindre usynlighed.	unknown
 text	Detecting Demons.	Fornemmer dæmoner.	unknown
 text	Dodge chance increased by {1}%. \nMaster's critical strike chance increased by {2}%.	Chance for undvigelse øget med {1}%. \nHerrens chance for kritisk slag øget med {2}%.	unknown
-text	Drains the soul of the target, causing {1} Shadow damage over {2}. Non-trivial targets damaged by Drain Soul have a chance to grant you a Soul Shard. Non-trivial targets killed by Drain Soul will always grant you a Soul shard. Soul Shards are required for other spells.	Dræner målets sjæl og gør {1} Skyggeskade over {2}. Ikke-trivielle mål, der tager skade fra Dræn Sjæl, har en chance for at give dig en Sjælesplint. Ikke-trivielle mål, der dræbes af Dræn Sjæl, giver dig altid en Sjælesplint. Sjælesplinter kræves til andre trolddomme.	unknown
+text	Drains the soul of the target, causing {1} Shadow damage over {2}. Non-trivial targets damaged by Drain Soul have a chance to grant you a Soul Shard. Non-trivial targets killed by Drain Soul will always grant you a Soul shard. Soul Shards are required for other spells.	Dræner målets sjæl og gør {1} Skyggeskade over {2}. Ikke-trivielle mål, der tager skade fra Dræn Sjæl, har en chance for at give dig en Sjæleskår. Ikke-trivielle mål, der dræbes af Dræn Sjæl, giver dig altid en Sjæleskår. Sjæleskår kræves til andre trolddomme.	unknown
 text	Drains {1} Mana each second to the caster.	Dræner {1} Mana hvert sekund til besværgeren.	unknown
 text	Drains {1} health each second to the caster.	Dræner {1} liv hvert sekund til besværgeren.	unknown
 text	Drains {1} health every {2} second to the caster.	Dræner {1} liv hvert {2}. sekund til besværgeren.	unknown
@@ -2182,8 +2182,8 @@ text	Increases the speed reduction of your Curse of Exhaustion by {1}%.	Øger fa
 text	Increases your total Stamina by {1}%.	Øger din samlede Udholdenhed med {1}%.	unknown
 text	Inflict searing pain on the enemy target, causing {1} Fire damage.  Causes a high amount of threat.	Påfører fjenden sviende smerte, der gør {1} Ildskade.  Skaber megen trussel.	unknown
 text	Inflicts {1} Shadow damage every {2} sec and increases the speed at which the caster's Siphon Life, Corruption, and Bane of Agony effects deal periodic damage by {3}%.	Gør {1} Skyggeskade hvert {2}. sek og øger den fart, hvormed besværgerens effekter Livshævert, Fordærvelse og Pinens Bane gør periodisk skade, med {3}%.	unknown
-text	Instantly blasts the target for {1} Shadow damage.  If a non-trivial target dies within {2} of being hit with Shadowburn, the caster gains a Soul Shard.	Rammer straks målet med {1} Skyggeskade.  Dør et ikke-trivielt mål inden for {2} efter at være ramt af Skyggebrand, får besværgeren en Sjælesplint.	unknown
-text	Instantly blasts the target for {1} Shadow damage.  If the target dies within {2} of Shadowburn, and yields experience or honor, the caster gains a Soul Shard.	Rammer straks målet med {1} Skyggeskade.  Dør målet inden for {2} efter Skyggebrand og giver erfaring eller ære, får besværgeren en Sjælesplint.	unknown
+text	Instantly blasts the target for {1} Shadow damage.  If a non-trivial target dies within {2} of being hit with Shadowburn, the caster gains a Soul Shard.	Rammer straks målet med {1} Skyggeskade.  Dør et ikke-trivielt mål inden for {2} efter at være ramt af Skyggebrand, får besværgeren en Sjæleskår.	unknown
+text	Instantly blasts the target for {1} Shadow damage.  If the target dies within {2} of Shadowburn, and yields experience or honor, the caster gains a Soul Shard.	Rammer straks målet med {1} Skyggeskade.  Dør målet inden for {2} efter Skyggebrand og giver erfaring eller ære, får besværgeren en Sjæleskår.	unknown
 text	Intellect and Spirit reduced.	Intelligens og Ånd sænket.	unknown
 text	Invulnerable, but unable to act.	Usårlig, men ude af stand til at handle.	unknown
 text	Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by {1}% for {2} and allows {3}% of normal Mana regeneration to continue while casting.	Dræber du et ikke-trivielt mål, der er ramt af din Dræn Sjæl, øges din Manaregenerering med {1}% i {2}, og {3}% af den normale Manaregenerering fortsætter, mens du kaster trolddomme.	unknown
@@ -2301,7 +2301,7 @@ name	Earthbind Totem	Jordbindingstotem	unknown
 name	Elemental Alacrity	Elementarhast	unknown
 name	Elemental Devastation	Elementarødelæggelse	unknown
 name	Elemental Focus	Elementarfokus	unknown
-name	Elemental Fury	Elementarraseri	unknown
+name	Elemental Fury	Elementarfurie	unknown
 name	Elemental Reach	Elementarrækkevidde	unknown
 name	Elemental Warding	Elementarværning	unknown
 name	Elemental Weapons	Elementarvåben	unknown
@@ -2623,7 +2623,7 @@ text	Gives your Holy spells {1}% increased damage against the first {2} enemies 
 text	Improves your chance to hit with Holy spells by {1}%, and reduces the duration of Silence effects on you by {2}%.	Øger din træfsikkerhed med Hellige trolddomme med {1}% og sænker varigheden af Tavshedseffekter på dig med {2}%.	unknown
 text	Increases the critical strike chance of your Holy Shock spell by {1}% when cast on allies not affected by your Oath of Light.	Øger chancen for kritisk slag med dit Hellige Chok med {1}%, når det kastes på allierede, der ikke er påvirket af din Lysets Ed.	unknown
 text	Increases the damage of your Holy Strike ability by {1}% and causes it to refresh all Judgement effects on the target.	Øger skaden fra din evne Helligt Slag med {1}% og får den til at forny alle Domseffekter på målet.	unknown
-text	Increases the threat generated by your Holy Strike ability by {1}%. While Righteous Fury is active, Holy Strike also reduces your damage taken by {2}% for {3}.	Øger truslen fra din evne Helligt Slag med {1}%. Mens Retskaffent Raseri er aktivt, sænker Helligt Slag også den skade, du tager, med {2}% i {3}.	unknown
+text	Increases the threat generated by your Holy Strike ability by {1}%. While Righteous Fury is active, Holy Strike also reduces your damage taken by {2}% for {3}.	Øger truslen fra din evne Helligt Slag med {1}%. Mens Retskaffen Furie er aktiv, sænker Helligt Slag også den skade, du tager, med {2}% i {3}.	unknown
 text	Increases your spell damage by up to {1}% of your Intellect, and reduces the cast time of your Hammer of Wrath by {2} sec.	Øger din trolddomsskade med op til {1}% af din Intelligens og sænker kastetiden for din Vredens Hammer med {2} sek.	unknown
 text	Reduces the cast time of your Turn Undead spell by {1} sec, its cooldown by {2} sec, and allows it to affect Demons.	Sænker kastetiden for din Fordriv Udøde med {1} sek og dens nedkøling med {2} sek og lader den påvirke Dæmoner.	unknown
 text	Reduces the cast time of your next Holy Light spell by 1 sec.	Sænker kastetiden for dit næste Hellige Lys med 1 sek.	unknown
@@ -2702,7 +2702,7 @@ name	Pandemic	Pandemi	unknown
 name	Shadow	Skygge	unknown
 name	Shadow and Flame	Skygge og Flamme	unknown
 text	Gives your Soul Fire spell a {1}% chance to Stun the target for {2}, and your Rain of Fire and Hellfire spells a {3}% chance over their duration to Stun targets they damage for {4}.	Giver din Sjæleild {1}% chance for at Lamme målet i {2} og din Ildregn og Helvedesild {3}% chance i løbet af deres varighed for at Lamme de mål, de skader, i {4}.	unknown
-text	Hitting an enemy with Conflagrate increases all Shadow damage you deal by {1}% for {2}, and hitting an enemy with Shadowburn increases all Fire damage you deal by {3}% for {4}. In addition, Conflagrate has a {5}% chance not to consume Immolate, and Shadowburn has a {6}% chance to instantly refund a Soul Shard.	Når du rammer en fjende med Storbrand, øges al din Skyggeskade med {1}% i {2}, og når du rammer en fjende med Skyggebrand, øges al din Ildskade med {3}% i {4}. Desuden har Storbrand {5}% chance for ikke at opbruge Offerbrand, og Skyggebrand har {6}% chance for straks at give en Sjælesplint tilbage.	unknown
+text	Hitting an enemy with Conflagrate increases all Shadow damage you deal by {1}% for {2}, and hitting an enemy with Shadowburn increases all Fire damage you deal by {3}% for {4}. In addition, Conflagrate has a {5}% chance not to consume Immolate, and Shadowburn has a {6}% chance to instantly refund a Soul Shard.	Når du rammer en fjende med Storbrand, øges al din Skyggeskade med {1}% i {2}, og når du rammer en fjende med Skyggebrand, øges al din Ildskade med {3}% i {4}. Desuden har Storbrand {5}% chance for ikke at opbruge Offerbrand, og Skyggebrand har {6}% chance for straks at give en Sjæleskår tilbage.	unknown
 text	Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by {1}%.	Øger det drænede Liv, skaden eller den drænede Mana fra dine trolddomme Dræn Liv, Dræn Sjæl og Dræn Mana med {1}%.	unknown
 text	Increases all Fire damage done by {1}%.	Øger al Ildskade med {1}%.	unknown
 text	Increases all Shadow damage done by {1}%.	Øger al Skyggeskade med {1}%.	unknown
@@ -2713,7 +2713,7 @@ text	Increases the critical strike damage bonus of your Corruption, Bane of Agon
 text	Increases the effectiveness of your Demon Skin and Demon Armor spells by {1}%.	Øger virkningen af dine trolddomme Dæmonhud og Dæmonrustning med {1}%.	unknown
 text	Increases your spell damage and your Demon pet's spell damage by up to {1}% of your level while you have a summoned Demon pet active.	Øger din trolddomsskade og dit dæmonkæledyrs trolddomsskade med op til {1}% af dit niveau, mens du har et tilkaldt dæmonkæledyr aktivt.	unknown
 text	Reduces all damage taken by {1}%.	Sænker al skade, du tager, med {1}%.	unknown
-text	Reduces the cooldown of your Soul Fire spell by {1}%. When you cast Shadow Bolt or Searing Pain on an enemy below {2}% health, they deal {3}% increased damage, and for the next {4} your Soul Fire spell has its cast time reduced by {5}% and costs no Soul Shards.	Sænker nedkølingen for din Sjæleild med {1}%. Når du kaster Skyggebolt eller Sviende Smerte på en fjende under {2}% liv, gør den {3}% mere skade, og i de næste {4} får din Sjæleild kastetiden sænket med {5}% og koster ingen Sjælesplinter.	unknown
+text	Reduces the cooldown of your Soul Fire spell by {1}%. When you cast Shadow Bolt or Searing Pain on an enemy below {2}% health, they deal {3}% increased damage, and for the next {4} your Soul Fire spell has its cast time reduced by {5}% and costs no Soul Shards.	Sænker nedkølingen for din Sjæleild med {1}%. Når du kaster Skyggebolt eller Sviende Smerte på en fjende under {2}% liv, gør den {3}% mere skade, og i de næste {4} får din Sjæleild kastetiden sænket med {5}% og koster ingen Sjæleskår.	unknown
 text	The caster's pet deals an additional {1} to {2} damage with its next {3} {4}.	Besværgerens kæledyr gør yderligere {1} til {2} skade med sine næste {3} angreb.	unknown
 text	You heal your pet for {1}% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains {2}% of the Mana you gain.	Du helbreder dit kæledyr for {1}% af al trolddomsskade, du gør. Når du får Mana fra Livsaftapning, får din tilkaldte dæmon {2}% af den Mana, du får.	unknown
 text	Your Demonic Sacrifice effect is no longer cancelled by summoning a different Demon pet. Resummoning the sacrificed pet will still cancel the effect.\n	Din Dæmoniske Offer-effekt ophæves ikke længere, når du tilkalder et andet dæmonkæledyr. Tilkalder du det ofrede kæledyr igen, ophæves effekten stadig.\n	unknown
@@ -3465,7 +3465,7 @@ name	Engrave Bracers - Overcharged	Indgravér Armskinner - Overladet	unknown
 name	Engrave Bracers - Power Word: Barrier	Indgravér Armskinner - Kraftord: Barriere	unknown
 name	Engrave Bracers - Purifying Power	Indgravér Armskinner - Lutrende Kraft	unknown
 name	Engrave Bracers - Rampage	Indgravér Armskinner - Amokløb	unknown
-name	Engrave Bracers - Raptor Fury	Indgravér Armskinner - Raptorraseri	unknown
+name	Engrave Bracers - Raptor Fury	Indgravér Armskinner - Raptorfurie	unknown
 name	Engrave Bracers - Rewind Time	Indgravér Armskinner - Spol Tiden Tilbage	unknown
 name	Engrave Bracers - Riptide	Indgravér Armskinner - Returstrøm	unknown
 name	Engrave Bracers - Rolling Thunder	Indgravér Armskinner - Rullende Torden	unknown
@@ -3490,7 +3490,7 @@ name	Engrave Chest - Dual Wield Specialization	Indgravér Bryst - Specialisering
 name	Engrave Chest - Enlightenment	Indgravér Bryst - Oplysning	unknown
 name	Engrave Chest - Fingers of Frost	Indgravér Bryst - Frostfingre	unknown
 name	Engrave Chest - Flagellation	Indgravér Bryst - Selvpiskning	unknown
-name	Engrave Chest - Fury of Stormrage	Indgravér Bryst - Stormrages Raseri	unknown
+name	Engrave Chest - Fury of Stormrage	Indgravér Bryst - Stormrages Furie	unknown
 name	Engrave Chest - Hallowed Ground	Indgravér Bryst - Helliget Jord	unknown
 name	Engrave Chest - Healing Rain	Indgravér Bryst - Helbredende Regn	unknown
 name	Engrave Chest - Just a Flesh Wound	Indgravér Bryst - Bare et Kødsår	unknown
@@ -3568,7 +3568,7 @@ name	Engrave Gloves - Saber Slash	Indgravér Handsker - Sabelhug	unknown
 name	Engrave Gloves - Shadow Bolt Volley	Indgravér Handsker - Skyggeboltsalve	unknown
 name	Engrave Gloves - Shadow Word: Death	Indgravér Handsker - Skyggeord: Død	unknown
 name	Engrave Gloves - Shadowstrike	Indgravér Handsker - Skyggeslag	unknown
-name	Engrave Gloves - Single-Minded Fury	Indgravér Handsker - Målrettet Raseri	unknown
+name	Engrave Gloves - Single-Minded Fury	Indgravér Handsker - Målrettet Furie	unknown
 name	Engrave Gloves - Skull Bash	Indgravér Handsker - Kranieknusning	unknown
 name	Engrave Gloves - Sunfire	Indgravér Handsker - Solild	unknown
 name	Engrave Gloves - Victory Rush	Indgravér Handsker - Sejrsrus	unknown
@@ -3711,7 +3711,7 @@ text	Causes Judgement to heal all nearby party members for {1}.	Får Dom til at 
 text	Causes Wrath to have a {1}% chance to restore {2} Mana.	Giver Vrede {1}% chance for at gendanne {2} Mana.	unknown
 text	Causes {1} Holy damage to any creature that strikes a nearby party member. Players may only have one aura on them per paladin at any one time. The aura lasts until cancelled.	Gør {1} Hellig skade på enhver skabning, der rammer et gruppemedlem i nærheden. Spillere kan kun have én aura pr. paladin ad gangen. Auraen varer, til den annulleres.	unknown
 text	Causing damage with your Holy Shock spell reduces the cast time and mana cost of your next Holy Wrath cast within {1} by {2}%, and increases its damage by {3}%. Stacking up to 5 times.	Når du gør skade med dit Hellige Chok, sænkes kastetiden og manaprisen for din næste Hellige Vrede inden for {1} med {2}%, og dens skade øges med {3}%. Stables op til 5 gange.	unknown
-text	Chance on direct damage spell to cause your next pet summoned within {1} to be instant cast and not consume a Soul Shard.	Chance ved direkte skadestrolddom for, at det næste kæledyr, du tilkalder inden for {1}, kastes øjeblikkeligt og ikke bruger en Sjælesplint.	unknown
+text	Chance on direct damage spell to cause your next pet summoned within {1} to be instant cast and not consume a Soul Shard.	Chance ved direkte skadestrolddom for, at det næste kæledyr, du tilkalder inden for {1}, kastes øjeblikkeligt og ikke bruger en Sjæleskår.	unknown
 text	Chance on direct healing spell, and on effective healing over time ticks to restore {1} Energy, {2}% Mana, or {3} Rage to the target.	Chance ved direkte helbredende trolddom og ved effektive tik af helbredelse over tid for at gendanne {1} Energi, {2}% Mana eller {3} Raseri hos målet.	unknown
 text	Chance on direct spell damage or melee attack to deal {1} Fire damage to your target. Deals extra damage to Silithid creatures in Silithus on almost every hit.	Chance ved direkte trolddomsskade eller nærkampsangreb for at gøre {1} Ildskade på dit mål. Gør ekstra skade på Silithid-skabninger i Silithus ved næsten hvert træf.	unknown
 text	Chance on harmful spell cast to afflict the target with a draining ritual, leeching {1} health every {2} sec for {3}.	Chance ved skadelig trolddom for at påføre målet et drænende ritual, der suger {1} liv hvert {2}. sek i {3}.	unknown
@@ -3961,7 +3961,7 @@ text	Increases your pet's armor by 10%.	Øger dit kæledyrs rustning med 10%.	un
 text	Increases your pet's critical strike chance by 1%.	Øger dit kæledyrs chance for kritisk slag med 1%.	unknown
 text	Increases your pet's critical strike chance by 2%.	Øger dit kæledyrs chance for kritisk slag med 2%.	unknown
 text	Increases your pet's maximum health by 3%.	Øger dit kæledyrs maksimale liv med 3%.	unknown
-text	Inflicts the will of the Ashbringer upon the wielder.	Påtvinger bæreren Ashbringers vilje.	unknown
+text	Inflicts the will of the Ashbringer upon the wielder.	Påtvinger bæreren Askebringerens vilje.	unknown
 text	Invokes Thunderhorn spirits of cleansing.	Påkalder Thunderhorns rensende ånder.	unknown
 text	Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by {1} sec.	Domme mod Bæster sænker den resterende nedkøling for Helligt Slag med {1} sek.	unknown
 text	Killing a non-trivial enemy has a chance to raise a Skeleton from their corpse for {1}.	Når du dræber en fjende, der ikke er triviel, er der en chance for at rejse et Skelet fra dens lig i {1}.	unknown
@@ -4388,7 +4388,7 @@ text	Attempt to dispel the necromantic curse on buried undead.	Forsøg at fordri
 text	Attempt to dispel the necromantic curse on the Accursed Skull.	Forsøg at fordrive den nekromantiske forbandelse på Accursed Skull.	unknown
 text	Attempt to fillet a Raw Brilliant Smallfish.	Forsøg at filetere en Raw Brilliant Smallfish.	unknown
 text	Attempt to infuse necromantic energy into Orgrul's Skeletons.	Forsøg at tilføre nekromantisk energi til Orgrul's Skeletons.	unknown
-text	Attempt to make contact with the Will of The Ashbringer.	Forsøg at få kontakt med Will of The Ashbringer.	unknown
+text	Attempt to make contact with the Will of The Ashbringer.	Forsøg at få kontakt med Askebringerens Vilje.	unknown
 text	Attempt to raise undead by hurling shadowy magic toward suspicious bones.	Forsøg at rejse udøde ved at slynge skyggemagi mod mistænkelige knogler.	unknown
 text	Attempt to use a Portiporter yourself to see what the fuss is about.\n\nCan only be used in New Avalon and after ensuring relative safety with other test subjects.	Forsøg selv at bruge en Portiporter for at se, hvad postyret handler om.\n\nKan kun bruges i New Avalon, og først når du med andre forsøgspersoner har sikret dig, at det er rimelig sikkert.	unknown
 text	Attempt to use a powerful source of The Light to destroy The Box.	Forsøg at bruge en mægtig kilde til Lyset for at ødelægge The Box.	unknown
@@ -4592,7 +4592,7 @@ text	Combine the Ace through Eight of Portals to complete the set.	Kombinér Ace
 text	Combine the Ace through Eight of Warlords to complete the set.	Kombinér Ace til Eight of Warlords for at fuldføre sættet.	unknown
 text	Combine the Ace through Eight of Wilds to complete the set.	Kombinér Ace til Eight of Wilds for at fuldføre sættet.	unknown
 text	Combine the Demonic Gauntlet with the Acidic Goo.	Kombinér Demonic Gauntlet med Acidic Goo.	unknown
-text	Combine the Emblem of the Ashbringer, Reforged Blade of the Ashbringer, and the Hilt of the Ashbringer. 	Kombinér Emblem of the Ashbringer, Reforged Blade of the Ashbringer og Hilt of the Ashbringer. 	unknown
+text	Combine the Emblem of the Ashbringer, Reforged Blade of the Ashbringer, and the Hilt of the Ashbringer. 	Kombinér Askebringerens Emblem, Askebringerens Gensmedede Klinge og Askebringerens Fæste. 	unknown
 text	Combine the Fragment of Air with Elemental Essences. May help with finding the corrupted shrine.	Kombinér Fragment of Air med Elemental Essences. Kan hjælpe med at finde den fordærvede helligdom.	unknown
 text	Combine the Fragment of Earth with Elemental Essences. May help with finding the corrupted shrine.	Kombinér Fragment of Earth med Elemental Essences. Kan hjælpe med at finde den fordærvede helligdom.	unknown
 text	Combine the Fragment of Fire with Elemental Essences. May help with finding the corrupted shrine.	Kombinér Fragment of Fire med Elemental Essences. Kan hjælpe med at finde den fordærvede helligdom.	unknown
@@ -4762,7 +4762,7 @@ text	Creates an orb of mystic insight.	Skaber en kugle af mystisk indsigt.	unkno
 text	Creates an orb of souls.	Skaber en kugle af sjæle.	unknown
 text	Creates an unstable wormhole that can be used to travel around Eastern Kingdoms and Kalimdor.	Skaber et ustabilt ormehul, der kan bruges til at rejse rundt i Eastern Kingdoms og Kalimdor.	unknown
 text	Creates talons of wrath.	Skaber vredens kløer.	unknown
-text	Creates {1} Soul Shards.	Skaber {1} Sjælesplinter.	unknown
+text	Creates {1} Soul Shards.	Skaber {1} Sjæleskår.	unknown
 text	Creates {1} Vials of Strong Anti-Venom.	Skaber {1} Vials of Strong Anti-Venom.	unknown
 text	Cremate the target for {1} Fire damage.	Forbrænder målet for {1} Ildskade.	unknown
 text	Cripples the target, reducing movement speed by {1}%, increasing time between melee attacks by {2}% and increasing time between ranged attacks by {3}%.  Lasts {4}.	Krøbler målet, så bevægelsesfarten sænkes med {1}%, tiden mellem nærkampsangreb øges med {2}%, og tiden mellem angreb med skydevåben øges med {3}%.  Varer {4}.	unknown
@@ -6297,7 +6297,7 @@ text	Teaches Molten Blast (Rank 5).	Lærer Smeltet Stød (Rang 5).	unknown
 text	Teaches Occult Poison (Rank 2).	Lærer Okkult Gift (Rang 2).	unknown
 text	Teaches Redemption.	Lærer Forløsning.	unknown
 text	Teaches Remove Curse (Rank 2).	Lærer Fjern Forbandelse (Rang 2).	unknown
-text	Teaches Seal of Fury (Rank 1).	Lærer Raseriets Segl (Rang 1).	unknown
+text	Teaches Seal of Fury (Rank 1).	Lærer Furiens Segl (Rang 1).	unknown
 text	Teaches Seal of Might (Rank 1).	Lærer Magtens Segl (Rang 1).	unknown
 text	Teaches Seal of Might (Rank 2).	Lærer Magtens Segl (Rang 2).	unknown
 text	Teaches Seal of Might (Rank 3).	Lærer Magtens Segl (Rang 3).	unknown
@@ -6630,7 +6630,7 @@ text	Your attacks have a high chance to poison the target for {1} Nature damage 
 text	Your attacks ignore {1} of your enemies' armor for {2}. This effect stacks up to 3 times.	Dine angreb ignorerer {1} af dine fjenders rustning i {2}. Effekten stables op til 3 gange.	unknown
 text	Your magical heals provide the target with a shield that absorbs damage equal to 15% of the amount healed for {1}.	Dine magiske helbredelser giver målet et skjold, der opsuger skade svarende til 15% af den helbredte mængde i {1}.	unknown
 text	Your next 5 damage or healing spells cast within 20 seconds will grant a bonus of up to 40 damage and up to 75 healing, stacking up to 5 times. Expires after 6 damage or healing spells or 20 seconds, whichever occurs first. 	Dine næste 5 skades- eller helbredelsestrolddomme inden for 20 sekunder giver en bonus på op til 40 skade og op til 75 helbredelse, der stables op til 5 gange. Udløber efter 6 skades- eller helbredelsestrolddomme eller 20 sekunder, alt efter hvad der sker først. 	unknown
-text	Your next Soul Shard consuming spell cost no Soul Shards to cast.	Din næste trolddom, der forbruger Sjælesplinter, koster ingen Sjælesplinter at kaste.	unknown
+text	Your next Soul Shard consuming spell cost no Soul Shards to cast.	Din næste trolddom, der forbruger Sjæleskår, koster ingen Sjæleskår at kaste.	unknown
 text	Your next melee or ranged attack within {1} will Root the target for {2}. The duration of this effect is doubled if the target was moving. Only works against Beasts.	Dit næste nærkamps- eller skydevåbenangreb inden for {1} Gror målet fast i {2}. Effektens varighed fordobles, hvis målet var i bevægelse. Virker kun mod Bæster.	unknown
 text	Your next regular melee attack made within {1} deals Arcane damage equal to {2} times your spell power, and puts the target to sleep for {3}.	Dit næste almindelige nærkampsangreb inden for {1} gør Arkanskade svarende til {2} gange din trolddomskraft og får målet til at sove i {3}.	unknown
 text	Your next {1} Shots or melee abilities within {2} do not incur a cooldown.	Dine næste {1} Skud eller nærkampsevner inden for {2} udløser ingen nedkøling.	unknown
@@ -6641,3 +6641,1999 @@ text	Zap nearby enemies dealing {1} damage to them.  Will affect up to {2} targe
 text	Zaps pests dead.	Dræber skadedyr med et stød.	unknown
 name	Hearthstone	Arnesten	madsvcarlsen
 name	Bait and Tackle	Agn og Grej	madsvcarlsen
+text	Increases damage and healing done by magical spells and effects by up to {1}.	Øger skade og helbredelse fra magiske trolddomme og effekter med op til {1}.	claude-haiku-5-5
+name	Replace Supplies	Erstat Forsyninger	claude-haiku-5-5
+name	Breath	Ånde	claude-haiku-5-5
+text	Increases healing done by up to {1} and damage done by up to {2} for all magical spells and effects.	Øger helbredelse med op til {1} og skade med op til {2} for alle magiske trolddomme og effekter.	claude-haiku-5-5
+text	Restores {1} health per 5 sec.	Gendanner {1} liv hvert 5. sek.	claude-haiku-5-5
+text	Reduced movement speed.	Nedsat bevægelsesfart.	claude-haiku-5-5
+text	{1} Nature damage inflicted every {2} sec.	{1} Naturskade tilføjet hvert {2}. sek.	claude-haiku-5-5
+text	+{1} Attack Power.	+{1} Angrebskraft.	claude-haiku-5-5
+text	Increases healing done by spells and effects by up to {1}.	Øger helbredelse fra trolddomme og effekter med op til {1}.	claude-haiku-5-5
+text	Increases damage done by Frost spells and effects by up to {1}.	Øger skade fra Frosttrolddomme og -effekter med op til {1}.	claude-haiku-5-5
+text	Increases damage done by Shadow spells and effects by up to {1}.	Øger skade fra Skyggetrolddomme og -effekter med op til {1}.	claude-haiku-5-5
+text	Collecting herbs.	Samler urter.	claude-haiku-5-5
+name	Growing Herb	Plant Urt	claude-haiku-5-5
+text	Increases damage done by Fire spells and effects by up to {1}.	Øger skade fra Ildtrolddomme og -effekter med op til {1}.	claude-haiku-5-5
+text	Inflicts Fire damage to an enemy.	Påfører en fjende Ildskade.	claude-haiku-5-5
+text	Increases damage done by Arcane spells and effects by up to {1}.	Øger skade fra Arkantrolddomme og -effekter med op til {1}.	claude-haiku-5-5
+text	+{1} Strength.	+{1} Styrke.	claude-haiku-5-5
+name	Nutritious Food	Nærende Mad	claude-haiku-5-5
+text	+{1} Fire Resistance.	+{1} Ildmodstand.	claude-haiku-5-5
+name	Food	Mad	claude-haiku-5-5
+text	Restores {1} health per second.	Gendanner {1} liv pr. sekund.	claude-haiku-5-5
+text	Summons {1} {2} to aid the caster in battle for {3}.	Tilkalder {1} {2} til at hjælpe besværgeren i kamp i {3}.	claude-haiku-5-5
+text	+{1} Stamina.	+{1} Udholdenhed.	claude-haiku-5-5
+text	Fire damage inflicted every {1} sec.	Ildskade tilføjet hvert {1}. sek.	claude-haiku-5-5
+text	+{1} Arcane Resistance.	+{1} Arkanmodstand.	claude-haiku-5-5
+text	Strength increased by {1}.	Styrke øget med {1}.	claude-haiku-5-5
+text	+{1} Intellect.	+{1} Intelligens.	claude-haiku-5-5
+text	+{1} Agility.	+{1} Adræthed.	claude-haiku-5-5
+text	+{1} Frost Resistance.	+{1} Frostmodstand.	claude-haiku-5-5
+text	+{1} Nature Resistance.	+{1} Naturmodstand.	claude-haiku-5-5
+text	+{1} Shadow Resistance.	+{1} Skyggemodstand.	claude-haiku-5-5
+text	Restores {1} mana per 5 sec.	Gendanner {1} mana hvert 5. sek.	claude-haiku-5-5
+name	Vitality	Vitalitet	claude-haiku-5-5
+text	Fleeing in fear.	Flygter i frygt.	claude-haiku-5-5
+name	Teleport	Teleport	claude-haiku-5-5
+text	Increased Defense +{1}.	Forsvar +{1}.	claude-haiku-5-5
+text	Increases damage done by Nature spells and effects by up to {1}.	Øger skade fra Naturtrolddomme og -effekter med op til {1}.	claude-haiku-5-5
+name	Increased Mana Regen	Øget Manaregenerering	claude-haiku-5-5
+name	Increased Defense	Øget Forsvar	claude-haiku-5-5
+name	Void-Touched	Tomrumsberørt	claude-haiku-5-5
+text	Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.	Slynger en bolt af mørk magi mod en fjende og påfører Skyggeskade.	claude-haiku-5-5
+text	Increases your chance to block attacks with a shield by {1}%.	Øger din chance for at blokere angreb med et skjold med {1}%.	claude-haiku-5-5
+text	Increases damage done by Holy spells and effects by up to {1}.	Øger skade fra hellige trolddomme og -effekter med op til {1}.	claude-haiku-5-5
+text	Nature damage inflicted every {1} sec.	Naturskade tilføjet hvert {1}. sek.	claude-haiku-5-5
+text	Inflicts Frost damage to an enemy and reduces its movement speed for {1}.	Påfører en fjende Frostskade og sænker dens bevægelsesfart i {1}.	claude-haiku-5-5
+name	Seal of the Dawn	Dæmringens Segl	claude-haiku-5-5
+text	+{1} ranged Attack Power.	+{1} Skydekraft.	claude-haiku-5-5
+name	Shoot	Skyd	claude-haiku-5-5
+name	Stock Crate	Fyld Kiste	claude-haiku-5-5
+name	Sleep	Søvn	claude-haiku-5-5
+text	Summons {1} {2} to accompany the caster until dismissed.	Tilkalder {1} {2} til at ledsage besværgeren, indtil den afvises.	claude-haiku-5-5
+text	+{1} Armor.	+{1} Rustning.	claude-haiku-5-5
+name	First Aid	Førstehjælp	claude-haiku-5-5
+name	Opening	Åbning	claude-haiku-5-5
+name	Well Fed	Mæt	claude-haiku-5-5
+text	Shoots at an enemy, inflicting Physical damage.	Skyder mod en fjende og påfører fysisk skade.	claude-haiku-5-5
+name	Shadow Bolt Volley	Skyggeboltsalve	claude-haiku-5-5
+text	Physical damage dealt is increased by {1}.\nAttack speed increased by {2}%.	Den fysiske skade, du gør, øges med {1}.\nAngrebstempo øges med {2}%.	claude-haiku-5-5
+text	Calls upon Holy magic to heal an ally.	Kalder hellig magi frem for at helbrede en allieret.	claude-haiku-5-5
+text	{1} Fire damage inflicted every {2} sec.	{1} Ildskade tilføjet hvert {2}. sek.	claude-haiku-5-5
+text	Teleport player to relative safety.	Teleporterer spilleren til et forholdsvis sikkert sted.	claude-haiku-5-5
+name	Poison	Gift	claude-haiku-5-5
+text	Restores {1} mana per second.	Gendanner {1} mana pr. sekund.	claude-haiku-5-5
+text	Cannot cast spells.	Kan ikke kaste trolddomme.	claude-haiku-5-5
+name	Summon Skeleton	Tilkald Skelet	claude-haiku-5-5
+name	Heroic Strength	Heroisk Styrke	claude-haiku-5-5
+name	Shadow Crash	Skyggestød	claude-haiku-5-5
+text	Increased Swords +{1}.	Øget sværdfærdighed +{1}.	claude-haiku-5-5
+text	Inflicts Fire damage to nearby enemies.	Påfører fjender i nærheden Ildskade.	claude-haiku-5-5
+text	Increases the block value of your shield by {1}.	Øger blokeringsværdien af dit skjold med {1}.	claude-haiku-5-5
+name	Haste	Hast	claude-haiku-5-5
+name	Meteor	Meteor	claude-haiku-5-5
+name	Carrion Swarm	Ådselsværm	claude-haiku-5-5
+name	Incendiary Bomb	Brandbombe	claude-haiku-5-5
+name	Experiment-800M	Experiment-800M	claude-haiku-5-5
+text	Time between attacks increased by {1}%.\nMovement speed reduced by {2}%.	Tid mellem angreb øget med {1}%.\nBevægelsesfart nedsat med {2}%.	claude-haiku-5-5
+text	Smites an enemy, inflicting Holy damage.	Straffer en fjende og påfører hellig skade.	claude-haiku-5-5
+name	Summon	Tilkald	claude-haiku-5-5
+name	Corrupted Blood	Fordærvet Blod	claude-haiku-5-5
+name	Timer	Timer	claude-haiku-5-5
+text	Increased Daggers +{1}.	Øget Dolke +{1}.	claude-haiku-5-5
+text	Increased Axes +{1}.	Øget Økser +{1}.	claude-haiku-5-5
+text	Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.	Slynger missiler af mørk magi og gør Skyggeskade på fjender i nærheden.	claude-haiku-5-5
+text	Physical damage inflicted every {1} sec.	Gør fysisk skade hvert {1}. sek.	claude-haiku-5-5
+text	Shoots poison at an enemy, inflicting Nature damage, then additional damage every {1} sec. for {2}.	Skyder gift mod en fjende, gør Naturskade og derefter yderligere skade hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Filled with inspiration.	Fyldt med inspiration.	claude-haiku-5-5
+name	Shock	Chok	claude-haiku-5-5
+text	{1} Fire damage every {2} sec.	Gør {1} Ildskade hvert {2}. sek.	claude-haiku-5-5
+name	Increased 1H Sword	Øget 1H-Sværd	claude-haiku-5-5
+name	Summon Glob of Viscidus	Tilkald Klump af Viscidus	claude-haiku-5-5
+text	Inflicts Physical damage to an enemy every {1} sec. for {2}.	Gør fysisk skade på en fjende hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	+{1} Attack Power against Beasts.	+{1} Angrebskraft mod Bæster.	claude-haiku-5-5
+text	+{1} All Resistances.	+{1} til alle modstande.	claude-haiku-5-5
+name	Indomitable Spirit	Ubøjelig Ånd	claude-haiku-5-5
+name	Axe Specialization	Øksespecialisering	claude-haiku-5-5
+name	Raise Dead	Dødeopvækkelse	claude-haiku-5-5
+text	Your Intellect is increased by {1}.	Din Intelligens øges med {1}.	claude-haiku-5-5
+text	Your Spirit is increased by {1}.	Din Ånd øges med {1}.	claude-haiku-5-5
+text	Blasts an enemy with lightning, inflicting Nature damage.	Rammer en fjende med lyn og gør Naturskade.	claude-haiku-5-5
+text	Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to {1} targets, inflicting greater Nature damage to each successive target.	Rammer en fjende med et lynbolt, der springer videre til en anden fjende i nærheden. Trolddommen rammer op til {1} mål og gør større Naturskade for hvert efterfølgende mål.	claude-haiku-5-5
+text	+{1} Attack Power against Undead.	+{1} Angrebskraft mod Udøde.	claude-haiku-5-5
+name	War Stomp	Krigsstamp	claude-haiku-5-5
+name	Drink	Drik	claude-haiku-5-5
+name	Mace Specialization	Køllespecialisering	claude-haiku-5-5
+name	Increased 2H Sword	Øget 2H-Sværd	claude-haiku-5-5
+name	Increased 1H Mace	Øget 1H-Kølle	claude-haiku-5-5
+name	Increased Dagger	Øget Dolk	claude-haiku-5-5
+name	Increased 1H Axe	Øget 1H-Økse	claude-haiku-5-5
+name	Shadow Flame	Skyggeflamme	claude-haiku-5-5
+text	Stunned. Any damage will break the effect.	Lammet. Al skade bryder effekten.	claude-haiku-5-5
+text	Stealthed.	Sniger.	claude-haiku-5-5
+text	Increased Two-handed Swords +{1}.	Øget Tohåndssværd +{1}.	claude-haiku-5-5
+text	Increased Maces +{1}.	Øget Køller +{1}.	claude-haiku-5-5
+text	Increased Two-handed Maces +{1}.	Øget Tohåndskøller +{1}.	claude-haiku-5-5
+text	Increased Two-handed Axes +{1}.	Øget Tohåndsøkser +{1}.	claude-haiku-5-5
+text	Inflicts Nature damage to an enemy.	Gør Naturskade på en fjende.	claude-haiku-5-5
+text	Reduced armor.	Rustning sænket.	claude-haiku-5-5
+text	Deals {1} damage every {2} sec.	Gør {1} skade hvert {2}. sek.	claude-haiku-5-5
+text	Tamed.	Tæmt.	claude-haiku-5-5
+name	Increased 2H Axe	Øget 2H-Økse	claude-haiku-5-5
+name	Increased 2H Mace	Øget 2H-Kølle	claude-haiku-5-5
+name	Disease Cloud	Sygdomssky	claude-haiku-5-5
+text	Agility increased by {1}.	Adræthed øget med {1}.	claude-haiku-5-5
+text	Intellect increased by {1}.	Intelligens øget med {1}.	claude-haiku-5-5
+text	Target takes {1} Nature damage every {2} seconds.	Målet tager {1} Naturskade hvert {2}. sek.	claude-haiku-5-5
+text	Physical damage taken is increased by {1}.	Fysisk skade, du tager, er øget med {1}.	claude-haiku-5-5
+text	Your Agility is increased by {1}.	Din Adræthed øges med {1}.	claude-haiku-5-5
+text	Calls upon Nature magic to heal an ally.	Påkalder naturmagi for at helbrede en allieret.	claude-haiku-5-5
+text	Damage healed every {1} sec.	Skade helbredt hvert {1}. sek.	claude-haiku-5-5
+text	Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to {1} targets, causing Nature damage to each.	Rammer en fjende med et lynbolt, der springer videre til en anden fjende i nærheden. Trolddommen rammer op til {1} mål og gør Naturskade på hvert.	claude-haiku-5-5
+text	Wounded.	Såret.	claude-haiku-5-5
+name	Holy Smite	Hellig Straf	claude-haiku-5-5
+name	Mining	Minedrift	claude-haiku-5-5
+name	2H Axe Specialization	2H-Øksespecialisering	claude-haiku-5-5
+name	Lightning Cloud	Lynsky	claude-haiku-5-5
+name	Enter Dream	Træd Ind i Drømmen	claude-haiku-5-5
+text	Hits an enemy with an anti-mana bolt. For each point of mana consumed by the bolt, the target takes {1} damage.	Rammer en fjende med en anti-manabolt. For hvert manapoint, som lynet forbruger, tager målet {1} skade.	claude-haiku-5-5
+name	Frost Breath	Frostånde	claude-haiku-5-5
+name	Cat's Agility	Kattens Adræthed	claude-haiku-5-5
+name	Mighty Intellect	Mægtig Intelligens	claude-haiku-5-5
+name	2H Sword Specialization	2H-Sværdspecialisering	claude-haiku-5-5
+name	2H Mace Specialization	2H-Køllespecialisering	claude-haiku-5-5
+name	Gun Specialization	Geværspecialisering	claude-haiku-5-5
+name	Bow Specialization	Buespecialisering	claude-haiku-5-5
+name	Frost Blast	Frostslag	claude-haiku-5-5
+name	Cannon Fire	Kanonild	claude-haiku-5-5
+name	Flight Path	Flyverute	claude-haiku-5-5
+name	Electrical Grid	Elektrisk Net	claude-haiku-5-5
+text	Deals {1} Nature damage every {2} sec.	Gør {1} Naturskade hvert {2}. sek.	claude-haiku-5-5
+text	Immobilized.\nNature damage inflicted every {1} sec.	Immobiliseret.\nGør Naturskade hvert {1}. sek.	claude-haiku-5-5
+text	Sends out a blast wave of magic, inflicting Arcane damage to nearby enemies.	Sender en eksplosiv magibølge ud, der gør Arkanskade på fjender i nærheden.	claude-haiku-5-5
+text	Blinking...	Glimter...	claude-haiku-5-5
+text	Unleashes a wave of flame, inflicting Fire damage to nearby enemies and reducing their movement speed for {1}.	Udløser en flammebølge, der gør Ildskade på fjender i nærheden og sænker deres bevægelsesfart i {1}.	claude-haiku-5-5
+text	The Global Cooldown of your offensive spells is reduced by {1} seconds.	Den globale nedkøling af dine angrebstrolddomme sænkes med {1} sek.	claude-haiku-5-5
+name	Volatile Infection	Flygtig Infektion	claude-haiku-5-5
+name	Arcane Bolt	Arkanbolt	claude-haiku-5-5
+name	Shadow Shock	Skyggechok	claude-haiku-5-5
+name	Wing Buffet	Vingeslag	claude-haiku-5-5
+name	Ninja Costume	Ninjakostume	claude-haiku-5-5
+name	Web Wrap	Spindelnet	claude-haiku-5-5
+name	Translate Spell Notes	Oversæt Trolddomsnoter	claude-haiku-5-5
+name	Reputation - Merchant Faction	Omdømme - Købmandsfraktion	claude-haiku-5-5
+text	Physical damage dealt is increased by {1}.	Fysisk skade, du gør, øges med {1}.	claude-haiku-5-5
+text	Inflicts {1} damage to an enemy, stunning it for {2}.	Rammer en fjende med {1} skade og lamer den i {2}.	claude-haiku-5-5
+text	Burns an enemy, then inflicts additional Fire damage every {1} sec. for {2}.	Brænder en fjende og gør derefter ekstra Ildskade hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Strikes enemies in a cone in front of the caster, knocking them back.	Rammer fjender i en kegle foran besværgeren og slår dem tilbage.	claude-haiku-5-5
+text	Shadow damage inflicted every {1} sec.	Skyggeskade gjort hvert {1}. sek.	claude-haiku-5-5
+text	Entangles an enemy in roots, inflicting Nature damage every {1} sec. and immobilizing it for up to {2}.	Snærer en fjende i rødder, gør Naturskade hvert {1}. sek. og gør den ubevægelig i op til {2}.	claude-haiku-5-5
+text	Takes control of a humanoid enemy up to level {1} for {2}.	Tager kontrol over en menneskelignende fjende op til niveau {1} i {2}.	claude-haiku-5-5
+text	Inflicts Shadow damage to an enemy and reduces its movement speed for {1}.	Gør Skyggeskade på en fjende og sænker dens bevægelsesfart i {1}.	claude-haiku-5-5
+text	Charges an enemy, inflicting normal damage plus {1} and stuns the opponent for {2}.	Udfører et stormløb mod en fjende, gør normal skade plus {1} og lamer modstanderen i {2}.	claude-haiku-5-5
+text	Instantly shocks the target with concussive force, causing {1} Nature damage.  It also interrupts spellcasting and prevents any spell in that school from being cast for {2}.  Causes a high amount of threat and taunts the target.	Chokerer straks målet med et voldsomt stød, der gør {1} Naturskade.  Afbryder desuden trolddomme under kastning og forhindrer, at trolddomme fra samme skole kan kastes i {2}.  Skaber en høj trussel og håner målet.	claude-haiku-5-5
+name	Frost Resist	Frostmodstand	claude-haiku-5-5
+name	Explosion	Eksplosion	claude-haiku-5-5
+name	Thick Skin	Tyk Hud	claude-haiku-5-5
+name	Transformation	Forvandling	claude-haiku-5-5
+name	Forked Lightning	Forgrenet Lyn	claude-haiku-5-5
+name	Hate to Zero	Trussel til Nul	claude-haiku-5-5
+name	Strike	Slag	claude-haiku-5-5
+name	Fireball Volley	Ildkuglesalve	claude-haiku-5-5
+name	Goblin Dragon Gun	Goblinsk Drageskyder	claude-haiku-5-5
+name	Wound	Sår	claude-haiku-5-5
+name	Eruption	Udbrud	claude-haiku-5-5
+name	Dream Fog	Drømmetåge	claude-haiku-5-5
+name	Permanent Feign Death	Permanent Spil Død	claude-haiku-5-5
+name	Escort Complete	Eskorte Fuldført	claude-haiku-5-5
+name	Dedicated Study	Flittigt Studium	claude-haiku-5-5
+name	Crimson Crusade	Karmosinrødt Korstog	claude-haiku-5-5
+name	Nutritious Drink	Nærende Drik	claude-haiku-5-5
+name	Activate	Aktivér	claude-haiku-5-5
+name	Traveler's Sign	Rejsendes Skilt	claude-haiku-5-5
+text	Inflicts Nature damage to an enemy every {1} sec. for {2}.	Gør Naturskade på en fjende hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Fire damage taken is increased by {1}.	Ildskade, du tager, øges med {1}.	claude-haiku-5-5
+text	Calls down a pillar of flame, burning all enemies in a selected area and inflicting additional damage every {1} sec. for {2}.	Kalder en flammesøjle ned, der brænder alle fjender i et valgt område og gør ekstra skade hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Strikes fear in an enemy, causing it to flee in terror for {1}. Only 1 target can be feared at a time.	Indgyder frygt i en fjende, så den flygter i skræk i {1}. Kun ét mål kan have frygt ad gangen.	claude-haiku-5-5
+text	Inflicts Shadow damage to an enemy, but causes a high amount of threat.	Gør Skyggeskade på en fjende, men skaber en høj trussel.	claude-haiku-5-5
+text	Inflicts weapon damage plus {1} to an enemy and its nearest allies, affecting up to {2} targets.	Gør våbenskade plus {1} på en fjende og dens nærmeste allierede og rammer op til {2} mål.	claude-haiku-5-5
+text	Deals {1} nature damage every {2} sec.	Gør {1} Naturskade hvert {2}. sek.	claude-haiku-5-5
+text	Launches a firework at a launcher.	Affyrer et fyrværkeri med en affyrer.	claude-haiku-5-5
+text	A sweeping attack that strikes all enemies to the right of the caster.	Et bredt angreb, der rammer alle fjender til højre for besværgeren.	claude-haiku-5-5
+name	Suicide	Selvmord	claude-haiku-5-5
+name	Slow	Forsink	claude-haiku-5-5
+name	Herbalism	Urtebrug	claude-haiku-5-5
+name	Crusader Strike	Korsfarerslag	claude-haiku-5-5
+name	Tough Shell	Hård Skal	claude-haiku-5-5
+name	Bruise	Blåmærke	claude-haiku-5-5
+name	Immolation	Afbrænding	claude-haiku-5-5
+name	Nature Specialization	Naturspecialisering	claude-haiku-5-5
+name	Knockdown	Nedslag	claude-haiku-5-5
+name	Venom Spit	Giftspytning	claude-haiku-5-5
+name	Fishing	Fiskeri	claude-haiku-5-5
+name	Skinning	Pelsfangst	claude-haiku-5-5
+name	Knockback	Tilbagestød	claude-haiku-5-5
+name	Hex	Heksning	claude-haiku-5-5
+name	Burning Adrenaline	Brændende Adrenalin	claude-haiku-5-5
+name	Heated Ground	Opvarmet Jord	claude-haiku-5-5
+name	Battle Standard	Kampstandart	claude-haiku-5-5
+name	Quest Invisibility	Hvervusynlighed	claude-haiku-5-5
+name	Consume	Fortær	claude-haiku-5-5
+name	Defile	Besmit	claude-haiku-5-5
+name	Combat Pulse	Combat Pulse	claude-haiku-5-5
+name	Gear Toss	Udstyrskast	claude-haiku-5-5
+name	Blood Alchemy	Blodalkemi	claude-haiku-5-5
+name	Use Echo	Brug Ekko	claude-haiku-5-5
+name	Prey on the Weak	Jag de Svage	claude-haiku-5-5
+name	Summon Infernal	Tilkald Infernal	claude-haiku-5-5
+name	Soul of the Refined	Den Raffineredes Sjæl	claude-haiku-5-5
+text	Increases the Physical damage taken by an enemy by {1} for {2}.	Øger den fysiske skade, som en fjende tager, med {1} i {2}.	claude-haiku-5-5
+text	Stuns an enemy, rendering it unable to move or attack for {1}.	Lamer en fjende, så den ikke kan bevæge sig eller angribe i {1}.	claude-haiku-5-5
+text	Physical damage dealt is reduced by {1}.	Fysisk skade, du gør, reduceres med {1}.	claude-haiku-5-5
+text	Armor reduced by {1}%.	Rustning reduceret med {1}%.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy and its nearest allies, affecting up to {2} targets.	Gør normal skade plus {1} på en fjende og dens nærmeste allierede og rammer op til {2} mål.	claude-haiku-5-5
+text	Increases the caster's attack speed by {1}% and the Physical damage it deals by {2} for {3}.	Øger besværgerens angrebstempo med {1}% og den fysiske skade, den gør, med {2} i {3}.	claude-haiku-5-5
+text	Heals an ally every {1} sec. for {2}.	Heler en allieret hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Hexed.	Forhekset.	claude-haiku-5-5
+text	Instantly throws a bolt of lightning at an enemy, inflicting Nature damage.	Kaster straks en lynbolt mod en fjende og gør Naturskade.	claude-haiku-5-5
+text	Attacks nearby enemies in a whirlwind of steel that lasts {1}. and inflicts normal damage plus {2}.	Angriber fjender i nærheden med en stålvirvel, der varer {1}. Den gør normal skade plus {2}.	claude-haiku-5-5
+text	Inflicts {1}% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by {2}% for {3}.	Gør {1}% våbenskade og efterlader målet såret, så effekten af al helbredelse reduceres med {2}% i {3}.	claude-haiku-5-5
+text	Deals {1} Shadow damage every {2} sec.	Gør {1} Skyggeskade hvert {2}. sek.	claude-haiku-5-5
+text	Happy Holidays!	Glædelig højtid!	claude-haiku-5-5
+text	The north part of a firework cluster!	Den nordlige del af en fyrværkeriklynge!	claude-haiku-5-5
+text	The lower part of a firework cluster!	Den nedre del af en fyrværkeriklynge!	claude-haiku-5-5
+text	The southeast part of a firework cluster!	Den sydøstlige del af en fyrværkeriklynge!	claude-haiku-5-5
+text	The southwest part of a firework cluster!	Den sydvestlige del af en fyrværkeriklynge!	claude-haiku-5-5
+text	The upper part of a firework cluster!	Den øvre del af en fyrværkeriklynge!	claude-haiku-5-5
+text	Burning.	Brænder.	claude-haiku-5-5
+name	Healing Potion	Helbredende Drik	claude-haiku-5-5
+name	Echoes of Lordaeron	Ekkoer af Lordaeron	claude-haiku-5-5
+name	Speed	Fart	claude-haiku-5-5
+name	Dark Ritual	Mørkt Ritual	claude-haiku-5-5
+name	Fire Specialization	Ildspecialisering	claude-haiku-5-5
+name	Frost Specialization	Frostspecialisering	claude-haiku-5-5
+name	Filling	Fyldning	claude-haiku-5-5
+name	Force of Nature	Naturens Vælde	claude-haiku-5-5
+name	Acid Spit	Syrespyt	claude-haiku-5-5
+name	Knock Away	Slå Væk	claude-haiku-5-5
+name	Deep Slumber	Dyb Søvn	claude-haiku-5-5
+name	Conflagration	Storbrand	claude-haiku-5-5
+name	Portal Effect: Stormwind	Portaleffekt: Stormvind	claude-haiku-5-5
+name	Summon Player	Tilkald Spiller	claude-haiku-5-5
+name	Lava Burst	Lavaudbrud	claude-haiku-5-5
+name	Shadowblink	Skyggeblink	claude-haiku-5-5
+name	Noxious Breath	Giftigt Ånde	claude-haiku-5-5
+name	Gnomeregan Smash	Gnomeregan Smadder	claude-haiku-5-5
+name	Pillars of Might	Magtens Søjler	claude-haiku-5-5
+name	Portal	Portal	claude-haiku-5-5
+name	Explosive Shell	Eksplosiv Patron	claude-haiku-5-5
+name	Mercy by Fire	Nåde gennem Ild	claude-haiku-5-5
+name	Crimson Flare	Karmosin Fakkel	claude-haiku-5-5
+name	Allstrike	Altslag	claude-haiku-5-5
+text	{1} damage inflicted every {2} sec.	Forvolder {1} skade hvert {2}. sek.	claude-haiku-5-5
+text	Silences nearby enemies, preventing them from casting spells for {1}.	Bringer fjender i nærheden til tavshed, så de ikke kan kaste trolddomme i {1}.	claude-haiku-5-5
+text	Increases your defense by {1}.	Øger dit forsvar med {1}.	claude-haiku-5-5
+text	Inflicts {1} Fire damage to an enemy.	Påfører en fjende {1} Ildskade.	claude-haiku-5-5
+text	{1} health leeched over {2}.	Dræner {1} liv i løbet af {2}.	claude-haiku-5-5
+text	Increased attack speed.	Øget angrebstempo.	claude-haiku-5-5
+text	Spirit increased by {1}.	Ånd øget med {1}.	claude-haiku-5-5
+text	Inflicts {1} Fire damage to enemies in a cone in front of the caster.	Påfører fjender i en kegle foran besværgeren {1} Ildskade.	claude-haiku-5-5
+text	Increases run speed by {1}%.	Øger løbefarten med {1}%.	claude-haiku-5-5
+text	Hurls a magical bolt at an enemy, inflicting Arcane damage.	Kaster en magisk bolt mod en fjende og påfører Arkanskade.	claude-haiku-5-5
+text	Teleports the caster 20 yd. forward unless something is in the way. Also frees the caster from any bonds.	Teleporterer besværgeren 20 meter fremad, medmindre noget står i vejen. Befrier også besværgeren fra alle lænker.	claude-haiku-5-5
+text	Burns the enemy for Arcane damage and inflicts additional damage over {1}.	Brænder fjenden med Arkanskade og påfører yderligere skade i {1}.	claude-haiku-5-5
+text	Fire at an X, Y, Z location with a ranged weapon.  Each location needs a separate copy of this spell.	Skyd mod en X, Y, Z-placering med et skydevåben.  Hver placering kræver et eget eksemplar af denne trolddom.	claude-haiku-5-5
+text	Deals {1} damage every {2} sec.\nCooldowns increased by {3} sec.	Forvolder {1} skade hvert {2}. sek.\nNedkølingerne øges med {3} sek.	claude-haiku-5-5
+text	Decreases the magical resistances of your spell targets by {1}.	Sænker de magiske modstande hos dine trolddomsmål med {1}.	claude-haiku-5-5
+text	{1} mana restored.	{1} mana gendannet.	claude-haiku-5-5
+name	Cripple	Lamme	claude-haiku-5-5
+name	Restore Mana	Gendan Mana	claude-haiku-5-5
+name	Smash	Smadder	claude-haiku-5-5
+name	Deadly Poison	Dødbringende Gift	claude-haiku-5-5
+name	Intellect	Intelligens	claude-haiku-5-5
+name	Shadow Specialization	Skyggespecialisering	claude-haiku-5-5
+name	Bloodlust	Blodtørst	claude-haiku-5-5
+name	Fire Strike	Ildslag	claude-haiku-5-5
+name	Flame Buffet	Flammepust	claude-haiku-5-5
+name	Wound Poison	Sårgift	claude-haiku-5-5
+name	Poison Bolt	Giftbolt	claude-haiku-5-5
+name	Shadow Bolt Whirl	Skyggeboltvirvel	claude-haiku-5-5
+name	Summon Eye Tentacle	Tilkald Øjententakel	claude-haiku-5-5
+name	Controller Timer	Kontroltimer	claude-haiku-5-5
+name	Unleashed Rage	Udløst Raseri	claude-haiku-5-5
+name	Share Health	Share Health	claude-haiku-5-5
+name	Exit Dream	Forlad Drømmen	claude-haiku-5-5
+name	Destroy	Ødelæg	claude-haiku-5-5
+name	Destructor's Devastation	Destructors Hærgen	claude-haiku-5-5
+name	The Quick and the Dead	De Levende og de Døde	claude-haiku-5-5
+name	Mortar Combat	Morterkamp	claude-haiku-5-5
+name	Confession	Skriftemål	claude-haiku-5-5
+name	Ultrasafe Rechargeable Battery	Ultrasikkert Genopladeligt Batteri	claude-haiku-5-5
+name	Hybridize Seeds	Krydse Frø	claude-haiku-5-5
+name	Create Item	Opret Genstand	claude-haiku-5-5
+text	Armor reduced by {1}.	Rustning sænket med {1}.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to nearby enemies every {2} sec. for {3}.	Påfører fjender i nærheden {1} Naturskade hvert {2}. sek. i {3}.	claude-haiku-5-5
+text	Increases Fire spell damage by {1}.	Øger skaden fra Ildtrolddomme med {1}.	claude-haiku-5-5
+text	Increases Nature spell damage by {1}.	Øger skaden fra Naturtrolddomme med {1}.	claude-haiku-5-5
+text	Increases Frost spell damage by {1}.	Øger skaden fra Frosttrolddomme med {1}.	claude-haiku-5-5
+text	Increases Shadow spell damage by {1}.	Øger skaden fra Skyggetrolddomme med {1}.	claude-haiku-5-5
+text	{1} damage healed every {2} sec.	Helbreder {1} skade hvert {2}. sek.	claude-haiku-5-5
+text	Creates a cloud of lightning that lasts {1}., blasting all enemies in a selected area for {2} Nature damage and inflicting {3} additional damage every {4} sec.	Skaber en lynsky, der varer {1}., og rammer alle fjender i et valgt område med {2} Naturskade og påfører {3} ekstra skade hvert {4}. sek.	claude-haiku-5-5
+text	Not wielding a weapon.	Fører ikke noget våben.	claude-haiku-5-5
+text	Absorbs {1} fire damage.	Opsuger {1} Ildskade.	claude-haiku-5-5
+text	Absorbs {1} nature damage.	Opsuger {1} Naturskade.	claude-haiku-5-5
+text	Does {1} additional Fire damage to the target.	Giver {1} ekstra Ildskade til målet.	claude-haiku-5-5
+text	Increased Fishing +{1}.	Øget Fiskeri +{1}.	claude-haiku-5-5
+text	{1}% chance of inflicting {2} Nature damage on hit.	{1}% chance for at påføre {2} Naturskade ved træf.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy and knocks it back.	Påfører en fjende normal skade plus {1} og slår den tilbage.	claude-haiku-5-5
+text	Reduces the melee attack power of nearby enemies by {1} for {2}.	Sænker angrebskraften i nærkamp hos fjender i nærheden med {1} i {2}.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to nearby enemies, knocking them back and stunning them for {2}.	Påfører fjender i nærheden normal skade plus {1}, slår dem tilbage og bedøver dem i {2}.	claude-haiku-5-5
+text	Hacks at an enemy's armor, reducing it by {1} per Sunder Armor. Can be applied up to 5 times. Lasts {2}.	Hugger efter en fjendes rustning og sænker den med {1} pr. Sønderbryd Rustning. Kan påføres op til 5 gange. Varer {2}.	claude-haiku-5-5
+text	Puts an enemy to sleep for up to {1}. Any damage caused will awaken the target. Only one target can be asleep at a time.	Sætter en fjende i søvn i op til {1}. Al skade vækker målet. Kun ét mål kan være i søvn ad gangen.	claude-haiku-5-5
+text	Instantly burns an enemy, then inflicts additional Fire damage every {1} sec. for {2}.	Brænder straks en fjende og påfører derefter ekstra Ildskade hvert {1} sek. i {2}.	claude-haiku-5-5
+text	Attacking all nearby enemies for normal damage plus {1}.	Angriber alle fjender i nærheden med normal skade plus {1}.	claude-haiku-5-5
+text	Instantly lashes an enemy with dark magic, inflicting Shadow damage.	Pisker straks en fjende med mørk magi og påfører Skyggeskade.	claude-haiku-5-5
+text	Increases your damage against undead by {1}%.	Øger din skade mod udøde med {1}%.	claude-haiku-5-5
+text	Acid rain falls from above, inflicting {1} Nature damage to players struck.	Syreregn falder fra oven og påfører ramte spillere {1} Naturskade.	claude-haiku-5-5
+text	The Destructor's devastation annihilates enemies in its path.	Destructors hærgen udsletter fjender på sin vej.	claude-haiku-5-5
+text	Infused with the essence of the Bronze Dragonflight.	Gennemsyret af essensen fra Bronzedrageflugten.	claude-haiku-5-5
+text	Unlocks your potential while inside Naxxramas.  Increasing your damage by {1}% and your health by {2}% for each Sanctified item equipped.	Låser dit potentiale op, mens du er i Naxxramas.  Øger din skade med {1}% og dit liv med {2}% for hver helliget genstand, du har påtaget.	claude-haiku-5-5
+text	Unlocks your potential while inside Naxxramas.  Increasing your healing by {1}% and your health by {2}% for each Sanctified item equipped.	Låser dit potentiale op, mens du er i Naxxramas.  Øger din helbredelse med {1}% og dit liv med {2}% for hver helliget genstand, du har påtaget.	claude-haiku-5-5
+text	Unlocks your potential while inside Naxxramas.  Increasing your threat caused by {1}%, your damage by {2}%, and your health by {3}% for each Sanctified item equipped.	Låser dit potentiale op, mens du er i Naxxramas.  Øger den trussel, du skaber, med {1}%, din skade med {2}% og dit liv med {3}% for hver helliget genstand, du har påtaget.	claude-haiku-5-5
+text	Mining.\n\n	Minedrift.\n\n	claude-haiku-5-5
+text	Mining.	Minedrift.	claude-haiku-5-5
+name	Thunderclap	Tordenskrald	claude-haiku-5-5
+name	Fire Resist	Ildmodstand	claude-haiku-5-5
+name	Freeze	Frysning	claude-haiku-5-5
+name	Agility	Adræthed	claude-haiku-5-5
+name	Strength	Styrke	claude-haiku-5-5
+name	Poison Cloud	Giftsky	claude-haiku-5-5
+name	Engineering	Ingeniørkunst	claude-haiku-5-5
+name	Dagger Specialization	Dolkspecialisering	claude-haiku-5-5
+name	Staff Specialization	Stavspecialisering	claude-haiku-5-5
+name	Shadow Resist	Skyggemodstand	claude-haiku-5-5
+name	Plant Seeds	Plant Frø	claude-haiku-5-5
+name	Sneaky	Snedig	claude-haiku-5-5
+name	Fire Protection	Ildbeskyttelse	claude-haiku-5-5
+name	Increased Bow	Øget Bue	claude-haiku-5-5
+name	Lesser Arcane Amalgamation	Ringe Arkanblanding	claude-haiku-5-5
+name	Lightning Strike	Lynslag	claude-haiku-5-5
+name	Upgrade Zigguraut	Opgrader Ziggurat	claude-haiku-5-5
+name	Alliance Alterac Valley	Alliancen: Alterac-dalen	claude-haiku-5-5
+name	Horde Alterac Valley	Horden: Alterac-dalen	claude-haiku-5-5
+name	Poison Bolt Volley	Giftboltsalve	claude-haiku-5-5
+name	Create Heart Candy	Lav Sukkerhjerte	claude-haiku-5-5
+name	Totemic Power	Totemkraft	claude-haiku-5-5
+name	Corrupted Mind	Fordærvet Sind	claude-haiku-5-5
+name	You're a...! (NPC)	Du er en...! (NPC)	claude-haiku-5-5
+name	Burst of Experience	Erfaringsudbrud	claude-haiku-5-5
+name	Battlefield Genius	Slagmarksgeni	claude-haiku-5-5
+name	Magnetic Pulse	Magnetisk Puls	claude-haiku-5-5
+name	Emerald Nightmare	Smaragdgrønt Mareridt	claude-haiku-5-5
+name	Gloom	Dysterhed	claude-haiku-5-5
+name	Atal'ai Serpent Totem	Atal'ai-slangetotem	claude-haiku-5-5
+name	Pool of Fire	Ildpøl	claude-haiku-5-5
+name	Torment's Illusion	Pinens Illusion	claude-haiku-5-5
+name	Strand of Fate	Skæbnetråd	claude-haiku-5-5
+name	Scarlet Phalanx	Skarlagen Falanks	claude-haiku-5-5
+name	Arcane Marker	Arkanmarkør	claude-haiku-5-5
+text	Stamina reduced by {1}.	Udholdenhed sænket med {1}.	claude-haiku-5-5
+text	Drains {1} health from an enemy, transferring it to the caster.	Dræner {1} liv fra en fjende og overfører det til den, der kaster.	claude-haiku-5-5
+text	Increases your damage with Two-Handed Swords by {1}.	Øger din skade med tohåndssværd med {1}.	claude-haiku-5-5
+text	Absorbs {1} frost damage.	Opsuger {1} Frostskade.	claude-haiku-5-5
+text	Increases your damage with One-Handed Axes by {1}.	Øger din skade med enhåndsøkser med {1}.	claude-haiku-5-5
+text	Increases your damage with One-Handed Swords by {1}.	Øger din skade med enhåndssværd med {1}.	claude-haiku-5-5
+text	Increases your damage with One-Handed Maces by {1}.	Øger din skade med enhåndskøller med {1}.	claude-haiku-5-5
+text	Increases your damage with Two-Handed Axes by {1}.	Øger din skade med tohåndsøkser med {1}.	claude-haiku-5-5
+text	Increases your damage with Two-Handed Maces by {1}.	Øger din skade med tohåndskøller med {1}.	claude-haiku-5-5
+text	{1} Nature damage inflicted to melee attackers.	Påfører nærkampsangribere {1} Naturskade.	claude-haiku-5-5
+text	Increases your damage with Guns by {1}.	Øger din skade med geværer med {1}.	claude-haiku-5-5
+text	Increases your damage with Bows by {1}.	Øger din skade med buer med {1}.	claude-haiku-5-5
+text	Increases your stealth by {1}.	Øger dit snigen med {1}.	claude-haiku-5-5
+text	{1} Shadow damage inflicted every {2} sec.	Påfører {1} Skyggeskade hvert {2} sek.	claude-haiku-5-5
+text	Strength reduced by {1}.\nStamina reduced by {2}.	Styrke sænket med {1}.\nUdholdenhed sænket med {2}.	claude-haiku-5-5
+text	Increased Bows +{1}.	Øget Buer +{1}.	claude-haiku-5-5
+text	Detect elemental spirits.	Opdager elementarånder.	claude-haiku-5-5
+text	Inflicts {1} Fire damage to an enemy and increases the Fire damage it takes by {2} for {3}.	Påfører en fjende {1} Ildskade og øger den Ildskade, den modtager, med {2} i {3}.	claude-haiku-5-5
+text	Hurls a bolt of lightning at an enemy, inflicting Nature damage.	Slynger et lyn mod en fjende og påfører Naturskade.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy, knocking it back.	Påfører en fjende normal skade plus {1} og slår den tilbage.	claude-haiku-5-5
+text	Sends player to Gnomeregan.	Sender spilleren til Gnomeregan.	claude-haiku-5-5
+text	Utters a word of darkness, inflicting Shadow damage to an enemy every {1} sec. for {2}.	Udtaler et ord af mørke og påfører en fjende Skyggeskade hvert {1} sek. i {2}.	claude-haiku-5-5
+text	Calls down a molten rain, burning all enemies in a selected area for {1} Fire damage every {2} sec. for {3}.	Kalder en smeltet regn ned, der brænder alle fjender i et valgt område. Gør {1} Ildskade hvert {2}. sek. i {3}.	claude-haiku-5-5
+text	+{1} Attack Power against Demons.	+{1} Angrebskraft mod Dæmoner.	claude-haiku-5-5
+text	Arcane damage inflicted every {1} sec.	Arkanskade tilføjes hvert {1}. sek.	claude-haiku-5-5
+text	Gives the caster {1} extra {2}.	Giver besværgeren {1} ekstra {2}.	claude-haiku-5-5
+text	Strength Increased by {1}.	Styrke øget med {1}.	claude-haiku-5-5
+text	Increases damage done to Undead by magical spells and effects by up to {1}.	Øger skade mod Udøde fra magiske trolddomme og effekter med op til {1}.	claude-haiku-5-5
+text	\n\n	\n\n	claude-haiku-5-5
+text	Improves your chance to get a critical strike by {1}%.	Øger din chance for et kritisk slag med {1}%.	claude-haiku-5-5
+text	{1} Fire damage and {2} mana burned every {3} sec.	{1} Ildskade og {2} brændt mana hvert {3}. sek.	claude-haiku-5-5
+name	Mana Drain	Manasauger	claude-haiku-5-5
+name	Blacksmithing	Smedekunst	claude-haiku-5-5
+name	Leatherworking	Læderarbejde	claude-haiku-5-5
+name	Alchemy	Alkemi	claude-haiku-5-5
+name	Cooking	Madlavning	claude-haiku-5-5
+name	Holy Resist	Hellig Modstand	claude-haiku-5-5
+name	Tailoring	Skrædderi	claude-haiku-5-5
+name	Coarse Dynamite	Grov Dynamit	claude-haiku-5-5
+name	Physical Prowess	Fysisk Dygtighed	claude-haiku-5-5
+name	Mental Acuity	Mental Skarphed	claude-haiku-5-5
+name	Stomp	Stampe	claude-haiku-5-5
+name	Nature Resist	Naturmodstand	claude-haiku-5-5
+name	Magic Resist	Magimodstand	claude-haiku-5-5
+name	Veil of Shadow	Skyggeslør	claude-haiku-5-5
+name	Enchanting	Fortryllelse	claude-haiku-5-5
+name	Increased Gun	Forøget Gevær	claude-haiku-5-5
+name	Dominate Mind	Behersk Sindet	claude-haiku-5-5
+name	Flame Breath	Flammeånde	claude-haiku-5-5
+name	Boulder	Klippeblok	claude-haiku-5-5
+name	Bladestorm	Klingestorm	claude-haiku-5-5
+name	Fatal Wound	Dødeligt Sår	claude-haiku-5-5
+name	Uppercut	Uppercut	claude-haiku-5-5
+name	Fixate	Fiksering	claude-haiku-5-5
+name	Summon Burning Imp	Tilkald Brændende Smådjævel	claude-haiku-5-5
+name	Greater Arcane Amalgamation	Større Arkanamalgam	claude-haiku-5-5
+name	Berserker Charge	Berserkerstormløb	claude-haiku-5-5
+name	Elemental Shield	Elementarskjold	claude-haiku-5-5
+name	Debilitate	Svækkelse	claude-haiku-5-5
+name	Frost Tomb	Frostgrav	claude-haiku-5-5
+name	Energize	Energisering	claude-haiku-5-5
+name	Brain Food	Hjernenæring	claude-haiku-5-5
+name	Mercurial Shield	Lunefuldt Skjold	claude-haiku-5-5
+name	Void Blast	Tomrumsstød	claude-haiku-5-5
+name	Power of the Guardian	Vogterens Kraft	claude-haiku-5-5
+name	Faulty Wiring	Defekt Ledning	claude-haiku-5-5
+name	Mask of Death	Dødens Maske	claude-haiku-5-5
+name	Haunt	Hjemsøgelse	claude-haiku-5-5
+name	Freezing Arrow	Frysende Pil	claude-haiku-5-5
+name	Shield Mastery	Skjoldmesterskab	claude-haiku-5-5
+name	Void Empowerment	Tomrumsstyrkelse	claude-haiku-5-5
+name	Escape Rope	Flugttov	claude-haiku-5-5
+name	Immolation Aura	Brændofferaura	claude-haiku-5-5
+name	Decipher Scroll	Skriftrulletydning	claude-haiku-5-5
+name	The Claw!	Kloen!	claude-haiku-5-5
+name	Eating...	Spiser...	claude-haiku-5-5
+name	Climbing Rope	Klatretov	claude-haiku-5-5
+name	Acid Rain	Syreregn	claude-haiku-5-5
+name	Falling Rocks	Faldende Sten	claude-haiku-5-5
+name	Undead Slaying	Udødedrab	claude-haiku-5-5
+name	Infinite Midnight	Evig Midnat	claude-haiku-5-5
+name	Drawing Fire	Ildtrækning	claude-haiku-5-5
+name	Decipher	Tydning	claude-haiku-5-5
+name	Damage Over Time Increase	Øget Skade over Tid	claude-haiku-5-5
+name	Reagent Economy	Reagensøkonomi	claude-haiku-5-5
+name	Hallowed Dive	Helligt Dyk	claude-haiku-5-5
+name	Revelation	Åbenbaring	claude-haiku-5-5
+name	Rock Garden	Stenhave	claude-haiku-5-5
+name	Orcish Tradeskill Signpost	Orcisk Håndværksskilt	claude-haiku-5-5
+name	Dwarven Tradeskill Signpost	Dværgisk Håndværksskilt	claude-haiku-5-5
+name	Learn Taxi Nodes	Learn Taxi Nodes	claude-haiku-5-5
+text	Increases your armor by {1}.	Øger din rustning med {1}.	claude-haiku-5-5
+text	Increases melee, ranged and spell damage dealt to Undead by {1}%.	Øger skade mod Udøde fra nærkamp, afstand og trolddomme med {1}%.	claude-haiku-5-5
+text	Increases an ally's attack speed by {1}% for {2}.	Øger en allieres angrebstempo med {1}% i {2}.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy, stunning it for {2}.	Gør normal skade plus {1} til en fjende og lammer den i {2}.	claude-haiku-5-5
+text	Chance to block increased by {1}%.	Øger chancen for at blokere med {1}%.	claude-haiku-5-5
+text	{1}% chance to reflect spells.	{1}% chance for at kaste trolddomme tilbage.	claude-haiku-5-5
+text	Adds a chance to temporarily increase armor when successfully hit.	Giver en chance for midlertidigt at øge rustningen, når du bliver ramt.	claude-haiku-5-5
+text	Increases your Mana by {1}.	Øger dit mana med {1}.	claude-haiku-5-5
+text	Increase resistance to all types of spells by {1}.	Øger modstanden mod alle typer trolddomme med {1}.	claude-haiku-5-5
+text	Absorbs {1} shadow damage.	Absorberer {1} Skyggeskade.	claude-haiku-5-5
+text	Absorbs {1} holy damage.	Absorberer {1} Hellig skade.	claude-haiku-5-5
+text	Increased Guns +{1}.	Øget Gevær +{1}.	claude-haiku-5-5
+text	Absorbs damage.	Opsuger skade.	claude-haiku-5-5
+text	Strikes fear in an enemy, causing it to flee in terror for up to {1}. Only 1 target can be feared at a time.	Indjager frygt i en fjende, så den flygter i rædsel i op til {1}. Kun 1 mål kan være ramt af frygt ad gangen.	claude-haiku-5-5
+text	Shocks an enemy with concussive force, inflicting Nature damage and interrupting the spell being cast for {1}.	Sender et rystende stød ind i en fjende, gør Naturskade og afbryder fjendens trolddom i {1}.	claude-haiku-5-5
+text	Breathes lightning at an enemy, inflicting Nature damage.	Udånder lyn mod en fjende og gør Naturskade.	claude-haiku-5-5
+text	Increases attack power by {1}.	Øger angrebskraft med {1}.	claude-haiku-5-5
+text	Drains {1} health from an enemy over {2}., transferring it to the caster.	Dræner {1} liv fra en fjende over {2} og overfører det til besværgeren.	claude-haiku-5-5
+text	{1} Arcane damage inflicted every {2} sec.	Tilføjer {1} Arkanskade hvert {2}. sek.	claude-haiku-5-5
+text	Pick a piece of heart candy from the bag.	Tag et stykke sukkerhjerte fra posen.	claude-haiku-5-5
+text	Your intrusion has alerted Baron Rivendare.  His prisoner doesn't have much time left.	Dit indtrængen har alarmeret Baron Rivendare. Hans fange har ikke meget tid tilbage.	claude-haiku-5-5
+text	Damage done increased by {1}%.	Skade gjort øget med {1}%.	claude-haiku-5-5
+text	Attack speed and movement speed increased by {1}%.	Angrebstempo og bevægelsesfart øget med {1}%.	claude-haiku-5-5
+text	Warlord	Krigsherre	claude-haiku-5-5
+text	The end of an epoch is nigh!	Slutningen på en epoke nærmer sig!	claude-haiku-5-5
+text	The Molten Core exudes unbelievable heat, causing damage that increases as The Molten Core becomes hotter.	Den Smeltede Kerne udstråler en ufattelig hede og gør skade, der stiger, jo varmere Den Smeltede Kerne bliver.	claude-haiku-5-5
+text	This all feels wrong. You're out of space. Out of time.	Det hele føles forkert. Du er uden for rum. Uden for tid.	claude-haiku-5-5
+name	Unyielding Will	Ubøjelig Vilje	claude-haiku-5-5
+name	Spirit Armor	Åndsrustning	claude-haiku-5-5
+name	Holy Protection	Hellig Beskyttelse	claude-haiku-5-5
+name	Beast Slayer	Bæstdræber	claude-haiku-5-5
+name	Throw	Kast	claude-haiku-5-5
+name	Flame Lash	Flammesvøbe	claude-haiku-5-5
+name	Thrash	Tæsk	claude-haiku-5-5
+name	Detonation	Detonation	claude-haiku-5-5
+name	Elemental Slayer	Elementardræber	claude-haiku-5-5
+name	Giant Slayer	Kæmpedræber	claude-haiku-5-5
+name	Undead Slayer	Udødedræber	claude-haiku-5-5
+name	Shield Defense	Skjoldforsvar	claude-haiku-5-5
+name	Throwing Specialization	Kastevåbenspecialisering	claude-haiku-5-5
+name	Crossbow Specialization	Armbrøstspecialisering	claude-haiku-5-5
+name	Shrink	Krympning	claude-haiku-5-5
+name	Curse of Blood	Blodets Forbandelse	claude-haiku-5-5
+name	Water Sample	Vandprøve	claude-haiku-5-5
+name	Restoration	Genopretning	claude-haiku-5-5
+name	Grow	Vækst	claude-haiku-5-5
+name	Curse of Agony	Pinens Forbandelse	claude-haiku-5-5
+name	Increase Reputation	Øg Omdømme	claude-haiku-5-5
+name	Unholy Aura	Uhellig Aura	claude-haiku-5-5
+name	Full Heal	Fuld Helbredelse	claude-haiku-5-5
+name	Shadow Portal	Skyggeportal	claude-haiku-5-5
+name	Double Attack	Dobbelt Angreb	claude-haiku-5-5
+name	Lightning	Lynslag	claude-haiku-5-5
+name	Flame Spear	Flammespyd	claude-haiku-5-5
+name	Rockbiter Weapon Proc	Klippebider Våbeneffekt	claude-haiku-5-5
+name	Chill	Kulde	claude-haiku-5-5
+name	Battlegear of Might	Magtens Kampudstyr	claude-haiku-5-5
+name	Twisting Nether	Twisting Nether	claude-haiku-5-5
+name	Elune's Candle	Elunes Lys	claude-haiku-5-5
+name	Valentine	Valentinshilsen	claude-haiku-5-5
+name	Cleansing Flames	Rensende Flammer	claude-haiku-5-5
+name	Void Zone	Tomrumszone	claude-haiku-5-5
+name	Soul of Iron	Jernsjæl	claude-haiku-5-5
+name	Uber Invis	Superusynlighed	claude-haiku-5-5
+name	Binding Heal	Bindende Helbredelse	claude-haiku-5-5
+name	Rune Scrying	Runeskrying	claude-haiku-5-5
+name	Overcharged	Overladet	claude-haiku-5-5
+name	Irradiated Cloud	Bestrålet Sky	claude-haiku-5-5
+name	Summon Irradiated Goo	Tilkald Bestrålet Slim	claude-haiku-5-5
+name	Chaos Chopper	Kaoshugger	claude-haiku-5-5
+name	Desecration	Vanhelligelse	claude-haiku-5-5
+name	Bounding Shadow	Springende Skygge	claude-haiku-5-5
+name	Rushing Dark Riders	Stormende Mørke Ryttere	claude-haiku-5-5
+name	Divine Conflagration	Guddommelig Ildebrand	claude-haiku-5-5
+name	Collapsing Cathedral	Nedstyrtende Katedral	claude-haiku-5-5
+name	Infusion of Souls	Sjæleindgydelse	claude-haiku-5-5
+name	Coup	Kup	claude-haiku-5-5
+name	Convergence	Konvergens	claude-haiku-5-5
+name	Add page	Tilføj side	claude-haiku-5-5
+name	Assimilation	Assimilering	claude-haiku-5-5
+name	Portal to Valanaar	Portal til Valanaar	claude-haiku-5-5
+name	Camping	Camping	claude-haiku-5-5
+name	Violet Flames	Violette Flammer	claude-haiku-5-5
+text	Increases damage done to Beasts with either spells or physical attacks by {1}.	Øger med {1} den skade, du gør mod bæster med trolddomme eller fysiske angreb.	claude-haiku-5-5
+text	Increases the caster's attack speed by {1}% for {2}.	Øger besværgerens angrebstempo med {1}% i {2}.	claude-haiku-5-5
+text	Your Health is increased by {1}.	Dit Liv øges med {1}.	claude-haiku-5-5
+text	Increases damage done to Undead with either spells or physical attacks by {1}.	Øger med {1} den skade, du gør mod udøde med trolddomme eller fysiske angreb.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to nearby enemies.	Forvolder normal skade plus {1} til fjender i nærheden.	claude-haiku-5-5
+text	Increased armor.	Øget rustning.	claude-haiku-5-5
+text	Summons a ward that lasts {1}. and periodically heals allies in an area around it.	Tilkalder et værn, der varer {1}, og jævnligt helbreder allierede i området omkring det.	claude-haiku-5-5
+text	Increases your damage with Throwing Weapons by {1}.	Øger din skade med kastevåben med {1}.	claude-haiku-5-5
+text	Causes nearby enemies to flee in fear for {1}.	Får fjender i nærheden til at flygte i frygt i {1}.	claude-haiku-5-5
+text	Fire at the target with a ranged weapon.	Skyder mod målet med et skydevåben.	claude-haiku-5-5
+text	Inflicts {1} Fire damage to all enemies in a selected area.	Gør {1} Ildskade på alle fjender i et valgt område.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy.	Gør normal skade plus {1} mod en fjende.	claude-haiku-5-5
+text	Rooted.	Fastgroet.	claude-haiku-5-5
+text	{1} Nature damage.	{1} Naturskade.	claude-haiku-5-5
+text	{1} Holy damage inflicted to melee attackers.	Gør {1} Hellig skade mod angribere i nærkamp.	claude-haiku-5-5
+text	Stunned	Lammet.	claude-haiku-5-5
+text	Sends out a blast wave of magic, inflicting {1} Arcane damage to nearby enemies.	Sender en magisk stødbølge ud, der gør {1} Arkanskade på fjender i nærheden.	claude-haiku-5-5
+text	Surrounds the caster with {1} balls of lightning that have {2}% chance of striking melee or ranged attackers for {3} damage. Each time the lightning shield strikes, a ball of lightning dissipates. Thus, the shield expires after {4}. or after it has struck {5} times.	Omgiver besværgeren med {1} kugleyn, der har {2}% chance for at ramme angribere i nærkamp eller på afstand og gøre {3} skade. Hver gang Lynskjold rammer, forsvinder et kugleyn. Skjoldet udløber efter {4} eller efter at det har ramt {5} gange.	claude-haiku-5-5
+text	Cannot attack or cast spells.\nHealth regeneration increased.	Kan ikke angribe eller kaste trolddomme.\nLivsregenerering øget.	claude-haiku-5-5
+text	Cannot attack or cast spells.	Kan ikke angribe eller kaste trolddomme.	claude-haiku-5-5
+text	Attack power increased by {1}.	Angrebskraft øget med {1}.	claude-haiku-5-5
+text	Stamina and Spirit increased by {1}.	Udholdenhed og Ånd øget med {1}.	claude-haiku-5-5
+text	Designer Note:  Effect 1 points = desired threat per second, before misses.	Designer-note: Effekt 1 point = ønsket trussel pr. sekund, før fejlslag.	claude-haiku-5-5
+text	+{1} Attack Power against Dragonkin.	+{1} Angrebskraft mod Drageæt.	claude-haiku-5-5
+text	You hurl molten lava at the target, dealing {1} Fire damage. If your Flame Shock is on the target, Lava Burst deals {2}% increased damage.	Du kaster flydende lava mod målet og gør {1} Ildskade. Hvis din Flammechok er på målet, gør Lavaeruption {2}% mere skade.	claude-haiku-5-5
+text	Spell Damage increased by {1}.	Trolddomsskade øget med {1}.	claude-haiku-5-5
+text	The way is lit. The path is clear. You require only the strength to follow it.	Vejen er lyst op. Stien er fri. Du mangler kun styrken til at følge den.	claude-haiku-5-5
+text	Damage and critical damage done to Undead increased by {1}%.	Skade og kritisk skade mod Udøde øget med {1}%.	claude-haiku-5-5
+text	Critical Strike chance of your next non-periodic spell increased by {1}%.	Chance for Kritisk Slag ved din næste ikke-periodiske trolddom øget med {1}%.	claude-haiku-5-5
+text	Your helpful spells have no Mana cost. Cancelled by entering combat.	Dine hjælpende trolddomme koster ingen mana. Ophæves, når du går i kamp.	claude-haiku-5-5
+name	Khadgar's Unlocking	Khadgars Oplåsning	claude-haiku-5-5
+name	Undying Strength	Udødelig Styrke	claude-haiku-5-5
+name	Blood Boil	Blodkog	claude-haiku-5-5
+name	Entangle	Omslyng	claude-haiku-5-5
+name	Divine Strike	Guddommeligt Stød	claude-haiku-5-5
+name	Lightning Storm	Lynstorm	claude-haiku-5-5
+name	Holy Smash	Hellig Knusning	claude-haiku-5-5
+name	Parry	Parering	claude-haiku-5-5
+name	Armor	Rustning	claude-haiku-5-5
+name	Plague Cloud	Pestsky	claude-haiku-5-5
+name	Curse of the Eye	Øjets Forbandelse	claude-haiku-5-5
+name	Crippling Poison	Lammende Gift	claude-haiku-5-5
+name	Wandering Plague	Vandrende Pest	claude-haiku-5-5
+name	Explosive Sheep	Eksploderende Får	claude-haiku-5-5
+name	Throw Rock	Stenkast	claude-haiku-5-5
+name	Sword Finesse	Sværdfinesse	claude-haiku-5-5
+name	Demon Slayer	Dæmonedræber	claude-haiku-5-5
+name	Dragon Slayer	Dragedræber	claude-haiku-5-5
+name	Shield Blocking	Skjoldblokering	claude-haiku-5-5
+name	Stoneclaw Totem Passive	Stenklototem Passiv	claude-haiku-5-5
+name	Perceptive	Opmærksom	claude-haiku-5-5
+name	Decisive Strike	Afgørende Stød	claude-haiku-5-5
+name	Curse of Thorns	Tornes Forbandelse	claude-haiku-5-5
+name	Blood Leech	Blodigle	claude-haiku-5-5
+name	Sneak	Snigen	claude-haiku-5-5
+name	Expose Weakness	Svaghedsafsløring	claude-haiku-5-5
+name	Frost Protection	Frostbeskyttelse	claude-haiku-5-5
+name	Nature Protection	Naturbeskyttelse	claude-haiku-5-5
+name	Fire's Glow	Ildens Glød	claude-haiku-5-5
+name	Birth	Fødsel	claude-haiku-5-5
+name	Flameblade	Flammeklinge	claude-haiku-5-5
+name	Stamina	Udholdenhed	claude-haiku-5-5
+name	Flames	Flammer	claude-haiku-5-5
+name	Spirit	Ånd	claude-haiku-5-5
+name	Enlarge	Forstørrelse	claude-haiku-5-5
+name	Frostbolt Volley	Frostbolt-salve	claude-haiku-5-5
+name	Instant Poison	Øjeblikkeligt Gift	claude-haiku-5-5
+name	Spell Reflection	Trolddomsreflektion	claude-haiku-5-5
+name	Ward of Zum'rah	Zum'rahs Værn	claude-haiku-5-5
+name	Ice Blast	Isstød	claude-haiku-5-5
+name	Bone Armor	Knoglerustning	claude-haiku-5-5
+name	Ravenous Claw	Glubende Klo	claude-haiku-5-5
+name	Plainsrunning	Sletteløb	claude-haiku-5-5
+name	Net-o-Matic	Net-o-Matic	claude-haiku-5-5
+name	Increased Block 1	Øget Blokering 1	claude-haiku-5-5
+name	Puncture	Punktering	claude-haiku-5-5
+name	Crystallize	Krystallisering	claude-haiku-5-5
+name	Flame Wrath	Flammevrede	claude-haiku-5-5
+name	Decay	Forfald	claude-haiku-5-5
+name	Death Pact	Dødspagt	claude-haiku-5-5
+name	Kodo Kombobulator	Kodokombobulator	claude-haiku-5-5
+name	Armageddon	Armageddon	claude-haiku-5-5
+name	Intense Heat	Intens Hede	claude-haiku-5-5
+name	Nature's Ally	Naturens Allierede	claude-haiku-5-5
+name	Spore Cloud	Sporesky	claude-haiku-5-5
+name	Poison Shock	Giftchok	claude-haiku-5-5
+name	Random Aggro	Tilfældig Aggro	claude-haiku-5-5
+name	Mana Surge	Manabølge	claude-haiku-5-5
+name	Gift of Life	Livets Gave	claude-haiku-5-5
+name	Summon Shade of Taerar	Tilkald Taerars Skygge	claude-haiku-5-5
+name	Ground Rupture	Jordbristning	claude-haiku-5-5
+name	Summon Eye Tentacles	Tilkald Øjententakler	claude-haiku-5-5
+name	Power Surge	Kraftbølge	claude-haiku-5-5
+name	Frost Aura	Frostaura	claude-haiku-5-5
+name	Righteous Fire	Retfærdig Ild	claude-haiku-5-5
+name	Frost Arrow	Frostpil	claude-haiku-5-5
+name	Nature's Blessing	Naturens Velsignelse	claude-haiku-5-5
+name	Corrupted Slam	Fordærvet Slag	claude-haiku-5-5
+name	Skeletal Artifact	Skeletartefakt	claude-haiku-5-5
+name	Shadowstep	Skyggeskridt	claude-haiku-5-5
+name	Bubble Beam	Boblestråle	claude-haiku-5-5
+name	Fan of Knives	Dolkevifte	claude-haiku-5-5
+name	Place Bait	Læg Agn	claude-haiku-5-5
+name	Unstable Affliction	Ustabil Plage	claude-haiku-5-5
+name	Suppressing Darkness	Undertrykkende Mørke	claude-haiku-5-5
+name	Infernal Presence	Infernalsk Nærvær	claude-haiku-5-5
+name	Circle of Domination	Herredømmets Kreds	claude-haiku-5-5
+name	Devour	Opsluge	claude-haiku-5-5
+name	Spell Specialization	Trolddomsspecialisering	claude-haiku-5-5
+name	Blood Ritual	Blodritual	claude-haiku-5-5
+name	Drain Blood	Dræn Blod	claude-haiku-5-5
+name	Spinning Axes	Snurrende Økser	claude-haiku-5-5
+name	Dream Awakening	Drømmeopvågning	claude-haiku-5-5
+name	Wake Up Dead	Væk de Døde	claude-haiku-5-5
+name	Lethal Shots	Dødelige Skud	claude-haiku-5-5
+name	Gla'sir	Gla'sir	claude-haiku-5-5
+name	Wrecking Ball	Abriskugle	claude-haiku-5-5
+name	Toxic Pool	Giftig Pøl	claude-haiku-5-5
+name	Ninja Mask	Ninjamaske	claude-haiku-5-5
+name	Roll Over!	Rul Om!	claude-haiku-5-5
+name	Within Light	I Lyset	claude-haiku-5-5
+name	Authority of the Frozen Wastes	Autoritet over de Frosne Ødemarker	claude-haiku-5-5
+name	Soul of the Pristine Blocker	Den Makellose Blokerers Sjæl	claude-haiku-5-5
+name	Ethereal Charge	Æterisk Stormløb	claude-haiku-5-5
+name	Cremation	Kremering	claude-haiku-5-5
+name	Faction Banner	Fraktionsbanner	claude-haiku-5-5
+name	Demonic Thrash	Dæmonisk Tæsk	claude-haiku-5-5
+name	Stampede	Stampede	claude-haiku-5-5
+name	Roll the dice!	Lad Terningerne Rulle!	claude-haiku-5-5
+name	Redeem Certification	Indløs Certifikat	claude-haiku-5-5
+name	Goaz Stone	Goaz-sten	claude-haiku-5-5
+name	Deluge	Syndflod	claude-haiku-5-5
+text	Knocks nearby enemies back.	Skubber nærliggende fjender tilbage.	claude-haiku-5-5
+text	Restores {1} health and {2} mana per second.	Gendanner {1} liv og {2} mana pr. sekund.	claude-haiku-5-5
+text	All attributes reduced by {1}.	Sænker alle attributter med {1}.	claude-haiku-5-5
+text	Inflicts {1} damage to an enemy every {2} sec. for {3}.	Gør {1} skade på en fjende hvert {2}. sek. i {3}.	claude-haiku-5-5
+text	Regenerate {1} health every 5 sec.	Genopretter {1} liv hvert 5. sek.	claude-haiku-5-5
+text	Immobilizes an enemy for {1}.	Gør en fjende ubevægelig i {1}.	claude-haiku-5-5
+text	Infects an enemy for {1}., causing it to inflict {2} Nature damage to its nearby allies every {3} sec.	Inficerer en fjende i {1}., så den gør {2} Naturskade til sine nærliggende allierede hvert {3}. sek.	claude-haiku-5-5
+text	Inflicting {1} Nature damage to nearby allies every {2} sec.	Gør {1} Naturskade til nærliggende allierede hvert {2}. sek.	claude-haiku-5-5
+text	Increases damage done to Demons with either spells or physical attacks by {1}.	Øger den skade, der gøres mod Dæmoner med trolddomme eller fysiske angreb, med {1}.	claude-haiku-5-5
+text	Increases damage done to Dragons with either spells or physical attacks by {1}.	Øger den skade, der gøres mod Drager med trolddomme eller fysiske angreb, med {1}.	claude-haiku-5-5
+text	Increases damage done to Elementals with either spells or physical attacks by {1}.	Øger den skade, der gøres mod Elementarer med trolddomme eller fysiske angreb, med {1}.	claude-haiku-5-5
+text	Increases damage done to Giants with either spells or physical attacks by {1}.	Øger den skade, der gøres mod Kæmper med trolddomme eller fysiske angreb, med {1}.	claude-haiku-5-5
+text	{1} Shadow damage inflicted after {2} sec.	Gør {1} Skyggeskade efter {2}. sek.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to an enemy, then an additional {2} damage every {3} sec. for {4}.	Gør {1} Naturskade til en fjende og derefter yderligere {2} skade hvert {3}. sek. i {4}.	claude-haiku-5-5
+text	Increases your armor by {1} while using a Shield or Buckler.	Øger din rustning med {1}, mens du bruger et skjold eller et rundskjold.	claude-haiku-5-5
+text	Increases your stealth detection by 3.	Øger din evne til at opdage snigende med 3.	claude-haiku-5-5
+text	Stuns nearby enemies, rendering them unable to move or attack for {1}.	Bedøver nærliggende fjender, så de ikke kan bevæge sig eller angribe i {1}.	claude-haiku-5-5
+text	Spits poison at an enemy, inflicting Nature damage, then additional damage every {1} sec. for {2}.	Spytter gift mod en fjende og gør Naturskade, derefter yderligere skade hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Armor reduced by {1}.\nCannot use stealth or invisibility.	Sænker rustning med {1}.\nKan ikke bruge snigen eller usynlighed.	claude-haiku-5-5
+text	Reduces healing effects for an enemy by {1}% for {2}.	Sænker en fjendes helbredelse med {1}% i {2}.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to nearby enemies, increasing the time between their attacks by {2}% and slowing their movement by {3}% for {4}.	Gør {1} Naturskade mod nærliggende fjender, øger tiden mellem deres angreb med {2}% og sænker deres bevægelsesfart med {3}% i {4}.	claude-haiku-5-5
+text	Heals an ally for {1} damage every {2} sec. for {3}.	Helbreder en allieret for {1} hvert {2}. sek. i {3}.	claude-haiku-5-5
+text	Summons and dismisses a rideable tallstrider.	Tilkalder og afviser en ridbar højgænger.	claude-haiku-5-5
+text	Throws a weapon at an enemy, inflicting Physical damage.	Kaster et våben mod en fjende og gør fysisk skade.	claude-haiku-5-5
+text	Blasts an enemy with Arcane magic, inflicting normal damage plus {1} and knocking the enemy back.	Rammer en fjende med arkanmagi, gør normal skade plus {1} og skubber fjenden tilbage.	claude-haiku-5-5
+text	Shielded against Physical and magical damage.	Beskyttet mod fysisk og magisk skade.	claude-haiku-5-5
+text	Kicks an enemy for {1} damage, interrupting the spell being cast for {2}.	Sparker en fjende for {1} skade og afbryder den trolddom, der kastes, i {2}.	claude-haiku-5-5
+text	Strikes at an enemy, inflicting increased melee damage.	Hugger mod en fjende og gør øget nærkampsskade.	claude-haiku-5-5
+text	Inflicts {1} Nature damage and an additional {2} damage every {3} sec. to enemies in a cone in front of the caster. Lasts {4}.	Gør {1} Naturskade og yderligere {2} skade hvert {3}. sek. mod fjender i en kegle foran besværgeren. Varer {4}.	claude-haiku-5-5
+text	Absorbs Fire damage.	Opsuger Ildskade.	claude-haiku-5-5
+text	Transforms an enemy into a sheep, forcing it to wander around for up to {1}. While wandering, the sheep cannot attack or cast spells, but regenerates very quickly. Any damage will transform the target back into its normal form. Only one target can be polymorphed at a time. Only works on beasts, dragons, giants, humanoids, and critters.	Forvandler en fjende til et får, der tvinges til at vandre rundt i op til {1}. Mens det vandrer, kan fåret hverken angribe eller kaste trolddomme, men det regenererer meget hurtigt. Al skade forvandler målet tilbage til sin normale form. Kun ét mål kan være forheksset ad gangen. Virker kun på Bæster, Drager, Kæmper, Menneskelignende og Smådyr.	claude-haiku-5-5
+text	Attack power lowered by {1}.	Sænker angrebskraft med {1}.	claude-haiku-5-5
+text	Consecrates the caster's weapon, inflicting {1} additional damage on its next attack. All damage inflicted is based on Holy magic.	Helliggør besværgerens våben, så næste angreb gør {1} ekstra skade. Al den gjorte skade bygger på hellig magi.	claude-haiku-5-5
+text	Fires a volley of missiles at an enemy and its nearby allies, striking up to {1} targets for normal damage plus {2}.	Sender en salve af missiler mod en fjende og dens nærliggende allierede og rammer op til {1} mål med normal skade plus {2}.	claude-haiku-5-5
+text	Holy damage taken is increased.	Modtaget hellig skade øges.	claude-haiku-5-5
+text	Inflicts weapon damage plus {1} to an enemy and its nearest ally.	Gør våbenskade plus {1} mod en fjende og dens nærmeste allierede.	claude-haiku-5-5
+text	Increases your attack speed by {1}%.	Øger dit angrebstempo med {1}%.	claude-haiku-5-5
+text	Shadow damage every {1} sec.	Skyggeskade hvert {1}. sek.	claude-haiku-5-5
+text	{1} Fire damage inflicted to nearby allies after {2} sec.	Gør {1} Ildskade på nærliggende allierede efter {2} sek.	claude-haiku-5-5
+text	Immobilized.\n{1} Nature damage inflicted every {2} sec.	Fastholdt.\n{1} Naturskade hvert {2}. sek.	claude-haiku-5-5
+text	Increases movement speed by 10% and all stats by 15% for 2 hours.	Øger bevægelsesfarten med 10% og alle attributter med 15% i 2 timer.	claude-haiku-5-5
+text	Increases your pet's damage by {1}%.	Øger dit kæledyrs skade med {1}%.	claude-haiku-5-5
+text	You serve C'Thun now, mortal.	Nu tjener du C'Thun, dødelige.	claude-haiku-5-5
+text	Attack power increased by {1}%.	Angrebskraft øget med {1}%.	claude-haiku-5-5
+text	Unable to pick up dropped flags.	Kan ikke samle faldne flag op.	claude-haiku-5-5
+text	You've made a friend!	Du har fundet en ven!	claude-haiku-5-5
+text	Absorbs {1} physical damage on a friendly target, draining mana instead.  Drains {2} mana from the casting Mage per damage absorbed.  Lasts {3}.	Opsuger {1} fysisk skade på et allieret mål og dræner mana i stedet.  Dræner {2} mana fra den kastende magiker pr. opsuget skade.  Varer {3}.	claude-haiku-5-5
+text	Exhausted.	Udmattet.	claude-haiku-5-5
+text	Allies within {1} yards of the Priestess of the Moon gain {2}% increased health and {3}% increased damage per living Keeper of the Grove in her army.	Allierede inden for {1} meter fra Månepræstinden får {2}% øget liv og {3}% øget skade pr. levende Bevarer af Lunden i hendes hær.	claude-haiku-5-5
+text	Chance to hit with spells increased by {1}%. Not cumulative with other ring runes.	Træfsikkerhed med trolddomme øget med {1}%. Kan ikke stakkes med andre ringruner.	claude-haiku-5-5
+text	The deafening roar tears open new rifts.	Det øredøvende brøl river nye revner op.	claude-haiku-5-5
+text	Increases your critical strike chance with ranged weapons by {1}%.	Øger din chance for kritisk slag med skydevåben med {1}%.	claude-haiku-5-5
+text	Increases your critical strike chance with spells and attacks by {1}%.	Øger din chance for kritisk slag med trolddomme og angreb med {1}%.	claude-haiku-5-5
+text	Reduces damage inflicted to all nearby Spirits by {1}%.	Reducerer den skade, der påføres alle nærliggende Ånder, med {1}%.	claude-haiku-5-5
+text	The Plague Quarter is empowered. Bolstering mushrooms will randomly grow nearby, but will explode when they reach maturity.	Pestkvarteret er styrket. Styrkesvampe vokser tilfældigt frem i nærheden, men eksploderer, når de modnes.	claude-haiku-5-5
+text	Spell Healing increased by {1}.	Helbredelseskraft øget med {1}.	claude-haiku-5-5
+text	Resting.	Hviler sig.	claude-haiku-5-5
+text	Detonates for {1} Holy damage when struck by the caster's Holy Shock.	Detonerer og gør {1} Hellig skade, når den rammes af den kastendes Helligt Chok.	claude-haiku-5-5
+text	In a Forest or Grassland area, all Resistances increased by an additional {1}.	I skov eller på græsland øges alle modstande med yderligere {1}.	claude-haiku-5-5
+name	Chains of Ice	Iskæder	claude-haiku-5-5
+name	Feral Spirit	Vild Ånd	claude-haiku-5-5
+name	Invisibility	Usynlighed	claude-haiku-5-5
+name	Holy Word: Protect	Helligt Ord: Beskyt	claude-haiku-5-5
+name	Lockpicking	Låsedirkning	claude-haiku-5-5
+name	Rejuvenation Potion	Foryngelsesdrik	claude-haiku-5-5
+name	Lesser Agility	Mindre Adræthed	claude-haiku-5-5
+name	Lesser Intellect	Mindre Intelligens	claude-haiku-5-5
+name	Trueshot	Fuldtræffer	claude-haiku-5-5
+name	Improved Blocking	Forbedret Blokering	claude-haiku-5-5
+name	Consume Flesh	Fortær Kød	claude-haiku-5-5
+name	Poison Proc	Gift Proc	claude-haiku-5-5
+name	Gore	Gennemstød	claude-haiku-5-5
+name	Nature Affinity	Naturaffinitet	claude-haiku-5-5
+name	Healing Ward	Helbredende Værn	claude-haiku-5-5
+name	Healing Aura	Helbredende Aura	claude-haiku-5-5
+name	Cyclone	Cyklon	claude-haiku-5-5
+name	Play Dead	Spil Død	claude-haiku-5-5
+name	Trample	Trampe	claude-haiku-5-5
+name	Frost Power	Frostkraft	claude-haiku-5-5
+name	Shadow Power	Skyggekraft	claude-haiku-5-5
+name	Pierce Armor	Gennembor Rustning	claude-haiku-5-5
+name	Backhand	Bagslag	claude-haiku-5-5
+name	Explode	Eksplodere	claude-haiku-5-5
+name	Fatal Bite	Dødbringende Bid	claude-haiku-5-5
+name	Sapta Sight	Sapta-syn	claude-haiku-5-5
+name	Ghost	Spøgelse	claude-haiku-5-5
+name	Unholy Frenzy	Vanhellig Vanvid	claude-haiku-5-5
+name	Blight	Forpestning	claude-haiku-5-5
+name	Greater Intellect	Større Intelligens	claude-haiku-5-5
+name	Create Healthstone (Major)	Skab Mægtig Livssten	claude-haiku-5-5
+name	Shield Spike	Skjoldtorn	claude-haiku-5-5
+name	Improved Inner Rage	Forbedret Indre Raseri	claude-haiku-5-5
+name	Acid Breath	Syreånde	claude-haiku-5-5
+name	Mithril Mechanical Dragonling	Mekanisk Mithrildrageunge	claude-haiku-5-5
+name	Enlightenment	Oplysning	claude-haiku-5-5
+name	Goblin Mortar	Goblinmørser	claude-haiku-5-5
+name	Gnomish Death Ray	Gnomisk Dødsstråle	claude-haiku-5-5
+name	Cause Insanity	Forårsag Vanvid	claude-haiku-5-5
+name	Increased Block 2	Øget Blokering 2	claude-haiku-5-5
+name	Increased Block 4	Øget Blokering 4	claude-haiku-5-5
+name	Increased Block 6	Øget Blokering 6	claude-haiku-5-5
+name	Terrifying Roar	Skræmmende Brøl	claude-haiku-5-5
+name	Master Healer	Mesterhelbreder	claude-haiku-5-5
+name	Ghostly	Spøgelsesagtig	claude-haiku-5-5
+name	Arcane Mastery	Arkanmestring	claude-haiku-5-5
+name	Shadow Shot	Skyggeskud	claude-haiku-5-5
+name	Possess	Besæt	claude-haiku-5-5
+name	Air Bubbles	Luftbobler	claude-haiku-5-5
+name	Increased Critical Spell	Øget Kritisk Trolddom	claude-haiku-5-5
+name	Magma Spit	Magmaspytning	claude-haiku-5-5
+name	Bestial Fury	Dyrisk Furie	claude-haiku-5-5
+name	Gehennas' Curse	Gehennas' Forbandelse	claude-haiku-5-5
+name	Arcanite Dragonling	Arkanitdrageunge	claude-haiku-5-5
+name	Arcane Bomb	Arkanbombe	claude-haiku-5-5
+name	Aggro	Aggro	claude-haiku-5-5
+name	Fetch!	Fass!	claude-haiku-5-5
+name	Shadowmeld	Skyggemimik	claude-haiku-5-5
+name	Soulstone Resurrection	Sjælestensgenoplivning	claude-haiku-5-5
+name	Manastorm	Manastorm	claude-haiku-5-5
+name	Increased Block 8	Øget Blokering 8	claude-haiku-5-5
+name	Force Reactive Disk	Reaktiv Kraftskive	claude-haiku-5-5
+name	Tendrils of Air	Luftranker	claude-haiku-5-5
+name	Time Stop	Tidsstop	claude-haiku-5-5
+name	Demonic Frenzy	Dæmonisk Vanvid	claude-haiku-5-5
+name	Time Lapse	Tidsspring	claude-haiku-5-5
+name	Transporter Malfunction	Transporterfejl	claude-haiku-5-5
+name	Great Heal	Stor Helbredelse	claude-haiku-5-5
+name	Blood Siphon	Blodhævert	claude-haiku-5-5
+name	Wyvern Sting	Vyvernbrod	claude-haiku-5-5
+name	Aspect of Arlokk	Arlokks Aspekt	claude-haiku-5-5
+name	Cannon Prep	Kanonforberedelse	claude-haiku-5-5
+name	Hallow's End Candy	Allehelgensaftenslik	claude-haiku-5-5
+name	Hive'Zara Swarmer Teleport	Hive'Zara-sværmerteleportering	claude-haiku-5-5
+name	Aura of Fear	Frygtaura	claude-haiku-5-5
+name	Whisperings of C'Thun	C'Thuns Hviskninger	claude-haiku-5-5
+name	Drop Obsidian	Slip Obsidian	claude-haiku-5-5
+name	Nature's Bounty	Naturens Gavmildhed	claude-haiku-5-5
+name	Positive Charge	Positiv Ladning	claude-haiku-5-5
+name	Negative Charge	Negativ Ladning	claude-haiku-5-5
+name	Zombie Chow Search	Søgning efter Zombiefoder	claude-haiku-5-5
+name	Transform	Forvandling	claude-haiku-5-5
+name	Consumption	Fortæring	claude-haiku-5-5
+name	Stygian Grasp	Stygisk Greb	claude-haiku-5-5
+name	Summon Skeletons	Tilkald Skeletter	claude-haiku-5-5
+name	Blessing of Theradras	Theradras' Velsignelse	claude-haiku-5-5
+name	Soulflayer's Fervor	Sjælefliærens Iver	claude-haiku-5-5
+name	Dream Breath	Drømmeånde	claude-haiku-5-5
+name	Overheat	Overophedning	claude-haiku-5-5
+name	Dig Up Treasure	Udgrav Skat	claude-haiku-5-5
+name	Near Buried Cache	Nær Begravet Skjulested	claude-haiku-5-5
+name	Combine Map Pieces	Sammensæt Kortstykker	claude-haiku-5-5
+name	Kill Shot	Drabsskud	claude-haiku-5-5
+name	March of the Murlocs	Murlocernes March	claude-haiku-5-5
+name	Corrupted Molten Fury Totem	Fordærvet Lavafurietotem	claude-haiku-5-5
+name	Attuned	Afstemt	claude-haiku-5-5
+name	Burn	Brænde	claude-haiku-5-5
+name	Wyvern Strike	Vyvernstød	claude-haiku-5-5
+name	Mirage	Luftspejling	claude-haiku-5-5
+name	Dream Copy	Drømmekopi	claude-haiku-5-5
+name	Burning	Brændende	claude-haiku-5-5
+name	Dream Eater	Drømmeæder	claude-haiku-5-5
+name	Elemental Instability	Elementar Ustabilitet	claude-haiku-5-5
+name	Static Arc	Statisk Lysbue	claude-haiku-5-5
+name	Sprocketfire Breath	Tandhjulsildånde	claude-haiku-5-5
+name	Demolishing Smash	Nedrivende Smadring	claude-haiku-5-5
+name	Light's Hope	Lysets Håb	claude-haiku-5-5
+name	Avatar of Hakkar	Hakkars Avatar	claude-haiku-5-5
+name	Vision of Moderate Manifestations	Syn af Moderate Manifestationer	claude-haiku-5-5
+name	Rift-ripping Roar	Revnerivende Brøl	claude-haiku-5-5
+name	Fire Crown	Ildkrone	claude-haiku-5-5
+name	Thunder Stomp	Tordenstamp	claude-haiku-5-5
+name	Dedication	Hengivenhed	claude-haiku-5-5
+name	Corrupted Tears	Fordærvede Tårer	claude-haiku-5-5
+name	Scorching Fetters	Brændende Lænker	claude-haiku-5-5
+name	Flare Breath	Flammeånde	claude-haiku-5-5
+name	Timeworn Spell	Forvitret Trolddom	claude-haiku-5-5
+name	Obsidian Edged	Obsidianspids	claude-haiku-5-5
+name	Spell Haste	Trolddomshast	claude-haiku-5-5
+name	Grab Torch	Greb Fakkel	claude-haiku-5-5
+name	Necrotic Breath	Nekrotisk Ånde	claude-haiku-5-5
+name	Tinker: Magnetic Displacement	Nørkler: Magnetisk Forskydning	claude-haiku-5-5
+name	Radiant Light	Strålende Lys	claude-haiku-5-5
+name	Fallen Regality	Falden Kongelighed	claude-haiku-5-5
+name	Class Call	Klasseopkald	claude-haiku-5-5
+name	Fel Timbers	Fæltømmer	claude-haiku-5-5
+name	Open Letter	Åbn Brevet	claude-haiku-5-5
+name	Eureka!	Heureka!	claude-haiku-5-5
+name	Burning Tent	Brændende Telt	claude-haiku-5-5
+name	Energized	Opladet	claude-haiku-5-5
+name	Rain of Arrows	Pileregn	claude-haiku-5-5
+name	Resting	Hvile	claude-haiku-5-5
+name	Royal Mandate	Kongeligt Mandat	claude-haiku-5-5
+name	Comprehend Scroll	Forstå Skriftrulle	claude-haiku-5-5
+name	Bulwark of Lost Seasons	Bolværk af Tabte Årstider	claude-haiku-5-5
+name	Royal Seal of Eldre'Thalas	Eldre'Thalas' Kongelige Segl	claude-haiku-5-5
+text	Surrounds an ally with a shield of flame that inflicts {1} Fire damage to nearby enemies every {2} sec.  Lasts {3}.	Omgiver en allieret med et flammeskjold, der gør {1} Ildskade til fjender i nærheden hvert {2}. sek. Varer {3}.	claude-haiku-5-5
+text	Inflicting {1} Fire damage to nearby enemies every {2} sec.	Gør {1} Ildskade til fjender i nærheden hvert {2}. sek.	claude-haiku-5-5
+text	A strike that causes {1} damage and increases the holy damage taken by the target by up to {2} per Crusader Strike.  Can be applied up to 5 times.  Lasts {3}.	Et angreb, der gør {1} skade og øger den hellige skade, målet tager, med op til {2} pr. Korsfarerstød. Kan påføres op til 5 gange. Varer {3}.	claude-haiku-5-5
+text	Reduces an enemy's Stamina by {1} for {2}.	Reducerer en fjendes Udholdenhed med {1} i {2}.	claude-haiku-5-5
+text	{1} health leeched every {2} sec.	Dræner {1} Liv hvert {2}. sek.	claude-haiku-5-5
+text	Physical damage taken is increased by {1}.\nStamina reduced by {2}.\n{3}% chance to spread Wandering Plague on hit.	Øger fysisk skade, der tages, med {1}.\nUdholdenhed reduceret med {2}.\n{3}% chance for at sprede Vandrende Pest ved træf.	claude-haiku-5-5
+text	Takes control of a humanoid enemy up to level {1} for {2}., but increases the time between its attacks by {3}%.	Tager kontrol over en humanoid fjende op til niveau {1} i {2}, men øger tiden mellem dens angreb med {3}%.	claude-haiku-5-5
+text	Charmed.\nTime between attacks increased by {1}%.	Charmeret.\nTid mellem angreb øget med {1}%.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to an enemy every {2} sec. for {3}.	Gør {1} Naturskade til en fjende hvert {2}. sek. i {3}.	claude-haiku-5-5
+text	The subject dies	Objektet dør.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy, then an additional {2} Nature damage every {3} sec. for {4}.	Gør normal skade plus {1} til en fjende og derefter {2} Naturskade hvert {3}. sek. i {4}.	claude-haiku-5-5
+text	Increases your damage with Two-Handed Maces by {1} and gives a 2% chance of stunning the target for 5 seconds.	Øger din skade med tohåndskøller med {1} og giver 2% chance for at bedøve målet i 5 sek.	claude-haiku-5-5
+text	Reduces an enemy's armor by {1}% for {2}.	Reducerer en fjendes rustning med {1}% i {2}.	claude-haiku-5-5
+text	Increases your damage with Wands by {1}.	Øger din skade med tryllestave med {1}.	claude-haiku-5-5
+text	Disarms an enemy, forcing it to stop wielding its weapon for {1}.	Afvæbner en fjende, så den skal kæmpe uden sit våben i {1}.	claude-haiku-5-5
+text	Reduces an enemy's armor by {1} for {2}. While affected, the target cannot use stealth or invisibility.	Reducerer en fjendes rustning med {1} i {2}. Mens den er påvirket, kan målet ikke bruge Snigen eller blive usynligt.	claude-haiku-5-5
+text	Drains {1} health from an enemy, healing the caster for up to twice that amount.	Dræner {1} Liv fra en fjende og helbreder dig selv med op til det dobbelte af beløbet.	claude-haiku-5-5
+text	Increases the time between an enemy's attacks by {1}% and slows its movement by {2}% for {3}.	Øger tiden mellem en fjendes angreb med {1}% og sænker dens bevægelsesfart med {2}% i {3}.	claude-haiku-5-5
+text	Transformed.	Forvandlet.	claude-haiku-5-5
+text	Inflicts {1} Frost damage to nearby enemies, reducing their movement speed by {2}% for {3}.	Gør {1} Frostskade til fjender i nærheden og sænker deres bevægelsesfart med {2}% i {3}.	claude-haiku-5-5
+text	Melee attack power increased by {1}.	Nærkampsangrebskraft øget med {1}.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to nearby enemies and knocks them back.	Gør normal skade plus {1} til fjender i nærheden og slår dem tilbage.	claude-haiku-5-5
+text	Magical damage dealt by spells and abilities is increased by up to {1}.	Magisk skade, som trolddomme og evner gør, øges med op til {1}.	claude-haiku-5-5
+text	Inflicts {1} Fire damage to nearby enemies.	Gør {1} Ildskade til fjender i nærheden.	claude-haiku-5-5
+text	Reduces the Physical damage dealt by an enemy by {1} for {2}. Only one curse per warlock can be active on any one target.	Reducerer den fysiske skade, en fjende gør, med {1} i {2}. Kun én forbandelse fra en Heksemester kan være aktiv på samme mål.	claude-haiku-5-5
+text	Inflicts {1} Shadow damage to nearby enemies after {2} sec.	Gør {1} Skyggeskade til fjender i nærheden efter {2} sek.	claude-haiku-5-5
+text	Adds {1} damage to the next attack.	Tilføjer {1} skade til næste angreb.	claude-haiku-5-5
+text	Increases movement speed.	Øger bevægelsesfart.	claude-haiku-5-5
+text	Hits nearby enemies with anti-mana bolts. For each point of mana consumed from a target, that target takes {1} damage.	Rammer fjender i nærheden med antimana-bolte. For hvert point mana, der forbruges fra et mål, tager målet {1} skade.	claude-haiku-5-5
+text	Sends player to Razelikh's plateau.	Sender spilleren til Razelikhs plateau.	claude-haiku-5-5
+text	Inflicts {1} Shadow damage every {2} sec.	Gør {1} Skyggeskade hvert {2}. sek.	claude-haiku-5-5
+text	Inflicts {1} damage to an enemy and increases the Holy damage it takes by {2} per Crusader Strike. Can be applied up to 5 times. Lasts {3}.	Gør {1} skade til en fjende og øger den hellige skade, den tager, med {2} pr. Korsfarerstød. Kan påføres op til 5 gange. Varer {3}.	claude-haiku-5-5
+text	Curses an enemy with agony, inflicting Shadow damage every {1} sec. over {2}. Only one curse per warlock can be active on any one target.	Forbander en fjende med pine og gør Skyggeskade hvert {1}. sek. i {2}. Kun én forbandelse fra en Heksemester kan være aktiv på samme mål.	claude-haiku-5-5
+text	Forced to dismount.	Tvunget til at stige af.	claude-haiku-5-5
+text	Reduces the casting time of your Heal and Greater Heal spells by {1} sec.	Reducerer støbetiden for din Helbredelse og Større Helbredelse med {1} sek.	claude-haiku-5-5
+text	Inflicts {1} damage on enemies in a cone behind the caster, knocking them back.	Gør {1} skade til fjender i en kegle bag besværgeren og slår dem tilbage.	claude-haiku-5-5
+text	Inflicts Frost damage to enemies in a cone in front of the caster, stealing their mana and reducing their movement speed for {1}.	Gør Frostskade til fjender i en kegle foran besværgeren, stjæler deres mana og sænker deres bevægelsesfart i {1}.	claude-haiku-5-5
+text	Heals an ally for a fixed amount, then heals additional damage every {1} sec. for {2}.	Helbreder en allieret for en fast mængde og derefter yderligere hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Shadow damage inflicted over {1}.\nReduced movement speed.	Forårsager Skyggeskade over {1}.\nBevægelsesfart reduceret.	claude-haiku-5-5
+text	Charges at an enemy, knocking it back and inflicting normal damage plus {1}.	Stormer mod en fjende, slår den tilbage og gør normal skade plus {1}.	claude-haiku-5-5
+text	Increases your maximum Mana by {1}%.	Øger dit maksimale mana med {1}%.	claude-haiku-5-5
+text	You're burning!	Du brænder!	claude-haiku-5-5
+text	Consumes an enemy in flames, burning it and inflicting additional Fire damage every {1} sec. over {2}.	Fortærer en fjende i flammer, så den brænder, og gør ekstra Ildskade hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Inflicts Fire damage to an enemy, then additional damage every {1} sec. for {2}.	Gør Ildskade til en fjende og derefter ekstra skade hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Reduces healing effects for nearby enemies by {1}% for {2}.	Reducerer helbredelseseffekter for fjender i nærheden med {1}% i {2}.	claude-haiku-5-5
+text	Gives your pet a {1}% chance to gain {2} Focus after getting a critical strike.	Giver dit kæledyr {1}% chance for at få {2} Fokus, efter det har fået et kritisk slag.	claude-haiku-5-5
+text	Tosses a spear of flame, inflicting {1} Fire damage to an enemy, as well as scorching any other enemies in the vicinity of the target.	Kaster en flammespyd, der gør {1} Ildskade til en fjende og også forbrænder andre fjender nær målet.	claude-haiku-5-5
+text	Throws a bomb at an enemy. After {1} sec., the bomb explodes, inflicting {2} Fire damage to the target and its nearby allies.	Kaster en bombe mod en fjende. Efter {1} sek. eksploderer bomben og gør {2} Ildskade til målet og dets allierede i nærheden.	claude-haiku-5-5
+text	Soul is stored.	Sjælen er gemt.	claude-haiku-5-5
+text	Magical damage and healing dealt is increased by {1}	Magisk skade og helbredelse, du gør, øges med {1}	claude-haiku-5-5
+text	Rake the target for {1} damage and an additional {2} damage over {3}.	Flår i målet og gør {1} skade samt {2} ekstra skade over {3}.	claude-haiku-5-5
+text	Do damage divided up evenly among all affected targets	Gør skade, der fordeles jævnt mellem alle ramte mål.	claude-haiku-5-5
+text	Spell damage increased by up to {1}.\nHealing increased by up to {2}.	Trolddomsskade øget med op til {1}.\nHelbredelse øget med op til {2}.	claude-haiku-5-5
+text	Increases spell damage and healing by up to {1}.	Øger trolddomsskade og helbredelse med op til {1}.	claude-haiku-5-5
+text	Increases the friendly target's mana regeneration by {1} per 5 sec. for {2}.	Øger den venlige måls manaregenerering med {1} pr. 5 sek. i {2}.	claude-haiku-5-5
+text	Can only cast one healing or curing spell every 60 seconds.	Kan kun kaste én helbredende eller lægende trolddom hvert 60. sek.	claude-haiku-5-5
+text	Causes your critical hits with melee attacks to increase all party members' attack power by {1}% if within {2} yards of the Shaman.  Lasts {3}.	Dine kritiske træf med nærkampsangreb øger alle gruppemedlemmers angrebskraft med {1}%, hvis de er inden for {2} meter fra Shamanen. Varer {3}.	claude-haiku-5-5
+text	Increases your chance to hit while dual wielding by an additional {1}%.	Øger din trefsikkerhed ved to-våben-kamp med yderligere {1}%.	claude-haiku-5-5
+text	Increases your spell damage and healing by an amount equal to {1}% of your Intellect.	Øger dine trolddomsskade og helbredelse med et beløb svarende til {1}% af din Intelligens.	claude-haiku-5-5
+text	{1} damage every {2} {3}.	{1} skade hvert {2} {3}.	claude-haiku-5-5
+text	All damage taken reduced by {1}%.	Al modtaget skade reduceret med {1}%.	claude-haiku-5-5
+text	Absorbs Frost damage.	Absorberer Frostskade.	claude-haiku-5-5
+text	..	..	claude-haiku-5-5
+text	A finishing touch to a Dark Iron Dwarf disguise.	Den sidste finish på en forklædning som Mørkjern-dværg.	claude-haiku-5-5
+text	Recover mana.	Gendanner mana.	claude-haiku-5-5
+text	Drawing in energy.	Trækker energi ind.	claude-haiku-5-5
+text	Victory!	Sejr!	claude-haiku-5-5
+text	The imp swings the shredder's blades in a circular motion, dealing damage and knocking back enemies around him.	Smådjævlen svinger shredderens klinger i en cirkel, gør skade og slår fjender omkring sig tilbage.	claude-haiku-5-5
+text	Sharp elements impede and damage neaby enemies.	Skarpe elementer hæmmer og skader fjender i nærheden.	claude-haiku-5-5
+text	Healing done by spells and effects increased by up to {1}.	Helbredelse gjort af trolddomme og effekter øges med op til {1}.	claude-haiku-5-5
+text	Blasts nearby enemies with thunder increasing the time between their attacks by {1}% for {2} and doing {3} damage to them.  Will affect up to {4} targets.	Rammer fjender i nærheden med torden, øger tiden mellem deres angreb med {1}% i {2} og gør {3} skade til dem. Påvirker op til {4} mål.	claude-haiku-5-5
+text	Pass through the druidic wards to enter Mount Hyjal.	Gå igennem de druidiske værn for at komme ind i Hyjal-bjerget.	claude-haiku-5-5
+text	Increases your casting speed by {1}%.	Øger dit kasttempo med {1}%.	claude-haiku-5-5
+text	Running away in fear.	Flygter i frygt.	claude-haiku-5-5
+text	Haste increased by {1}%.	Hast øget med {1}%.	claude-haiku-5-5
+text	Emits a piercing shriek, inflicting {1} Nature damage and stunning the target for {2}.\n	Udstøder et gennemtrængende skrig, gør {1} Naturskade og bedøver målet i {2}.\n	claude-haiku-5-5
+text	+{1} Attack Power against Humanoids.	+{1} angrebskraft mod humanoider.	claude-haiku-5-5
+text	Honor gains increased by {1}%.\n	Æreindtjening øget med {1}%.\n	claude-haiku-5-5
+text	|cFF00AA99Bonus Event: Honor|r\n\nHonor gains increased by {1}%.	|cFF00AA99Bonushændelse: Ære|r\n\nÆreindtjening øget med {1}%.	claude-haiku-5-5
+text	Decipher an untranslated scroll.	Tyder en uoversat skriftrulle.	claude-haiku-5-5
+text	Increases your attack speed and casting speed by {1}%.	Øger dit angrebstempo og din kastehastighed med {1}%.	claude-haiku-5-5
+text	Overrides the NPC's interact radius. Works for questgivers as well, not just creature's you have to use an interact spell on.	Overskriver NPC'ens interaktionsradius. Virker også for hvervgivere, ikke kun for væsener, du skal bruge en interaktionstrolddom på.	claude-haiku-5-5
+text	\nReduced movement speed.	\nNedsat bevægelsesfart.	claude-haiku-5-5
+name	Spellstone	Trolddomssten	claude-haiku-5-5
+name	Shadow Word: Fumble	Skyggeord: Klodsethed	claude-haiku-5-5
+name	Firestone	Ildsten	claude-haiku-5-5
+name	Twin Teleport	Tvillingeteleport	claude-haiku-5-5
+name	Basic Campfire	Simpelt Lejrbål	claude-haiku-5-5
+name	Ethereal Form	Ætherisk Form	claude-haiku-5-5
+name	Shadow Word: Befuddle	Skyggeord: Forvirring	claude-haiku-5-5
+name	Holy Word: Might	Helligt Ord: Magt	claude-haiku-5-5
+name	Burning Spirit	Brændende Ånd	claude-haiku-5-5
+name	Quick Shot	Hurtigt Skud	claude-haiku-5-5
+name	Free Master	Befri Herren	claude-haiku-5-5
+name	Holy Affinity	Hellig Affinitet	claude-haiku-5-5
+name	Sanctuary	Helligdom	claude-haiku-5-5
+name	Lesser Strength	Mindre Styrke	claude-haiku-5-5
+name	Resistance	Modstand	claude-haiku-5-5
+name	Deadly Poison II	Dødeligt Gift II	claude-haiku-5-5
+name	Poisons	Gifte	claude-haiku-5-5
+name	Aura of Rot	Forrådnelsesaura	claude-haiku-5-5
+name	Rend Flesh	Riv Kødet	claude-haiku-5-5
+name	Corrosive Poison	Ætsende Gift	claude-haiku-5-5
+name	Infected Wound	Inficeret Sår	claude-haiku-5-5
+name	Sludge	Slam	claude-haiku-5-5
+name	Seal of Reckoning	Opgørens Segl	claude-haiku-5-5
+name	Goblin Land Mine	Goblin-landmine	claude-haiku-5-5
+name	Mechanical Dragonling	Mekanisk Dragehvalp	claude-haiku-5-5
+name	Healing Tongue	Helbredende Tunge	claude-haiku-5-5
+name	Open Wound	Åbent Sår	claude-haiku-5-5
+name	2H Sword Power	2H-Sværdkraft	claude-haiku-5-5
+name	Fire Affinity	Ildaffinitet	claude-haiku-5-5
+name	Frost Affinity	Frostaffinitet	claude-haiku-5-5
+name	Bow Power	Buekraft	claude-haiku-5-5
+name	Gun Power	Geværkraft	claude-haiku-5-5
+name	Flee	Flygt	claude-haiku-5-5
+name	Detonate	Detonér	claude-haiku-5-5
+name	Self Explosion	Selveksplosion	claude-haiku-5-5
+name	Lizard Bolt	Øgleslag	claude-haiku-5-5
+name	Mace Power	Køllekraft	claude-haiku-5-5
+name	Dagger Power	Dolkekraft	claude-haiku-5-5
+name	Wisdom Aura	Visdomsaura	claude-haiku-5-5
+name	Mind-numbing Poison	Sindsbedøvende Gift	claude-haiku-5-5
+name	Nature Power	Naturkraft	claude-haiku-5-5
+name	Frost Focus	Frostfokus	claude-haiku-5-5
+name	Banshee Curse	Banshee-forbandelse	claude-haiku-5-5
+name	Net	Net	claude-haiku-5-5
+name	Dropped Weapon	Afvæbnet	claude-haiku-5-5
+name	Rage	Raseri	claude-haiku-5-5
+name	Enveloping Winds	Omsluttende Vinde	claude-haiku-5-5
+name	Frost Shot	Frostskud	claude-haiku-5-5
+name	Curse of Mending	Bedringens Forbandelse	claude-haiku-5-5
+name	Anti-Magic Shield	Antimagisk Skjold	claude-haiku-5-5
+name	Dark Offering	Mørkt Offer	claude-haiku-5-5
+name	Food Idle	Madhvile	claude-haiku-5-5
+name	Recombobulate	Rekombobulér	claude-haiku-5-5
+name	Light Torch	Tænd Fakkel	claude-haiku-5-5
+name	Infected Bite	Inficeret Bid	claude-haiku-5-5
+name	Void Bolt	Tomrumslyn	claude-haiku-5-5
+name	Absorption	Opsugning	claude-haiku-5-5
+name	Thorns Aura	Tornaura	claude-haiku-5-5
+name	Throw Dynamite	Kast Dynamit	claude-haiku-5-5
+name	Super Invis	Superusynlighed	claude-haiku-5-5
+name	Lava Spout Totem	Lavasprøjttotem	claude-haiku-5-5
+name	Rampage	Hærgning	claude-haiku-5-5
+name	Exploit Weakness	Udnyt Svaghed	claude-haiku-5-5
+name	Snap Kick	Hurtigt Spark	claude-haiku-5-5
+name	Bomb	Bombe	claude-haiku-5-5
+name	Radiation	Stråling	claude-haiku-5-5
+name	Decimate	Decimér	claude-haiku-5-5
+name	Shackle Shatter	Knus Lænker	claude-haiku-5-5
+name	Greater Agility	Større Adræthed	claude-haiku-5-5
+name	Deadly Poison III	Dødeligt Gift III	claude-haiku-5-5
+name	Deadly Poison IV	Dødeligt Gift IV	claude-haiku-5-5
+name	Puncture Armor	Gennemstik Rustning	claude-haiku-5-5
+name	Walking Bomb Passive Proc (100%)	Vandrende Bombe - Passiv Proc (100%)	claude-haiku-5-5
+name	Enfeeble	Svæk	claude-haiku-5-5
+name	Virulent Poison Proc	Virulent Gift Proc	claude-haiku-5-5
+name	Combat Endurance	Kamphårdførhed	claude-haiku-5-5
+name	Summon Skeletal Servant	Tilkald Skeletjener	claude-haiku-5-5
+name	Gnomish Mind Control Cap	Gnomisk Sindskontrolhætte	claude-haiku-5-5
+name	Torch	Fakkel	claude-haiku-5-5
+name	Mount Speed	Mounthastighed	claude-haiku-5-5
+name	Increased Block 3	Øget Blokering 3	claude-haiku-5-5
+name	Magma Splash	Magmasprøjt	claude-haiku-5-5
+name	Arena Flash	Arenaglimt	claude-haiku-5-5
+name	Tail Sweep	Halefejning	claude-haiku-5-5
+name	Summon Spire Spiderling	Tilkald Tindeedderkoppeunge	claude-haiku-5-5
+name	Crypt Scarabs	Kryptskarabæer	claude-haiku-5-5
+name	Dark Mending	Mørk Helbredelse	claude-haiku-5-5
+name	Noggenfogger Elixir	Noggenfogger-Eliksir	claude-haiku-5-5
+name	Shadow Barrier	Skyggebarriere	claude-haiku-5-5
+name	Argent Dawn	Argent-Dæmring	claude-haiku-5-5
+name	Consuming Shadows	Fortærende Skygger	claude-haiku-5-5
+name	Dismounting Blast	Afsadlende Eksplosion	claude-haiku-5-5
+name	Counterspell - Silenced	Modtrolddom - Tavsgjort	claude-haiku-5-5
+name	Invisibility and Stealth Detection	Afsløring af Usynlighed og Snigen	claude-haiku-5-5
+name	Frost	Frost	claude-haiku-5-5
+name	Lucifron's Curse	Lucifrons Forbandelse	claude-haiku-5-5
+name	Mangle	Rådbræk	claude-haiku-5-5
+name	Dragon Orb	Dragekugle	claude-haiku-5-5
+name	Root Self	Rod Dig Selv Fast	claude-haiku-5-5
+name	Berserking	Bersærkning	claude-haiku-5-5
+name	Searing Arrow	Sviende Pil	claude-haiku-5-5
+name	Separation Anxiety	Adskillelsesangst	claude-haiku-5-5
+name	Spinal Reaper	Rygradsskærer	claude-haiku-5-5
+name	Increased Block 5	Øget Blokering 5	claude-haiku-5-5
+name	Increased Block 7	Øget Blokering 7	claude-haiku-5-5
+name	Demonic Ally	Dæmonisk Allieret	claude-haiku-5-5
+name	Thunderfury	Tordenvrede	claude-haiku-5-5
+name	Blue Beam	Blå Stråle	claude-haiku-5-5
+name	Brood Power: Bronze	Yngelkraft: Bronze	claude-haiku-5-5
+name	Icebolt	Isbolt	claude-haiku-5-5
+name	Growing Flames	Voksende Flammer	claude-haiku-5-5
+name	Gordok Ogre Suit	Gordok-Ogerdragt	claude-haiku-5-5
+name	Corrupted Windfury Totem	Fordærvet Vindvredetotem	claude-haiku-5-5
+name	Heroism	Heltemod	claude-haiku-5-5
+name	Aura of the Blue Dragon	Den Blå Drages Aura	claude-haiku-5-5
+name	Revitalize	Revitalisér	claude-haiku-5-5
+name	Parasitic Serpent	Parasitisk Slange	claude-haiku-5-5
+name	Damage Absorb	Skadeopsugning	claude-haiku-5-5
+name	Axe Flurry	Øksebyge	claude-haiku-5-5
+name	Growth	Vækst	claude-haiku-5-5
+name	Presence of Might	Magtnærværelse	claude-haiku-5-5
+name	Syncretist's Sigil	Synkretistens Segl	claude-haiku-5-5
+name	Death's Embrace	Dødens Omfavnelse	claude-haiku-5-5
+name	Falcon's Call	Falkens Kald	claude-haiku-5-5
+name	Presence of Sight	Synsnærværelse	claude-haiku-5-5
+name	Hoodoo Hex	Hoodoo-Forhekselse	claude-haiku-5-5
+name	Prophetic Aura	Profetisk Aura	claude-haiku-5-5
+name	Animist's Caress	Animistens Kærtegn	claude-haiku-5-5
+name	Decapitate	Halshug	claude-haiku-5-5
+name	Summon Poison Cloud	Tilkald Giftsky	claude-haiku-5-5
+name	Diamond Flask	Diamantkolbe	claude-haiku-5-5
+name	Brittle Armor	Skør Rustning	claude-haiku-5-5
+name	Summon Templar	Tilkald Tempelridder	claude-haiku-5-5
+name	Summon Duke	Tilkald Hertug	claude-haiku-5-5
+name	Summon Royal	Tilkald Kongelig	claude-haiku-5-5
+name	Summon Demented Druid Spirit	Tilkald Vanvittig Druideånd	claude-haiku-5-5
+name	Flamethrower	Flammekaster	claude-haiku-5-5
+name	Stinger Charge	Brodstormløb	claude-haiku-5-5
+name	Deadly Poison V	Dødbringende Gift V	claude-haiku-5-5
+name	Spell Blasting	Trolddomsstød	claude-haiku-5-5
+name	Summon Portal Ground State	Tilkald Portal (Grundtilstand)	claude-haiku-5-5
+name	PX-238 Winter Wondervolt	PX-238 Vinter-Wondervolt	claude-haiku-5-5
+name	Burrow	Gravning	claude-haiku-5-5
+name	Nullify	Annullér	claude-haiku-5-5
+name	Increased Pet Damage +3%	Øget Kæledyrsskade +3%	claude-haiku-5-5
+name	Summon Bone Minion	Tilkald Knoglehåndlanger	claude-haiku-5-5
+name	Summon Bone Mage	Tilkald Knoglemagiker	claude-haiku-5-5
+name	The Furious Storm	Den Rasende Storm	claude-haiku-5-5
+name	The Baron's Ultimatum	Baronens Ultimatum	claude-haiku-5-5
+name	Ashbringer	Askebringer	claude-haiku-5-5
+name	Hateful Strike	Hadefuldt Slag	claude-haiku-5-5
+name	Champion of the Dawn	Dæmringens Forkæmper	claude-haiku-5-5
+name	Electric Discharge	Elektrisk Udladning	claude-haiku-5-5
+name	Power of the Scourge	Scourgens Kraft	claude-haiku-5-5
+name	Fortitude of the Scourge	Scourgens Standhaftighed	claude-haiku-5-5
+name	Might of the Scourge	Scourgens Magt	claude-haiku-5-5
+name	Jom Gabbar	Jom Gabbar	claude-haiku-5-5
+name	No Man's Land	Ingenmandsland	claude-haiku-5-5
+name	Volcanic Unrest	Vulkansk Uro	claude-haiku-5-5
+name	Relentless Dead	Ubarmhjertige Døde	claude-haiku-5-5
+name	Summon Core Hound	Tilkald Kernehund	claude-haiku-5-5
+name	Living Fallout	Levende Nedfald	claude-haiku-5-5
+name	Static Electricity	Statisk Elektricitet	claude-haiku-5-5
+name	Ruby Breath	Rubinånde	claude-haiku-5-5
+name	Emerald Breath	Smaragdånde	claude-haiku-5-5
+name	Obsidian Breath	Obsidianånde	claude-haiku-5-5
+name	Bronze Breath	Bronzeånde	claude-haiku-5-5
+name	Azure Breath	Azurånde	claude-haiku-5-5
+name	Fire	Ild	claude-haiku-5-5
+name	Flame Patch	Flammeplet	claude-haiku-5-5
+name	Frozen Solid	Frosset til Is	claude-haiku-5-5
+name	Corrupted Shot	Fordærvet Skud	claude-haiku-5-5
+name	Holy Bolt	Hellig Bolt	claude-haiku-5-5
+name	Summon Claw Tentacles	Tilkald Klotentakler	claude-haiku-5-5
+name	Summon Giant Claw Tentacles	Tilkald Kæmpe Klotentakler	claude-haiku-5-5
+name	Summon Essence of C'Thun	Tilkald C'Thuns Essens	claude-haiku-5-5
+name	Summon Illusory Claw Tentacles	Tilkald Illusoriske Klotentakler	claude-haiku-5-5
+name	Summon Illusory Eye Tentacles	Tilkald Illusoriske Øjetentakler	claude-haiku-5-5
+name	Summon Illusory Giant Claw Tentacles	Tilkald Illusoriske Kæmpe Klotentakler	claude-haiku-5-5
+name	Depth Charge	Dybdebombe	claude-haiku-5-5
+name	Torrential Downpour	Øsende Regn	claude-haiku-5-5
+name	Aqua Shell	Vandpanser	claude-haiku-5-5
+name	Triple Chomp	Tredobbelt Bid	claude-haiku-5-5
+name	Summon Soboz	Tilkald Soboz	claude-haiku-5-5
+name	Wild Strikes	Vilde Slag	claude-haiku-5-5
+name	Nature's Fury	Naturens Furie	claude-haiku-5-5
+name	Fury of Stormrage	Stormrages Furie	claude-haiku-5-5
+name	Reveal Poacher	Afslør Krybskytten	claude-haiku-5-5
+name	Shadow Strike	Skyggeslag	claude-haiku-5-5
+name	Corrupted Lightning Shield Totem	Fordærvet Lynskjoldtotem	claude-haiku-5-5
+name	Lock and Load	Klar og Ladt	claude-haiku-5-5
+name	Thrash (Cat)	Hærg (Kat)	claude-haiku-5-5
+name	Cutthroat	Halsafskærer	claude-haiku-5-5
+name	Chronostatic Preservation	Kronostatisk Bevarelse	claude-haiku-5-5
+name	Shadowy Chains	Skyggefulde Kæder	claude-haiku-5-5
+name	Cobra Strikes	Kobraslag	claude-haiku-5-5
+name	Ancestral Awakening	Forfædrenes Opvågning	claude-haiku-5-5
+name	Vigilance	Årvågenhed	claude-haiku-5-5
+name	Deep Freeze	Dybfrysning	claude-haiku-5-5
+name	Molten Armor	Glødende Rustning	claude-haiku-5-5
+name	Temporal Anomaly	Tidsanomali	claude-haiku-5-5
+name	Corrosive Blast	Ætsende Stød	claude-haiku-5-5
+name	Aku'mai Phase Transition	Aku'mais Fasetransition	claude-haiku-5-5
+name	Rolling Thunder	Rullende Torden	claude-haiku-5-5
+name	Honor Among Thieves	Ære Blandt Tyve	claude-haiku-5-5
+name	Carnage	Massakre	claude-haiku-5-5
+name	Rowboat	Roningsbåd	claude-haiku-5-5
+name	Coming of the Storm	Stormens Komme	claude-haiku-5-5
+name	Warlord	Krigsherre	claude-haiku-5-5
+name	Frayed Wiring	Frynsede Ledninger	claude-haiku-5-5
+name	Screeching Terror	Hylende Rædsel	claude-haiku-5-5
+name	Furnace Surge	Ovnbølge	claude-haiku-5-5
+name	Lesser Arcane Elixir	Mindre Arkan Eliksir	claude-haiku-5-5
+name	Imbue Blade	Indgyd Klinge	claude-haiku-5-5
+name	Bubbling Blood	Boblende Blod	claude-haiku-5-5
+name	Murky Sapta Sight	Mørk Sapta Syn	claude-haiku-5-5
+name	Fire Patch	Ildplet	claude-haiku-5-5
+name	Fragile Armor	Skrøbelig Rustning	claude-haiku-5-5
+name	Sandstorm	Sandstorm	claude-haiku-5-5
+name	Spare Change	Småpenge	claude-haiku-5-5
+name	Revitalizing Waters	Livgivende Vand	claude-haiku-5-5
+name	Totem Challenge	Totemudfordring	claude-haiku-5-5
+name	Satyr Corruption	Satyrfordærvelse	claude-haiku-5-5
+name	Out of Bounds	Uden for Området	claude-haiku-5-5
+name	Libram of Holy Alacrity	Libram af Hellig Hast	claude-haiku-5-5
+name	Novice Frost Mage - Receive Torn Spell Notes	Nybegynder Frostmagiker - Modtag Sønderrevne Trolddomsnoter	claude-haiku-5-5
+name	Occult Poison I	Okkult Gift I	claude-haiku-5-5
+name	Sweltering Heat	Kvælende Hede	claude-haiku-5-5
+name	Interrupt	Afbryd	claude-haiku-5-5
+name	Fireworks	Fyrværkeri	claude-haiku-5-5
+name	Summon Squire	Tilkald Væbner	claude-haiku-5-5
+name	Kerosene Kick	Petroleumsspark	claude-haiku-5-5
+name	Eruption!	Udbrud!	claude-haiku-5-5
+name	Combo	Kombo	claude-haiku-5-5
+name	Summon Storm Mender	Tilkald Stormheler	claude-haiku-5-5
+name	Tempest Summons	Tilkald af Storm	claude-haiku-5-5
+name	Combine Depleted Scythe of Chaos	Sammensæt Udtømt Kaosle	claude-haiku-5-5
+name	Complete Quest	Fuldfør Hverv	claude-haiku-5-5
+name	Curse of Despair	Fortvivlelsens Forbandelse	claude-haiku-5-5
+name	Curse of Decay	Forrådnelsens Forbandelse	claude-haiku-5-5
+name	Occult Poison II	Okkult Gift II	claude-haiku-5-5
+name	Guiding Torchlight	Ledende Fakkelskin	claude-haiku-5-5
+name	Oppressive Darkness	Trykkende Mørke	claude-haiku-5-5
+name	Glacial Crash	Gletsjersmæld	claude-haiku-5-5
+name	Grasping Spirits	Grebende Ånder	claude-haiku-5-5
+name	Reap Souls	Høst Sjæle	claude-haiku-5-5
+name	Moonlit Curse	Månelysets Forbandelse	claude-haiku-5-5
+name	Bloodlust Pursuit	Blodtørstens Jagt	claude-haiku-5-5
+name	Mimic Chomp	Efterlignerbid	claude-haiku-5-5
+name	Tinker: Nitro Boosts	Nørkleri: Nitrobooster	claude-haiku-5-5
+name	Retrieve the Blade	Hent Klingen	claude-haiku-5-5
+name	Camp Tent	Lejrtelt	claude-haiku-5-5
+name	Entangling Shot	Snærende Skud	claude-haiku-5-5
+name	Dying Light	Døende Lys	claude-haiku-5-5
+name	Glacial Aegis	Gletsjerægis	claude-haiku-5-5
+name	Feral Dedication	Vild Hengivelse	claude-haiku-5-5
+name	Queensfall	Dronningefald	claude-haiku-5-5
+name	Scarlet Arrows	Skarlagenrøde Pile	claude-haiku-5-5
+name	Conundrum	Gåde	claude-haiku-5-5
+name	Thundering Hooves	Tordnende Hove	claude-haiku-5-5
+name	Anvil	Ambolt	claude-haiku-5-5
+name	Mote of Possibility	Mulighedens Partikel	claude-haiku-5-5
+name	Hand of Reborn Justice	Den Genfødte Retfærdigheds Hånd	claude-haiku-5-5
+name	Channel Insight	Kanalisér Indsigt	claude-haiku-5-5
+name	Create	Skab	claude-haiku-5-5
+name	Caladbolg	Caladbolg	claude-haiku-5-5
+name	Divine Hammer	Hellig Hammer	claude-haiku-5-5
+name	Dig	Grav	claude-haiku-5-5
+name	Nightmare Detonation	Mareagtig Detonation	claude-haiku-5-5
+name	Caustic Smog Potion	Ætsende Dunstdrik	claude-haiku-5-5
+name	Disorienting Smog Potion	Forvirrende Dunstdrik	claude-haiku-5-5
+name	Dread Bite	Rædselsbid	claude-haiku-5-5
+name	Wild Detonation	Vild Detonation	claude-haiku-5-5
+name	Rotting Spit	Rådden Spyt	claude-haiku-5-5
+name	Theater Lightning	Dramatisk Lyn	claude-haiku-5-5
+name	Dreamfall	Drømmefald	claude-haiku-5-5
+name	Convoke the Spirits	Tilkald Ånderne	claude-haiku-5-5
+name	Store Quill	Opbevar Fjerpen	claude-haiku-5-5
+name	Silken Tomb	Silkegrav	claude-haiku-5-5
+name	Rootbound Agony	Rodbunden Kval	claude-haiku-5-5
+name	Crushing Brambles	Knusende Tjørne	claude-haiku-5-5
+name	Umbral Collapse	Skyggekollaps	claude-haiku-5-5
+name	Everlasting Bond	Evigt Bånd	claude-haiku-5-5
+name	Stolen Power	Stjålet Kraft	claude-haiku-5-5
+name	Authority	Autoritet	claude-haiku-5-5
+name	Emerald Communion	Smaragdsamvær	claude-haiku-5-5
+name	Rock Throw	Stenkast	claude-haiku-5-5
+name	Scarlet Guardian	Skarlagenrød Vagt	claude-haiku-5-5
+name	Boosted	Forstærket	claude-haiku-5-5
+name	Reeking Miasma	Stinkende Miasme	claude-haiku-5-5
+name	Explosive Runeshard	Eksplosivt Runeskår	claude-haiku-5-5
+name	Rank Points	Rangpoint	claude-haiku-5-5
+name	Transformative Cocoon	Forvandlende Kokon	claude-haiku-5-5
+name	Krol'dok Speed	Krol'doks Fart	claude-haiku-5-5
+name	Rune of Perfection	Perfektionsrune	claude-haiku-5-5
+name	Rune of Duty	Pligtrune	claude-haiku-5-5
+name	Enriched Seal	Beriget Segl	claude-haiku-5-5
+name	Darkspear Voodoo Seal	Mørkspydsvoodoosegl	claude-haiku-5-5
+name	Volunteer's Lucky Seal	Frivilliges Lykkesegl	claude-haiku-5-5
+name	Harpoon	Harpun	claude-haiku-5-5
+name	Embrine	Indsalt	claude-haiku-5-5
+name	Powering Up	Oplad	claude-haiku-5-5
+name	Regenesis	Fornyet Genesis	claude-haiku-5-5
+text	Attack speed increased by {1}%\nMovement speed increased by {2}%	Angrebstempo øget med {1}%\nBevægelsesfart øget med {2}%	claude-haiku-5-5
+text	Rooted in place.	Rodfæstet på stedet.	claude-haiku-5-5
+text	Cannot cast spells and damage reduced by {1}%.	Kan ikke kaste trolddomme, og skaden reduceres med {1}%.	claude-haiku-5-5
+text	Enchants a weapon with fire.	Fortryller et våben med Ild.	claude-haiku-5-5
+text	Increases your Holy Magic skill by {1} and reduces your Shadow Resistance by {2}.	Øger din færdighed i hellig magi med {1} og reducerer din modstand mod skygge med {2}.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to nearby enemies.	Forvolder {1} Naturskade på fjender i nærheden.	claude-haiku-5-5
+text	Inflicts {1} Frost damage to an enemy.	Forvolder {1} Frostskade på en fjende.	claude-haiku-5-5
+text	Strength reduced by {1}.\nAgility reduced by {2}.	Styrke reduceret med {1}.\nAdræthed reduceret med {2}.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to an enemy.	Forvolder {1} Naturskade på en fjende.	claude-haiku-5-5
+text	Increases the caster's chance to block by {1}% for {2}.	Øger besværgerens chance for blokering med {1}% i {2}.	claude-haiku-5-5
+text	Fire resistance reduced by {1}.	Ildmodstand reduceret med {1}.	claude-haiku-5-5
+text	Gives the caster {1}% chance to reflect harmful spells for {2}.	Giver besværgeren {1}% chance for at kaste skadelige trolddomme tilbage i {2}.	claude-haiku-5-5
+text	Increase Holy resistance by {1}.	Øger modstanden mod hellig skade med {1}.	claude-haiku-5-5
+text	Adds a chance to Bruise a target, which lowers the targets armor value.	Giver en chance for at påføre et mål en bule, der sænker målets rustningsværdi.	claude-haiku-5-5
+text	Increase your Spirit by 1.	Øger din Ånd med 1.	claude-haiku-5-5
+text	Increases your damage with Daggers by {1}.	Øger din skade med dolke med {1}.	claude-haiku-5-5
+text	Increases your damage with Staves by {1}.	Øger din skade med stave med {1}.	claude-haiku-5-5
+text	Increase Holy resistance by {1} and gives a {2}% chance of reflecting hostile Holy spells back at the caster.	Øger Hellig modstand med {1} og giver {2}% chance for at kaste fjendtlige Hellige trolddomme tilbage mod besværgeren.	claude-haiku-5-5
+text	Increase Fire resistance by {1}.	Øger Ildmodstand med {1}.	claude-haiku-5-5
+text	Increase Nature resistance by {1}.	Øger Naturmodstand med {1}.	claude-haiku-5-5
+text	Increase Frost resistance by {1}.	Øger Frostmodstand med {1}.	claude-haiku-5-5
+text	Increase Shadow resistance by {1}.	Øger Skyggemodstand med {1}.	claude-haiku-5-5
+text	Increase Fire resistance by {1} and gives a {2}% chance of reflecting hostile Fire spells back at the caster.	Øger Ildmodstand med {1} og giver {2}% chance for at kaste fjendtlige Ildtrolddomme tilbage mod besværgeren.	claude-haiku-5-5
+text	Increase Nature resistance by {1} and gives a {2}% chance of reflecting hostile Nature spells back at the caster.	Øger Naturmodstand med {1} og giver {2}% chance for at kaste fjendtlige Naturtrolddomme tilbage mod besværgeren.	claude-haiku-5-5
+text	Increase Frost resistance by {1} and gives a {2}% chance of reflecting hostile Frost spells back at the caster.	Øger Frostmodstand med {1} og giver {2}% chance for at kaste fjendtlige Frosttrolddomme tilbage mod besværgeren.	claude-haiku-5-5
+text	Increase Shadow resistance by {1} and gives a {2}% chance of reflecting hostile Shadow spells back at the caster.	Øger Skyggemodstand med {1} og giver {2}% chance for at kaste fjendtlige Skyggetrolddomme tilbage mod besværgeren.	claude-haiku-5-5
+text	Increases your Fire Magic skill by {1} and reduces your Frost Resistance by {2}.	Øger din Ildmagi-færdighed med {1} og sænker din Frostmodstand med {2}.	claude-haiku-5-5
+text	Increases your Nature Magic skill by {1}, but decreases your Shadow and Fire resistance by {2}.	Øger din Naturmagi-færdighed med {1}, men sænker din Skygge- og Ildmodstand med {2}.	claude-haiku-5-5
+text	Increases your Frost Magic skill by {1} and decreases your Fire Resistance by {2}.	Øger din Frostmagi-færdighed med {1} og sænker din Ildmodstand med {2}.	claude-haiku-5-5
+text	Shapeshifts into a bear for {1}., increasing armor and hit points, as well as allowing the use of various bear abilities.	Skifter til bjørneham i {1}., øger rustning og liv og giver adgang til forskellige bjørneevner.	claude-haiku-5-5
+text	Shapeshifted into bear.\nArmor and hit points increased.	Skiftet til bjørn.\nRustning og liv er øget.	claude-haiku-5-5
+text	Oops!	Ups!	claude-haiku-5-5
+text	Increases your damage with Two-Handed Axes by {1} and gives a 2% chance of reducing enemy armor by 100 for 15 seconds.	Øger din skade med tohåndsøkser med {1} og giver 2% chance for at sænke fjendens rustning med 100 i 15 sek.	claude-haiku-5-5
+text	Increases your damage with Two-Handed Swords by {1} and your chance to parry with one by 3%.	Øger din skade med tohåndssværd med {1} og din chance for at parere med dem med 3%.	claude-haiku-5-5
+text	Nature resistance reduced by {1}.	Naturmodstanden er sænket med {1}.	claude-haiku-5-5
+text	Increases your damage with One-Handed Axes by {1} and gives a 1% chance of reducing enemy armor by 100 for 15 seconds.	Øger din skade med enhåndsøkser med {1} og giver 1% chance for at sænke fjendens rustning med 100 i 15 sek.	claude-haiku-5-5
+text	Increases your damage with One-Handed Swords by {1} and your chance to parry by 3%.	Øger din skade med enhåndssværd med {1} og din parerchance med 3%.	claude-haiku-5-5
+text	Increases your damage with One-Handed Maces by {1} and has a 1% chance of stunning the target for 5 seconds.	Øger din skade med enhåndskøller med {1} og har 1% chance for at lamme målet i 5 sek.	claude-haiku-5-5
+text	Attack speed increased by {1}%.\nMovement speed increased by {2}%.	Angrebstempoet er øget med {1}%.\nBevægelsesfarten er øget med {2}%.	claude-haiku-5-5
+text	Increases your damage with Guns by {1} and have a 2% chance of stunning the target for 3 seconds.	Øger din skade med geværer med {1} og giver 2% chance for at lamme målet i 3 sek.	claude-haiku-5-5
+text	Increases your damage with Bows and by {1} and has a 2% chance of bleeding the target for 90 damage over 10 seconds.	Øger din skade med buer med {1} og giver 2% chance for at få målet til at bløde for 90 skade over 10 sek.	claude-haiku-5-5
+text	Casting speed slowed by {1}%.	Kastehastigheden er sænket med {1}%.	claude-haiku-5-5
+text	Increases your chance to Critical Hit with Nature Magic by {1}%.	Øger chancen for kritisk slag med din Naturmagi med {1}%.	claude-haiku-5-5
+text	Increases your chance to Critical Hit with Fire Magic by {1}%.	Øger chancen for kritisk slag med din Ildmagi med {1}%.	claude-haiku-5-5
+text	Decreases your mana cost to cast Frost spells by {1}.	Sænker din manaomkostning ved Frosttrolddomme med {1}.	claude-haiku-5-5
+text	Increases your chance to Critical Hit with Frost Magic by {1}%.	Øger chancen for kritisk slag med din Frostmagi med {1}%.	claude-haiku-5-5
+text	Increases your chance to Critical Hit with Shadow Magic by {1}%.	Øger chancen for kritisk slag med din Skyggemagi med {1}%.	claude-haiku-5-5
+text	Increases your damage with Crossbows by {1}.	Øger din skade med armbrøster med {1}.	claude-haiku-5-5
+text	Increases your damage with Wands by 1.	Øger din skade med tryllestave med 1.	claude-haiku-5-5
+text	Calls down a pillar of flame, burning all enemies in a selected area for {1} Fire damage and an additional {2} damage every {3} sec. for {4}.	Kalder en søjle af ild ned, der brænder alle fjender i et valgt område for {1} Ildskade og yderligere {2} skade hvert {3}. sek. i {4}.	claude-haiku-5-5
+text	Surrounds an enemy with a cyclone for up to {1}. If the target takes any damage, it will break free of the imprisoning winds.	Omgiver en fjende med en cyklon i op til {1}. Hvis målet tager skade, bryder det fri af de fængslende vinde.	claude-haiku-5-5
+text	Strength reduced by {1}.	Styrken er sænket med {1}.	claude-haiku-5-5
+text	{1} Nature damage inflicted every {2} sec.\nTime between attacks increased by {3}%.\nMovement speed reduced by {4}%.	{1} Naturskade hvert {2}. sek.\nTiden mellem angreb er øget med {3}%.\nBevægelsesfarten er sænket med {4}%.	claude-haiku-5-5
+text	Time between attacks increased by {1}%.\nCasting speed reduced by {2}%.\n{3}% chance to spread contagion to allies when hit.	Tiden mellem angreb er øget med {1}%.\nKastehastigheden er sænket med {2}%.\n{3}% chance for at sprede smitte til allierede, når du bliver ramt.	claude-haiku-5-5
+text	Immune to magic.	Immun over for magi.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} to an enemy, but only if attacking from behind. 	Forvolder normal skade plus {1} til en fjende, men kun hvis du angriber bagfra.	claude-haiku-5-5
+text	Reduces nearby enemies' chance to hit with attacks by {1}% for {2}.	Reducerer nærliggende fjenders chance for at ramme med angreb med {1}% i {2}.	claude-haiku-5-5
+text	Puts nearby enemies to sleep for up to {1}. Any damage caused will awaken them.	Får fjender i nærheden til at sove i op til {1}. Enhver skade, de tager, vækker dem.	claude-haiku-5-5
+text	Causes {1} Nature damage to any creature that strikes a nearby party member. Players may only have one aura on them per paladin at any one time. The aura lasts {2}.	Forvolder {1} Naturskade til ethvert væsen, der slår et gruppemedlem i nærheden. Spillere kan kun have én aura på sig fra hver paladin ad gangen. Auraen varer {2}.	claude-haiku-5-5
+text	Inflicts normal damage plus {1} on nearby enemies, preventing them from spellcasting for {2}.	Forvolder normal skade plus {1} til fjender i nærheden og forhindrer dem i at kaste trolddomme i {2}.	claude-haiku-5-5
+text	Move to the location of your corpse or speak with a spirit healer to be revived.	Gå hen til dit lig eller tal med en åndelæge for at blive genoplivet.	claude-haiku-5-5
+text	Inflicts {1} Nature damage to enemies in a cone in front of the caster.	Forvolder {1} Naturskade til fjender i en kegle foran besværgeren.	claude-haiku-5-5
+text	Attack speed increased by {1}%.\n{2} Nature damage inflicted every {3} sec.	Angrebstempoet er øget med {1}%.\n{2} Naturskade hvert {3}. sek.	claude-haiku-5-5
+text	Increases the melee attack power of nearby party members by {1} for {2}.	Øger nærkampsangrebskraften hos gruppemedlemmer i nærheden med {1} i {2}.	claude-haiku-5-5
+text	Increases the Fire damage taken by an enemy by {1} for {2}.	Øger den Ildskade, en fjende i nærheden tager, med {1} i {2}.	claude-haiku-5-5
+text	Hurls a boulder at an enemy, inflicting Physical damage.	Slynger en klippe mod en fjende og forvolder fysisk skade.	claude-haiku-5-5
+text	Attacking all nearby enemies for weapon damage + {1}.	Angriber alle fjender i nærheden med våbenskade plus {1}.	claude-haiku-5-5
+text	Curses a target by lowering damage done by {1} for {2}	Forbander et mål og sænker dets forvoldte skade med {1} i {2}.	claude-haiku-5-5
+text	Cursed by the Eye of Paleth!\nPhysical damage dealt is reduced by {1}.\nCasting speed reduced by {2}%.	Forbandet af Paleths Øje!\nFysisk skade, der forvoldes, er sænket med {1}.\nKastehastigheden er sænket med {2}%.	claude-haiku-5-5
+text	Slams an enemy to the ground, inflicting Physical damage and stunning it for {1}.	Slår en fjende til jorden, forvolder fysisk skade og lammer den i {1}.	claude-haiku-5-5
+text	Movement speed reduced by {1}%.\nTime between attacks increased by {2}%.\nStrength reduced by {3}%.	Bevægelsesfarten er sænket med {1}%.\nTiden mellem angreb er øget med {2}%.\nStyrken er sænket med {3}%.	claude-haiku-5-5
+text	Encases the caster in bone armor, absorbing {1} damage for {2}. While the armor holds, spellcasting cannot be interrupted by Physical attacks.	Omgiver besværgeren med en knoglerustning, der absorberer {1} skade i {2}. Så længe rustningen holder, kan trolddomme ikke afbrydes af fysiske angreb.	claude-haiku-5-5
+text	Damage is absorbed by bone armor.	Skaden absorberes af knoglerustningen.	claude-haiku-5-5
+text	Target takes {1} damage every {2} seconds.	Målet tager {1} skade hvert {2}. sek.	claude-haiku-5-5
+text	Transforms an enemy into a frog, rendering it unable to attack or cast spells for {1}.	Forvandler en fjende til en frø, så den ikke kan angribe eller kaste trolddomme i {1}.	claude-haiku-5-5
+text	Strikes at an enemy, inflicting weapon damage plus {1}.	Slår til en fjende og forvolder våbenskade plus {1}.	claude-haiku-5-5
+text	Surrounds the caster with a shield woven of Shadow magic. The shield lasts {1}., absorbs up to {2} Physical or magical damage, and inflicts {3} damage to melee attackers.	Omgiver besværgeren med et skjold vævet af skyggemagi. Skjoldet varer {1}., absorberer op til {2} fysisk eller magisk skade og forvolder {3} skade til nærkampsangribere.	claude-haiku-5-5
+text	Shielded against Physical and magical damage.\n{1} Shadow damage inflicted to melee attackers.	Beskyttet mod fysisk og magisk skade.\n{1} Skyggeskade til nærkampsangribere.	claude-haiku-5-5
+text	Allows {1}% of your Health regeneration to work while in combat.	Lader {1}% af din livsregenerering fortsætte i kamp.	claude-haiku-5-5
+text	Reduces the cooldown of your Inner Rage ability by {1} secs.	Sænker nedkølingen af din evne Indre Raseri med {1} sek.	claude-haiku-5-5
+text	Increased stealth detection.	Øger evnen til at opdage snigende.	claude-haiku-5-5
+text	Inflicts {1} damage to an enemy and stuns it for up to {2}. You will automatically stop attacking. Target must be facing you. Any damage received by the stunned target will revive it.	Forvolder {1} skade på en fjende og lammer den i op til {2}. Du stopper automatisk alle angreb. Målet skal vende sig mod dig. Enhver skade, det lammede mål tager, vækker det igen.	claude-haiku-5-5
+text	Armor increased by {1}.\nSlowing melee attackers' movement and attacks.	Rustning øget med {1}.\nSænker bevægelse og angreb hos nærkampsangribere.	claude-haiku-5-5
+text	Mining +{1}.	Minedrift +{1}.	claude-haiku-5-5
+text	Drives an enemy target temporarily insane, speeding its attacks by {1}% and its movement by {2}%, as well as causing it to attack its own allies for {3}.	Gør et fjendtligt mål midlertidigt vanvittigt, øger dets angrebstempo med {1}% og bevægelsesfarten med {2}% og får det til at angribe sine egne allierede i {3}.	claude-haiku-5-5
+text	Charmed.\nAttack speed increased by {1}%.\nMovement speed increased by {2}%.	Fortryllet.\nAngrebstempoet er øget med {1}%.\nBevægelsesfarten er øget med {2}%.	claude-haiku-5-5
+text	All healing effects reduced by {1}.	Alle helbredelseseffekter er sænket med {1}.	claude-haiku-5-5
+text	Increases your chance to parry an attack by {1}%.	Øger din chance for at parere et angreb med {1}%.	claude-haiku-5-5
+text	Opens a portal into the Twisting Nether that periodically summons demonic minions to aid the caster in battle for {1}.	Åbner et portal ind i Twisting Nether, der med jævne mellemrum kalder dæmoniske håndlangere, som hjælper besværgeren i kamp i {1}.	claude-haiku-5-5
+text	Fire damage dealt is increased by {1}.	Den Ildskade, du forvolder, er øget med {1}.	claude-haiku-5-5
+text	Reduced armor.\nNature damage inflicted every {1} sec.	Rustningen er sænket.\nNaturskade hvert {1}. sek.	claude-haiku-5-5
+text	All grown up.	Helt voksen.	claude-haiku-5-5
+text	You feel ghostly.	Du føler dig spøgelsesagtig.	claude-haiku-5-5
+text	Dazes an enemy, reducing its movement speed by {1}% for {2}.	Omtåger en fjende og sænker dens bevægelsesfart med {1}% i {2}.	claude-haiku-5-5
+text	Instantly lashes nearby enemies with dark magic, inflicting Shadow damage.	Pisker straks fjender i nærheden med mørk magi og forvolder Skyggeskade.	claude-haiku-5-5
+text	Air bubbles allow breathing.	Luftbobler gør det muligt at trække vejret.	claude-haiku-5-5
+text	Spell damage increased by up to {1}.	Trolddomsskade øget med op til {1}.	claude-haiku-5-5
+text	Fire damage proc.	Proc af Ildskade.	claude-haiku-5-5
+text	Knocks an enemy back, forcing it to dismount.	Slår en fjende tilbage og tvinger den til at stige af.	claude-haiku-5-5
+text	Inflicts {1} damage to enemies in a cone in front of the caster, knocking them back.	Forvolder {1} skade på fjender i en kegle foran besværgeren og slår dem tilbage.	claude-haiku-5-5
+text	Shouts at an enemy, paralyzing it with terror for {1}. and causing all other nearby enemies to flee in fear.	Råber ad en fjende, så den lammes af rædsel i {1}. Og alle andre fjender i nærheden flygter i frygt.	claude-haiku-5-5
+text	Charges an enemy, inflicting {1} damage to the target and any of its nearby allies, as well as knocking them all back.	Udfører et Stormløb mod en fjende, forvolder {1} skade på målet og dets allierede i nærheden og slår dem alle tilbage.	claude-haiku-5-5
+text	{1} Fire damage inflicted over {2}.	{1} Ildskade forvoldt over {2}.	claude-haiku-5-5
+text	Hurls a bolt of dark magic at an enemy, inflicting {1} Shadow damage.	Slynger et mørkt magisk lyn mod en fjende og forvolder {1} Skyggeskade.	claude-haiku-5-5
+text	Melee and ranged attack power reduced by {1}.	Angrebskraft i nærkamp og skydekraft sænket med {1}.	claude-haiku-5-5
+text	Deals {1} fire damage for {2} to all targets in a cone in front of the engineer using the weapon.   That is unless it explodes.....	Gør {1} Ildskade over {2} mod alle mål i en kegle foran ingeniøren, der bruger våbnet. Det gælder dog ikke, hvis det eksploderer.....	claude-haiku-5-5
+text	Increases the time between attacks by {1}%.	Øger tiden mellem angreb med {1}%.	claude-haiku-5-5
+text	Phased.	Ude af fase.	claude-haiku-5-5
+text	Health increased by {1}%.\n	Liv øget med {1}%.\n	claude-haiku-5-5
+text	Health increased by {1}%.	Liv øget med {1}%.	claude-haiku-5-5
+text	+{1} Attack Power against Elementals.	+{1} Angrebskraft mod Elementarer.	claude-haiku-5-5
+text	Increases maximum health by {1}%.	Øger maksimalt liv med {1}%.	claude-haiku-5-5
+text	Increases damage by {1}%.	Øger skade med {1}%.	claude-haiku-5-5
+text	Absorbs {1} physical damage.	Opsuger {1} fysisk skade.	claude-haiku-5-5
+text	Restores {1}% of your health and mana per second.	Gendanner {1}% af dit liv og din mana pr. sekund.	claude-haiku-5-5
+text	Charges an enemy, inflicting normal damage plus {1} 	Udfører et Stormløb mod en fjende og forvolder normal skade plus {1} 	claude-haiku-5-5
+text	+{1} Weapon Damage.	+{1} Våbenskade.	claude-haiku-5-5
+text	{1} Shadow damage inflicted every second for {2}.\nMovement speed reduced to {3}% of normal.	{1} Skyggeskade forvoldt hvert sekund i {2}.\nBevægelsesfarten sænkes til {3}% af normal.	claude-haiku-5-5
+text	Increases your pet's damage by {1}%	Øger dit kæledyrs skade med {1}%.	claude-haiku-5-5
+text	Deals {1} frost damage a second.	Gør {1} Frostskade pr. sekund.	claude-haiku-5-5
+text	Block value increased by {1}.	Blokeringsværdi øget med {1}.	claude-haiku-5-5
+text	Increases the friendly target's attack power by {1} for {2}.	Øger det venlige måls angrebskraft med {1} i {2}.	claude-haiku-5-5
+text	Increases the friendly target's spell damage and healing by up to {1} for {2}.	Øger det venlige måls trolddomsskade og helbredelse med op til {1} i {2}.	claude-haiku-5-5
+text	Can't cast healing or curing spells.	Kan ikke kaste helbredende eller kurerende trolddomme.	claude-haiku-5-5
+text	{1} Physical damage inflicted every {2} sec.	{1} fysisk skade forvoldt hvert {2}. sek.	claude-haiku-5-5
+text	Your teammates have reported you for laziness!  Enter PvP combat or you will be marked Inactive and unable to receive Honor Points.	Dine holdkammerater har anmeldt dig for dovenskab! Gå i PvP-kamp, ellers bliver du markeret som Inaktiv og kan ikke modtage Ærepoint.	claude-haiku-5-5
+text	Cannot receive Honor Points until you enter PvP combat.\nYou will be kicked from the battleground if you remain Inactive.	Kan ikke modtage Ærepoint, før du går i PvP-kamp.\nDu bliver smidt ud af slagmarken, hvis du forbliver Inaktiv.	claude-haiku-5-5
+text	Burst into pieces, destroying yourself but infecting those around you.	Sprænger i stykker, ødelægger dig selv, men smitter dem omkring dig.	claude-haiku-5-5
+text	You are where you should not be...	Du er et sted, hvor du ikke skal være...	claude-haiku-5-5
+text	Increases hitpoints by 300. 15% haste to melee attacks. 10 mana regen every 5 seconds.	Øger liv med 300. 15% hast på nærkampsangreb. 10 manaregenerering hvert 5. sek.	claude-haiku-5-5
+text	Frozen solid.	Frossen helt.	claude-haiku-5-5
+text	You are being watched.	Du bliver iagttaget.	claude-haiku-5-5
+text	Transformed back into its normal form.	Forvandlet tilbage til sin normale form.	claude-haiku-5-5
+text	Your mind is expanded by your meditation, granting you the clarity to learn new spells from Memories found throughout the world.	Dit sind udvides af din meditation, og det giver dig klarhed til at lære nye trolddomme fra Erindringer, der findes overalt i verden.	claude-haiku-5-5
+text	Your next attack will critically strike.	Dit næste angreb bliver et kritisk slag.	claude-haiku-5-5
+text	Burning!	Brænder!	claude-haiku-5-5
+text	Receive tokens for your service to the Blood God.	Modtag mærker for din tjeneste for Blodguden.	claude-haiku-5-5
+text	Offer yourself as a willing sacrifice to the Shadows.	Ofre dig selv som et villigt offer til Skyggerne.	claude-haiku-5-5
+text	Damage yourself for {1}.	Skader dig selv for {1}.	claude-haiku-5-5
+text	Shades of Balnazzar strike players that aren't within {1} yards of another player, inflicting {2} Shadow damage.	Balnazzars skygger rammer spillere, der ikke er inden for {1} meter fra en anden spiller, og forvolder {2} Skyggeskade.	claude-haiku-5-5
+text	Bruised.	Blåmærket.	claude-haiku-5-5
+text	Movement speed increased by {1}%	Bevægelsesfart øget med {1}%	claude-haiku-5-5
+text	{1} Shadow damage inflicted every {2} sec.\nHas a chance to spread to nearby players.	{1} Skyggeskade forvoldt hvert {2}. sek.\nHar en chance for at sprede sig til spillere i nærheden.	claude-haiku-5-5
+text	Harrowed by glimpses of the nightmare.\nSuffering harmful effects.	Hjemsøgt af glimt af mareridtet.\nLider under skadelige effekter.	claude-haiku-5-5
+text	Reach into your coin purse and throw a handful of currency at your foes.	Stik hånden i din pengepung og kast en håndfuld valuta mod dine fjender.	claude-haiku-5-5
+text	Pelted in the face with a handful of coins.	Fik en håndfuld mønter i ansigtet.	claude-haiku-5-5
+text	Enter another area engulfed in nightmare.	Gå ind i et andet område, der er indhyllet i mareridt.	claude-haiku-5-5
+text	Increases critical strike chance by {1}%, spell damage by {2}, and all stats by {3}%. 120 minute duration.	Øger chancen for kritisk slag med {1}%, trolddomsskade med {2} og alle egenskaber med {3}%. Varer 120 minutter.	claude-haiku-5-5
+text	Chance on successful heals to restore your target's primary resource.	Chance for at gendanne målets primære ressource ved vellykkede helbredelser.	claude-haiku-5-5
+text	Zilbagob sends the shredder into an explosive launch, sending shockwaves that clear the floor.	Zilbagob sender shredderen i en eksplosiv affyring, der udsender stødbølger, som rydder gulvet.	claude-haiku-5-5
+text	Knocks everybody off their feet.	Slår alle omkuld.	claude-haiku-5-5
+text	Overcome with grief.\nSuffering harmful effects.	Overvældet af sorg.\nLider under skadelige effekter.	claude-haiku-5-5
+text	Incoming damage is reduced for each living Flamewaker Protector.	Indkommende skade reduceres for hver levende Flamewaker Protector.	claude-haiku-5-5
+text	Bound with flaming chains. Taking {1} Fire damage every {2} sec.	Bundet med flammende kæder. Tager {1} Ildskade hvert {2}. sek.	claude-haiku-5-5
+text	Adds amenities to a survival campsite.	Tilføjer bekvemmeligheder til en overlevelseslejr.	claude-haiku-5-5
+text	Estelenn disappears into the wild.	Estelenn forsvinder ud i naturen.	claude-haiku-5-5
+text	Light drives away the spirits and the darkness, affording some measure of safety.	Lyset driver ånderne og mørket væk og giver en vis grad af sikkerhed.	claude-haiku-5-5
+text	The Military Quarter is empowered. While in combat, orders will be issued at random. Obey them, or suffer the consequences!	Militærkvarteret er styrket. Under kamp bliver der givet ordrer tilfældigt. Adlyd dem, ellers må du lide konsekvenserne!	claude-haiku-5-5
+text	Unlocks your potential while inside Naxxramas.  Increasing your damage by {1}% and your health by {2}% for each piece of Sanctified armor equipped.	Låser dit potentiale op, mens du er inde i Naxxramas. Øger din skade med {1}% og dit liv med {2}% for hvert påtaget stykke Helliget rustning.	claude-haiku-5-5
+text	The molten earth deals {1} Radiant damage every {2} second.	Den smeltede jord gør {1} Strålende skade hvert {2}. sek.	claude-haiku-5-5
+text	Heal yourself and a friendly target for {1}. This causes low threat.\n	Helbred dig selv og et venligt mål for {1}. Dette forvolder lav trussel.\n	claude-haiku-5-5
+text	Are you ready to begin your quest?	Er du klar til at begynde dit hverv?	claude-haiku-5-5
+text	Inflicts {1} Nature damage every {2} sec.	Forvolder {1} Naturskade hvert {2}. sek.	claude-haiku-5-5
+text	Enter stealth mode for {1}.	Gå i snigemodus i {1}.	claude-haiku-5-5
+text	Bounce Protection	Beskyttelse mod studsning.	claude-haiku-5-5
+text	Inflicts Physical damage to an enemy every {1} sec for {2}.	Forvolder fysisk skade til en fjende hvert {1}. sek. i {2}.	claude-haiku-5-5
+text	Bleeding out from a vicious wound.	Blør ud fra et ondskabsfuldt sår.	claude-haiku-5-5
+text	Suffering {1}% of maximum health as damage every {2} sec.	Lider {1}% af maksimalt liv i skade hvert {2}. sek.	claude-haiku-5-5
+text	Unkillable without a Stone of Binding.	Kan ikke dræbes uden en Bindingssten.	claude-haiku-5-5
+text	In a Forest or Grassland area, restoring an additional {1} Mana every 5 sec.	I et skov- eller græslandsområde gendanner du yderligere {1} mana hvert 5. sek.	claude-haiku-5-5
+text	Thrown attacks blow up on impact, causing {1} Fire damage to nearby enemies.	Kastede angreb eksploderer ved nedslag og forvolder {1} Ildskade til fjender i nærheden.	claude-haiku-5-5
+text	Increases the damage dealt by {1} and casting speed by {2}% for the caster.	Øger den forvoldte skade med {1} og kastehastigheden med {2}% for besværgeren.	claude-haiku-5-5
+text	Damage dealt is increased by {1} and casting speed increased by {2}%.	Den forvoldte skade øges med {1}, og kastehastigheden øges med {2}%.	claude-haiku-5-5
+name	Time Step	Tidsspring	claude-haiku-5-5
+name	One-Handed Axes	Enhåndsøkser	claude-haiku-5-5
+name	One-Handed Swords	Enhåndssværd	claude-haiku-5-5
+name	Staves	Stave	claude-haiku-5-5
+name	Bows	Buer	claude-haiku-5-5
+name	Earthquake	Jordskælv	claude-haiku-5-5
+name	Frost Shield	Frostskjold	claude-haiku-5-5
+name	Summon Worm	Tilkald Orm	claude-haiku-5-5
+name	Sword Mastery	Sværdmestring	claude-haiku-5-5
+name	Seal of Might	Magtens Segl	claude-haiku-5-5
+name	Dual Wield	To Våben	claude-haiku-5-5
+name	True Fulfillment	Sand Opfyldelse	claude-haiku-5-5
+name	Fervor	Inbrunst	claude-haiku-5-5
+name	Savage Pummel	Vild Tæsk	claude-haiku-5-5
+name	Seal of Protection	Beskyttelsens Segl	claude-haiku-5-5
+name	Dodge Mastery	Undvigelsesmestring	claude-haiku-5-5
+name	Resist Fire	Ildmodstand	claude-haiku-5-5
+name	Slow Poison	Langsomt Gift	claude-haiku-5-5
+name	Charging	Stormløb	claude-haiku-5-5
+name	Pick Lock	Dirk Lås	claude-haiku-5-5
+name	Parry Mastery	Pareringsmestring	claude-haiku-5-5
+name	Waiting to Resurrect	Venter på Genoplivning	claude-haiku-5-5
+name	Heavy Armor Kit	Tungt Rustningssæt	claude-haiku-5-5
+name	Fire Shot	Ildskud	claude-haiku-5-5
+name	Chilling Breath	Isnende Ånde	claude-haiku-5-5
+name	Head Crack	Hovedknusning	claude-haiku-5-5
+name	Nimble Reflexes	Smidige Reflekser	claude-haiku-5-5
+name	Leech Poison	Iglegift	claude-haiku-5-5
+name	Skull Crack	Kranieknækker	claude-haiku-5-5
+name	Self Stun	Selvlammelse	claude-haiku-5-5
+name	Enchanter's Cowl	Fortryllerens Hætte	claude-haiku-5-5
+name	Long Silken Cloak	Lang Silkekappe	claude-haiku-5-5
+name	Rapid Gallop	Hurtig Galop	claude-haiku-5-5
+name	Feast of Prey	Byttets Festmåltid	claude-haiku-5-5
+name	Spider Poison	Edderkoppegift	claude-haiku-5-5
+name	Enraged Howl	Rasende Hyl	claude-haiku-5-5
+name	Eye Peck	Øjenhakker	claude-haiku-5-5
+name	Quick Snap	Lynbid	claude-haiku-5-5
+name	Vulnerable	Sårbar	claude-haiku-5-5
+name	Vital Wound	Livsvigtigt Sår	claude-haiku-5-5
+name	Quickness	Hurtighed	claude-haiku-5-5
+name	Tendon Slice	Senesnit	claude-haiku-5-5
+name	Axe Finesse	Øksefinesse	claude-haiku-5-5
+name	Rabid Maw	Rabiat Gab	claude-haiku-5-5
+name	Mace Finesse	Køllefinesse	claude-haiku-5-5
+name	2H Axe Finesse	2H-Øksefinesse	claude-haiku-5-5
+name	2H Mace Finesse	2H-Køllefinesse	claude-haiku-5-5
+name	Melee Finesse	Nærkampsfinesse	claude-haiku-5-5
+name	Fist of Stone	Stennæve	claude-haiku-5-5
+name	Flash Bomb	Lynbombe	claude-haiku-5-5
+name	Call of the Grave	Gravens Kald	claude-haiku-5-5
+name	Disguise	Forklædning	claude-haiku-5-5
+name	Inner Rage	Indre Raseri	claude-haiku-5-5
+name	Hand Snap	Håndsnap	claude-haiku-5-5
+name	2H Sword Finesse	2H-Sværdfinesse	claude-haiku-5-5
+name	2H Axe Power	2H-Øksekraft	claude-haiku-5-5
+name	Cleave Armor	Rustningskløvning	claude-haiku-5-5
+name	Sword Power	Sværdkraft	claude-haiku-5-5
+name	Axe Power	Øksekraft	claude-haiku-5-5
+name	2H Mace Power	2H-Køllekraft	claude-haiku-5-5
+name	Swoop	Stup	claude-haiku-5-5
+name	Staff Power	Stavkraft	claude-haiku-5-5
+name	Stunning Blow	Lammende Slag	claude-haiku-5-5
+name	Nature Focus	Naturfokus	claude-haiku-5-5
+name	Fire Focus	Ildfokus	claude-haiku-5-5
+name	Holy Focus	Hellig Fokus	claude-haiku-5-5
+name	Evade	Undslip	claude-haiku-5-5
+name	Crossbow Power	Armbrøstkraft	claude-haiku-5-5
+name	Wand Power	Tryllestavskraft	claude-haiku-5-5
+name	Closing	Lukning	claude-haiku-5-5
+name	Wisp Detonate	Irrlyseksplosion	claude-haiku-5-5
+name	Fire Cannon	Ildkanon	claude-haiku-5-5
+name	Chained Bolt	Kædebolt	claude-haiku-5-5
+name	Torch Toss	Fakkelkast	claude-haiku-5-5
+name	Rushing Charge	Hastigt Stormløb	claude-haiku-5-5
+name	Unlocking	Oplåsning	claude-haiku-5-5
+name	Pierce Ankle	Ankelgennemboring	claude-haiku-5-5
+name	Survival Instinct	Overlevelsesinstinkt	claude-haiku-5-5
+name	Head Butt	Hovedstød	claude-haiku-5-5
+name	Explosive Shot	Eksplosivt Skud	claude-haiku-5-5
+name	Simple Teleport	Simpel Teleportér	claude-haiku-5-5
+name	Encage	Indespærring	claude-haiku-5-5
+name	Shadow Port	Skyggeport	claude-haiku-5-5
+name	Guardian Pants	Vogterbukser	claude-haiku-5-5
+name	Mithril Spurs	Mithrilsporer	claude-haiku-5-5
+name	Iron Shield Spike	Jernskjoldspids	claude-haiku-5-5
+name	Wide Slash	Bredt Hug	claude-haiku-5-5
+name	Cozy Fire	Hyggeligt Bål	claude-haiku-5-5
+name	Poisonous Stab	Giftigt Stik	claude-haiku-5-5
+name	Bright Campfire	Lyst Lejrbål	claude-haiku-5-5
+name	Howling Rage	Hylende Raseri	claude-haiku-5-5
+name	Hex of Ravenclaw	Ravenclaws Heksning	claude-haiku-5-5
+name	Add Fire Dam - Weap 02	Tilføj Ildskade - Våben 02	claude-haiku-5-5
+name	Lesser Spirit	Ringe Ånd	claude-haiku-5-5
+name	Clone	Klon	claude-haiku-5-5
+name	Smoke Bomb	Røgbombe	claude-haiku-5-5
+name	Slowing Poison	Sænkende Gift	claude-haiku-5-5
+name	Lightning Shock	Lynchok	claude-haiku-5-5
+name	Invigorate	Opliv	claude-haiku-5-5
+name	Fevered Fatigue	Febril Udmattelse	claude-haiku-5-5
+name	Chain Burn	Kædebrand	claude-haiku-5-5
+name	Corrosive Acid	Ætsende Syre	claude-haiku-5-5
+name	Poisoned Shot	Forgiftet Skud	claude-haiku-5-5
+name	Stealth Detection	Snigenopdagelse	claude-haiku-5-5
+name	Sonic Burst	Lydudbrud	claude-haiku-5-5
+name	Defibrillate	Defibrillering	claude-haiku-5-5
+name	Arcing Smash	Buet Smadder	claude-haiku-5-5
+name	Earthgrab	Jordgreb	claude-haiku-5-5
+name	Instant Poison II	Øjeblikkelig Gift II	claude-haiku-5-5
+name	Instant Poison III	Øjeblikkelig Gift III	claude-haiku-5-5
+name	Mind-numbing Poison II	Sindsbedøvende Gift II	claude-haiku-5-5
+name	Earthen Vest	Jordvest	claude-haiku-5-5
+name	Crimson Silk Belt	Karmoisinrødt Silkebælte	claude-haiku-5-5
+name	Bending Shinbone	Bøjeligt Skinneben	claude-haiku-5-5
+name	Summon Fire Elemental	Tilkald Ildelementar	claude-haiku-5-5
+name	Magic Stone Helmet	Magisk Stenhjelm	claude-haiku-5-5
+name	Increased Spirit 10	Forøget Ånd 10	claude-haiku-5-5
+name	Choose Random Powers	Vælg Tilfældige Kræfter	claude-haiku-5-5
+name	Brain Freeze	Hjernefrost	claude-haiku-5-5
+name	Mithril Shield Spike	Mithrilskjoldspids	claude-haiku-5-5
+name	Sand Storm	Sandstorm	claude-haiku-5-5
+name	Machine Gun	Maskingevær	claude-haiku-5-5
+name	Turtle Scale Breastplate	Skildpaddeskælbrystplade	claude-haiku-5-5
+name	Wolfshead Helm	Ulvehovedhjelm	claude-haiku-5-5
+name	Reflection Field	Refleksionsfelt	claude-haiku-5-5
+name	Shroud of Death	Dødens Svøb	claude-haiku-5-5
+name	Wing Flap	Vingeslag	claude-haiku-5-5
+name	Petrify	Forstening	claude-haiku-5-5
+name	Instant Poison IV	Øjeblikkelig Gift IV	claude-haiku-5-5
+name	Instant Poison V	Øjeblikkelig Gift V	claude-haiku-5-5
+name	Instant Poison VI	Øjeblikkelig Gift VI	claude-haiku-5-5
+name	Gift of Arthas	Arthas' Gave	claude-haiku-5-5
+name	Mind-numbing Poison III	Sindsbedøvende Gift III	claude-haiku-5-5
+name	Greater Strength	Større Styrke	claude-haiku-5-5
+name	Withered Touch	Visnende Berøring	claude-haiku-5-5
+name	Electrified Net	Elektrisk Net	claude-haiku-5-5
+name	Dark Plague	Mørk Pest	claude-haiku-5-5
+name	Shadow Shield	Skyggeskjold	claude-haiku-5-5
+name	Black Mageweave Vest	Sort Magistofvest	claude-haiku-5-5
+name	Black Mageweave Leggings	Sort Magistofgamacher	claude-haiku-5-5
+name	Virulent Poison	Virulent Gift	claude-haiku-5-5
+name	Breath of Fire	Ildånde	claude-haiku-5-5
+name	Hex of Jammal'an	Jammal'ans Heksning	claude-haiku-5-5
+name	Atal'ai Skeleton Totem	Atal'ai-skeletotem	claude-haiku-5-5
+name	Chilling Touch	Iskold Berøring	claude-haiku-5-5
+name	Frailty	Skrøbelighed	claude-haiku-5-5
+name	Ghoul Rot	Ghulråd	claude-haiku-5-5
+name	Summon Frost Spectres	Tilkald Frostspøgelser	claude-haiku-5-5
+name	Cloud of Chained Essence	Sky af Lænket Essens	claude-haiku-5-5
+name	Longsight	Langsyn	claude-haiku-5-5
+name	Sweeping Slam	Fejende Smadder	claude-haiku-5-5
+name	Gnomish Battle Chicken	Gnomisk Kamphøne	claude-haiku-5-5
+name	Malfunction	Funktionsfejl	claude-haiku-5-5
+name	Reckless Charge	Dumdristigt Stormløb	claude-haiku-5-5
+name	Hooked Net	Krogsnet	claude-haiku-5-5
+name	Fiery Burst	Flammende Udbrud	claude-haiku-5-5
+name	Electrostatic Charge	Elektrostatisk Ladning	claude-haiku-5-5
+name	Mighty Blow	Mægtigt Slag	claude-haiku-5-5
+name	Head Smash	Hovedsmadder	claude-haiku-5-5
+name	Venomhide Poison	Giftsekret	claude-haiku-5-5
+name	Signing	Underskrivning	claude-haiku-5-5
+name	Shadow Storm	Skyggestorm	claude-haiku-5-5
+name	Greater Mystic Wand	Større Mystisk Tryllestav	claude-haiku-5-5
+name	Drunken Rage	Beruset Raseri	claude-haiku-5-5
+name	Summon Voidwalkers	Tilkald Tomrumsvandrere	claude-haiku-5-5
+name	Mark of Flames	Flammernes Mærke	claude-haiku-5-5
+name	Songflower Serenade	Sangblomstserenade	claude-haiku-5-5
+name	Fist Weapons	Knytnævevåben	claude-haiku-5-5
+name	Filling Empty Jar	Fyld Tom Krukke	claude-haiku-5-5
+name	Shield Charge	Skjoldstormløb	claude-haiku-5-5
+name	Dragonbreath Chili	Drageåndechili	claude-haiku-5-5
+name	Corrosive Acid Breath	Ætsende Syreånde	claude-haiku-5-5
+name	Piercing Shadow	Gennemborende Skygge	claude-haiku-5-5
+name	Putrid Bile	Råddent Galde	claude-haiku-5-5
+name	Shahram	Shahram	claude-haiku-5-5
+name	Warchief's Blessing	Krigshøvdingens Velsignelse	claude-haiku-5-5
+name	Thorium Shield Spike	Thoriumskjoldpig	claude-haiku-5-5
+name	Greater Arcane Elixir	Større Arkaneliksir	claude-haiku-5-5
+name	The Green Tower	Det Grønne Tårn	claude-haiku-5-5
+name	Arcane Protection	Arkanbeskyttelse	claude-haiku-5-5
+name	Petrification	Forstening	claude-haiku-5-5
+name	Wail of Souls	Sjæleklage	claude-haiku-5-5
+name	Ramstein's Lightning Bolts	Ramsteins Lynbolte	claude-haiku-5-5
+name	Scarlet Illusion	Skarlagenrød Illusion	claude-haiku-5-5
+name	Static Field	Statisk Felt	claude-haiku-5-5
+name	Cloak of Fire	Ildkappe	claude-haiku-5-5
+name	Overdrive	Turbogear	claude-haiku-5-5
+name	Siphon Health	Livshævert	claude-haiku-5-5
+name	Holy Cleave	Hellig Kløvning	claude-haiku-5-5
+name	Insight	Indsigt	claude-haiku-5-5
+name	Onyxia Scale Cloak	Onyxia-skælkappe	claude-haiku-5-5
+name	Avatar	Avatar	claude-haiku-5-5
+name	Surge	Bølge	claude-haiku-5-5
+name	Ground Stomp	Jordstamp	claude-haiku-5-5
+name	Panic	Panik	claude-haiku-5-5
+name	Antimagic Pulse	Antimagipuls	claude-haiku-5-5
+name	Split	Adskil	claude-haiku-5-5
+name	Arcanite Skeleton Key	Arkanitdirk	claude-haiku-5-5
+name	Elemental Fire	Elementarild	claude-haiku-5-5
+name	Pacify Self	Berolig Dig Selv	claude-haiku-5-5
+name	Engulfing Flames	Omsluttende Flammer	claude-haiku-5-5
+name	Cultivation	Dyrkning	claude-haiku-5-5
+name	Command	Befaling	claude-haiku-5-5
+name	Expansive Mind	Udvidet Sind	claude-haiku-5-5
+name	Spark	Gnist	claude-haiku-5-5
+name	Putrid Breath	Råddent Ånde	claude-haiku-5-5
+name	Dark Channeling	Mørk Kanalisering	claude-haiku-5-5
+name	Snowball	Snebold	claude-haiku-5-5
+name	Summon Thunderstrike	Tilkald Tordenslag	claude-haiku-5-5
+name	Summon Shadowstrike	Tilkald Skyggeslag	claude-haiku-5-5
+name	Corrupted Fear	Fordærvet Frygt	claude-haiku-5-5
+name	Ryson's All Seeing Eye	Rysons Altseende Øje	claude-haiku-5-5
+name	Snowman	Snemand	claude-haiku-5-5
+name	Warrior's Wrath	Krigerens Vrede	claude-haiku-5-5
+name	Increased Crossbow	Forøget Armbrøstfærdighed	claude-haiku-5-5
+name	Injured	Såret	claude-haiku-5-5
+name	Brood Power: Red	Yngelkraft: Rød	claude-haiku-5-5
+name	Brood Power: Blue	Yngelkraft: Blå	claude-haiku-5-5
+name	Brood Power: Black	Yngelkraft: Sort	claude-haiku-5-5
+name	Brood Power: Green	Yngelkraft: Grøn	claude-haiku-5-5
+name	Healing Circle	Helbredelseskreds	claude-haiku-5-5
+name	Drakonid Spawner	Drakonidgenerator	claude-haiku-5-5
+name	Bellowing Roar	Dundrende Brøl	claude-haiku-5-5
+name	Field Repair Bot 74A	Feltreparationsrobot 74A	claude-haiku-5-5
+name	Rallying Cry of the Dragonslayer	Dragedræberens Samlingsråb	claude-haiku-5-5
+name	Plague	Pest	claude-haiku-5-5
+name	Call Anathema	Kald Anatema	claude-haiku-5-5
+name	Call Benediction	Kald Velsignelse	claude-haiku-5-5
+name	Heavy Leather Ball	Tung Læderbold	claude-haiku-5-5
+name	Chromatic Mutation	Kromatisk Mutation	claude-haiku-5-5
+name	Mark of Frost	Frostens Mærke	claude-haiku-5-5
+name	Forming Rhok'delar	Former Rhok'delar	claude-haiku-5-5
+name	Ignite Flesh	Antænd Kød	claude-haiku-5-5
+name	Training Lesson	Træningslektion	claude-haiku-5-5
+name	Tail Lash	Halepisk	claude-haiku-5-5
+name	Corrupted Healing	Fordærvet Helbredelse	claude-haiku-5-5
+name	Create Healthstone (Minor)	Skab Livssten (Ringe)	claude-haiku-5-5
+name	Create Healthstone (Lesser)	Skab Livssten (Mindre)	claude-haiku-5-5
+name	Create Healthstone (Greater)	Skab Livssten (Større)	claude-haiku-5-5
+name	Mind Exhaustion	Sindsudmattelse	claude-haiku-5-5
+name	Throw Liquid Fire	Kast Flydende Ild	claude-haiku-5-5
+name	Unstable Concoction	Ustabil Blanding	claude-haiku-5-5
+name	Toad Explode	Tudseeksplosion	claude-haiku-5-5
+name	Full Grown	Fuldvoksen	claude-haiku-5-5
+name	Powerful Healing Ward	Mægtigt Helbredelsesværn	claude-haiku-5-5
+name	Poisonous Blood	Giftigt Blod	claude-haiku-5-5
+name	Bloodlord's Aura	Blodherrens Aura	claude-haiku-5-5
+name	Devilsaur Glare	Djævlesaurens Blik	claude-haiku-5-5
+name	Burst of Energy	Energiudbrud	claude-haiku-5-5
+name	Thousand Blades	Tusind Klinger	claude-haiku-5-5
+name	Unstable Power	Ustabil Kraft	claude-haiku-5-5
+name	Restless Strength	Rastløs Styrke	claude-haiku-5-5
+name	Summon Nightmare Illusions	Tilkald Mareridtsillusioner	claude-haiku-5-5
+name	Pirate Costume	Piratkostume	claude-haiku-5-5
+name	Leper Gnome Costume	Spedalsk Gnomkostume	claude-haiku-5-5
+name	Trick	Narrestreg	claude-haiku-5-5
+name	Ghost Costume	Spøgelseskostume	claude-haiku-5-5
+name	Wisp Costume	Irrlyskostume	claude-haiku-5-5
+name	Twilight Cultist Disguise	Tusmørkekultistforklædning	claude-haiku-5-5
+name	Summon Spirit Shade	Tilkald Åndeskygge	claude-haiku-5-5
+name	Draw Spirit	Anlok Ånd	claude-haiku-5-5
+name	Mark of Nature	Naturens Mærke	claude-haiku-5-5
+name	Mortal Wound	Dødeligt Sår	claude-haiku-5-5
+name	Sand Trap	Sandfælde	claude-haiku-5-5
+name	Summon Mana Fiend	Tilkald Manadjævel	claude-haiku-5-5
+name	Spell Penetration	Magigennemtrængning	claude-haiku-5-5
+name	Noxious Poison	Ækelt Gift	claude-haiku-5-5
+name	Holiday Cheer	Højtidsglæde	claude-haiku-5-5
+name	Eye Beam	Øjenstråle	claude-haiku-5-5
+name	Summon Giant Hook Tentacles	Tilkald Kæmpekrogtentakler	claude-haiku-5-5
+name	Digestive Acid	Fordøjelsessyre	claude-haiku-5-5
+name	Exit Stomach	Forlad Mave	claude-haiku-5-5
+name	Spawn Vekniss Hatchlings	Fremkald Vekniss-unger	claude-haiku-5-5
+name	Threat	Trussel	claude-haiku-5-5
+name	Summon Giant Eye Tentacles	Tilkald Kæmpeøjetentakler	claude-haiku-5-5
+name	Shard of the Fallen Star	Skår af den Faldne Stjerne	claude-haiku-5-5
+name	Energy Siphon	Energihævert	claude-haiku-5-5
+name	Warrior's Resolve	Krigerens Beslutsomhed	claude-haiku-5-5
+name	To Anchor 1	Til Anker 1	claude-haiku-5-5
+name	To Anchor 2	Til Anker 2	claude-haiku-5-5
+name	Choose Random Skull Pile	Vælg Tilfældig Kraniebunke	claude-haiku-5-5
+name	Anchor to Skulls	Forankr til Kranier	claude-haiku-5-5
+name	Icy Scale Gauntlets	Isskælspanserhandsker	claude-haiku-5-5
+name	Icebane Breastplate	Isbanebrystplade	claude-haiku-5-5
+name	Lightning Totem	Lyntotem	claude-haiku-5-5
+name	Magnetic Pull	Magnetisk Træk	claude-haiku-5-5
+name	Veil of Darkness	Mørkets Slør	claude-haiku-5-5
+name	Toxic Gas	Giftig Gas	claude-haiku-5-5
+name	Chains of Kel'Thuzad	Kel'Thuzads Lænker	claude-haiku-5-5
+name	General's Warcry	Generalens Krigsråb	claude-haiku-5-5
+name	Life Drain	Livsdræn	claude-haiku-5-5
+name	Untrackable	Uspårbar	claude-haiku-5-5
+name	Dreamwalker	Drømmevandrer	claude-haiku-5-5
+name	Stalker's Ally	Lurerens Allierede	claude-haiku-5-5
+name	Loatheb's Reflection	Loathebs Refleksion	claude-haiku-5-5
+name	Cheat Death	Snyd Døden	claude-haiku-5-5
+name	Consecrated Weapon	Helliget Våben	claude-haiku-5-5
+name	Transformed	Forvandlet	claude-haiku-5-5
+name	Fungal Bloom	Svampeblomstring	claude-haiku-5-5
+name	Resilience of the Scourge	Scourgens Modstandskraft	claude-haiku-5-5
+name	Defensive Tactics	Forsvarstaktikker	claude-haiku-5-5
+name	Retching Plague	Opkastningspest	claude-haiku-5-5
+name	Elemental Shields	Elementarskjolde	claude-haiku-5-5
+name	Focused Mind	Fokuseret Sind	claude-haiku-5-5
+name	Retch!	Opkast!	claude-haiku-5-5
+name	The Art of War	Krigens Kunst	claude-haiku-5-5
+name	Ride Vehicle	Benyt Køretøj	claude-haiku-5-5
+name	Recently Dropped Flag	Nyligt Tabt Flag	claude-haiku-5-5
+name	Mirror Name	Spejlnavn	claude-haiku-5-5
+name	Tarnished Soul	Anløben Sjæl	claude-haiku-5-5
+name	Transparent	Gennemsigtig	claude-haiku-5-5
+name	Call Meteor	Kald Meteor	claude-haiku-5-5
+name	Electrostatic Discharge	Elektrostatisk Udladning	claude-haiku-5-5
+name	Greater Mender's Potion	Større Helbrederdrik	claude-haiku-5-5
+name	Chromatic Essence	Kromatisk Essens	claude-haiku-5-5
+name	Tactical Charge	Taktisk Stormløb	claude-haiku-5-5
+name	Hiding Behind Ice	Gem Dig Bag Isen	claude-haiku-5-5
+name	Frost Bomb	Frostbombe	claude-haiku-5-5
+name	Azure Bolt	Azurbolt	claude-haiku-5-5
+name	Bronze Bolt	Bronzebolt	claude-haiku-5-5
+name	Obsidian Bolt	Obsidianbolt	claude-haiku-5-5
+name	Corrupted Coil	Fordærvet Spole	claude-haiku-5-5
+name	Visions of Madness	Vanvidsvisioner	claude-haiku-5-5
+name	Illusionary Shatter	Knusende Illusion	claude-haiku-5-5
+name	Summon Eye of C'Thun	Tilkald C'Thuns Øje	claude-haiku-5-5
+name	Corrupted Whetstone	Fordærvet Slibesten	claude-haiku-5-5
+name	Rune of Fortune	Lykkerune	claude-haiku-5-5
+name	Deadly Brew	Dødelig Brygning	claude-haiku-5-5
+name	Just a Flesh Wound	Bare et Kødsår	claude-haiku-5-5
+name	Rolling with the Punches	Tager Stødene Med Ro	claude-haiku-5-5
+name	Advanced Warding	Avanceret Værning	claude-haiku-5-5
+name	Flagellation	Piskning	claude-haiku-5-5
+name	Lake of Fire	Ildsøen	claude-haiku-5-5
+name	Aqua Strike	Vandslag	claude-haiku-5-5
+name	Riptide Bubbles	Springflodsbobler	claude-haiku-5-5
+name	Unstable Bubble	Ustabil Boble	claude-haiku-5-5
+name	Hand of Reckoning	Opgørets Hånd	claude-haiku-5-5
+name	Savage Roar	Vildt Brøl	claude-haiku-5-5
+name	Way of Earth	Jordens Vej	claude-haiku-5-5
+name	Waylay	Baghold	claude-haiku-5-5
+name	Pain and Suffering	Smerte og Lidelse	claude-haiku-5-5
+name	Strength of Soul	Sjælens Styrke	claude-haiku-5-5
+name	Aura Mastery	Auramestring	claude-haiku-5-5
+name	Avenger's Shield	Hævnerens Skjold	claude-haiku-5-5
+name	Survival of the Fittest	Den Stærkestes Overlevelse	claude-haiku-5-5
+name	Curse of Blackfathom	Blackfathoms Forbandelse	claude-haiku-5-5
+name	Waterbolt	Vandbolt	claude-haiku-5-5
+name	Everlasting Affliction	Evig Plage	claude-haiku-5-5
+name	Demonic Tactics	Dæmonisk Taktik	claude-haiku-5-5
+name	Serendipity	Lykketræf	claude-haiku-5-5
+name	Blood Surge	Blodbølge	claude-haiku-5-5
+name	Single-Minded Fury	Målbevidst Furie	claude-haiku-5-5
+name	Corrupted Molten Fury	Fordærvet Lavafurie	claude-haiku-5-5
+name	Guarded by the Light	Vogtet af Lyset	claude-haiku-5-5
+name	Raptor Fury	Raptorfurie	claude-haiku-5-5
+name	Sniper Training	Snigskyttetræning	claude-haiku-5-5
+name	Primal Bloodthirst	Urtidig Blodtørst	claude-haiku-5-5
+name	Creeping Nightmare	Krybende Mareridt	claude-haiku-5-5
+name	Give Extra Rune	Giv Ekstra Rune	claude-haiku-5-5
+name	Wounded	Såret	claude-haiku-5-5
+name	Out of breath!	Forpustet!	claude-haiku-5-5
+name	Master of Subtlety	Mester i Finesse	claude-haiku-5-5
+name	Frenzied Assault	Rasende Angreb	claude-haiku-5-5
+name	Omni Diffusion Armor	Omnidiffusionsrustning	claude-haiku-5-5
+name	Fanaticism	Fanatisme	claude-haiku-5-5
+name	Taste for Blood	Smag for Blod	claude-haiku-5-5
+name	Sword and Board	Sværd og Skjold	claude-haiku-5-5
+name	Battlemaster Supreme	Øverste Slagmester	claude-haiku-5-5
+name	Backdraft	Tilbageslag	claude-haiku-5-5
+name	Summon Felguard	Tilkald Fælvagt	claude-haiku-5-5
+name	Cleansing Pool	Renselsesbassin	claude-haiku-5-5
+name	Corrosive Pool	Ætsende Bassin	claude-haiku-5-5
+name	Light's Grace	Lysets Nåde	claude-haiku-5-5
+name	Siphon Corruption	Fordærvelseshævert	claude-haiku-5-5
+name	Siphon Shadows	Skyggehævert	claude-haiku-5-5
+name	Pool of Shadow	Skyggebassin	claude-haiku-5-5
+name	S03 - Ashenvale PvP Event - Alliance Leader Death	S03 - Askdal Spiller mod Spiller-begivenhed - Allianceleders Død	claude-haiku-5-5
+name	Demolition Explosives	Nedrivningssprængstoffer	claude-haiku-5-5
+name	Surge of Light	Lysbølge	claude-haiku-5-5
+name	Desolace Ritual	Ødetrøst-ritual	claude-haiku-5-5
+name	Tidal Waves	Tidevandsbølger	claude-haiku-5-5
+name	Focused Attacks	Fokuserede Angreb	claude-haiku-5-5
+name	Combat Potency	Kampkraft	claude-haiku-5-5
+name	Unfair Advantage	Uretfærdig Fordel	claude-haiku-5-5
+name	Channel	Kanalisering	claude-haiku-5-5
+name	Blood Sacrifice	Blodsoffer	claude-haiku-5-5
+name	Charged	Ladet	claude-haiku-5-5
+name	Step Complete	Trin Fuldført	claude-haiku-5-5
+name	Shadow Ritual of Sacrifice	Skyggeritual for Ofring	claude-haiku-5-5
+name	Cooling Down	Afkøles	claude-haiku-5-5
+name	Danger!	Fare!	claude-haiku-5-5
+name	Dismantle	Adskil	claude-haiku-5-5
+name	Increased Fist Weapons	Forøgede Knytnævevåben	claude-haiku-5-5
+name	High-Yield Radiation Bomb	Højeffektiv Strålingsbombe	claude-haiku-5-5
+name	Near Death	Nær Døden	claude-haiku-5-5
+name	Improved Wrath	Forbedret Vrede	claude-haiku-5-5
+name	Blood Nova	Blodnova	claude-haiku-5-5
+name	Two-Handed Mastery	Tohåndsmestring	claude-haiku-5-5
+name	Tigerblood Talisman	Tigerblodstalisman	claude-haiku-5-5
+name	Slag Embers	Slaggeglød	claude-haiku-5-5
+name	Static Fleece	Statisk Uld	claude-haiku-5-5
+name	Widget Volley	Apparatsalve	claude-haiku-5-5
+name	Coin Flip	Møntkast	claude-haiku-5-5
+name	Nauseous Gas	Kvalmende Gas	claude-haiku-5-5
+name	PvP Trinket	PvP-Talisman	claude-haiku-5-5
+name	Sprocketfire Punch	Tandhjulsildslag	claude-haiku-5-5
+name	Sprocketfire	Tandhjulsild	claude-haiku-5-5
+name	Supercooled Smash	Superafkølet Smadring	claude-haiku-5-5
+name	Hazardous Hammer	Farlig Hammer	claude-haiku-5-5
+name	Radioactive Bomb	Radioaktiv Bombe	claude-haiku-5-5
+name	Toxic Ventilation	Giftig Udluftning	claude-haiku-5-5
+name	High Voltage!	Højspænding!	claude-haiku-5-5
+name	Sebacious Poison	Talgagtigt Gift	claude-haiku-5-5
+name	Numbing Poison	Bedøvende Gift	claude-haiku-5-5
+name	Atrophic Poison	Atrofisk Gift	claude-haiku-5-5
+name	Tree of Life	Livets Træ	claude-haiku-5-5
+name	Sudden Death	Pludselig Død	claude-haiku-5-5
+name	Hit and Run	Slå og Løb	claude-haiku-5-5
+name	Shock and Awe	Chok og Ærefrygt	claude-haiku-5-5
+name	Mark of Chaos	Kaosmærke	claude-haiku-5-5
+name	Delayed Wing Buffet	Forsinket Vingestød	claude-haiku-5-5
+name	Infernal Lasso	Infernalsk Lasso	claude-haiku-5-5
+name	Tides of Blood	Blodflod	claude-haiku-5-5
+name	Parasomnia	Parasomni	claude-haiku-5-5
+name	Lucid Dreaming	Klar Drøm	claude-haiku-5-5
+name	On Fire!!	I Brand!!	claude-haiku-5-5
+name	Eternal Slumber	Evig Søvn	claude-haiku-5-5
+name	Atal'ai Blood Ceremony	Atal'ai-Blodceremoni	claude-haiku-5-5
+name	Unrestrained Power	Ubegrænset Kraft	claude-haiku-5-5
+name	Triple Bolt	Tredobbelt Lynbolt	claude-haiku-5-5
+name	Revolting Retch	Ækelt Opkast	claude-haiku-5-5
+name	Animate Flame	Levendegjort Flamme	claude-haiku-5-5
+name	Dreamharvest	Drømmehøst	claude-haiku-5-5
+name	Roar of the Grove	Lundens Brøl	claude-haiku-5-5
+name	Extra Attack	Ekstra Angreb	claude-haiku-5-5
+name	Boon of Water	Vandets Gave	claude-haiku-5-5
+name	Boon of Fire	Ildens Gave	claude-haiku-5-5
+name	Crescent Smash	Halvmånesmadring	claude-haiku-5-5
+name	Epoch's End	Epokens Ende	claude-haiku-5-5
+name	Sand Bomb	Sandbombe	claude-haiku-5-5
+name	Warmed Rumsey with Cream	Varm Rumsey med Fløde	claude-haiku-5-5
+name	Mortal Combo	Dødelig Kombo	claude-haiku-5-5
+name	Spiritstorm	Åndestorm	claude-haiku-5-5
+name	Doomsday	Dommedag	claude-haiku-5-5
+name	Harmonic Tremor	Harmonisk Rystelse	claude-haiku-5-5
+name	Might of Stormwind	Stormvinds Magt	claude-haiku-5-5
+name	Magma Pool	Magmapøl	claude-haiku-5-5
+name	Tempest	Storm	claude-haiku-5-5
+name	Stop!	Hold op!	claude-haiku-5-5
+name	Go!	Af sted!	claude-haiku-5-5
+name	Fatality	Fatalitet	claude-haiku-5-5
+name	Collateral Sting	Kollateral Brod	claude-haiku-5-5
+name	Void Slam	Tomrumsslag	claude-haiku-5-5
+name	Demonic Destruction	Dæmonisk Ødelæggelse	claude-haiku-5-5
+name	Ritual	Ritual	claude-haiku-5-5
+name	Scythe of Chaos	Kaosets Le	claude-haiku-5-5
+name	Firewater Cauldron	Ildvandskedel	claude-haiku-5-5
+name	Lasso	Lasso	claude-haiku-5-5
+name	Swarming Thoughts	Myldrende Tanker	claude-haiku-5-5
+name	Resolve of the Battleguard	Slagvagtens Beslutsomhed	claude-haiku-5-5
+name	Curse of Madness	Galskabens Forbandelse	claude-haiku-5-5
+name	Increased Expertise 2	Øget Våbenekspertise 2	claude-haiku-5-5
+name	Earthen Shroud	Jordslør	claude-haiku-5-5
+name	Tuned Force Reactive Disk	Afstemt Reaktiv Kraftskive	claude-haiku-5-5
+name	Totem of Life	Livstotem	claude-haiku-5-5
+name	Spiritual Protection	Åndelig Beskyttelse	claude-haiku-5-5
+name	Free!	Fri!	claude-haiku-5-5
+name	Creeping Darkness	Krybende Mørke	claude-haiku-5-5
+name	Marching Orders	Marchordrer	claude-haiku-5-5
+name	Death Grip	Dødsgreb	claude-haiku-5-5
+name	Fungal Contagion	Svampesmitte	claude-haiku-5-5
+name	Obliterate	Udslet	claude-haiku-5-5
+name	Soul of the Tactician	Taktikerens Sjæl	claude-haiku-5-5
+name	Soul of the War Veteran	Krigsveteranens Sjæl	claude-haiku-5-5
+name	Soul of the Battle Forecaster	Kampvarslerens Sjæl	claude-haiku-5-5
+name	Soul of the Bloodseeker	Blodsøgerens Sjæl	claude-haiku-5-5
+name	Soul of the Titan	Titanens Sjæl	claude-haiku-5-5
+name	Soul of the Destroyer	Ødelæggerens Sjæl	claude-haiku-5-5
+name	Soul of the Deathbound	Dødsbundnes Sjæl	claude-haiku-5-5
+name	Soul of the Sanguinist	Blodsugerens Sjæl	claude-haiku-5-5
+name	Soul of the Savage	Den Vildes Sjæl	claude-haiku-5-5
+name	Soul of Enmity	Fjendskabets Sjæl	claude-haiku-5-5
+name	Soul of the Deflective	Den Afværgendes Sjæl	claude-haiku-5-5
+name	Soul of the Revenger	Hævnerens Sjæl	claude-haiku-5-5
+name	Soul of the Incessant	Den Uophørliges Sjæl	claude-haiku-5-5
+name	Soul of the Thunderbringer	Tordenbringerens Sjæl	claude-haiku-5-5
+name	Soul of the Sentinel	Vagtpostens Sjæl	claude-haiku-5-5
+name	Soul of the Southpaw	Den Venstrehændtes Sjæl	claude-haiku-5-5
+name	Soul of the Gladiator	Gladiatorens Sjæl	claude-haiku-5-5
+name	Soul of the Aftershock	Efterskælvets Sjæl	claude-haiku-5-5
+name	Soul of the Avoidant	Den Undvigendes Sjæl	claude-haiku-5-5
+name	Soul of the Toxicologist	Toksikologens Sjæl	claude-haiku-5-5
+name	Soul of the Executioner	Bødlens Sjæl	claude-haiku-5-5
+name	Soul of the Opportunist	Opportunistens Sjæl	claude-haiku-5-5
+name	Soul of the Butcher	Slagterens Sjæl	claude-haiku-5-5
+name	Soul of the Phantom	Fantomets Sjæl	claude-haiku-5-5
+name	Soul of the Scoundrel	Skurkens Sjæl	claude-haiku-5-5
+name	Soul of the Thrill Seeker	Den Eventyrlystnes Sjæl	claude-haiku-5-5
+name	Soul of the Shiv Savant	Den Knivkyndiges Sjæl	claude-haiku-5-5
+name	Soul of the Stalker	Forfølgerens Sjæl	claude-haiku-5-5
+name	Soul of the Efficient	Den Effektives Sjæl	claude-haiku-5-5
+name	Soul of the Knife Juggler	Knivjonglørens Sjæl	claude-haiku-5-5
+name	Soul of the Shadow Master	Skyggemesterens Sjæl	claude-haiku-5-5
+name	Soul of the Equilibrist	Ligevægtskunstnerens Sjæl	claude-haiku-5-5
+name	Soul of the Poised Brawler	Den Samlede Slagsbrors Sjæl	claude-haiku-5-5
+name	Soul of the Black Belt	Det Sorte Bæltes Sjæl	claude-haiku-5-5
+name	Soul of the Fencer	Fægterens Sjæl	claude-haiku-5-5
+name	Soul of the Swashbuckler	Sabelsvingerens Sjæl	claude-haiku-5-5
+name	Soul of the Bloodthirsty	Den Blodtørstiges Sjæl	claude-haiku-5-5
+name	Soul of the Transfusionist	Transfusionistens Sjæl	claude-haiku-5-5
+name	Soul of the Decimator	Decimatorens Sjæl	claude-haiku-5-5
+name	Soul of the Rotbringer	Rådnebringerens Sjæl	claude-haiku-5-5
+name	Soul of the Malevolent	Den Ondsindedes Sjæl	claude-haiku-5-5
+name	Soul of the Shadowmancer	Skyggebesværgerens Sjæl	claude-haiku-5-5
+name	Soul of the Chaos Harbinger	Kaosforløberens Sjæl	claude-haiku-5-5
+name	Soul of the Arsonist	Brandstifterens Sjæl	claude-haiku-5-5
+name	Soul of the Infernal Shepherd	Den Infernale Hyrdes Sjæl	claude-haiku-5-5
+name	Soul of the Demonlord	Dæmonherrens Sjæl	claude-haiku-5-5
+name	Soul of the Demonic Exorcist	Den Dæmoniske Eksorcists Sjæl	claude-haiku-5-5
+name	Soul of the Pained	Den Lidendes Sjæl	claude-haiku-5-5
+name	Soul of the Flamewraith	Flammespøgelsets Sjæl	claude-haiku-5-5
+name	Soul of the Fleshfeaster	Kødslugerens Sjæl	claude-haiku-5-5
+name	Soul of the Abyssal	Afgrundsvæsenets Sjæl	claude-haiku-5-5
+name	Soul of the Voidborne	Den Tomrumsfødtes Sjæl	claude-haiku-5-5
+name	Soul of the Umbral Blade	Skyggeklingens Sjæl	claude-haiku-5-5
+name	Soul of the Ritualist	Ritualistens Sjæl	claude-haiku-5-5
+name	Soul of the Pain Spreader	Smertespredarens Sjæl	claude-haiku-5-5
+name	Soul of the Misleader	Vildlederens Sjæl	claude-haiku-5-5
+name	Soul of the Preyseeker	Bytsøgerens Sjæl	claude-haiku-5-5
+name	Soul of the Sharpshooter	Skarpskyttens Sjæl	claude-haiku-5-5
+name	Soul of the Hazard Harrier	Fareplagerens Sjæl	claude-haiku-5-5
+name	Soul of the Alternator	Skifterens Sjæl	claude-haiku-5-5
+name	Soul of the Toxinologist	Toksinologens Sjæl	claude-haiku-5-5
+name	Soul of the Bounty Hunter	Dusørjægerens Sjæl	claude-haiku-5-5
+name	Soul of the Trick Shooter	Trikskytterens Sjæl	claude-haiku-5-5
+name	Soul of the Beast Tender	Bæstplejerens Sjæl	claude-haiku-5-5
+name	Soul of the Hound Master	Hundemesterens Sjæl	claude-haiku-5-5
+name	Soul of the Alpha Tamer	Alfatæmmerens Sjæl	claude-haiku-5-5
+name	Soul of the Huntsman	Jægerens Sjæl	claude-haiku-5-5
+name	Soul of the Retaliator	Gengælderens Sjæl	claude-haiku-5-5
+name	Soul of the Lethal Lasher	Den Dødbringende Piskers Sjæl	claude-haiku-5-5
+name	Soul of the Kineticist	Kinetikerens Sjæl	claude-haiku-5-5
+name	Soul of the Strategist	Strategens Sjæl	claude-haiku-5-5
+name	Soul of the Deadly Striker	Den Dødelige Angribers Sjæl	claude-haiku-5-5
+name	Soul of the Hastened Healer	Den Hastige Helbrederes Sjæl	claude-haiku-5-5
+name	Soul of the Celebrant	Fejrerens Sjæl	claude-haiku-5-5
+name	Soul of the Faithful	Den Trofastes Sjæl	claude-haiku-5-5
+name	Soul of the Serendipitous	Den Heldiges Sjæl	claude-haiku-5-5
+name	Soul of the Resonant	Den Resonantes Sjæl	claude-haiku-5-5
+name	Soul of the Devotee	Tilbederens Sjæl	claude-haiku-5-5
+name	Soul of the Archbishop	Ærkebiskoppens Sjæl	claude-haiku-5-5
+name	Soul of the Penitent	Den Angrendes Sjæl	claude-haiku-5-5
+name	Soul of the Soul Warder	Sjælevogterens Sjæl	claude-haiku-5-5
+name	Soul of the Twilight Walker	Tusmørkevandrerens Sjæl	claude-haiku-5-5
+name	Soul of the Mind Breaker	Sindsknuserens Sjæl	claude-haiku-5-5
+name	Soul of the Deathdealer	Dødsbringerens Sjæl	claude-haiku-5-5
+name	Soul of the Spirit Font	Åndekildens Sjæl	claude-haiku-5-5
+name	Soul of the Zealot	Zelotens Sjæl	claude-haiku-5-5
+name	Soul of the Unwavering Defiler	Den Urokkelige Vanhelligers Sjæl	claude-haiku-5-5

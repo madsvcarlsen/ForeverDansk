@@ -792,6 +792,7 @@ for en, da in pairs({
   ["Tazzik's Bodyguard"] = "Tazziks livvagt",
   ["Terror of the Hills"] = "Bjergenes rædsel",
   ["The Announcer"] = "Udråberen",
+  ["The Ashbringer"] = "Askebringeren",
   ["The Black Chicken of Death"] = "Dødens sorte høne",
   ["The Black Flame"] = "Den sorte flamme",
   ["The Breaker"] = "Knuseren",

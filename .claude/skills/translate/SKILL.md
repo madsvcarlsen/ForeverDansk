@@ -53,6 +53,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 
 - Tooltips are safe to translate. Use a `TooltipDataProcessor` post-call for item, spell, unit and aura tooltips, and `ns.tooltipOwner` for tooltips that a frame builds itself.
 - Window text: post-hook the function that writes it with `hooksecurefunc` and translate with `ns.translator` or `ns.translate`. Never assign Blizzard globals or replace Blizzard functions.
+- Drop-down and context menus (`Blizzard_Menu`) stay English. Any addon code inside the menu system taints it, and the menu then fails on secret values (`IsMouseOver`, `GetRect`), also out of combat.
 - Never write into the spellbook's text: Blizzard measures it on a protected path, which taints the spellbook. Check the Forever UI source for secure templates before translating a new window.
 - Names on line 1 of unit and item tooltips stay as written.
 - Each window module has a test in `tests/` that loads it with `client.load` and checks the Danish output.

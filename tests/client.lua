@@ -5,6 +5,7 @@ function client.region(text)
   return { text = text, GetText = function(self) return self.text end, SetText = function(self, t) self.text = t end }
 end
 
+function InCombatLockdown() return false end
 function CreateFrame()
   return {
     RegisterEvent = function() end,

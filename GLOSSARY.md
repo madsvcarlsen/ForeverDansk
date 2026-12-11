@@ -188,6 +188,30 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Great Vault | Det Store Skatkammer | |
 | Delve | Dyb (pl. dyb) | intetkøn: "et dyb", "dybet", "dybene" |
 | Soul Shard | Sjæleskår (pl. sjæleskår) | |
+| Scourge (de udøde) | Scourge (egennavn) | Scourgens Kraft, Scourgefæstningen, Scourgeslag |
+| Hallow's End | Allehelgensaften | |
+| Well Fed | Mæt | |
+| Bloodlust | Blodtørst | Blood Frenzy er Blodrus |
+| Fury | Furie | Tiger's Fury er Tigerens Furie; Rage er Raseri, Wrath er Vrede |
+| Wrath | Vrede | Bestial Wrath er Dyrisk Vrede |
+| Frenzy | Vanvid | |
+| Mastery | Mestring | Sword Mastery er Sværdmestring |
+| Siphon | Hævert | Siphon Life er Livshævert |
+| Major (rang) | Mægtig | Major Healthstone er Mægtig Livssten; Greater er Større, Lesser er Mindre, Minor er Ringe |
+| Reckoning | Opgør | |
+| Leatherworking | Læderarbejde | |
+| Crossbow | Armbrøst | |
+| Breath | Ånde | Frost Breath er Frostånde |
+| Mace | Kølle | Two-Handed Maces er Tohåndskøller |
+| Void | Tomrum | Void Blast er Tomrumsstød |
+| Undead | Udøde | |
+| Elemental | Elementar | |
+| Shadowmeld | Skyggemimik | |
+| Soulstone | Sjælesten | |
+| Dual Wield | To Våben | |
+| Pick Lock | Dirk Lås | |
+| Thunderfury | Tordenvrede | |
+| Ashbringer | Askebringer | The Ashbringer er Askebringeren |
 | Decor | Dekoration | |
 | Neighborhood | Nabolag | |
 | Blueprint | Tegning | |

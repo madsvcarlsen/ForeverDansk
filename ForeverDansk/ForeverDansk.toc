@@ -40,7 +40,6 @@ Windows/TrainerFrame.lua
 Windows/TradeFrame.lua
 Windows/Places.lua
 Windows/Minimap.lua
-Windows/Menus.lua
 Windows/Communities.lua
 Windows/Currency.lua
 Windows/WindowKeys.lua
