@@ -29,6 +29,7 @@ Windows/ChatMessages.lua
 Windows/ObjectiveTracker.lua
 Windows/MailFrame.lua
 Windows/FriendsFrame.lua
+Windows/SocialUI.lua
 Windows/QuestLog.lua
 Windows/TrainerFrame.lua
 Windows/TradeFrame.lua

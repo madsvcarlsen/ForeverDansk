@@ -623,6 +623,45 @@ L.RECRUIT_A_FRIEND = { en = "Recruit A Friend", da = "Rekrutter En Ven" }
 L.ADD_FRIEND = { en = "Add Friend", da = "Tilføj Ven" }
 L.SEND_MESSAGE = { en = "Send Message", da = "Send Besked" }
 L.FRIENDS = { en = "Friends", da = "Venner" }
+-- Social window (Friends, Recent Allies, Friend Requests, Ignore List)
+L.SOCIAL_UI_FRIENDS_TAB_NAME = { en = "Friends", da = "Venner", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RECENT_ALLIES_TAB_NAME = { en = "Recent Allies", da = "Nylige Allierede", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIEND_REQUESTS_TAB_NAME = { en = "Friend Requests", da = "Venneanmodninger", by = "claude-opus-5-5" }
+L.SOCIAL_UI_QUICK_JOIN_TAB_NAME = { en = "Quick Join", da = "Hurtig Tilslutning", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RAID_TAB_NAME = { en = "Raid", da = "Togt", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RECRUIT_A_FRIEND_TAB_NAME = { en = "Recruit A Friend", da = "Rekrutter En Ven", by = "claude-opus-5-5" }
+L.SOCIAL_UI_SEARCH_BOX_INSTRUCTIONS = { en = "Search for keywords", da = "Søg efter nøgleord", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FAVORITE_FRIENDS_LIST_HEADER = { en = "Favorites %d/%d", da = "Favoritter %d/%d", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIENDS_LIST_HEADER = { en = "Friends List %d/%d", da = "Venneliste %d/%d", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RECENT_ALLIES_VIEW_HEADER_PINNED = { en = "Pinned %d/%d", da = "Fastgjorte %d/%d", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RECENT_ALLIES_VIEW_HEADER_UNPINNED = { en = "Recent Allies %d/%d", da = "Nylige Allierede %d/%d", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RECENT_ALLIES_VIEW_HEADER_LEGACY_FRIENDS = { en = "Legacy Friends %d/%d", da = "Legacy Venner %d/%d", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIEND_REQUESTS_RECEIVED_HEADER = { en = "Received (%d)", da = "Modtaget (%d)", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIENDS_LIST_ADD_FRIEND_BUTTON_LABEL = { en = "Add New Friend", da = "Tilføj Ny Ven", by = "claude-opus-5-5" }
+L.SOCIAL_UI_RECENT_ALLIES_CARD_LEVEL_DISPLAY_FORMAT = { en = "Lvl %d", da = "Niv. %d", by = "claude-opus-5-5" }
+L.BNET_LAST_ONLINE_TIME = { en = "last online %s ago", da = "sidst online for %s siden", by = "claude-opus-5-5" }
+L.LASTONLINE_SECS = { en = "< a minute", da = "< et minut", by = "claude-opus-5-5" }
+L.LASTONLINE_MINUTES = { en = "%d |4minute:minutes;", da = "%d |4minut:minutter;", by = "claude-opus-5-5" }
+L.LASTONLINE_HOURS = { en = "%d |4hour:hours;", da = "%d |4time:timer;", by = "claude-opus-5-5" }
+L.LASTONLINE_DAYS = { en = "%d |4day:days;", da = "%d |4dag:dage;", by = "claude-opus-5-5" }
+L.LASTONLINE_MONTHS = { en = "%d |4month:months;", da = "%d |4måned:måneder;", by = "claude-opus-5-5" }
+L.LASTONLINE_YEARS = { en = "%d |4year:years;", da = "%d |4år:år;", by = "claude-opus-5-5" }
+L.UNKNOWN = { en = "Unknown", da = "Ukendt", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIEND_REQUESTS_CARD_TITLE_LABEL = { en = "Wants to be your WoW friend", da = "Vil være din WoW-ven", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIEND_REQUESTS_CARD_BATTLE_NET_LABEL = { en = "Wants to be your BattleTag friend", da = "Vil være din BattleTag-ven", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIEND_REQUESTS_CARD_REAL_ID_LABEL = { en = "Wants to be your Real ID friend", da = "Vil være din Real ID-ven", by = "claude-opus-5-5" }
+L.SOCIAL_UI_FRIEND_REQUESTS_CARD_TIMESTAMP_FORMAT = { en = "%s ago", da = "for %s siden", by = "claude-opus-5-5" }
+L.SOCIAL_UI_IGNORE_LIST_TITLE = { en = "Ignore List", da = "Ignoreringsliste", by = "claude-opus-5-5" }
+L.SOCIAL_UI_IGNORE_LIST_IGNORE_HEADER = { en = "Ignored", da = "Ignoreret", by = "claude-opus-5-5" }
+L.SOCIAL_UI_IGNORE_LIST_BATTLE_NET_BLOCK_HEADER = { en = "Blocked", da = "Blokeret", by = "claude-opus-5-5" }
+L.SOCIAL_UI_IGNORE_LIST_BLOCK_BUTTON_LABEL = { en = "Ignore Player", da = "Ignorer Spiller", by = "claude-opus-5-5" }
+L.SOCIAL_UI_IGNORE_LIST_REMOVE_BUTTON_LABEL = { en = "Remove from list", da = "Fjern fra listen", by = "claude-opus-5-5" }
+L.SOCIAL_UI_BATTLENET_BROADCAST_FRAME_HEADER = { en = "Broadcast", da = "Meddelelse", by = "claude-opus-5-5" }
+L.SOCIAL_UI_BATTLENET_BROADCAST_FRAME_PROMPT = { en = "Tell your friends what you're doing", da = "Fortæl dine venner, hvad du laver", by = "claude-opus-5-5" }
+L.SOCIAL_UI_BATTLENET_BROADCAST_UPDATE_BUTTON_LABEL = { en = "Update", da = "Opdater", by = "claude-opus-5-5" }
+L.SOCIAL_UI_BATTLENET_BROADCAST_CANCEL_BUTTON_LABEL = { en = "Cancel", da = "Annuller", by = "claude-opus-5-5" }
+L.SOCIAL_UI_BATTLE_NET_UNAVAILABLE_NOTICE = { en = "Blizzard services are unavailable.", da = "Blizzard-tjenester er utilgængelige.", by = "claude-opus-5-5" }
+L.BATTLENET_UNAVAILABLE = { en = "Blizzard services are unavailable", da = "Blizzard-tjenester er utilgængelige", by = "claude-opus-5-5" }
 
 -- Quest log detail buttons
 L.ABANDON_QUEST_ABBREV = { en = "Abandon", da = "Opgiv" }

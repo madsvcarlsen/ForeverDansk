@@ -134,6 +134,16 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Attachments | Vedhæftninger | |
 | Quest Objectives | Hvervmål | |
 | Recent Allies | Nylige Allierede | |
+| Friend Requests | Venneanmodninger | |
+| Favorites | Favoritter | |
+| Friends List | Venneliste | |
+| Pinned | Fastgjorte | |
+| Legacy Friends | Legacy Venner | |
+| Add New Friend | Tilføj Ny Ven | |
+| Lvl (forkortelse) | Niv. | |
+| last online … ago | sidst online for … siden | |
+| Ignore List / Ignored / Blocked | Ignoreringsliste / Ignoreret / Blokeret | |
+| Broadcast (Battle.net) | Meddelelse | |
 | Track / Untrack | Spor / Stop Sporing | |
 | Train / Training Points | Træn / Træningspoint | |
 | Attack speed | Angrebstempo | |
