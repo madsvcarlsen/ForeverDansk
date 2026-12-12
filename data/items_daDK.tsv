@@ -4336,8 +4336,8 @@
 2/8	Darkblade	Mørkeklinge	claude-haiku-5-5
 4/1	Headdress of the Damned	De Fordømtes Hovedpynt	claude-haiku-5-5
 4/2	Belt of Shadows	Skyggens Bælte	claude-haiku-5-5
-4/0	Highborne Memory Crystal	Højfødt Hukommelseskrystal	claude-haiku-5-5
-4/0	Highborne Research Tablet	Højfødt Forskningstavle	claude-haiku-5-5
+4/0	Highborne Memory Crystal	Højbåren Hukommelseskrystal	madsvcarlsen
+4/0	Highborne Research Tablet	Højbåren Forskningstavle	madsvcarlsen
 4/0	Prelate's Orb	Prælatens Kugle	claude-haiku-5-5
 2/4	Truesong's Hammer	Truesongs Hammer	claude-haiku-5-5
 15/4	Ultralight Goblin Glider	Ultralet Goblinglider	claude-haiku-5-5
@@ -5618,7 +5618,7 @@
 12/0	Message for Elissa Starbreeze	Besked til Elissa Stjernebrise	madsvcarlsen
 12/0	Letter to Delgren	Brev til Delgren	claude-haiku-5-5
 12/0	Lorgalis Manuscript	Lorgalis-manuskript	claude-haiku-5-5
-12/0	Highborne Relic	Højfødt Relikvie	claude-haiku-5-5
+12/0	Highborne Relic	Højbåren Relikvie	madsvcarlsen
 12/0	Glowing Soul Gem	Glødende Sjæleædelsten	claude-haiku-5-5
 15/0	Lucky Charm	Lykkeamulet	claude-haiku-5-5
 12/0	Sealed Letter to Elissa	Forseglet Brev til Elissa	claude-haiku-5-5
@@ -6962,7 +6962,7 @@
 9/3	Schematic: Lovingly Crafted Boomstick	Tegning: Kærligt Håndlavet Haglbøsse	claude-haiku-5-5
 9/3	Schematic: Accurate Scope	Tegning: Præcis Sigtekikkert	claude-haiku-5-5
 9/3	Schematic: Mechanical Dragonling	Tegning: Mekanisk Drageunge	claude-haiku-5-5
-12/0	Sacred Highborne Writings	Hellige Højfødte Skrifter	claude-haiku-5-5
+12/0	Sacred Highborne Writings	Hellige Højbårne Skrifter	madsvcarlsen
 12/0	Arcane Quickener	Arkanfremskynder	claude-haiku-5-5
 15/2	Pet Fish	Kæledyrsfisk	claude-haiku-5-5
 15/2	Pet Stone	Kæledyrssten	claude-haiku-5-5
@@ -10639,7 +10639,7 @@
 12/0	Basket of Hearts	Kurv med Hjerter	claude-haiku-5-5
 12/0	Mana-Siphoning Wand	Manahævende Tryllestav	claude-haiku-5-5
 12/0	Treasure Trowel 3000	Skattespade 3000	claude-haiku-5-5
-12/0	Highborne Treasure Fragment	Højfødt Skattefragment	claude-haiku-5-5
+12/0	Highborne Treasure Fragment	Højbåren Skattefragment	madsvcarlsen
 12/0	Seal of the Warrior	Krigerens Segl	claude-haiku-5-5
 12/0	Seal of the Ranger	Skovløberens Segl	claude-haiku-5-5
 12/0	Seal of the Warden	Vogterens Segl	claude-haiku-5-5
@@ -14406,7 +14406,7 @@
 4/2	Frostsaber Gloves	Frostsabelhandsker	claude-haiku-5-5
 4/3	Heavy Scorpid Helm	Tung Skorpidhjelm	claude-haiku-5-5
 4/0	Councillor's Scepter	Rådmandens Scepter	claude-haiku-5-5
-4/0	Highborne Star	Højfødtes Stjerne	claude-haiku-5-5
+4/0	Highborne Star	Højbårnes Stjerne	madsvcarlsen
 12/0	Encrusted Crystal Fragment	Krystalindkrustet Fragment	claude-haiku-5-5
 4/4	Blessed Plate Leggings	Velsignede Pladebenklæder	claude-haiku-5-5
 4/4	Blessed Plate Belt	Velsignet Pladebælte	claude-haiku-5-5
@@ -19749,15 +19749,15 @@ server	Venomshroud Mantle	Giftslørmantel	claude-haiku-5-5
 server	Venomshroud Leggings	Giftslørbenklæder	claude-haiku-5-5
 server	Venomshroud Silk Robes	Giftslørsilkekåber	claude-haiku-5-5
 server	Venomshroud Belt	Giftslørbælte	claude-haiku-5-5
-server	Highborne Footpads	Højfødte Fodbeskyttere	claude-haiku-5-5
-server	Highborne Bracelets	Højfødte Armbånd	claude-haiku-5-5
-server	Highborne Crown	Højfødt Krone	claude-haiku-5-5
-server	Highborne Cloak	Højfødt Kappe	claude-haiku-5-5
-server	Highborne Gloves	Højfødte Handsker	claude-haiku-5-5
-server	Highborne Pauldrons	Højfødte Skulderstykker	claude-haiku-5-5
-server	Highborne Robes	Højfødte Kåber	claude-haiku-5-5
-server	Highborne Cord	Højfødt Snor	claude-haiku-5-5
-server	Highborne Padded Armor	Højfødt Polstret Rustning	claude-haiku-5-5
+server	Highborne Footpads	Højbårne Fodbeskyttere	madsvcarlsen
+server	Highborne Bracelets	Højbårne Armbånd	madsvcarlsen
+server	Highborne Crown	Højbåren Krone	madsvcarlsen
+server	Highborne Cloak	Højbåren Kappe	madsvcarlsen
+server	Highborne Gloves	Højbårne Handsker	madsvcarlsen
+server	Highborne Pauldrons	Højbårne Skulderstykker	madsvcarlsen
+server	Highborne Robes	Højbårne Kåber	madsvcarlsen
+server	Highborne Cord	Højbåren Snor	madsvcarlsen
+server	Highborne Padded Armor	Højbåren Polstret Rustning	madsvcarlsen
 server	Elunarian Vest	Elunarisk Vest	claude-haiku-5-5
 server	Elunarian Cuffs	Elunariske Manchetter	claude-haiku-5-5
 server	Elunarian Boots	Elunariske Støvler	claude-haiku-5-5
@@ -20120,7 +20120,7 @@ server	Rigid Gloves	Stive Handsker	claude-haiku-5-5
 server	Rigid Shoulders	Stive Skuldre	claude-haiku-5-5
 server	Rigid Leggings	Stive Benklæder	claude-haiku-5-5
 server	Rigid Tunic	Stiv Kjortel	claude-haiku-5-5
-server	Highborne Pants	Højfødte Bukser	claude-haiku-5-5
+server	Highborne Pants	Højbårne Bukser	madsvcarlsen
 server	Robust Girdle	Robust Bælte	claude-haiku-5-5
 server	Robust Boots	Robuste Støvler	claude-haiku-5-5
 server	Robust Bracers	Robuste Armskinner	claude-haiku-5-5

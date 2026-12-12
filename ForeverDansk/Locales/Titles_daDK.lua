@@ -404,7 +404,7 @@ for en, da in pairs({
   ["High Priestess of C'Thun"] = "Ypperstepræstinde for C'Thun",
   ["High Priestess of Elune"] = "Ypperstepræstinde for Elune",
   ["High Thane"] = "Ypperthan",
-  ["Highborne"] = "Højfødt",
+  ["Highborne"] = "Højbåren",
   ["Highlord of the Scarlet Crusade"] = "Højherre af Skarlagenkorstoget",
   ["Hippogryph Master"] = "Hippogrifmester",
   ["Historian of Darkshire"] = "Historiker i Mørkeherred",

@@ -5,7 +5,7 @@ ns.COVERAGE = {
   { "Alt i alt", 109860, 166587 },
   { "Spillets egne data", 64719, 100686 },
   { "Tekst fra serveren", 45141, 65901 },
-  { "Menuer og knapper", 8246, 22389 },
+  { "Menuer og knapper", 8105, 22389 },
   { "Genstande fra serveren", 5568, 5571 },
   { "Genstandsnavne", 16975, 18599 },
   { "Evnebeskrivelser", 8655, 10569 },
@@ -13,5 +13,5 @@ ns.COVERAGE = {
   { "Objekter", 3767, 4118 },
   { "Questtitler", 4643, 4702 },
   { "Questtekster", 5154, 5162 },
-  { "Vendelbomål", 26049, 39406 },
+  { "Vendelbomål", 26050, 39409 },
 }

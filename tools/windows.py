@@ -13,8 +13,8 @@ IDENT = re.compile(r"\b[A-Z][A-Z0-9_]{2,}\b")
 NOT_FRAMES = {"Script", "Include", "Font", "FontFamily", "Texture", "FontString", "Line", "Animations", "Actor", "Scripts", "Binding", "ModifiedClick", "ModifiedClickAction"}
 # Windows that are not hidden in the XML and sit in an addon that is not load-on-demand.
 EXTRA = {"Blizzard_WorldMap": ["WorldMapFrame"], "Blizzard_DamageMeter": ["DamageMeter"]}
-# Tooltips are translated by their own hooks, and these frames show and hide all the time.
-SKIP = re.compile(r"Tooltip|Nameplate|^Compact|ActionButton|^GameMenu|^Minimap|^ChatFrame|^PlayerFrame|^TargetFrame|^FocusFrame")
+# Tooltips are translated by their own hooks, these frames show and hide all the time, and the auction house breaks when its text changes.
+SKIP = re.compile(r"Tooltip|Nameplate|^Compact|ActionButton|^GameMenu|^Minimap|^ChatFrame|^PlayerFrame|^TargetFrame|^FocusFrame|^AuctionHouse")
 
 
 def scan(tags):

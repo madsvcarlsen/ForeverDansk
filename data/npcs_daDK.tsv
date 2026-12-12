@@ -259,7 +259,7 @@ name	Angie Cilas	Angie Cilas	claude-haiku-5-5
 name	Angrun	Angrun	claude-haiku-5-5
 name	Angry Tome	Vred Bog	claude-haiku-5-5
 name	Anguished Dead	Pinede Døde	claude-haiku-5-5
-name	Anguished Highborne	Pinet Højfødt	claude-haiku-5-5
+name	Anguished Highborne	Pinet Højbåren	madsvcarlsen
 name	Angus Hammerhand	Angus Hammerhånd	claude-haiku-5-5
 name	Angus Stern	Angus Stern	claude-haiku-5-5
 name	Anilia	Anilia	claude-haiku-5-5
@@ -1663,7 +1663,7 @@ name	Curly	Curly	claude-haiku-5-5
 name	Cursed Atal'ai	Forbandet Atal'ai	claude-haiku-5-5
 name	Cursed Centaur	Forbandet Kentaur	claude-haiku-5-5
 name	Cursed Darkhound	Forbandet Mørkehund	claude-haiku-5-5
-name	Cursed Highborne	Forbandet Højfødt	claude-haiku-5-5
+name	Cursed Highborne	Forbandet Højbåren	madsvcarlsen
 name	Cursed Mage	Forbandet Magiker	claude-haiku-5-5
 name	Cursed Marine	Forbandet Marinesoldat	claude-haiku-5-5
 name	Cursed Ooze	Forbandet Slam	madsvcarlsen
@@ -3693,9 +3693,9 @@ name	High Priestess Mims	Ypperstepræstinde Mims	claude-haiku-5-5
 name	High Priestess of Thaurissan	Ypperstepræstinde af Thaurissan	claude-haiku-5-5
 name	High Sorcerer Andromath	Storsorcerer Andromath	claude-haiku-5-5
 name	High Tinker Mekkatorque	Overnørkler Mekkatorque	claude-haiku-5-5
-name	Highborne Apparition	Højfødt Åbenbaring	claude-haiku-5-5
-name	Highborne Lichling	Højfødt Lichling	madsvcarlsen
-name	Highborne Summoner	Højfødt Hidkalder	madsvcarlsen
+name	Highborne Apparition	Højbåren Åbenbaring	madsvcarlsen
+name	Highborne Lichling	Højbåren Lichling	madsvcarlsen
+name	Highborne Summoner	Højbåren Hidkalder	madsvcarlsen
 name	Highfeather Maverick	Højfjer Enspænder	claude-haiku-5-5
 name	Highland Fleshstalker	Højlandskødsnigjæger	madsvcarlsen
 name	Highland Horror	Højlandsrædsel	claude-haiku-5-5
@@ -4730,7 +4730,7 @@ name	Lina Stover	Lina Stover	claude-haiku-5-5
 name	Linda Ann Kastinglow	Linda Ann Kastinglow	claude-haiku-5-5
 name	Lindea Rabonne	Lindea Rabonne	claude-haiku-5-5
 name	Lindsay Ashlock	Lindsay Askelås	claude-haiku-5-5
-name	Lingering Highborne	Dvælende Højfødt	claude-haiku-5-5
+name	Lingering Highborne	Dvælende Højbåren	madsvcarlsen
 name	Linken	Linken	claude-haiku-5-5
 name	Linna Bruder	Linna Bruder	claude-haiku-5-5
 name	Linzy Blackbolt	Linzy Sortlyn	claude-haiku-5-5
@@ -6384,7 +6384,7 @@ name	Remains of Trey Lightforge	Rester af Trey Lysesmed	claude-haiku-5-5
 name	Remains of a Paladin	Rester af en Paladin	claude-haiku-5-5
 name	Remen Marcot	Remen Marcot	claude-haiku-5-5
 name	Remi	Remi	claude-haiku-5-5
-name	Remorseful Highborne	Angrende Højfødt	claude-haiku-5-5
+name	Remorseful Highborne	Angrende Højbåren	madsvcarlsen
 name	Remote-Controlled Golem	Fjernstyret Golem	claude-haiku-5-5
 name	Remy "Two Times"	Remy "To Gange"	claude-haiku-5-5
 name	Renalard	Renalard	claude-haiku-5-5
@@ -6566,7 +6566,7 @@ name	Rotting Cadaver	Rådnende Kadaver	claude-haiku-5-5
 name	Rotting Dead	Rådnende Døde	claude-haiku-5-5
 name	Rotting Dwarf Corpse	Rådnende Dværgisk Lig	claude-haiku-5-5
 name	Rotting Ghoul	Rådnende Ghoul	claude-haiku-5-5
-name	Rotting Highborne	Rådnende Højfødt	claude-haiku-5-5
+name	Rotting Highborne	Rådnende Højbåren	madsvcarlsen
 name	Rotting Slime	Rådnende Slim	claude-haiku-5-5
 name	Rotting Sludge	Rådnende Dynd	claude-haiku-5-5
 name	Rotting Worm	Rådnende Orm	claude-haiku-5-5
@@ -7679,7 +7679,7 @@ name	Subjugated Assistant	Underlagt Assistent	claude-haiku-5-5
 name	Subterranean Diemetradon	Underjordisk Dimetrodon	claude-haiku-5-5
 name	Succubus	Sukkubus	claude-haiku-5-5
 name	Succubus Minion	Sukkubushåndlanger	claude-haiku-5-5
-name	Suffering Highborne	Lidende Højfødt	claude-haiku-5-5
+name	Suffering Highborne	Lidende Højbåren	madsvcarlsen
 name	Suffering Victim	Lidende Offer	claude-haiku-5-5
 name	Suffused Treant	Gennemtrængt Treant	claude-haiku-5-5
 name	Sul'lithuz Abomination	Sul'lithuz Afskyelighed	claude-haiku-5-5
@@ -8619,7 +8619,7 @@ name	Wailing Ancestor	Klagende Forfader	claude-haiku-5-5
 name	Wailing Banshee	Klagende Banshee	claude-haiku-5-5
 name	Wailing Death	Klagende Død	claude-haiku-5-5
 name	Wailing Guardsman	Klagende Gardist	claude-haiku-5-5
-name	Wailing Highborne	Klagende Højfødt	claude-haiku-5-5
+name	Wailing Highborne	Klagende Højbåren	madsvcarlsen
 name	Waldor	Waldor	claude-haiku-5-5
 name	Walking Bomb	Vandrende Bombe	claude-haiku-5-5
 name	Wallace the Blind	Wallace den Blinde	claude-haiku-5-5
@@ -8938,7 +8938,7 @@ name	Wretched Lost One	Elendig Fortabt	claude-haiku-5-5
 name	Wretched Zombie	Elendig Zombie	claude-haiku-5-5
 name	Wriggling Slime	Vridende Slim	claude-haiku-5-5
 name	Wrinkle Goodsteel	Wrinkle Godstål	claude-haiku-5-5
-name	Writhing Highborne	Vridende Højfødt	claude-haiku-5-5
+name	Writhing Highborne	Vridende Højbåren	madsvcarlsen
 name	Wu Shen	Wu Shen	claude-haiku-5-5
 name	Wuark	Wuark	claude-haiku-5-5
 name	Wulan	Wulan	claude-haiku-5-5
@@ -11017,7 +11017,7 @@ name	Tiny Snowman	Lille Snemand	claude-haiku-5-5
 name	Tomb Horror	Gravrædsel	claude-haiku-5-5
 name	Tormek Stoneriver	Tormek Stenflod	claude-haiku-5-5
 name	Tortured Drake	Plaget Ungdrage	madsvcarlsen
-name	Tortured Highborne Soul	Plaget Højfødt Sjæl	claude-haiku-5-5
+name	Tortured Highborne Soul	Plaget Højbåren Sjæl	madsvcarlsen
 name	Toxic Slime	Giftslim	claude-haiku-5-5
 name	Toxic Tunnel	Giftig Tunnel	claude-haiku-5-5
 name	Traelion Shadewhisper	Traelion Skyggehvisker	claude-haiku-5-5

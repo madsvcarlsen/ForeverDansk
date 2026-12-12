@@ -5357,6 +5357,7 @@ ns.DIALECT_WORDS = {
   ["Højagtet"] = "Hyjagtet",
   ["Højalfejæger"] = "Hyjalfejæjer",
   ["Højalvens"] = "Hyjalwens",
+  ["Højbårne"] = "Hyjbårne",
   ["Højde"] = "Hyjd",
   ["Højdepunkter"] = "Hyjdpunkter",
   ["Høje"] = "Hyj",

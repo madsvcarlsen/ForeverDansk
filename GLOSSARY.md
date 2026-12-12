@@ -252,6 +252,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Maddened | Vanvittig | Maddened Stag er Vanvittig Hjort; Frenzied og Enraged forbliver Rasende |
 | Reclaimer | Generobrer | Frostwolf Reclaimer er Frostulve Generobrer |
 | Elf | Elver (aldrig alf eller alv) | Blood Elf er Blodelver, High Elf er Højelver, Night Elf er Natelver; flertal elvere |
+| Highborne | Højbåren (de Højbårne, de Højbårnes) | aldrig højfødt |
 | Sprite | Fe (aldrig nisse) | Wind Sprite er Vindfe |
 | Screecher | Skræpper | Ironbeak Screecher er Jernnæbskræpper |
 | Raptor | Rovøgle | Bloodfen Raptor er Blodsump Rovøgle; Raptor Strike er Rovøgleslag |
