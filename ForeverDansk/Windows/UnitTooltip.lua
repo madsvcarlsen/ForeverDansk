@@ -177,15 +177,28 @@ ns.onAddOnLoaded("Blizzard_UnitFrame", function()
   end
 end)
 
--- Objects in the world (signposts, chests, herbs) send their name from the server; line 1 is looked up as a place or item name.
+-- Objects in the world (signposts, chests, herbs) send their name from the server; line 1 is looked up as an object, place or item name.
+-- Later lines such as "Requires Mining" name the skill, spell or item that opens the object.
+local function opener(value)
+  local skill, rank = value:match("^(.-) (%(%d+%))$")
+  local da = ns.SPELL_NAMES[skill or value] or ns.PAGE_TEXT[skill or value] or ns.ITEM_NAMES[skill or value]
+  return da and (rank and da .. " " .. rank or da)
+end
+local requires = ns.translator({ "LOCKED_WITH_SPELL", "LOCKED_WITH_ITEM", "ITEM_REQ_SKILL" }, opener)
+
 if Enum and Enum.TooltipDataType and Enum.TooltipDataType.Object then
   ns.tooltipPostCall(Enum.TooltipDataType.Object, function(tooltip)
     local name = tooltip:GetName()
     if not name or ns.showEnglish() then return end
-    local line = ns.tooltipLines(name)[1]
+    local left = ns.tooltipLines(name)
+    local line = left[1]
     local text = line and line:GetText()
-    if not text or (issecretvalue and issecretvalue(text)) then return end
-    local da = ns.PLACE_NAMES[text] or ns.ITEM_NAMES[text]
-    if da then line:SetText(da) end
+    if text and not (issecretvalue and issecretvalue(text)) then
+      local da = ns.OBJECT_NAMES[text] or ns.PLACE_NAMES[text] or ns.ITEM_NAMES[text]
+      if da then line:SetText(da) end
+    end
+    for i = 2, tooltip.NumLines and tooltip:NumLines() or 1 do
+      if left[i] then requires(left[i]) end
+    end
   end)
 end

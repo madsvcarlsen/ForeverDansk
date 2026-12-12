@@ -1,6 +1,6 @@
 name	Eastern Kingdoms	Østlige Kongeriger	claude-sonnet-5-5
 name	The Barrens	Barlandet	madsvcarlsen
-name	Badlands	Ødlandet	claude-sonnet-5-5
+name	Badlands	Slemmelande	claude-sonnet-5-5
 name	Blasted Lands	De Hærgede Lande	claude-sonnet-5-5
 name	Western Plaguelands	Vestlige Pestlande	claude-sonnet-5-5
 name	Eastern Plaguelands	Østlige Pestlande	claude-sonnet-5-5
@@ -8,7 +8,7 @@ name	The Hinterlands	Baglandet	claude-sonnet-5-5
 name	Searing Gorge	Den Svidende Kløft	claude-sonnet-5-5
 name	Burning Steppes	De Brændende Stepper	claude-sonnet-5-5
 name	Swamp of Sorrows	Sorgernes Sump	claude-sonnet-5-5
-name	Wetlands	Vådområderne	claude-sonnet-5-5
+name	Wetlands	Vådlandene	claude-sonnet-5-5
 name	Darkshore	Mørkekysten	claude-sonnet-5-5
 name	Thousand Needles	Tusind Nåle	claude-sonnet-5-5
 name	Duskwood	Skumringsskoven	claude-sonnet-5-5
@@ -263,7 +263,7 @@ name	Emerald Sanctuary	Smaragdfristedet	claude-haiku-5-5
 name	Eternal Amphitheater	Det Evige Amfiteater	claude-haiku-5-5
 name	Evenshade's Overlook	Evenshades Udsigtspunkt	claude-haiku-5-5
 name	Excavation Site - Bael Modan	Udgravningsstedet – Bael Modan	claude-haiku-5-5
-name	Excavation Site: Wetlands	Udgravningsstedet: Vådområderne	claude-haiku-5-5
+name	Excavation Site: Wetlands	Udgravningsstedet: Vådlandene	claude-haiku-5-5
 name	Fairweather Stables	Godvejrsstalden	claude-haiku-5-5
 name	Falaath Village	Falaath-landsbyen	claude-haiku-5-5
 name	Faldir's Cove	Faldirs Vig	claude-haiku-5-5
@@ -462,7 +462,7 @@ name	Market Street	Markedsgade	claude-haiku-5-5
 name	Marshal's Refuge	Marskalkens Tilflugt	claude-haiku-5-5
 name	Meadowsbrook	Engbæk	claude-haiku-5-5
 name	Menethil Bay	Menethil-bugten	claude-haiku-5-5
-name	Menethil Harbor	Menethil-havnen	claude-haiku-5-5
+name	Menethil Harbor	Menethil Havn	claude-haiku-5-5
 name	Menethil Keep	Menethil Borg	claude-haiku-5-5
 name	Mine	Minen	claude-haiku-5-5
 name	Mines	Minerne	claude-haiku-5-5
@@ -550,8 +550,8 @@ name	Quel'Lithien Lodge	Quel'Lithien-hytten	claude-haiku-5-5
 name	Rage Scar Hold	Raseriarret Fæstning	claude-haiku-5-5
 name	Ragefire Chasm	Raseriildskløften	claude-haiku-5-5
 name	Ranazjar Isle	Ranazjar-øen	claude-haiku-5-5
-name	Raptor Grounds	Raptor-områderne	claude-haiku-5-5
-name	Raptor Ridge	Raptor-grat	claude-haiku-5-5
+name	Raptor Grounds	Rovøgle-områderne	claude-haiku-5-5
+name	Raptor Ridge	Rovøgle-grat	claude-haiku-5-5
 name	Ravaged Caravan	Hærget karavane	claude-haiku-5-5
 name	Ravaged Twilight Camp	Hærget Tusmørke-lejr	claude-haiku-5-5
 name	Raven Hill	Ravnehøj	claude-haiku-5-5
@@ -719,12 +719,12 @@ name	Stonewatch	Stenvagt	claude-haiku-5-5
 name	Stonewatch Falls	Stenvagtvandfaldene	claude-haiku-5-5
 name	Stonewatch Keep	Stenvagtborgen	claude-haiku-5-5
 name	Stonewatch Tower	Stenvagttårnet	claude-haiku-5-5
-name	Stonewrought Dam	Stenformetdæmningen	claude-haiku-5-5
-name	Stonewrought Pass	Stenformetpasset	claude-haiku-5-5
+name	Stonewrought Dam	Den Stenhuggede Dæmning	claude-haiku-5-5
+name	Stonewrought Pass	Det Stenhuggede Pas	claude-haiku-5-5
 name	Storm Cliffs	Stormklipperne	claude-haiku-5-5
-name	Stormpike Graveyard	Stormlansekirkegården	claude-haiku-5-5
+name	Stormpike Graveyard	Stormtindekirkegården	claude-haiku-5-5
 name	Stormrage Barrow Dens	Stormraserigravhøjhulerne	claude-haiku-5-5
-name	Stormwind Harbor	Stormvind-havnen	claude-sonnet-5-5
+name	Stormwind Harbor	Stormvind Havn	claude-sonnet-5-5
 name	Stormwind Mountains	Stormvind-bjergene	claude-sonnet-5-5
 name	Stormwind Stockade	Stormvind-fængslet	claude-sonnet-5-5
 name	Stoutlager Inn	Stærkølskroen	claude-haiku-5-5
@@ -787,9 +787,9 @@ name	The Forgotten Pools	De Glemte Puljer	claude-haiku-5-5
 name	The Gaping Chasm	Den Gabende Afgrund	claude-haiku-5-5
 name	The Golden Plains	De Gyldne Sletter	claude-haiku-5-5
 name	The Great Lift	Storløfteren	claude-haiku-5-5
-name	The Great Sea	Storhavet	claude-haiku-5-5
+name	The Great Sea	Det Mægtige Hav	claude-haiku-5-5
 name	The Green Belt	Det Grønne Bælte	claude-haiku-5-5
-name	The Grizzled Den	Den Gråhårede Hule	claude-haiku-5-5
+name	The Grizzled Den	Den Gråsprængte Hule	claude-haiku-5-5
 name	The Hall of Thanes	Thanernes Sal	claude-haiku-5-5
 name	The Harborage	Den Sikre Havn	claude-haiku-5-5
 name	The Hidden Grove	Den Skjulte Lund	claude-haiku-5-5
@@ -1185,7 +1185,7 @@ name	Chamber of Night	Kammeret for Nat	claude-haiku-5-5
 name	Chamber of Nullification	Kammeret for Annullering	claude-haiku-5-5
 name	Chamber of Prophecy	Kammeret for Profeti	claude-haiku-5-5
 name	Chamber of Rumination	Kammeret for Eftertanke	claude-haiku-5-5
-name	Chamber of Summoning	Kammeret for Tilkaldelse	claude-haiku-5-5
+name	Chamber of Summoning	Kammeret for Hidkaldelse	claude-haiku-5-5
 name	Chamber of Unspoken Pacts	Kammeret for Uudtalte Pagter	claude-haiku-5-5
 name	Chamber of the Aspects	Kammeret for Aspekterne	claude-haiku-5-5
 name	Chamber of the Avatar	Kammeret for Avataren	claude-haiku-5-5
@@ -1656,10 +1656,10 @@ name	Not Used Deadmines	Not Used Dødeminerne	claude-haiku-5-5
 name	Ny'alotha, the Waking City	Ny'alotha, den Vågnende By	claude-haiku-5-5
 name	Observance Hall	Observanssalen	claude-haiku-5-5
 name	Observation Grounds	Observationsområderne	claude-haiku-5-5
-name	Office of Lawyering	Advokatkontoret	claude-haiku-5-5
+name	Office of Lawyering	Advokatkontor	claude-haiku-5-5
 name	Officer Quarters	Officerskvartererne	claude-haiku-5-5
 name	Ohn'ahran Plains	Ohn'ahran-sletterne	claude-haiku-5-5
-name	Old Town	Gamlebyen	claude-haiku-5-5
+name	Old Town	Den Gamle By	claude-haiku-5-5
 name	One More Glass	Et Glas Mere	claude-haiku-5-5
 name	Oneiros	Oneiros	claude-haiku-5-5
 name	Onyxia's Lair UNUSED	Onyxia's Lair UNUSED	claude-haiku-5-5
@@ -1700,8 +1700,8 @@ name	Ragefire Caverns	Raseriildshulerne	claude-haiku-5-5
 name	Ragefire Core	Raseriildskernen	claude-haiku-5-5
 name	Ragnaros' Lair	Ragnaros' rede	claude-haiku-5-5
 name	Rampart of Skulls	Kraniernes Vold	claude-haiku-5-5
-name	Raptor Grounds UNUSED	Raptor Grounds UNUSED	claude-haiku-5-5
-name	Raptor Pens	Raptor-indhegningerne	claude-haiku-5-5
+name	Raptor Grounds UNUSED	Rovøgle Grounds UNUSED	claude-haiku-5-5
+name	Raptor Pens	Rovøgle-indhegningerne	claude-haiku-5-5
 name	Rastari Barracks	Rastari-kasernen	claude-haiku-5-5
 name	Ratchet	Spærhjul	claude-haiku-5-5
 name	Ravaged Crypt	Hærget krypt	claude-haiku-5-5
@@ -1864,7 +1864,7 @@ name	Stormwind Keep	Stormvind Borg	claude-haiku-5-5
 name	Stormwind Vault	Stormvind-hvælvingen	claude-haiku-5-5
 name	Strahnbrad	Strahnbrad	claude-haiku-5-5
 name	Stratholme	Stratholme	claude-haiku-5-5
-name	Summoners' Tomb	Tilkaldernes Grav	claude-haiku-5-5
+name	Summoners' Tomb	Hidkaldernes Grav	claude-haiku-5-5
 name	Sunfury Spire	Solfuriespiret	claude-haiku-5-5
 name	Sunreaver's Sanctuary	Sunreavers helligdom	claude-haiku-5-5
 name	Suramar Underbelly	Suramar-undergrunden	claude-haiku-5-5

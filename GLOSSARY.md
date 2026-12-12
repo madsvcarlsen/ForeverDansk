@@ -114,7 +114,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Stealth | Snigen | |
 | Sting | Brod | |
 | Strength | Styrke | |
-| Summon (undertekst) | Tilkaldelse | |
+| Summon (undertekst) | Hidkaldelse | |
 | Talents | Talenter | |
 | Threat | Trussel | |
 | Tier | Trin | |
@@ -149,7 +149,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Toy Box | Legetøjskiste | |
 | Heirlooms | Arvestykker | |
 | Appearances (Wardrobe) | Udseender | |
-| Summon / Dismiss (ridedyr, kæledyr) | Tilkald / Afvis | |
+| Summon (evner, dæmoner, kæledyr) | Hidkald | Summon Imp er Hidkald Smådjævel |
+| Summon / Dismiss (ridedyr) | Tilkald / Afvis | Summon Warhorse er Tilkald Krigshest |
 | Set / Remove Favorite | Gør til favorit / Fjern favorit | |
 | Collected / Not Collected | Samlet / Ikke samlet | |
 | Apprentice / Journeyman / Expert | Lærling / Svend / Ekspert | håndværksrang, som tysk Lehrling / Geselle / Experte |
@@ -199,7 +200,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Mageweave | Magivævet | Tillægsord: Mageweave Cloth er Magivævet Stof; Red Mageweave Gloves er Røde Magivævede Handsker |
 | Argent Dawn | Sølvdaggryet | Fraktionen; genitiv Sølvdaggryets. Andre Argent-navne forbliver engelske |
 | Lich | Lich (en lich, lichen, lichens) | Væsenet bøjes som navneord: Lichens Pegefinger. Lich King forbliver engelsk |
-| Stalker | Pirsker | Stalker's Leather Belt er Pirskerens Læderbælte |
+| Stalker | Snigjæger | Ridge Stalker er Kamsnigjæger; Deathstalker er Dødssnigjæger |
 | Earthen | Jordisk (jordiske) | Earthen Silk Belt er Jordisk Silkebælte; Earthen Leggings er Jordiske Benklæder |
 | Steamwheedle | Damplok | Wheedle er at lokke: Damplokkartellet, Damplokhavnen, Damploks Nødtjenester |
 | Winterspring | Vinterkilden | I sammensætninger Vinterkilde-: Vinterkildefrostsabel |
@@ -210,12 +211,12 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Barkskin (furbolgstammen) | Barkhud | Barkskin Burrow er Barkhudhulen |
 | Silverwing | Sølvvinge | Silverwing Sentinels er Sølvvinge-skildvagterne |
 | Frostwolf | Frostulve- | Frostwolf Clan er Frostulveklanen; Frostwolf Keep er Frostulveborgen |
-| Stormpike | Stormlanse- | Stormpike Guard er Stormlansegarden. Personnavnet (Vanndar Stormpike) forbliver engelsk |
+| Stormpike | Stormtinde | "pike" er en bjergtop; Stormpike Guard er Stormtindegarden, Vanndar Stormpike er Vanndar Stormtinde |
 | Darkmoon | Mørkemåne- | Darkmoon Faire er Mørkemånemarkedet |
 | Cenarion Scouts | Cenarion-spejderne | |
 | Gnomeregan Exiles | Gnomregans Landflygtige | |
 | Everlook | Evigvagt | Genitiv Evigvagts |
-| Mountaineer (NPC) | Bjergjæger | Ironforge Mountaineer er Jernsmedje Bjergjæger |
+| Mountaineer (NPC) | Fjeldmand | En der kan klare sig i bjergene; Ironforge Mountaineer er Jernsmedje Fjeldmand |
 | Elder | Gamle (personer), Ældre (dyr), Ældste (rådstitler) | Elder Bladeleaf er Gamle Bladeleaf; Elder Crag Boar er Ældre Klippeorne; Elder of the High Order er Ældste af Den Høje Orden |
 | NPC-navne (sted, klan eller folk + rolle) | Navn Rolle, med mellemrum og stort begyndelsesbogstav | Ironforge Guard er Jernsmedje Vagt; Stormwind City Guard er Stormvind Byvagt. Stednavne og løbende tekst bruger bindestreg: Alterac-bjergene |
 | Abomination | Vederstyggelighed | Svøbets sammensyede væsen |
@@ -226,6 +227,39 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Royal Guard, Kingsguard (NPC) | Livgardist | Stormwind Royal Guard er Stormvind Livgardist |
 | Highlord | Højherre | Highlord Bolvar Fordragon er Højherre Bolvar Fordragon |
 | X Keep, X Hold, X Tower (stednavn) | X Borg, X Fæstning, X Tårn | Stormwind Keep er Stormvind Borg; Grommash Hold er Grommash Fæstning; Tower of Azora er Azora Tårn |
+| Burnside | Bækbred | "burn" er skotsk for bæk; Olivia Burnside er Olivia Bækbred |
+| Officer (NPC) | Betjent i byens vagt, ellers Officer | Officer Brady er Betjent Brady; Officer Areyn (PvP) forbliver Officer |
+| Murloc | Murlok | Staves med k som Ork; Murloc Forager er Murloksanker |
+| Trade Supplies | Håndværksforsyninger | "Trade" er fag; General & Trade Supplies er Diverse & Håndværksforsyninger |
+| Fornavne | Dansk stavemåde, samme navn | Eric er Erik, Joseph er Josef, Victor er Viktor; William forbliver William (ikke Vilhelm) |
+| Summoner (NPC) | Hidkalder | Blackrock Summoner er Sortklippe Hidkalder |
+| Broodling | Yngling | Black Broodling er Sort Yngling |
+| Firegut | Ildvom | Firegut Ogre er Ildvom Oger |
+| Ogre | Oger (flertal ogrer) | Firegut Ogre er Ildvom Oger |
+| Worg | Varg | Blackrock Worg er Sortklippe Varg; Ember Worg er Glødevarg |
+| Drake | Ungdrage | Black Drake er Sort Ungdrage; Dragon forbliver Drage |
+| Slayer | Banemand | Blackrock Slayer er Sortklippe Banemand; Killer forbliver Dræber |
+| Web (edderkopper) | Spind | Glassweb Spider er Glasspind Edderkop; Webwood er Spindeskov |
+| Buzzard | Grib | Mesa Buzzard er Mesagrib (amerikansk buzzard er en grib) |
+| Badlands | Slemmelande | |
+| Coyote | Prærieulv | Crag Coyote er Fjeldprærieulv |
+| Grizzled | Gråsprængt | Grizzled Black Bear er Gråsprængt Sortbjørn |
+| Geomancer | Jordbesværger | Bristleback Geomancer er Børsteryg Jordbesværger |
+| Wetlands | Vådlandene | Wetlands Crocolisk er Vådlandskrokolisk |
+| Mongrel | Køter | Riverpaw Mongrel er Flodpote Køter |
+| Leech (edderkop) | Blodsugende | Leech Stalker er Blodsugende Lurer; Mana Leech forbliver Manaigle |
+| Gnoll | Gnol (flertal gnoller) | Mudsnout Gnoll er Mudsnude Gnol |
+| Maddened | Vanvittig | Maddened Stag er Vanvittig Hjort; Frenzied og Enraged forbliver Rasende |
+| Reclaimer | Generobrer | Frostwolf Reclaimer er Frostulve Generobrer |
+| Elf | Elver (aldrig alf eller alv) | Blood Elf er Blodelver, High Elf er Højelver, Night Elf er Natelver; flertal elvere |
+| Sprite | Fe (aldrig nisse) | Wind Sprite er Vindfe |
+| Screecher | Skræpper | Ironbeak Screecher er Jernnæbskræpper |
+| Raptor | Rovøgle | Bloodfen Raptor er Blodsump Rovøgle; Raptor Strike er Rovøgleslag |
+| Forager | Sanker | Bluegill Forager er Blågælle Sanker |
+| Ooze | Slam (intetkøn: et slam) | Tar Ooze er Tjæreslam; Oozeling er Slamling; Slime forbliver Slim |
+| Sentry | Skildvagt | Blackrock Sentry er Sortklippe Skildvagt; Sentinel er også Skildvagt |
+| X Harbor | X Havn | Menethil Harbor er Menethil Havn |
+| Quartermaster | Forsyningsmester | Stormpike Quartermaster er Stormtinde Forsyningsmester |
 | Gadgetzan | Gadgetzan | Forbliver engelsk: gadget er kendt på dansk, og -zan kan ikke oversættes |
 | Leper Gnome | Spedalsk Gnom | Lepra er det medicinske ord; spedalsk er det almindelige |
 | Gnomeregan | Gnomregan | Gnomregans Landflygtige |
@@ -282,7 +316,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Felguard | Fælvagt | |
 | Fel | Fæl | Also in compounds: Fælild, Fæljæger, Fælenergi, Fælvitalitet. English names that stay as written keep Fel. |
 | Avoidance | Undgåelse | Dodge er Undvigelse |
-| Whelpling | Dragehvalp | |
+| Whelp, Whelpling | Dragehvalp | Crimson Whelp er Blodrød Dragehvalp; Pup er hvalp (Varghvalp) |
 | Beacon of Light | Lysets Fyrtårn | |
 | Mangle | Rådbræk | Maul er Lemlæst |
 | Kill Shot | Drabsskud | |
@@ -332,6 +366,6 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Desolace | Ødetrøst | |
 | Ashenvale | Askdal | |
 | The Barrens | Barlandet | De Nordlige/Sydlige Barlande |
-| Guard / Emissary / Crier / Mountaineer (efter sted i NPC-navn) | Vagt / Udsending / Udråber / Bjergjæger | Sted Rolle: Jernsmedje Vagt, Theramore Udsending |
+| Guard / Emissary / Crier / Mountaineer (efter sted i NPC-navn) | Vagt / Udsending / Udråber / Fjeldmand | Sted Rolle: Jernsmedje Vagt, Theramore Udsending |
 | Tabard | Tabard | ikke Våbenkjortel; Fraktionstabard |
 | Damage Done / Healing Done | Skade gjort / Helbredelse gjort | |

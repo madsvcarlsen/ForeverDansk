@@ -336,6 +336,12 @@ SlashCmdList.FOREVERDANSK = function(arg)
     print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect or "rigsdansk") .. ". Skriv /reload for at skifte.")
     return
   end
+  if arg == "forslag" then
+    local list = ForeverDanskDB and ForeverDanskDB.suggestions or {}
+    print(("ForeverDansk: %d forslag"):format(#list))
+    for _, s in ipairs(list) do print(("  %s: %s -> %s"):format(s.en, tostring(s.da), s.suggestion)) end
+    return
+  end
   if arg == "windows" then
     print("ForeverDansk: vinduer")
     if ns.printWindowStatus then ns.printWindowStatus() end

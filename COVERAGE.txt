@@ -9,20 +9,20 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    74328   166587  44.6%
-Client data                                              64214   100686  63.8%
-Server text                                              10114    65901  15.3%
+TOTAL                                                    80775   166587  48.5%
+Client data                                              64717   100686  64.3%
+Server text                                              16058    65901  24.4%
 GlobalStrings in a hooked window                          8246    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              22774    33781  67.4%
+Vendelbomål                                              26014    39340  66.1%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            66738
-  unknown                     33390
+  claude-haiku-5-5            78624
+  unknown                     36654
   madsvcarlsen                  354
   claude-sonnet-5-5             166
-  claude-opus-5-5                60
+  claude-opus-5-5                63
 
 Client data (wago.tools, build 1.60.1.71346)
 Achievement.Description_lang                                 0      321   0.0%             no lookup
@@ -33,7 +33,7 @@ AreaConditionalData.AreaName_lang                            0        2   0.0%  
 AreaPOI.Description_lang                                     0       40   0.0%             no lookup
 AreaPOI.Name_lang                                            0      257   0.0%             no lookup
 AreaPOIState.Description_lang                                0        4   0.0%             no lookup
-AreaTable.AreaName_lang                                   1044     1174  88.9%             
+AreaTable.AreaName_lang                                   1045     1174  89.0%             
 AuctionHouse.Name_lang                                       0        8   0.0%             no lookup
 AvailableSuperDistrict.Description_lang                      0        5   0.0%             no lookup
 AvailableSuperDistrict.DisplayName_lang                      0        6   0.0%             no lookup
@@ -119,7 +119,7 @@ ItemPetFood.Name_lang                                        0        8   0.0%  
 ItemSearchName.Display_lang                                  0     6485   0.0%             no lookup
 ItemSet.Name_lang                                            0      413   0.0%             no lookup
 ItemSparse.Description_lang                               3365     3377  99.6%             
-ItemSparse.Display_lang                                  16589    18599  89.2%             
+ItemSparse.Display_lang                                  16975    18599  91.3%             
 ItemSubClass.DisplayName_lang                               28       86  32.6%             
 ItemSubClass.VerboseName_lang                                8       36  22.2%             
 ItemSubClassMask.Name_lang                                   0        3   0.0%             no lookup
@@ -159,7 +159,7 @@ SkillLine.Description_lang                                  38       42  90.5%
 SkillLine.DisplayName_lang                                  74      134  55.2%             
 SkillLineCategory.Name_lang                                  7        9  77.8%             
 Spell.AuraDescription_lang                                3086     3647  84.6%             
-Spell.Description_lang                                    8539    10569  80.8%             
+Spell.Description_lang                                    8655    10569  81.9%             
 Spell.NameSubtext_lang                                      25       80  31.2%             
 SpellCategory.Name_lang                                      0      269   0.0%             no lookup
 SpellDiminish.Name_lang                                      0       12   0.0%             no lookup
@@ -205,14 +205,14 @@ Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup
 Book.title                                                   0       87   0.0%         87  no lookup
 BroadcastText.text                                           0    11184   0.0%       1601  no lookup
-Creature.name                                             9135    12436  73.5%       9380  
+Creature.name                                            11312    12436  91.0%       9380  
 Creature.title                                             979     1037  94.4%        788  
 Gossip.gossip                                                0     3530   0.0%        908  no lookup
 Gossip.greeting                                              0      273   0.0%        137  no lookup
 Gossip.option                                                0     1131   0.0%        445  no lookup
 Item.name (server only)                                      0     5571   0.0%       5571  no lookup
 MapPin.name                                                  0      242   0.0%          0  no lookup
-Object.name                                                  0     4118   0.0%       2487  no lookup
+Object.name                                               3767     4118  91.5%       2487  
 PetName.part                                                 0      243   0.0%          0  no lookup
 Quest.description                                            0     5162   0.0%       4602  no lookup
 Quest.endText                                                0      192   0.0%          0  no lookup

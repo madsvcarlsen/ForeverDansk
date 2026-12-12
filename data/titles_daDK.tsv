@@ -164,7 +164,7 @@ title	Caller of the North Wind	Kalder af Nordenvinden	claude-haiku-5-5
 title	Camp Trader	Lejrhandler	claude-haiku-5-5
 title	Captain of the Battleguard	Kaptajn for Kampvagten	claude-haiku-5-5
 title	Captain of the Guard	Vagtkaptajn	claude-haiku-5-5
-title	Captain of the Maiden's Virtue	Kaptajn på Maiden's Virtue	claude-haiku-5-5
+title	Captain of the Maiden's Virtue	Kaptajn på Jomfruens Dyd	claude-haiku-5-5
 title	Cartography Supplier	Kartografileverandør	claude-haiku-5-5
 title	Cartography Trainer	Kartografitræner	claude-haiku-5-5
 title	Cat Pet Trainer	Kattekæledyrstræner	claude-haiku-5-5
@@ -236,7 +236,7 @@ title	Darnassus Flight Master	Darnassus-flyvemester	claude-haiku-5-5
 title	Dawn Whisperer	Morgenhvisker	claude-haiku-5-5
 title	Death's Head Captain	Death's Head-kaptajn	claude-haiku-5-5
 title	Death's Head Prophet	Death's Head-profet	claude-haiku-5-5
-title	Deathstalker	Dødspirsker	claude-haiku-5-5
+title	Deathstalker	Dødssnigjæger	claude-haiku-5-5
 title	Defias Kingpin	Defias-storkriminel	claude-haiku-5-5
 title	Defilers Supply Officer	Defilers-forsyningsofficer	claude-haiku-5-5
 title	Demon Master	Dæmonmester	claude-haiku-5-5
@@ -355,7 +355,7 @@ title	Gadgetzan Quartermaster	Gadgetzan-forsyningsmester	madsvcarlsen
 title	Gadgetzan Water Co.	Gadgetzan Water Co.	claude-haiku-5-5
 title	Gardener	Gartner	claude-haiku-5-5
 title	Gelkis Clan Quartermaster	Gelkis-forsyningsmester	madsvcarlsen
-title	General & Trade Supplies	Generelle & Handelsforsyninger	claude-haiku-5-5
+title	General & Trade Supplies	Diverse & Håndværksforsyninger	claude-haiku-5-5
 title	General Goods	Blandede Varer	claude-haiku-5-5
 title	General Goods Merchant	Blandedevarekøbmand	claude-haiku-5-5
 title	General Goods Vendor	Blandedevaresælger	claude-haiku-5-5
@@ -456,8 +456,8 @@ title	Iron Bar Collector	Jernstangsamler	claude-haiku-5-5
 title	Ironforge Brigade Captain	Jernsmedje-brigadekaptajn	claude-haiku-5-5
 title	Ironforge Commendations	Jernsmedje-anerkendelser	claude-haiku-5-5
 title	Ironforge Siege Brigade	Jernsmedje-belejringsbrigade	claude-haiku-5-5
-title	Ironforge Surveyor	Jernsmedje-landmåler	claude-haiku-5-5
-title	Isaac Chan's Companion	Isaac Chans ledsager	claude-haiku-5-5
+title	Ironforge Surveyor	Jernsmedje Landmåler	claude-haiku-5-5
+title	Isaac Chan's Companion	Isak Chans ledsager	claude-haiku-5-5
 title	Jeen'ra's Pet	Jeen'ras kæledyr	claude-haiku-5-5
 title	Jessir's Pet	Jessirs kæledyr	claude-haiku-5-5
 title	Jewelry Vendor	Smykkesælger	claude-haiku-5-5
@@ -599,7 +599,7 @@ title	Morale Officer	Moralofficer	claude-haiku-5-5
 title	Mother of Storms	Stormenes moder	claude-haiku-5-5
 title	Mount Quartermaster	Ridedyrsforsyningsmester	madsvcarlsen
 title	Mount Vendor	Ridedyrssælger	claude-haiku-5-5
-title	Mountaineer's Assistant	Bjergbestigerens assistent	claude-haiku-5-5
+title	Mountaineer's Assistant	Fjeldmandens Assistent	claude-haiku-5-5
 title	Mule Handler	Muldyrsfører	claude-haiku-5-5
 title	Mushroom Farmer	Svampebonde	claude-haiku-5-5
 title	Mushroom Merchant	Svampekøbmand	claude-haiku-5-5
@@ -680,10 +680,10 @@ title	Ram Riding Instructor	Vædderridelærer	claude-haiku-5-5
 title	Ram Riding Trainer	Vædderridetræner	claude-haiku-5-5
 title	Ranged Skills Trainer	Skydevåbenfærdighedstræner	claude-haiku-5-5
 title	Rangers of Thendal Grove	Skovløbere fra Thendal-lunden	claude-haiku-5-5
-title	Raptor Handler	Raptorhåndterer	claude-haiku-5-5
-title	Raptor Pet Trainer	Raptorkæledyrstræner	claude-haiku-5-5
-title	Raptor Riding Trainer	Raptorridetræner	claude-haiku-5-5
-title	Raptor Trainer	Raptortræner	claude-haiku-5-5
+title	Raptor Handler	Rovøglehåndterer	claude-haiku-5-5
+title	Raptor Pet Trainer	Rovøglekæledyrstræner	claude-haiku-5-5
+title	Raptor Riding Trainer	Rovøgleridetræner	claude-haiku-5-5
+title	Raptor Trainer	Rovøgletræner	claude-haiku-5-5
 title	Rare Goods	Sjældne varer	claude-haiku-5-5
 title	Rascal	Slyngel	claude-haiku-5-5
 title	Rat Extermination Specialist	Rotteudryddelsesspecialist	claude-haiku-5-5
@@ -706,7 +706,7 @@ title	Rend Blackhand's Mount	Rend Blackhands mount	claude-haiku-5-5
 title	Repairs	Reparationer	claude-haiku-5-5
 title	Reuse Me	Genbrug Mig	claude-haiku-5-5
 title	Rivern's Guardian	Riverns vogter	claude-haiku-5-5
-title	Roast Raptor Collector	Stegt raptorsamler	claude-haiku-5-5
+title	Roast Raptor Collector	Stegt rovøglesamler	claude-haiku-5-5
 title	Robe Merchant	Kappekøbmand	claude-haiku-5-5
 title	Robe Vendor	Kappesælger	claude-haiku-5-5
 title	Rocket Scientist	Raketforsker	claude-haiku-5-5
@@ -792,10 +792,10 @@ title	Steamwheedle Emergency Services	Damploks Nødtjenester	claude-haiku-5-5
 title	Stonesplinter Chieftain	Stensplinter-høvding	claude-haiku-5-5
 title	Stonesplinter Tribal Shaman	Stensplinter-stammeshaman	claude-haiku-5-5
 title	Stonevault Chieftain	Stenhvælving-høvding	claude-haiku-5-5
-title	Stormpike Captain	Stormlansekaptajn	claude-haiku-5-5
-title	Stormpike General	Stormlansegeneral	claude-haiku-5-5
-title	Stormpike Guard Recruitment Officer	Stormlansegardens rekrutteringsofficer	claude-haiku-5-5
-title	Stormpike Supply Officer	Stormlanseforsyningsofficer	claude-haiku-5-5
+title	Stormpike Captain	Stormtindekaptajn	claude-haiku-5-5
+title	Stormpike General	Stormtindegeneral	claude-haiku-5-5
+title	Stormpike Guard Recruitment Officer	Stormtindegardens rekrutteringsofficer	claude-haiku-5-5
+title	Stormpike Supply Officer	Stormtindeforsyningsofficer	claude-haiku-5-5
 title	Stormwind Census	Stormvind-folketælling	claude-haiku-5-5
 title	Stormwind City Guard	Stormvind-bygarde	claude-haiku-5-5
 title	Stormwind Commendations	Stormvind-anerkendelser	claude-haiku-5-5
@@ -923,7 +923,7 @@ title	Trade Goods	Handelsvarer	claude-haiku-5-5
 title	Trade Goods Supplier	Handelsvareleverandør	claude-haiku-5-5
 title	Trade Goods Supplies	Handelsvareforsyninger	claude-haiku-5-5
 title	Trade Supplier	Handelsleverandør	claude-haiku-5-5
-title	Trade Supplies	Handelsforsyninger	claude-haiku-5-5
+title	Trade Supplies	Håndværksforsyninger	claude-haiku-5-5
 title	Tradesman	Håndværker	claude-haiku-5-5
 title	Tradeswoman	Håndværkerinde	claude-haiku-5-5
 title	Trainer	Træner	claude-haiku-5-5

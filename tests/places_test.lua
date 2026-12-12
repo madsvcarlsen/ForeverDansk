@@ -5,7 +5,7 @@ ZoneTextString, SubZoneTextString, MinimapZoneText = region("Eastern Plaguelands
 FACTION_CONTROLLED_TERRITORY, FACTION_ALLIANCE, SANCTUARY_TERRITORY = "(%s Territory)", "Alliance", "(Sanctuary)"
 PVPInfoTextString, PVPArenaTextString = region("(Alliance Territory)"), region("(Sanctuary)")
 
-client.load("Windows/Places.lua")
+local ns = client.load("Windows/Places.lua")
 client.lastEvent(nil, "ZONE_CHANGED_NEW_AREA")
 assert(ZoneTextString.text == "Østlige Pestlande", ZoneTextString.text)
 assert(PVPInfoTextString.text == "(Alliancens territorie)", PVPInfoTextString.text)
@@ -24,3 +24,6 @@ mapName.text = "Westfall|cffffff00 (10-20)|r"
 mapLabel:EvaluateLabels()
 assert(mapName.text == "Vesterfald|cffffff00 (10-20)|r", mapName.text)
 print("ok places")
+assert(ns.flightName("Southshore, Hillsbrad") == "Sønderstrand, Hillsbrad", tostring(ns.flightName("Southshore, Hillsbrad")))
+assert(ns.flightName("Ironforge, Dun Morogh") == "Jernsmedje, Dun Morogh", tostring(ns.flightName("Ironforge, Dun Morogh")))
+assert(ns.flightName("Nowhere, Noplace") == nil, "an unknown flight point stays English")

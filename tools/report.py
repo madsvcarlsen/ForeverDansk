@@ -379,7 +379,7 @@ def translations():
             if key not in TSV_TABLES and not (key == "NPC_TITLES" and en in tsv_titles):
                 AUTHORS[by] = AUTHORS.get(by, 0) + 1
     texts = set()
-    for name in ("spells", "pages", "items", "places", "titles", "npcs", "itemdesc"):
+    for name in ("spells", "pages", "items", "places", "titles", "npcs", "itemdesc", "objects"):
         for line in open(os.path.join(ROOT, "data", name + "_daDK.tsv"), encoding="utf-8"):
             kind, en, da, by = (line.rstrip("\n").split("\t") + ["", "", "unknown"])[:4]
             if da and da != en:
@@ -392,7 +392,7 @@ def translations():
 # Translations per author, from the "by" field: a model ID, "user", or "unknown". Counted once per translation row.
 AUTHORS = {}
 # Word tables generated from data/*_daDK.tsv; their rows are counted from the TSV, which holds the "by" column.
-TSV_TABLES = {"SPELL_NAMES", "PAGE_TEXT", "ITEM_NAMES", "PLACE_NAMES", "NPC_NAMES", "ITEM_DESCRIPTIONS"}
+TSV_TABLES = {"SPELL_NAMES", "PAGE_TEXT", "ITEM_NAMES", "PLACE_NAMES", "NPC_NAMES", "ITEM_DESCRIPTIONS", "OBJECT_NAMES"}
 
 
 def spell_text(texts):
@@ -516,10 +516,12 @@ def report(build, wanted=None):
             missing_out = missing
     # NPC names that stay English are rows of data/npcs_daDK.tsv whose Danish equals the English.
     npc_rows = {line.split("\t")[1] for line in open(os.path.join(ROOT, "data", "npcs_daDK.tsv"), encoding="utf-8") if "\t" in line}
+    object_rows = {line.split("\t")[1] for line in open(os.path.join(ROOT, "data", "objects_daDK.tsv"), encoding="utf-8") if "\t" in line}
     words = translated[1]
     server_lookups = {
         "Creature.name": lambda text, row: text in words.get("NPC_NAMES", ()) or text in npc_rows,
         "Creature.title": lambda text, row: text in words.get("NPC_TITLES", ()),
+        "Object.name": lambda text, row: text in words.get("OBJECT_NAMES", ()) or text in object_rows,
     }
     newest, commit, server_digest = server_records()
     forever = {k: {normal(t) for t in v} for k, v in server_columns(newest, client_items).items()}

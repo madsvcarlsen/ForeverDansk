@@ -38,3 +38,31 @@ ns.onAddOnLoaded("Blizzard_WorldMap", function()
     end
   end
 end)
+
+-- Flight point names on the flight map tooltip are "Place, Zone"; each part is looked up as a place name.
+local function flightName(text)
+  local da = ns.PLACE_NAMES[text]
+  if da then return da end
+  local place, zone = text:match("^(.-), (.+)$")
+  if not place then return end
+  local dp, dz = ns.PLACE_NAMES[place], ns.PLACE_NAMES[zone]
+  if dp or dz then return (dp or place) .. ", " .. (dz or zone) end
+end
+ns.flightName = flightName
+
+local function flightTooltip()
+  if ns.showEnglish() then return end
+  local line = GameTooltipTextLeft1
+  local text = line and line:GetText()
+  if not text or (issecretvalue and issecretvalue(text)) then return end
+  local da = flightName(text)
+  if da then
+    line:SetText(da)
+    GameTooltip:Show()
+  end
+end
+
+if TaxiNodeOnButtonEnter then hooksecurefunc("TaxiNodeOnButtonEnter", flightTooltip) end
+ns.onAddOnLoaded("Blizzard_FlightMap", function()
+  if FlightMap_FlightPointPinMixin then hooksecurefunc(FlightMap_FlightPointPinMixin, "OnMouseEnter", flightTooltip) end
+end)

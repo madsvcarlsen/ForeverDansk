@@ -4,6 +4,7 @@ local region = client.region
 TOOLTIP_UNIT_LEVEL_RACE_TYPE, UNIT_TYPE_PLUS_LEVEL_TEMPLATE = "Level %s %s (%s)", "Level %d Elite %s"
 CORPSE_TOOLTIP, UNITNAME_TITLE_PET, PLAYER, PVP_ENABLED, CORPSE = "Corpse of %s", "%s's Pet", "Player", "PvP", "Corpse"
 UNITNAME_TITLE_CHARM = "%s's Minion"
+LOCKED_WITH_SPELL = "Requires %s"
 
 local postCall
 local objectCall
@@ -65,11 +66,11 @@ assert(lines[3].text == "PvP")
 lines = show("Courier Hammerfall")
 assert(lines[1].text == "Kurer Hammerfald", lines[1].text)
 lines = show("Ironforge Mountaineer")
-assert(lines[1].text == "Jernsmedje Bjergjæger", lines[1].text)
+assert(lines[1].text == "Jernsmedje Fjeldmand", lines[1].text)
 lines = show("Elder Crag Boar")
 assert(lines[1].text == "Ældre Fjeldorne", lines[1].text)
-lines = show("Elder Bladeleaf")
-assert(lines[1].text == "Gamle Bladeleaf", lines[1].text)
+lines = show("Elder Testname")
+assert(lines[1].text == "Gamle Testname", lines[1].text)
 lines = show("Rabbit")
 assert(lines[1].text == "Kanin", lines[1].text)
 guid = "Player-1"
@@ -136,3 +137,10 @@ print("ok unit tooltip")
 TipTextLeft1.text = "Ironforge"
 objectCall({ GetName = function() return "Tip" end }, {})
 assert(TipTextLeft1.text == "Jernsmedje", TipTextLeft1.text)
+TipTextLeft1.text = "Stormwind Gate"
+objectCall({ GetName = function() return "Tip" end }, {})
+assert(TipTextLeft1.text == "Stormvinds Port", TipTextLeft1.text)
+TipTextLeft2 = TipTextLeft2 or region(nil)
+TipTextLeft1.text, TipTextLeft2.text = "Copper Vein", "Requires Mining"
+objectCall({ GetName = function() return "Tip" end, NumLines = function() return 2 end }, {})
+assert(TipTextLeft2.text == "Kræver Minedrift", TipTextLeft2.text)

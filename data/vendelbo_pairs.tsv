@@ -31,6 +31,7 @@ Din Skyggebolt	Dej Skyggebolt
 Din Skyggeskade	Dej Skyggeskade
 Din Slangebrod	Dej Slangebrod
 Din Smerte	Dej Smerte
+Din Snestorm	Dej Snestorm
 Din Spræt	Dej Spræt
 Din Spøgelsesulv	Dej Spøgelsesulv
 Din Stjerneild	Dej Stjerneild
@@ -143,7 +144,6 @@ Din samlede	Dej samlede
 Din seneste	Dej seneste
 Din sjæl	Dej sjæl
 Din slagmark	Dej slagmark
-Din slimling	Dej slimling
 Din specialisering	Dej specialisering
 Din spilkonto	Dej spilkonto
 Din spilletid	Dej spilletid
@@ -409,6 +409,7 @@ din egen gruppe	dej egen gruppe
 din egen ordre	dej egen ordre
 din egen personlige	dej egen personlige
 din egen spillerramme	dej egen spillerramme
+din egen underskrift	dej egen underskrift
 din eksisterende	dej eksisterende
 din energi	dej energi
 din erfaringsbjælke	dej erfaringsbjælke
@@ -580,6 +581,7 @@ din nærkamps	dej nærkamps
 din nærkampsskade	dej nærkampsskade
 din nærmeste	dej nærmeste
 din næste	dej næste
+din nøglering	dej nøglering
 din nøglesten	dej nøglesten
 din offentlige	dej offentlige
 din oldemors	dej oldemors
@@ -690,7 +692,6 @@ din tavsliste	dej tavsliste
 din tid	dej tid
 din tigerunge	dej tigerunge
 din tildelte	dej tildelte
-din tilkaldte	dej tilkaldte
 din tilmelding	dej tilmelding
 din tilstedeværelse	dej tilstedeværelse
 din togt	dej togt
@@ -728,7 +729,6 @@ din våbenekspertise	dej våbenekspertise
 din våbenskade	dej våbenskade
 din væbner	dej væbner
 din webbrowser	dej webbrowser
-din worghvalp	dej worghvalp
 din yderste	dej yderste
 din yndlings	dej yndlings
 din yndlingshistorie	dej yndlingshistorie
@@ -739,12 +739,14 @@ din ækle	dej ækle
 din ære	dej ære
 din ønskede	dej ønskede
 en Alliance	jej Alliance
+en Anden	jej Anden
 en Arcanite	jej Arcanite
 en Argent	jej Argent
 en Arnesten	jej Arnesten
 en Battle	jej Battle
 en Blizzard	jej Blizzard
 en Discord	jej Discord
+en Drik	jej Drik
 en Dæmon	jej Dæmon
 en Ed	jæn Ed
 en Foryngelse	jej Foryngelse
@@ -752,12 +754,17 @@ en Frostbolt	jej Frostbolt
 en Furbolg	jej Furbolg
 en Genstand	jej Genstand
 en Ghoul	jej Ghoul
+en Hammer af	jej Hammer af
 en Hammer of	jej Hammer of
 en Helbredende	jej Helbredende
+en Hjelm	jæn Hjelm
 en Hot Rod	jej Hot Rod
+en Højeste	jej Højeste
 en Ildnova	jej Ildnova
 en Iron	jej Iron
 en Jubling	jej Jubling
+en Kappe fra	jej Kappe fra
+en Kugle	jæn Kugle
 en Livssten	jej Livssten
 en Loa	jej Loa
 en Luftspejling	jej Luftspejling
@@ -781,6 +788,7 @@ en Sukkubus	jej Sukkubus
 en Sviende	jej Sviende
 en Timerunner	jej Timerunner
 en Trolddomssten	jej Trolddomssten
+en Udforskersmådjævel	jej Udforskersmådjævel
 en Velsignelse	jej Velsignelse
 en Wind	jej Wind
 en World	jej World
@@ -818,6 +826,7 @@ en egen nedkøling	jej egen nedkøling
 en eksisterende	jej eksisterende
 en eller anden	jej eller anden
 en evne	jej evne
+en fart	jæn fart
 en fejl	jej fejl
 en figur	jej figur
 en finte	jæn finte
@@ -849,6 +858,7 @@ en helbredende	jej helbredende
 en helt	jej helt
 en henvendelse	jej henvendelse
 en himmelridnings	jej himmelridnings
+en hjelm	jæn hjelm
 en hurtig mulighed	jæn hurtig mulighed
 en hurtigere	jej hurtigere
 en hvervgiver	jej hvervgiver
@@ -864,6 +874,7 @@ en instans	jej instans
 en instansgruppe	jej instansgruppe
 en invitation	jej invitation
 en kamp	jej kamp
+en kappe af	jej kappe af
 en kappe med	jej kappe med
 en karakter	jej karakter
 en karakterboost	jej karakterboost
@@ -917,6 +928,7 @@ en rang	jej rang
 en rapport	jej rapport
 en rating	jej rating
 en reagenstaske	jej reagenstaske
+en regn	jej regn
 en ressource	jej ressource
 en retning	jej retning
 en robot	jej robot
@@ -924,14 +936,17 @@ en rolle	jej rolle
 en rune	jej rune
 en salve	jej salve
 en samling	jej samling
+en sejr	jej sejr
 en server	jej server
 en skadende	jej skadende
 en skadestrolddom	jæn skadestrolddom
+en skal	jej skal
 en skyggebolt	jej skyggebolt
 en slagmark	jej slagmark
 en slange	jej slange
 en smedje	jej smedje
 en snemand	jej snemand
+en snestorm	jej snestorm
 en specialisering	jej specialisering
 en spiller	jej spiller
 en startoplevelse	jej startoplevelse
@@ -946,12 +961,14 @@ en taske	jej taske
 en tast	jej tast
 en tid	jej tid
 en tidsgrænse	jæn tidsgrænse
+en til	jej til
 en tjener	jej tjener
 en togt	jej togt
 en togtgruppe	jej togtgruppe
 en trolddom	jæn trolddom
 en trussel	jej trussel
 en udøde	jej udøde
+en underskrift	jej underskrift
 en undersøgelse	jej undersøgelse
 en vagt	jej vagt
 en ved	jej ved
@@ -965,6 +982,7 @@ en øl	jej øl
 min angriber	mej angriber
 min billet	mej billet
 min dybeste	mej dybeste
+min far tilbage	mej far tilbage
 min fjende	mej fjende
 min genopladning	mej genopladning
 min gruppe	mej gruppe
@@ -979,6 +997,7 @@ min rammeportræt	mej rammeportræt
 min ryg	mej ryg
 min side	mej side
 min tilbage	mej tilbage
+min vrede	mej vrede
 min øl	mej øl
 sin Discord	sej Discord
 sin Energipris	sej Energipris

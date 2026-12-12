@@ -22,6 +22,8 @@ COLUMNS = {
     "CurrencyTypes.Description_lang": "ID",
     "Faction.Name_lang": "ID",
     "ItemSparse.Description_lang": "ID",
+    "ItemSparse.Display_lang": "ID",
+    "Spell.Description_lang": "ID",
 }
 
 
