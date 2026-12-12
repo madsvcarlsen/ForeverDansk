@@ -200,7 +200,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Mageweave | Magivævet | Tillægsord: Mageweave Cloth er Magivævet Stof; Red Mageweave Gloves er Røde Magivævede Handsker |
 | Argent Dawn | Sølvdaggryet | Fraktionen; genitiv Sølvdaggryets. Andre Argent-navne forbliver engelske |
 | Lich | Lich (en lich, lichen, lichens) | Væsenet bøjes som navneord: Lichens Pegefinger. Lich King forbliver engelsk |
-| Stalker | Snigjæger | Ridge Stalker er Kamsnigjæger; Deathstalker er Dødssnigjæger |
+| Stalker | Snigjæger | Ridge Stalker er Kamsnigjæger; Deathstalker er Dødsjæger |
 | Earthen | Jordisk (jordiske) | Earthen Silk Belt er Jordisk Silkebælte; Earthen Leggings er Jordiske Benklæder |
 | Steamwheedle | Damplok | Wheedle er at lokke: Damplokkartellet, Damplokhavnen, Damploks Nødtjenester |
 | Winterspring | Vinterkilden | I sammensætninger Vinterkilde-: Vinterkildefrostsabel |
@@ -260,6 +260,16 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Sentry | Skildvagt | Blackrock Sentry er Sortklippe Skildvagt; Sentinel er også Skildvagt |
 | X Harbor | X Havn | Menethil Harbor er Menethil Havn |
 | Quartermaster | Forsyningsmester | Stormpike Quartermaster er Stormtinde Forsyningsmester |
+| Hillsbrad | Bakkebred | Hillsbrad Foothills er Bakkebred-forbjergene |
+| X Visitor Center | X Besøgscenter | Dalaran Visitor Center er Dalaran Besøgscenter |
+| Archmage | Ærkemager | Archmage Ansirem er Ærkemager Ansirem |
+| Ae i opfundne navne | Æ | Aemara er Æmara, Aelthalyste er Ælthalyste |
+| Scorch (i navne) | svid | Darthalia Ebonscorch er Darthalia Ebensvid |
+| Animated | Levendegjort | Animated Broom er Levendegjort Kost |
+| Creeper | Kryber | Moss Creeper er Moskryber; Fen Creeper er Mosekryber |
+| Pyrewood Village | Bållund Landsby | -wood kan være -lund |
+| Moonrage | Månegal | Moonrage Bloodhowler er Månegal Blodhyler |
+| X the Y (navneord) | Y-en X | Kirtonos the Herald er Herolden Kirtonos; med tillægsord bliver navnet stående først: Aggor den Unge |
 | Gadgetzan | Gadgetzan | Forbliver engelsk: gadget er kendt på dansk, og -zan kan ikke oversættes |
 | Leper Gnome | Spedalsk Gnom | Lepra er det medicinske ord; spedalsk er det almindelige |
 | Gnomeregan | Gnomregan | Gnomregans Landflygtige |

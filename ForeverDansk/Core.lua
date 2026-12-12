@@ -228,6 +228,7 @@ end
 
 -- Holding Alt shows a tooltip's English original.
 function ns.showEnglish()
+  if ForeverDanskDB and ForeverDanskDB.altToggle == false then return false end
   return IsAltKeyDown ~= nil and IsAltKeyDown()
 end
 
@@ -334,6 +335,10 @@ SlashCmdList.FOREVERDANSK = function(arg)
       return
     end
     print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect or "rigsdansk") .. ". Skriv /reload for at skifte.")
+    return
+  end
+  if arg == "indstillinger" then
+    if ns.optionsCategory then Settings.OpenToCategory(ns.optionsCategory:GetID()) end
     return
   end
   if arg == "forslag" then

@@ -10,8 +10,17 @@ end
 -- The line under the zone name when it is shown: "(Alliance Territory)", "(Sanctuary)" and the like.
 local TERRITORY_KEYS = { "FACTION_CONTROLLED_TERRITORY", "CONTESTED_TERRITORY", "SANCTUARY_TERRITORY", "FREE_FOR_ALL_TERRITORY",
   "COMBAT_ZONE", "FACTION_ALLIANCE", "FACTION_HORDE" }
+frame:RegisterEvent("MODIFIER_STATE_CHANGED")
 local territory
-frame:SetScript("OnEvent", function()
+frame:SetScript("OnEvent", function(_, event, key)
+  -- Alt shows the English name on the minimap and switches back when released.
+  if event == "MODIFIER_STATE_CHANGED" then
+    if key ~= "LALT" and key ~= "RALT" or not MinimapZoneText or not GetMinimapZoneText then return end
+    local en = GetMinimapZoneText()
+    if not en or (issecretvalue and issecretvalue(en)) then return end
+    MinimapZoneText:SetText(ns.showEnglish() and en or ns.PLACE_NAMES[en] or en)
+    return
+  end
   for _, name in ipairs(TEXTS) do
     local region = _G[name]
     if region then ns.translate(region, ns.PLACE_NAMES) end

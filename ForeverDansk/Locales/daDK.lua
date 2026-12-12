@@ -232,7 +232,7 @@ ns.NPC_RANKS = {
   ["Deputy"] = "Vicesherif",
   ["Mayor"] = "Borgmester",
   ["Magistrate"] = "Magistrat",
-  ["Archmage"] = "Ærkemagiker",
+  ["Archmage"] = "Ærkemager",
   ["Warlord"] = "Krigsherre",
   ["Overseer"] = "Opsynsmand",
   ["Foreman"] = "Formand",
@@ -364,7 +364,7 @@ L.ITEM_UNIQUE = { en = "Unique", da = "Unik" }
 L.ITEM_UNIQUE_MULTIPLE = { en = "Unique (%d)", da = "Unik (%d)" }
 L.ITEM_UNIQUE_EQUIPPABLE = { en = "Unique-Equipped", da = "Unik-Påtaget" }
 L.ITEM_CONJURED = { en = "Conjured Item", da = "Fremmanet Genstand" }
-L.ITEM_STARTS_QUEST = { en = "This Item Begins a Quest", da = "Denne Genstand Begynder et Hverv" }
+L.ITEM_STARTS_QUEST = { en = "This Item Begins a Quest", da = "Denne Genstand Starter et Hverv" }
 L.ITEM_READABLE = { en = "<Right Click to Read>", da = "<Højreklik for at Læse>" }
 L.ITEM_OPENABLE = { en = "<Right Click to Open>", da = "<Højreklik for at Åbne>" }
 L.ITEM_UNSELLABLE = { en = "No sell price", da = "Kan ikke sælges" }
@@ -992,7 +992,7 @@ L.UNCHECK_ALL = { en = "Uncheck All", da = "Fravælg alle", by = "claude-sonnet-
 L.EXPANSION_FILTER_TEXT = { en = "Expansion", da = "Udvidelse", by = "claude-sonnet-5-5" }
 L.UPGRADE = { en = "Upgrade", da = "Opgrader", by = "claude-sonnet-5-5" }
 L.MOUNT = { en = "Mount", da = "Sadl op", by = "madsvcarlsen" }
-L.SUMMON = { en = "Summon", da = "Hidkald", by = "claude-sonnet-5-5" }
+L.SUMMON = { en = "Summon", da = "Hidkald", by = "madsvcarlsen" }
 L.PET_DISMISS = { en = "Dismiss", da = "Afvis", by = "claude-sonnet-5-5" }
 L.MOUNT_SUMMON_TOOLTIP = { en = "Summons or dismisses your selected mount.", da = "Tilkalder eller afviser din valgte mount.", by = "madsvcarlsen" }
 L.MOUNT_UNWRAP_TOOLTIP = { en = "Open to receive your new mount.", da = "Åbn for at få din nye mount.", by = "madsvcarlsen" }
@@ -1007,8 +1007,8 @@ L.MOUNT_JOURNAL_PLAYER = { en = "Show Character", da = "Vis karakter", by = "cla
 L.MOUNT_JOURNAL_SUMMON_RANDOM_FAVORITE_MOUNT = { en = "Summon Random\nFavorite Mount", da = "Tilkald tilfældigt\nfavorit-mount", by = "madsvcarlsen" }
 L.TOTAL_MOUNTS = { en = "Total Mounts", da = "Mounts i alt", by = "madsvcarlsen" }
 L.ERR_NO_RIDING_SKILL = { en = "You can learn riding and obtain a mount from your riding trainer at level 10", da = "Du kan lære at ride og få en mount hos din ridelærer på niveau 10", by = "madsvcarlsen" }
-L.BATTLE_PET_SUMMON = { en = "Summon", da = "Hidkald", by = "claude-sonnet-5-5" }
-L.BATTLE_PETS_SUMMON_TOOLTIP = { en = "Summons or dismisses your selected pet.", da = "Hidkalder eller afviser dit valgte kæledyr.", by = "claude-sonnet-5-5" }
+L.BATTLE_PET_SUMMON = { en = "Summon", da = "Hidkald", by = "madsvcarlsen" }
+L.BATTLE_PETS_SUMMON_TOOLTIP = { en = "Summons or dismisses your selected pet.", da = "Hidkalder eller afviser dit valgte kæledyr.", by = "madsvcarlsen" }
 L.BATTLE_PETS_UNWRAP_TOOLTIP = { en = "Open to receive your new pet.", da = "Åbn for at få dit nye kæledyr.", by = "claude-sonnet-5-5" }
 L.BATTLE_PET_FAVORITE = { en = "Set Favorite", da = "Gør til favorit", by = "claude-sonnet-5-5" }
 L.BATTLE_PET_UNFAVORITE = { en = "Remove Favorite", da = "Fjern favorit", by = "claude-sonnet-5-5" }
@@ -1017,7 +1017,7 @@ L.BATTLE_PET_RELEASE = { en = "Release", da = "Slip fri", by = "claude-sonnet-5-
 L.BATTLE_PETS_TOTAL_PETS = { en = "Total Pets", da = "Kæledyr i alt", by = "claude-sonnet-5-5" }
 L.BATTLE_PETS_TOTAL_PETS_TOOLTIP = { en = "Total number of pets owned.", da = "Det samlede antal kæledyr, du ejer.", by = "claude-sonnet-5-5" }
 L.PET_JOURNAL_CARD_NAME_DEFAULT = { en = "Select a pet from the list on the left.", da = "Vælg et kæledyr på listen til venstre.", by = "claude-sonnet-5-5" }
-L.PET_JOURNAL_SUMMON_RANDOM_FAVORITE_PET = { en = "Summon Random\nFavorite Pet", da = "Hidkald tilfældigt\nfavoritkæledyr", by = "claude-sonnet-5-5" }
+L.PET_JOURNAL_SUMMON_RANDOM_FAVORITE_PET = { en = "Summon Random\nFavorite Pet", da = "Hidkald tilfældigt\nfavoritkæledyr", by = "madsvcarlsen" }
 L.PET_JOURNAL_FILTER_USABLE_ONLY = { en = "Usable Only", da = "Kun brugbare", by = "claude-sonnet-5-5" }
 L.PET_JOURNAL_READONLY = { en = "Locked", da = "Låst", by = "claude-sonnet-5-5" }
 L.TOTAL_TOYS = { en = "Total Toys", da = "Legetøj i alt", by = "claude-sonnet-5-5" }
@@ -2286,7 +2286,7 @@ L.VOICEMACRO_10_Ta_0_FEMALE = { en = "Fire away!", da = "Skyd løs!", by = "clau
 L.VOICEMACRO_0_Gn_1 = { en = "Please, help me!", da = "Hjælp mig, tak!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_1_Gn_0 = { en = "Danger approaches!", da = "Fare nærmer sig!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_2_Gn_0 = { en = "Get 'em!", da = "Få fat i dem!", by = "claude-haiku-5-5" }
-L.VOICEMACRO_2_Gn_2 = { en = "For Gnomeregan!", da = "For Gnomregan!", by = "claude-haiku-5-5" }
+L.VOICEMACRO_2_Gn_2 = { en = "For Gnomeregan!", da = "For Gnomregan!", by = "madsvcarlsen" }
 L.VOICEMACRO_3_Gn_2 = { en = "Retreat!", da = "Træk jer tilbage!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_5_Gn_0 = { en = "I need some mana!", da = "Jeg har brug for lidt mana!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_6_Gn_0 = { en = "I'll lead the way.", da = "Jeg viser vejen.", by = "claude-haiku-5-5" }
@@ -2332,7 +2332,7 @@ L.SLASH_CAST1 = { en = "/cast", da = "/cast", by = "claude-haiku-5-5" }
 L.SLASH_CAST2 = { en = "/spell", da = "/spell", by = "claude-haiku-5-5" }
 L.MACRO_HELP_TEXT_LINE1 = { en = "Macro Help:", da = "Makrohjælp:", by = "claude-haiku-5-5" }
 L.MACROFRAME_CHAR_LIMIT = { en = "%d/255 Characters Used", da = "%d/255 tegn brugt", by = "claude-haiku-5-5" }
-L.PETTAME_ANOTHERSUMMONACTIVE = { en = "You have an active summon already", da = "Du har allerede en aktiv hidkaldelse", by = "claude-haiku-5-5" }
+L.PETTAME_ANOTHERSUMMONACTIVE = { en = "You have an active summon already", da = "Du har allerede en aktiv hidkaldelse", by = "madsvcarlsen" }
 L.ERR_DISMOUNT_NOTYOURPET = { en = "INTERNAL ERROR, DISMOUNTING A NON-PET", da = "INTERN FEJL, AFSTIGNING FRA ET IKKE-KÆLEDYR", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_NOT_TRADEABLE = { en = "You can only use this on an object you own", da = "Du kan kun bruge dette på et objekt, du ejer.", by = "claude-haiku-5-5" }
 L.SLASH_CHAT_ANNOUNCE3 = { en = "/announce", da = "/announce", by = "claude-haiku-5-5" }
@@ -2373,7 +2373,7 @@ L.SPELL_FAILED_MOVING = { en = "Can't do that while moving", da = "Du kan ikke g
 L.SPELL_FAILED_SPELL_LEARNED = { en = "You have already learned the spell", da = "Du har allerede lært trolddommen", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_TRY_AGAIN = { en = "Failed attempt", da = "Mislykket forsøg", by = "claude-haiku-5-5" }
 L.PETTAME_TOOMANY = { en = "You have too many pets already", da = "Du har allerede for mange kæledyr", by = "claude-haiku-5-5" }
-L.PETTAME_NOPETAVAILABLE = { en = "You do not have a pet to summon", da = "Du har ikke et kæledyr at hidkalde", by = "claude-haiku-5-5" }
+L.PETTAME_NOPETAVAILABLE = { en = "You do not have a pet to summon", da = "Du har ikke et kæledyr at hidkalde", by = "madsvcarlsen" }
 L.QUEST_MONSTERS_KILLED = { en = "%2$d/%3$d %1$s slain", da = "%2$d/%3$d %1$s dræbt", by = "claude-haiku-5-5" }
 L.VOICEMACRO_5_Or_0 = { en = "I need mana!", da = "Jeg har brug for mana!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_1_Or_1_FEMALE = { en = "Incoming!", da = "Der kommer en!", by = "claude-haiku-5-5" }
@@ -2730,7 +2730,7 @@ L.COMBAT_LOG = { en = "Combat Log", da = "Kamplog", by = "claude-haiku-5-5" }
 L.CHAT_MONSTER_WHISPER_GET = { en = "%s whispers:\\32", da = "%s hvisker:\\32", by = "claude-haiku-5-5" }
 L.TOOLTIP_TALENT_PREREQ = { en = "Requires %1$d |4point:points; in %2$s", da = "Kræver %1$d |4point:point; i %2$s", by = "claude-haiku-5-5" }
 L.GUILD_INVITATION = { en = "invites you to join the guild:", da = "inviterer dig til at blive medlem af laug:", by = "claude-haiku-5-5" }
-L.ABANDON_PET = { en = "Are you sure you want to permanently release your pet? You will never be able to summon this pet again.", da = "Er du sikker på, at du permanent vil frigive dit kæledyr? Du vil aldrig kunne hidkalde dette kæledyr igen.", by = "claude-haiku-5-5" }
+L.ABANDON_PET = { en = "Are you sure you want to permanently release your pet? You will never be able to summon this pet again.", da = "Er du sikker på, at du permanent vil frigive dit kæledyr? Du vil aldrig kunne hidkalde dette kæledyr igen.", by = "madsvcarlsen" }
 L.POTION_TIMER = { en = "You can't do that yet.", da = "Du kan ikke gøre det endnu.", by = "claude-haiku-5-5" }
 L.AGILITY_COLON = { en = "Agility:", da = "Adræthed:", by = "claude-haiku-5-5" }
 L.ERR_AUCTION_BID_PLACED = { en = "Bid accepted.", da = "Bud accepteret.", by = "claude-haiku-5-5" }
@@ -3400,7 +3400,7 @@ L.VOICEMACRO_10_Ta_0 = { en = "Unleash your fury!", da = "Slip din vrede løs!",
 L.VOICEMACRO_0_Ta_1_FEMALE = { en = "Help!", da = "Hjælp!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_7_Ta_0_FEMALE = { en = "Rest your haunches.", da = "Sæt dig ned og hvil dig.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_4_Gn_1 = { en = "Help me attack over here!", da = "Hjælp mig med at angribe herovre!", by = "claude-haiku-5-5" }
-L.VOICEMACRO_2_Gn_0_FEMALE = { en = "For Gnomeregan!", da = "For Gnomregan!", by = "claude-haiku-5-5" }
+L.VOICEMACRO_2_Gn_0_FEMALE = { en = "For Gnomeregan!", da = "For Gnomregan!", by = "madsvcarlsen" }
 L.VOICEMACRO_8_Gn_1_FEMALE = { en = "Would you please heal me?", da = "Vil du venligst helbrede mig?", by = "claude-haiku-5-5" }
 L.VOICEMACRO_7_Tr_0 = { en = "You stay here.", da = "Du bliver her.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_2_Tr_1_FEMALE = { en = "We bring the pain to them!", da = "Vi bringer smerten til dem!", by = "claude-haiku-5-5" }
@@ -3655,10 +3655,10 @@ L.PVP_RANK_17_0 = { en = "Warlord", da = "Krigsherre", by = "claude-haiku-5-5" }
 L.PVP_RANK_18_0 = { en = "High Warlord", da = "Overkrigsherre", by = "claude-haiku-5-5" }
 L.PVP_RANK_18_1 = { en = "Grand Marshal", da = "Storfeltmarskal", by = "claude-haiku-5-5" }
 L.PVP_RANK_18_1_FEMALE = { en = "Grand Marshal", da = "Storfeltmarskal", by = "claude-haiku-5-5" }
-L.PVP_MEDAL1 = { en = "Protector of Stormwind", da = "Beskytter af Stormvind", by = "claude-haiku-5-5" }
+L.PVP_MEDAL1 = { en = "Protector of Stormwind", da = "Beskytter af Stormvind", by = "madsvcarlsen" }
 L.PVP_MEDAL4 = { en = "High Sentinel of Darnassus", da = "Højsentinel af Darnassus", by = "claude-haiku-5-5" }
-L.PVP_MEDAL5 = { en = "Deathlord of the Undercity", da = "Dødsherre af Underbyen", by = "claude-haiku-5-5" }
-L.PVP_MEDAL7 = { en = "Avenger of Gnomeregan", da = "Hævner af Gnomregan", by = "claude-haiku-5-5" }
+L.PVP_MEDAL5 = { en = "Deathlord of the Undercity", da = "Dødsherre af Underbyen", by = "madsvcarlsen" }
+L.PVP_MEDAL7 = { en = "Avenger of Gnomeregan", da = "Hævner af Gnomregan", by = "madsvcarlsen" }
 L.VOICEMACRO_12_Hu_1 = { en = "Good tidings.", da = "Gode tidender.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_12_Hu_2 = { en = "Hail.", da = "Vær hilset.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_13_Hu_1 = { en = "Till we meet again.", da = "Vi ses igen.", by = "claude-haiku-5-5" }
@@ -3968,7 +3968,7 @@ L.VOICEMACRO_18_Ni_0_FEMALE = { en = "Congratulations.", da = "Tillykke.", by = 
 L.VOICEMACRO_18_Ni_1_FEMALE = { en = "Well done.", da = "Godt gjort.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_18_Ni_2_FEMALE = { en = "Excellent.", da = "Udmærket.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Ni_0_FEMALE = { en = "You know I have to keep moving at night or I'll disappear.", da = "Jeg må hele tiden være i bevægelse om natten, ellers forsvinder jeg.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_20_Ni_3_FEMALE = { en = "I think that guys just use the Emerald Dream as an excuse to avoid calling me back.", da = "Jeg tror, at fyrene bare bruger Den Smaragdgrønne Drøm som en undskyldning for ikke at ringe tilbage til mig.", by = "claude-haiku-5-5" }
+L.VOICEMACRO_20_Ni_3_FEMALE = { en = "I think that guys just use the Emerald Dream as an excuse to avoid calling me back.", da = "Jeg tror, at fyrene bare bruger Den Smaragdgrønne Drøm som en undskyldning for ikke at ringe tilbage til mig.", by = "madsvcarlsen" }
 L.VOICEMACRO_12_Sc_0 = { en = "Hello.", da = "Hej.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_12_Sc_1 = { en = "Hi, there.", da = "Hej der.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_12_Sc_2 = { en = "Greetings.", da = "Vær hilset.", by = "claude-haiku-5-5" }
@@ -4200,7 +4200,7 @@ L.VOICEMACRO_13_Dw_0 = { en = "Farewell.", da = "Farvel.", by = "claude-haiku-5-
 L.VOICEMACRO_13_Dw_2 = { en = "See you.", da = "Vi ses.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_14_Dw_1 = { en = "Sure.", da = "Javel.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_14_Dw_2 = { en = "Aye.", da = "Ja.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_20_Hu_5 = { en = "So, I have this idea for a great movie.  It's about two Gnomes who find a bracelet of power, and they have to take it to the Burning Steppes and cast it into The Cauldron.  They form the Brotherhood of the Bracelet.  Along the way, they're trailed by a murloc named Gottom who's obsessed with the bracelet, and nine bracelet bogeymen.  It could be a three parter called \"Ruler of the Bracelet\".  The first part would be called \"The Brotherhood of the Bracelet\", followed by \"A Couple of Towers\", with the climactic ending called \"Hey, the King's Back\".", da = "Jeg har en god idé til en film. Den handler om to gnomer, der finder et armbånd med magt, og de skal tage det med til De Brændende Stepper og kaste det i Kedlen. De danner Armbåndets broderskab. Undervejs bliver de forfulgt af en murlok ved navn Gottom, som er besat af armbåndet, og ni armbåndsuhyrer. Det kunne blive en trilogi med titlen \"Armbåndets hersker\". Første del skulle hedde \"Armbåndets broderskab\", efterfulgt af \"Et par tårne\", og den store slutning skulle hedde \"Hey, kongen er tilbage\".", by = "claude-haiku-5-5" }
+L.VOICEMACRO_20_Hu_5 = { en = "So, I have this idea for a great movie.  It's about two Gnomes who find a bracelet of power, and they have to take it to the Burning Steppes and cast it into The Cauldron.  They form the Brotherhood of the Bracelet.  Along the way, they're trailed by a murloc named Gottom who's obsessed with the bracelet, and nine bracelet bogeymen.  It could be a three parter called \"Ruler of the Bracelet\".  The first part would be called \"The Brotherhood of the Bracelet\", followed by \"A Couple of Towers\", with the climactic ending called \"Hey, the King's Back\".", da = "Jeg har en god idé til en film. Den handler om to gnomer, der finder et armbånd med magt, og de skal tage det med til De Brændende Stepper og kaste det i Kedlen. De danner Armbåndets broderskab. Undervejs bliver de forfulgt af en murlok ved navn Gottom, som er besat af armbåndet, og ni armbåndsuhyrer. Det kunne blive en trilogi med titlen \"Armbåndets hersker\". Første del skulle hedde \"Armbåndets broderskab\", efterfulgt af \"Et par tårne\", og den store slutning skulle hedde \"Hey, kongen er tilbage\".", by = "madsvcarlsen" }
 L.OPTION_TOOLTIP_USE_UISCALE = { en = "Check to use the UI Scale Slider, uncheck to use the system default scale.", da = "Markér for at bruge skyderen for grænsefladens skala. Fravælg for systemets standardskala.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_19_Or_4_FEMALE = { en = "Don't talk, just follow me.", da = "Tal ikke, bare følg mig.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Or_1_FEMALE = { en = "I have no respect for people with small piercings.  I say go full hog.  Put a spear through your head.", da = "Jeg har ingen respekt for folk med små piercinger. Gå hele vejen. Stik et spyd gennem hovedet.", by = "claude-haiku-5-5" }
@@ -4323,7 +4323,7 @@ L.AGILITY_TOOLTIP = { en = "Increases all characters’ chance to Critical Hit. 
 L.PVP_RANK_17_0_FEMALE = { en = "Warlord", da = "Krigsherre", by = "claude-haiku-5-5" }
 L.PVP_RANK_18_0_FEMALE = { en = "High Warlord", da = "Overkrigsherre", by = "claude-haiku-5-5" }
 L.PVP_MEDAL2 = { en = "Overlord of Orgrimmar", da = "Overherre af Orgrimmar", by = "claude-haiku-5-5" }
-L.PVP_MEDAL6 = { en = "Chieftain of Thunderbluff", da = "Høvding fra Tordenklint", by = "claude-haiku-5-5" }
+L.PVP_MEDAL6 = { en = "Chieftain of Thunderbluff", da = "Høvding fra Tordenklint", by = "madsvcarlsen" }
 L.VOICEMACRO_13_Hu_0 = { en = "Farewell.", da = "Farvel.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_13_Hu_2 = { en = "It's been fun.", da = "Det har været sjovt.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_16_Hu_1 = { en = "How generous.", da = "Hvor er du gavmild.", by = "claude-haiku-5-5" }
@@ -4470,7 +4470,7 @@ L.PVP_RANK_12_1 = { en = "Knight-Captain", da = "Ridderkaptajn", by = "claude-ha
 L.PVP_RANK_14_1_FEMALE = { en = "Lieutenant Commander", da = "Løjtnantkommandør", by = "claude-haiku-5-5" }
 L.PVP_RANK_17_1 = { en = "Field Marshal", da = "Feltmarskal", by = "claude-haiku-5-5" }
 L.PVP_RANK_17_1_FEMALE = { en = "Field Marshal", da = "Feltmarskal", by = "claude-haiku-5-5" }
-L.PVP_MEDAL3 = { en = "Thane of Ironforge", da = "Thane af Jernsmedje", by = "claude-haiku-5-5" }
+L.PVP_MEDAL3 = { en = "Thane of Ironforge", da = "Thane af Jernsmedje", by = "madsvcarlsen" }
 L.ERR_BANK_FULL = { en = "Your bank is full", da = "Din bank er fuld", by = "claude-haiku-5-5" }
 L.VOICEMACRO_17_Hu_0 = { en = "Always glad to help.", da = "Altid glad for at hjælpe.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Hu_4 = { en = "A guy walked up to me and said, \"I'm a teepee, I'm a wigwam, I'm a teepee, I'm a wigwam.\"  I said, \"Relax, man, you're too tense.\"", da = "En fyr kom hen til mig og sagde: \"Jeg er et tipi, jeg er en wigwam, jeg er et tipi, jeg er en wigwam.\" Jeg sagde: \"Slap af, makker, du er for anspændt.\"", by = "claude-haiku-5-5" }
@@ -4537,7 +4537,7 @@ L.VOICEMACRO_19_Dw_2_FEMALE = { en = "I'd like to see you in a kilt.", da = "Jeg
 L.VOICEMACRO_18_Ni_2 = { en = "Excellent.", da = "Udmærket.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_19_Ni_2 = { en = "Baby, I'm mortal now.  Time's a wasting.", da = "Skat, jeg er dødelig nu. Tiden går.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Ni_1 = { en = "You know those Ancient Protectors in Darnassas?  They're not that old.", da = "Kender du de Ancient Protectors i Darnassas? De er ikke så gamle.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_20_Ni_2 = { en = "Man, I was halfway through the Emerald Dream when I had to pee.", da = "Jeg var halvvejs gennem Den Smaragdgrønne Drøm, da jeg skulle tisse.", by = "claude-haiku-5-5" }
+L.VOICEMACRO_20_Ni_2 = { en = "Man, I was halfway through the Emerald Dream when I had to pee.", da = "Jeg var halvvejs gennem Den Smaragdgrønne Drøm, da jeg skulle tisse.", by = "madsvcarlsen" }
 L.VOICEMACRO_20_Ni_5 = { en = "Who wants to live forever?", da = "Hvem vil leve evigt?", by = "claude-haiku-5-5" }
 L.VOICEMACRO_17_Ni_0_FEMALE = { en = "My pleasure.", da = "Fornøjelsen var min.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_19_Ni_2_FEMALE = { en = "I'm the type of girl my mother warned me about.", da = "Jeg er den slags pige, min mor advarede mig om.", by = "claude-haiku-5-5" }
@@ -4571,7 +4571,7 @@ L.CHAT_MSG_MONSTER_EMOTE = { en = "Creature Emote", da = "Væsens emote", by = "
 L.CHARACTER_POINTS_CHANGED = { en = "Character Points Changed", da = "Karakterpoint ændret", by = "claude-haiku-5-5" }
 L.AUCTION_TIME_LEFT2_DETAIL = { en = "Between 30 mins and 2 hrs", da = "Mellem 30 min. og 2 timer", by = "claude-haiku-5-5" }
 L.ERR_QUEST_FAILED_NOT_ENOUGH_MONEY = { en = "You don't have enough money for that quest.", da = "Du har ikke nok penge til det hverv.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_20_Gn_4 = { en = "I'd like to give a shout out to my boys in Gnomeregan.  Keeping it real Big-T, Snoop-Pup, and Little Dees.  Y'all are short, but you're real, baby.", da = "Jeg vil gerne sende en hilsen til mine drenge i Gnomregan. Hold dig ægte, Big-T, Snoop-Pup og Little Dees. I er små, men I er ægte, skat.", by = "claude-haiku-5-5" }
+L.VOICEMACRO_20_Gn_4 = { en = "I'd like to give a shout out to my boys in Gnomeregan.  Keeping it real Big-T, Snoop-Pup, and Little Dees.  Y'all are short, but you're real, baby.", da = "Jeg vil gerne sende en hilsen til mine drenge i Gnomregan. Hold dig ægte, Big-T, Snoop-Pup og Little Dees. I er små, men I er ægte, skat.", by = "madsvcarlsen" }
 L.VOICEMACRO_20_Tr_2 = { en = "I got a shrunken head.  I just came out of the pool.", da = "Jeg har et krympet hoved. Jeg er lige kommet op af dammen.", by = "claude-haiku-5-5" }
 L.TALENT_POINTS_TOOLTIP = { en = "Talents are spent through the talent interface and are used\nto acquire special talents that improve and customize your character.", da = "Talenter bruges i talentvinduet og bruges\ntil at erhverve særlige talenter, der forbedrer og tilpasser din figur.", by = "claude-haiku-5-5" }
 L.SHARE_QUEST_TEXT = { en = "Allows you to share a quest with a party\nmember if they are eligible for the quest.\nCertain quests, such as quests\ngranted by items, cannot be shared.", da = "Gør det muligt at dele et hverv med et medlem af gruppen,\nhvis de er berettiget til hvervet.\nVisse hverv, f.eks. hverv\nsom gives af genstande, kan ikke deles.", by = "claude-haiku-5-5" }
@@ -4597,7 +4597,7 @@ L.VOICEMACRO_19_Dw_3_FEMALE = { en = "I won't fall for any bad pickup line.  You
 L.VOICEMACRO_12_Ni_2 = { en = "Hi.", da = "Hej.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_14_Ni_2 = { en = "Naturally.", da = "Naturligvis.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_17_Ni_1 = { en = "My pleasure.", da = "Fornøjelsen var min.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_19_Ni_0 = { en = "You're an Emerald Dream come true.", da = "Du er en Den Smaragdgrønne Drøm, der er gået i opfyldelse.", by = "claude-haiku-5-5" }
+L.VOICEMACRO_19_Ni_0 = { en = "You're an Emerald Dream come true.", da = "Du er en Den Smaragdgrønne Drøm, der er gået i opfyldelse.", by = "madsvcarlsen" }
 L.VOICEMACRO_20_Ni_0 = { en = "Last night I went to an awesome stag party.", da = "I går aften var jeg til en fantastisk svendeaften.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Ni_4 = { en = "I don't know about you, but I can't understand a thing those Wisps say.  I usually just nod.", da = "Jeg ved ikke med dig, men jeg kan ikke forstå et ord af, hvad de Wisps siger. Jeg nikker normalt bare.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_13_Ni_1_FEMALE = { en = "I wish you well.", da = "Jeg ønsker dig det bedste.", by = "claude-haiku-5-5" }
@@ -4607,7 +4607,7 @@ L.VOICEMACRO_14_Sc_1 = { en = "Certainly.", da = "Bestemt.", by = "claude-haiku-
 L.VOICEMACRO_16_Sc_2 = { en = "Appreciated.", da = "Værdsat.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_19_Sc_0 = { en = "I don't smell that bad for a dead dude, do I?", da = "Jeg lugter ikke så slemt for at være død, gør jeg?", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Sc_2 = { en = "Roses are gray, violets are gray.  I'm dead and color blind.", da = "Roser er grå, violer er grå. Jeg er død og farveblind.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_20_Sc_3 = { en = "Hey diddle diddle, the mucus and the spittle, the corpse sank in the lagoon.  The murloc said, \"Ahhh...\" to see such a sight, and the Dwarf spanked the baboon.", da = "Hej diddel diddel, slimet og spyttet, liget sank i lagunen. Murloken sagde: \"Ahhh...\" da den så sådan et syn, og dværgen gav bavianen en smæk.", by = "claude-haiku-5-5" }
+L.VOICEMACRO_20_Sc_3 = { en = "Hey diddle diddle, the mucus and the spittle, the corpse sank in the lagoon.  The murloc said, \"Ahhh...\" to see such a sight, and the Dwarf spanked the baboon.", da = "Hej diddel diddel, slimet og spyttet, liget sank i lagunen. Murloken sagde: \"Ahhh...\" da den så sådan et syn, og dværgen gav bavianen en smæk.", by = "madsvcarlsen" }
 L.VOICEMACRO_18_Sc_3_FEMALE = { en = "Today certainly is your day.", da = "I dag er din dag, ingen tvivl.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Sc_3_FEMALE = { en = "This stinks.", da = "Det stinker.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_20_Sc_4_FEMALE = { en = "You know, once you're dead, nothing smells bad anymore.  Rotten eggs?  No problem.  Dead fish?  Like a spring breeze.", da = "Du ved, når du først er død, lugter intet længere ilde. Råde æg? Ingen problem. Død fisk? Som en forårsbrise.", by = "claude-haiku-5-5" }
@@ -5107,7 +5107,7 @@ L.KEY_ESCAPE = { en = "Escape", da = "Escape", by = "claude-haiku-5-5" }
 L.ERR_PVP_TOGGLE_ON = { en = "PvP combat toggled on", da = "PvP-kamp slået til", by = "claude-haiku-5-5" }
 L.ERR_PVP_TOGGLE_OFF = { en = "PvP combat toggled off", da = "PvP-kamp slået fra", by = "claude-haiku-5-5" }
 L.PVP_TOGGLE_ON_VERBOSE = { en = "You are now flagged for PvP combat and will remain so until toggled off.", da = "Du er nu markeret for PvP-kamp og forbliver det, indtil du slår det fra.", by = "claude-haiku-5-5" }
-L.PVP_TOGGLE_OFF_VERBOSE = { en = "You will be unflagged for PvP combat after five minutes of non-PvP action in friendly territory.", da = "Du bliver afmarkeret for PvP-kamp efter fem minutter uden PvP-handling i venligt territorie.", by = "claude-haiku-5-5" }
+L.PVP_TOGGLE_OFF_VERBOSE = { en = "You will be unflagged for PvP combat after five minutes of non-PvP action in friendly territory.", da = "Du bliver afmarkeret for PvP-kamp efter fem minutter uden PvP-handling i venligt territorie.", by = "madsvcarlsen" }
 L.PUBLICNOTE_BUTTON_TOOLTIP = { en = "Click to View Your Public Note", da = "Klik for at se din offentlige note", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLEWORLDSTATESCORES = { en = "Toggle Score Screen", da = "Skift scoreskærm", by = "claude-haiku-5-5" }
 L.KILLS = { en = "Kills", da = "Drab", by = "claude-haiku-5-5" }
@@ -5975,7 +5975,7 @@ L.ERR_CANT_DO_THAT_IN_A_GROUP = { en = "You can't do that while in a group.", da
 L.ERR_BATTLEGROUND_TOO_MANY_QUEUES = { en = "You can only be queued for 3 battles at once", da = "Du kan kun stå i kø til 3 kampe ad gangen.", by = "claude-haiku-5-5" }
 L.ERR_BATTLEDGROUND_QUEUED_FOR_RATED = { en = "You cannot queue for another battle while queued for a rated match", da = "Du kan ikke stille op i kø til en anden kamp, mens du står i kø til en rangeret kamp.", by = "claude-haiku-5-5" }
 L.ERR_BATTLEGROUND_CANNOT_QUEUE_FOR_RATED = { en = "You cannot queue for a rated match while queued for other battles", da = "Du kan ikke stille op i kø til en rangeret kamp, mens du står i kø til andre slagfelter.", by = "claude-haiku-5-5" }
-L.ARENA_MASTER_TEXT = { en = "Let the games begin!  The door is open to all who wish to find glory in the arena, and the Steamwheedle Cartel is prepared to accept your entry into the games.  If victory is your destiny, then register a team with an Arena Organizer, or join one that has already been registered!", da = "Lad kampene begynde! Døren står åben for alle, der ønsker at finde ære i arenaen, og Damplokkartellet er klar til at tage imod din tilmelding til kampene. Hvis sejren er din skæbne, så registrér et hold hos en Arenaarrangør, eller slut dig til et hold, der allerede er registreret!", by = "claude-haiku-5-5" }
+L.ARENA_MASTER_TEXT = { en = "Let the games begin!  The door is open to all who wish to find glory in the arena, and the Steamwheedle Cartel is prepared to accept your entry into the games.  If victory is your destiny, then register a team with an Arena Organizer, or join one that has already been registered!", da = "Lad kampene begynde! Døren står åben for alle, der ønsker at finde ære i arenaen, og Damplokkartellet er klar til at tage imod din tilmelding til kampene. Hvis sejren er din skæbne, så registrér et hold hos en Arenaarrangør, eller slut dig til et hold, der allerede er registreret!", by = "madsvcarlsen" }
 L.SHIELDSLOT = { en = "Shield", da = "Skjold", by = "claude-haiku-5-5" }
 L.MASTER_LOOTER = { en = "Master Looter", da = "Hovedplyndrer", by = "claude-haiku-5-5" }
 L.MAIN_TANK = { en = "Main Tank", da = "Hovedtank", by = "claude-haiku-5-5" }
@@ -7155,12 +7155,12 @@ L.EXAMPLE_TARGET_MONSTER = { en = "Monster", da = "Monster", by = "claude-haiku-
 L.EXAMPLE_SPELL_FROSTBOLT = { en = "Frostbolt", da = "Frostbolt", by = "claude-haiku-5-5" }
 L.QUICK_BUTTON_COMBATLOG_TOOLTIP = { en = "Places a shortcut to this filter on the chat window.", da = "Placerer en genvej til dette filter i chatvinduet.", by = "claude-haiku-5-5" }
 L.FILTER_BY_ME_COMBATLOG_TOOLTIP = { en = "Actions performed by you, your traps, and your spells.", da = "Handlinger udført af dig, dine fælder og dine trolddomme.", by = "claude-haiku-5-5" }
-L.FILTER_BY_PET_COMBATLOG_TOOLTIP = { en = "Actions performed by your pets, summoned guardians, and charmed players.", da = "Handlinger udført af dine kæledyr, hidkaldte vogtere og fortryllede spillere.", by = "claude-haiku-5-5" }
+L.FILTER_BY_PET_COMBATLOG_TOOLTIP = { en = "Actions performed by your pets, summoned guardians, and charmed players.", da = "Handlinger udført af dine kæledyr, hidkaldte vogtere og fortryllede spillere.", by = "madsvcarlsen" }
 L.FILTER_BY_FRIENDS_COMBATLOG_TOOLTIP = { en = "Actions performed by friendly players, pets, and creatures.", da = "Handlinger udført af venlige spillere, kæledyr og væsner.", by = "claude-haiku-5-5" }
 L.FILTER_BY_ENEMIES_COMBATLOG_TOOLTIP = { en = "Actions performed by hostile creatures and pets.", da = "Handlinger udført af fjendtlige væsner og kæledyr.", by = "claude-haiku-5-5" }
 L.FILTER_BY_NEUTRAL_COMBATLOG_TOOLTIP = { en = "Actions performed by neutral creatures.", da = "Handlinger udført af neutrale væsner.", by = "claude-haiku-5-5" }
 L.FILTER_BY_UNKNOWN_COMBATLOG_TOOLTIP = { en = "Actions performed by undefined sources such as falling, acid, or lava.", da = "Handlinger udført af ukendte kilder, for eksempel fald, syre eller lava.", by = "claude-haiku-5-5" }
-L.FILTER_TO_PET_COMBATLOG_TOOLTIP = { en = "Actions performed on your pets, summoned guardians, and charmed players.", da = "Handlinger rettet mod dine kæledyr, hidkaldte vogtere og fortryllede spillere.", by = "claude-haiku-5-5" }
+L.FILTER_TO_PET_COMBATLOG_TOOLTIP = { en = "Actions performed on your pets, summoned guardians, and charmed players.", da = "Handlinger rettet mod dine kæledyr, hidkaldte vogtere og fortryllede spillere.", by = "madsvcarlsen" }
 L.FILTER_TO_ME_COMBATLOG_TOOLTIP = { en = "Actions performed on you.", da = "Handlinger rettet mod dig.", by = "claude-haiku-5-5" }
 L.FILTER_TO_FRIENDS_COMBATLOG_TOOLTIP = { en = "Actions performed on friendly players, pets, and creatures.", da = "Handlinger rettet mod venlige spillere, kæledyr og væsner.", by = "claude-haiku-5-5" }
 L.FILTER_TO_HOSTILE_COMBATLOG_TOOLTIP = { en = "Actions performed on hostile pets and creatures.", da = "Handlinger rettet mod fjendtlige kæledyr og væsner.", by = "claude-haiku-5-5" }
@@ -7251,13 +7251,13 @@ L.COPY_FILTER = { en = "Copy Filter", da = "Kopiér filter", by = "claude-haiku-
 L.MOVE_FILTER_UP = { en = "Move Filter Up", da = "Flyt Filter Op", by = "claude-haiku-5-5" }
 L.ADDITIONAL_FILTERS = { en = "Additional Filters", da = "Yderligere filtre", by = "claude-haiku-5-5" }
 L.ACTION_SPELL_CAST_START_FULL_TEXT_NO_DEST = { en = "%1$s begins casting %2$s.", da = "%1$s begynder at kaste %2$s.", by = "claude-haiku-5-5" }
-L.ACTION_SPELL_SUMMON = { en = "summoned", da = "hidkaldte", by = "claude-haiku-5-5" }
-L.ACTION_SPELL_SUMMON_FULL_TEXT = { en = "%1$s %2$s summons %4$s.%6$s", da = "%1$s %2$s hidkalder %4$s.%6$s", by = "claude-haiku-5-5" }
-L.ACTION_SPELL_SUMMON_FULL_TEXT_NO_SOURCE = { en = "%2$s summons %4$s.%6$s", da = "%2$s hidkalder %4$s.%6$s", by = "claude-haiku-5-5" }
+L.ACTION_SPELL_SUMMON = { en = "summoned", da = "hidkaldte", by = "madsvcarlsen" }
+L.ACTION_SPELL_SUMMON_FULL_TEXT = { en = "%1$s %2$s summons %4$s.%6$s", da = "%1$s %2$s hidkalder %4$s.%6$s", by = "madsvcarlsen" }
+L.ACTION_SPELL_SUMMON_FULL_TEXT_NO_SOURCE = { en = "%2$s summons %4$s.%6$s", da = "%2$s hidkalder %4$s.%6$s", by = "madsvcarlsen" }
 L.ACTION_SPELL_CREATE = { en = "created", da = "skabte", by = "claude-haiku-5-5" }
 L.ACTION_SPELL_CREATE_FULL_TEXT = { en = "%1$s %2$s creates a %4$s.%6$s", da = "%1$s %2$s skaber en %4$s.%6$s", by = "claude-haiku-5-5" }
 L.ACTION_SPELL_CREATE_FULL_TEXT_NO_SOURCE = { en = "%2$s creates a %4$s.%6$s", da = "%2$s skaber en %4$s.%6$s", by = "claude-haiku-5-5" }
-L.SPELL_SUMMON_COMBATLOG_TOOLTIP = { en = "Show messages when a spell or ability summons a creature or creates an object.", da = "Vis beskeder, når en trolddom eller evne hidkalder et væsen eller skaber et objekt.", by = "claude-haiku-5-5" }
+L.SPELL_SUMMON_COMBATLOG_TOOLTIP = { en = "Show messages when a spell or ability summons a creature or creates an object.", da = "Vis beskeder, når en trolddom eller evne hidkalder et væsen eller skaber et objekt.", by = "madsvcarlsen" }
 L.SPELL_CREATE_COMBATLOG_TOOLTIP = { en = "Show messages when a spell or ability creates an object.", da = "Viser beskeder, når en trolddom eller evne skaber et objekt.", by = "claude-haiku-5-5" }
 L.COMBAT_LOG_MENU_OUTGOING_ME = { en = "What did %s do to you?", da = "Hvad gjorde %s ved dig?", by = "claude-haiku-5-5" }
 L.BLIZZARD_COMBAT_LOG_MENU_OUTGOING_ME = { en = "What did %s do to you?", da = "Hvad gjorde %s ved dig?", by = "claude-haiku-5-5" }
@@ -7298,7 +7298,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_1 = { en = "Something bad happened, and we want to d
 L.SPELL_FAILED_CUSTOM_ERROR_2 = { en = "Alex broke your quest! Thank him later!", da = "Alex ødelagde din opgave! Tak ham senere!", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_3 = { en = "This spell may only be used on Helpless Wintergarde Villagers that have not been rescued.", da = "Denne trolddom må kun bruges på Helpless Wintergarde Villagers, der ikke er blevet reddet.", by = "claude-haiku-5-5" }
 L.MINIMAP_TRACKING_MAILBOX = { en = "Mailbox", da = "Postkasse", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_4 = { en = "Requires that you be wearing the Warsong Orc Disguise.", da = "Kræver at du bærer Krigssangorkforklædning.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_4 = { en = "Requires that you be wearing the Warsong Orc Disguise.", da = "Kræver at du bærer Krigssangorkforklædning.", by = "madsvcarlsen" }
 L.KBASE_CHARSTUCK = { en = "Character Stuck", da = "Karakter sidder fast", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_NOT_IN_RAID_INSTANCE = { en = "You can't do that in a raid instance.", da = "Du kan ikke gøre det i en togtinstans.", by = "claude-haiku-5-5" }
 L.NEW_ACHIEVEMENT_EARNED = { en = "You have earned the achievement '%s'.", da = "Du har optjent bedriften '%s'.", by = "claude-haiku-5-5" }
@@ -7366,7 +7366,7 @@ L.ACTION_SPELL_AURA_REFRESH_BUFF_FULL_TEXT = { en = "%1$s %2$s is refreshed on %
 L.ACTION_SPELL_AURA_REFRESH_DEBUFF = { en = "refreshed", da = "fornyet", by = "claude-haiku-5-5" }
 L.ACTION_SPELL_AURA_REFRESH_DEBUFF_FULL_TEXT = { en = "%1$s %2$s is refreshed on %4$s.", da = "%1$s %2$s fornyes på %4$s.", by = "claude-haiku-5-5" }
 L.ERR_VENDOR_DOESNT_BUY = { en = "You cannot sell items to this merchant", da = "Du kan ikke sælge genstande til denne købmand.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_20 = { en = "You may only call for the aid of a Wyrmrest Vanquisher in Wyrmrest Temple, The Dragon Wastes, Galakrond's Rest or The Wicked Coil.", da = "Du kan kun kalde på hjælp fra en Wyrmrest Vanquisher i Dragehviletemplet, The Dragon Wastes, Galakrond's Rest eller The Wicked Coil.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_20 = { en = "You may only call for the aid of a Wyrmrest Vanquisher in Wyrmrest Temple, The Dragon Wastes, Galakrond's Rest or The Wicked Coil.", da = "Du kan kun kalde på hjælp fra en Wyrmrest Vanquisher i Dragehviletemplet, The Dragon Wastes, Galakrond's Rest eller The Wicked Coil.", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_21 = { en = "That can only be used on a Ice Heart Jormungar Spawn.", da = "Det kan kun bruges på en Ice Heart Jormungar Spawn.", by = "claude-haiku-5-5" }
 L.UNITNAME_SUMMON_TITLE5 = { en = "%s's Companion", da = "Følgesvend tilhørende %s", by = "claude-haiku-5-5" }
 L.SHOW_CLOCK = { en = "Show Clock", da = "Vis ur", by = "claude-haiku-5-5" }
@@ -7434,7 +7434,7 @@ L.FACIAL_HAIR_PIERCINGS = { en = "Piercings", da = "Piercinger", by = "claude-ha
 L.FACIAL_HAIR_TUSKS = { en = "Tusks", da = "Hovtænder", by = "claude-haiku-5-5" }
 L.STATUS = { en = "Status", da = "Status", by = "claude-haiku-5-5" }
 L.BARBERSHOP = { en = "Barber Shop", da = "Frisørsalon", by = "claude-haiku-5-5" }
-L.RAF_SUMMON = { en = "Summon Friend", da = "Hidkald ven", by = "claude-haiku-5-5" }
+L.RAF_SUMMON = { en = "Summon Friend", da = "Hidkald ven", by = "madsvcarlsen" }
 L.RAF_GRANT_LEVEL = { en = "Grant a Level", da = "Giv et niveau", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_29 = { en = "There are no nearby corpses to use.", da = "Der er ingen nærliggende lig at bruge.", by = "claude-haiku-5-5" }
 L.ARENA = { en = "Arena", da = "Arena", by = "claude-haiku-5-5" }
@@ -7631,7 +7631,7 @@ L.COMBAT_TEXT_SHOW_PERIODIC_ENERGIZE_TEXT = { en = "Periodic Energy Gains", da =
 L.OPTION_TOOLTIP_COMBAT_TEXT_SHOW_PERIODIC_ENERGIZE = { en = "Shows all periodic gains of mana, rage, and energy.", da = "Viser alle periodiske tilvækster af mana, raseri og energi.", by = "claude-haiku-5-5" }
 L.RESURRECT = { en = "Resurrections", da = "Genoplivninger", by = "claude-haiku-5-5" }
 L.SPELL_RESURRECT_COMBATLOG_TOOLTIP = { en = "Show messages when a spell or ability resurrects another player or creature.", da = "Vis beskeder, når en trolddom eller evne genopliver en anden spiller eller et væsen.", by = "claude-haiku-5-5" }
-L.SUMMONS = { en = "Summons", da = "Hidkaldelser", by = "claude-haiku-5-5" }
+L.SUMMONS = { en = "Summons", da = "Hidkaldelser", by = "madsvcarlsen" }
 L.GUILD_ACHIEVEMENT = { en = "Guild Announce", da = "Laugsmeddelelse", by = "claude-haiku-5-5" }
 L.CHAT_MSG_GUILD_ACHIEVEMENT = { en = "Guild Announce", da = "Laugmeddelelse", by = "claude-haiku-5-5" }
 L.CONFIRM_GLYPH_PLACEMENT = { en = "Are you sure you want to inscribe %s?  The existing glyph will be overwritten.\n\n%sCost: %d %s|r", da = "Er du sikker på, at du vil indskrive %s? Den nuværende glyf bliver overskrevet.\n\n%sPris: %d %s|r", by = "claude-haiku-5-5" }
@@ -7649,8 +7649,8 @@ L.ACTION_SPELL_BUILDING_HEAL_FULL_TEXT_NO_SOURCE = { en = "%2$s repairs %4$s for
 L.BUILDING_HEAL_COMBATLOG_TOOLTIP = { en = "Show messages when a spell or ability repairs a building.", da = "Vis beskeder, når en trolddom eller evne reparerer en bygning.", by = "claude-haiku-5-5" }
 L.ACHIEVEMENT_TOOLTIP_COMPLETE = { en = "Achievement earned by %1$s on %2$d/%3$02d/20%4$02d", da = "Bedrift opnået af %1$s den %2$d/%3$02d/20%4$02d", by = "claude-haiku-5-5" }
 L.ACHIEVEMENT_TOOLTIP_IN_PROGRESS = { en = "Achievement in progress by %s", da = "Bedrift i gang hos %s", by = "claude-haiku-5-5" }
-L.NEWBIE_TOOLTIP_RAF_SUMMON_LINKED = { en = "Click here to summon a linked party member.", da = "Klik her for at hidkalde et forbundet gruppemedlem.", by = "claude-haiku-5-5" }
-L.RAF_SUMMON_LINKED = { en = "Summon Linked Friend", da = "Hidkald forbundet ven", by = "claude-haiku-5-5" }
+L.NEWBIE_TOOLTIP_RAF_SUMMON_LINKED = { en = "Click here to summon a linked party member.", da = "Klik her for at hidkalde et forbundet gruppemedlem.", by = "madsvcarlsen" }
+L.RAF_SUMMON_LINKED = { en = "Summon Linked Friend", da = "Hidkald forbundet ven", by = "madsvcarlsen" }
 L.SLASH_ACHIEVEMENTUI1 = { en = "/ach", da = "/ach", by = "claude-haiku-5-5" }
 L.SLASH_ACHIEVEMENTUI3 = { en = "/achieve", da = "/achieve", by = "claude-haiku-5-5" }
 L.SLASH_ACHIEVEMENTUI5 = { en = "/achievement", da = "/achievement", by = "claude-haiku-5-5" }
@@ -7892,7 +7892,7 @@ L.COMBAT_THREAT_DECREASE_0 = { en = "Changed Target!", da = "Målet er skiftet!"
 L.COMBAT_ZONE = { en = "(Combat Zone)", da = "(Kampzone)", by = "claude-haiku-5-5" }
 L.CALENDAR_EVENT_INVITEDBY_PLAYER = { en = "Invited by %s", da = "Inviteret af %s", by = "claude-haiku-5-5" }
 L.CALENDAR_FILTER_WEEKLY_HOLIDAYS = { en = "Weekly Holidays", da = "Ugentlige helligdage", by = "claude-haiku-5-5" }
-L.CALENDAR_FILTER_DARKMOON = { en = "Darkmoon Faire", da = "Mørkemånemarkedet", by = "claude-haiku-5-5" }
+L.CALENDAR_FILTER_DARKMOON = { en = "Darkmoon Faire", da = "Mørkemånemarkedet", by = "madsvcarlsen" }
 L.CALENDAR_FILTER_BATTLEGROUND = { en = "Battleground Call to Arms", da = "Slagmark: Kald til våben", by = "claude-haiku-5-5" }
 L.CALENDAR_FILTER_RAID_LOCKOUTS = { en = "Active Raid Lockouts", da = "Aktive togtlåsninger", by = "claude-haiku-5-5" }
 L.CALENDAR_FILTER_RAID_RESETS = { en = "Raid Resets", da = "Togtnulstillinger", by = "claude-haiku-5-5" }
@@ -7915,7 +7915,7 @@ L.FULLDATE_MONTH_MAY = { en = "May", da = "maj", by = "claude-haiku-5-5" }
 L.FULLDATE_MONTH_NOVEMBER = { en = "November", da = "november", by = "claude-haiku-5-5" }
 L.FULLDATE_MONTH_OCTOBER = { en = "October", da = "oktober", by = "claude-haiku-5-5" }
 L.FULLDATE_MONTH_SEPTEMBER = { en = "September", da = "september", by = "claude-haiku-5-5" }
-L.TRANSFER_ABORT_UNIQUE_MESSAGE1 = { en = "Until you've escaped The Lich King's grasp, you cannot leave this place!", da = "Indtil du er sluppet ud af Lich Kings greb, kan du ikke forlade dette sted!", by = "claude-haiku-5-5" }
+L.TRANSFER_ABORT_UNIQUE_MESSAGE1 = { en = "Until you've escaped The Lich King's grasp, you cannot leave this place!", da = "Indtil du er sluppet ud af Lich Kings greb, kan du ikke forlade dette sted!", by = "madsvcarlsen" }
 L.FLOOR = { en = "Areas", da = "Områder", by = "claude-haiku-5-5" }
 L.FLOOR_NUMBER = { en = "Area %d", da = "Område %d", by = "claude-haiku-5-5" }
 L.AUCTION_ITEM_SOLD = { en = "%s - Sold", da = "%s - Solgt", by = "claude-haiku-5-5" }
@@ -7956,8 +7956,8 @@ L.OPTION_TOOLTIP_ENABLE_SOFTWARE_HRTF = { en = "Simulates real world audio envir
 L.SPELL_FAILED_CUSTOM_ERROR_41 = { en = "You are not carrying a passenger. There is nobody to drop off.", da = "Du bærer ikke en passager. Der er ingen at sætte af.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_42 = { en = "You cannot build any more siege vehicles.", da = "Du kan ikke bygge flere belejringskøretøjer.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_43 = { en = "You are already carrying a captured Argent Crusader. You must return to the Argent Vanguard infirmary and drop off your passenger before you may pick up another.", da = "Du bærer allerede en fanget Argent Crusader. Du skal vende tilbage til Argent Vanguards sygestue og aflevere din passager, før du kan samle en anden op.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DALARAN1 = { en = "Dalaran City", da = "Byen Dalaran", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DALARAN2 = { en = "The Underbelly", da = "Undermaven", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DALARAN1 = { en = "Dalaran City", da = "Byen Dalaran", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DALARAN2 = { en = "The Underbelly", da = "Undermaven", by = "madsvcarlsen" }
 L.CALENDAR_ERROR_SELF_INVITES_EXCEEDED = { en = "Maximum number of invites reached. Remove an old event to add an additional one.", da = "Det maksimale antal invitationer er nået. Fjern en gammel begivenhed for at tilføje en ny.", by = "claude-haiku-5-5" }
 L.CALENDAR_ERROR_OTHER_INVITES_EXCEEDED = { en = "%s already has the maximum number of events. They need to remove one to be invited to another.", da = "%s har allerede det maksimale antal begivenheder. De skal fjerne en, før de kan inviteres til en anden.", by = "claude-haiku-5-5" }
 L.ENCHANT_ITEM_MIN_SKILL = { en = "Enchantment Requires %s (%d)", da = "Fortryllelse kræver %s (%d)", by = "claude-haiku-5-5" }
@@ -8328,7 +8328,7 @@ L.POWER_TYPE_STEAM = { en = "Steam Pressure", da = "Dampryk", by = "claude-haiku
 L.SCORE_TEAM_SKILL = { en = "Matchmaking\nValue", da = "Matchmaking\nværdi", by = "claude-haiku-5-5" }
 L.TEAM_SKILL_TOOLTIP = { en = "The number used to find an opponent for this match.", da = "Tallet, der bruges til at finde en modstander til denne kamp.", by = "claude-haiku-5-5" }
 L.ERR_EQUIPMENT_MANAGER_BAGS_FULL = { en = "Equipment swap failed. Inventory is full.", da = "Udskiftning af udstyr mislykkedes. Tasken er fuld.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_SUMMON_PENDING = { en = "A summon is already pending", da = "Der er allerede en hidkaldelse i gang", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_SUMMON_PENDING = { en = "A summon is already pending", da = "Der er allerede en hidkaldelse i gang", by = "madsvcarlsen" }
 L.DEBUFF_SYMBOL_DISEASE = { en = "Di", da = "Syg", by = "claude-haiku-5-5" }
 L.DEBUFF_SYMBOL_CURSE = { en = "Cu", da = "Fb", by = "claude-haiku-5-5" }
 L.DEBUFF_SYMBOL_POISON = { en = "Po", da = "Gift", by = "claude-haiku-5-5" }
@@ -8765,11 +8765,11 @@ L.DUNGEON_FLOOR_THEARGENTCOLISEUM1 = { en = "The Argent Coliseum", da = "The Arg
 L.DUNGEON_FLOOR_THEARGENTCOLISEUM2 = { en = "The Icy Depths", da = "De isede dybder", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AZJOLNERUB3 = { en = "The Gilded Gate", da = "The Gilded Gate", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AZJOLNERUB2 = { en = "Hadronox's Lair", da = "Hadronox's Lair", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_AZJOLNERUB1 = { en = "The Brood Pit", da = "Yngelgruben", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_AZJOLNERUB1 = { en = "The Brood Pit", da = "Yngelgruben", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAKTHARONKEEP1 = { en = "The Vestibules of Drak'Tharon", da = "The Vestibules of Drak'Tharon", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAKTHARONKEEP2 = { en = "Drak'Tharon Overlook", da = "Drak'Tharon-udsigten", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DRAKTHARONKEEP2 = { en = "Drak'Tharon Overlook", da = "Drak'Tharon-udsigten", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_GUNDRAK1 = { en = "Gundrak", da = "Gundrak", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HALLSOFLIGHTNING1 = { en = "Unyielding Garrison", da = "Ubøjelig Garnison", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HALLSOFLIGHTNING1 = { en = "Unyielding Garrison", da = "Ubøjelig Garnison", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_HALLSOFLIGHTNING2 = { en = "Walk of the Makers", da = "Walk of the Makers", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HALLSOFREFLECTION1 = { en = "Halls of Reflection", da = "Halls of Reflection", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_NAXXRAMAS5 = { en = "The Lower Necropolis", da = "Den nedre nekropolis", by = "claude-haiku-5-5" }
@@ -8784,27 +8784,27 @@ L.DUNGEON_FLOOR_NEXUS803 = { en = "Band of Transmutation", da = "Transmutationsb
 L.DUNGEON_FLOOR_NEXUS804 = { en = "Band of Alignment", da = "Justeringsbåndet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_PITOFSARON1 = { en = "Pit of Saron", da = "Pit of Saron", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEEYEOFETERNITY1 = { en = "The Eye of Eternity", da = "The Eye of Eternity", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEFORGEOFSOULS1 = { en = "The Forge of Souls", da = "Smedjen of Souls", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THENEXUS1 = { en = "The Nexus", da = "Knudepunktet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_THEFORGEOFSOULS1 = { en = "The Forge of Souls", da = "Smedjen of Souls", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THENEXUS1 = { en = "The Nexus", da = "Knudepunktet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THEOBSIDIANSANCTUM1 = { en = "The Obsidian Sanctum", da = "The Obsidian Sanctum", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ULDUAR771 = { en = "Halls of Stone", da = "Stenhallerne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_UTGARDEKEEP1 = { en = "Njorndir Preparation", da = "Njorndir Preparation", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_UTGARDEKEEP2 = { en = "Dragonflayer Ascent", da = "Drageflåerens opstigning", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_UTGARDEKEEP3 = { en = "Tyr's Terrace", da = "Tyrs Terrasse", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_UTGARDEKEEP3 = { en = "Tyr's Terrace", da = "Tyrs Terrasse", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_UTGARDEPINNACLE1 = { en = "Lower Pinnacle", da = "Nedre tinde", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_UTGARDEPINNACLE2 = { en = "Upper Pinnacle", da = "Øvre tinde", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VAULTOFARCHAVON1 = { en = "Vault of Archavon", da = "Vault of Archavon", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_VIOLETHOLD1 = { en = "The Violet Hold", da = "Den Violette Fæstning", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_VIOLETHOLD1 = { en = "The Violet Hold", da = "Den Violette Fæstning", by = "madsvcarlsen" }
 L.GAIN_EXPERIENCE = { en = "|cffffffff%d|r Experience", da = "|cffffffff%d|r Erfaring", by = "claude-haiku-5-5" }
 L.ERR_LFG_PROPOSAL_FAILED = { en = "Someone has declined the invite. You have been returned to the front of the queue.", da = "En spiller har afslået invitationen. Du er blevet flyttet tilbage til forenden af køen.", by = "claude-haiku-5-5" }
 L.YOU_ARE_IN_DUNGEON_GROUP = { en = "You are in a dungeon group.", da = "Du er i en fangehulsgruppe.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL1 = { en = "The Lower Citadel", da = "Den nedre citadel", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ICECROWNCITADEL2 = { en = "The Rampart of Skulls", da = "Kraniernes Vold", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ICECROWNCITADEL3 = { en = "Deathbringer's Rise", da = "Dødbringerens højde", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ICECROWNCITADEL2 = { en = "The Rampart of Skulls", da = "Kraniernes Vold", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ICECROWNCITADEL3 = { en = "Deathbringer's Rise", da = "Dødbringerens højde", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL4 = { en = "The Frost Queen's Lair", da = "The Frost Queen's Lair", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL5 = { en = "The Upper Reaches", da = "De øvre områder", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL6 = { en = "Royal Quarters", da = "Kongelige kvarterer", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ICECROWNCITADEL7 = { en = "The Frozen Throne", da = "Den Frosne Trone", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ICECROWNCITADEL7 = { en = "The Frozen Throne", da = "Den Frosne Trone", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL8 = { en = "Frostmourne", da = "Frostmourne", by = "claude-haiku-5-5" }
 L.ERR_LFG_RANDOM_COOLDOWN_PLAYER = { en = "You can not queue for random dungeons while on random dungeon cooldown.", da = "Du kan ikke stille op i kø til tilfældige fangehuller, mens du er på nedkøling for tilfældige fangehuller.", by = "claude-haiku-5-5" }
 L.ERR_LFG_RANDOM_COOLDOWN_PARTY = { en = "One or more party members are on random dungeon cooldown.", da = "Et eller flere gruppemedlemmer er på nedkøling for tilfældige fangehuller.", by = "claude-haiku-5-5" }
@@ -9334,8 +9334,8 @@ L.OPTION_TOOLTIP_PROFANITY_FILTER_WITH_WARNING = { en = "Enable mature language 
 L.ERR_CANNOT_IGNORE_BN_FRIEND = { en = "You cannot ignore Real ID or BattleTag friends.", da = "Du kan ikke ignorere Real ID- eller BattleTag-venner.", by = "claude-haiku-5-5" }
 L.CHAT_OVERFLOW_LABEL = { en = "List All Tabs", da = "Vis alle faner", by = "claude-haiku-5-5" }
 L.NEWBIE_TOOLTIP_CHAT_OVERFLOW = { en = "Not all chat tabs can be displayed. Left-click to see all chat tabs.", da = "Ikke alle chatfaner kan vises. Venstreklik for at se alle chatfaner.", by = "claude-haiku-5-5" }
-L.RAF_SUMMON_WITH_COOLDOWN = { en = "Summon Friend (%s)", da = "Hidkald ven (%s)", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_111 = { en = "You already have three Dragonmaw allies following you.", da = "Du har allerede tre Dragegab-allierede, der følger dig.", by = "claude-haiku-5-5" }
+L.RAF_SUMMON_WITH_COOLDOWN = { en = "Summon Friend (%s)", da = "Hidkald ven (%s)", by = "madsvcarlsen" }
+L.SPELL_FAILED_CUSTOM_ERROR_111 = { en = "You already have three Dragonmaw allies following you.", da = "Du har allerede tre Dragegab-allierede, der følger dig.", by = "madsvcarlsen" }
 L.TEXT_MODE_A_STRING_RESULT_PARRY = { en = "(%d Parried)", da = "(%d parreret)", by = "claude-haiku-5-5" }
 L.QUEST_WATCH_CLICK_TO_COMPLETE = { en = "(click to complete)", da = "(klik for at fuldføre)", by = "claude-haiku-5-5" }
 L.QUEST_WATCH_POPUP_CLICK_TO_COMPLETE = { en = "Click to complete quest", da = "Klik for at fuldføre hverv", by = "claude-haiku-5-5" }
@@ -9657,19 +9657,19 @@ L.POWER_TYPE_WIND_POWER = { en = "Wind Power", da = "Vindkraft", by = "claude-ha
 L.ACHIEVEMENT_POINTS = { en = "Achievement Points", da = "Bedriftspoint", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ULDAMAN1 = { en = "Hall of the Keepers", da = "Vogternes sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ULDAMAN2 = { en = "Khaz'Goroth's Seat", da = "Khaz'Goroth's Seat", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE4 = { en = "Hall of Blackhand", da = "Sorthånds Sal", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE4 = { en = "Hall of Blackhand", da = "Sorthånds Sal", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROCKSPIRE1 = { en = "Tazz'Alor", da = "Tazz'Alor", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE2 = { en = "Skitterweb Tunnels", da = "Skittervæv-tunnelerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE3 = { en = "Hordemar City", da = "Hordemar-byen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE5 = { en = "Halycon's Lair", da = "Halycons rede", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE6 = { en = "Chamber of Battle", da = "Kammeret for Kamp", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_RAZORFENDOWNS1 = { en = "Razorfen Downs", da = "Ragermose-bakkerne", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE2 = { en = "Skitterweb Tunnels", da = "Skittervæv-tunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE3 = { en = "Hordemar City", da = "Hordemar-byen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE5 = { en = "Halycon's Lair", da = "Halycons rede", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE6 = { en = "Chamber of Battle", da = "Kammeret for Kamp", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_RAZORFENDOWNS1 = { en = "Razorfen Downs", da = "Ragermose-bakkerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SCHOLOMANCE1 = { en = "The Reliquary", da = "Relikvieskrinet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCHOLOMANCE2 = { en = "Chamber of Summoning", da = "Kaldekammeret", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCHOLOMANCE3 = { en = "The Upper Study", da = "Øvre studerværelse", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCHOLOMANCE4 = { en = "Headmaster's Study", da = "Rektorens studerværelse", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THRONEOFTIDES1 = { en = "Abyssal Halls", da = "Afgrundssalene", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THRONEOFTIDES2 = { en = "Throne of Neptulon", da = "Neptulons trone", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_THRONEOFTIDES1 = { en = "Abyssal Halls", da = "Afgrundssalene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THRONEOFTIDES2 = { en = "Throne of Neptulon", da = "Neptulons trone", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SHADOWFANGKEEP1 = { en = "The Courtyard", da = "Gården", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWFANGKEEP2 = { en = "Dining Hall", da = "Spisesalen", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWFANGKEEP7 = { en = "The Wall Walk", da = "Muren", by = "claude-haiku-5-5" }
@@ -9698,57 +9698,57 @@ L.GUILD_NEWS_FILTER6 = { en = "Epic Items Purchased", da = "Episke genstande kø
 L.GUILD_NEWS_FILTER7 = { en = "Guild Levels", da = "Laugsniveauer", by = "claude-haiku-5-5" }
 L.INSPECT_GUILD_LEVEL = { en = "Level %d %s Guild", da = "Niveau %d %s-laug", by = "claude-haiku-5-5" }
 L.INSPECT_GUILD_NUM_MEMBERS = { en = "%d Guild Members", da = "%d Medlemmer i Laug", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKWINGDESCENT1 = { en = "The Broken Hall", da = "Den Knækkede Sal", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKWINGDESCENT2 = { en = "Vault of the Shadowflame", da = "Skyggeflammens Hvælving", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT1 = { en = "The Twilight Enclave", da = "Tusmørkeenklaven", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT2 = { en = "Throne of the Apocalypse", da = "Apokalypsens trone", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT3 = { en = "The Twilight Caverns", da = "Tusmørkehulerne", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKWINGDESCENT1 = { en = "The Broken Hall", da = "Den Knækkede Sal", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKWINGDESCENT2 = { en = "Vault of the Shadowflame", da = "Skyggeflammens Hvælving", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT1 = { en = "The Twilight Enclave", da = "Tusmørkeenklaven", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT2 = { en = "Throne of the Apocalypse", da = "Apokalypsens trone", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT3 = { en = "The Twilight Caverns", da = "Tusmørkehulerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_MARAUDON1 = { en = "Caverns of Maraudon", da = "Maraudons huler", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MARAUDON2 = { en = "Zaetar's Grave", da = "Zaetars grav", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKWINGLAIR1 = { en = "Dragonmaw Garrison", da = "Dragegab-garnisonen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKWINGLAIR2 = { en = "Halls of Strife", da = "Stridens Saler", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKWINGLAIR1 = { en = "Dragonmaw Garrison", da = "Dragegab-garnisonen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKWINGLAIR2 = { en = "Halls of Strife", da = "Stridens Saler", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKWINGLAIR3 = { en = "Crimson Laboratories", da = "Crimson Laboratories", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKWINGLAIR4 = { en = "Nefarian's Lair", da = "Nefarians rede", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_RAZORFENKRAUL1 = { en = "Razorfen Kraul", da = "Ragermose-kraalen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKWINGLAIR4 = { en = "Nefarian's Lair", da = "Nefarians rede", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_RAZORFENKRAUL1 = { en = "Razorfen Kraul", da = "Ragermose-kraalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKFATHOMDEEPS1 = { en = "The Pool of Ask'Ar", da = "The Pool of Ask'Ar", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKFATHOMDEEPS2 = { en = "Moonshrine Sanctum", da = "Månehelligdommens Helligdom", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKFATHOMDEEPS3 = { en = "The Forgotten Pool", da = "Den Glemte Pøl", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_STRATHOLME2 = { en = "The Gauntlet", da = "Prøvelsen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKFATHOMDEEPS2 = { en = "Moonshrine Sanctum", da = "Månehelligdommens Helligdom", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKFATHOMDEEPS3 = { en = "The Forgotten Pool", da = "Den Glemte Pøl", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_STRATHOLME2 = { en = "The Gauntlet", da = "Prøvelsen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STRATHOLME1 = { en = "Crusader's Square", da = "Korsfarerpladsen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKDEPTHS1 = { en = "Detention Block", da = "Tilbageholdelsesblokken", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKDEPTHS2 = { en = "Shadowforge City", da = "Skyggesmedje-byen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEDEADMINES1 = { en = "The Deadmines", da = "De Døde Miner", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEDEADMINES2 = { en = "Ironclad Cove", da = "Pansrede Bugt", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BARADINHOLD1 = { en = "Baradin Hold", da = "Baradin Fæstning", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKCAVERNS1 = { en = "Chamber of Incineration", da = "Kammeret for Forbrænding", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKCAVERNS2 = { en = "Twilight Forge", da = "Tusmørkesmedjen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKROCKDEPTHS1 = { en = "Detention Block", da = "Tilbageholdelsesblokken", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKDEPTHS2 = { en = "Shadowforge City", da = "Skyggesmedje-byen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THEDEADMINES1 = { en = "The Deadmines", da = "De Døde Miner", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THEDEADMINES2 = { en = "Ironclad Cove", da = "Pansrede Bugt", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BARADINHOLD1 = { en = "Baradin Hold", da = "Baradin Fæstning", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKCAVERNS1 = { en = "Chamber of Incineration", da = "Kammeret for Forbrænding", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKCAVERNS2 = { en = "Twilight Forge", da = "Tusmørkesmedjen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THESTONECORE1 = { en = "The Stonecore", da = "The Stonecore", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DIREMAUL1 = { en = "Gordok Commons", da = "Gordok Commons", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DIREMAUL3 = { en = "Court of the Highborne", da = "Court of the Highborne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DIREMAUL2 = { en = "Capital Gardens", da = "Capital Gardens", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DIREMAUL4 = { en = "Prison of Immol'Thar", da = "Fængslet of Immol'Thar", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DIREMAUL5 = { en = "Warpwood Quarter", da = "Vrangskov Quarter", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DIREMAUL4 = { en = "Prison of Immol'Thar", da = "Fængslet of Immol'Thar", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DIREMAUL5 = { en = "Warpwood Quarter", da = "Vrangskov Quarter", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DIREMAUL6 = { en = "The Shrine of Eldretharr", da = "The Shrine of Eldretharr", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_GNOMEREGAN1 = { en = "The Hall of Gears", da = "Tandhjulssalen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_GNOMEREGAN2 = { en = "The Dormitory", da = "Sovesalen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_GNOMEREGAN3 = { en = "Launch Bay", da = "Opsendelsesrummet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_GNOMEREGAN4 = { en = "Tinkers' Court", da = "Nørklernes gård", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_GNOMEREGAN1 = { en = "The Hall of Gears", da = "Tandhjulssalen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_GNOMEREGAN2 = { en = "The Dormitory", da = "Sovesalen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_GNOMEREGAN3 = { en = "Launch Bay", da = "Opsendelsesrummet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_GNOMEREGAN4 = { en = "Tinkers' Court", da = "Nørklernes gård", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_GRIMBATOL1 = { en = "Grim Batol", da = "Grim Batol", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HALLSOFORIGINATION1 = { en = "The Vault of Lights", da = "Lysenes hvælving", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HALLSOFORIGINATION2 = { en = "Tomb of the Earthrager", da = "Jordrasens grav", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HALLSOFORIGINATION1 = { en = "The Vault of Lights", da = "Lysenes hvælving", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_HALLSOFORIGINATION2 = { en = "Tomb of the Earthrager", da = "Jordrasens grav", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_HALLSOFORIGINATION3 = { en = "The Four Seats", da = "The Four Seats", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_LOSTCITYOFTOLVIR1 = { en = "Lost City of the Tol'Vir", da = "Lost City of the Tol'Vir", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_MOLTENCORE1 = { en = "The Molten Core", da = "Den Smeltede Kerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ONYXIASLAIR1 = { en = "Onyxia's Lair", da = "Onyxias rede", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_RUINSOFAHNQIRAJ1 = { en = "Ruins of Ahn'Qiraj", da = "Ahn'Qiraj-ruinerne", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_MOLTENCORE1 = { en = "The Molten Core", da = "Den Smeltede Kerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ONYXIASLAIR1 = { en = "Onyxia's Lair", da = "Onyxias rede", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_RUINSOFAHNQIRAJ1 = { en = "Ruins of Ahn'Qiraj", da = "Ahn'Qiraj-ruinerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SKYWALL1 = { en = "The Vortex Pinnacle", da = "The Vortex Pinnacle", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THRONEOFTHEFOURWINDS1 = { en = "Throne of the Four Winds", da = "Throne of the Four Winds", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AHNQIRAJ1 = { en = "The Hive Undergrounds", da = "The Hive Undergrounds", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AHNQIRAJ2 = { en = "The Temple Gates", da = "The Temple Gates", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AHNQIRAJ3 = { en = "Vault of C'Thun", da = "Vault of C'Thun", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THESTOCKADE1 = { en = "Stormwind Stockade", da = "Stormvind-fængslet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_THESTOCKADE1 = { en = "Stormwind Stockade", da = "Stormvind-fængslet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THETEMPLEOFATALHAKKAR1 = { en = "The Temple of Atal' Hakkar", da = "The Temple of Atal' Hakkar", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_WAILINGCAVERNS1 = { en = "Wailing Caverns", da = "De Klagende Huler", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_WAILINGCAVERNS1 = { en = "Wailing Caverns", da = "De Klagende Huler", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ZULFARRAK = { en = "Zul' Farrak", da = "Zul' Farrak", by = "claude-haiku-5-5" }
 L.USE_RAID_STYLE_PARTY_FRAMES = { en = "Use Raid-Style Party Frames", da = "Brug togtstil for gruppe-rammer", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_USE_RAID_STYLE_PARTY_FRAMES = { en = "Uses Party Frames in the same style as the Raid Frames. These frames obey your Raid Frame options.", da = "Bruger gruppens rammer i samme stil som togtrammerne. Disse rammer følger dine togtindstillinger.", by = "claude-haiku-5-5" }
@@ -9891,7 +9891,7 @@ L.TUTORIAL_TITLE61_ROGUE = { en = "Combo Points", da = "Kombopoint", by = "claud
 L.TUTORIAL_TITLE61_SHAMAN = { en = "Totems", da = "Totemer", by = "claude-haiku-5-5" }
 L.TUTORIAL61_SHAMAN = { en = "You have learned your first |cffffd200totem|r! Different kinds of totems provide different kinds of benefits. Ultimately, you will be able to use four different totems at one time.", da = "Du har lært din første |cffffd200totem|r! Forskellige slags totemer giver forskellige slags fordele. Til sidst kan du bruge fire forskellige totemer på én gang.", by = "claude-haiku-5-5" }
 L.TUTORIAL_TITLE61_WARLOCK = { en = "Pet Action Bar", da = "Kæledyrs Handlingsbjælke", by = "claude-haiku-5-5" }
-L.TUTORIAL61_WARLOCK = { en = "You now have a |cffffd200pet action bar|r, for more control over your demon. You will be able to summon different kinds of demons for different jobs.", da = "Du har nu en |cffffd200kæledyrs handlingsbjælke|r for at have bedre kontrol over din dæmon. Du kan hidkalde forskellige slags dæmoner til forskellige opgaver.", by = "claude-haiku-5-5" }
+L.TUTORIAL61_WARLOCK = { en = "You now have a |cffffd200pet action bar|r, for more control over your demon. You will be able to summon different kinds of demons for different jobs.", da = "Du har nu en |cffffd200kæledyrs handlingsbjælke|r for at have bedre kontrol over din dæmon. Du kan hidkalde forskellige slags dæmoner til forskellige opgaver.", by = "madsvcarlsen" }
 L.TUTORIAL_TITLE61_PALADIN = { en = "Holy Power", da = "Hellig Kraft", by = "claude-haiku-5-5" }
 L.TUTORIAL61_PALADIN = { en = "You can now use |cffffd200Holy Power|r. Your Crusader Strike generates Holy Power, and your Word of Glory can spend it.", da = "Du kan nu bruge |cffffd200Hellig Kraft|r. Dit Korsfarerangreb genererer Hellig Kraft, og dit Herlighedsord kan bruge den.", by = "claude-haiku-5-5" }
 L.TUTORIAL57_ORC = { en = "Remember to visit |cffffd200Gornek|r. He has a quest for you! |cffffd200Right Click|r on him when your cursor is a |cffffd200Yellow Question Mark|r.", da = "Husk at besøge |cffffd200Gornek|r. Han har et hverv til dig! |cffffd200Højreklik|r på ham, når din markør er et |cffffd200gult spørgsmålstegn|r.", by = "claude-haiku-5-5" }
@@ -9989,7 +9989,7 @@ L.WORLD_MARKER4 = { en = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_
 L.WORLD_MARKER5 = { en = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_1:14:14|t |cffffff00Yellow|r World Marker", da = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_1:14:14|t |cffffff00Gul|r Verdensmarkør", by = "claude-haiku-5-5" }
 L.BATTLEFIELD_IN_QUEUE_RATED = { en = "You are in the queue for %s\nAverage wait time: %s\nTime in queue: %s", da = "Du er i kø til %s\nGennemsnitlig ventetid: %s\nTid i kø: %s", by = "claude-haiku-5-5" }
 L.WINTERGRASP_DESCRIPTION = { en = "An ancient Titan stronghold built to protect the Vault of Archavon.  Horde and Alliance forces battle furiously for control of the place, eager to seize the artifacts and relics held within the vault for their battle against the Lich King.\n\nGnome and goblin engineers work feverishly in hastily-assembled workshops to crank out the mighty siege engines attackers will need to batter down the fortress' walls and towers.\n\n", da = "En gammel Titan-festning bygget for at beskytte Archavons Hvælv. Horde- og Alliance-styrker kæmper voldsomt om kontrollen over stedet, ivrige efter at gribe de artefakter og relikvier, der er gemt i hvælvet, til deres kamp mod Lich King.\n\nGnome- og goblin-ingeniører arbejder febrilsk i hastigt samlede værksteder for at producere de mægtige belejringsmaskiner, angriberne får brug for at nedbryde fæstningens mure og tårne.\n\n", by = "claude-haiku-5-5" }
-L.TOL_BARAD_DESCRIPTION = { en = "Once a mighty island citadel of Stromgarde, Tol Barad was razed and later abandoned by rampaging orcs in the Second War. Years later the island was reclaimed by Kul Tiras, and a band of wizards oversaw the construction of a vast magical prison over the fortress' ruins.\n\nAs a large-scale battle, the attacking team must simultaneously control the Ironclad Garrison, Warden's Vigil, and Slagworks to claim victory.  The attacking force may use abandoned siege vehicles to destroy the three watch towers, extending the duration of the battle.\n\n", da = "Engang var Tol Barad en mægtig ø-citadel for Stromgarde, men den blev jævnet med jorden og senere forladt af rasende orker i den Anden Krig. Mange år senere blev øen genvundet af Kul Tiras, og en flok troldmænd overvågede bygningen af et enormt magisk fængsel over fæstningens ruiner.\n\nSom et slag i stor skala skal angrebsholdet samtidig kontrollere Ironclad Garrison, Warden's Vigil og Slaggeværk for at vinde.  Angrebsstyrken kan bruge forladte belejringskøretøjer til at ødelægge de tre udkigstårne og dermed forlænge slaget.\n\n", by = "claude-haiku-5-5" }
+L.TOL_BARAD_DESCRIPTION = { en = "Once a mighty island citadel of Stromgarde, Tol Barad was razed and later abandoned by rampaging orcs in the Second War. Years later the island was reclaimed by Kul Tiras, and a band of wizards oversaw the construction of a vast magical prison over the fortress' ruins.\n\nAs a large-scale battle, the attacking team must simultaneously control the Ironclad Garrison, Warden's Vigil, and Slagworks to claim victory.  The attacking force may use abandoned siege vehicles to destroy the three watch towers, extending the duration of the battle.\n\n", da = "Engang var Tol Barad en mægtig ø-citadel for Stromgarde, men den blev jævnet med jorden og senere forladt af rasende orker i den Anden Krig. Mange år senere blev øen genvundet af Kul Tiras, og en flok troldmænd overvågede bygningen af et enormt magisk fængsel over fæstningens ruiner.\n\nSom et slag i stor skala skal angrebsholdet samtidig kontrollere Ironclad Garrison, Warden's Vigil og Slaggeværk for at vinde.  Angrebsstyrken kan bruge forladte belejringskøretøjer til at ødelægge de tre udkigstårne og dermed forlænge slaget.\n\n", by = "madsvcarlsen" }
 L.ERROR_CINEMATIC = { en = "This cinematic is not available", da = "Denne filmsekvens er ikke tilgængelig", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_NO_ACTIONS = { en = "You can't take actions right now.", da = "Du kan ikke udføre handlinger lige nu.", by = "claude-haiku-5-5" }
 L.CONVERT_TO_PARTY = { en = "Convert To Party", da = "Konverter til gruppe", by = "claude-haiku-5-5" }
@@ -10077,7 +10077,7 @@ L.GRAVEYARD_SELECTED_TOOLTIP = { en = "You will resurrect at this graveyard.", d
 L.GRAVEYARD_ELIGIBLE = { en = "Eligible Graveyard", da = "Tilgængeligt gravsted", by = "claude-haiku-5-5" }
 L.GRAVEYARD_ELIGIBLE_TOOLTIP = { en = "Click to select this graveyard. You will resurrect here when you die.", da = "Klik for at vælge dette gravsted. Du genopstår her, når du dør.", by = "claude-haiku-5-5" }
 L.PVP_CONQUEST_TOOLTIP = { en = "There is a limit to the number of Conquest Points you can earn in one week. This limit is determined by the highest pvp rating you achieved last week.", da = "Der er en grænse for, hvor mange erobringspoint du kan optjene på en uge. Grænsen afgøres af den højeste PvP-rating, du opnåede i sidste uge.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_RAGEFIRE1 = { en = "Ragefire Chasm", da = "Raseriildskløften", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_RAGEFIRE1 = { en = "Ragefire Chasm", da = "Raseriildskløften", by = "madsvcarlsen" }
 L.STAT_MOVEMENT_GROUND_TOOLTIP = { en = "Run Speed: %d%%", da = "Løbefart: %d%%", by = "claude-haiku-5-5" }
 L.STAT_MOVEMENT_FLIGHT_TOOLTIP = { en = "Flight Speed: %d%%", da = "Flyvefart: %d%%", by = "claude-haiku-5-5" }
 L.STAT_MOVEMENT_SWIM_TOOLTIP = { en = "Swim Speed: %d%%", da = "Svømmefart: %d%%", by = "claude-haiku-5-5" }
@@ -10258,13 +10258,13 @@ L.GUILD_INTEREST_RP = { en = "Role Playing", da = "Rollespil", by = "claude-haik
 L.GUILD_INTEREST = { en = "Guild Interests", da = "Laugsinteresser", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_129 = { en = "Your pet must be attacking a target.", da = "Dit kæledyr skal angribe et mål.", by = "claude-haiku-5-5" }
 L.GUILDFINDER_POPUP_TEXT = { en = "Requesting Guild Membership", da = "Anmoder om medlemskab af laug", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_AUCHENAICRYPTS1 = { en = "Halls of the Hereafter", da = "Efterlivets Saler", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_AUCHENAICRYPTS2 = { en = "Bridge of Souls", da = "Sjælenes Bro", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_AUCHENAICRYPTS1 = { en = "Halls of the Hereafter", da = "Efterlivets Saler", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_AUCHENAICRYPTS2 = { en = "Bridge of Souls", da = "Sjælenes Bro", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_COILFANGRESERVOIR1 = { en = "Serpentshrine Cavern", da = "Serpentshrine Cavern", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_COTHILLSBRADFOOTHILLS1 = { en = "Old Hillsbrad", da = "Old Hillsbrad", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_COTMOUNTHYJAL1 = { en = "Battle for Mount Hyjal", da = "Battle for Hyjal-bjerget", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_COTTHEBLACKMORASS1 = { en = "The Black Morass", da = "Den Sorte Morads", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_GRUULSLAIR1 = { en = "Gruul's Lair", da = "Gruuls Rede", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_COTHILLSBRADFOOTHILLS1 = { en = "Old Hillsbrad", da = "Old Bakkebred", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_COTMOUNTHYJAL1 = { en = "Battle for Mount Hyjal", da = "Battle for Hyjal-bjerget", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_COTTHEBLACKMORASS1 = { en = "The Black Morass", da = "Den Sorte Morads", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_GRUULSLAIR1 = { en = "Gruul's Lair", da = "Gruuls Rede", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_HELLFIRERAMPARTS1 = { en = "Hellfire Ramparts", da = "Hellfire Ramparts", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHAN1 = { en = "Servant's Quarters", da = "Tjenerkvarteret", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHAN2 = { en = "Upper Livery Stables", da = "Øvre stalde", by = "claude-haiku-5-5" }
@@ -10282,24 +10282,24 @@ L.DUNGEON_FLOOR_KARAZHAN13 = { en = "The Celestial Watch", da = "Himmelvagten", 
 L.DUNGEON_FLOOR_KARAZHAN14 = { en = "Gamesman's Hall", da = "Spilmesterens sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHAN15 = { en = "Medivh's Chambers", da = "Medivh's Chambers", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHAN16 = { en = "The Power Station", da = "Kraftværket", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_KARAZHAN17 = { en = "Netherspace", da = "Nether-rummet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_KARAZHAN17 = { en = "Netherspace", da = "Nether-rummet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_MAGISTERSTERRACE1 = { en = "Grand Magister's Asylum", da = "Storemagisterens asyl", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MAGISTERSTERRACE2 = { en = "Observation Grounds", da = "Observationsområdet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MAGTHERIDONSLAIR1 = { en = "Magtheridon's Lair", da = "Magtheridon's Lair", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MANATOMBS1 = { en = "Mana Tombs", da = "Managravene", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SETHEKKHALLS1 = { en = "Veil Sethekk", da = "Sethekk-sløret", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SETHEKKHALLS1 = { en = "Veil Sethekk", da = "Sethekk-sløret", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SETHEKKHALLS2 = { en = "Halls of Mourning", da = "Sorgens haller", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWLABYRINTH1 = { en = "Shadow Labyrinth", da = "Skyggelabyrint", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SHADOWLABYRINTH1 = { en = "Shadow Labyrinth", da = "Skyggelabyrint", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SUNWELLPLATEAU0 = { en = "Sunwell Plateau", da = "Sunwell Plateau", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SUNWELLPLATEAU1 = { en = "Shrine of the Eclipse", da = "Formørkelsens helligdom", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEARCATRAZ1 = { en = "Stasis Block: Trion", da = "Stasisblokken: Trion", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THEARCATRAZ2 = { en = "Stasis Block: Maximus", da = "Stasisblokken: Maximus", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_THEARCATRAZ1 = { en = "Stasis Block: Trion", da = "Stasisblokken: Trion", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THEARCATRAZ2 = { en = "Stasis Block: Maximus", da = "Stasisblokken: Maximus", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THEARCATRAZ3 = { en = "Containment Core", da = "Indeslutningskernen", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEBLOODFURNACE1 = { en = "The Blood Furnace", da = "The Blood Furnace", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEBOTANICA1 = { en = "The Botanica", da = "The Botanica", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEMECHANAR1 = { en = "The Mechanar", da = "The Mechanar", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEMECHANAR2 = { en = "Calculation Chamber", da = "Beregningskammeret", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THESHATTEREDHALLS1 = { en = "The Shattered Halls", da = "De Splintrede Sale", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_THESHATTEREDHALLS1 = { en = "The Shattered Halls", da = "De Splintrede Sale", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THESLAVEPENS1 = { en = "The Slave Pens", da = "The Slave Pens", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THESTEAMVAULT1 = { en = "The Steamvault", da = "The Steamvault", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THESTEAMVAULT2 = { en = "The Cooling Pools", da = "Kølebassinerne", by = "claude-haiku-5-5" }
@@ -10447,15 +10447,15 @@ L.PVP_CURRENCY_CAP_RATEDBG = { en = "You may only receive a certain number of %s
 L.FROM_ARENA = { en = "Arena Battles:", da = "Arenakampe:", by = "claude-haiku-5-5" }
 L.FROM_RATEDBG = { en = "Rated Battlegrounds:", da = "Rangerede slagmarker:", by = "claude-haiku-5-5" }
 L.ERR_BATTLEGROUND_PLAYERS_FROM_DIFFERENT_REALMS = { en = "You cannot queue for a battleground while players from different gameplay styles are in your party.", da = "Du kan ikke stille op i kø til et slagfelt, mens spillere med forskellige spilstile er i din gruppe.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE0 = { en = "Illidari Training Grounds", da = "Illidari-træningsområderne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE1 = { en = "Karabor Sewers", da = "Karabor-kloakkerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE2 = { en = "Sanctuary of Shadows", da = "Skyggernes Fristed", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE3 = { en = "Halls of Anguish", da = "Pinens Saler", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE4 = { en = "Gorefiend's Vigil", da = "Gorefiends Vagt", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE5 = { en = "Den of Mortal Delights", da = "Jordiske Fornøjelsers Hule", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE6 = { en = "Chamber of Command", da = "Kammeret for Kommando", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE7 = { en = "Temple Summit", da = "Tempeltoppen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THENEXUSLEGENDARY1 = { en = "The Nexus", da = "Knudepunktet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKTEMPLE0 = { en = "Illidari Training Grounds", da = "Illidari-træningsområderne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE1 = { en = "Karabor Sewers", da = "Karabor-kloakkerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE2 = { en = "Sanctuary of Shadows", da = "Skyggernes Fristed", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE3 = { en = "Halls of Anguish", da = "Pinens Saler", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE4 = { en = "Gorefiend's Vigil", da = "Gorefiends Vagt", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE5 = { en = "Den of Mortal Delights", da = "Jordiske Fornøjelsers Hule", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE6 = { en = "Chamber of Command", da = "Kammeret for Kommando", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE7 = { en = "Temple Summit", da = "Tempeltoppen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_THENEXUSLEGENDARY1 = { en = "The Nexus", da = "Knudepunktet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_FIRELANDS0 = { en = "The Firelands", da = "The Firelands", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_FIRELANDS1 = { en = "The Anvil of Conflagration", da = "The Anvil of Conflagration", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_FIRELANDS2 = { en = "Sulfuron Keep", da = "Sulfuron Keep", by = "claude-haiku-5-5" }
@@ -10663,15 +10663,15 @@ L.DUNGEON_FLOOR_ENDTIME2 = { en = "Ruby Dragonshrine", da = "Ruby Dragonshrine",
 L.DUNGEON_FLOOR_ENDTIME3 = { en = "Obsidian Dragonshrine", da = "Obsidian Dragonshrine", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ENDTIME4 = { en = "Emerald Dragonshrine", da = "Emerald Dragonshrine", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ENDTIME5 = { en = "Bronze Dragonshrine", da = "Bronze Dragonshrine", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HOUROFTWILIGHT0 = { en = "Hour of Twilight", da = "Tusmørkets time", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HOUROFTWILIGHT1 = { en = "Wyrmrest Temple", da = "Dragehviletemplet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HOUROFTWILIGHT0 = { en = "Hour of Twilight", da = "Tusmørkets time", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_HOUROFTWILIGHT1 = { en = "Wyrmrest Temple", da = "Dragehviletemplet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAGONSOUL0 = { en = "Dragonblight", da = "Dragonblight", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAGONSOUL1 = { en = "Maw of Go'rath", da = "Go'raths Svælg", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAGONSOUL2 = { en = "Maw of Shu'ma", da = "Shu'mas Svælg", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DRAGONSOUL1 = { en = "Maw of Go'rath", da = "Go'raths Svælg", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DRAGONSOUL2 = { en = "Maw of Shu'ma", da = "Shu'mas Svælg", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAGONSOUL3 = { en = "Eye of Eternity", da = "Eye of Eternity", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONSOUL4 = { en = "Skyfire Airship", da = "Skyfire Airship", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONSOUL5 = { en = "Spine of Deathwing", da = "Spine of Deathwing", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAGONSOUL6 = { en = "The Maelstrom", da = "Malstrømmen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DRAGONSOUL6 = { en = "The Maelstrom", da = "Malstrømmen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_WELLOFETERNITY = { en = "Well of Eternity", da = "Evighedens brønd", by = "claude-haiku-5-5" }
 L.LOOT_ROLL_ROLLED_NEED_ROLE_BONUS = { en = "Need Roll - %d for %s by %s + Role Bonus", da = "Behov-slag - %d for %s af %s + rollebonus", by = "claude-haiku-5-5" }
 L.POWER_TYPE_DW_BACK_HEAT = { en = "Heat", da = "Varme", by = "claude-haiku-5-5" }
@@ -10868,7 +10868,7 @@ L.BALANCE_TOOLTIP = { en = "Displays progress toward activating a Lunar or Solar
 L.DEMONIC_FURY_TOOLTIP = { en = "Your damaging spells and pet abilities generate Demonic Fury. You can use Metamorphosis to transform into a demon at will, but all abilities used consume Demonic Fury.", da = "Dine skadegørende trolddomme og kæledyrsevner genererer Dæmonisk furie. Du kan bruge Metamorfose til at forvandle dig til en dæmon efter behov, men alle evner, der bruges, forbruger Dæmonisk furie.", by = "claude-haiku-5-5" }
 L.BURNING_EMBERS_TOOLTIP = { en = "Burning Embers are generated by casting Incinerate and are consumed by Chaos Bolt to deal damage or Ember Tap to heal you.", da = "Brændende gløder dannes, når du kaster Brænd, og de forbruges af Kaosbolt for at give skade eller af Glødtap for at hele dig.", by = "claude-haiku-5-5" }
 L.WILD_PETS = { en = "Wild Pets", da = "Vildt kæledyr", by = "claude-haiku-5-5" }
-L.SUMMON_RANDOM_PET = { en = "Summon Random Pet", da = "Hidkald tilfældigt kæledyr", by = "claude-haiku-5-5" }
+L.SUMMON_RANDOM_PET = { en = "Summon Random Pet", da = "Hidkald tilfældigt kæledyr", by = "madsvcarlsen" }
 L.FIND_BATTLE = { en = "Find Battle", da = "Find kamp", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_156 = { en = "Statue is out of range of the target.", da = "Statuen er uden for rækkevidde af målet.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_157 = { en = "You don't have a statue summoned.", da = "Du har ingen statue fremkaldt.", by = "claude-haiku-5-5" }
@@ -11235,18 +11235,18 @@ L.LEVEL_UP_GLYPHSLOT_LINK = { en = "New |cffFF4E00|Hglyphpane:|h[Glyph Slots]|h|
 L.GLYPH_SLOTS = { en = "Glyph Slots", da = "Glyfpladser", by = "claude-haiku-5-5" }
 L.PET_RELEASE_LABEL = { en = "Are you sure you want to release |cffffd200%s|r?", da = "Er du sikker på, at du vil frigive |cffffd200%s|r?", by = "claude-haiku-5-5" }
 L.FROM_RANDOMBG = { en = "Random Battlegrounds:", da = "Tilfældige slagmarker:", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_EASTTEMPLE1 = { en = "Temple of the Jade Serpent", da = "Jadeslangens Tempel", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_EASTTEMPLE2 = { en = "The Scrollkeeper's Sanctum", da = "Rullevogterens helligdom", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_EASTTEMPLE1 = { en = "Temple of the Jade Serpent", da = "Jadeslangens Tempel", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_EASTTEMPLE2 = { en = "The Scrollkeeper's Sanctum", da = "Rullevogterens helligdom", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SCARLETCATHEDRAL1 = { en = "Forlorn Cloister", da = "Det forladte kloster", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCARLETCATHEDRAL2 = { en = "Crusader's Chapel", da = "Korsfarerkapellet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCARLETHALLS1 = { en = "Training Grounds", da = "Træningspladserne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCARLETHALLS2 = { en = "Athenaeum", da = "Athenæum", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWPANHIDEOUT0 = { en = "Shado-Pan Monastery", da = "Shado-Pan Monastery", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWPANHIDEOUT1 = { en = "Cloudstrike Dojo", da = "Skyslag-dojoen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWPANHIDEOUT2 = { en = "Snowdrift Dojo", da = "Snedrevs Dojo", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWPANHIDEOUT3 = { en = "Sealed Chambers", da = "Forseglede Kamre", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SHADOWPANHIDEOUT1 = { en = "Cloudstrike Dojo", da = "Skyslag-dojoen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SHADOWPANHIDEOUT2 = { en = "Snowdrift Dojo", da = "Snedrevs Dojo", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SHADOWPANHIDEOUT3 = { en = "Sealed Chambers", da = "Forseglede Kamre", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STORMSTOUTBREWERY1 = { en = "Grain Cellar", da = "Kornkælderen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_STORMSTOUTBREWERY2 = { en = "Stormstout Brewhall", da = "Stormstærk-brygsalen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_STORMSTOUTBREWERY2 = { en = "Stormstout Brewhall", da = "Stormstærk-brygsalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STORMSTOUTBREWERY3 = { en = "The Great Wheel", da = "Det store hjul", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_STORMSTOUTBREWERY4 = { en = "The Tasting Room", da = "Smagsrummet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TERRACEOFENDLESSSPRING0 = { en = "Terrace of Endless Spring", da = "Terrace of Endless Spring", by = "claude-haiku-5-5" }
@@ -11348,53 +11348,53 @@ L.ERR_ITEM_UPGRADE_ITEM_TOO_LOW_LEVEL = { en = "Item must be level 458 or higher
 L.ERR_ITEM_UPGRADE_NO_PATH = { en = "Item cannot be upgraded", da = "Genstanden kan ikke opgraderes", by = "claude-haiku-5-5" }
 L.ERR_ITEM_UPGRADE_NO_MORE_UPGRADES = { en = "This item is fully upgraded", da = "Genstanden er fuldt opgraderet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AZUREMYSTISLE2 = { en = "Tides' Hollow", da = "Tides' Hollow", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BURNINGSTEPPES14 = { en = "Blackrock Spire", da = "Sortklippe-spiret", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BURNINGSTEPPES15 = { en = "Blackrock Caverns", da = "Sortklippe-hulerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BURNINGSTEPPES16 = { en = "Blackrock Depths", da = "Sortklippe-dybene", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_COLDRIDGEVALLEY9 = { en = "Frostmane Hovel", da = "Frostmanke Hovel", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUNMOROGH6 = { en = "Coldridge Pass", da = "Kuldekampasset", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_NEWTINKERTOWN8 = { en = "Frostmane Hold", da = "Frostmankehulen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUNMOROGH10 = { en = "Gnomeregan", da = "Gnomregan", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUNMOROGH11 = { en = "Gol'Bolar Quarry", da = "Gol'Bolar-stenbruddet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUNMOROGH7 = { en = "The Grizzled Den", da = "Den Gråhårede Hule", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUROTAR8 = { en = "Burning Blade Coven", da = "Brændende Klinge-heksekredsen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUROTAR19 = { en = "Dustwind Cave", da = "Støvvindshulen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUROTAR12 = { en = "Skull Rock", da = "Kranie-klippen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUROTAR10 = { en = "Tiragarde Keep", da = "Tiragarde Borg", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DUROTAR11 = { en = "Great Hall", da = "Storsal", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ELWYNN1 = { en = "Fargodeep Mine", da = "Fargodeep-minen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BURNINGSTEPPES14 = { en = "Blackrock Spire", da = "Sortklippe-spiret", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BURNINGSTEPPES15 = { en = "Blackrock Caverns", da = "Sortklippe-hulerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BURNINGSTEPPES16 = { en = "Blackrock Depths", da = "Sortklippe-dybene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_COLDRIDGEVALLEY9 = { en = "Frostmane Hovel", da = "Frostmanke Hovel", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUNMOROGH6 = { en = "Coldridge Pass", da = "Kuldekampasset", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_NEWTINKERTOWN8 = { en = "Frostmane Hold", da = "Frostmankehulen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUNMOROGH10 = { en = "Gnomeregan", da = "Gnomregan", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUNMOROGH11 = { en = "Gol'Bolar Quarry", da = "Gol'Bolar-stenbruddet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUNMOROGH7 = { en = "The Grizzled Den", da = "Den Gråhårede Hule", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR8 = { en = "Burning Blade Coven", da = "Brændende Klinge-heksekredsen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR19 = { en = "Dustwind Cave", da = "Støvvindshulen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR12 = { en = "Skull Rock", da = "Kranie-klippen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR10 = { en = "Tiragarde Keep", da = "Tiragarde Borg", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR11 = { en = "Great Hall", da = "Storsal", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ELWYNN1 = { en = "Fargodeep Mine", da = "Fargodeep-minen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ELWYNN2 = { en = "Lower Mines", da = "Nedre miner", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_GHOSTLANDS1 = { en = "Amani Catacombs", da = "Amani Catacombs", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_GILNEAS_TERRAIN11 = { en = "Emberstone Mine", da = "Glødstenminen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_GILNEAS_TERRAIN11 = { en = "Emberstone Mine", da = "Glødstenminen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_GILNEAS_TERRAIN22 = { en = "Main Floor", da = "Hovedetage", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_GILNEAS_TERRAIN23 = { en = "Upper Floor", da = "Øverste etage", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KEZAN5 = { en = "Kaja'Mine Gold", da = "Kaja'Mine Guld", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KEZAN6 = { en = "Kaja'Mine Silver", da = "Kaja'Mine Sølv", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KEZAN7 = { en = "Kaja'Mine Copper", da = "Kaja'Mine Kobber", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_MULGORE6 = { en = "Palemane Rock", da = "Blegmankeklippen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_MULGORE7 = { en = "The Venture Co. Mine", da = "Den Vovemod Co.-mine", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_NORTHSHIRE3 = { en = "Echo Ridge Mine", da = "Ekkokam-minen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SEARINGGORGE14 = { en = "Blackrock Spire", da = "Sortklippe-spiret", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SEARINGGORGE15 = { en = "Blackrock Caverns", da = "Sortklippe-hulerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SEARINGGORGE16 = { en = "Blackrock Depths", da = "Sortklippe-dybene", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_MULGORE6 = { en = "Palemane Rock", da = "Blegmankeklippen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_MULGORE7 = { en = "The Venture Co. Mine", da = "Den Vovemod Co.-mine", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_NORTHSHIRE3 = { en = "Echo Ridge Mine", da = "Ekkokam-minen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SEARINGGORGE14 = { en = "Blackrock Spire", da = "Sortklippe-spiret", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SEARINGGORGE15 = { en = "Blackrock Caverns", da = "Sortklippe-hulerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SEARINGGORGE16 = { en = "Blackrock Depths", da = "Sortklippe-dybene", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SILITHUS13 = { en = "Twilights Run", da = "Twilights Run", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TANARIS17 = { en = "Timeless Tunnel", da = "Den tidløse tunnel", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TANARIS18 = { en = "Caverns of Time", da = "Tidens Huler", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TANARIS18 = { en = "Caverns of Time", da = "Tidens Huler", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_TANARIS16 = { en = "The Gaping Chasm", da = "Den gabende kløft", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TANARIS15 = { en = "The Noxious Lair", da = "Den Giftige Rede", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TANARIS15 = { en = "The Noxious Lair", da = "Den Giftige Rede", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_TELDRASSIL4 = { en = "Upper Den", da = "Øvre hule", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TELDRASSIL5 = { en = "Lower Den", da = "Nedre hule", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TELDRASSIL3 = { en = "Fel Rock", da = "Fæl-klippen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWGLEN2 = { en = "Shadowthread Cave", da = "Skyggetråd-hulen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TELDRASSIL3 = { en = "Fel Rock", da = "Fæl-klippen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SHADOWGLEN2 = { en = "Shadowthread Cave", da = "Skyggetråd-hulen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THELOSTISLES3 = { en = "Mine Tunnels", da = "Minetunnelerne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THELOSTISLES4 = { en = "Mine Shaft", da = "Minesjakten", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THELOSTISLES1 = { en = "Kaja'Mite Cavern", da = "Kaja'Mite Cavern", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THELOSTISLES2 = { en = "Volcanoth's Lair", da = "Volcanoth's Lair", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DEATHKNELLSTART12 = { en = "Night Web's Hollow", da = "Natvævens Hule", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TIRISFAL13 = { en = "Scarlet Monastery Entrance", da = "Skarlagen Monastery-indgang", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_UNGOROCRATER14 = { en = "The Slithering Scar", da = "Det Slingrende Ar", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_WESTFALL4 = { en = "Gold Coast Quarry", da = "Guldkyst-stenbruddet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_WESTFALL5 = { en = "Jangolode Mine", da = "Jangoåre-minen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DEATHKNELLSTART12 = { en = "Night Web's Hollow", da = "Natvævens Hule", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_TIRISFAL13 = { en = "Scarlet Monastery Entrance", da = "Skarlagen Monastery-indgang", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_UNGOROCRATER14 = { en = "The Slithering Scar", da = "Det Slingrende Ar", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_WESTFALL4 = { en = "Gold Coast Quarry", da = "Guldkyst-stenbruddet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_WESTFALL5 = { en = "Jangolode Mine", da = "Jangoåre-minen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BREWMASTERSCENARIO011 = { en = "A Brewing Storm", da = "A Brewing Storm", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KUNLAISUMMITSCENARIO1 = { en = "Peak of Serenity", da = "Roens tinde", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEJADEFORESTSCENARIO1 = { en = "Burgled Brew", da = "Burgled Brew", by = "claude-haiku-5-5" }
@@ -11408,7 +11408,7 @@ L.DUNGEON_FLOOR_MOGUSHANVAULTS3 = { en = "Forge of the Endless", da = "De eviges
 L.DUNGEON_FLOOR_MOGUSHANPALACE1 = { en = "The Crimson Assembly Hall", da = "Den blodrøde forsamlingssal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MOGUSHANPALACE2 = { en = "Vaults of Kings Past", da = "Fortidens kongers hvælv", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MOGUSHANPALACE3 = { en = "Throne of Ancient Conquerors", da = "De gamle erobreres trone", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HEARTOFFEAR1 = { en = "Oratorium of the Voice", da = "Stemmens Oratorium", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HEARTOFFEAR1 = { en = "Oratorium of the Voice", da = "Stemmens Oratorium", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_HEARTOFFEAR2 = { en = "Heart of Fear", da = "Heart of Fear", by = "claude-haiku-5-5" }
 L.ITEM_UPGRADE_NO_MORE_UPGRADES = { en = "This item cannot be upgraded anymore.", da = "Denne genstand kan ikke opgraderes mere.", by = "claude-haiku-5-5" }
 L.ERR_PETBATTLE_ALL_PETS_DEAD = { en = "All pets in your battle slots are dead.", da = "Alle kæledyr i dine kampladser er døde.", by = "claude-haiku-5-5" }
@@ -11446,7 +11446,7 @@ L.BATTLE_PET_SOURCE_8 = { en = "Promotion", da = "Kampagne", by = "claude-haiku-
 L.BATTLE_PET_SOURCE_9 = { en = "Trading Card Game", da = "Samlekortspil", by = "claude-haiku-5-5" }
 L.BATTLE_PET_SOURCE_10 = { en = "In-Game Shop", da = "Spilbutikken", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ANCIENTMOGUCRYPT1 = { en = "Upper Burial Chamber", da = "Øvre gravkammer", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ANCIENTMOGUCRYPT2 = { en = "Crypt Depths", da = "Krypten Depths", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ANCIENTMOGUCRYPT2 = { en = "Crypt Depths", da = "Krypten Depths", by = "madsvcarlsen" }
 L.UNITNAME_TITLE_WAR_BANNER = { en = "%s's War Banner", da = "Krigsbanner tilhørende %s", by = "claude-haiku-5-5" }
 L.UNITNAME_SUMMON_TITLE18 = { en = "%s's War Banner", da = "Krigsbanner tilhørende %s", by = "claude-haiku-5-5" }
 L.PET_BATTLE_UI_VS = { en = "VS", da = "MOD", by = "claude-haiku-5-5" }
@@ -11638,7 +11638,7 @@ L.STAT_RESILIENCE_BASE_TOOLTIP = { en = "\nResilience %s (+%.2f%% Resilience)", 
 L.PVP_POWER_BASE_TOOLTIP = { en = "\nPower %s (+%.2f%% Power)", da = "\nKraft %s (+%.2f%% kraft)", by = "claude-haiku-5-5" }
 L.CREATE_PROFESSION = { en = "Create", da = "Lav", by = "claude-haiku-5-5" }
 L.ROLL = { en = "Roll", da = "Slag", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TIRISFAL12 = { en = "Night Web's Hollow", da = "Natvævens Hule", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TIRISFAL12 = { en = "Night Web's Hollow", da = "Natvævens Hule", by = "madsvcarlsen" }
 L.SLASH_RAIDFINDER1 = { en = "/raidfinder", da = "/raidfinder", by = "claude-haiku-5-5" }
 L.SLASH_RAIDFINDER2 = { en = "/raidfinder", da = "/raidfinder", by = "claude-haiku-5-5" }
 L.SLASH_RAIDFINDER3 = { en = "/rf", da = "/rf", by = "claude-haiku-5-5" }
@@ -11654,10 +11654,10 @@ L.DUNGEON_FLOOR_KUNLAISUMMIT17 = { en = "Tomb of Conquerors", da = "Erobrernes g
 L.DUNGEON_FLOOR_VALEOFETERNALBLOSSOMS18 = { en = "Guo-Lai Halls", da = "Guo-Lai Halls", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VALEOFETERNALBLOSSOMS19 = { en = "The Hall of the Serpent", da = "Slangens sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ECHOISLESSTART9 = { en = "Spitescale Cavern", da = "Spitescale Cavern", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_WESTFALL17 = { en = "The Deadmines Entrance", da = "Dødeminerne-indgang", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_WESTFALL17 = { en = "The Deadmines Entrance", da = "Dødeminerne-indgang", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BARRENS20 = { en = "Wailing Cavern Entrance", da = "Wailing Cavern-indgang", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DESOLACE21 = { en = "The Wicked Grotto", da = "Den Onde Grotte", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DESOLACE22 = { en = "Foulspore Cavern", da = "Ækelspore-hulen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DESOLACE21 = { en = "The Wicked Grotto", da = "Den Onde Grotte", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DESOLACE22 = { en = "Foulspore Cavern", da = "Ækelspore-hulen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BADLANDS18 = { en = "Uldaman Entrance", da = "Uldaman-indgang", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEJADEFOREST6 = { en = "Upper Quarry", da = "Øvre stenbrud", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEJADEFOREST7 = { en = "Lower Quarry", da = "Nedre stenbrud", by = "claude-haiku-5-5" }
@@ -11672,7 +11672,7 @@ L.PET_BATTLE_TRAP_ERR_7 = { en = "Can't trap an NPC's pets", da = "Kan ikke fang
 L.PET_BATTLE_TRAP_ERR_8 = { en = "Can't trap twice in same battle", da = "Kan ikke fange to gange i samme kamp", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AZUREMYSTISLE3 = { en = "Stillpine Hold", da = "Stillpine Hold", by = "claude-haiku-5-5" }
 L.PET_BATTLE_CURRENT_XP_FORMAT_PERCENT = { en = "XP: %d%%", da = "XP: %d%%", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TELDRASSIL2 = { en = "Shadowthread Cave", da = "Skyggetråd-hulen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TELDRASSIL2 = { en = "Shadowthread Cave", da = "Skyggetråd-hulen", by = "madsvcarlsen" }
 L.BATTLE_PET_MESSAGE_CHARGING = { en = "Charging", da = "Oplader", by = "claude-haiku-5-5" }
 L.BATTLE_PET_MESSAGE_RECOVERING = { en = "Recovering", da = "Kommer til kræfter", by = "claude-haiku-5-5" }
 L.BATTLE_PET_CANNOT_BATTLE = { en = "This creature cannot battle.", da = "Dette væsen kan ikke kæmpe.", by = "claude-haiku-5-5" }
@@ -11716,7 +11716,7 @@ L.MOUNT_JOURNAL_CANT_USE = { en = "You do not meet the requirements for this mou
 L.ERR_PETBATTLE_NOT_WHILE_IN_MATCHED_BATTLE = { en = "You can't do that in a matched pet battle.", da = "Du kan ikke gøre det i en matchet kæledyrskamp.", by = "claude-haiku-5-5" }
 L.PET_JOURNAL_HEAL_SPELL_IN_BATTLE = { en = "This spell is locked because you are in a battle.", da = "Denne trolddom er låst, fordi du er i en kamp.", by = "claude-haiku-5-5" }
 L.BATTLE_PET_NEW_PET = { en = "%s has been added to your pet journal!", da = "%s er blevet tilføjet til din kæledyrsjournal!", by = "claude-haiku-5-5" }
-L.BATTLE_PET_TOOLTIP_SUMMON = { en = "Summons and dismisses your %s.", da = "Hidkalder og afviser din %s.", by = "claude-haiku-5-5" }
+L.BATTLE_PET_TOOLTIP_SUMMON = { en = "Summons and dismisses your %s.", da = "Hidkalder og afviser din %s.", by = "madsvcarlsen" }
 L.SPELL_FAILED_APPRENTICE_RIDING_REQUIREMENT = { en = "Requires Apprentice Riding skill", da = "Kræver færdigheden Lærlings ridning", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_JOURNEYMAN_RIDING_REQUIREMENT = { en = "Requires Journeyman Riding skill", da = "Kræver færdigheden Svend-ridning", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_MASTER_RIDING_REQUIREMENT = { en = "Requires Master Riding skill", da = "Kræver færdigheden Master Riding.", by = "claude-haiku-5-5" }
@@ -11737,7 +11737,7 @@ L.LOOKING_FOR_DUNGEON_PVEFRAME = { en = "Dungeon Finder", da = "Fangehulssøgere
 L.RAID_FINDER_PVEFRAME = { en = "Raid Finder", da = "Togtfinder", by = "claude-haiku-5-5" }
 L.SCENARIOS_PVEFRAME = { en = "Scenarios", da = "Scenarier", by = "claude-haiku-5-5" }
 L.BATTLE_PET_OBJECT_MINE = { en = "Mine", da = "Mine", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ELWYNN9 = { en = "Jasperlode Mine", da = "Jaspisåre-minen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ELWYNN9 = { en = "Jasperlode Mine", da = "Jaspisåre-minen", by = "madsvcarlsen" }
 L.PET_BATTLE_INFO = { en = "Pet Battle Info", da = "Kæledyrskampsinfo", by = "claude-haiku-5-5" }
 L.CHAT_PET_BATTLE_INFO_GET = { en = "|Hchannel:PET_BATTLE_INFO|h[Pet Battle]|h:\\32", da = "|Hchannel:PET_BATTLE_INFO|h[Kæledyrskamp]|h:\\32", by = "claude-haiku-5-5" }
 L.ERR_EX_LEVLTOO_LOW_TO_REDEEM_SOR = { en = "*TEMP TEXT* Your expansion level is too low to redeem this SoR loadout", da = "*MIDLERTIDIG TEKST* Dit udvidelsesniveau er for lavt til at indløse denne SoR-udrustning", by = "claude-haiku-5-5" }
@@ -11839,22 +11839,22 @@ L.SPELL_FAILED_CUSTOM_ERROR_181 = { en = "Requires Snake Oil", da = "Kræver Sna
 L.DUNGEON_FLOOR_KUNLAISUMMIT20 = { en = "Ruins of Korune", da = "Korunes ruiner", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KUNLAISUMMIT21 = { en = "Crypt of Korune", da = "Korunes krypt", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_182 = { en = "You can't do that while a Scenario is in progress.", da = "Du kan ikke gøre det, mens et scenarie er i gang.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO0 = { en = "Illidari Training Grounds", da = "Illidari-træningsområderne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO1 = { en = "Karabor Sewers", da = "Karabor-kloakkerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO2 = { en = "Sanctuary of Shadows", da = "Skyggernes Fristed", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO3 = { en = "Halls of Anguish", da = "Pinens Saler", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO4 = { en = "Gorefiend's Vigil", da = "Gorefiends Vagt", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO5 = { en = "Den of Mortal Delights", da = "Jordiske Fornøjelsers Hule", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO6 = { en = "Chamber of Command", da = "Kammeret for Kommando", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO7 = { en = "Temple Summit", da = "Tempeltoppen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO0 = { en = "Illidari Training Grounds", da = "Illidari-træningsområderne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO1 = { en = "Karabor Sewers", da = "Karabor-kloakkerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO2 = { en = "Sanctuary of Shadows", da = "Skyggernes Fristed", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO3 = { en = "Halls of Anguish", da = "Pinens Saler", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO4 = { en = "Gorefiend's Vigil", da = "Gorefiends Vagt", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO5 = { en = "Den of Mortal Delights", da = "Jordiske Fornøjelsers Hule", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO6 = { en = "Chamber of Command", da = "Kammeret for Kommando", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO7 = { en = "Temple Summit", da = "Tempeltoppen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_KRASARANG_TERRAIN11 = { en = "Explorers' League HQ", da = "Udforskerligaens hovedkvarter", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_KRASARANG_TERRAIN12 = { en = "Ruins of Ogudei", da = "Ogudeis ruiner", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KRASARANG_TERRAIN13 = { en = "Reliquary Incursion", da = "Relikvieindtrængen", by = "claude-haiku-5-5" }
 L.ENABLE_MOUSE_SPEED = { en = "Enable Mouse Sensitivity", da = "Aktiver museføsomhed", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_MOUSE_SPEED = { en = "Enables setting a custom mouse sensitivity to override the setting from the operating system.", da = "Gør det muligt at angive en brugerdefineret musefølsomhed, der overstyrer indstillingen fra operativsystemet.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DALARANCITY1 = { en = "Dalaran City", da = "Byen Dalaran", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DALARANCITY2 = { en = "The Underbelly", da = "Undermaven", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DEEPRUNTRAM1 = { en = "Deeprun Tram", da = "Dybbane-sporvognen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DALARANCITY1 = { en = "Dalaran City", da = "Byen Dalaran", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DALARANCITY2 = { en = "The Underbelly", da = "Undermaven", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DEEPRUNTRAM1 = { en = "Deeprun Tram", da = "Dybbane-sporvognen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DEEPRUNTRAM2 = { en = "Bizmo's Brawlpub", da = "Bizmo's Brawlpub", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VOLJINSCENARIO0 = { en = "The Hidden Pass", da = "Det skjulte pas", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VOLJINSCENARIO1 = { en = "The Ancient Passage", da = "Den gamle passage", by = "claude-haiku-5-5" }
@@ -11900,7 +11900,7 @@ L.ERR_LFG_REMOVED_XP_TOGGLE = { en = "You have been removed from the queue becau
 L.ERR_LFG_REMOVED_FACTION_CHANGE = { en = "You have been removed from the queue because you or someone in your group has selected a faction.", da = "Du er blevet fjernet fra køen, fordi du eller en i din gruppe har valgt en fraktion.", by = "claude-haiku-5-5" }
 L.ERR_CANT_CAGE_PET_YET = { en = "You can't cage this pet for another %d hours and %d minutes.", da = "Du kan ikke indespærre dette kæledyr i yderligere %d timer og %d minutter.", by = "claude-haiku-5-5" }
 L.ERR_NO_LOOT_IN_CHALLENGE_MODE = { en = "You can't loot items while the Challenge is active.", da = "Du kan ikke samle genstande op, mens udfordringen er aktiv.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_183 = { en = "Requires the Darkmoon Faire to be open.", da = "Kræver at Mørkemånemarkedet er åbent.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_183 = { en = "Requires the Darkmoon Faire to be open.", da = "Kræver at Mørkemånemarkedet er åbent.", by = "madsvcarlsen" }
 L.PET_BATTLE_CURRENT_XP_FORMAT_BOTH = { en = "XP: %d/%d (%d%%)", da = "XP: %d/%d (%d%%)", by = "claude-haiku-5-5" }
 L.STATUS_TEXT_VALUE = { en = "Numeric Value", da = "Numerisk værdi", by = "claude-haiku-5-5" }
 L.STATUS_TEXT_BOTH = { en = "Both", da = "Begge", by = "claude-haiku-5-5" }
@@ -11935,7 +11935,7 @@ L.POWER_TYPE_ANIMA_V2 = { en = "Anima", da = "Anima", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID1 = { en = "Overgrown Statuary", da = "Tilgroet statuegalleri", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID2 = { en = "Royal Amphitheater", da = "Kongelig amfiteater", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID3 = { en = "Forgotten Depths", da = "Glemte dybder", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_THUNDERKINGRAID4 = { en = "Roost of Ji-Kun", da = "Ji-Kuns rede", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_THUNDERKINGRAID4 = { en = "Roost of Ji-Kun", da = "Ji-Kuns rede", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID5 = { en = "Halls of Flesh-Shaping", da = "Kødformningens haller", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID6 = { en = "Hall of Kings", da = "Kongernes sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THUNDERKINGRAID7 = { en = "Pinnacle of Storms", da = "Stormens tinde", by = "claude-haiku-5-5" }
@@ -12131,18 +12131,18 @@ L.ARENA_BATTLES_5V5 = { en = "5v5 Arena Battles", da = "5v5-arenakampe", by = "c
 L.PVP_NO_QUEUE_DISCONNECTED_GROUP = { en = "You cannot join the queue because one of your group members is disconnected.", da = "Du kan ikke deltage i køen, fordi et af dine gruppemedlemmer er afbrudt.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID0 = { en = "Scarred Vale", da = "Scarred Vale", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID1 = { en = "Pools of Power", da = "Kraftens damme", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ORGRIMMARRAID2 = { en = "Vault of Y'Shaarj", da = "Y'Shaarjs Hvælving", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ORGRIMMARRAID3 = { en = "Gates of Orgrimmar", da = "Orgrimmar-portene", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ORGRIMMARRAID4 = { en = "The Valley of Strength", da = "Styrkedalen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ORGRIMMARRAID2 = { en = "Vault of Y'Shaarj", da = "Y'Shaarjs Hvælving", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ORGRIMMARRAID3 = { en = "Gates of Orgrimmar", da = "Orgrimmar-portene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ORGRIMMARRAID4 = { en = "The Valley of Strength", da = "Styrkedalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID5 = { en = "The Cleft of Shadow", da = "Skyggespalten", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID6 = { en = "The Descent", da = "Nedstigningen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ORGRIMMARRAID7 = { en = "Kor'Kron Barracks", da = "Kor'Kron Kasernen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ORGRIMMARRAID7 = { en = "Kor'Kron Barracks", da = "Kor'Kron Kasernen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID8 = { en = "The Menagerie", da = "Menageriet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID9 = { en = "The Siegeworks", da = "Belejringsværkerne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID10 = { en = "Chamber of the Paragons", da = "Paragonernes kammer", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID11 = { en = "The Inner Sanctum", da = "Den indre helligdom", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID12 = { en = "Terrace of Endless Spring", da = "Terrace of Endless Spring", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ORGRIMMARRAID13 = { en = "Temple of the Jade Serpent", da = "Jadeslangens Tempel", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ORGRIMMARRAID13 = { en = "Temple of the Jade Serpent", da = "Jadeslangens Tempel", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID14 = { en = "Temple of the Red Crane", da = "Temple of the Red Crane", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_199 = { en = "You can only have one Healing Rain active at a time.", da = "Du kan kun have én Healing Rain aktiv ad gangen.", by = "claude-haiku-5-5" }
 L.FLEX_RAID_NEED_LESS = { en = "Your group needs %d less players to start a flexible raid.", da = "Din gruppe har brug for %d færre spillere for at starte et fleksibelt togt.", by = "claude-haiku-5-5" }
@@ -12266,7 +12266,7 @@ L.RAF_DESCRIPTION = { en = "Earn game time, in-game rewards,\nand more by recrui
 L.RAF_BENEFITS = { en = "Benefits", da = "Fordele", by = "claude-haiku-5-5" }
 L.RAF_BENEFIT1 = { en = "Level Faster", da = "Stig hurtigere i niveau", by = "claude-haiku-5-5" }
 L.RAF_BENEFIT2 = { en = "Grantable Levels", da = "Niveauer, du kan give", by = "claude-haiku-5-5" }
-L.RAF_BENEFIT3 = { en = "Summon your friend", da = "Hidkald din ven", by = "claude-haiku-5-5" }
+L.RAF_BENEFIT3 = { en = "Summon your friend", da = "Hidkald din ven", by = "madsvcarlsen" }
 L.RAF_BENEFIT4 = { en = "30 days of free game time", da = "30 dages gratis spilletid", by = "claude-haiku-5-5" }
 L.RAF_BENEFIT5 = { en = "In-Game Mount", da = "Mount i spillet", by = "claude-haiku-5-5" }
 L.RAF_SEND_INVITATION = { en = "Send Invitation", da = "Send invitation", by = "claude-haiku-5-5" }
@@ -12408,7 +12408,7 @@ L.CHARACTER_UPGRADE_READY_DESCRIPTION = { en = "Log out to boost your character.
 L.CHARACTER_UPGRADE_LOG_OUT_NOW = { en = "Log Out Now", da = "Log ud nu", by = "claude-haiku-5-5" }
 L.CHARACTER_UPGRADE_POPUP_LATER = { en = "Later", da = "Senere", by = "claude-haiku-5-5" }
 L.GARRISON_PLAN_REQUIRED = { en = "Plan Required", da = "Plan kræves", by = "claude-haiku-5-5" }
-L.POWER_TYPE_BLACKROCK_ORE = { en = "Blackrock Ore", da = "Sortklippe-malm", by = "claude-haiku-5-5" }
+L.POWER_TYPE_BLACKROCK_ORE = { en = "Blackrock Ore", da = "Sortklippe-malm", by = "madsvcarlsen" }
 L.SPELL_FAILED_TARGET_HAS_RESURRECT_PENDING = { en = "Target has a resurrection pending", da = "Målet har en genoplivning i gang", by = "claude-haiku-5-5" }
 L.GARRISON_UPGRADE_COMPLETE = { en = "Upgrade Complete", da = "Opgradering fuldført", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_208 = { en = "The Arkonite Protector is not in range.", da = "Arkonite Protector er ikke inden for rækkevidde.", by = "claude-haiku-5-5" }
@@ -12515,10 +12515,10 @@ L.GARRISON_FOLLOWER_REMOVED = { en = "%s is no longer your follower.", da = "%s 
 L.SPELL_FAILED_CANT_REPLACE_ITEM_BONUS = { en = "That item cannot be modified.", da = "Genstanden kan ikke ændres.", by = "claude-haiku-5-5" }
 L.PVP_TAB_GROUPS = { en = "Premade Groups", da = "Færdige grupper", by = "claude-haiku-5-5" }
 L.REWARD_FOR_PVP_COMPETING = { en = "Reward For Competing", da = "Belønning for deltagelse", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_213 = { en = "You may only carry one type of Blackrock Munitions.", da = "Du må kun bære én type Sortklippe Munitions.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_214 = { en = "You have run out of Blackrock Munitions.", da = "Du er løbet tør for Sortklippe Munitions.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_213 = { en = "You may only carry one type of Blackrock Munitions.", da = "Du må kun bære én type Sortklippe Munitions.", by = "madsvcarlsen" }
+L.SPELL_FAILED_CUSTOM_ERROR_214 = { en = "You have run out of Blackrock Munitions.", da = "Du er løbet tør for Sortklippe Munitions.", by = "madsvcarlsen" }
 L.LOOT_ROLL = { en = "Loot Roll", da = "Udbytteslag", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_215 = { en = "You are carrying the maximum amount of Blackrock Munitions.", da = "Du bærer den maksimale mængde Sortklippe Munitions.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_215 = { en = "You are carrying the maximum amount of Blackrock Munitions.", da = "Du bærer den maksimale mængde Sortklippe Munitions.", by = "madsvcarlsen" }
 L.BAG_FILTER_ASSIGN_TO = { en = "Assign to Bag:", da = "Tildel til taske:", by = "claude-haiku-5-5" }
 L.BAG_FILTER_CLEANUP = { en = "Cleanup", da = "Oprydning", by = "claude-haiku-5-5" }
 L.BAG_FILTER_EQUIPMENT = { en = "Equipment", da = "Udstyr", by = "claude-haiku-5-5" }
@@ -12686,16 +12686,16 @@ L.SPLASH_NEW_FEATURE1_DESC = { en = "Build your own personal fortress in Draenor
 L.SPLASH_NEW_FEATURE2_TITLE = { en = "New Character Models", da = "Nye figurmodeller", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_FEATURE2_DESC = { en = "Classic character models have been upgraded with higher detail and new animations.", da = "Klassiske figurmodeller er blevet opgraderet med højere detaljegrad og nye animationer.", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_RIGHT_TITLE = { en = "Draenor", da = "Draenor", by = "claude-haiku-5-5" }
-L.SPLASH_NEW_RIGHT_DESC = { en = "A new world of adventure awaits beyond the Dark Portal.", da = "En ny verden af eventyr venter bag Den Mørke Portal.", by = "claude-haiku-5-5" }
+L.SPLASH_NEW_RIGHT_DESC = { en = "A new world of adventure awaits beyond the Dark Portal.", da = "En ny verden af eventyr venter bag Den Mørke Portal.", by = "madsvcarlsen" }
 L.SPLASH_BOOST_HEADER = { en = "Congratulations!", da = "Tillykke!", by = "claude-haiku-5-5" }
 L.SPLASH_BOOST_LABEL = { en = "Here are some tips to get you started with your boosted character!", da = "Her er nogle tips, så du kommer godt i gang med din boostede figur!", by = "claude-haiku-5-5" }
 L.SPLASH_BOOST_FEATURE1_TITLE = { en = "Where are my items?", da = "Hvor er mine genstande?", by = "claude-haiku-5-5" }
 L.SPLASH_BOOST_FEATURE1_DESC = { en = "We gave you a new set of gear and your old gear has been mailed to you.", da = "Vi har givet dig et nyt sæt udstyr, og dit gamle udstyr er sendt til dig i posten.", by = "claude-haiku-5-5" }
 L.SPLASH_BOOST_FEATURE2_TITLE = { en = "Abilities", da = "Evner", by = "claude-haiku-5-5" }
-L.SPLASH_BOOST_FEATURE2_DESC = { en = "You will earn your abilities while questing in the Blasted Lands.", da = "Du optjener dine evner, mens du tager hverv i De Hærgede Lande.", by = "claude-haiku-5-5" }
+L.SPLASH_BOOST_FEATURE2_DESC = { en = "You will earn your abilities while questing in the Blasted Lands.", da = "Du optjener dine evner, mens du tager hverv i De Hærgede Lande.", by = "madsvcarlsen" }
 L.SPLASH_BOOST_RIGHT_TITLE = { en = "Where should I go?", da = "Hvor skal jeg hen?", by = "claude-haiku-5-5" }
-L.SPLASH_BOOST_RIGHT_DESC_ALLIANCE = { en = "Head to the Blasted Lands and talk to Vindicator Maraad.", da = "Tag til De Hærgede Lande og tal med Vindicator Maraad.", by = "claude-haiku-5-5" }
-L.SPLASH_BOOST2_RIGHT_DESC = { en = "Head to the Dark Portal and talk to Archmage Khadgar.", da = "Tag til Den Mørke Portal og tal med Ærkemagiker Khadgar.", by = "claude-haiku-5-5" }
+L.SPLASH_BOOST_RIGHT_DESC_ALLIANCE = { en = "Head to the Blasted Lands and talk to Vindicator Maraad.", da = "Tag til De Hærgede Lande og tal med Vindicator Maraad.", by = "madsvcarlsen" }
+L.SPLASH_BOOST2_RIGHT_DESC = { en = "Head to the Dark Portal and talk to Archmage Khadgar.", da = "Tag til Den Mørke Portal og tal med Ærkemager Khadgar.", by = "madsvcarlsen" }
 L.FLOATING_COMBAT_PETBATTLE_LABEL = { en = "Floating Combat Text for Pet Battles", da = "Flydende kamptekst til kæledyrskampe", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_SHOW_PETBATTLE_COMBAT = { en = "Checking this will enable additional combat messages to appear in pet battles.", da = "Markér for at få flere kampbeskeder vist under kæledyrskampe.", by = "claude-haiku-5-5" }
 L.GAMEMENU_BOOST_BUTTON = { en = "Character Boost", da = "Figurforstærkning", by = "claude-haiku-5-5" }
@@ -12819,7 +12819,7 @@ L.ITEM_DELTA_DUAL_WIELD_COMPARISON_OFFHAND_DESCRIPTION = { en = "(With |c%s%s|r 
 L.ITEM_DELTA_DUAL_WIELD_COMPARISON_MAINHAND_DESCRIPTION = { en = "(With |c%s%s|r equipped in your main-hand)", da = "(Med |c%s%s|r påtaget i primærhånden)", by = "claude-haiku-5-5" }
 L.ITEM_COMPARISON_SWAP_ITEM_OFFHAND_DESCRIPTION = { en = "Press %s to cycle through your off-hand items.", da = "Tryk på %s for at skifte mellem dine genstande i anden hånd.", by = "claude-haiku-5-5" }
 L.ITEM_COMPARISON_SWAP_ITEM_MAINHAND_DESCRIPTION = { en = "Press %s to cycle through your main-hand items.", da = "Tryk på %s for at skifte mellem dine genstande i primærhånden.", by = "claude-haiku-5-5" }
-L.SPLASH_BOOST_RIGHT_DESC_HORDE = { en = "Head to the Blasted Lands and talk to Thrall.", da = "Tag til De Hærgede Lande og tal med Thrall.", by = "claude-haiku-5-5" }
+L.SPLASH_BOOST_RIGHT_DESC_HORDE = { en = "Head to the Blasted Lands and talk to Thrall.", da = "Tag til De Hærgede Lande og tal med Thrall.", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_226 = { en = "You can't do that while holding Empowered Ore.", da = "Du kan ikke gøre det, mens du bærer Empowered Ore.", by = "claude-haiku-5-5" }
 L.GARRISON_TROPHY_NOT_SELECTED_TOOLTIP = { en = "Monument Not Yet Placed", da = "Monument ikke placeret endnu", by = "claude-haiku-5-5" }
 L.CLEAN_UP_BAGS_TUTORIAL = { en = "Click this button to clean up your bags.|n|nIt auto-sorts and moves items out of the way to make room for new items.", da = "Klik på denne knap for at rydde op i dine tasker.|n|nDen sorterer automatisk og flytter genstande væk for at skabe plads til nye genstande.", by = "claude-haiku-5-5" }
@@ -12991,19 +12991,19 @@ L.DUNGEON_FLOOR_BLACKROCKTRAINDEPOTDUNGEON1 = { en = "Train Depot", da = "Togdep
 L.DUNGEON_FLOOR_BLACKROCKTRAINDEPOTDUNGEON2 = { en = "Rafters", da = "Tagbjælker", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROCKTRAINDEPOTDUNGEON3 = { en = "Rear Train Cars", da = "Bageste togvogne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROCKTRAINDEPOTDUNGEON4 = { en = "Forward Train Cars", da = "Forreste togvogne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_FOUNDRYRAID1 = { en = "The Black Forge", da = "Den Sorte Smedje", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_FOUNDRYRAID2 = { en = "Slagworks", da = "Slaggeværk", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_FOUNDRYRAID3 = { en = "The Workshop", da = "Værkstedet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_FOUNDRYRAID4 = { en = "Iron Assembly", da = "Jernforsamlingen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_FOUNDRYRAID5 = { en = "The Crucible", da = "Digelen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWMOONDUNGEON1 = { en = "Crypt of the Ancients", da = "Krypten of the Ancients", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_FOUNDRYRAID1 = { en = "The Black Forge", da = "Den Sorte Smedje", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_FOUNDRYRAID2 = { en = "Slagworks", da = "Slaggeværk", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_FOUNDRYRAID3 = { en = "The Workshop", da = "Værkstedet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_FOUNDRYRAID4 = { en = "Iron Assembly", da = "Jernforsamlingen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_FOUNDRYRAID5 = { en = "The Crucible", da = "Digelen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SHADOWMOONDUNGEON1 = { en = "Crypt of the Ancients", da = "Krypten of the Ancients", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SHADOWMOONDUNGEON2 = { en = "Altar of Shadow", da = "Altar of Shadow", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWMOONDUNGEON3 = { en = "Edge of Reality", da = "Edge of Reality", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SPIRESOFARAKDUNGEON1 = { en = "Lower Quarter", da = "Nedre kvarter", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SPIRESOFARAKDUNGEON2 = { en = "Grand Spire", da = "Grand Spire", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE1 = { en = "Dragonspire Hall", da = "Dragespir-salen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE1 = { en = "Dragonspire Hall", da = "Dragespir-salen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE2 = { en = "The Rookery", da = "Ravnekolonien", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE3 = { en = "Hall of Blackhand", da = "Sorthånds Sal", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE3 = { en = "Hall of Blackhand", da = "Sorthånds Sal", by = "madsvcarlsen" }
 L.REWARD_ABILITY = { en = "You will learn the following:", da = "Du vil lære følgende:", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_GORGROND17 = { en = "The Armory", da = "The Armory", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_GORGROND21 = { en = "Cragplume Depths", da = "Cragplume Depths", by = "claude-haiku-5-5" }
@@ -13012,7 +13012,7 @@ L.GARRISON_EMPTY_PLOT_SMALL = { en = "Small Empty Plot", da = "Lille tom grund",
 L.GARRISON_EMPTY_PLOT_MEDIUM = { en = "Medium Empty Plot", da = "Mellemstor tom grund", by = "claude-haiku-5-5" }
 L.GARRISON_EMPTY_PLOT_LARGE = { en = "Large Empty Plot", da = "Stor tom grund", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_OVERGROWNOUTPOST0 = { en = "The Evergrowth", da = "The Evergrowth", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_OVERGROWNOUTPOST1 = { en = "The Overlook", da = "Udsigten", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_OVERGROWNOUTPOST1 = { en = "The Overlook", da = "Udsigten", by = "madsvcarlsen" }
 L.CAPACITANCE_SHIPMENT_COOLDOWN = { en = "Cooldown: %s", da = "Nedkøling: %s", by = "claude-haiku-5-5" }
 L.CAPACITANCE_SHIPMENT_READY = { en = "Work Order ready for pickup!", da = "Arbejdsordre klar til afhentning!", by = "claude-haiku-5-5" }
 L.MOUNT_JOURNAL_NO_VALID_FAVORITES = { en = "You have selected no favorite mounts appropriate for this area.\nRight-Click in the Mount Journal to set Favorites.", da = "Du har ikke valgt nogen favorit-Mounts, der passer til dette område.\nHøjreklik i Mount-journalen for at vælge favoritter.", by = "claude-haiku-5-5" }
@@ -13021,11 +13021,11 @@ L.BINDING_NAME_TOGGLEDUNGEONSANDRAIDS = { en = "Toggle Dungeons & Raids", da = "
 L.BINDING_NAME_TOGGLECOLLECTIONS = { en = "Toggle Collections", da = "Skift samlinger", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLETOYBOX = { en = "Toggle Toy Box", da = "Skift legetøjskiste", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HIGHMAULRAID0 = { en = "Path of Victors", da = "Path of Victors", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HIGHMAULRAID1 = { en = "Gladiator's Rest", da = "Gladiatorens Hvile", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HIGHMAULRAID2 = { en = "The Coliseum", da = "Colosseet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HIGHMAULRAID3 = { en = "Chamber of Nullification", da = "Kammeret for Annullering", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HIGHMAULRAID4 = { en = "Imperator's Rise", da = "Imperatorens højde", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HIGHMAULRAID5 = { en = "Throne of the Imperator", da = "Imperatorens trone", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HIGHMAULRAID1 = { en = "Gladiator's Rest", da = "Gladiatorens Hvile", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_HIGHMAULRAID2 = { en = "The Coliseum", da = "Colosseet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_HIGHMAULRAID3 = { en = "Chamber of Nullification", da = "Kammeret for Annullering", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_HIGHMAULRAID4 = { en = "Imperator's Rise", da = "Imperatorens højde", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_HIGHMAULRAID5 = { en = "Throne of the Imperator", da = "Imperatorens trone", by = "madsvcarlsen" }
 L.LFG_LIST_AND_MORE = { en = "and %d more...", da = "og %d mere...", by = "claude-haiku-5-5" }
 L.GARRISON_MISSION_ENVIRONMENT = { en = "|cffffd200Type:|r %s", da = "|cffffd200Type:|r %s", by = "claude-haiku-5-5" }
 L.GARRISON_MISSION_BASE_XP = { en = "|cffffd200Base XP:|r %d", da = "|cffffd200Grund-XP:|r %d", by = "claude-haiku-5-5" }
@@ -13040,7 +13040,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_230 = { en = "You can only have two waygates open. D
 L.SPELL_FAILED_CUSTOM_ERROR_231 = { en = "You can only have three waygates open. Disable an activated waygate first.", da = "Du kan kun have tre vejporte åbne. Deaktiver en aktiveret vejport først.", by = "claude-haiku-5-5" }
 L.UNITNAME_SUMMON_TITLE26 = { en = "%s's Bodyguard", da = "Livvagt tilhørende %s", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_232 = { en = "Requires Mage Tower", da = "Kræver Mage Tower", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_233 = { en = "Requires Spirit Lodge", da = "Kræver Åndshytten", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_233 = { en = "Requires Spirit Lodge", da = "Kræver Åndshytten", by = "madsvcarlsen" }
 L.ERR_TOY_USE_LIMIT_REACHED = { en = "Toy Use Limit Reached", da = "Grænsen for brug af legetøj er nået", by = "claude-haiku-5-5" }
 L.WORLD_MARKER6 = { en = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_2:14:14|t |cffff7f3fOrange|r World Marker", da = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_2:14:14|t |cffff7f3fOrange|r Verdensmarkør", by = "claude-haiku-5-5" }
 L.WORLD_MARKER7 = { en = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_5:14:14|t |cffaaaaddSilver|r World Marker", da = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_5:14:14|t |cffaaaaddSølv|r Verdensmarkør", by = "claude-haiku-5-5" }
@@ -13168,7 +13168,7 @@ L.NPE_ABILITYTRAININGDUMMY_MAGE = { en = "Left-Click {$122} to stop creatures cl
 L.NPE_ABILITYTRAININGDUMMY_WARLOCK = { en = "Left-Click {$172} to deal damage over time.", da = "Venstreklik {$172} for at give skade over tid.", by = "claude-haiku-5-5" }
 L.NPE_ABILITYTRAININGDUMMY_MONK = { en = "Left-Click {$100780} to generate Chi.\n\nThen use {$100787} to spend Chi.", da = "Venstreklik {$100780} for at generere Chi.\n\nBrug derefter {$100787} for at bruge Chi.", by = "claude-haiku-5-5" }
 L.NPE_ABILITYTRAININGDUMMY_DRUID = { en = "Left-Click {$8921} to deal damage over time.\"", da = "Venstreklik {$8921} for at give skade over tid.\"", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_241 = { en = "You already have a piece of Murloc Slop.", da = "Du har allerede et stykke Murloksjask.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_241 = { en = "You already have a piece of Murloc Slop.", da = "Du har allerede et stykke Murloksjask.", by = "madsvcarlsen" }
 L.CURRENCY_LOST_FROM_DEATH = { en = "You've lost %sx%d.", da = "Du har mistet %sx%d.", by = "claude-haiku-5-5" }
 L.LFG_LIST_NOT_LEADER = { en = "You must be the Group Leader to do that.", da = "Du skal være gruppeleder for at gøre det.", by = "claude-haiku-5-5" }
 L.NPE_DRAENEIGIFTOFTHENARARU = { en = "Use {$59542} on the Draenei Survivors.", da = "Brug {$59542} på Draenei Survivors.", by = "claude-haiku-5-5" }
@@ -13187,8 +13187,8 @@ L.REWARD_FOLLOWER = { en = "You will gain these followers:", da = "Du vil få di
 L.GARRISON_BUILDING_FOLLOWER_EMPTY = { en = "1 Open Work Slot", da = "1 ledig arbejdsplads", by = "claude-haiku-5-5" }
 L.GARRISON_BUILDING_FOLLOWER_WORKING = { en = "%s (Working)", da = "%s (arbejder)", by = "claude-haiku-5-5" }
 L.GARRISON_CANCEL_BUILD_BUILDING = { en = "Are you sure you want to cancel construction of this building? You will be refunded the cost of the building.", da = "Er du sikker på, at du vil annullere opførelsen af denne bygning? Du får bygningens pris refunderet.", by = "claude-haiku-5-5" }
-L.SPLASH_BASE_90_RIGHT_TITLE = { en = "The Dark Portal", da = "Den Mørke Portal", by = "claude-haiku-5-5" }
-L.SPLASH_BASE_90_RIGHT_DESC = { en = "Azeroth is under attack! Head to the Blasted Lands to stop the Iron Horde invasion.", da = "Azeroth er under angreb! Tag til De Hærgede Lande og stop Iron Horde-invasionen.", by = "claude-haiku-5-5" }
+L.SPLASH_BASE_90_RIGHT_TITLE = { en = "The Dark Portal", da = "Den Mørke Portal", by = "madsvcarlsen" }
+L.SPLASH_BASE_90_RIGHT_DESC = { en = "Azeroth is under attack! Head to the Blasted Lands to stop the Iron Horde invasion.", da = "Azeroth er under angreb! Tag til De Hærgede Lande og stop Iron Horde-invasionen.", by = "madsvcarlsen" }
 L.SLASH_USE_TOY1 = { en = "/usetoy", da = "/usetoy", by = "claude-haiku-5-5" }
 L.SLASH_USE_TOY2 = { en = "/usetoy", da = "/usetoy", by = "claude-haiku-5-5" }
 L.SPLASH_BOOST2_FEATURE2_DESC = { en = "You will earn your abilities while questing in Tanaan Jungle.", da = "Du optjener dine evner, mens du tager hverv i Tanaan Jungle.", by = "claude-haiku-5-5" }
@@ -13262,7 +13262,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_245 = { en = "Requires 20 Ammunition!", da = "Kræve
 L.SPELL_FAILED_CUSTOM_ERROR_246 = { en = "You already have the maximum amount of Outcasts following you.", da = "Du har allerede det maksimale antal Udstødte, der følger dig.", by = "claude-haiku-5-5" }
 L.GARRISON_BUILDING_UNDER_CONSTRUCTION = { en = "Building under construction", da = "Bygning under opførelse", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_247 = { en = "Not in World PvP zone.", da = "Ikke i en Verdens-PvP-zone.", by = "claude-haiku-5-5" }
-L.SPLASH_NEW_90_RIGHT_DESC = { en = "Head to the Dark Portal and talk to Archmage Khadgar.", da = "Tag til Den Mørke Portal og tal med Ærkemagiker Khadgar.", by = "claude-haiku-5-5" }
+L.SPLASH_NEW_90_RIGHT_DESC = { en = "Head to the Dark Portal and talk to Archmage Khadgar.", da = "Tag til Den Mørke Portal og tal med Ærkemager Khadgar.", by = "madsvcarlsen" }
 L.SPELL_FAILED_GARRISON_FOLLOWER_IN_BUILDING = { en = "That follower is currently assigned to a building.", da = "Den følger er i øjeblikket tildelt en bygning.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_248 = { en = "Already at Resource cap", da = "Allerede på ressourceloft", by = "claude-haiku-5-5" }
 L.ERR_PARTY_CONVERTED_TO_RAID = { en = "Party converted to Raid", da = "Gruppen er omdannet til et togt.", by = "claude-haiku-5-5" }
@@ -13568,7 +13568,7 @@ L.DUNGEON_FLOOR_HELLFIRERAID4 = { en = "Court of Blood", da = "Court of Blood", 
 L.DUNGEON_FLOOR_HELLFIRERAID5 = { en = "Grommash's Torment", da = "Grommash's Torment", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HELLFIRERAID6 = { en = "The Felborne Breach", da = "The Felborne Breach", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HELLFIRERAID7 = { en = "Halls of the Sargerei", da = "Halls of the Sargerei", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HELLFIRERAID8 = { en = "Destructor's Rise", da = "Ødelæggerens Højde", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HELLFIRERAID8 = { en = "Destructor's Rise", da = "Ødelæggerens Højde", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_HELLFIRERAID9 = { en = "The Black Gate", da = "The Black Gate", by = "claude-haiku-5-5" }
 L.GARRISON_SHIPYARD_SHIP_SURVIVED = { en = "Survived", da = "Overlevede", by = "claude-haiku-5-5" }
 L.GARRISON_SHIPYARD_SHIP_DESTROYED = { en = "-Destroyed-", da = "-Ødelagt-", by = "claude-haiku-5-5" }
@@ -13628,7 +13628,7 @@ L.SPLASH_NEW_6_2_FEATURE1_TITLE = { en = "Tanaan Jungle", da = "Tanaan Jungle", 
 L.SPLASH_NEW_6_2_FEATURE1_DESC = { en = "The final campaign to defeat the Iron Horde begins here.", da = "Den sidste kampagne mod Iron Horde begynder her.", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_6_2_FEATURE2_TITLE = { en = "Garrison Naval Missions", da = "Garnisonens flådemissioner", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_6_2_FEATURE2_DESC = { en = "Construct your Shipyard, build ships, and send them on naval missions.", da = "Opbyg dit værft, byg skibe og send dem på flådemissioner.", by = "claude-haiku-5-5" }
-L.SPLASH_NEW_6_2_RIGHT_TITLE = { en = "Hellfire Citadel", da = "Helvedesflamme-citadellet", by = "claude-haiku-5-5" }
+L.SPLASH_NEW_6_2_RIGHT_TITLE = { en = "Hellfire Citadel", da = "Helvedesflamme-citadellet", by = "madsvcarlsen" }
 L.SPLASH_NEW_6_2_RIGHT_DESC = { en = "Assault the Iron Horde's seat of power and stop the impending invasion of Azeroth.", da = "Angrib Iron Horde-magtens sæde, og stop den forestående invasion af Azeroth.", by = "claude-haiku-5-5" }
 L.POWER_TYPE_FEL_AMMO = { en = "Felfire Munitions", da = "Fælild-ammunition", by = "claude-haiku-5-5" }
 L.GARRISON_SHIP_RENAME_LABEL = { en = "Enter desired name:", da = "Indtast ønsket navn:", by = "claude-haiku-5-5" }
@@ -13663,7 +13663,7 @@ L.AJ_LFG_REWARD_DIFFICULTY_IRANGE_TEXT = { en = "%s (%s) drops item level %i to 
 L.SPELL_FAILED_CUSTOM_ERROR_263 = { en = "You must be at your shipyard.", da = "Du skal være ved dit værft.", by = "claude-haiku-5-5" }
 L.GARRISON_NO_SELECTED_SHIP = { en = "Select a ship from the list", da = "Vælg et skib fra listen", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_264 = { en = "Requires a level 3 Mage Tower.", da = "Kræver et niveau 3 Mage Tower.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_265 = { en = "Requires a level 3 Spirit Lodge.", da = "Kræver en niveau 3 Åndshytten.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_265 = { en = "Requires a level 3 Spirit Lodge.", da = "Kræver en niveau 3 Åndshytten.", by = "madsvcarlsen" }
 L.GARRISON_SHIPYARD_MISSION_TUTORIAL_FIRST = { en = "Click to view Mission Details.", da = "Klik for at se missionsdetaljer.", by = "claude-haiku-5-5" }
 L.GARRISON_SHIPYARD_MISSION_TUTORIAL_BLOCKADE = { en = "You must defeat this Blockade mission in order to run other missions in the area.", da = "Du skal besejre denne Blockade-mission for at kunne gennemføre andre missioner i området.", by = "claude-haiku-5-5" }
 L.GARRISON_SHIPYARD_MISSION_TUTORIAL_AREABUFF = { en = "Completing Missions like this unlock Area Buffs on the map.", da = "Gennemførelse af missioner som denne låser områdebuffs op på kortet.", by = "claude-haiku-5-5" }
@@ -13842,7 +13842,7 @@ L.ERR_BATTLEGROUND_JOIN_TOO_MANY_TANKS = { en = "You can not enter this bracket 
 L.ERR_BATTLEGROUND_JOIN_NOT_ENOUGH_HEALERS = { en = "You can not enter this bracket of arena without a healer.", da = "Du kan ikke gå ind i denne arenakategori uden en healer.", by = "claude-haiku-5-5" }
 L.NPE_ABILITYLEVEL3_WARRIOR = { en = "|cFF00FFFFPress {KB|100}|r from a distance to {$100} towards your target.", da = "|cFF00FFFFTryk på {KB|100}|r på afstand for at storme mod dit mål med {$100}.", by = "claude-haiku-5-5" }
 L.NPE_ABILITYLEVEL3_PALADIN = { en = "|cFF00FFFFPress {KB|20271}|r to cast {$20271} dealing heavy damage.", da = "|cFF00FFFFTryk på {KB|20271}|r for at kaste {$20271}, der giver kraftig skade.", by = "claude-haiku-5-5" }
-L.NPE_ABILITYLEVEL3_HUNTER = { en = "|cFF00FFFFPress {KB|883}|r to summon your pet with {$883}", da = "|cFF00FFFFTryk på {KB|883}|r for at hidkalde dit kæledyr med {$883}", by = "claude-haiku-5-5" }
+L.NPE_ABILITYLEVEL3_HUNTER = { en = "|cFF00FFFFPress {KB|883}|r to summon your pet with {$883}", da = "|cFF00FFFFTryk på {KB|883}|r for at hidkalde dit kæledyr med {$883}", by = "madsvcarlsen" }
 L.NPE_ABILITYLEVEL3_PRIEST = { en = "|cFF00FFFFPress {KB|589}|r to cast {$589} dealing damage over time.", da = "|cFF00FFFFTryk på {KB|589}|r for at kaste {$589}, der giver skade over tid.", by = "claude-haiku-5-5" }
 L.NPE_ABILITYLEVEL3_SHAMAN = { en = "|cFF00FFFFPress {KB|188389}|r to cast {$188389}, dealing damage over time.", da = "|cFF00FFFFTryk på {KB|188389}|r for at kaste {$188389}, der giver skade over tid.", by = "claude-haiku-5-5" }
 L.NPE_ABILITYLEVEL3_MAGE = { en = "|cFF00FFFFPress {KB|108853}|r to cast {$108853} dealing instant damage.", da = "|cFF00FFFFTryk på {KB|108853}|r for at kaste {$108853}, der giver øjeblikkelig skade.", by = "claude-haiku-5-5" }
@@ -13942,7 +13942,7 @@ L.OPTION_TOOLTIP_SELF_HIGHLIGHT = { en = "Add a highlight to make it easier to s
 L.LFG_LIST_TOOLTIP_HONOR_LEVEL = { en = "Honor Level Required: |cffffffff%d|r", da = "Krævet æresniveau: |cffffffff%d|r", by = "claude-haiku-5-5" }
 L.CONFIRM_LEARN_SPEC_COST = { en = "Activating this specialization will cost %s. Are you sure you want to learn this specialization?", da = "Aktivering af denne specialisering koster %s. Er du sikker på, at du vil lære denne specialisering?", by = "claude-haiku-5-5" }
 L.PRIMARY_SPEC_CHANGE_AT_CLASS_TRAINER = { en = "You can change your primary specialization at your class trainer", da = "Du kan ændre din primære specialisering hos din klasselærer", by = "claude-haiku-5-5" }
-L.BOOST2_MAGEFROST_WATERELEMENTAL = { en = "Summon your |cFFFFFFFFWater Elemental|r.", da = "Hidkald din |cFFFFFFFFVandelemental|r.", by = "claude-haiku-5-5" }
+L.BOOST2_MAGEFROST_WATERELEMENTAL = { en = "Summon your |cFFFFFFFFWater Elemental|r.", da = "Hidkald din |cFFFFFFFFVandelemental|r.", by = "madsvcarlsen" }
 L.BOOST2_MAGEFROST_BLIZZARD = { en = "Use |cFFFFFFFFBlizzard|r to eliminate all the Arcane Constructs.", da = "Brug |cFFFFFFFFSnestorm|r for at udslette alle arkankonstruktioner.", by = "claude-haiku-5-5" }
 L.ERR_CANT_DO_THAT_RIGHT_NOW = { en = "You can't do that right now.", da = "Du kan ikke gøre det lige nu.", by = "claude-haiku-5-5" }
 L.ERR_AFFECTING_COMBAT = { en = "You are in combat", da = "Du er i kamp", by = "claude-haiku-5-5" }
@@ -14024,14 +14024,14 @@ L.INVASION_TIME_FORMAT = { en = "%s |cFFFF0000|r", da = "%s |cFFFF0000|r", by = 
 L.ERR_NO_CHALLENGE_MODE_REWARD = { en = "Complete a Mythic+ dungeon and return next week to claim your reward.", da = "Gennemfør et Mytisk+-fangehul og vend tilbage i næste uge for at hente din belønning.", by = "claude-haiku-5-5" }
 L.ERR_CLAIMED_CHALLENGE_MODE_REWARD = { en = "You have already claimed your Challenger's Bounty for the week.", da = "Du har allerede hentet din Udfordrerens dusør for ugen.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_280 = { en = "Requires an active Healing Rain.", da = "Kræver en aktiv Healing Rain.", by = "claude-haiku-5-5" }
-L.BOOST2_WARLOCKAFF_VOIDWALKER = { en = "Summon your |cFFFFFFFFVoidwalker|r.", da = "Hidkald din |cFFFFFFFFTomrumsvandrer|r.", by = "claude-haiku-5-5" }
+L.BOOST2_WARLOCKAFF_VOIDWALKER = { en = "Summon your |cFFFFFFFFVoidwalker|r.", da = "Hidkald din |cFFFFFFFFTomrumsvandrer|r.", by = "madsvcarlsen" }
 L.BOOST2_WARLOCKAFF_AGONY = { en = "Use |cFFFFFFFFAgony|r.\n\n|cFFFFFFFFAgony|r generates |cFFFFFFFFSoul Shards|r.", da = "Brug |cFFFFFFFFPine|r.\n\n|cFFFFFFFFPine|r genererer |cFFFFFFFFSjæleskår|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_CORRUPTION = { en = "Use |cFFFFFFFFCorruption|r.", da = "Brug |cFFFFFFFFFordærv|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_DRAINLIFE = { en = "Use |cFFFFFFFFDrain Life|r.", da = "Brug |cFFFFFFFFDræn liv|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_UNSABLEAFFLICTION = { en = "Use |cFFFFFFFFUnstable Affliction|r.", da = "Brug |cFFFFFFFFUstabil lidelse|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_LIFETAP = { en = "Use |cFFFFFFFFLife Tap|r to sacrifice your |cFFFFFFFFhealth|r for |cFFFFFFFFmana|r.", da = "Brug |cFFFFFFFFLivstap|r for at ofre dit |cFFFFFFFFliv|r for |cFFFFFFFFmana|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_FEAR = { en = "Use |cFFFFFFFFFear|r to frighten your target.", da = "Brug |cFFFFFFFFFrygt|r for at skræmme dit mål.", by = "claude-haiku-5-5" }
-L.BOOST2_WARLOCKAFF_DOOMGUARD = { en = "Summon your |cFFFFFFFFDoomguard|r when you need help in battle.", da = "Hidkald din |cFFFFFFFFDommevagt|r, når du har brug for hjælp i kamp.", by = "claude-haiku-5-5" }
+L.BOOST2_WARLOCKAFF_DOOMGUARD = { en = "Summon your |cFFFFFFFFDoomguard|r when you need help in battle.", da = "Hidkald din |cFFFFFFFFDommevagt|r, når du har brug for hjælp i kamp.", by = "madsvcarlsen" }
 L.BOOST2_HUNTERBEAST_REMIND_BESTIALWRATH = { en = "Use |cFFFFFFFFBestial Wrath|r.", da = "Brug |cFFFFFFFFDyrisk vrede|r.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_KILLCOMMAND = { en = "Use |cFFFFFFFFKill Command|r to cause your pet to deal heavy damage.", da = "Brug |cFFFFFFFFDrabskommando|r for at få dit kæledyr til at påføre stor skade.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_REMIND_DIREBEAST = { en = "Use |cFFFFFFFFDire Beast|r.\n\nWatch for it to reset early.", da = "Brug |cFFFFFFFFGrusomt udyr|r.\n\nVær opmærksom på, at det kan nulstilles tidligt.", by = "claude-haiku-5-5" }
@@ -14076,7 +14076,7 @@ L.AZSUNA = { en = "AZSUNA", da = "AZSUNA", by = "claude-haiku-5-5" }
 L.ARTIFACT_WARRIOR_PROT_WEAPONNAME = { en = "Scale of the", da = "Scale of the", by = "claude-haiku-5-5" }
 L.ARTIFACT_WARRIOR_ARMS_BOSSNAME1 = { en = "Zakajz", da = "Zakajz", by = "claude-haiku-5-5" }
 L.ARTIFACT_PRIEST_SHADOW_WEAPONNAME = { en = "Blade of the Black Empire", da = "Blade of the Black Empire", by = "claude-haiku-5-5" }
-L.ARTIFACT_PRIEST_SHADOW_BOSSNAME1 = { en = "The Twilight Deacon", da = "Tusmørkediakonen", by = "claude-haiku-5-5" }
+L.ARTIFACT_PRIEST_SHADOW_BOSSNAME1 = { en = "The Twilight Deacon", da = "Tusmørkediakonen", by = "madsvcarlsen" }
 L.ARTIFACT_PRIEST_SHADOW_BOSSNAME2 = { en = "Farthing", da = "Farthing", by = "claude-haiku-5-5" }
 L.ARTIFACT_HUNTER_SURV_BOSSNAME1 = { en = "Dakarr", da = "Dakarr", by = "claude-haiku-5-5" }
 L.ARTIFACT_HUNTER_SURV_BOSSNAME2 = { en = "Highmountain's", da = "Highmountain's", by = "claude-haiku-5-5" }
@@ -14102,7 +14102,7 @@ L.ARTIFACT_PRIEST_HOLY_1 = { en = "T'uure", da = "T'uure", by = "claude-haiku-5-
 L.ARTIFACT_PRIEST_HOLY_2 = { en = "Beacon of the Naaru", da = "Naaruernes fyrtårn", by = "claude-haiku-5-5" }
 L.WORLD_MAP_FILTER_TITLE = { en = "Show:", da = "Vis:", by = "claude-haiku-5-5" }
 L.GARRISON_MISSION_REQUIRED_SINGLE_FOLLOWER_NOT_FOUND = { en = "This mission requires %s.", da = "Denne mission kræver %s.", by = "claude-haiku-5-5" }
-L.ORDER_HALL_MONK = { en = "Temple of Five Dawns", da = "Fem Daggryns Tempel", by = "claude-haiku-5-5" }
+L.ORDER_HALL_MONK = { en = "Temple of Five Dawns", da = "Fem Daggryns Tempel", by = "madsvcarlsen" }
 L.ORDER_HALL_WARRIOR = { en = "Skyhold", da = "Skyhold", by = "claude-haiku-5-5" }
 L.ORDER_HALL_PALADIN = { en = "Sanctum of Light", da = "Sanctum of Light", by = "claude-haiku-5-5" }
 L.ORDER_HALL_HUNTER = { en = "Trueshot Lodge", da = "Trueshot Lodge", by = "claude-haiku-5-5" }
@@ -14117,7 +14117,7 @@ L.ORDER_HALL_DEMONHUNTER = { en = "The Fel Hammer", da = "The Fel Hammer", by = 
 L.ERR_CHALLENGE_MODE_RESET_KEYSTONE = { en = "You may not reset a Mythic dungeon that was started with an energized Keystone. Complete the dungeon to claim your rewards.", da = "Du kan ikke nulstille et Mytisk fangehul, der blev startet med en opladt nøglesten. Fuldfør fangehullet for at hente dine belønninger.", by = "claude-haiku-5-5" }
 L.BOOST2_SHAMANELE_CHAINLIGHTNING = { en = "Use |cFFFFFFFFChain Lightning|r to strike multiple targets.", da = "Brug |cFFFFFFFFKædelyn|r for at ramme flere mål.", by = "claude-haiku-5-5" }
 L.BOOST2_SHAMANELE_HEALINGSURGE = { en = "Use |cFFFFFFFFHealing Surge|r to heal yourself.", da = "Brug |cFFFFFFFFHelende bølge|r for at hele dig selv.", by = "claude-haiku-5-5" }
-L.BOOST2_SHAMANELE_FIREELEMENTAL = { en = "Summon a |cFFFFFFFFFire Elemental|r when in trouble.", da = "Hidkald et |cFFFFFFFFIldelementar|r, når du er i problemer.", by = "claude-haiku-5-5" }
+L.BOOST2_SHAMANELE_FIREELEMENTAL = { en = "Summon a |cFFFFFFFFFire Elemental|r when in trouble.", da = "Hidkald et |cFFFFFFFFIldelementar|r, når du er i problemer.", by = "madsvcarlsen" }
 L.BOOST2_WARRIOR_COLOSSUSSMASH = { en = "Use |cFFFFFFFFColossus Smash|r.\n\n|cFFFFFFFFColossus Smash|r increases your damage.", da = "Brug |cFFFFFFFFKolossens knusning|r.\n\n|cFFFFFFFFKolossens knusning|r øger din skade.", by = "claude-haiku-5-5" }
 L.BOOST2_WARRIOR_MORTALSTRIKE = { en = "Use |cFFFFFFFFMortal Strike|r.", da = "Brug |cFFFFFFFFDødbringende slag|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARRIOR_SLAM = { en = "Use |cFFFFFFFFSlam|r to spend Rage.", da = "Brug |cFFFFFFFFSmæk|r for at bruge raseri.", by = "claude-haiku-5-5" }
@@ -14145,8 +14145,8 @@ L.WORLD_QUEST_COMPLETE = { en = "World Quest Complete!", da = "Verdenshverv genn
 L.UNIT_NAMEPLATES_MAKE_LARGER = { en = "Larger Nameplates", da = "Større navneskilte", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAMEPLATES_MAKE_LARGER = { en = "Use a larger nameplate style.", da = "Brug et større navneskilt.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_REMIND_KILLCOMMAND = { en = "Use |cFFFFFFFFKill Command|r.", da = "Brug |cFFFFFFFFDrabskommando|r.", by = "claude-haiku-5-5" }
-L.BOOST2_HUNTERBEAST_CALLPET = { en = "Use |cFFFFFFFFCall Pet|r to summon your pet.", da = "Brug |cFFFFFFFFKald kæledyr|r for at hidkalde dit kæledyr.", by = "claude-haiku-5-5" }
-L.BOOST2_HUNTERBEAST_DIREBEAST = { en = "Use |cFFFFFFFFDire Beast|r to summon an ally to the fight.", da = "Brug |cFFFFFFFFGrusomt udyr|r for at hidkalde en allieret til kampen.", by = "claude-haiku-5-5" }
+L.BOOST2_HUNTERBEAST_CALLPET = { en = "Use |cFFFFFFFFCall Pet|r to summon your pet.", da = "Brug |cFFFFFFFFKald kæledyr|r for at hidkalde dit kæledyr.", by = "madsvcarlsen" }
+L.BOOST2_HUNTERBEAST_DIREBEAST = { en = "Use |cFFFFFFFFDire Beast|r to summon an ally to the fight.", da = "Brug |cFFFFFFFFGrusomt udyr|r for at hidkalde en allieret til kampen.", by = "madsvcarlsen" }
 L.BOOST2_HUNTERBEAST_COBRASHOT = { en = "Use |cFFFFFFFFCobra Shot|r to spend |cFFFFFFFFFocus|r.", da = "Brug |cFFFFFFFFKobraskud|r for at bruge |cFFFFFFFFFokus|r.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_BESTIALWRATH = { en = "Use |cFFFFFFFFBestial Wrath|r to increase the damage of you and your pet.", da = "Brug |cFFFFFFFFDyrisk vrede|r for at øge skaden for dig og dit kæledyr.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_MULTISHOT = { en = "Use |cFFFFFFFFMulti-Shot|r to deal damage to multiple targets.", da = "Brug |cFFFFFFFFMultiskud|r for at påføre skade på flere mål.", by = "claude-haiku-5-5" }
@@ -14329,7 +14329,7 @@ L.ABILITY_INFO_GNOME5 = { en = "- Attacks faster", da = "- Angriber hurtigere", 
 L.ABILITY_INFO_GOBLIN1 = { en = "- Can rocket jump forward.", da = "- Kan springe fremad med raket.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_GOBLIN2 = { en = "- Can launch rockets at enemies.", da = "- Kan affyre raketter mod fjender.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_GOBLIN3 = { en = "- Receives vendor discounts.", da = "- Får rabat hos sælgere.", by = "claude-haiku-5-5" }
-L.ABILITY_INFO_GOBLIN4 = { en = "- Can periodically summon a personal bank.", da = "- Kan med jævne mellemrum hidkalde en personlig bank.", by = "claude-haiku-5-5" }
+L.ABILITY_INFO_GOBLIN4 = { en = "- Can periodically summon a personal bank.", da = "- Kan med jævne mellemrum hidkalde en personlig bank.", by = "madsvcarlsen" }
 L.ABILITY_INFO_GOBLIN5 = { en = "- Haste increased.", da = "- Hast øget.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_GOBLIN6 = { en = "- Alchemy skill and potion healing increased.", da = "- Alkemifærdighed og helbredelse fra drikke øget.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_HUMAN1 = { en = "- Increased Haste, Critical Strike, Mastery, and Versatility.", da = "- Øget Hast, Kritisk Slag, Mesterskab og Alsidighed.", by = "claude-haiku-5-5" }
@@ -14902,7 +14902,7 @@ L.EULA_NOTICE = { en = "The End User License Agreement has changed. Please scrol
 L.EUROPE = { en = "Europe", da = "Europa", by = "claude-haiku-5-5" }
 L.FACTION_CHANGE_CHARACTER_LIST_LABEL = { en = "Faction Change", da = "Fraktionsskifte", by = "claude-haiku-5-5" }
 L.FACTION_CHANGE_IN_PROGRESS = { en = "Updating Faction...", da = "Opdaterer fraktion...", by = "claude-haiku-5-5" }
-L.FACTION_INFO_ALLIANCE = { en = "        The Alliance consists of five races: the noble humans, the adventurous dwarves, the enigmatic night elves, the ingenious gnomes, and the honorable draenei. Bound by a loathing for all things demonic, they fight to restore order in this war-torn world.", da = "        Alliancen består af fem racer: de adelige mennesker, de eventyrlystne dværge, de gådefulde natelvere, de opfindsomme gnomer og de ærefulde draenei. Forenet af et had til alt dæmonisk kæmper de for at genskabe ordenen i denne krigshærgede verden.", by = "claude-haiku-5-5" }
+L.FACTION_INFO_ALLIANCE = { en = "        The Alliance consists of five races: the noble humans, the adventurous dwarves, the enigmatic night elves, the ingenious gnomes, and the honorable draenei. Bound by a loathing for all things demonic, they fight to restore order in this war-torn world.", da = "        Alliancen består af fem racer: de adelige mennesker, de eventyrlystne dværge, de gådefulde natelvere, de opfindsomme gnomer og de ærefulde draenei. Forenet af et had til alt dæmonisk kæmper de for at genskabe ordenen i denne krigshærgede verden.", by = "madsvcarlsen" }
 L.FACTION_INFO_HORDE = { en = "        Five races comprise the Horde: the brutal orcs, the shadowy undead, the spiritual tauren, the quick-witted trolls, and the driven blood elves. Beset by enemies on all sides, these outcasts have forged a union they hope will ensure their mutual survival.", da = "        Fem racer udgør Horden: de brutale orker, de skyggefulde udøde, de åndelige taurener, de kvik-tænkende trolde og de drevne blodelve. Omringet af fjender på alle sider har disse udstødte smedet en sammenslutning, som de håber vil sikre deres fælles overlevelse.", by = "claude-haiku-5-5" }
 L.FINISH = { en = "Finish", da = "Afslut", by = "claude-haiku-5-5" }
 L.FIXEDFUNCTION_UNSUPPORTED = { en = "<html><body><p align=\"CENTER\">This video card is not supported in World of Warcraft. Please see <a href=\"https://support.blizzard.com/article/76459\">https://support.blizzard.com/article/76459</a> for more information.</p></body></html>", da = "<html><body><p align=\"CENTER\">Dette videokort understøttes ikke i World of Warcraft. Se venligst <a href=\"https://support.blizzard.com/article/76459\">https://support.blizzard.com/article/76459</a> for flere oplysninger.</p></body></html>", by = "claude-haiku-5-5" }
@@ -15050,14 +15050,14 @@ L.QUEUE_TIME_LEFT_SECONDS = { en = "World is Full\nPosition in queue: %d\nEstima
 L.QUEUE_TIME_LEFT_UNKNOWN = { en = "World is Full\nPosition in queue: %d\nEstimated time: Calculating...", da = "Verden er fuld\nPlacering i køen: %d\nForventet ventetid: Beregner...", by = "claude-haiku-5-5" }
 L.RACE_CHANGE_IN_PROGRESS = { en = "Updating Race...", da = "Opdaterer race...", by = "claude-haiku-5-5" }
 L.RACE_DISABLED_KIOSK_MODE = { en = "You must choose a different race.", da = "Du skal vælge en anden race.", by = "claude-haiku-5-5" }
-L.RACE_INFO_BLOODELF = { en = "Long ago the majestic high elves created the splendid golden city of Quel'Thalas, built around a magical fount of energy known as the Sunwell. When the Lich King destroyed their capital in the Third War, the survivors turned to the Horde for help.\n\nNow known as the blood elves, these refugees are all that remains of their glorious civilization. They strive to rebuild Quel'Thalas while struggling against a crippling addiction to the very magical energies that once built their empire.", da = "For længe siden skabte de majestætiske højelvere den prægtige gyldne by Quel'Thalas, bygget omkring en magisk energikilde kendt som Sunwell. Da Lich King ødelagde deres hovedstad i den tredje krig, vendte de overlevende sig mod Horde for at få hjælp.\n\nI dag er de kendt som blodelvere, og disse flygtninge er alt, der er tilbage af deres herlige civilisation. De kæmper for at genopbygge Quel'Thalas, mens de kæmper mod en lammende afhængighed af netop de magiske energier, der engang byggede deres imperium.", by = "claude-haiku-5-5" }
-L.RACE_INFO_BLOODELF_FEMALE = { en = "Long ago the majestic high elves created the splendid golden city of Quel'Thalas, built around a magical fount of energy known as the Sunwell. When the Lich King destroyed their capital in the Third War, the survivors turned to the Horde for help.\n\nNow known as the blood elves, these refugees are all that remains of their glorious civilization. They strive to rebuild Quel'Thalas while struggling against a crippling addiction to the very magical energies that once built their empire.", da = "For længe siden skabte de majestætiske højelvere den prægtige gyldne by Quel'Thalas, bygget omkring en magisk energikilde kendt som Sunwell. Da Lich King ødelagde deres hovedstad i den tredje krig, vendte de overlevende sig mod Horde for at få hjælp.\n\nI dag er de kendt som blodelvere, og disse flygtninge er alt, der er tilbage af deres herlige civilisation. De kæmper for at genopbygge Quel'Thalas, mens de kæmper mod en lammende afhængighed af netop de magiske energier, der engang byggede deres imperium.", by = "claude-haiku-5-5" }
+L.RACE_INFO_BLOODELF = { en = "Long ago the majestic high elves created the splendid golden city of Quel'Thalas, built around a magical fount of energy known as the Sunwell. When the Lich King destroyed their capital in the Third War, the survivors turned to the Horde for help.\n\nNow known as the blood elves, these refugees are all that remains of their glorious civilization. They strive to rebuild Quel'Thalas while struggling against a crippling addiction to the very magical energies that once built their empire.", da = "For længe siden skabte de majestætiske højelvere den prægtige gyldne by Quel'Thalas, bygget omkring en magisk energikilde kendt som Sunwell. Da Lich King ødelagde deres hovedstad i den tredje krig, vendte de overlevende sig mod Horde for at få hjælp.\n\nI dag er de kendt som blodelvere, og disse flygtninge er alt, der er tilbage af deres herlige civilisation. De kæmper for at genopbygge Quel'Thalas, mens de kæmper mod en lammende afhængighed af netop de magiske energier, der engang byggede deres imperium.", by = "madsvcarlsen" }
+L.RACE_INFO_BLOODELF_FEMALE = { en = "Long ago the majestic high elves created the splendid golden city of Quel'Thalas, built around a magical fount of energy known as the Sunwell. When the Lich King destroyed their capital in the Third War, the survivors turned to the Horde for help.\n\nNow known as the blood elves, these refugees are all that remains of their glorious civilization. They strive to rebuild Quel'Thalas while struggling against a crippling addiction to the very magical energies that once built their empire.", da = "For længe siden skabte de majestætiske højelvere den prægtige gyldne by Quel'Thalas, bygget omkring en magisk energikilde kendt som Sunwell. Da Lich King ødelagde deres hovedstad i den tredje krig, vendte de overlevende sig mod Horde for at få hjælp.\n\nI dag er de kendt som blodelvere, og disse flygtninge er alt, der er tilbage af deres herlige civilisation. De kæmper for at genopbygge Quel'Thalas, mens de kæmper mod en lammende afhængighed af netop de magiske energier, der engang byggede deres imperium.", by = "madsvcarlsen" }
 L.RACE_INFO_DRAENEI = { en = "Driven from their home world of Argus, the honorable draenei fled the Burning Legion for eons before finding a remote planet to settle on. They shared this world with the shamanistic orcs and named it Draenor. In time the Legion corrupted the orcs, who waged war and nearly exterminated the peaceful draenei. A lucky few fled to Azeroth, where they now seek allies in their battle against the Burning Legion.", da = "Fordrevet fra deres hjemverden Argus flygtede de ærefulde draenei i årtusinder fra den Brændende Legion, før de fandt en fjern planet at bosætte sig på. De delte denne verden med de shamanistiske orker og gav den navnet Draenor. Med tiden korrumperede Legionen orkerne, som førte krig og næsten udryddede de fredelige draenei. Et heldigt lille udvalg flygtede til Azeroth, hvor de nu søger allierede i deres kamp mod den Brændende Legion.", by = "claude-haiku-5-5" }
 L.RACE_INFO_DRAENEI_FEMALE = { en = "Driven from their home world of Argus, the honorable draenei fled the Burning Legion for eons before finding a remote planet to settle on. They shared this world with the shamanistic orcs and named it Draenor. In time the Legion corrupted the orcs, who waged war and nearly exterminated the peaceful draenei. A lucky few fled to Azeroth, where they now seek allies in their battle against the Burning Legion.", da = "Fordrevet fra deres hjemverden Argus flygtede de ærefulde draenei i årtusinder fra den Brændende Legion, før de fandt en fjern planet at bosætte sig på. De delte denne verden med de shamanistiske orker og gav den navnet Draenor. Med tiden korrumperede Legionen orkerne, som førte krig og næsten udryddede de fredelige draenei. Et heldigt lille udvalg flygtede til Azeroth, hvor de nu søger allierede i deres kamp mod den Brændende Legion.", by = "claude-haiku-5-5" }
 L.RACE_INFO_DWARF = { en = "In ages past, the dwarves cared only for riches taken from the earth's depths. Then records surfaced of a god-like race said to have given the dwarves life... and an enchanted birthright. Driven to learn more, the dwarves devoted themselves to the pursuit of lost artifacts and ancient knowledge. Today dwarven archaeologists are scattered throughout the globe.", da = "For længe siden var dværgene kun optaget af rigdom, der var hentet fra jordens dybder. Så dukkede optegnelser op om en gudelignende race, som angiveligt havde givet dværgene liv ... og en fortryllet arv. Drevet af ønsket om at vide mere kastede dværgene sig over jagten på tabte artefakter og gammel viden. I dag er dværgiske arkæologer spredt ud over hele kloden.", by = "claude-haiku-5-5" }
 L.RACE_INFO_DWARF_FEMALE = { en = "In ages past, the dwarves cared only for riches taken from the earth's depths. Then records surfaced of a god-like race said to have given the dwarves life... and an enchanted birthright. Driven to learn more, the dwarves devoted themselves to the pursuit of lost artifacts and ancient knowledge. Today dwarven archaeologists are scattered throughout the globe.", da = "For længe siden var dværgene kun optaget af rigdom, der var hentet fra jordens dybder. Så dukkede optegnelser op om en gudelignende race, som angiveligt havde givet dværgene liv ... og en fortryllet arv. Drevet af ønsket om at vide mere kastede dværgene sig over jagten på tabte artefakter og gammel viden. I dag er dværgiske arkæologer spredt ud over hele kloden.", by = "claude-haiku-5-5" }
-L.RACE_INFO_GNOME = { en = "Though small in stature, the clever gnomes of Khaz Modan have used their great intellect to secure a place in history. Their subterranean kingdom of Gnomeregan is a marvel of steam-driven technology, and their skill at both engineering and the arcane arts has been a tremendous benefit to the Alliance across numerous campaigns. ", da = "Selvom gnomerne fra Khaz Modan er små af statur, har de sikret sig en plads i historien med deres skarpe intellekt. Deres underjordiske rige Gnomregan er et vidunder af dampdrevet teknologi, og deres evner inden for både ingeniørkunst og de arkane kunster har været en enorm gevinst for Alliancen i mange felttog.", by = "claude-haiku-5-5" }
-L.RACE_INFO_GNOME_FEMALE = { en = "Though small in stature, the clever gnomes of Khaz Modan have used their great intellect to secure a place in history. Their subterranean kingdom of Gnomeregan is a marvel of steam-driven technology, and their skill at both engineering and the arcane arts has been a tremendous benefit to the Alliance across numerous campaigns.", da = "Selvom gnomerne fra Khaz Modan er små af statur, har de sikret sig en plads i historien med deres skarpe intellekt. Deres underjordiske rige Gnomregan er et vidunder af dampdrevet teknologi, og deres evner inden for både ingeniørkunst og de arkane kunster har været en enorm gevinst for Alliancen i mange felttog.", by = "claude-haiku-5-5" }
+L.RACE_INFO_GNOME = { en = "Though small in stature, the clever gnomes of Khaz Modan have used their great intellect to secure a place in history. Their subterranean kingdom of Gnomeregan is a marvel of steam-driven technology, and their skill at both engineering and the arcane arts has been a tremendous benefit to the Alliance across numerous campaigns. ", da = "Selvom gnomerne fra Khaz Modan er små af statur, har de sikret sig en plads i historien med deres skarpe intellekt. Deres underjordiske rige Gnomregan er et vidunder af dampdrevet teknologi, og deres evner inden for både ingeniørkunst og de arkane kunster har været en enorm gevinst for Alliancen i mange felttog.", by = "madsvcarlsen" }
+L.RACE_INFO_GNOME_FEMALE = { en = "Though small in stature, the clever gnomes of Khaz Modan have used their great intellect to secure a place in history. Their subterranean kingdom of Gnomeregan is a marvel of steam-driven technology, and their skill at both engineering and the arcane arts has been a tremendous benefit to the Alliance across numerous campaigns.", da = "Selvom gnomerne fra Khaz Modan er små af statur, har de sikret sig en plads i historien med deres skarpe intellekt. Deres underjordiske rige Gnomregan er et vidunder af dampdrevet teknologi, og deres evner inden for både ingeniørkunst og de arkane kunster har været en enorm gevinst for Alliancen i mange felttog.", by = "madsvcarlsen" }
 L.RACE_INFO_GOBLIN = { en = "Originally the slaves of jungle trolls on the Isle of Kezan, the goblin race was forced to mine Kaja'mite ore out of the Undermine, deep in the bowels of Mount Kajaro.  Unbeknownst to anyone at the time, the mineral had magical properties that caused the goblins to rapidly increase in both cunning and intelligence.  Tinkering their own powerful artifacts of engineering and alchemy in secret, the goblins overthrew their troll oppressors, taking over the island that they now call home.  Quickly rising to prominence as masters of mercantilism, goblins and their global trade conglomerates dominate all commerce across Azeroth.", da = "Goblinerne var oprindeligt slaver for jungletrolde på Isle of Kezan og blev tvunget til at udvinde Kaja'mite-malm fra Undermine, dybt inde i Mount Kajaros indvolde. Uden at nogen på det tidspunkt vidste det, havde mineralet magiske egenskaber, som fik goblinerne til hurtigt at blive både snedigere og klogere. Ved i hemmelighed at tinkre med deres egne kraftfulde artefakter inden for ingeniørkunst og alkemi væltede goblinerne deres trolde-undertrykkere og overtog den ø, de nu kalder hjem. Goblinerne steg hurtigt til magt som mestre i merkantilisme, og deres globale handelskonglomerater dominerer al handel på tværs af Azeroth.", by = "claude-haiku-5-5" }
 L.RACE_INFO_HUMAN = { en = "Humans are a young race, and thus highly versatile, mastering the arts of combat, craftsmanship, and magic with stunning efficiency. The humans’ valor and optimism have led them to build some of the world’s greatest kingdoms. In this troubled era, after generations of conflict, humanity seeks to rekindle its former glory and forge a shining new future.", da = "Mennesker er en ung race og derfor meget alsidige. De mestrer kamp, håndværk og magi med forbløffende dygtighed. Menneskenes mod og optimisme har fået dem til at bygge nogle af verdens største kongeriger. I denne urolige tid, efter generationers konflikt, higer menneskeheden efter at genvinde sin tidligere glans og smede en strålende ny fremtid.", by = "claude-haiku-5-5" }
 L.RACE_INFO_HUMAN_FEMALE = { en = "Humans are a young race, and thus highly versatile, mastering the arts of combat, craftsmanship, and magic with stunning efficiency. The humans’ valor and optimism have led them to build some of the world’s greatest kingdoms. In this troubled era, after generations of conflict, humanity seeks to rekindle its former glory and forge a shining new future.", da = "Mennesker er en ung race og derfor meget alsidige. De mestrer kamp, håndværk og magi med forbløffende dygtighed. Menneskenes mod og optimisme har fået dem til at bygge nogle af verdens største kongeriger. I denne urolige tid, efter generationers konflikt, higer menneskeheden efter at genvinde sin tidligere glans og smede en strålende ny fremtid.", by = "claude-haiku-5-5" }
@@ -15072,7 +15072,7 @@ L.RACE_INFO_TAUREN = { en = "Always the tauren strive to preserve the balance of
 L.RACE_INFO_TAUREN_FEMALE = { en = "Always the tauren strive to preserve the balance of nature and heed the will of their goddess, the Earth Mother. Many of the nomadic wandering tribes of tauren have gathered together under a single banner to settle in the fertile plains of Mulgore. Were it not for the timely intervention of the orcs, the whole race may have been wiped out by marauding centaur. The tauren honor their blood-debt to this day, fighting alongside the Horde to protect their land.", da = "Tauren stræber altid efter at bevare naturens balance og adlyder deres gudinde, Jordmoderen. Mange af de nomadiske, vandrende tauren-stammer har samlet sig under et enkelt banner for at slå sig ned på de frugtbare sletter i Mulgore. Havde orkerne ikke grebet ind i tide, kunne hele racen være blevet udryddet af plyndrende centaurer. Tauren ærer den dag i dag deres blodgæld og kæmper sammen med Horde for at beskytte deres land.", by = "claude-haiku-5-5" }
 L.RACE_INFO_TROLL = { en = "Once at home in the jungles of Stranglethorn Vale, the fierce trolls of the Darkspear tribe were besieged on all sides by warring factions. The orcish Horde came to their aid, convincing the Darkspear to sail across the Great Sea and settle in the untamed lands of Kalimdor. Though they cling to their shadowy heritage, the Darkspear remain vocal advocates of a united Horde, lending the strength of their arms and powerful tribal magics to the common cause.", da = "Engang hjemme i junglerne i Kvæletornsdalen blev de voldsomme trolde af Mørkspydsstammen belejret fra alle sider af krigende fraktioner. Horde kom dem til hjælp og overtalte Mørkspydstroldene til at sejle over det store hav og bosætte sig i de utæmmede lande i Kalimdor. Selv om de holder fast i deres mørke arv, er Mørkspydstroldene fortsat højrøstede fortalere for en forenet Horde og stiller styrken i deres våben og kraftfulde stammemagi til rådighed for den fælles sag.", by = "madsvcarlsen" }
 L.RACE_INFO_TROLL_FEMALE = { en = "Once at home in the jungles of Stranglethorn Vale, the fierce trolls of the Darkspear tribe were besieged on all sides by warring factions. The orcish Horde came to their aid, convincing the Darkspear to sail across the Great Sea and settle in the untamed lands of Kalimdor. Though they cling to their shadowy heritage, the Darkspear remain vocal advocates of a united Horde, lending the strength of their arms and powerful tribal magics to the common cause.", da = "Engang hjemme i junglerne i Kvæletornsdalen blev de voldsomme trolde af Mørkspydsstammen belejret fra alle sider af krigende fraktioner. Horde kom dem til hjælp og overtalte Mørkspydstroldene til at sejle over det store hav og bosætte sig i de utæmmede lande i Kalimdor. Selv om de holder fast i deres mørke arv, er Mørkspydstroldene fortsat højrøstede fortalere for en forenet Horde og stiller styrken i deres våben og kraftfulde stammemagi til rådighed for den fælles sag.", by = "madsvcarlsen" }
-L.RACE_INFO_WORGEN = { en = "The worgen were first unleashed upon the Eastern Kingdoms by Archmage Arugal during the Third War. Primarily used as a weapon against the Scourge, the beasts soon proved to be a burden greater than the humans of Lordaeron could bear. A mysterious curse began to spread among those who fought alongside the wolf-men, causing them to become worgen themselves.  The curse rapidly spread as it reached Gilneas, trapping its inhabitants behind the very walls built to protect them.  The survivors of the curse now seek to find a new fate for their people -- their destiny unwritten...", da = "Worgen blev første gang sluppet løs i Østlige Kongeriger af Archmage Arugal under Den Tredje Krig. Væsenerne blev primært brugt som våben mod Pesten, men de viste sig snart at være en større byrde, end menneskerne i Lordaeron kunne bære. En mystisk forbandelse begyndte at brede sig blandt dem, der kæmpede side om side med ulvemændene, og gjorde dem selv til worgen.  Forbandelsen spredte sig hurtigt, da den nåede Gilneas og fangede dets indbyggere bag de samme mure, der var bygget for at beskytte dem.  De overlevende fra forbandelsen søger nu en ny skæbne for deres folk. Deres skæbne er endnu ikke skrevet...", by = "claude-haiku-5-5" }
+L.RACE_INFO_WORGEN = { en = "The worgen were first unleashed upon the Eastern Kingdoms by Archmage Arugal during the Third War. Primarily used as a weapon against the Scourge, the beasts soon proved to be a burden greater than the humans of Lordaeron could bear. A mysterious curse began to spread among those who fought alongside the wolf-men, causing them to become worgen themselves.  The curse rapidly spread as it reached Gilneas, trapping its inhabitants behind the very walls built to protect them.  The survivors of the curse now seek to find a new fate for their people -- their destiny unwritten...", da = "Worgen blev første gang sluppet løs i Østlige Kongeriger af Archmage Arugal under Den Tredje Krig. Væsenerne blev primært brugt som våben mod Pesten, men de viste sig snart at være en større byrde, end menneskerne i Lordaeron kunne bære. En mystisk forbandelse begyndte at brede sig blandt dem, der kæmpede side om side med ulvemændene, og gjorde dem selv til worgen.  Forbandelsen spredte sig hurtigt, da den nåede Gilneas og fangede dets indbyggere bag de samme mure, der var bygget for at beskytte dem.  De overlevende fra forbandelsen søger nu en ny skæbne for deres folk. Deres skæbne er endnu ikke skrevet...", by = "madsvcarlsen" }
 L.RACIAL_ABILITIES = { en = "Racial Abilities", da = "Raceevner", by = "claude-haiku-5-5" }
 L.RANDOMIZE = { en = "Randomize", da = "Tilfældig", by = "claude-haiku-5-5" }
 L.REACTIVATE_ACCOUNT_NOW = { en = "Activate Now", da = "Aktivér nu", by = "claude-haiku-5-5" }
@@ -15375,7 +15375,7 @@ L.CHARACTER_TYPE_FRAME_NEW_CHARACTER_TOOLTIP = { en = "Create a standard charact
 L.CHARACTER_TYPE_FRAME_TRIAL_BOOST_CHARACTER_TOOLTIP = { en = "Create a new Level %d character and try it for a limited time. You can apply a boost token at any time to unlock this character permanently.", da = "Opret en ny karakter på niveau %d, og prøv den i en begrænset tid. Du kan når som helst anvende et boost-token for at låse denne karakter op permanent.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DALARAN704 = { en = "The Hall of Shadows", da = "The Hall of Shadows", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DALARAN7010 = { en = "Dalaran", da = "Dalaran", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DALARAN7011 = { en = "The Underbelly", da = "Undermaven", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DALARAN7011 = { en = "The Underbelly", da = "Undermaven", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DALARAN7012 = { en = "Aegwynn's Gallery", da = "Aegwynn's Gallery", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_NO_BONE_SHIELD = { en = "Requires Bone Shield charges", da = "Kræver Bone Shield-ladninger", by = "claude-haiku-5-5" }
 L.ARTIFACT_SHAMAN_RESTORATION_WEAPONNAME = { en = "Sharas'dal", da = "Sharas'dal", by = "claude-haiku-5-5" }
@@ -15482,7 +15482,7 @@ L.BOOST2_SHAMANENHANCE_FLAMETONGUE = { en = "Use |cFFFFFFFFFlametongue|r on the 
 L.BOOST2_SHAMANENHANCE_ROCKBITER = { en = "Use |cFFFFFFFFRockbiter|r to hit your target and generate Maelstrom.", da = "Brug |cFFFFFFFFStenbider|r for at ramme dit mål og generere Malstrøm.", by = "claude-haiku-5-5" }
 L.BOOST2_SHAMANENHANCE_LAVALASH = { en = "Use |cFFFFFFFFLava Lash|r on the target dummy.", da = "Brug |cFFFFFFFFLavasvøb|r på målpuppen.", by = "claude-haiku-5-5" }
 L.BOOST2_SHAMANENHANCE_STORMSTRIKE = { en = "Use |cFFFFFFFFStormstrike|r on the target dummy.", da = "Brug |cFFFFFFFFStormangreb|r på målpuppen.", by = "claude-haiku-5-5" }
-L.BOOST2_SHAMANENHANCE_FERALSPIRIT = { en = "Use |cFFFFFFFFFeral Spirit|r to summon two feral wolf spirits.", da = "Brug |cFFFFFFFFVildånd|r for at hidkalde to vilde ulveånder.", by = "claude-haiku-5-5" }
+L.BOOST2_SHAMANENHANCE_FERALSPIRIT = { en = "Use |cFFFFFFFFFeral Spirit|r to summon two feral wolf spirits.", da = "Brug |cFFFFFFFFVildånd|r for at hidkalde to vilde ulveånder.", by = "madsvcarlsen" }
 L.BOUNTY_TUTORIAL_INTRO = { en = "Complete world quests for this faction to receive a bonus reward.", da = "Fuldfør verdensopgaver for denne fraktion for at få en bonusbelønning.", by = "claude-haiku-5-5" }
 L.BOUNTY_TUTORIAL_BOUNTY_FINISHED = { en = "Visit the emissary to collect your reward.", da = "Besøg udsendingen for at hente din belønning.", by = "claude-haiku-5-5" }
 L.CHAR_SPEC_AVAILABLE = { en = "Available", da = "Tilgængelig", by = "claude-haiku-5-5" }
@@ -15537,42 +15537,42 @@ L.BINDING_NAME_TARGETSCANENEMY = { en = "Target Scan Enemy (Hold)", da = "Mål s
 L.CLASS_TRIAL_THANKS_DIALOG_APPLY_BOOST_BUTTON = { en = "Apply Character Boost", da = "Anvend karakterboost", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_308 = { en = "Requires a Song Scroll to function.", da = "Kræver en Sangrulle for at virke.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON1 = { en = "The Ravenscrypt", da = "The Ravenscrypt", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON2 = { en = "The Grand Hall", da = "Den Store Sal", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON2 = { en = "The Grand Hall", da = "Den Store Sal", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON3 = { en = "Ravenshold", da = "Ravenshold", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON4 = { en = "The Rook's Roost", da = "The Rook's Roost", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON5 = { en = "Lord Ravencrest's Chamber", da = "Lord Ravencrest's Chamber", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON6 = { en = "The Raven's Crown", da = "The Raven's Crown", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HELHEIMDUNGEONDOCK0 = { en = "Helmouth Cliffs", da = "Helmouth Cliffs", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HELHEIMDUNGEONDOCK1 = { en = "The Hold", da = "The Hold", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_HELHEIMDUNGEONDOCK2 = { en = "The Naglfar", da = "Naglfar", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR32 = { en = "Temple of Fal'adora", da = "Fal'adora-tempelet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_HELHEIMDUNGEONDOCK2 = { en = "The Naglfar", da = "Naglfar", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR32 = { en = "Temple of Fal'adora", da = "Fal'adora-tempelet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SURAMARNOBLESDISTRICT1 = { en = "The Jeweled Estate", da = "Det juvelbesatte gods", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SURAMARNOBLESDISTRICT2 = { en = "The Balconies", da = "Altanerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMARRAID1 = { en = "The Nightwell", da = "Nattebrønden", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SURAMARRAID1 = { en = "The Nightwell", da = "Nattebrønden", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SURAMARRAID2 = { en = "Arcing Depths", da = "Lysbuedybderne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SURAMARRAID3 = { en = "The Nighthold", da = "The Nighthold", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SURAMARRAID4 = { en = "Shal'Dorei Terrace", da = "Shal'Dorei Terrace", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SURAMARRAID5 = { en = "Captain's Quarters", da = "Kaptajnens kvarter", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SURAMARRAID6 = { en = "Astromancer's Rise", da = "Astromantikerens højde", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMARRAID7 = { en = "The Nightspire", da = "Natspiret", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SURAMARRAID7 = { en = "The Nightspire", da = "Natspiret", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SURAMARRAID8 = { en = "Elisande's Quarters", da = "Elisande's Quarters", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMARRAID9 = { en = "The Font of Night", da = "Nattens Kilde", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SURAMARRAID9 = { en = "The Font of Night", da = "Nattens Kilde", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_VAULTOFTHEWARDENS1 = { en = "The Warden's Court", da = "Vogternes gård", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VAULTOFTHEWARDENS2 = { en = "Vault of the Wardens", da = "Vogternes hvælv", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VAULTOFTHEWARDENS3 = { en = "Vault of the Betrayer", da = "Forræderens hvælv", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ABYSSALMAWSHAMANACQUISITION1 = { en = "Abyssal Halls", da = "Afgrundssalene", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ABYSSALMAWSHAMANACQUISITION2 = { en = "Throne of Neptulon", da = "Neptulons trone", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ABYSSALMAWSHAMANACQUISITION1 = { en = "Abyssal Halls", da = "Afgrundssalene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ABYSSALMAWSHAMANACQUISITION2 = { en = "Throne of Neptulon", da = "Neptulons trone", by = "madsvcarlsen" }
 L.CANNOT_CREATE_CURRENT_CLASS_WITH_BOOST = { en = "Cannot use Boost with this class.", da = "Boost kan ikke bruges med denne klasse.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ARTIFACTBREWMASTERSCENARIO1 = { en = "Temple of the Jade Serpent", da = "Jadeslangens Tempel", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ARTIFACTBREWMASTERSCENARIO2 = { en = "The Scrollkeeper's Sanctum", da = "Rullevogterens helligdom", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ARTIFACTBREWMASTERSCENARIO1 = { en = "Temple of the Jade Serpent", da = "Jadeslangens Tempel", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ARTIFACTBREWMASTERSCENARIO2 = { en = "The Scrollkeeper's Sanctum", da = "Rullevogterens helligdom", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ARTIFACTSUBTLETYROGUEACQUISITION1 = { en = "Upper Citadel", da = "Øvre citadel", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ARTIFACTSUBTLETYROGUEACQUISITION2 = { en = "Lower Citadel", da = "Nedre citadel", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DEMONHUNTERORDERHALLTERRAIN1 = { en = "Upper Command Center", da = "Øvre kommandocenter", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DEMONHUNTERORDERHALLTERRAIN2 = { en = "Lower Command Center", da = "Nedre kommandocenter", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADELDEATHKNIGHT2 = { en = "Upper Acherus", da = "Øvre Acherus", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADELDEATHKNIGHT1 = { en = "Lower Acherus", da = "Nedre Acherus", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ICECROWNCITADELDEATHKNIGHT3 = { en = "Icecrown Citadel", da = "Iskronecitadellet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ICECROWNCITADELDEATHKNIGHT4 = { en = "The Frozen Throne", da = "Den Frosne Trone", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_ICECROWNCITADELDEATHKNIGHT3 = { en = "Icecrown Citadel", da = "Iskronecitadellet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ICECROWNCITADELDEATHKNIGHT4 = { en = "The Frozen Throne", da = "Den Frosne Trone", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_KARAZHANSCENARIO1 = { en = "Servant's Quarters", da = "Tjenerkvarteret", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHANSCENARIO2 = { en = "The Grand Ballroom", da = "Den store balsal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHANSCENARIO3 = { en = "The Opera Hall", da = "Operasalen", by = "claude-haiku-5-5" }
@@ -15580,7 +15580,7 @@ L.DUNGEON_FLOOR_KARAZHANSCENARIO4 = { en = "Guardian's Library", da = "Vogterens
 L.DUNGEON_FLOOR_MAGECLASSSHRINE1 = { en = "Hall of the Guardian", da = "Vogterens sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MAGECLASSSHRINE2 = { en = "The Guardian's Library", da = "Vogterens bibliotek", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TOLBARADWARLOCKSCENARIO0 = { en = "Tol Barad", da = "Tol Barad", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TOLBARADWARLOCKSCENARIO1 = { en = "Baradin Hold", da = "Baradin Fæstning", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TOLBARADWARLOCKSCENARIO1 = { en = "Baradin Hold", da = "Baradin Fæstning", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_VAULTOFTHEWARDENSDH1 = { en = "Illidari Ward", da = "Illidari Ward", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VAULTOFTHEWARDENSDH2 = { en = "Vault of the Wardens", da = "Vogternes hvælv", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VAULTOFTHEWARDENSDH3 = { en = "The Warden's Court", da = "Vogternes gård", by = "claude-haiku-5-5" }
@@ -15638,7 +15638,7 @@ L.GDAPI_REALMTYPE_NORMAL = { en = "Normal", da = "Normal", by = "claude-haiku-5-
 L.GDAPI_REALMTYPE_PVP = { en = "PvP", da = "PvP", by = "claude-haiku-5-5" }
 L.GDAPI_REALMTYPE_RP = { en = "Roleplaying", da = "Rollespil", by = "claude-haiku-5-5" }
 L.GDAPI_REALMTYPE_PVP_RP = { en = "PvP RP", da = "PvP RP", by = "claude-haiku-5-5" }
-L.BOOST2_WARLOCKAFF_REMIND_VOIDWALKER = { en = "Summon your |cFFFFFFFFVoidwalker|r.", da = "Hidkald din |cFFFFFFFFTomrumsvandrer|r.", by = "claude-haiku-5-5" }
+L.BOOST2_WARLOCKAFF_REMIND_VOIDWALKER = { en = "Summon your |cFFFFFFFFVoidwalker|r.", da = "Hidkald din |cFFFFFFFFTomrumsvandrer|r.", by = "madsvcarlsen" }
 L.BOOST2_WARLOCKAFF_REMIND_DRAINLIFE = { en = "Use |cFFFFFFFFDrain Life|r.", da = "Brug |cFFFFFFFFDræn liv|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_REMIND_UNSABLEAFFLICTION = { en = "Use |cFFFFFFFFUnstable Affliction|r.", da = "Brug |cFFFFFFFFUstabil lidelse|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_REMIND_LIFETAP = { en = "Use |cFFFFFFFFLife Tap|r to replenish your |cFFFFFFFFmana|r.", da = "Brug |cFFFFFFFFLivstap|r for at genopfylde din |cFFFFFFFFmana|r.", by = "claude-haiku-5-5" }
@@ -15659,7 +15659,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_312 = { en = "You do not have any conjured refreshme
 L.ARTIFACT_SHAMAN_ELEMENTAL_WEAPONNAME = { en = "Fist of Ra-den", da = "Fist of Ra-den", by = "claude-haiku-5-5" }
 L.ARTIFACT_SHAMAN_ENHANCEMENT_WEAPONNAME = { en = "Doomhammer", da = "Doomhammer", by = "claude-haiku-5-5" }
 L.ARTIFACT_SHAMAN_TITLECARD_DEEPHOLM = { en = "Deepholm", da = "Deepholm", by = "claude-haiku-5-5" }
-L.ARTIFACT_SHAMAN_TITLECARD_MAELSTROM = { en = "The Maelstrom", da = "Malstrømmen", by = "claude-haiku-5-5" }
+L.ARTIFACT_SHAMAN_TITLECARD_MAELSTROM = { en = "The Maelstrom", da = "Malstrømmen", by = "madsvcarlsen" }
 L.CHARACTER_UPGRADE_CLASS_TRIAL_UNLOCK_READY_DESCRIPTION = { en = "Apply a Character Boost to this character?", da = "Anvend en karakterboost på denne karakter?", by = "claude-haiku-5-5" }
 L.ARTIFACT_MONK_MISTWEAVER_WEAPONNAME = { en = "Sheilun, Staff of the Mists", da = "Sheilun, Staff of the Mists", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_313 = { en = "Requires an artifact weapon.", da = "Kræver et artefaktvåben.", by = "claude-haiku-5-5" }
@@ -15716,13 +15716,13 @@ L.DUNGEON_FLOOR_NIGHTMARERAID1 = { en = "Clutch of Corruption", da = "Korruption
 L.DUNGEON_FLOOR_NIGHTMARERAID4 = { en = "Un'goro Crater", da = "Un'goro Crater", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_NIGHTMARERAID5 = { en = "The Emerald Nightmare", da = "The Emerald Nightmare", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_NIGHTMARERAID6 = { en = "Ashenvale", da = "Askdal", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_NIGHTMARERAID7 = { en = "The Hinterlands", da = "Baglandet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_NIGHTMARERAID8 = { en = "Duskwood", da = "Skumringsskoven", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_NIGHTMARERAID7 = { en = "The Hinterlands", da = "Baglandet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_NIGHTMARERAID8 = { en = "Duskwood", da = "Skumringsskoven", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_NIGHTMARERAID9 = { en = "Feralas", da = "Feralas", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_NIGHTMARERAID10 = { en = "Grizzly Hills", da = "Grizzly Hills", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_NIGHTMARERAID11 = { en = "Moonglade", da = "Månelysningen", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_NIGHTMARERAID11 = { en = "Moonglade", da = "Månelysningen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_NIGHTMARERAID12 = { en = "Rift of Aln", da = "Rift of Aln", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_NIGHTMARERAID13 = { en = "The Emerald Dream", da = "Den Smaragdgrønne Drøm", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_NIGHTMARERAID13 = { en = "The Emerald Dream", da = "Den Smaragdgrønne Drøm", by = "madsvcarlsen" }
 L.HONOR_YOUVE_REACHED = { en = "You've Reached", da = "Du har nået", by = "claude-haiku-5-5" }
 L.ITEM_RELIC_VIEWABLE = { en = "<Right Click to View Equipped Artifact>", da = "<Højreklik for at se påtaget artefakt>", by = "claude-haiku-5-5" }
 L.LEVEL_UP_HONOR_LINK = { en = "|cffFF4E00|Htalentpanet:|h[PvP Talents]|h|r Available!", da = "Nye |cffFF4E00|Htalentpanet:|h[PvP-talenter]|h|r tilgængelige!", by = "claude-haiku-5-5" }
@@ -15751,7 +15751,7 @@ L.LEVEL_UP_WORLD_QUESTS = { en = "World Quests", da = "Verdensquests", by = "cla
 L.LEVEL_UP_WORLD_QUESTS_INSTRUCTIONS = { en = "Open your World Map to view World Quests", da = "Åbn dit verdenskort for at se verdensquests", by = "claude-haiku-5-5" }
 L.LEVEL_UP_WORLD_QUEST_LINK = { en = "|cffFF4E00|Hworldquest:|h[World Quests]|h|r\nOpen your World Map to view", da = "|cffFF4E00|Hworldquest:|h[Verdensquests]|h|r\nÅbn dit verdenskort for at se", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_316 = { en = "You can only benefit from the Ritual of Doom once per day.", da = "Du kan kun drage fordel af Dommens ritual én gang om dagen.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_317 = { en = "You cannot perform the Ritual of Doom while attempting to summon the sisters.", da = "Du kan ikke udføre Dommens ritual, mens du forsøger at hidkalde søstrene.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_317 = { en = "You cannot perform the Ritual of Doom while attempting to summon the sisters.", da = "Du kan ikke udføre Dommens ritual, mens du forsøger at hidkalde søstrene.", by = "madsvcarlsen" }
 L.BOUNTY_BOARD_NO_BOUNTIES_DAYS_1 = { en = "You'll receive another Emissary Quest tomorrow.", da = "Du modtager en ny udsendingsopgave i morgen.", by = "claude-haiku-5-5" }
 L.BOUNTY_BOARD_NO_BOUNTIES_DAYS_2 = { en = "You'll receive another Emissary Quest in two days.", da = "Du modtager en ny udsendingsopgave om to dage.", by = "claude-haiku-5-5" }
 L.BOUNTY_BOARD_NO_BOUNTIES_DAYS_3 = { en = "You'll receive another Emissary Quest in three days.", da = "Du modtager en ny udsendingsopgave om tre dage.", by = "claude-haiku-5-5" }
@@ -15760,9 +15760,9 @@ L.YOU_RECEIVED_LABEL = { en = "You received", da = "Du modtog", by = "claude-hai
 L.INSPECT_HONORABLE_KILLS = { en = "|cffffd200Honorable Kills:|r %d", da = "|cffffd200Ærefulde Drab:|r %d", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_318 = { en = "You have learned all that you can about your artifact.", da = "Du har lært alt, du kan om dit artefakt.", by = "claude-haiku-5-5" }
 L.UPGRADE_ACCOUNT_SHORT = { en = "Upgrade", da = "Opgrader", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR33 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR1 = { en = "Temple of Fal'adora", da = "Fal'adora-tempelet", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR2 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SURAMAR33 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR1 = { en = "Temple of Fal'adora", da = "Fal'adora-tempelet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR2 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
 L.ENTER_WORLD_UNLOCK_TRIAL_CHARACTER = { en = "Unlock", da = "Lås op", by = "claude-haiku-5-5" }
 L.CONVERT_LEFTOVER_MINUTES = { en = "You have %d leftover minutes that you can convert into additional days of playtime.", da = "Du har %d resterende minutter, som du kan konvertere til ekstra spilledage.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_WRONG_ARTIFACT_EQUIPPED = { en = "That item is not a valid target.", da = "Den genstand er ikke et gyldigt mål.", by = "claude-haiku-5-5" }
@@ -15813,8 +15813,8 @@ L.SEND_MONEY_TO_STRANGER_WARNING = { en = "This character might be someone you d
 L.BOOST2_MAGEFROST_FLURRY_BFPROC = { en = "Use |cFFFFFFFFFrostbolt|r to trigger |cFFFFFFFFBrain Freeze|r.", da = "Brug |cFFFFFFFFFrostbolt|r for at udløse |cFFFFFFFFHjernefrost|r.", by = "claude-haiku-5-5" }
 L.BOOST2_MAGEFROST_FLURRY = { en = "Use |cFFFFFFFFFlurry|r.", da = "Brug |cFFFFFFFFByge|r.", by = "claude-haiku-5-5" }
 L.BOOST2_MAGEFROST_REMIND_FLURRY = { en = "Use |cFFFFFFFFFlurry|r.", da = "Brug |cFFFFFFFFByge|r.", by = "claude-haiku-5-5" }
-L.BOOST2_HUNTERSURVIVAL_RAPTORSTRIKE = { en = "Use |cFFFFFFFFRaptor Strike|r to quickly strike the target dummy.", da = "Brug |cFFFFFFFFRovøglestød|r for hurtigt at angribe målpuppen.", by = "claude-haiku-5-5" }
-L.BOOST2_HUNTERSURVIVAL_REMIND_RAPTORSTRIKE = { en = "Use |cFFFFFFFFRaptor Strike|r.", da = "Brug |cFFFFFFFFRovøglestød|r.", by = "claude-haiku-5-5" }
+L.BOOST2_HUNTERSURVIVAL_RAPTORSTRIKE = { en = "Use |cFFFFFFFFRaptor Strike|r to quickly strike the target dummy.", da = "Brug |cFFFFFFFFRovøglestød|r for hurtigt at angribe målpuppen.", by = "madsvcarlsen" }
+L.BOOST2_HUNTERSURVIVAL_REMIND_RAPTORSTRIKE = { en = "Use |cFFFFFFFFRaptor Strike|r.", da = "Brug |cFFFFFFFFRovøglestød|r.", by = "madsvcarlsen" }
 L.REQUEST_INVITE = { en = "Request to Join Group", da = "Anmod om at deltage i gruppe", by = "claude-haiku-5-5" }
 L.SUGGEST_INVITE = { en = "Suggest Invite", da = "Foreslå invitation", by = "claude-haiku-5-5" }
 L.SLASH_REQUEST_INVITE1 = { en = "/requestinvite", da = "/requestinvite", by = "claude-haiku-5-5" }
@@ -15874,7 +15874,7 @@ L.JOIN_QUEUE = { en = "Request to Join", da = "Anmod om at slutte dig til", by =
 L.ACCEPT_GLUE = { en = "Accept", da = "Accepter", by = "claude-haiku-5-5" }
 L.CHARACTER_BOOST_YOU_MUST_REACTIVATE = { en = "You must reactivate your account to use this feature.", da = "Du skal genaktivere din konto for at bruge denne funktion.", by = "claude-haiku-5-5" }
 L.CHARACTER_BOOST_YOU_MUST_UPGRADE = { en = "You must upgrade your account to use this feature.", da = "Du skal opgradere din konto for at bruge denne funktion.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON14 = { en = "Netherspace", da = "Nether-rummet", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON14 = { en = "Netherspace", da = "Nether-rummet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON13 = { en = "Gamesman's Hall", da = "Spilmesterens sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON12 = { en = "Upper Library", da = "Øvre bibliotek", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON11 = { en = "Library Floor", da = "Bibliotekets etage", by = "claude-haiku-5-5" }
@@ -16151,8 +16151,8 @@ L.CONTRIBUTION_TOOLTIP_PLAYER_CURRENCY_AMOUNT = { en = "You have %1$s/%2$s %3$s.
 L.NO_TRADE_FROM_BONUS_ROLL = { en = "Items won from bonus roll may not be traded.", da = "Genstande vundet ved bonusslag kan ikke byttes.", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_VAS_PREVIOUS_ENTRIES = { en = "Previous...", da = "Forrige...", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_VAS_NEXT_ENTRIES = { en = "Next...", da = "Næste...", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR41 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR42 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SURAMAR41 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR42 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
 L.TOKEN_TRIAL_RESTRICTIONS = { en = "To redeem this WoW Token, log out to the character select screen.", da = "For at indløse denne WoW Token skal du logge ud til figurvalgsskærmen.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DEMONHUNTERORDERHALLTERRAIN0 = { en = "Mardum, the Shattered Abyss", da = "Mardum, the Shattered Abyss", by = "claude-haiku-5-5" }
 L.BRAWL_BUTTON_NAME = { en = "Brawl: %s", da = "Brawl: %s", by = "claude-haiku-5-5" }
@@ -16186,8 +16186,8 @@ L.SPELL_FAILED_CUSTOM_ERROR_339 = { en = "You are not the correct Rank to use th
 L.LUA_WARNING = { en = "Lua Warning", da = "Lua-advarsel", by = "claude-haiku-5-5" }
 L.TEMPSCENE = { en = "Work In Progress", da = "Under udvikling", by = "claude-haiku-5-5" }
 L.TRANSMOG_SETS_TAB_DISABLED = { en = "You don't have any completed or usable appearance sets.", da = "Du har ingen fuldførte eller brugbare udseendesæt.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TKARCATRAZSCENARIO1 = { en = "Stasis Block: Trion", da = "Stasisblokken: Trion", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TKARCATRAZSCENARIO2 = { en = "Stasis Block: Maximus", da = "Stasisblokken: Maximus", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_TKARCATRAZSCENARIO1 = { en = "Stasis Block: Trion", da = "Stasisblokken: Trion", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_TKARCATRAZSCENARIO2 = { en = "Stasis Block: Maximus", da = "Stasisblokken: Maximus", by = "madsvcarlsen" }
 L.CHARACTER_CREATE_MORE_RACES = { en = "Allied Races", da = "Allierede racer", by = "claude-haiku-5-5" }
 L.COMMENTATOR_UNITFRAME_DEAD_STR = { en = "Dead", da = "Død", by = "claude-haiku-5-5" }
 L.BINDING_HEADER_COMMENTATOR = { en = "Commentator", da = "Kommentator", by = "claude-haiku-5-5" }
@@ -16281,7 +16281,7 @@ L.ERROR_SLASH_COMMENTATOR_ASSIGNPLAYER = { en = "Usage: /assignplayer <player na
 L.ERROR_SLASH_COMMENTATOR_ASSIGNPLAYER_EXAMPLE = { en = "Example: /assignplayer Hans Brawling Buddies", da = "Eksempel: /assignplayer Hans Brawling Buddies", by = "claude-haiku-5-5" }
 L.SLASH_COMMENTATOR_ASSIGNPLAYER_SUCCESS = { en = "Player |cffffffff%s|r is now on team |cffffffff%s|r (player and team names are case-sensitive).", da = "Spilleren |cffffffff%s|r er nu på holdet |cffffffff%s|r (spiller- og holdnavne skelner mellem store og små bogstaver).", by = "claude-haiku-5-5" }
 L.ACCOUNT_SUSPENSION_EXPIRATION = { en = "The suspension expires in %d |4day:days;, %d |4hour:hours;, %d |4minute:minutes;.", da = "Udelukkelsen udløber om %d |4dag:dage;, %d |4time:timer;, %d |4minut:minutter;.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_340 = { en = "Must be standing near the injured Chromie in Mount Hyjal.", da = "Du skal stå i nærheden af den såret Chromie på Hyjal-bjerget.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_340 = { en = "Must be standing near the injured Chromie in Mount Hyjal.", da = "Du skal stå i nærheden af den såret Chromie på Hyjal-bjerget.", by = "madsvcarlsen" }
 L.CHALLENGE_MODE_DEATH_COUNT_TITLE = { en = "%d Deaths", da = "%d dødsfald", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_DEATH_COUNT_DESCRIPTION = { en = "Time Lost: |cffffffff%s|r", da = "Tabt tid: |cffffffff%s|r", by = "claude-haiku-5-5" }
 L.TALENT_GRANTED_BY_ITEM = { en = "Learned from %s.", da = "Lært fra %s.", by = "claude-haiku-5-5" }
@@ -16292,7 +16292,7 @@ L.ACHIEVEMENT_COMPARISON_COMPLETED_EU = { en = "|A:achievementcompare-GreenCheck
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO0 = { en = "Dragonblight", da = "Dragonblight", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO1 = { en = "Obsidian Dragonshrine", da = "Obsidian Dragonshrine", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO2 = { en = "Andorhal", da = "Andorhal", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO3 = { en = "Mount Hyjal", da = "Hyjal-bjerget", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO3 = { en = "Mount Hyjal", da = "Hyjal-bjerget", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO4 = { en = "The Well of Eternity", da = "The Well of Eternity", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO5 = { en = "Stratholme", da = "Stratholme", by = "claude-haiku-5-5" }
 L.ORDER_HALL_RESEARCH_CONFIRMATION_NO_COST = { en = "Choosing %s will take %s.", da = "Valg af %s tager %s.", by = "claude-haiku-5-5" }
@@ -16390,16 +16390,16 @@ L.RELIC_FORGE_NO_ACTIVE_LINKS = { en = "No active links.", da = "Ingen aktive li
 L.POWER_TYPE_BURNING_EMBERS = { en = "Burning Embers", da = "Brændende gløder", by = "claude-haiku-5-5" }
 L.ALLIED_RACE_UNLOCK_TEXT = { en = "To unlock this race:", da = "For at låse denne race op:", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_348 = { en = "Requires Morrison's Master Key.", da = "Kræver Morrison's Master Key.", by = "claude-haiku-5-5" }
-L.RACE_INFO_NIGHTBORNE = { en = "The nightborne of Suramar spent millennia isolated behind an arcane barrier, slowly transformed by the magic of the Nightwell. These proud, noble elves now seek to reclaim their place in Azeroth.", da = "Nattefødte fra Suramar tilbragte årtusinder isoleret bag en arkan barriere, langsomt forvandlet af magien fra Nightwell. Disse stolte, ædle elvere higer nu efter at genvinde deres plads på Azeroth.", by = "claude-haiku-5-5" }
+L.RACE_INFO_NIGHTBORNE = { en = "The nightborne of Suramar spent millennia isolated behind an arcane barrier, slowly transformed by the magic of the Nightwell. These proud, noble elves now seek to reclaim their place in Azeroth.", da = "Nattefødte fra Suramar tilbragte årtusinder isoleret bag en arkan barriere, langsomt forvandlet af magien fra Nightwell. Disse stolte, ædle elvere higer nu efter at genvinde deres plads på Azeroth.", by = "madsvcarlsen" }
 L.RACE_INFO_HIGHMOUNTAINTAUREN = { en = "The tauren of Highmountain are devoted to the spirits of earth, river, and sky. After ages spent protecting their sacred mountain, they are now ready to venture out into the world beyond the Broken Isles.", da = "Tauren fra Highmountain er hengivne til ånderne fra jord, flod og himmel. Efter tidsaldre med at beskytte deres hellige bjerg er de nu klar til at begive sig ud i verden hinsides Broken Isles.", by = "claude-haiku-5-5" }
-L.RACE_INFO_VOIDELF = { en = "Seeking to harness the corruptive magic of the Void, these outcast elves endured an unexpected transformation. They are determined to master their newfound powers and resist the whispers eager to lure them into madness.", da = "For at tæmme Voidens fordærvende magi gennemgik disse forstødte elvere en uventet forvandling. De er fast besluttet på at mestre deres nyfundne kræfter og modstå hviskene, der ivrigt vil lokke dem til vanvid.", by = "claude-haiku-5-5" }
+L.RACE_INFO_VOIDELF = { en = "Seeking to harness the corruptive magic of the Void, these outcast elves endured an unexpected transformation. They are determined to master their newfound powers and resist the whispers eager to lure them into madness.", da = "For at tæmme Voidens fordærvende magi gennemgik disse forstødte elvere en uventet forvandling. De er fast besluttet på at mestre deres nyfundne kræfter og modstå hviskene, der ivrigt vil lokke dem til vanvid.", by = "madsvcarlsen" }
 L.RACE_INFO_LIGHTFORGEDDRAENEI = { en = "Fighting a long, bitter war against the Burning Legion, these draenei soldiers were infused with the Holy Light to become living weapons. Victorious at last, these Lightforged stand ready to defend Azeroth.", da = "Efter en lang og bitter krig mod Burning Legion blev disse draenei-soldater gennemstrømmet af det Hellige Lys, så de blev til levende våben. Endelig sejrrige står disse Lightforged parat til at forsvare Azeroth.", by = "claude-haiku-5-5" }
 L.RELIC_FORGE_SOCKET_PREVIEW_RELIC = { en = "Socket the relic into your artifact weapon to access this trait.", da = "Indsæt relikvien i dit artefaktvåben for at få adgang til denne egenskab.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_349 = { en = "Will only open to one wielding the power that echoes that of the Augari.", da = "Åbnes kun for den, der bærer den kraft, som ekkoer fra Augari.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_350 = { en = "That player has a pending Totemic Revival.", da = "Den spiller har en ventende Totemic Revival.", by = "claude-haiku-5-5" }
-L.RACE_INFO_NIGHTBORNE_FEMALE = { en = "The nightborne of Suramar spent millennia isolated behind an arcane barrier, slowly transformed by the magic of the Nightwell. These proud, noble elves now seek to reclaim their place in Azeroth.", da = "Nattefødte fra Suramar tilbragte årtusinder isoleret bag en arkan barriere, langsomt forvandlet af magien fra Nightwell. Disse stolte, ædle elvere higer nu efter at genvinde deres plads på Azeroth.", by = "claude-haiku-5-5" }
+L.RACE_INFO_NIGHTBORNE_FEMALE = { en = "The nightborne of Suramar spent millennia isolated behind an arcane barrier, slowly transformed by the magic of the Nightwell. These proud, noble elves now seek to reclaim their place in Azeroth.", da = "Nattefødte fra Suramar tilbragte årtusinder isoleret bag en arkan barriere, langsomt forvandlet af magien fra Nightwell. Disse stolte, ædle elvere higer nu efter at genvinde deres plads på Azeroth.", by = "madsvcarlsen" }
 L.RACE_INFO_HIGHMOUNTAINTAUREN_FEMALE = { en = "The tauren of Highmountain are devoted to the spirits of earth, river, and sky. After ages spent protecting their sacred mountain, they are now ready to venture out into the world beyond the Broken Isles.", da = "Tauren fra Highmountain er hengivne til ånderne fra jord, flod og himmel. Efter tidsaldre med at beskytte deres hellige bjerg er de nu klar til at begive sig ud i verden hinsides Broken Isles.", by = "claude-haiku-5-5" }
-L.RACE_INFO_VOIDELF_FEMALE = { en = "Seeking to harness the corruptive magic of the Void, these outcast elves endured an unexpected transformation. They are determined to master their newfound powers and resist the whispers eager to lure them into madness.", da = "For at tæmme Voidens fordærvende magi gennemgik disse forstødte elvere en uventet forvandling. De er fast besluttet på at mestre deres nyfundne kræfter og modstå hviskene, der ivrigt vil lokke dem til vanvid.", by = "claude-haiku-5-5" }
+L.RACE_INFO_VOIDELF_FEMALE = { en = "Seeking to harness the corruptive magic of the Void, these outcast elves endured an unexpected transformation. They are determined to master their newfound powers and resist the whispers eager to lure them into madness.", da = "For at tæmme Voidens fordærvende magi gennemgik disse forstødte elvere en uventet forvandling. De er fast besluttet på at mestre deres nyfundne kræfter og modstå hviskene, der ivrigt vil lokke dem til vanvid.", by = "madsvcarlsen" }
 L.RACE_INFO_LIGHTFORGEDDRAENEI_FEMALE = { en = "Fighting a long, bitter war against the Burning Legion, these draenei soldiers were infused with the Holy Light to become living weapons. Victorious at last, these Lightforged stand ready to defend Azeroth.", da = "Efter en lang og bitter krig mod Burning Legion blev disse draenei-soldater gennemstrømmet af det Hellige Lys, så de blev til levende våben. Endelig sejrrige står disse Lightforged parat til at forsvare Azeroth.", by = "claude-haiku-5-5" }
 L.CHARACTER_CREATION_REQUIREMENTS_NEED_8_0 = { en = "You need to have Battle for Azeroth.", da = "Du skal have Battle for Azeroth.", by = "claude-haiku-5-5" }
 L.CHARACTER_CREATION_REQUIREMENTS_NEED_ACHIEVEMENT = { en = "You need to complete an achievement to unlock this race.", da = "Du skal gennemføre en bedrift for at låse denne race op.", by = "claude-haiku-5-5" }
@@ -16506,36 +16506,36 @@ L.ERR_NO_TARGET_OR_NAME = { en = "No target or name specified.", da = "Intet må
 L.POSTMASTER_LETTER_BARRENS = { en = "The Crossroads, Northern Barrens", da = "Vejkrydset, De Nordlige Barlande", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_359 = { en = "Only other members of their Hivemind may join with them.", da = "Kun andre medlemmer af deres Hivemind kan slutte sig til dem.", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_TANARIS = { en = "Gadgetzan, Tanaris", da = "Gadgetzan, Tanaris", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_FERALAS = { en = "Feathermoon Stronghold, Feralas", da = "Fjærmånefæstningen, Feralas", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_FERALAS = { en = "Feathermoon Stronghold, Feralas", da = "Fjærmånefæstningen, Feralas", by = "madsvcarlsen" }
 L.REWARD_UNLOCK = { en = "You will unlock access to the following:", da = "Du får adgang til følgende:", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_DUNMOROGH = { en = "Kharanos, Dun Morogh", da = "Kharanos, Dun Morogh", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WYRMREST = { en = "Wyrmrest Temple, Dragonblight", da = "Dragehviletemplet, Dragonblight", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_WYRMREST = { en = "Wyrmrest Temple, Dragonblight", da = "Dragehviletemplet, Dragonblight", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_CENARIONREFUGE = { en = "Cenarion Refuge, Zangarmarsh", da = "Cenarion Refuge, Zangarmarsh", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_HALFHILL = { en = "Halfhill, Valley of the Four Winds", da = "Halfhill, Valley of the Four Winds", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_AZUREWINGREPOSE = { en = "Azurewing Repose, Azsuna", da = "Azurewing Repose, Azsuna", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WINTERSPRING = { en = "Everlook, Winterspring", da = "Evigvagt, Vinterkilden", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_WINTERSPRING = { en = "Everlook, Winterspring", da = "Evigvagt, Vinterkilden", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_ASHENVALE = { en = "Astranaar, Ashenvale", da = "Astranaar, Askdal", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_HYJAL = { en = "Nordrassil, Mount Hyjal", da = "Nordrassil, Hyjal-bjerget", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_HYJAL = { en = "Nordrassil, Mount Hyjal", da = "Nordrassil, Hyjal-bjerget", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_ULDUM = { en = "Ramkahen, Uldum", da = "Ramkahen, Uldum", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_FELWOOD = { en = "Whisperwind Grove, Felwood", da = "Whisperwind Grove, Fæl-skoven", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_DARKSHORE = { en = "Lor'danel, Darkshore", da = "Lor'danel, Mørkekysten", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_MOONGLADE = { en = "Nighthaven, Moonglade", da = "Nathavn, Månelysningen", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_FELWOOD = { en = "Whisperwind Grove, Felwood", da = "Whisperwind Grove, Fæl-skoven", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_DARKSHORE = { en = "Lor'danel, Darkshore", da = "Lor'danel, Mørkekysten", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_MOONGLADE = { en = "Nighthaven, Moonglade", da = "Nathavn, Månelysningen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_GHOSTLANDS = { en = "Tranquillien, Ghostlands", da = "Tranquillien, Ghostlands", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_HINTERLANDS = { en = "Aerie Peak, Hinterlands", da = "Redetinden, Hinterlands", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS = { en = "Tarren Mill, Hillsbrad Foothills", da = "Tarren-mølle, Hillsbrad-forbjergene", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WETLANDS = { en = "Menethil Harbor, Wetlands", da = "Menethil Havn, Vådlandene", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_ELWYNNFOREST = { en = "Goldshire, Elwynn Forest", da = "Guldherred, Elwynn-skoven", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_SWAMPOFSORROWS = { en = "Stonard, Swamp of Sorrows", da = "Stonard, Sorgernes Sump", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_HINTERLANDS = { en = "Aerie Peak, Hinterlands", da = "Redetinden, Hinterlands", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS = { en = "Tarren Mill, Hillsbrad Foothills", da = "Tarren-mølle, Bakkebred-forbjergene", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_WETLANDS = { en = "Menethil Harbor, Wetlands", da = "Menethil Havn, Vådlandene", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_ELWYNNFOREST = { en = "Goldshire, Elwynn Forest", da = "Guldherred, Elwynn-skoven", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_SWAMPOFSORROWS = { en = "Stonard, Swamp of Sorrows", da = "Stonard, Sorgernes Sump", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_STRANGLETHORNVALE = { en = "Booty Bay, Stranglethorn Vale", da = "Byttebugten, Kvæletornsdalen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_WESTFALL = { en = "Sentinel Hill, Westfall", da = "Vagthøj, Vesterfald", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_TIRISFALGLADES = { en = "Brill, Tirisfal Glades", da = "Brill, Tirisfal-lysningerne", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_TIRISFALGLADES = { en = "Brill, Tirisfal Glades", da = "Brill, Tirisfal-lysningerne", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_KAMAGUA = { en = "Kamagua, Howling Fjord", da = "Kamagua, Howling Fjord", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_CONQUESTHOLD = { en = "Conquest Hold, Grizzly Hills", da = "Conquest Hold, Grizzly Hills", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ARGENTSTAND = { en = "The Argent Stand, Zul'Drak", da = "The Argent Stand, Zul'Drak", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_FROSTHOLD = { en = "Frosthold, Storm Peaks", da = "Frosthold, Storm Peaks", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_NESINGWARY_SHOLAZAR = { en = "Nesingwary Base Camp, Sholazar Basin", da = "Nesingwary Base Camp, Sholazar Basin", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_VALIANCEKEEP = { en = "Valiance Keep, Borean Tundra", da = "Valiance Keep, Borean Tundra", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WARSONGHOLD = { en = "Warsong Hold, Borean Tundra", da = "Krigssangfæstningen, Borean Tundra", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_WARSONGHOLD = { en = "Warsong Hold, Borean Tundra", da = "Krigssangfæstningen, Borean Tundra", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_MOAKI = { en = "Moa'ki Harbor, Dragonblight", da = "Moa'ki Harbor, Dragonblight", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_CAMPONEQWAH = { en = "Camp Oneqwah, Grizzly Hills", da = "Camp Oneqwah, Grizzly Hills", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_THRALLMAR = { en = "Thrallmar, Hellfire Peninsula", da = "Thrallmar, Hellfire Peninsula", by = "claude-haiku-5-5" }
@@ -16584,7 +16584,7 @@ L.POSTMASTER_LETTER_AREA52_MYTHIC = { en = "Area 52", da = "Area 52", by = "clau
 L.POSTMASTER_LETTER_CENARIONREFUGE_MYTHIC = { en = "Cenarion Refuge", da = "Cenarion Refuge", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_CAMPONEQWAH_MYTHIC = { en = "Camp Oneqwah", da = "Camp Oneqwah", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_BRADENSBROOK_MYTHIC = { en = "Bradensbrook", da = "Bradensbrook", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_BARRENS_MYTHIC = { en = "The Crossroads", da = "Vejkrydset", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_BARRENS_MYTHIC = { en = "The Crossroads", da = "Vejkrydset", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_AZUREWINGREPOSE_MYTHIC = { en = "Azurewing Repose", da = "Azurewing Repose", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_DELIVERANCEPOINT_MYTHIC = { en = "Deliverance Point", da = "Deliverance Point", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_DAWNSBLOSSOM_MYTHIC = { en = "Dawn's Blossom", da = "Dawn's Blossom", by = "claude-haiku-5-5" }
@@ -16592,11 +16592,11 @@ L.POSTMASTER_LETTER_DARKSHORE_MYTHIC = { en = "Lor'danel", da = "Lor'danel", by 
 L.POSTMASTER_LETTER_COSMOWRENCH_MYTHIC = { en = "Cosmowrench", da = "Cosmowrench", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_CONQUESTHOLD_MYTHIC = { en = "Conquest Hold", da = "Conquest Hold", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_FROSTHOLD_MYTHIC = { en = "Frosthold", da = "Frosthold", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_FERALAS_MYTHIC = { en = "Feathermoon Stronghold", da = "Fjærmånefæstningen", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_FERALAS_MYTHIC = { en = "Feathermoon Stronghold", da = "Fjærmånefæstningen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_FELWOOD_MYTHIC = { en = "Whisperwind Grove", da = "Whisperwind Grove", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_ELWYNNFOREST_MYTHIC = { en = "Goldshire", da = "Guldherred", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_ELWYNNFOREST_MYTHIC = { en = "Goldshire", da = "Guldherred", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_DUNMOROGH_MYTHIC = { en = "Kharanos", da = "Kharanos", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS_MYTHIC = { en = "Tarren Mill", da = "Tarren-mølle", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS_MYTHIC = { en = "Tarren Mill", da = "Tarren-mølle", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_HALFHILL_MYTHIC = { en = "Halfhill", da = "Halfhill", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_GREYWATCH_MYTHIC = { en = "Greywatch", da = "Greywatch", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_GHOSTLANDS_MYTHIC = { en = "Tranquillien", da = "Tranquillien", by = "claude-haiku-5-5" }
@@ -16605,7 +16605,7 @@ L.POSTMASTER_LETTER_KLAXXIVESS_MYTHIC = { en = "Klaxxi'vess", da = "Klaxxi'vess"
 L.POSTMASTER_LETTER_KAMAGUA_MYTHIC = { en = "Kamagua", da = "Kamagua", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_HYJAL_MYTHIC = { en = "Nordrassil", da = "Nordrassil", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_HONORHOLD_MYTHIC = { en = "Honor Hold", da = "Honor Hold", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_HINTERLANDS_MYTHIC = { en = "Aerie Peak", da = "Redetinden", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_HINTERLANDS_MYTHIC = { en = "Aerie Peak", da = "Redetinden", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_MOAKI_MYTHIC = { en = "Moa'ki Harbor", da = "Moa'ki Harbor", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_MEREDIL_MYTHIC = { en = "Meredil", da = "Meredil", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_LORLATHIL_MYTHIC = { en = "Lorlathil", da = "Lorlathil", by = "claude-haiku-5-5" }
@@ -16615,27 +16615,27 @@ L.POSTMASTER_LETTER_SKYHORN_MYTHIC = { en = "Skyhorn", da = "Skyhorn", by = "cla
 L.POSTMASTER_LETTER_SHACKLESDEN_MYTHIC = { en = "Shackle's Den", da = "Shackle's Den", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ONEKEG_MYTHIC = { en = "One Keg", da = "One Keg", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_NESINGWARY_SHOLAZAR_MYTHIC = { en = "Nesingwary Base Camp", da = "Nesingwary Base Camp", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_MOONGLADE_MYTHIC = { en = "Nighthaven", da = "Nathavn", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_MOONGLADE_MYTHIC = { en = "Nighthaven", da = "Nathavn", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_TANARIS_MYTHIC = { en = "Gadgetzan", da = "Gadgetzan", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_SYLVANAAR_MYTHIC = { en = "Sylvanaar", da = "Sylvanaar", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_SWAMPOFSORROWS_MYTHIC = { en = "Stonard", da = "Stonard", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_STRANGLETHORNVALE_MYTHIC = { en = "Booty Bay", da = "Byttebugten", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_STRANGLETHORNVALE_MYTHIC = { en = "Booty Bay", da = "Byttebugten", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_SOGGYSGAMBLE_MYTHIC = { en = "Soggy's Gamble", da = "Soggy's Gamble", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_TIRISFALGLADES_MYTHIC = { en = "Brill", da = "Brill", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_TIANMONASTERY_MYTHIC = { en = "Tian Monastery", da = "Tian Monastery", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_THUNDERTOTEM_MYTHIC = { en = "Thunder Totem", da = "Thunder Totem", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_THUNDERCLEFT_MYTHIC = { en = "Thunder Cleft", da = "Thunder Cleft", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_THRALLMAR_MYTHIC = { en = "Thrallmar", da = "Thrallmar", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WESTFALL_MYTHIC = { en = "Sentinel Hill", da = "Vagthøj", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WARSONGHOLD_MYTHIC = { en = "Warsong Hold", da = "Krigssangfæstningen", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_WESTFALL_MYTHIC = { en = "Sentinel Hill", da = "Vagthøj", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_WARSONGHOLD_MYTHIC = { en = "Warsong Hold", da = "Krigssangfæstningen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_VALIANCEKEEP_MYTHIC = { en = "Valiance Keep", da = "Valiance Keep", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_VALDISDALL_MYTHIC = { en = "Valdisdall", da = "Valdisdall", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ULDUM_MYTHIC = { en = "Ramkahen", da = "Ramkahen", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ZOUCHINVILLAGE_MYTHIC = { en = "Zouchin Village", da = "Zouchin Village", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ZABRAJIN_MYTHIC = { en = "Zabra'jin", da = "Zabra'jin", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WYRMREST_MYTHIC = { en = "Wyrmrest Temple", da = "Dragehviletemplet", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WINTERSPRING_MYTHIC = { en = "Everlook", da = "Evigvagt", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_WETLANDS_MYTHIC = { en = "Menethil Harbor", da = "Menethil Havn", by = "claude-haiku-5-5" }
+L.POSTMASTER_LETTER_WYRMREST_MYTHIC = { en = "Wyrmrest Temple", da = "Dragehviletemplet", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_WINTERSPRING_MYTHIC = { en = "Everlook", da = "Evigvagt", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_WETLANDS_MYTHIC = { en = "Menethil Harbor", da = "Menethil Havn", by = "madsvcarlsen" }
 L.TRANSMOG_APPEARANCE_USABLE_HOLIDAY = { en = "This appearance is only usable during holiday: %s.", da = "Dette udseende kan kun bruges under helligdagen: %s.", by = "claude-haiku-5-5" }
 L.PETTAME_ELITE_TOOHIGHLEVEL = { en = "Elite creature is too high level for you to tame", da = "Elitevæsnet er for højt niveau for dig til at tæmme", by = "claude-haiku-5-5" }
 L.CHARACTER_SELECT_PADLOCK_DROP_DOWN_USE_BOOST = { en = "Use %s", da = "Brug %s", by = "claude-haiku-5-5" }
@@ -16664,7 +16664,7 @@ L.ABILITY_INFO_NIGHTBORNE1 = { en = "- Damage and snare nearby enemies.", da = "
 L.ABILITY_INFO_NIGHTBORNE2 = { en = "- Increased magical damage.", da = "- Øget magisk skade.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_NIGHTBORNE3 = { en = "- Resistant to Arcane damage.", da = "- Modstandsdygtig over for arkan skade.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_NIGHTBORNE4 = { en = "- Inscription skill increased.", da = "- Indskriftsfærdighed øget.", by = "claude-haiku-5-5" }
-L.ABILITY_INFO_NIGHTBORNE5 = { en = "- Can summon a magical grimoire to access mail.", da = "- Kan hidkalde en magisk grimoire for at få adgang til post.", by = "claude-haiku-5-5" }
+L.ABILITY_INFO_NIGHTBORNE5 = { en = "- Can summon a magical grimoire to access mail.", da = "- Kan hidkalde en magisk grimoire for at få adgang til post.", by = "madsvcarlsen" }
 L.ABILITY_INFO_HIGHMOUNTAINTAUREN1 = { en = "- Charge forward, knocking down enemies.", da = "- Stormer frem og slår fjender omkuld.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_HIGHMOUNTAINTAUREN2 = { en = "- Increased Versatility.", da = "- Øget Alsidighed.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_HIGHMOUNTAINTAUREN3 = { en = "- Mining skill and speed increased.", da = "- Minedriftsfærdighed og hastighed øget.", by = "claude-haiku-5-5" }
@@ -16676,7 +16676,7 @@ L.ABILITY_INFO_VOIDELF3 = { en = "- Resistant to Shadow damage.", da = "- Modsta
 L.ABILITY_INFO_VOIDELF4 = { en = "- Spell casts aren't delayed by damage.", da = "- Trolddomme forsinkes ikke af skade.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_VOIDELF5 = { en = "- Receives discounts on transmogrification and void storage.", da = "- Får rabat på transmogrifikation og tomrumsopbevaring.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_LIGHTFORGEDDRAENEI1 = { en = "- Can deal massive Holy damage.", da = "- Kan påføre massiv hellig skade.", by = "claude-haiku-5-5" }
-L.ABILITY_INFO_LIGHTFORGEDDRAENEI2 = { en = "- Blacksmithing skill increased and can summon a forge.", da = "- Smedefærdighed øget, og kan hidkalde en esse.", by = "claude-haiku-5-5" }
+L.ABILITY_INFO_LIGHTFORGEDDRAENEI2 = { en = "- Blacksmithing skill increased and can summon a forge.", da = "- Smedefærdighed øget, og kan hidkalde en esse.", by = "madsvcarlsen" }
 L.ABILITY_INFO_LIGHTFORGEDDRAENEI3 = { en = "- Increased experience gained from killing demons.", da = "- Øget erfaring fra drab på dæmoner.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_LIGHTFORGEDDRAENEI4 = { en = "- Resistant to Holy damage.", da = "- Modstandsdygtig over for hellig skade.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_LIGHTFORGEDDRAENEI5 = { en = "- Erupts in Holy energy upon death.", da = "- Udbryder i hellig energi ved døden.", by = "claude-haiku-5-5" }
@@ -16723,7 +16723,7 @@ L.ERR_VOICE_CHAT_TARGET_NOT_FOUND = { en = "Could not find the player to invite 
 L.PVP_LABEL_WAR_MODE = { en = "War Mode", da = "Krigstilstand", by = "claude-haiku-5-5" }
 L.PVP_LABEL_PVP_TALENTS = { en = "PvP Talents", da = "PvP-talenter", by = "claude-haiku-5-5" }
 L.PVP_WAR_MODE_DESCRIPTION = { en = "Enlist in War Mode and activate World PvP, increasing quest rewards and experience by up to 10% and enabling PvP Talents in the outdoor world.", da = "Indrullér dig i krigstilstand og aktiver verdens-PvP, hvilket øger hvervbelønninger og erfaring med op til 10 % og aktiverer PvP-talenter i den åbne verden.", by = "claude-haiku-5-5" }
-L.PVP_WAR_MODE_NOT_NOW_ALLIANCE = { en = "You must be in Stormwind, Valdrakken, or Dornogal to enlist in War Mode.", da = "Du skal være i Stormvind, Valdrakken eller Dornogal for at indrulleres i krigstilstand.", by = "claude-haiku-5-5" }
+L.PVP_WAR_MODE_NOT_NOW_ALLIANCE = { en = "You must be in Stormwind, Valdrakken, or Dornogal to enlist in War Mode.", da = "Du skal være i Stormvind, Valdrakken eller Dornogal for at indrulleres i krigstilstand.", by = "madsvcarlsen" }
 L.PVP_WAR_MODE_NOT_NOW_HORDE = { en = "You must be in Orgrimmar, Valdrakken or Dornogal to enlist in War Mode.", da = "Du skal være i Orgrimmar, Valdrakken eller Dornogal for at indrulleres i krigstilstand.", by = "claude-haiku-5-5" }
 L.ERR_VOICE_CHAT_TOO_MANY_REQUESTS = { en = "Waiting to hear back from the voice chat server. Please try again in a minute.", da = "Venter på svar fra stemmechatserveren. Prøv igen om et minut.", by = "claude-haiku-5-5" }
 L.COMMUNITIES_LIST_TRANSFER_OWNERSHIP_FIRST = { en = "You must transfer ownership before leaving", da = "Du skal overdrage ejerskabet, før du forlader", by = "claude-haiku-5-5" }
@@ -17100,7 +17100,7 @@ L.ITEM_IS_NOT_AZERITE_EMPOWERED = { en = "Item is not Azerite empowered", da = "
 L.ABILITY_INFO_DARKIRONDWARF1 = { en = "- Removes harmful effects and empowers you.", da = "- Fjerner skadelige effekter og styrker dig.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_DARKIRONDWARF2 = { en = "- Move faster while indoors.", da = "- Bevæger dig hurtigere indendørs.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_DARKIRONDWARF3 = { en = "- Blacksmithing skill increased and crafts faster.", da = "- Smedefærdighed øget, og du fremstiller hurtigere.", by = "claude-haiku-5-5" }
-L.ABILITY_INFO_DARKIRONDWARF4 = { en = "- Can summon a mole machine to transport through the earth.", da = "- Kan hidkalde en muldvarpemaskine til transport gennem jorden.", by = "claude-haiku-5-5" }
+L.ABILITY_INFO_DARKIRONDWARF4 = { en = "- Can summon a mole machine to transport through the earth.", da = "- Kan hidkalde en muldvarpemaskine til transport gennem jorden.", by = "madsvcarlsen" }
 L.ABILITY_INFO_DARKIRONDWARF5 = { en = "- Takes less physical damage.", da = "- Tager mindre fysisk skade.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_MAGHARORC1 = { en = "- Invokes your ancestors, granting you their power.", da = "- Påkalder dine forfædre, der giver dig deres kraft.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_MAGHARORC2 = { en = "- Faster mount speed while outdoors.", da = "- Hurtigere fart på Mount udendørs.", by = "claude-haiku-5-5" }
@@ -17403,8 +17403,8 @@ L.RATED_PVP_WEEKLY_CHEST = { en = "Weekly Chest", da = "Ugentlig kiste", by = "c
 L.SPELL_FAILED_CUSTOM_ERROR_385 = { en = "Can only be used in the evening.", da = "Kan kun bruges om aftenen.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_386 = { en = "Requires Pa'ku to be your chosen loa.", da = "Kræver at Pa'ku er din valgte loa.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_LABEL = { en = "New in Tides of Vengeance!", da = "Nyt i Tides of Vengeance!", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_1_0_RIGHT_TITLE = { en = "The Battle for Darkshore", da = "Slaget om Mørkekysten", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_1_0_RIGHT_DESC = { en = "Fight for control of Darkshore in this new Warfront.", da = "Kæmp om kontrollen over Mørkekysten i denne nye krigsfront.", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_1_0_RIGHT_TITLE = { en = "The Battle for Darkshore", da = "Slaget om Mørkekysten", by = "madsvcarlsen" }
+L.SPLASH_BATTLEFORAZEROTH_8_1_0_RIGHT_DESC = { en = "Fight for control of Darkshore in this new Warfront.", da = "Kæmp om kontrollen over Mørkekysten i denne nye krigsfront.", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_FEATURE1_TITLE = { en = "War Campaign", da = "Krigskampagne", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_FEATURE1_DESC = { en = "Begin the next chapter of the battle between the Horde and Alliance.", da = "Begynd det næste kapitel i kampen mellem Horden og Alliancen.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_FEATURE2_TITLE = { en = "Assaults", da = "Angreb", by = "claude-haiku-5-5" }
@@ -17424,15 +17424,15 @@ L.RATED_PVP_WEEKLY_CHEST_REQUIREMENTS = { en = "- %1$d/%2$d Conquest earned|nOR|
 L.WAR_MODE_BONUS_PERCENTAGE_FORMAT = { en = "|cff1eff00+%1$d%% War Mode Bonus|r", da = "|cff1eff00+%1$d%% krigstilstandsbonus|r", by = "claude-haiku-5-5" }
 L.WAR_MODE_BONUS_PERCENTAGE_XP_FORMAT = { en = "|cff1eff00+%1$d%% War Mode Bonus|r", da = "|cff1eff00+%1$d%% krigstilstandsbonus|r", by = "claude-haiku-5-5" }
 L.SAMPLE_REWARD_WITH_COLON = { en = "Sample reward:", da = "Eksempelbelønning:", by = "claude-haiku-5-5" }
-L.INCOMING_SUMMON_TOOLTIP_SUMMON_PENDING = { en = "Summon Pending", da = "Hidkaldelse Afventer", by = "claude-haiku-5-5" }
-L.INCOMING_SUMMON_TOOLTIP_SUMMON_ACCEPTED = { en = "Summon Accepted", da = "Hidkaldelse Accepteret", by = "claude-haiku-5-5" }
-L.INCOMING_SUMMON_TOOLTIP_SUMMON_DECLINED = { en = "Summon Declined", da = "Hidkaldelse Afvist", by = "claude-haiku-5-5" }
+L.INCOMING_SUMMON_TOOLTIP_SUMMON_PENDING = { en = "Summon Pending", da = "Hidkaldelse Afventer", by = "madsvcarlsen" }
+L.INCOMING_SUMMON_TOOLTIP_SUMMON_ACCEPTED = { en = "Summon Accepted", da = "Hidkaldelse Accepteret", by = "madsvcarlsen" }
+L.INCOMING_SUMMON_TOOLTIP_SUMMON_DECLINED = { en = "Summon Declined", da = "Hidkaldelse Afvist", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_FEATURE1_TITLE = { en = "War Campaign", da = "Krigskampagne", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_FEATURE1_DESC = { en = "Begin the next chapter of the battle between the Horde and Alliance.", da = "Begynd det næste kapitel i kampen mellem Horden og Alliancen.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_FEATURE2_TITLE = { en = "Assaults", da = "Angreb", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_FEATURE2_DESC = { en = "Protect your continent from enemy invasions.", da = "Beskyt dit kontinent mod fjendtlige invasioner.", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLE_FOR_DARKSHORE = { en = "The Battle for Darkshore", da = "Slaget om Mørkekysten", by = "claude-haiku-5-5" }
-L.SPASH_BATTLE_FOR_DARKSHORE_DESC = { en = "Fight for control of Darkshore in this new Warfront", da = "Kæmp om kontrollen over Mørkekysten i denne nye krigsfront", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLE_FOR_DARKSHORE = { en = "The Battle for Darkshore", da = "Slaget om Mørkekysten", by = "madsvcarlsen" }
+L.SPASH_BATTLE_FOR_DARKSHORE_DESC = { en = "Fight for control of Darkshore in this new Warfront", da = "Kæmp om kontrollen over Mørkekysten i denne nye krigsfront", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_SEASON_FEATURE1_DESC = { en = "New armor appearances and a new season reward mount.", da = "Nye rustningsudseender og en ny sæsonbelønnings-Mount.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_SEASON_FEATURE2_DESC = { en = "Higher item level rewards and a new seasonal affix: Reaping.", da = "Højere genstandsniveau for belønninger og et nyt sæsonbestemt affix: Høst.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_SEASON_RIGHT_DESC = { en = "The war comes to the heart of the Zandalari Empire in this new raid.", da = "Krigen når hjertet af Zandalari-imperiet i dette nye togt.", by = "claude-haiku-5-5" }
@@ -17448,7 +17448,7 @@ L.TOGGLE_ALL_SOUND_SOUND_DISABLED = { en = "Sound Disabled", da = "Lyd deaktiver
 L.SOCIAL_ITEM_REMOVE_BUTTON = { en = "Remove Item", da = "Fjern genstand", by = "claude-haiku-5-5" }
 L.MYTHIC_PLUS_OVERTIME_SEASON_BEST = { en = "Best Over-Time", da = "Bedste Overtid", by = "claude-haiku-5-5" }
 L.PVP_WAR_MODE_DESCRIPTION_FORMAT = { en = "Enlist in War Mode and activate World PvP, increasing quest rewards and experience by %1$d%% and enabling PvP Talents in the outdoor world.", da = "Indrullér dig i krigstilstand og aktiver verdens-PvP, hvilket øger hvervbelønninger og erfaring med %1$d%% og aktiverer PvP-talenter i den åbne verden.", by = "claude-haiku-5-5" }
-L.PVP_WAR_MODE_NOT_NOW_ALLIANCE_RESTAREA = { en = "This can be turned off in any rest area, but can only be turned on in Stormwind, Valdrakken or Dornogal.", da = "Dette kan slås fra i ethvert hvileområde, men kan kun slås til i Stormvind, Valdrakken eller Dornogal.", by = "claude-haiku-5-5" }
+L.PVP_WAR_MODE_NOT_NOW_ALLIANCE_RESTAREA = { en = "This can be turned off in any rest area, but can only be turned on in Stormwind, Valdrakken or Dornogal.", da = "Dette kan slås fra i ethvert hvileområde, men kan kun slås til i Stormvind, Valdrakken eller Dornogal.", by = "madsvcarlsen" }
 L.PVP_WAR_MODE_NOT_NOW_HORDE_RESTAREA = { en = "This can be turned off in any rest area, but can only be turned on in Orgrimmar, Valdrakken or Dornogal.", da = "Dette kan slås fra i ethvert hvileområde, men kan kun slås til i Orgrimmar, Valdrakken eller Dornogal.", by = "claude-haiku-5-5" }
 L.PVP_MATCH_READY_ERROR = { en = "You can't leave the queue because your match is ready.", da = "Du kan ikke forlade køen, fordi din kamp er klar.", by = "claude-haiku-5-5" }
 L.GARRISON_MISSION_ENVIRONMENT_COUNTERED = { en = "Countered", da = "Modvirket", by = "claude-haiku-5-5" }
@@ -17512,7 +17512,7 @@ L.CLUB_FINDER_MULTIPLE_ROLES = { en = "Multiple Classes/Roles", da = "Flere klas
 L.CLUB_FINDER_COMMUNITY_TYPE = { en = "Community", da = "Fællesskab", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_MULTIPLE_CHECKED = { en = "Multiple", da = "Flere", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_ZANDALARITROLL1 = { en = "- Beseech a Loa, obtaining one of six powerful boons.", da = "- Bed en Loa om hjælp og få en af seks kraftfulde velsignelser.", by = "claude-haiku-5-5" }
-L.ABILITY_INFO_ZANDALARITROLL2 = { en = "- Summons a Pterrordax to reduce your falling speed.", da = "- Hidkalder en Pterrordax, der nedsætter din faldhastighed.", by = "claude-haiku-5-5" }
+L.ABILITY_INFO_ZANDALARITROLL2 = { en = "- Summons a Pterrordax to reduce your falling speed.", da = "- Hidkalder en Pterrordax, der nedsætter din faldhastighed.", by = "madsvcarlsen" }
 L.ABILITY_INFO_ZANDALARITROLL3 = { en = "- Concentrate to heal yourself rapidly over a short time.", da = "- Koncentrer dig for hurtigt at helbrede dig selv over kort tid.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_ZANDALARITROLL4 = { en = "- Discover more gold from creatures.", da = "- Find mere guld fra væsner.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_KULTIRAN1 = { en = "- Smash your opponent, stunning and knocking them back.", da = "- Slå din modstander, så den bedøves og slynges tilbage.", by = "claude-haiku-5-5" }
@@ -17577,7 +17577,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_1_5_LABEL = { en = "New in Patch 8.1.5!", da = "Nyt 
 L.SPLASH_BATTLEFORAZEROTH_8_1_5_RIGHT_TITLE = { en = "New Allied Races", da = "Nye allierede racer", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_5_RIGHT_DESC = { en = "Kul Tiran humans and Zandalari trolls join the fray!", da = "Kul Tiran-mennesker og Zandalari-trolde slutter sig til kampen!", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_5_FEATURE1_TITLE = { en = "War Campaign", da = "Krigskampagne", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_1_5_FEATURE1_DESC = { en = "Baine Bloodhoof defies Sylvanas. Someone pays the ultimate price.", da = "Baine Blodhov trodser Sylvanas. Nogen betaler den højeste pris.", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_1_5_FEATURE1_DESC = { en = "Baine Bloodhoof defies Sylvanas. Someone pays the ultimate price.", da = "Baine Blodhov trodser Sylvanas. Nogen betaler den højeste pris.", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_5_FEATURE2_TITLE = { en = "Brawler's Guild", da = "Brawler's Guild", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_2_5_FEATURE2_DESC = { en = "Worgen and Goblins have been updated with higher definition models.", da = "Worgen og Goblins er opdateret med modeller i højere opløsning.", by = "claude-haiku-5-5" }
 L.CONFIRM_AZERITE_EMPOWERED_ITEM_RESPEC_EXPENSIVE = { en = "The cost increases every time you reforge an item.|n|nDo you want to spend %s to reforge %s?|n|nType %s to confirm.", da = "Prisen stiger, hver gang du omsmeder en genstand.|n|nVil du bruge %s på at omsmede %s?|n|nSkriv %s for at bekræfte.", by = "claude-haiku-5-5" }
@@ -17712,14 +17712,14 @@ L.UNIT_ALREADY_SKINNED_ROCK = { en = "Already mined", da = "Allerede minet", by 
 L.UNIT_ALREADY_SKINNED_BOLTS = { en = "Already salvaged for parts", da = "Allerede skrottet for dele", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_406 = { en = "Requires Mardivas's Arcane Coffer", da = "Kræver Mardivas's Arcane Coffer", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_407 = { en = "Requires Heart of Azeroth placed atop Heart Forge.", da = "Kræver Heart of Azeroth placeret oven på Heart Forge.", by = "claude-haiku-5-5" }
-L.AZERITE_ESSENCE_UNLOCK_SLOT = { en = "To activate this slot, visit the Heart Forge in the Chamber of Heart", da = "For at aktivere denne plads, besøg Heart Forge i Kammeret for Hjerte.", by = "claude-haiku-5-5" }
+L.AZERITE_ESSENCE_UNLOCK_SLOT = { en = "To activate this slot, visit the Heart Forge in the Chamber of Heart", da = "For at aktivere denne plads, besøg Heart Forge i Kammeret for Hjerte.", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_408 = { en = "Requires a Brinestone Pickaxe.", da = "Kræver en Brinestone Pickaxe.", by = "claude-haiku-5-5" }
 L.AUCTION_HOUSE_BROWSE_HEADER_PRICE = { en = "Price", da = "Pris", by = "claude-haiku-5-5" }
 L.AUCTION_HOUSE_BROWSE_HEADER_NAME = { en = "Name", da = "Navn", by = "claude-haiku-5-5" }
 L.AUCTION_HOUSE_BROWSE_HEADER_QUANTITY = { en = "Available", da = "Tilgængelig", by = "claude-haiku-5-5" }
 L.FACTION_STANDING_INCREASED_GUARDIAN = { en = "%s has gained %d guardian experience points.", da = "%s har opnået %d erfaringspoint som vogter.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_409 = { en = "You have already collected data on this target.", da = "Du har allerede indsamlet data om dette mål.", by = "claude-haiku-5-5" }
-L.AZERITE_ESSENCE_UNLOCK_MILESTONE = { en = "To activate this power, visit the Heart Forge in the Chamber of Heart", da = "For at aktivere denne kraft, besøg Heart Forge i Kammeret for Hjerte.", by = "claude-haiku-5-5" }
+L.AZERITE_ESSENCE_UNLOCK_MILESTONE = { en = "To activate this power, visit the Heart Forge in the Chamber of Heart", da = "For at aktivere denne kraft, besøg Heart Forge i Kammeret for Hjerte.", by = "madsvcarlsen" }
 L.MOUNT_EQUIPMENT_LEVEL_UP_FEATURE = { en = "Mount Equipment", da = "Mount-udstyr", by = "claude-haiku-5-5" }
 L.LEVEL_UP_MOUNT_EQUIPMENT_LINK = { en = "|cffFF4E00|Hmountequipment:|h[Mount Equipment]|h|r Available!", da = "Nyt |cffFF4E00|Hmountequipment:|h[Mount-udstyr]|h|r tilgængeligt!", by = "claude-haiku-5-5" }
 L.AZERITE_ESSENCE_LOCKED_MILESTONE_LEVEL = { en = "Unlocked at Heart of Azeroth Level %d", da = "Låses op ved Heart of Azeroth niveau %d", by = "claude-haiku-5-5" }
@@ -17745,7 +17745,7 @@ L.GUILD_NEWS_DUNGEON_ENCOUNTER_MYTHIC = { en = "|cffd10000[Mythic: %s]|r", da = 
 L.CLUB_FINDER_ACCEPT_GUILD_STANDARD_WARNING = { en = "You may only join one guild. By joining this guild, your other guild invites will be removed.", da = "Du kan kun være medlem af ét laug. Når du slutter dig til dette laug, fjernes dine andre laugsinvitationer.", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_ACCEPT_GUILD_ALREADY_IN_GUILD_WARNING = { en = "By joining this guild, you will leave your current guild.", da = "Når du slutter dig til dette laug, forlader du dit nuværende laug.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_410 = { en = "You already have this Essence for your current loot specialization", da = "Du har allerede denne Essence til din aktuelle udbytte-specialisering.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_411 = { en = "You cannot summon another pet while riding Hati.", da = "Du kan ikke hidkalde endnu et kæledyr, mens du rider på Hati.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_411 = { en = "You cannot summon another pet while riding Hati.", da = "Du kan ikke hidkalde endnu et kæledyr, mens du rider på Hati.", by = "madsvcarlsen" }
 L.PVP_TALENT_GRANTED_BY_AZERITE_ESSENCE = { en = "Granted by a Heart of Azeroth Essence", da = "Tildelt af en Heart of Azeroth-essens", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_APPROVED = { en = "Approved", da = "Godkendt", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_JOINED = { en = "Joined", da = "Tilsluttet", by = "claude-haiku-5-5" }
@@ -17832,7 +17832,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_2_0_RIGHT_DESC_ALT = { en = "Continue the War Campai
 L.PVP_RATING_NEW = { en = "New Rating: %s", da = "Ny rating: %s", by = "claude-haiku-5-5" }
 L.PVP_RATING_UNCHANGED = { en = "Rating Unchanged", da = "Rating uændret", by = "claude-haiku-5-5" }
 L.AZERITE_POWER_LEVEL = { en = "Azerite Power Level %d", da = "Azeritkraftniveau %d", by = "claude-haiku-5-5" }
-L.QUEST_GENN_GREYMANE = { en = "Genn Greymane", da = "Genn Gråmanke", by = "claude-haiku-5-5" }
+L.QUEST_GENN_GREYMANE = { en = "Genn Greymane", da = "Genn Gråmanke", by = "madsvcarlsen" }
 L.QUEST_NATHANOS_BLIGHTCALLER = { en = "Nathanos Blightcaller", da = "Nathanos Blightcaller", by = "claude-haiku-5-5" }
 L.CHARACTER_SHEET_MICRO_BUTTON_AZERITE_ESSENCE_CHANGE_ESSENCES = { en = "You can change Essences in any rest area by Shift Right Clicking your Heart of Azeroth.", da = "Du kan ændre essenser i ethvert hvilested ved at Shift-højreklikke på dit Azeroths Hjerte.", by = "claude-haiku-5-5" }
 L.AZERITE_ESSENCE_TUTORIAL_FIRST_ESSENCE = { en = "Click this Essence and then click the open slot to activate its Major and Minor powers.", da = "Klik på denne essens og derefter på den åbne plads for at aktivere dens store og lille kraft.", by = "claude-haiku-5-5" }
@@ -18013,7 +18013,7 @@ L.CLUB_FINDER_COMMUNITIES = { en = "Communities", da = "Fællesskaber", by = "cl
 L.CLUB_FINDER_CANCEL_APPLICATION = { en = "Cancel Application", da = "Annuller ansøgning", by = "claude-haiku-5-5" }
 L.AUCTION_HOUSE_HEADER_SELLER = { en = "Seller", da = "Sælger", by = "claude-haiku-5-5" }
 L.RAF_FIRST_REWARD = { en = "First Reward:", da = "Første belønning:", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_SUMMON_MAP_CONDITION = { en = "Target is not eligible to be summoned here.", da = "Målet kan ikke hidkaldes her.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_SUMMON_MAP_CONDITION = { en = "Target is not eligible to be summoned here.", da = "Målet kan ikke hidkaldes her.", by = "madsvcarlsen" }
 L.CLUB_FINDER_REPORT_GUILD_NAME = { en = "Offensive Guild Name", da = "Stødende laugsnavn", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_REPORT_COMMUNITY_NAME = { en = "Offensive Community Name", da = "Stødende fællesskabsnavn", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_REPORT_JOIN_NOTE = { en = "Offensive Applicant Note", da = "Stødende ansøgernote", by = "claude-haiku-5-5" }
@@ -18205,7 +18205,7 @@ L.RACE_INFO_MECHAGNOME_FEMALE = { en = "Though they once sought to mechanize the
 L.RACE_INFO_VULPERA_FEMALE = { en = "Clever and resourceful, the vulpera of Vol'dun have survived amidst the sands for generations. Eager to join the ranks of the Horde, their caravans have departed from the dunes in search of adventure.", da = "Kvik og opfindsom har vulperaerne i Vol'dun overlevet blandt sandene i generationer. Ivrige efter at slutte sig til Horde er deres karavaner brudt op fra klitterne i søgen efter eventyr.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_435 = { en = "You already have the highest ranked Essence available from this source.", da = "Du har allerede den højest rangerede Essence, der er tilgængelig fra denne kilde.", by = "claude-haiku-5-5" }
 L.KIOSK_SESSION_EXPIRE_WARNING = { en = "The demo will end in %d |4minute:minutes;.", da = "Demoen slutter om %d |4minut:minutter;.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_436 = { en = "Requires Darkmoon Game Token.", da = "Kræver Mørkemånespillepolet.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_436 = { en = "Requires Darkmoon Game Token.", da = "Kræver Mørkemånespillepolet.", by = "madsvcarlsen" }
 L.KIOSK_SESSION_TIMER_CHANGED = { en = "Session timer changed.", da = "Sessionens timer er ændret.", by = "claude-haiku-5-5" }
 L.NPEV2_ABILITYINITIAL = { en = "Press |cFF00FFFF%s|r to use %s", da = "Tryk på |cFF00FFFF%s|r for at bruge %s", by = "claude-haiku-5-5" }
 L.KIOSK_SESSION_EXPIRED_BODY = { en = "We'd love to hear what you think. Please take a survey on the way out.", da = "Vi vil gerne høre din mening. Tag venligst en undersøgelse på vej ud.", by = "claude-haiku-5-5" }
@@ -18283,7 +18283,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_3_0_LABEL = { en = "New in Visions of N'Zoth!", da =
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_DESC = { en = "Defend Azeroth against the Assaults of the Old God's minions.", da = "Forsvar Azeroth mod angrebene fra den Gamle Guds tjenere.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_TITLE = { en = "N'Zoth Rises", da = "N'Zoth rejser sig", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_DESC = { en = "Return to the front lines in this new Warfront experience.", da = "Vend tilbage til frontlinjen i denne nye krigsfront.", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_TITLE = { en = "Heroic: Battle for Darkshore", da = "Heroisk: Slaget om Mørkekysten", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_TITLE = { en = "Heroic: Battle for Darkshore", da = "Heroisk: Slaget om Mørkekysten", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE2_DESC = { en = "Updated dungeons and PvP rewards, and the new Mythic+ affix: Awakening.", da = "Opdaterede fangehuller og PvP-belønninger samt det nye Mytisk+-affix: Opvågning.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE2_TITLE = { en = "Season 4 Begins", da = "Sæson 4 begynder", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_RIGHT_DESC = { en = "Delve into N'Zoth's Black Empire in this new raid!", da = "Dyk ned i N'Zoths Black Empire i dette nye togt!", by = "claude-haiku-5-5" }
@@ -18303,7 +18303,7 @@ L.ABILITY_INFO_VULPERA2 = { en = "- Eight slot larger backpack.", da = "- Rygsæ
 L.ABILITY_INFO_VULPERA3 = { en = "- Choose a place in the world and make it your camp.", da = "- Vælg et sted i verden og gør det til din lejr.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_VULPERA4 = { en = "- Take less damage the first time you are hit.", da = "- Tager mindre skade, første gang du bliver ramt.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_VULPERA5 = { en = "- Resistant to Fire damage.", da = "- Modstandsdygtig over for ildskade.", by = "claude-haiku-5-5" }
-L.ABILITY_INFO_MECHAGNOME1 = { en = "- Summon duplicates to confuse your foes.", da = "- Hidkald dubletter for at forvirre dine fjender.", by = "claude-haiku-5-5" }
+L.ABILITY_INFO_MECHAGNOME1 = { en = "- Summon duplicates to confuse your foes.", da = "- Hidkald dubletter for at forvirre dine fjender.", by = "madsvcarlsen" }
 L.ABILITY_INFO_MECHAGNOME4 = { en = "- Act as a personal set of crafting tools.", da = "- Fungerer som et personligt sæt håndværksværktøj.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_MECHAGNOME3 = { en = "- Pick locks.", da = "- Bryder låse.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_MECHAGNOME2 = { en = "- Increase in strength as you fight an enemy.", da = "- Styrken øges, mens du kæmper mod en fjende.", by = "claude-haiku-5-5" }
@@ -18442,16 +18442,16 @@ L.RACE_INFO_DWARF_SHORT = { en = "In ages past, the dwarves cared only for riche
 L.RACE_INFO_NIGHTELF_SHORT = { en = "Ten thousand years ago, the night elves founded a vast empire. <PH>", da = "Tusinder af år siden grundlagde natelverne et stort imperium. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_GNOME_SHORT = { en = "Though small in stature, the clever gnomes of Khaz Modan have used their great intellect. <PH>", da = "Selvom gnomerne fra Khaz Modan er små af statur, har de brugt deres store intellekt. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_DRAENEI_SHORT = { en = "Driven from their home world of Argus, the honorable draenei fled the Burning Legion for eons. <PH>", da = "Fordrevet fra deres hjemverden Argus flygtede de ærefulde draenei i årtusinder fra den Brændende Legion. <PH>", by = "claude-haiku-5-5" }
-L.RACE_INFO_WORGEN_SHORT = { en = "The worgen were first unleashed upon the Eastern Kingdoms by Archmage Arugal. <PH>", da = "Worgen blev første gang sluppet løs i Østlige Kongeriger af Archmage Arugal. <PH>", by = "claude-haiku-5-5" }
+L.RACE_INFO_WORGEN_SHORT = { en = "The worgen were first unleashed upon the Eastern Kingdoms by Archmage Arugal. <PH>", da = "Worgen blev første gang sluppet løs i Østlige Kongeriger af Archmage Arugal. <PH>", by = "madsvcarlsen" }
 L.RACE_INFO_ORC_SHORT = { en = "The orc race originated on the planet Draenor. A peaceful people with shamanic beliefs. <PH>", da = "Orkracen stammer fra planeten Draenor. Et fredeligt folk med shamanistiske trosforestillinger. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_SCOURGE_SHORT = { en = "Once mindless slaves to the terrible Lich King, the gruesome Forsaken have overthrown his rule. <PH>", da = "Engang tankeløse slaver under den forfærdelige Lich King har de grufulde Forladte gjort oprør mod hans herredømme. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_TAUREN_SHORT = { en = "Always the tauren strive to preserve the balance of nature and heed the will of their goddess. <PH>", da = "Tauren stræber altid efter at bevare naturens balance og adlyder deres gudinde. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_TROLL_SHORT = { en = "Once at home in the jungles of Stranglethorn Vale, the fierce trolls of the Darkspear tribe. <PH>", da = "Engang hjemme i junglerne i Kvæletornsdalen var de voldsomme trolde af Mørkspydsstammen. <PH>", by = "madsvcarlsen" }
-L.RACE_INFO_BLOODELF_SHORT = { en = "Long ago the majestic high elves created the splendid golden city of Quel'Thalas. <PH>", da = "For længe siden skabte de majestætiske højelvere den prægtige gyldne by Quel'Thalas. <PH>", by = "claude-haiku-5-5" }
+L.RACE_INFO_BLOODELF_SHORT = { en = "Long ago the majestic high elves created the splendid golden city of Quel'Thalas. <PH>", da = "For længe siden skabte de majestætiske højelvere den prægtige gyldne by Quel'Thalas. <PH>", by = "madsvcarlsen" }
 L.RACE_INFO_GOBLIN_SHORT = { en = "Originally the slaves of jungle trolls on the Isle of Kezan, the goblin race was forced to mine. <PH>", da = "Goblinerne var oprindeligt slaver for jungletrolde på Isle of Kezan og blev tvunget til at udvinde malm. <PH>", by = "claude-haiku-5-5" }
 L.NPEV2_ENHANCED_COMBAT_TACTICS_WARNING_WARRIOR = { en = "Add %s to your Action Bar", da = "Føj %s til din handlingsbjælke", by = "claude-haiku-5-5" }
 L.RACE_INFO_PANDAREN_SHORT = { en = "Shrouded in fog for ages, the ancient realm of Pandaria has remained unspoiled by war. <PH>", da = "Indhyllet i tåge i tidsaldre har den gamle verden Pandaria forblevet urørt af krig. <PH>", by = "claude-haiku-5-5" }
-L.RACE_INFO_VOIDELF_SHORT = { en = "Seeking to harness the corruptive magic of the Void, these outcast elves endured. <PH>", da = "For at tæmme Voidens fordærvende magi gennemgik disse forstødte elvere. <PH>", by = "claude-haiku-5-5" }
+L.RACE_INFO_VOIDELF_SHORT = { en = "Seeking to harness the corruptive magic of the Void, these outcast elves endured. <PH>", da = "For at tæmme Voidens fordærvende magi gennemgik disse forstødte elvere. <PH>", by = "madsvcarlsen" }
 L.RACE_INFO_LIGHTFORGEDDRAENEI_SHORT = { en = "Fighting a long, bitter war against the Burning Legion, these draenei soldiers were infused. <PH>", da = "Efter en lang og bitter krig mod Burning Legion blev disse draenei-soldater gennemstrømmet. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_DARKIRONDWARF_SHORT = { en = "Known for their fiery tempers and fierce determination, the Dark Iron have a history of strife. <PH>", da = "Mørkejernsdværgene er kendt for deres hidsige temperament og voldsomme besluttsomhed og har en historie med strid. <PH>", by = "claude-haiku-5-5" }
 L.RACE_INFO_KULTIRAN_SHORT = { en = "Kul Tiras was founded by fearless explorers who sailed uncharted waters in search of adventure. <PH>", da = "Kul Tiras blev grundlagt af frygtløse opdagelsesrejsende, der sejlede over ukendte farvande på jagt efter eventyr. <PH>", by = "claude-haiku-5-5" }
@@ -18524,7 +18524,7 @@ L.ANIMA_DIVERSION_DIVERT_ANIMA = { en = "Channel", da = "Kanalisér", by = "clau
 L.TRANSMOG_AND_MOUNT_DRESSUP_FRAME_SHOW_TRANSMOG = { en = "Show Transmog", da = "Vis transmogrifikation", by = "claude-haiku-5-5" }
 L.GARRISON_TYPE_9_0_LANDING_PAGE_TOOLTIP = { en = "Click to show the Sanctum report", da = "Klik for at vise helligdomsrapporten", by = "claude-haiku-5-5" }
 L.GARRISON_TYPE_9_0_LANDING_PAGE_TITLE = { en = "Covenant Sanctum", da = "Pagthelligdom", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_466 = { en = "You don't have a summoned Ghoul.", da = "Du har ingen hidkaldt Ghoul.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_466 = { en = "You don't have a summoned Ghoul.", da = "Du har ingen hidkaldt Ghoul.", by = "madsvcarlsen" }
 L.COVENANT_PREVIEW_ABILITIE_LABEL = { en = "Abilities", da = "Evner", by = "claude-haiku-5-5" }
 L.SPELL_UPGRADE = { en = "Upgrade", da = "Opgrader", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_467 = { en = "One of your party members is an ineligible class.", da = "Et af dine gruppemedlemmer har en ikke-kvalificeret klasse.", by = "claude-haiku-5-5" }
@@ -18798,9 +18798,9 @@ L.COVENANT_SANCTUM_TAB_RENOWN = { en = "Renown", da = "Renommé", by = "claude-h
 L.TORGHAST_WAYFINDER_OPEN_PORTAL = { en = "Climb", da = "Klatr", by = "claude-haiku-5-5" }
 L.PARTY_PLAYER_CHROMIE_TIME_OTHER_LOCATION = { en = "Currently in |cffffffffTimewalking Campaigns: %s|r", da = "Er i øjeblikket i |cffffffffTimewalking-kampagner: %s|r", by = "claude-haiku-5-5" }
 L.PARTY_PLAYER_CHROMIE_TIME_OTHER_HORDE = { en = "You can't see them until they leave Timewalking or you enter it. Talk to Chromie near the Embassy in Orgrimmar.", da = "Du kan ikke se dem, før de forlader Timewalking, eller du går ind i det. Tal med Chromie ved Embassy i Orgrimmar.", by = "claude-haiku-5-5" }
-L.PARTY_PLAYER_CHROMIE_TIME_OTHER_ALLIANCE = { en = "You can't see them until they leave Timewalking or you enter it. Talk to Chromie near the Embassy in Stormwind.", da = "Du kan ikke se dem, før de forlader Timewalking, eller du går ind i det. Tal med Chromie ved Embassy i Stormvind.", by = "claude-haiku-5-5" }
+L.PARTY_PLAYER_CHROMIE_TIME_OTHER_ALLIANCE = { en = "You can't see them until they leave Timewalking or you enter it. Talk to Chromie near the Embassy in Stormwind.", da = "Du kan ikke se dem, før de forlader Timewalking, eller du går ind i det. Tal med Chromie ved Embassy i Stormvind.", by = "madsvcarlsen" }
 L.PARTY_PLAYER_CHROMIE_TIME_SELF_HORDE = { en = "You can't see them until you leave Timewalking or they enter it. Talk to Chromie near the Embassy in Orgrimmar.", da = "Du kan ikke se dem, før du forlader Timewalking, eller de går ind i det. Tal med Chromie ved Embassy i Orgrimmar.", by = "claude-haiku-5-5" }
-L.PARTY_PLAYER_CHROMIE_TIME_SELF_ALLIANCE = { en = "You can't see them until you leave Timewalking or they enter it. Talk to Chromie near the Embassy in Stormwind.", da = "Du kan ikke se dem, før du forlader Timewalking, eller de går ind i det. Tal med Chromie ved Embassy i Stormvind.", by = "claude-haiku-5-5" }
+L.PARTY_PLAYER_CHROMIE_TIME_SELF_ALLIANCE = { en = "You can't see them until you leave Timewalking or they enter it. Talk to Chromie near the Embassy in Stormwind.", da = "Du kan ikke se dem, før du forlader Timewalking, eller de går ind i det. Tal med Chromie ved Embassy i Stormvind.", by = "madsvcarlsen" }
 L.PARTY_PLAYER_CHROMIE_TIME_INELIGIBLE = { en = "You can't see them until they leave Timewalking Campaigns.", da = "Du kan ikke se dem, før de forlader Timewalking-kampagner.", by = "claude-haiku-5-5" }
 L.PARTY_PLAYER_CHROMIE_TIME_SELF_LOCATION = { en = "You are currently in |cffffffffTimewalking Campaigns: %s|r", da = "Du er i øjeblikket i |cffffffffTimewalking-kampagner: %s|r", by = "claude-haiku-5-5" }
 L.RATED_PVP_WEEKLY_VAULT = { en = "Great Vault", da = "Det Store Skatkammer", by = "claude-haiku-5-5" }
@@ -18810,7 +18810,7 @@ L.JAILERSTOWER_LEVEL_PICKER_SELECT_DIFFICULTY = { en = "Select a layer", da = "V
 L.CANNOT_UNEQUIP_COMBAT = { en = "Cannot change equip status while in combat", da = "Kan ikke ændre udstyrsstatus i kamp", by = "claude-haiku-5-5" }
 L.CANNOT_UNEQUIP_ARENA = { en = "Cannot change equip status while in Arena", da = "Kan ikke ændre udstyrsstatus i arenaen", by = "claude-haiku-5-5" }
 L.CANNOT_UNEQUIP_TORGHAST = { en = "Cannot change equip status while in Torghast", da = "Kan ikke ændre udstyrsstatus i Torghast", by = "claude-haiku-5-5" }
-L.NOT_IN_TORGHAST = { en = "Can't do that in Torghast, Tower of the Damned", da = "Det kan ikke gøres i Torghast, De Fordømtes tårn", by = "claude-haiku-5-5" }
+L.NOT_IN_TORGHAST = { en = "Can't do that in Torghast, Tower of the Damned", da = "Det kan ikke gøres i Torghast, De Fordømtes tårn", by = "madsvcarlsen" }
 L.CANNOT_UNEQUIP_MYTHIC_PLUS = { en = "Cannot change equip status while a Mythic Keystone is active", da = "Kan ikke ændre udstyrsstatus, mens en Mytisk-nøgle er aktiv", by = "claude-haiku-5-5" }
 L.PARTY_PLAYER_SHARDED_TARGET_NOT_IN_PARTY_PHASE = { en = "You can't see this player because they are in a different phase.", da = "Du kan ikke se denne spiller, fordi de er i en anden fase.", by = "claude-haiku-5-5" }
 L.PARTY_PLAYER_SHARDED_NOT_IN_PARTY_SHARD = { en = "You can't see this player because they are in a different phase.", da = "Du kan ikke se denne spiller, fordi de er i en anden fase.", by = "claude-haiku-5-5" }
@@ -18874,8 +18874,8 @@ L.RENOWN_REWARD_SPELL_DESCRIPTION = { en = "This spell will be cast on you.", da
 L.RENOWN_REWARD_MOUNT_DESCRIPTION = { en = "You will be granted this mount.", da = "Du får denne mount.", by = "claude-haiku-5-5" }
 L.RENOWN_REWARD_TITLE_DESCRIPTION = { en = "You will earn this title.", da = "Du får denne titel.", by = "claude-haiku-5-5" }
 L.RENOWN_REWARD_FOLLOWER_DESCRIPTION = { en = "This character will join your team of adventurers.", da = "Denne karakter vil slutte sig til dit hold af eventyrere.", by = "claude-haiku-5-5" }
-L.RENOWN_REWARD_TRANSMOG_DESCRIPTION = { en = "This appearance will become available for purchase from the Renown Quartermaster.", da = "Dette udseende bliver tilgængeligt at købe hos Renommé-forsyningsmesteren.", by = "claude-haiku-5-5" }
-L.RENOWN_REWARD_TRANSMOGSET_DESCRIPTION = { en = "These appearances will become available for purchase from the Renown Quartermaster.", da = "Disse udseender bliver tilgængelige at købe hos Renommé-forsyningsmesteren.", by = "claude-haiku-5-5" }
+L.RENOWN_REWARD_TRANSMOG_DESCRIPTION = { en = "This appearance will become available for purchase from the Renown Quartermaster.", da = "Dette udseende bliver tilgængeligt at købe hos Renommé-forsyningsmesteren.", by = "madsvcarlsen" }
+L.RENOWN_REWARD_TRANSMOGSET_DESCRIPTION = { en = "These appearances will become available for purchase from the Renown Quartermaster.", da = "Disse udseender bliver tilgængelige at købe hos Renommé-forsyningsmesteren.", by = "madsvcarlsen" }
 L.RENOWN_REWARD_ILLUSION_DESCRIPTION = { en = "This weapon enchantment appearance will be added to your collection.", da = "Denne våbenforbedring tilføjes til din samling.", by = "claude-haiku-5-5" }
 L.TRADESKILL_RECIPE_LEVEL_MAXIMUM = { en = "Complete", da = "Fuldført", by = "claude-haiku-5-5" }
 L.TRADESKILL_RECIPE_EXPERIENCE_LABEL = { en = "Experience earned:", da = "Erfaring optjent:", by = "claude-haiku-5-5" }
@@ -19089,7 +19089,7 @@ L.COVENANT_SANCTUM_RENOWN_REWARD_TITLE_COMPLETE = { en = "Renown Complete", da =
 L.COVENANT_SANCTUM_RENOWN_REWARD_DESC_COMPLETE = { en = "You have reached the pinnacle of Renown with the %s", da = "Du har nået toppen af Renommé hos %s", by = "claude-haiku-5-5" }
 L.ERR_NOT_IN_NPE = { en = "Not available during the tutorial", da = "Ikke tilgængelig under vejledningen.", by = "claude-haiku-5-5" }
 L.ERR_INTERNAL_ERROR = { en = "Internal Error", da = "Intern fejl", by = "claude-haiku-5-5" }
-L.NPE_ABANDON_A_WARNING = { en = "You've traveled too far away from Stormwind.|n|nIf you continue, you'll be removed from the tutorial.|n|nWould you like to go back to Stormwind?|n|n|n", da = "Du er kommet for langt væk fra Stormvind.|n|nHvis du fortsætter, bliver du fjernet fra vejledningen.|n|nVil du gå tilbage til Stormvind?|n|n|n", by = "claude-haiku-5-5" }
+L.NPE_ABANDON_A_WARNING = { en = "You've traveled too far away from Stormwind.|n|nIf you continue, you'll be removed from the tutorial.|n|nWould you like to go back to Stormwind?|n|n|n", da = "Du er kommet for langt væk fra Stormvind.|n|nHvis du fortsætter, bliver du fjernet fra vejledningen.|n|nVil du gå tilbage til Stormvind?|n|n|n", by = "madsvcarlsen" }
 L.NPE_ABANDON_H_WARNING = { en = "You've traveled too far away from Orgrimmar.|n|nIf you continue, you'll be removed from the tutorial.|n|nWould you like to go back to Orgrimmar?|n|n|n", da = "Du er kommet for langt væk fra Orgrimmar.|n|nHvis du fortsætter, bliver du fjernet fra vejledningen.|n|nVil du gå tilbage til Orgrimmar?|n|n|n", by = "claude-haiku-5-5" }
 L.NPE_ABANDON_LEAVE_TUTORIAL = { en = "End Tutorial", da = "Afslut Vejledning", by = "claude-haiku-5-5" }
 L.NPE_ABANDON_A_RETURN = { en = "Go Back", da = "Gå Tilbage", by = "claude-haiku-5-5" }
@@ -19162,7 +19162,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_517 = { en = "Complete the quest line \"Welcome to Z
 L.SPELL_FAILED_CUSTOM_ERROR_518 = { en = "Complete the quest line \"A Nation Divided\" to use this spell.", da = "Gennemfør hvervlinjen \"A Nation Divided\" for at bruge denne trolddom.", by = "claude-haiku-5-5" }
 L.COVENANT_SANCTUM_FEATURE_NIGHT_FAE = { en = "The Queen's Conservatory", da = "Dronningens Drivhus", by = "claude-haiku-5-5" }
 L.COVENANT_SANCTUM_FEATURE_VENTHYR = { en = "The Ember Court", da = "Glødehoffet", by = "claude-haiku-5-5" }
-L.COVENANT_SANCTUM_FEATURE_NECROLORDS = { en = "Abomination Factory", da = "Vederstyggelighedsfabrikken", by = "claude-haiku-5-5" }
+L.COVENANT_SANCTUM_FEATURE_NECROLORDS = { en = "Abomination Factory", da = "Vederstyggelighedsfabrikken", by = "madsvcarlsen" }
 L.COVENANT_SANCTUM_FEATURE_KYRIAN = { en = "Path of Ascension", da = "Ophøjelsens vej", by = "claude-haiku-5-5" }
 L.REWARD_COMPANION = { en = "You will gain these Companions:", da = "Du vil få disse følgesvende:", by = "claude-haiku-5-5" }
 L.COVENANT_PREVIEW_SPELL_RENOWN_REQ = { en = "Requires Renown 39", da = "Kræver Renommé 39", by = "claude-haiku-5-5" }
@@ -19540,7 +19540,7 @@ L.ITEM_UPGRADE_TUTORIAL_ITEM_IN_SLOT = { en = "Bring this equipment to an Item U
 L.SLASH_TEXTTOSPEECH_HELP_HELP = { en = "Show the help menu that lists all commands", da = "Vis hjælpemenuen med alle kommandoer", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_607 = { en = "Requires you to be riding a yak.", da = "Du skal ride på en yak.", by = "claude-haiku-5-5" }
 L.SLASH_TEXTTOSPEECH_VOICE_CHANGED_CONFIRMATION = { en = "Voice set to %s", da = "Stemme sat til %s", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_554 = { en = "Cannot summon while in the Rift.", da = "Kan ikke hidkalde i Rift.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_554 = { en = "Cannot summon while in the Rift.", da = "Kan ikke hidkalde i Rift.", by = "madsvcarlsen" }
 L.TEXTTOSPEECH_COMMAND_SYNTAX_ERROR = { en = "Invalid Text to Speech command. Type \"/tts help\" to see a list of commands.", da = "Ugyldig kommando til oplæsning. Skriv \"/tts help\" for at se en liste over kommandoer.", by = "claude-haiku-5-5" }
 L.TEXTTOSPEECH_NEGATIVE_QUANTITY_FORMAT = { en = "negative %d", da = "negativ %d", by = "claude-haiku-5-5" }
 L.SLASH_TEXTTOSPEECH_GUILD_ANNOUNCE = { en = "guildannounce", da = "guildannounce", by = "claude-haiku-5-5" }
@@ -19923,10 +19923,10 @@ L.TOOLTIP_NOT_IN_MAGE_TOWER = { en = "Disabled during Mage Tower Timewalking", d
 L.POWER_TYPE_PROTOFORM_POWER = { en = "Protoform Energy", da = "Protoformenergi", by = "claude-haiku-5-5" }
 L.PVP_SCOREBOARD_PLAYER_WINS = { en = "%s Wins!", da = "%s vinder!", by = "claude-haiku-5-5" }
 L.GROUP_FINDER_PVE_RAID_PLAYSTYLE1 = { en = "Standard", da = "Standard", by = "claude-haiku-5-5" }
-L.GROUP_FINDER_PVE_RAID_PLAYSTYLE2 = { en = "Learning/Progression", da = "Læring/Progerssion", by = "claude-haiku-5-5" }
+L.GROUP_FINDER_PVE_RAID_PLAYSTYLE2 = { en = "Learning/Progression", da = "Læring/Progerssion", by = "madsvcarlsen" }
 L.GROUP_FINDER_PVE_RAID_PLAYSTYLE3 = { en = "Quick Clear", da = "Hurtig gennemgang", by = "claude-haiku-5-5" }
 L.GROUP_FINDER_PVE_MYTHICZERO_PLAYSTYLE1 = { en = "Standard", da = "Standard", by = "claude-haiku-5-5" }
-L.GROUP_FINDER_PVE_MYTHICZERO_PLAYSTYLE2 = { en = "Learning/Progression", da = "Læring/Progerssion", by = "claude-haiku-5-5" }
+L.GROUP_FINDER_PVE_MYTHICZERO_PLAYSTYLE2 = { en = "Learning/Progression", da = "Læring/Progerssion", by = "madsvcarlsen" }
 L.GROUP_FINDER_PVE_MYTHICZERO_PLAYSTYLE3 = { en = "Quick Clear", da = "Hurtig gennemgang", by = "claude-haiku-5-5" }
 L.LFG_PLAYSTYLE_LABEL_PVE_RAID = { en = "Playstyle", da = "Spillestil", by = "claude-haiku-5-5" }
 L.LFG_PLAYSTYLE_LABEL_PVE_MYTHICZERO = { en = "Playstyle", da = "Spillestil", by = "claude-haiku-5-5" }
@@ -19968,7 +19968,7 @@ L.ERR_QUEST_SESSION_RESULT_RESTRICTED_CROSS_FACTION = { en = "Party Sync failed 
 L.BLIZZARD_STORE_VAS_ERROR_ARENA_TEAM_CAPTAIN = { en = "- This character is an arena team captain.  Please transfer the rank to another character and try again.", da = "- Denne karakter er arenaholdkaptajn. Overdrag rangen til en anden karakter, og prøv igen.", by = "claude-haiku-5-5" }
 L.ERR_QUEST_PUSH_CROSS_FACTION_RESTRICTED_S = { en = "Quests can't be shared in cross-faction groups.", da = "Hverv kan ikke deles i grupper på tværs af fraktioner.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_634 = { en = "You have too many temporary enhancements.", da = "Du har for mange midlertidige forbedringer.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_635 = { en = "You have other ways to summon Pocopoc while in Zereth Mortis.", da = "Du har andre måder at hidkalde Pocopoc på, mens du er i Zereth Mortis.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_635 = { en = "You have other ways to summon Pocopoc while in Zereth Mortis.", da = "Du har andre måder at hidkalde Pocopoc på, mens du er i Zereth Mortis.", by = "madsvcarlsen" }
 L.REWARD_QUEST = { en = "This quest line will unlock:", da = "Denne hvervrække låser op for:", by = "claude-haiku-5-5" }
 L.DUNGEON_SCORE_LINK_PREVIOUS_HIGH = { en = "Previous High: %s |cff808080(Season %d)", da = "Tidligere højeste: %s |cff808080(sæson %d)", by = "claude-haiku-5-5" }
 L.ERR_CROSS_FACTION_GROUP_JOINED = { en = "This is now a cross-faction instance group. You can do these activities together: dungeons (premade groups), raids (non-queued), Torghast, Unrated and Rated PvP", da = "Dette er nu en gruppe på tværs af fraktioner. I kan sammen deltage i disse aktiviteter: fangehuller (færdige grupper), togter (uden kø), Torghast, ikke-rangerede og rangerede PvP-kampe.", by = "claude-haiku-5-5" }
@@ -20044,7 +20044,7 @@ L.COMMUNITIES_CROSS_FACTION_BUTTON_TOOLTIP_TITLE = { en = "%s Player", da = "%s-
 L.ERROR_CLUB_DOESNT_ALLOW_CROSS_FACTION = { en = "Player is wrong faction. Enable \"Cross-Faction\" in community settings.", da = "Spilleren er fra den forkerte fraktion. Aktiver „Tværfraktion“ i fællesskabets indstillinger.", by = "claude-haiku-5-5" }
 L.COMMUNITIES_SETTING_CROSS_FACTION_TOOLTIP = { en = "Lets you invite members of the other faction.", da = "Gør det muligt at invitere medlemmer fra den anden fraktion.", by = "claude-haiku-5-5" }
 L.COMMUNITIES_SETTING_CROSS_FACTION_TOOLTIP_ERROR = { en = "To change the Cross-Faction setting, all members of the other faction must first be removed", da = "For at ændre indstillingen for tværfraktion skal alle medlemmer fra den anden fraktion først fjernes", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_640 = { en = "Pocopoc is unavailable to summon during the quest line \"A Means to an End\".", da = "Pocopoc kan ikke hidkaldes under hvervlinjen \"A Means to an End\".", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_640 = { en = "Pocopoc is unavailable to summon during the quest line \"A Means to an End\".", da = "Pocopoc kan ikke hidkaldes under hvervlinjen \"A Means to an End\".", by = "madsvcarlsen" }
 L.CROSS_FACTION_CLUB_FINDER_SEARCH_OPTION = { en = "Cross-Faction", da = "Tværfraktion", by = "claude-haiku-5-5" }
 L.LAYOUT_STYLE_CLASSIC = { en = "Classic", da = "Klassisk", by = "claude-haiku-5-5" }
 L.LAYOUT_STYLE_MODERN = { en = "Modern", da = "Moderne", by = "claude-haiku-5-5" }
@@ -20141,7 +20141,7 @@ L.MONTHLY_ACTIVITIES_AVAILABLE = { en = "Available", da = "Tilgængelig", by = "
 L.MONTHLY_ACTIVITIES_THRESHOLD_TOOLTIP = { en = "Gain %s Influence by completing activities", da = "Få %s indflydelse ved at fuldføre aktiviteter", by = "claude-haiku-5-5" }
 L.MONTHLY_ACTIVITIES_ALL_REWARDS_COLLECTED = { en = "You have collected all rewards for this month", da = "Du har samlet alle belønninger for denne måned", by = "claude-haiku-5-5" }
 L.MONTHLY_ACTIVITIES_TRADING_POST_HORDE = { en = "Orgrimmar", da = "Orgrimmar", by = "claude-haiku-5-5" }
-L.MONTHLY_ACTIVITIES_TRADING_POST_ALLIANCE = { en = "Stormwind", da = "Stormvind", by = "claude-haiku-5-5" }
+L.MONTHLY_ACTIVITIES_TRADING_POST_ALLIANCE = { en = "Stormwind", da = "Stormvind", by = "madsvcarlsen" }
 L.AUCTION_CATEGORY_PROFESSION_EQUIPMENT = { en = "Profession Equipment", da = "Håndværksudstyr", by = "claude-haiku-5-5" }
 L.AUCTION_SUBCATEGORY_PROFESSION_TOOLS = { en = "Tools", da = "Værktøj", by = "claude-haiku-5-5" }
 L.AUCTION_SUBCATEGORY_PROFESSION_ACCESSORIES = { en = "Accessories", da = "Tilbehør", by = "claude-haiku-5-5" }
@@ -20813,7 +20813,7 @@ L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYHEALPREDICTION = { en = "Disp
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYPOWERBAR = { en = "Display the power bars of your party members", da = "Vis kraftbjælkerne for medlemmer af din gruppe", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYAGGROHIGHLIGHT = { en = "Display red outline if player has aggro", da = "Vis en rød kant, hvis spilleren har aggro", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_USECLASSCOLORS = { en = "Display class specific colors. If unchecked, default role colors will be used.", da = "Vis klassespecifikke farver. Hvis fravalgt, bruges standardfarver for roller.", by = "claude-haiku-5-5" }
-L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYPETS = { en = "Display the summoned pets of your raid and party members", da = "Vis hidkaldte kæledyr for medlemmer af din togt og gruppe", by = "claude-haiku-5-5" }
+L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYPETS = { en = "Display the summoned pets of your raid and party members", da = "Vis hidkaldte kæledyr for medlemmer af din togt og gruppe", by = "madsvcarlsen" }
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYMAINTANKANDASSIST = { en = "Highlight the main tank and the secondary tank in your party", da = "Fremhæv hovedtanken og den sekundære tank i din gruppe", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYNONBOSSDEBUFFS = { en = "Display any debuffs on your party members", da = "Vis alle svækkelser på medlemmer af din gruppe", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYONLYDISPELLABLEDEBUFFS = { en = "Display only dispellable debuffs on your party members", da = "Vis kun svækkelser, der kan fordrives, på medlemmer af din gruppe", by = "claude-haiku-5-5" }
@@ -20873,7 +20873,7 @@ L.HUD_EDIT_MODE_SETTING_MINIMAP_ROTATE_MINIMAP = { en = "Rotate Minimap", da = "
 L.HUD_EDIT_MODE_OBJECTIVE_TRACKER_LABEL = { en = "Objective Tracker", da = "Hvervsporing", by = "claude-haiku-5-5" }
 L.RETURNING_PLAYER_PROMPT = { en = "We haven't seen you in a while!|n|nGet a fresh start with new adventures in %s.|n|nWould you like to teleport there?", da = "Vi har ikke set dig i et stykke tid!|n|nFå en frisk start med nye eventyr i %s.|n|nVil du teleportere dertil?", by = "claude-haiku-5-5" }
 L.ORGRIMMAR = { en = "Orgrimmar", da = "Orgrimmar", by = "claude-haiku-5-5" }
-L.STORMWIND = { en = "Stormwind", da = "Stormvind", by = "claude-haiku-5-5" }
+L.STORMWIND = { en = "Stormwind", da = "Stormvind", by = "madsvcarlsen" }
 L.HUD_EDIT_MODE_SETTING_OBJECTIVE_TRACKER_HEIGHT = { en = "Height", da = "Højde", by = "claude-haiku-5-5" }
 L.PVP_SPECIALIZATION_RANK = { en = "%s: Rank #%d", da = "%s: Rang #%d", by = "claude-haiku-5-5" }
 L.EMPTY_SOCKET_TINKER = { en = "Tinker Socket", da = "Bastlerindsats", by = "claude-haiku-5-5" }
@@ -21285,7 +21285,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_999 = { en = "You don't have the Swirling Mojo Stone
 L.WOW_LABS_PRESENCE_GAME_STATE_FRONTEND = { en = "Main Menu", da = "Hovedmenu", by = "claude-haiku-5-5" }
 L.WOW_LABS_PRESENCE_GAME_STATE_INGAME_LOBBY = { en = "Game Lobby", da = "Spillobby", by = "claude-haiku-5-5" }
 L.WOW_LABS_PRESENCE_GAME_STATE_INGAME_MATCH = { en = "Playing", da = "Spiller", by = "claude-haiku-5-5" }
-L.PLAYER_CHOICE_ENVOY_EXPLORERS = { en = "Are you sure you wish to start helping Dragonscale Expedition today?", da = "Er du sikker på, at du vil begynde at hjælpe Drageskæl Expedition i dag?", by = "claude-haiku-5-5" }
+L.PLAYER_CHOICE_ENVOY_EXPLORERS = { en = "Are you sure you wish to start helping Dragonscale Expedition today?", da = "Er du sikker på, at du vil begynde at hjælpe Drageskæl Expedition i dag?", by = "madsvcarlsen" }
 L.PLAYER_CHOICE_ENVOY_TUSKARR = { en = "Are you sure you wish to start helping Iskaara Tuskarr today?", da = "Er du sikker på, at du vil begynde at hjælpe Iskaara Tuskarr i dag?", by = "claude-haiku-5-5" }
 L.PLAYER_CHOICE_ENVOY_CENTAUR = { en = "Are you sure you wish to start helping Maruuk Centaur today?", da = "Er du sikker på, at du vil begynde at hjælpe Maruuk Centaur i dag?", by = "claude-haiku-5-5" }
 L.PLAYER_CHOICE_ENVOY_VALDRAKKEN = { en = "Are you sure you wish to start helping Valdrakken Accord today?", da = "Er du sikker på, at du vil begynde at hjælpe Valdrakken Accord i dag?", by = "claude-haiku-5-5" }
@@ -21431,7 +21431,7 @@ L.OPTION_TOOLTIP_PVP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYONLYHEALERPOWERBARS = { e
 L.PVP_COMPACT_UNIT_FRAME_PROFILE_USECLASSCOLORS = { en = "Display Class Colors", da = "Vis klassefarver", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_PVP_COMPACT_UNIT_FRAME_PROFILE_USECLASSCOLORS = { en = "Display class specific colors. If unchecked, default colors will be used.", da = "Vis klassespecifikke farver. Hvis fravalgt, bruges standardfarver.", by = "claude-haiku-5-5" }
 L.PVP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYPETS = { en = "Display Pets", da = "Vis kæledyr", by = "claude-haiku-5-5" }
-L.OPTION_TOOLTIP_PVP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYPETS = { en = "Display the summoned pets of your pvp opponents.", da = "Vis hidkaldte kæledyr for dine PvP-modstandere.", by = "claude-haiku-5-5" }
+L.OPTION_TOOLTIP_PVP_COMPACT_UNIT_FRAME_PROFILE_DISPLAYPETS = { en = "Display the summoned pets of your pvp opponents.", da = "Vis hidkaldte kæledyr for dine PvP-modstandere.", by = "madsvcarlsen" }
 L.PVP_COMPACT_UNIT_FRAME_PROFILE_HEALTHTEXT_NONE = { en = "None", da = "Ingen", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_PVP_COMPACT_UNIT_FRAME_PROFILE_HEALTHTEXT_NONE = { en = "Do not display any health text", da = "Vis ingen livstekst", by = "claude-haiku-5-5" }
 L.PVP_COMPACT_UNIT_FRAME_PROFILE_HEALTHTEXT_HEALTH = { en = "Health Remaining", da = "Resterende liv", by = "claude-haiku-5-5" }
@@ -21883,17 +21883,17 @@ L.BINDING_NAME_WOWLABS_MULTIACTIONBAR2BUTTON2 = { en = "Utility Spell 2", da = "
 L.SPELL_FAILED_CUSTOM_ERROR_892 = { en = "You already have at least one conjured flask.", da = "Du har allerede mindst én fremstillet kolbe.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_893 = { en = "Active flasks can only be changed outside of combat.", da = "Aktive kolber kan kun ændres uden for kamp.", by = "claude-haiku-5-5" }
 L.RELEASE_PET_BUTTON_LABEL = { en = "Release", da = "Frigiv", by = "claude-haiku-5-5" }
-L.RELEASE_PET = { en = "Are you sure you want to permanently release your pet? You will never be able to summon this pet again.", da = "Er du sikker på, at du permanent vil frigive dit kæledyr? Du vil aldrig kunne hidkalde dette kæledyr igen.", by = "claude-haiku-5-5" }
+L.RELEASE_PET = { en = "Are you sure you want to permanently release your pet? You will never be able to summon this pet again.", da = "Er du sikker på, at du permanent vil frigive dit kæledyr? Du vil aldrig kunne hidkalde dette kæledyr igen.", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_870 = { en = "This item cannot be used in the current season.", da = "Denne genstand kan ikke bruges i den nuværende sæson.", by = "claude-haiku-5-5" }
 L.STABLE_PET_BUTTON_LABEL = { en = "Put in Stable", da = "Sæt i stald", by = "claude-haiku-5-5" }
 L.MAKE_ACTIVE_PET_BUTTON_LABEL = { en = "Make Active", da = "Gør Aktiv", by = "claude-haiku-5-5" }
 L.STABLE_PET_INFO_FAMILY_LABEL = { en = "Family: %s", da = "Familie: %s", by = "claude-haiku-5-5" }
 L.STABLE_PET_INFO_TYPE_TOOLTIP_FAMILY = { en = "%s Family", da = "%s-familie", by = "claude-haiku-5-5" }
 L.STABLE_ACTIVE_PET_LIST_LABEL = { en = "Active", da = "Aktiv", by = "claude-haiku-5-5" }
-L.STABLE_SUMMONED_PET_LABEL = { en = "Currently Summoned Pet", da = "Aktuelt hidkaldt kæledyr", by = "claude-haiku-5-5" }
+L.STABLE_SUMMONED_PET_LABEL = { en = "Currently Summoned Pet", da = "Aktuelt hidkaldt kæledyr", by = "madsvcarlsen" }
 L.STABLE_STABLED_PET_LIST_LABEL = { en = "Stable", da = "Stald", by = "claude-haiku-5-5" }
 L.STABLE_RENAME_ERR_NO_RENAME_CHARGES = { en = "You must use a %s before renaming this pet.", da = "Du skal bruge en %s, før du omdøber dette kæledyr.", by = "claude-haiku-5-5" }
-L.STABLE_TOGGLE_PET_BUTTON_ERR_CURRENTLY_SUMMONED = { en = "This pet is currently summoned.", da = "Dette kæledyr er aktuelt hidkaldt.", by = "claude-haiku-5-5" }
+L.STABLE_TOGGLE_PET_BUTTON_ERR_CURRENTLY_SUMMONED = { en = "This pet is currently summoned.", da = "Dette kæledyr er aktuelt hidkaldt.", by = "madsvcarlsen" }
 L.STABLE_HELP_STABLED_PETS = { en = "The stable houses all the pets you've tamed that are not with you in the world.|n|nClicking on a pet will give you information about its specialization and abilities.", da = "Stalden rummer alle de kæledyr, du har tæmmet, og som ikke er sammen med dig i verden.|n|nKlik på et kæledyr for at få oplysninger om dets specialisering og evner.", by = "claude-haiku-5-5" }
 L.STABLE_HELP_ACTIVE_PETS = { en = "Active pets accompany and aid you in the world. These can be called one at a time and offer different benefits for different situations.", da = "Aktive kæledyr følger dig og hjælper dig i verden. De kan tilkaldes ét ad gangen, og de giver forskellige fordele i forskellige situationer.", by = "claude-haiku-5-5" }
 L.STABLE_HELP_SECONDARY_PET = { en = "A secondary pet can follow your active pet to inflict more damage.", da = "Et sekundært kæledyr kan følge dit aktive kæledyr for at gøre mere skade.", by = "claude-haiku-5-5" }
@@ -21902,7 +21902,7 @@ L.STABLE_SORT_NAME_LABEL = { en = "Name (A-Z)", da = "Navn (A-Z)", by = "claude-
 L.STABLE_SORT_SPECIALIZATION_LABEL = { en = "Specialization", da = "Specialisering", by = "claude-haiku-5-5" }
 L.STABLE_SORT_TYPE_LABEL = { en = "Family", da = "Familie", by = "claude-haiku-5-5" }
 L.STABLE_SECONDARY_PET_DISABLED = { en = "Requires the Animal Companion talent from the Beast Mastery Specialization", da = "Kræver talenten Dyrefølgesvend fra specialiseringen Bæstemestring.", by = "claude-haiku-5-5" }
-L.STABLE_RELEASE_PET_BUTTON_ERR_NOT_SUMMONED = { en = "You can only release your currently summoned pet.", da = "Du kan kun frigive dit aktuelt hidkaldte kæledyr.", by = "claude-haiku-5-5" }
+L.STABLE_RELEASE_PET_BUTTON_ERR_NOT_SUMMONED = { en = "You can only release your currently summoned pet.", da = "Du kan kun frigive dit aktuelt hidkaldte kæledyr.", by = "madsvcarlsen" }
 L.STABLE_PET_ABILITIES_LIST_HEADER = { en = "Special Abilities", da = "Særlige evner", by = "claude-haiku-5-5" }
 L.CHAR_CREATE_FACTION_BALANCE = { en = "This faction is currently unavailable on this ruleset due to population imbalance.", da = "Denne fraktion er i øjeblikket ikke tilgængelig på dette regelsæt på grund af en skæv befolkningsfordeling.", by = "claude-haiku-5-5" }
 L.ERR_TARGET_IS_SELF_FOUND_CANNOT_TRADE = { en = "This player is self-found and cannot trade.", da = "Spilleren er selvfundet og kan ikke handle.", by = "claude-haiku-5-5" }
@@ -22564,8 +22564,8 @@ L.ERR_GUILD_BANK_REALM_MISMATCH = { en = "Cannot deposit, withdraw or combine sp
 L.MAP_TOOLTIP_TIME_LEFT = { en = "Time Left: %s", da = "Tid Tilbage: %s", by = "claude-haiku-5-5" }
 L.TOKEN_REMOVE_FROM_BACKPACK_INSTRUCTION = { en = "<Shift click to untrack>", da = "<Shift-klik for at stoppe sporing>", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_1061 = { en = "Your hands are full.", da = "Dine hænder er fulde.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_1057 = { en = "Lighting the Shadowforge Brazier requires a Shadowforge Torch.", da = "Tænding af Skyggesmedje-bålskålen kræver en Skyggesmedje-fakkel.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_1058 = { en = "This Shadowforge Brazier is already burning.", da = "Denne Skyggesmedje-bålskål brænder allerede.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_1057 = { en = "Lighting the Shadowforge Brazier requires a Shadowforge Torch.", da = "Tænding af Skyggesmedje-bålskålen kræver en Skyggesmedje-fakkel.", by = "madsvcarlsen" }
+L.SPELL_FAILED_CUSTOM_ERROR_1058 = { en = "This Shadowforge Brazier is already burning.", da = "Denne Skyggesmedje-bålskål brænder allerede.", by = "madsvcarlsen" }
 L.CHARACTER_SELECT_LEVEL_TOOLTIP = { en = "Level %d", da = "Niveau %d", by = "claude-haiku-5-5" }
 L.EMPTY_SOCKET_SINGING_THUNDER = { en = "Singing Thunder Socket", da = "Syngende tordenindsats", by = "claude-haiku-5-5" }
 L.EMPTY_SOCKET_SINGING_SEA = { en = "Singing Sea Socket", da = "Syngende havindsats", by = "claude-haiku-5-5" }
@@ -23763,7 +23763,7 @@ L.HELP_TIP_EXIT = { en = "Exit", da = "Afslut", by = "claude-haiku-5-5" }
 L.ERR_HOUSING_RESULT_NOT_IN_TUTORIAL = { en = "Mode not available while in the tutorial", da = "Tilstanden er ikke tilgængelig, mens du er i vejledningen", by = "claude-haiku-5-5" }
 L.HOUSING_DASHBOARD_NO_EXPANSION_TEXT = { en = "Please purchase Midnight to access housing", da = "Køb venligst Midnight for at få adgang til boliger", by = "claude-haiku-5-5" }
 L.HOUSING_CORNERSTONE_MIDNIGHT_PERMISSION = { en = "Please purchase Midnight to access housing", da = "Køb venligst Midnight for at få adgang til boliger", by = "claude-haiku-5-5" }
-L.RACE_INFO_SKYBORNE = { en = "For thousands of years, a band of high elven exiles has remained safe and hidden upon their flying sanctuary of Zephras Isle. These 'Skyborne', as they call themselves, shared a bond with air elementals who kept their island aloft in the realm of Skywall. But in recent years, the elementals vanished without a trace - disrupting the delicate magic that kept them safe in their haven amongst the clouds. Now, a new generation of Skyborne elves face a time of unprecedented change and must seek new allies and sources of magic - to protect their hidden home and secure their future...", da = "I tusinder af år har en flok højelveriske eksiler levet i sikkerhed og skjult på deres flyvende tilflugtssted Zephras-øen. Disse 'Himmelbårne', som de kalder sig selv, delte et bånd med luftelementarer, der holdt deres ø svævende i riget Himmelmuren. Men i de senere år forsvandt elementarerne sporløst og forstyrrede den skrøbelige magi, der havde beskyttet dem i deres tilflugt blandt skyerne. Nu står en ny generation af himmelbårne elvere over for en tid med hidtil uset forandring og må finde nye allierede og nye kilder til magi for at beskytte deres skjulte hjem og sikre deres fremtid...", by = "claude-haiku-5-5" }
+L.RACE_INFO_SKYBORNE = { en = "For thousands of years, a band of high elven exiles has remained safe and hidden upon their flying sanctuary of Zephras Isle. These 'Skyborne', as they call themselves, shared a bond with air elementals who kept their island aloft in the realm of Skywall. But in recent years, the elementals vanished without a trace - disrupting the delicate magic that kept them safe in their haven amongst the clouds. Now, a new generation of Skyborne elves face a time of unprecedented change and must seek new allies and sources of magic - to protect their hidden home and secure their future...", da = "I tusinder af år har en flok højelveriske eksiler levet i sikkerhed og skjult på deres flyvende tilflugtssted Zephras-øen. Disse 'Himmelbårne', som de kalder sig selv, delte et bånd med luftelementarer, der holdt deres ø svævende i riget Himmelmuren. Men i de senere år forsvandt elementarerne sporløst og forstyrrede den skrøbelige magi, der havde beskyttet dem i deres tilflugt blandt skyerne. Nu står en ny generation af himmelbårne elvere over for en tid med hidtil uset forandring og må finde nye allierede og nye kilder til magi for at beskytte deres skjulte hjem og sikre deres fremtid...", by = "madsvcarlsen" }
 L.UNIT_NAMEPLATES_ENEMY_NPC_AURA_DISPLAY = { en = "Enemy NPC Buffs/Debuffs", da = "Styrkelser/svækkelser på fjendtlige NPC'er", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_ENEMY_NPC_AURA_DISPLAY_TOOLTIP = { en = "Controls how your buffs, debuffs, and forms of crowd control are displayed on the nameplates of enemy NPCs.", da = "Styrer, hvordan dine styrkelser, svækkelser og former for crowd control vises på navneskiltene for fjendtlige NPC'er.", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_ENEMY_NPC_AURA_DISPLAY_NONE = { en = "None", da = "Ingen", by = "claude-haiku-5-5" }
@@ -23990,7 +23990,7 @@ L.RPE_EXPERIENCE_LOCATION = { en = "Location: %s", da = "Placering: %s", by = "c
 L.RPE_EXPERIENCE_SELECT = { en = "Select", da = "Vælg", by = "claude-haiku-5-5" }
 L.RPE_EXPERIENCE_SKIP_INFO = { en = "You can start the Catch Up Experience at any point from the adventurer's guide", da = "Du kan starte indhentningsoplevelsen når som helst fra eventyrerens guide", by = "claude-haiku-5-5" }
 L.RPE_EXPERIENCE_PLAY_HEADER = { en = "Start the Catch Up Experience", da = "Start indhentningsoplevelsen", by = "claude-haiku-5-5" }
-L.RPE_EXPERIENCE_PLAY_TOOLTIP = { en = "Journey through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear.", da = "Rejs gennem Arathi-højlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr.", by = "claude-haiku-5-5" }
+L.RPE_EXPERIENCE_PLAY_TOOLTIP = { en = "Journey through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear.", da = "Rejs gennem Arathi-højlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr.", by = "madsvcarlsen" }
 L.CATALOG_SHOP_PRODUCT_OWNED = { en = "Owned", da = "Ejet", by = "claude-haiku-5-5" }
 L.CATALOG_SHOP_TYPE_SERVICE = { en = "Service", da = "Tjeneste", by = "claude-haiku-5-5" }
 L.MOVE_PAD_LOCKED = { en = "Lock Window", da = "Lås Vindue", by = "claude-haiku-5-5" }
@@ -24004,7 +24004,7 @@ L.CATALOG_SHOP_WOW_FLAVOR_CLASSIC = { en = "%s Classic", da = "%s Classic", by =
 L.HOUSING_DECOR_STORAGE_ITEM_DESTROY = { en = "Destroy", da = "Ødelæg", by = "claude-haiku-5-5" }
 L.RPE_TITLE = { en = "Catch Up Experience", da = "Indhentningsoplevelse", by = "claude-haiku-5-5" }
 L.RPE_START_EXPERIENCE = { en = "Start", da = "Start", by = "claude-haiku-5-5" }
-L.RPE_TUTORIAL_TEXT = { en = "Need some help getting caught up in Azeroth?|n|nJourney through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear for your character.|n|nYou can leave the catch up experience at any point.", da = "Har du brug for hjælp til at komme ajour i Azeroth?|n|nRejs gennem Arathi-højlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr til din karakter.|n|nDu kan forlade indhentningsoplevelsen når som helst.", by = "claude-haiku-5-5" }
+L.RPE_TUTORIAL_TEXT = { en = "Need some help getting caught up in Azeroth?|n|nJourney through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear for your character.|n|nYou can leave the catch up experience at any point.", da = "Har du brug for hjælp til at komme ajour i Azeroth?|n|nRejs gennem Arathi-højlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr til din karakter.|n|nDu kan forlade indhentningsoplevelsen når som helst.", by = "madsvcarlsen" }
 L.EJ_TUTORIALS = { en = "Tutorials", da = "Vejledninger", by = "claude-haiku-5-5" }
 L.HOUSING_DECOR_STORAGE_ITEM_CANNOT_DESTROY = { en = "This Decor cannot be destroyed and does not count towards your House Chest limit", da = "Denne dekoration kan ikke ødelægges og tæller ikke med i grænsen for husets kiste", by = "claude-haiku-5-5" }
 L.HOUSING_DECOR_STORAGE_ITEM_CONFIRM_DESTROY = { en = "Are you sure you want to destroy %s?|n|nThis cannot be undone.|n|nType \"%s\" to confirm.", da = "Er du sikker på, at du vil ødelægge %s?|n|nDette kan ikke fortrydes.|n|nSkriv \"%s\" for at bekræfte.", by = "claude-haiku-5-5" }
@@ -24281,7 +24281,7 @@ L.HOUSING_DECOR_CUSTOMIZATION_OPTIONS_LABEL_WALL = { en = "Customize Wall", da =
 L.HOUSING_DECOR_CUSTOMIZATION_OPTIONS_LABEL_FLOOR = { en = "Customize Floor", da = "Tilpas Gulv", by = "claude-haiku-5-5" }
 L.HOUSING_DECOR_CUSTOMIZATION_OPTIONS_LABEL_STAIRS = { en = "Customize Stairs", da = "Tilpas Trappe", by = "claude-haiku-5-5" }
 L.HOUSING_LAYOUT_PREFAB_ROOM_TOOLTIP = { en = "Artisanal Room", da = "Håndværksrum", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_2510 = { en = "You must have the Spare Murloc Suit on.", da = "Du skal have Ekstra Murlokdragt på.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_2510 = { en = "You must have the Spare Murloc Suit on.", da = "Du skal have Ekstra Murlokdragt på.", by = "madsvcarlsen" }
 L.HUD_EDIT_MODE_EXTERNAL_DEFENSIVES_FRAME_LABEL = { en = "External Defensives Frame", da = "Ramme for Eksterne Forsvar", by = "claude-haiku-5-5" }
 L.HUD_EDIT_MODE_EXTERNAL_DEFENSIVES_LABEL = { en = "External Defensives", da = "Eksterne Forsvar", by = "claude-haiku-5-5" }
 L.HOUSING_SUBDIVISION_FORMAT = { en = "Subdivision %d", da = "Underafdeling %d", by = "claude-haiku-5-5" }
@@ -24381,7 +24381,7 @@ L.SPELL_FAILED_HORSE_RIDING_REQUIREMENT = { en = "Requires Horse Riding skill", 
 L.SPELL_FAILED_WOLF_RIDING_REQUIREMENT = { en = "Requires Wolf Riding skill", da = "Kræver færdigheden Wolf Riding", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_RAM_RIDING_REQUIREMENT = { en = "Requires Ram Riding skill", da = "Kræver færdigheden Ram Riding", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_TIGER_RIDING_REQUIREMENT = { en = "Requires Tiger Riding skill", da = "Kræver færdigheden Tiger Riding", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_RAPTOR_RIDING_REQUIREMENT = { en = "Requires Raptor Riding skill", da = "Kræver færdigheden Rovøgle Riding", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_RAPTOR_RIDING_REQUIREMENT = { en = "Requires Raptor Riding skill", da = "Kræver færdigheden Rovøgle Riding", by = "madsvcarlsen" }
 L.SPELL_FAILED_UNDEAD_HORSE_RIDING_REQUIREMENT = { en = "Requires Undead Horsemanship skill", da = "Kræver færdigheden Undead Horsemanship", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_MECHANOSTRIDER_RIDING_REQUIREMENT = { en = "Requires Mechanostrider Piloting skill", da = "Kræver færdigheden Mechanostrider Piloting.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_KODO_RIDING_REQUIREMENT = { en = "Requires Kodo Riding skill", da = "Kræver færdigheden Kodo-ridning", by = "claude-haiku-5-5" }
@@ -24737,7 +24737,7 @@ L.PUNCH_LIST_ITEM_CACHE_TOOLTIP = { en = "Contains one of the following items:",
 L.CDMSND_ANIMALS_CAT = { en = "Cat", da = "Kat", by = "claude-haiku-5-5" }
 L.CDMSND_ANIMALS_CHICKEN = { en = "Chicken", da = "Høne", by = "claude-haiku-5-5" }
 L.CDMSND_ANIMALS_COW = { en = "Cow", da = "Ko", by = "claude-haiku-5-5" }
-L.CDMSND_ANIMALS_GNOLL = { en = "Gnoll", da = "Gnol", by = "claude-haiku-5-5" }
+L.CDMSND_ANIMALS_GNOLL = { en = "Gnoll", da = "Gnol", by = "madsvcarlsen" }
 L.CDMSND_ANIMALS_GOAT = { en = "Goat", da = "Ged", by = "claude-haiku-5-5" }
 L.CDMSND_ANIMALS_LION = { en = "Lion", da = "Løve", by = "claude-haiku-5-5" }
 L.CDMSND_ANIMALS_PANTHER = { en = "Panther", da = "Panter", by = "claude-haiku-5-5" }
@@ -25476,7 +25476,7 @@ L.PHRASES_TARGET_CLEANSE = { en = "Cleanse %s", da = "Rens %s", by = "claude-hai
 L.PHRASES_TARGET_RESURRECT = { en = "Battle rez %s", da = "Kampgenoplivning af %s", by = "claude-haiku-5-5" }
 L.PHRASES_GENERAL_NEED_BUFF = { en = "Need Buff", da = "Brug for styrkelse", by = "claude-haiku-5-5" }
 L.PHRASES_GENERAL_WAIT = { en = "Wait!", da = "Vent!", by = "claude-haiku-5-5" }
-L.PHRASES_GENERAL_SUMMON = { en = "I need a summon", da = "Jeg skal bruge en hidkaldelse", by = "claude-haiku-5-5" }
+L.PHRASES_GENERAL_SUMMON = { en = "I need a summon", da = "Jeg skal bruge en hidkaldelse", by = "madsvcarlsen" }
 L.PHRASES_GENERAL_OK = { en = "OK", da = "OK", by = "claude-haiku-5-5" }
 L.PHRASES_GENERAL_LOOK_HERE = { en = "Look over here", da = "Kig herover", by = "claude-haiku-5-5" }
 L.PHRASES_GENERAL_LOOK_OUT = { en = "Look out!", da = "Pas på!", by = "claude-haiku-5-5" }
@@ -26400,7 +26400,7 @@ L.COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION = { en = 
 L.OPTION_TOOLTIP_COMPACT_UNIT_FRAME_PROFILE_DISPLAY_DISPEL_OVERLAY_FLASHING_ANIMATION = { en = "Animate the displayed graphical dispel overlay if the group member has a dispellable debuff on them.", da = "Animér det viste fordrivningsoverlay, hvis et gruppemedlem har en svækkelse, der kan fordrives.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_2670 = { en = "Only usable on Midnight Season 2 weapons, trinkets, and necklaces.", da = "Kan kun bruges på Midnight Season 2-våben, talismaner og halskæder.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_2671 = { en = "Midnight Season 2 weapons, trinkets, and necklaces must be fully upgraded before applying Ascendant Venomstones.", da = "Våben, talismaner og halskæder fra Midnight Season 2 skal være fuldt opgraderet, før Ascendant Venomstones påføres.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_2672 = { en = "You must be near the Catalyst in Silvermoon to channel the Venomstones' power.", da = "Du skal være i nærheden af Catalyst i Sølvmåne for at kanalisere Venomstones' kraft.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_2672 = { en = "You must be near the Catalyst in Silvermoon to channel the Venomstones' power.", da = "Du skal være i nærheden af Catalyst i Sølvmåne for at kanalisere Venomstones' kraft.", by = "madsvcarlsen" }
 L.CONFIRM_TALENT_WIPE_6 = { en = "Do you want to change your primary specialization?", da = "Vil du ændre din primære specialisering?", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_TOGGLE_SIT = { en = "Sit / Stand", da = "Sid / Stå", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_LFD_CONTEXT_MENU = { en = "Open Context Menu", da = "Åbn kontekstmenu", by = "claude-haiku-5-5" }

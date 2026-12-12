@@ -9,20 +9,20 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    80775   166587  48.5%
-Client data                                              64717   100686  64.3%
-Server text                                              16058    65901  24.4%
+TOTAL                                                   109860   166587  65.9%
+Client data                                              64719   100686  64.3%
+Server text                                              45141    65901  68.5%
 GlobalStrings in a hooked window                          8246    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              26014    39340  66.1%
+Vendelbomål                                              26039    39381  66.1%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            78624
-  unknown                     36654
-  madsvcarlsen                  354
-  claude-sonnet-5-5             166
-  claude-opus-5-5                63
+  claude-haiku-5-5            94044
+  unknown                     36679
+  madsvcarlsen                 8346
+  claude-sonnet-5-5             151
+  claude-opus-5-5                62
 
 Client data (wago.tools, build 1.60.1.71346)
 Achievement.Description_lang                                 0      321   0.0%             no lookup
@@ -33,7 +33,7 @@ AreaConditionalData.AreaName_lang                            0        2   0.0%  
 AreaPOI.Description_lang                                     0       40   0.0%             no lookup
 AreaPOI.Name_lang                                            0      257   0.0%             no lookup
 AreaPOIState.Description_lang                                0        4   0.0%             no lookup
-AreaTable.AreaName_lang                                   1045     1174  89.0%             
+AreaTable.AreaName_lang                                   1046     1174  89.1%             
 AuctionHouse.Name_lang                                       0        8   0.0%             no lookup
 AvailableSuperDistrict.Description_lang                      0        5   0.0%             no lookup
 AvailableSuperDistrict.DisplayName_lang                      0        6   0.0%             no lookup
@@ -199,7 +199,7 @@ UIExpansionDisplayInfoIcon.FeatureDescription_lang           0        3   0.0%  
 UiMap.Name_lang                                             44       57  77.2%             
 UiWidgetStringSource.Value_lang                              0       87   0.0%             no lookup
 Vignette.Name_lang                                           0        2   0.0%             no lookup
-WMOAreaTable.AreaName_lang                                1377     1446  95.2%             
+WMOAreaTable.AreaName_lang                                1378     1446  95.3%             
 
 Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup
@@ -210,17 +210,17 @@ Creature.title                                             979     1037  94.4%  
 Gossip.gossip                                                0     3530   0.0%        908  no lookup
 Gossip.greeting                                              0      273   0.0%        137  no lookup
 Gossip.option                                                0     1131   0.0%        445  no lookup
-Item.name (server only)                                      0     5571   0.0%       5571  no lookup
+Item.name (server only)                                   5568     5571  99.9%       5571  
 MapPin.name                                                  0      242   0.0%          0  no lookup
 Object.name                                               3767     4118  91.5%       2487  
 PetName.part                                                 0      243   0.0%          0  no lookup
-Quest.description                                            0     5162   0.0%       4602  no lookup
-Quest.endText                                                0      192   0.0%          0  no lookup
+Quest.description                                         5154     5162  99.8%       4602  
+Quest.endText                                              192      192 100.0%          0  
 Quest.objectiveLine                                          0      122   0.0%          0  no lookup
-Quest.objectivesText                                         0     5051   0.0%       4452  no lookup
-Quest.title                                                  0     4702   0.0%       4172  no lookup
-QuestWindow.complete                                         0     5102   0.0%       1903  no lookup
-QuestWindow.progress                                         0     3384   0.0%       1220  no lookup
+Quest.objectivesText                                      5049     5051 100.0%       4452  
+Quest.title                                               4643     4702  98.7%       4172  
+QuestWindow.complete                                      5099     5102  99.9%       1903  
+QuestWindow.progress                                      3378     3384  99.8%       1220  
 ServerMessage.text                                           0      883   0.0%          0  no lookup
 
 Not counted: DeclinedWord (not fetched: HTTP Error 400: Bad Request)

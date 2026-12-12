@@ -494,6 +494,7 @@ Alter	Alter
 Alterac	Alterac
 Alteracs	Alteracs
 Alterdreng	Alterdræng
+Alterer	Alterer
 Alternativ	Alternatiw
 Alternative	Alternative
 Alternativt	Alternatiwt
@@ -1316,6 +1317,7 @@ Bajonet	Bajonet
 Bakar	Bakar
 Baked	Baked
 Bakke	Bak
+Bakkebred	Bakkebre
 Bakkebåren	Bakkebåren
 Bakkemandens	Bakkemajis
 Bakkemands	Bakkemajs
@@ -1851,6 +1853,7 @@ Besætning	Besætning
 Besøg	Besøg
 Besøgende	Besøji
 Besøger	Besøjer
+Besøgscenter	Besøgscenter
 Besøgte	Besøgt
 Beta	Beta
 Betagelse	Betajelse
@@ -2488,6 +2491,7 @@ Bokserens	Bokserens
 Bolar	Bolar
 Bolder	Bolder
 Bolgans	Bolgans
+Bolig	Boli
 Boligen	Bolii
 Boliger	Bolijer
 Boligfarve	Bolifarwe
@@ -3060,6 +3064,7 @@ Både	Både
 Bådfører	Bådfyrer
 Bådsælger	Bådsæljer
 Bål	Bål
+Bållund	Bålluj
 Bålskov	Bålskåw
 Bånd	Båj
 Båndbredde	Båjbredde
@@ -3177,6 +3182,7 @@ Bønneperler	Bønneperler
 Bønner	Bønner
 Bønnesuppe	Bønnsuppe
 Bør	Byr
+Børnehjem	Bønhjem
 Børnehjemsmatrone	Børnhjemsmatrone
 Børnemishandling	Børnmishajling
 Børs	Byrs
@@ -3713,6 +3719,7 @@ Dalls	Dalls
 Dalsonfamiliens	Dalsonfamiliens
 Dalsons	Dalsons
 Dalton	Dalton
+Dam	Dam
 Dambala	Dambala
 Dame	Dame
 Damen	Dami
@@ -4869,6 +4876,7 @@ Dødsgardens	Dødsgardens
 Dødsgreb	Døjsgreb
 Dødsherre	Døjsherre
 Dødshugget	Døjshugget
+Dødsjæger	Dødsjæjer
 Dødsjægerens	Dødsjæjerens
 Dødsjægerkortsværd	Dødsjæjerkortswærd
 Dødsjægerrapport	Dødsjæjerrapport
@@ -5830,6 +5838,7 @@ Farten	Farten
 Farthing	Farthing
 Fartudbrud	Fartudbru
 Farv	Farw
+Farvande	Farwåje
 Farvbare	Farwbare
 Farve	Farwe
 Farveblindfilter	Farwblijfilter
@@ -6537,6 +6546,7 @@ Flænsende	Flænsi
 Flænser	Flænser
 Flænsning	Flænsning
 Fløde	Flyd
+Fløj	Fløj
 Fløjl	Fløjl
 Fløjlshammeren	Fløjlshammeren
 Fløjlskåber	Fløjlskåber
@@ -8744,6 +8754,7 @@ Grants	Grants
 Grapplehammer	Grapplehammer
 Grark	Grark
 Grash	Grash
+Grat	Grat
 Gratis	Gratis
 Grav	Graw
 Gravdybene	Grawdybene
@@ -9466,6 +9477,7 @@ Havehandsker	Hahajsker
 Havenes	Hawenes
 Haver	Hawer
 Havesyge	Hawesyje
+Havet	Hawe
 Havetee	Hawetee
 Havets	Hawets
 Havgigantens	Hawjigantens
@@ -12195,6 +12207,7 @@ Karaktertjeneste	Karaktertjenejst
 Karaktertype	Karaktertyp
 Karaktervalg	Karakterwalg
 Karangs	Karangs
+Karavane	Karawane
 Karavanekodo	Karawanekodo
 Karazhan	Karazhan
 Kargath	Kargath
@@ -12645,6 +12658,7 @@ Klorens	Klurens
 Klorofilnetbælte	Klurofilnetbælte
 Klosaks	Klusaks
 Klosslag	Klosslag
+Kloster	Kloster
 Klosteret	Klostere
 Klostergang	Klostergång
 Klosterhammer	Klosterhammer
@@ -13093,6 +13107,7 @@ Kontomedlemmer	Kontomelemmer
 Kontoomdømme	Kontoomdømm
 Kontooverførbar	Kontoøwerførbar
 Kontooverførbare	Kontoøwerførbare
+Kontor	Kontor
 Kontosamlinger	Kontosamlinger
 Kontosikkerhed	Kontosikkerhej
 Kontostyring	Kontostyring
@@ -13311,6 +13326,7 @@ Krastinov	Krastinow
 Krastinovs	Krastinows
 Krat	Krat
 Kratbindinger	Kratbijinger
+Krater	Krater
 Krathammer	Krathammer
 Kratraptorkød	Kratraptorkø
 Kratraptorskind	Kratraptorskej
@@ -13504,6 +13520,7 @@ Kristtorn	Kristtorn
 Krit	Krit
 Kritisk	Kritisk
 Kritiske	Kritisk
+Kro	Kru
 Kroejer	Kroejer
 Kroejerassistent	Kroejerassistent
 Kroen	Krui
@@ -13578,7 +13595,10 @@ Krybehudmakrel	Krybehudmakrel
 Krybekæledyrstræner	Krybetjæledyrstræner
 Krybende	Krybi
 Kryber	Kryber
+Krybergift	Kryberjift
+Kryberichor	Kryberichor
 Krybersyl	Krybersyl
+Kryberæg	Kryberæg
 Krybeskælstøvler	Krybeskælstøwler
 Krybetræner	Krybtræner
 Kryblerichor	Kryblerichor
@@ -13912,6 +13932,7 @@ Kædestøvler	Tjædestøwler
 Kædetøfler	Tjædetøfler
 Kædevest	Tjædewest
 Kæl	Tjæl
+Kælder	Tjælder
 Kældre	Tjældre
 Kæledyr	Tjæledyr
 Kæledyret	Tjæledyre
@@ -14207,6 +14228,7 @@ Landmålertunika	Lajmålertunika
 Landmålingsudstyr	Lajmålingsudstyr
 Landro	Lajro
 Lands	Lands
+Landsby	Lajsby
 Landskabsarkitekt	Lajskabsarkitekt
 Landstrygerens	Lajstryjerens
 Lane	Lane
@@ -14216,6 +14238,7 @@ Langdistance	Langdistans
 Langdolk	Langdolk
 Lange	Lang
 Langgænger	Langgænger
+Langhus	Langhuvs
 Langkyst	Langkyst
 Langkysten	Langtjysten
 Langkæbet	Langtjæbet
@@ -19398,6 +19421,7 @@ Prøveboosts	Prøweboosts
 Prøvekonti	Prøwekonti
 Prøvekonto	Prøwekonto
 Prøvekrukke	Prywekrukke
+Prøvelse	Prøwelse
 Prøvelsen	Prøwelsi
 Prøvelsespladser	Prøwelsespladser
 Prøven	Prywen
@@ -19511,6 +19535,7 @@ Påvirkes	Åpåwirkes
 Pæn	Pæn
 Pænt	Pæntj
 Pøl	Pyl
+Pøle	Pyl
 Pølse	Pyls
 Q	Q
 QUEUED	QUEUED
@@ -20362,6 +20387,7 @@ Ritualets	Rituales
 Ritualhandsker	Ritualhajsker
 Ritualistens	Ritualistens
 Ritualists	Ritualists
+Ritualkammer	Ritualkammer
 Ritualkappe	Ritualkappe
 Ritualklinge	Ritualklinge
 Ritualkris	Ritualkris
@@ -20819,6 +20845,7 @@ Rådnesmitte	Rådnesmitte
 Rådnet	Rådnet
 Rådnets	Rådnets
 Råds	Råds
+Rådsleder	Rådsleder
 Rådsmeltede	Rådsmelte
 Rådyngeindvolde	Rådyngeijwolde
 Rågefæstning	Råjefæstning
@@ -22550,6 +22577,7 @@ Skydevåbenfærdighedstræner	Skydewåbenfærdighedstræner
 Skydevåbenskade	Skydewåbenskade
 Skydevåbenspecialisering	Skydewåbenspecialisering
 Skyede	Skye
+Skyers	Skyers
 Skyet	Skyet
 Skyfire	Skyfire
 Skyflyderens	Skyflyderens
@@ -23716,6 +23744,7 @@ Spejlbillede	Spejlbille
 Spejlende	Spejli
 Spejlenes	Spejlens
 Spejling	Spejling
+Spejlingers	Spejlingers
 Spejlnavn	Spejlnawn
 Spejlskæls	Spejlskæls
 Spejlsøen	Spejlsyen
@@ -23845,6 +23874,7 @@ Spirits	Spirits
 Spiritus	Spiritus
 Spirsten	Spirsten
 Spis	Spis
+Spisekammer	Spijskammer
 Spiser	Spijser
 Spises	Spijses
 Spisesalen	Spijssalen
@@ -24787,6 +24817,7 @@ Strømtotem	Strømtotem
 Studenterblanding	Stuwdenterblajing
 Studerekammer	Stuwderekammer
 Studereværelse	Studerewærelse
+Studerum	Studeruwm
 Studie	Stuwdie
 Studier	Stuwier
 Studio	Studio
@@ -25384,6 +25415,7 @@ Søkadettens	Sykadettens
 Søkam	Sykam
 Søkort	Sykort
 Søkrokodillehudsvest	Søkrokodillehudswest
+Søkrybermos	Søkrybermos
 Søkryblermos	Søkryblermos
 Sølv	Søl
 Sølvagtige	Sølwagti
@@ -26546,6 +26578,7 @@ Tortheldrins	Towrtheldrins
 Tortur	Towrtur
 Tortured	Tortured
 Torturerende	Towrtureri
+Torv	Torw
 Torwas	Towrwas
 Tosse	Tos
 Tot	Tot
@@ -26666,6 +26699,7 @@ Triangel	Triangel
 Triangulationssamophlange	Triangulationssamophlange
 Trias	Trias
 Tribe	Tribe
+Tribunal	Tribunal
 Tribunalkappe	Tribunalkappe
 Tribut	Tribut
 Tribute	Tribute
@@ -27243,6 +27277,7 @@ Tømmergabs	Tømmergabs
 Tømmerhuggerreb	Tømmerhuggerreb
 Tømmerhuggervams	Tømmerhuggerwams
 Tømmerkløver	Tømmerkløwer
+Tømmerlejr	Tymmerlejr
 Tømmerling	Tømmerling
 Tømmermester	Tømmermester
 Tømmerslæbere	Tømmerslæbere
@@ -27429,6 +27464,7 @@ Udhvilet	Uwhwilet
 Udkigsmand	Uwtjigsmaj
 Udkigsmandens	Uwkigsmajens
 Udkigsmands	Uwkigsmajs
+Udkigspunkt	Uwtjigspunkt
 Udklang	Uwklang
 Udklip	Uwklip
 Udklipsholder	Uwklipsholder
@@ -28585,6 +28621,7 @@ Videresendt	Wideresæntj
 Vidunderligt	Widujerli
 Vidundermagikerens	Widujermajikerens
 Vidunderværket	Widujerwærket
+Vidunderværkstedet	Widujerwærkstedet
 Vielsesring	Wielsesring
 Viewing	Viewing
 Vig	Wig
@@ -45091,6 +45128,9 @@ zzOldLammet	zzOldLammet
 Ærkeangrebsbue	Ærkeangrebsbue
 Ærkebiskoppens	Ærkebiskoppens
 Ærkelystalisman	Ærkelystalisman
+Ærkemager	Ærkemajer
+Ærkemageren	Ærkemajeren
+Ærkemagerens	Ærkemajerens
 Ærkemagiker	Ærkemajiker
 Ærkemagikerbælte	Ærkemajikerbælte
 Ærkemagikeren	Ærkemajikeren
@@ -45347,6 +45387,7 @@ zzOldLammet	zzOldLammet
 ærestalenter	ærstalenter
 æret	ært
 æretalenter	ærtalenter
+ærkemager	ærkemajer
 ærkemagiker	ærkemajiker
 ærniveau	ærniweau
 ærniveauer	ærniweauer

@@ -16,8 +16,10 @@ Locales/Places_daDK.lua
 Locales/Titles_daDK.lua
 Locales/Npcs_daDK.lua
 Locales/Objects_daDK.lua
+Locales/Quests_daDK.lua
 Locales/Vendelbo.lua
 Locales/VendelboWords.lua
+Locales/Coverage.lua
 Locales/Dialect.lua
 Windows/GameMenu.lua
 Windows/CharacterStats.lua
@@ -25,6 +27,7 @@ Windows/CharacterPages.lua
 Windows/CharacterLevel.lua
 Windows/UnitTooltip.lua
 Windows/Suggest.lua
+Windows/Options.lua
 Windows/MicroMenu.lua
 Windows/ItemTooltip.lua
 Windows/SpellTooltip.lua
@@ -43,6 +46,7 @@ Windows/QuestLog.lua
 Windows/TrainerFrame.lua
 Windows/TradeFrame.lua
 Windows/Places.lua
+Windows/Quest.lua
 Windows/Minimap.lua
 Windows/Communities.lua
 Windows/Currency.lua

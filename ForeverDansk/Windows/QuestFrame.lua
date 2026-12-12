@@ -6,7 +6,7 @@ local KEYS = {
   "REWARD_ITEMS", "REWARD_TITLE", "EXPERIENCE_COLON", "QUEST_DESCRIPTION", "QUEST_OBJECTIVES", "LEARN_SPELL_OBJECTIVE",
 }
 
--- The quest and gossip windows' buttons and headers; quest text itself stays English.
+-- The quest and gossip windows' buttons and headers; quest text is in Windows/Quest.lua.
 ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
   local map = ns.lookup(KEYS)
   local function translate(region)

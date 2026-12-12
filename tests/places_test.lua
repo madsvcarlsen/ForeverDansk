@@ -24,6 +24,13 @@ mapName.text = "Westfall|cffffff00 (10-20)|r"
 mapLabel:EvaluateLabels()
 assert(mapName.text == "Vesterfald|cffffff00 (10-20)|r", mapName.text)
 print("ok places")
-assert(ns.flightName("Southshore, Hillsbrad") == "Sønderstrand, Hillsbrad", tostring(ns.flightName("Southshore, Hillsbrad")))
+assert(ns.flightName("Southshore, Hillsbrad") == "Sønderstrand, Bakkebred", tostring(ns.flightName("Southshore, Hillsbrad")))
 assert(ns.flightName("Ironforge, Dun Morogh") == "Jernsmedje, Dun Morogh", tostring(ns.flightName("Ironforge, Dun Morogh")))
 assert(ns.flightName("Nowhere, Noplace") == nil, "an unknown flight point stays English")
+function GetMinimapZoneText() return "Ironforge" end
+local alt = false
+function IsAltKeyDown() return alt end
+alt = true; client.lastEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
+assert(MinimapZoneText.text == "Ironforge", MinimapZoneText.text)
+alt = false; client.lastEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
+assert(MinimapZoneText.text == "Jernsmedje", MinimapZoneText.text)

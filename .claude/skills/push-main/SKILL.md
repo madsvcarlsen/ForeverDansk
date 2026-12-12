@@ -10,7 +10,7 @@ ForeverDansk takes finished work straight on main, without a PR, by the user's c
 1. `git fetch`, then rebase the work onto `origin/main`.
 2. Run `make check`. Every test passes before the next step.
 3. Refresh the coverage numbers:
-   - `make -s report > COVERAGE.txt`
+   - `make -s report > COVERAGE.txt`, then `python3 -I tools/spells.py coverage COVERAGE.txt > ForeverDansk/Locales/Coverage.lua` for the options page.
    - In `README.md`, replace the table between `<!-- coverage -->` and `<!-- /coverage -->` with the `TOTAL`, `Client data`, `Server text`, `GlobalStrings in a hooked window` and `Vendelbomål` lines from the top of `COVERAGE.txt`: translated, total and percent.
    - When the report stops because a source file does not match its manifest, ask the user before running a `fetch` step: a new source changes the totals.
 4. Commit with a message that states what changed.
