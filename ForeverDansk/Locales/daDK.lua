@@ -319,7 +319,7 @@ L.GUILD_AND_COMMUNITIES = { en = "Guild & Communities", da = "Laug & Fællesskab
 L.LOOKINGFORGUILD = { en = "Guild Finder", da = "Laugssøgning" }
 L.DUNGEONS_BUTTON = { en = "Group Finder", da = "Gruppesøgning" }
 L.COLLECTIONS = { en = "Account Collections", da = "Kontosamlinger" }
-L.ENCOUNTER_JOURNAL = { en = "Dungeon Journal", da = "Fangehulsdagbog" }
+L.ENCOUNTER_JOURNAL = { en = "Dungeon Journal", da = "Dungeondagbog" }
 L.ADVENTURE_JOURNAL = { en = "Adventure Guide", da = "Eventyrguide" }
 L.LEGACY_BUTTON = { en = "Legacy", da = "Arv" }
 L.SOCIAL_BUTTON = { en = "Social", da = "Venner" }
@@ -948,7 +948,7 @@ L.TRACKER_ALL_OBJECTIVES = { en = "All Objectives", da = "Alle Mål" }
 L.TRACKER_HEADER_QUESTS = { en = "Quests", da = "Hverv" }
 L.TRACKER_HEADER_ACHIEVEMENTS = { en = "Achievements", da = "Bedrifter" }
 L.TRACKER_HEADER_OBJECTIVE = { en = "Objectives", da = "Mål" }
-L.TRACKER_HEADER_DUNGEON = { en = "Dungeon", da = "Fangehul" }
+L.TRACKER_HEADER_DUNGEON = { en = "Dungeon", da = "Dungeon" }
 L.TRACKER_HEADER_BONUS_OBJECTIVES = { en = "Bonus Objectives", da = "Bonusmål" }
 
 -- Professions window: book page (K)
@@ -2457,7 +2457,7 @@ L.CHANNELS = { en = "Channels", da = "Kanaler", by = "claude-haiku-5-5" }
 L.ATTACK_POWER = { en = "Power", da = "Kraft", by = "claude-haiku-5-5" }
 L.TABARDVENDORALREADYSETGREETING = { en = "You already have a tabard, but feel free to browse.", da = "Du har allerede en tabard, men du er velkommen til at se dig om.", by = "claude-haiku-5-5" }
 L.ERR_TRADE_TARGET_DEAD = { en = "You can't trade with dead players.", da = "Du kan ikke bytte med døde spillere.", by = "claude-haiku-5-5" }
-L.BUG_CATEGORY3 = { en = "Dungeons", da = "Fangehuller", by = "claude-haiku-5-5" }
+L.BUG_CATEGORY3 = { en = "Dungeons", da = "Dungeons", by = "madsvcarlsen" }
 L.BUG_CATEGORY7 = { en = "Monsters - Placement", da = "Monstre - placering", by = "claude-haiku-5-5" }
 L.TUTORIAL_TITLE26 = { en = "Rested", da = "Udhvilet", by = "claude-haiku-5-5" }
 L.TUTORIAL_TITLE27 = { en = "Fatigue", da = "Træthed", by = "claude-haiku-5-5" }
@@ -4890,7 +4890,7 @@ L.SHOW_IGNORE_LIST = { en = "Show Ignore List", da = "Vis ignoreringsliste", by 
 L.SHOW_FRIENDS_LIST = { en = "Show Friends List", da = "Vis venneliste", by = "claude-haiku-5-5" }
 L.FILTER = { en = "Filter", da = "Filter", by = "claude-haiku-5-5" }
 L.DUEL_COUNTDOWN = { en = "Duel starting: %d", da = "Duel begynder: %d", by = "claude-haiku-5-5" }
-L.TUTORIAL46 = { en = "You have joined a raid group: a group with an increased limit of 40 members, though usually 10 or 25. Raid groups are necessary to enter the most challenging dungeons or to defeat the most powerful enemies, typically at high level.|n|n|cffff2020While in a raid group, you will not earn credit towards most quests. To leave a raid group, Right Click on your character portrait and select Leave party.|r", da = "Du er blevet medlem af en togtgruppe: en gruppe med en øget grænse på 40 medlemmer, selvom den normalt er 10 eller 25. Togtgrupper er nødvendige for at komme ind i de mest udfordrende fangehuller eller besejre de stærkeste fjender, typisk på høj niveau.|n|n|cffff2020Mens du er i en togtgruppe, får du ikke kredit for de fleste hverv. For at forlade en togtgruppe skal du højreklikke på dit karakterportræt og vælge Forlad gruppe.|r", by = "claude-haiku-5-5" }
+L.TUTORIAL46 = { en = "You have joined a raid group: a group with an increased limit of 40 members, though usually 10 or 25. Raid groups are necessary to enter the most challenging dungeons or to defeat the most powerful enemies, typically at high level.|n|n|cffff2020While in a raid group, you will not earn credit towards most quests. To leave a raid group, Right Click on your character portrait and select Leave party.|r", da = "Du er blevet medlem af en togtgruppe: en gruppe med en øget grænse på 40 medlemmer, selvom den normalt er 10 eller 25. Togtgrupper er nødvendige for at komme ind i de mest udfordrende dungeons eller besejre de stærkeste fjender, typisk på høj niveau.|n|n|cffff2020Mens du er i en togtgruppe, får du ikke kredit for de fleste hverv. For at forlade en togtgruppe skal du højreklikke på dit karakterportræt og vælge Forlad gruppe.|r", by = "madsvcarlsen" }
 L.TUTORIAL_TITLE46 = { en = "Raid Groups", da = "Togtgrupper", by = "claude-haiku-5-5" }
 L.VOICEMACRO_LABEL_AID1 = { en = "aid", da = "Hjælp", by = "claude-haiku-5-5" }
 L.VOICEMACRO_LABEL_HELP1 = { en = "helpme", da = "Hjælp mig", by = "claude-haiku-5-5" }
@@ -5434,11 +5434,11 @@ L.ERR_RAID_LEADER_READY_CHECK_START_S = { en = "%s has initiated a ready check."
 L.ERR_READY_CHECK_IN_PROGRESS = { en = "You are already running a ready check", da = "Du har allerede et parathedstjek i gang.", by = "claude-haiku-5-5" }
 L.BINDING_NAME_MOVEANDSTEER = { en = "Move and Steer", da = "Bevæg og styr", by = "claude-haiku-5-5" }
 L.ERR_INTERNAL_BAG_ERROR = { en = "Internal Bag Error", da = "Intern taskefejl", by = "claude-haiku-5-5" }
-L.ERR_DUNGEON_DIFFICULTY_FAILED = { en = "Unable to change Dungeon Difficulty", da = "Kan ikke ændre fangehulets sværhedsgrad", by = "claude-haiku-5-5" }
+L.ERR_DUNGEON_DIFFICULTY_FAILED = { en = "Unable to change Dungeon Difficulty", da = "Kan ikke ændre dungeonens sværhedsgrad", by = "madsvcarlsen" }
 L.DUNGEON_DIFFICULTY1 = { en = "5 Player", da = "5 spillere", by = "claude-haiku-5-5" }
 L.DUNGEON_DIFFICULTY2 = { en = "5 Player (Heroic)", da = "5 spillere (heroisk)", by = "claude-haiku-5-5" }
 L.DUNGEON_DIFFICULTY3 = { en = "Epic (Unused)", da = "Episk (ubrugt)", by = "claude-haiku-5-5" }
-L.ERR_DUNGEON_DIFFICULTY_CHANGED_S = { en = "Dungeon Difficulty set to %s.", da = "Fangehulets sværhedsgrad er sat til %s.", by = "claude-haiku-5-5" }
+L.ERR_DUNGEON_DIFFICULTY_CHANGED_S = { en = "Dungeon Difficulty set to %s.", da = "Dungeonens sværhedsgrad er sat til %s.", by = "madsvcarlsen" }
 L.SHOW_TARGET_OF_TARGET_TEXT = { en = "Target of Target", da = "Mål for mål", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_SHOW_TARGET_OF_TARGET = { en = "Toggles the display of the target of your target.", da = "Slår visning af dit måls mål til og fra.", by = "claude-haiku-5-5" }
 L.RAID_AND_PARTY = { en = "Raid & Party", da = "Togt & Gruppe", by = "claude-haiku-5-5" }
@@ -5480,7 +5480,7 @@ L.GMSURVEYRATING3 = { en = "Average", da = "Middel", by = "claude-haiku-5-5" }
 L.GMSURVEYRATING4 = { en = "Good", da = "God", by = "claude-haiku-5-5" }
 L.GMSURVEYRATING5 = { en = "Excellent", da = "Fremragende", by = "claude-haiku-5-5" }
 L.DEATH_RELEASE_NOTIMER = { en = "You have died. Release to the nearest graveyard?", da = "Du er død. Frigør din ånd til den nærmeste kirkegård?", by = "claude-haiku-5-5" }
-L.DUNGEON_DIFFICULTY = { en = "Dungeon Difficulty", da = "Fangehulssværhedsgrad", by = "claude-haiku-5-5" }
+L.DUNGEON_DIFFICULTY = { en = "Dungeon Difficulty", da = "Dungeonsværhedsgrad", by = "madsvcarlsen" }
 L.TRANSFER_ABORT_ZONE_IN_COMBAT = { en = "Unable to zone in while an encounter is in progress.", da = "Kan ikke gå ind i zonen, mens en kamp er i gang.", by = "claude-haiku-5-5" }
 L.HEALTH_LOW = { en = "Health Low", da = "Lavt liv", by = "claude-haiku-5-5" }
 L.MANA_LOW = { en = "Mana Low", da = "Lav Mana", by = "claude-haiku-5-5" }
@@ -5598,7 +5598,7 @@ L.ERR_NOT_IN_BATTLEGROUND = { en = "You are not in a battleground", da = "Du er 
 L.CHAT_MSG_FILTERED = { en = "Chat Filtered Message", da = "Filtreret chatbesked", by = "claude-haiku-5-5" }
 L.EMOTE171_CMD1 = { en = "/mountspecial", da = "/mountspecial", by = "claude-haiku-5-5" }
 L.ABANDON_QUEST_CONFIRM_WITH_ITEMS = { en = "Abandon \\\"%s\\\", destroying %s?", da = "Opgiv \\\"%s\\\" og ødelæg %s?", by = "claude-haiku-5-5" }
-L.LFG_TYPE_DUNGEON = { en = "Dungeon", da = "Fangehul", by = "claude-haiku-5-5" }
+L.LFG_TYPE_DUNGEON = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.LFG_TYPE_QUEST = { en = "Quest (Group)", da = "Hverv (gruppe)", by = "claude-haiku-5-5" }
 L.LFG_TYPE_RAID = { en = "Raid", da = "Togt", by = "claude-haiku-5-5" }
 L.LFG_TYPE_BATTLEGROUND = { en = "Battleground", da = "Slagmark", by = "claude-haiku-5-5" }
@@ -5770,16 +5770,16 @@ L.LEAVE_BATTLEGROUND = { en = "Leave Battleground", da = "Forlad slagmark", by =
 L.LEAVE_ARENA = { en = "Leave Arena", da = "Forlad arena", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_ENABLE_BGSOUND = { en = "Enable to allow sounds to play even when World of Warcraft is in the background.", da = "Aktiver for at tillade lyde, også når World of Warcraft kører i baggrunden.", by = "claude-haiku-5-5" }
 L.ENABLE_BGSOUND = { en = "Sound in Background", da = "Lyd i baggrunden", by = "claude-haiku-5-5" }
-L.LOOKING_FOR_GROUP_TEXT = { en = "Let other players know what dungeon, raid, quest, or zone you are interested in.", da = "Lad andre spillere vide, hvilket fangehul, togt, quest eller zone du er interesseret i.", by = "claude-haiku-5-5" }
+L.LOOKING_FOR_GROUP_TEXT = { en = "Let other players know what dungeon, raid, quest, or zone you are interested in.", da = "Lad andre spillere vide, hvilken dungeon, togt, quest eller zone du er interesseret i.", by = "madsvcarlsen" }
 L.LOOKING_FOR_MORE = { en = "Looking For More", da = "Søger flere", by = "claude-haiku-5-5" }
-L.LOOKING_FOR_MORE_TEXT = { en = "Find additional group members for a dungeon, raid, quest, or zone.", da = "Find flere gruppemedlemmer til et fangehul, togt, quest eller zone.", by = "claude-haiku-5-5" }
+L.LOOKING_FOR_MORE_TEXT = { en = "Find additional group members for a dungeon, raid, quest, or zone.", da = "Find flere gruppemedlemmer til en dungeon, togt, quest eller zone.", by = "madsvcarlsen" }
 L.LOOK_FOR_GROUP = { en = "Look For Group", da = "Søg gruppe", by = "claude-haiku-5-5" }
 L.LOOK_FOR_MORE = { en = "Look For More", da = "Søg flere", by = "claude-haiku-5-5" }
 L.JOIN = { en = "Join", da = "Tilslut", by = "claude-haiku-5-5" }
 L.NEWBIE_TOOLTIP_LFMTAB = { en = "Click here to look for members to add to your existing group.", da = "Klik her for at finde medlemmer, der kan tilføjes til din eksisterende gruppe.", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLELFGPARENT = { en = "Toggle Dungeon Finder Frame", da = "Skift fangehusfinder", by = "claude-haiku-5-5" }
 L.LFG_BUTTON = { en = "Looking For Group/Looking For More", da = "Søger gruppe/Søger flere", by = "claude-haiku-5-5" }
-L.NEWBIE_TOOLTIP_LFGPARENT = { en = "A tool to find a group to complete a dungeon.", da = "Et værktøj til at finde en gruppe, der kan gennemføre et fangehul.", by = "claude-haiku-5-5" }
+L.NEWBIE_TOOLTIP_LFGPARENT = { en = "A tool to find a group to complete a dungeon.", da = "Et værktøj til at finde en gruppe, der kan gennemføre en dungeon.", by = "madsvcarlsen" }
 L.LOOKING_FOR_GROUP_LABEL = { en = "I'm looking for a group for:", da = "Jeg søger en gruppe til:", by = "claude-haiku-5-5" }
 L.LOOKING_FOR_GROUP_LABEL2 = { en = "I'm also looking for a group for:", da = "Jeg søger også en gruppe til:", by = "claude-haiku-5-5" }
 L.ERR_LFG_LEADER_IS_LFM_S = { en = "You can't do that while %s is looking for more members.", da = "Du kan ikke gøre det, mens %s leder efter flere medlemmer.", by = "claude-haiku-5-5" }
@@ -5881,12 +5881,12 @@ L.BENCHMARK_TAXI_TOTAL_TIME = { en = "Total time %.3f seconds", da = "Samlet tid
 L.BENCHMARK_TAXI_MIN_FPS = { en = "Minimum FPS %.3f", da = "Minimal FPS %.3f", by = "claude-haiku-5-5" }
 L.BENCHMARK_TAXI_MAX_FPS = { en = "Maximum FPS %.3f", da = "Maksimal FPS %.3f", by = "claude-haiku-5-5" }
 L.BENCHMARK_TAXI_AVERAGE_FPS = { en = "Average FPS %.3f", da = "Gennemsnitlig FPS %.3f", by = "claude-haiku-5-5" }
-L.AUTO_ADD_TOOLTIP = { en = "Automatically add members to your group. Only works for dungeons.", da = "Tilføj automatisk medlemmer til din gruppe. Virker kun i fangehuller.", by = "claude-haiku-5-5" }
+L.AUTO_ADD_TOOLTIP = { en = "Automatically add members to your group. Only works for dungeons.", da = "Tilføj automatisk medlemmer til din gruppe. Virker kun i dungeons.", by = "madsvcarlsen" }
 L.KBASE_TOP_ISSUES = { en = "Top Issues", da = "Hyppige problemer", by = "claude-haiku-5-5" }
 L.KBASE_SEARCH_RESULTS = { en = "Search Results", da = "Søgeresultater", by = "claude-haiku-5-5" }
 L.PREVIOUS = { en = "Previous", da = "Forrige", by = "claude-haiku-5-5" }
 L.KBASE_ARTICLE_COUNT = { en = "%d - %d of %d articles", da = "%d - %d af %d artikler", by = "claude-haiku-5-5" }
-L.AUTO_JOIN_TOOLTIP = { en = "Automatically places you in a group that matches your criteria. Only works for dungeons.", da = "Placerer dig automatisk i en gruppe, der passer til dine kriterier. Virker kun i fangehuller.", by = "claude-haiku-5-5" }
+L.AUTO_JOIN_TOOLTIP = { en = "Automatically places you in a group that matches your criteria. Only works for dungeons.", da = "Placerer dig automatisk i en gruppe, der passer til dine kriterier. Virker kun i dungeons.", by = "madsvcarlsen" }
 L.CATEGORY = { en = "Category", da = "Kategori", by = "claude-haiku-5-5" }
 L.SUBCATEGORY = { en = "Subcategory", da = "Underkategori", by = "claude-haiku-5-5" }
 L.KBASE_DEFAULT_SEARCH_TEXT = { en = "Type your keywords here.", da = "Skriv dine søgeord her.", by = "claude-haiku-5-5" }
@@ -5950,8 +5950,8 @@ L.SLASH_STOPATTACK1 = { en = "/stopattack", da = "/stopattack", by = "claude-hai
 L.SLASH_STOPATTACK2 = { en = "/stopattack", da = "/stopattack", by = "claude-haiku-5-5" }
 L.SLASH_CANCELAURA1 = { en = "/cancelaura", da = "/cancelaura", by = "claude-haiku-5-5" }
 L.SLASH_CANCELAURA2 = { en = "/cancelaura", da = "/cancelaura", by = "claude-haiku-5-5" }
-L.TUTORIAL_TITLE51 = { en = "Dungeon Finder", da = "Fangehulsfinder", by = "claude-haiku-5-5" }
-L.TUTORIAL51 = { en = "You can enter dungeons or find groups for dungeons by using the |cffffd200Dungeon Finder|r. The Dungeon Finder is accessed from the eye button near the middle of your action bar.", da = "Du kan gå ind i fangehuller eller finde grupper til fangehuller ved at bruge |cffffd200Fangehulsfinderen|r. Fangehulsfinderen åbnes via øjenknappen nær midten af din handlingsbjælke.", by = "claude-haiku-5-5" }
+L.TUTORIAL_TITLE51 = { en = "Dungeon Finder", da = "Dungeonfinder", by = "madsvcarlsen" }
+L.TUTORIAL51 = { en = "You can enter dungeons or find groups for dungeons by using the |cffffd200Dungeon Finder|r. The Dungeon Finder is accessed from the eye button near the middle of your action bar.", da = "Du kan gå ind i dungeons eller finde grupper til dungeons ved at bruge |cffffd200Dungeonfinder|r. Dungeonfinder åbnes via øjenknappen nær midten af din handlingsbjælke.", by = "madsvcarlsen" }
 L.PAPERDOLL_SELECT_TITLE = { en = "Select a Title", da = "Vælg en titel", by = "claude-haiku-5-5" }
 L.HONOR_TODAY = { en = "Today", da = "I dag", by = "claude-haiku-5-5" }
 L.PVP_LABEL_HONOR = { en = "HONOR:", da = "ÆRE:", by = "claude-haiku-5-5" }
@@ -6014,7 +6014,7 @@ L.SLASH_PET_AUTOCASTOFF1 = { en = "/petautocastoff", da = "/petautocastoff", by 
 L.SLASH_PET_AUTOCASTOFF2 = { en = "/petautocastoff", da = "/petautocastoff", by = "claude-haiku-5-5" }
 L.ADDMEMBER_TEAM = { en = "Add Member", da = "Tilføj medlem", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_LONG_RANGE_NAMEPLATE = { en = "Turning this option on will increase the range at which name plates appear.", da = "Når denne indstilling er slået til, øges afstanden, hvor navneskilte vises.", by = "claude-haiku-5-5" }
-L.LFG_TYPE_HEROIC_DUNGEON = { en = "Heroic Dungeon", da = "Heroisk fangehul", by = "claude-haiku-5-5" }
+L.LFG_TYPE_HEROIC_DUNGEON = { en = "Heroic Dungeon", da = "Heroisk dungeon", by = "madsvcarlsen" }
 L.ENABLE = { en = "Enable", da = "Aktiver", by = "claude-haiku-5-5" }
 L.SLASH_CLICK1 = { en = "/click", da = "/click", by = "claude-haiku-5-5" }
 L.SLASH_CLICK2 = { en = "/click", da = "/click", by = "claude-haiku-5-5" }
@@ -6288,7 +6288,7 @@ L.CALENDAR_REPEAT_WEEKLY = { en = "Weekly", da = "Ugentlig", by = "claude-haiku-
 L.CALENDAR_REPEAT_BIWEEKLY = { en = "Biweekly", da = "To-ugentlig", by = "claude-haiku-5-5" }
 L.CALENDAR_REPEAT_MONTHLY = { en = "Monthly", da = "Månedlig", by = "claude-haiku-5-5" }
 L.CALENDAR_TYPE_RAID = { en = "Raid", da = "Togt", by = "claude-haiku-5-5" }
-L.CALENDAR_TYPE_DUNGEON = { en = "Dungeon", da = "Fangehul", by = "claude-haiku-5-5" }
+L.CALENDAR_TYPE_DUNGEON = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.CALENDAR_TYPE_PVP = { en = "PvP", da = "PvP", by = "claude-haiku-5-5" }
 L.CALENDAR_TYPE_MEETING = { en = "Meeting", da = "Møde", by = "claude-haiku-5-5" }
 L.CALENDAR_TYPE_OTHER = { en = "Other", da = "Andet", by = "claude-haiku-5-5" }
@@ -7502,7 +7502,7 @@ L.CALENDAR_MASSINVITE_GUILD_HELP = { en = "Invite guild or community members who
 L.CALENDAR_DECLINE_INVITATION = { en = "Decline Invitation", da = "Afvis invitation", by = "claude-haiku-5-5" }
 L.CALENDAR_DELETE_EVENT = { en = "Delete", da = "Slet", by = "claude-haiku-5-5" }
 L.CALENDAR_DELETE_EVENT_CONFIRM = { en = "Are you sure you want to delete this event?", da = "Er du sikker på, at du vil slette denne begivenhed?", by = "claude-haiku-5-5" }
-L.CALENDAR_TEXTURE_PICKER_TITLE_DUNGEON = { en = "Select a Dungeon", da = "Vælg et fangehul", by = "claude-haiku-5-5" }
+L.CALENDAR_TEXTURE_PICKER_TITLE_DUNGEON = { en = "Select a Dungeon", da = "Vælg en dungeon", by = "madsvcarlsen" }
 L.CALENDAR_EDIT_EVENT = { en = "Edit Event", da = "Redigér begivenhed", by = "claude-haiku-5-5" }
 L.CALENDAR_EVENT_DESCRIPTION = { en = "Description", da = "Beskrivelse", by = "claude-haiku-5-5" }
 L.CALENDAR_EVENT_PICKER_TITLE = { en = "Select an Event", da = "Vælg en begivenhed", by = "claude-haiku-5-5" }
@@ -8427,10 +8427,10 @@ L.ITEM_MOD_POWER_REGEN6_SHORT = { en = "Runic Power Per 5 Sec.", da = "Runekraft
 L.ITEM_MOD_HEALTH_REGEN_SHORT = { en = "Health Per 5 Sec.", da = "Liv pr. 5 sek.", by = "claude-haiku-5-5" }
 L.ITEM_MOD_MELEE_ATTACK_POWER_SHORT = { en = "Melee Attack Power", da = "Angrebskraft i nærkamp", by = "claude-haiku-5-5" }
 L.ITEM_DELTA_DESCRIPTION = { en = "If you replace this item, the following stat changes will occur:", da = "Hvis du erstatter denne genstand, sker følgende ændringer i egenskaberne:", by = "claude-haiku-5-5" }
-L.LFG_TYPE_ANY_DUNGEON = { en = "Any Dungeon", da = "Ethvert fangehul", by = "claude-haiku-5-5" }
-L.LFG_TYPE_ANY_HEROIC_DUNGEON = { en = "Any Heroic Dungeon", da = "Ethvert heroisk fangehul", by = "claude-haiku-5-5" }
-L.LFG_TYPE_DAILY_DUNGEON = { en = "Daily Dungeon", da = "Dagligt fangehul", by = "claude-haiku-5-5" }
-L.LFG_TYPE_DAILY_HEROIC_DUNGEON = { en = "Daily Heroic Dungeon", da = "Dagligt heroisk fangehul", by = "claude-haiku-5-5" }
+L.LFG_TYPE_ANY_DUNGEON = { en = "Any Dungeon", da = "Ethvert dungeon", by = "madsvcarlsen" }
+L.LFG_TYPE_ANY_HEROIC_DUNGEON = { en = "Any Heroic Dungeon", da = "Ethvert heroisk dungeon", by = "madsvcarlsen" }
+L.LFG_TYPE_DAILY_DUNGEON = { en = "Daily Dungeon", da = "Dagligt dungeon", by = "madsvcarlsen" }
+L.LFG_TYPE_DAILY_HEROIC_DUNGEON = { en = "Daily Heroic Dungeon", da = "Dagligt heroisk dungeon", by = "madsvcarlsen" }
 L.QUEST_DETAILS = { en = "Quest Details", da = "Hvervdetaljer", by = "claude-haiku-5-5" }
 L.NEWBIE_TOOLTIP_TRACKQUEST = { en = "Add or remove the selected quest from your quest watch list. You can click on a quest in your quest watch list to see the details of that quest.", da = "Tilføj eller fjern det valgte hverv fra din hvervoversigt. Du kan klikke på et hverv i din hvervoversigt for at se detaljerne for hvervet.", by = "claude-haiku-5-5" }
 L.ERR_MULTI_CAST_ACTION_TOTEM_S = { en = "Only %s spells can go in that slot.", da = "Kun %s-trolddomme kan placeres i den plads.", by = "claude-haiku-5-5" }
@@ -8653,7 +8653,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_81 = { en = "You've already sent in the Gasbot and d
 L.SPELL_FAILED_ROCKET_PACK = { en = "You're too far away from Zafod's Transponster! The rocket pack won't fire.", da = "Du er for langt væk fra Zafod's Transponster! Raketrygsækken affyres ikke.", by = "claude-haiku-5-5" }
 L.POWER_TYPE_OOZE = { en = "Ooze", da = "Slam", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_82 = { en = "This goblin is all partied out!", da = "Denne goblin har fået nok af festen!", by = "claude-haiku-5-5" }
-L.LFG_TYPE_RANDOM_DUNGEON = { en = "Random Dungeon", da = "Tilfældigt fangehul", by = "claude-haiku-5-5" }
+L.LFG_TYPE_RANDOM_DUNGEON = { en = "Random Dungeon", da = "Tilfældigt dungeon", by = "madsvcarlsen" }
 L.EMOTE452_CMD1 = { en = "/yw", da = "/yw", by = "claude-haiku-5-5" }
 L.EMOTE452_CMD2 = { en = "/yw", da = "/yw", by = "claude-haiku-5-5" }
 L.LOOT_ROLL_YOU_WON_NO_SPAM_DE = { en = "|HlootHistory:%d|h[Loot]|h: You (Disenchant - %d) Won: %s", da = "|HlootHistory:%d|h[Udbytte]|h: Du (Affortryl - %d) vandt: %s", by = "claude-haiku-5-5" }
@@ -8668,8 +8668,8 @@ L.REWARD_REPUTATION_TEXT = { en = "Reputation awards:", da = "Omdømmebelønning
 L.LOOT_ROLL_DISENCHANT_SELF = { en = "|HlootHistory:%d|h[Loot]|h: You have selected Disenchant for: %s", da = "|HlootHistory:%d|h[Udbytte]|h: Du har valgt Affortryl for: %s", by = "claude-haiku-5-5" }
 L.LOOT_ROLL_DISENCHANT = { en = "%s has selected Disenchant for: %s", da = "%s har valgt Affortryl for: %s", by = "claude-haiku-5-5" }
 L.YOUR_ROLE = { en = "Your Role", da = "Din rolle", by = "claude-haiku-5-5" }
-L.ENTER_DUNGEON = { en = "Enter Dungeon", da = "Gå ind i fangehul", by = "claude-haiku-5-5" }
-L.LOOKING_FOR_DUNGEON = { en = "Dungeon Finder", da = "Fangehulssøgeren", by = "claude-haiku-5-5" }
+L.ENTER_DUNGEON = { en = "Enter Dungeon", da = "Gå ind i dungeon", by = "madsvcarlsen" }
+L.LOOKING_FOR_DUNGEON = { en = "Dungeon Finder", da = "Dungeonfinderen", by = "madsvcarlsen" }
 L.RANDOM_DUNGEON_IS_READY = { en = "Your Random Dungeon group is ready!", da = "Din gruppe til tilfældig instans er klar!", by = "claude-haiku-5-5" }
 L.ERR_RAID_DISALLOWED_BY_LEVEL = { en = "Character too low level for raid.", da = "Figuren er for lavt niveau til et togt.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_84 = { en = "You may not bite other vampires.", da = "Du må ikke bide andre vampyrer.", by = "claude-haiku-5-5" }
@@ -8678,21 +8678,21 @@ L.LFD_REWARDS = { en = "Rewards", da = "Belønninger", by = "claude-haiku-5-5" }
 L.SPECIFIC_DUNGEON_IS_READY = { en = "A group has been formed for:", da = "En gruppe er dannet til:", by = "claude-haiku-5-5" }
 L.BOSSES_KILLED = { en = "%d/%d Bosses Defeated", da = "%d/%d bosser besejret", by = "claude-haiku-5-5" }
 L.CHOOSE_YOUR_DUNGEON = { en = "Type:", da = "Type:", by = "claude-haiku-5-5" }
-L.LFD_RANDOM_EXPLANATION = { en = "Using the Dungeon Finder to do a Random Dungeon will earn you extra rewards.", da = "Når du bruger Fangehulssøgeren til et tilfældigt fangehul, får du ekstra belønninger.", by = "claude-haiku-5-5" }
-L.LFD_RANDOM_REWARD_EXPLANATION1 = { en = "The first seven random dungeons of this tier that you complete each week will earn you:", da = "De første syv tilfældige fangehuller på dette niveau, som du gennemfører hver uge, giver dig:", by = "claude-haiku-5-5" }
+L.LFD_RANDOM_EXPLANATION = { en = "Using the Dungeon Finder to do a Random Dungeon will earn you extra rewards.", da = "Når du bruger Dungeonfinderen til et tilfældigt dungeon, får du ekstra belønninger.", by = "madsvcarlsen" }
+L.LFD_RANDOM_REWARD_EXPLANATION1 = { en = "The first seven random dungeons of this tier that you complete each week will earn you:", da = "De første syv tilfældige dungeons på dette niveau, som du gennemfører hver uge, giver dig:", by = "madsvcarlsen" }
 L.LFD_RANDOM_REWARD_PUG_EXPLANATION = { en = "You will also receive the following rewards. They scale with the number of random players included in your group:", da = "Du modtager også følgende belønninger. De stiger med antallet af tilfældige spillere i din gruppe:", by = "claude-haiku-5-5" }
 L.MONEY_COLON = { en = "Money:", da = "Penge:", by = "claude-haiku-5-5" }
 L.CONFIRM_YOUR_ROLE = { en = "Confirm your role:", da = "Bekræft din rolle:", by = "claude-haiku-5-5" }
 L.QUEUED_FOR = { en = "Queued for %s", da = "I kø til %s", by = "claude-haiku-5-5" }
-L.A_RANDOM_DUNGEON = { en = "a Random Dungeon", da = "et tilfældigt fangehul", by = "claude-haiku-5-5" }
-L.MULTIPLE_DUNGEONS = { en = "Multiple Dungeons", da = "Flere Fangehuller", by = "claude-haiku-5-5" }
+L.A_RANDOM_DUNGEON = { en = "a Random Dungeon", da = "et tilfældigt dungeon", by = "madsvcarlsen" }
+L.MULTIPLE_DUNGEONS = { en = "Multiple Dungeons", da = "Flere Dungeons", by = "madsvcarlsen" }
 L.HEROIC_PREFIX = { en = "Heroic: %s", da = "Heroisk: %s", by = "claude-haiku-5-5" }
 L.QUEUED_FOR_SHORT = { en = "Queued for:", da = "I kø til:", by = "claude-haiku-5-5" }
 L.ASSEMBLING_GROUP = { en = "Assembling Group...", da = "Samler gruppe...", by = "claude-haiku-5-5" }
 L.BOSSES = { en = "Bosses:", da = "Bosser:", by = "claude-haiku-5-5" }
 L.BOSS_ALIVE = { en = "Available", da = "Tilgængelig", by = "claude-haiku-5-5" }
 L.BOSS_DEAD = { en = "Defeated", da = "Besejret", by = "claude-haiku-5-5" }
-L.SPECIFIC_DUNGEONS = { en = "Specific Dungeons", da = "Bestemte fangehuller", by = "claude-haiku-5-5" }
+L.SPECIFIC_DUNGEONS = { en = "Specific Dungeons", da = "Bestemte dungeons", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_86 = { en = "You do not meet the level requirements for this item.", da = "Du opfylder ikke niveaukravene til denne genstand.", by = "claude-haiku-5-5" }
 L.ROLL_DISENCHANT = { en = "Disenchant", da = "Affortryl", by = "claude-haiku-5-5" }
 L.VOTE_BOOT_PLAYER = { en = "A vote has been initiated to remove %1$s from the group.\n\nThe reason given was:\n|cffffd200%2$s|r\n\nDo you want to kick %1$s?", da = "Der er startet en afstemning om at fjerne %1$s fra gruppen.\n\nDen angivne grund var:\n|cffffd200%2$s|r\n\nVil du smide %1$s ud?", by = "claude-haiku-5-5" }
@@ -8710,28 +8710,28 @@ L.TUTORIAL58 = { en = "Your bags are full so you won't be able to pick up any mo
 L.ERR_LFG_ROLE_CHECK_FAILED = { en = "The Role Check has failed.", da = "Rollechecket er mislykket.", by = "claude-haiku-5-5" }
 L.ERR_LFG_GROUP_FULL = { en = "Your group is already full.", da = "Din gruppe er allerede fuld.", by = "claude-haiku-5-5" }
 L.ERR_LFG_NO_LFG_OBJECT = { en = "Internal LFG Error.", da = "Intern LFG-fejl.", by = "claude-haiku-5-5" }
-L.ERR_LFG_NO_SLOTS_PLAYER = { en = "You do not meet the requirements for the chosen dungeons.", da = "Du opfylder ikke kravene til de valgte fangehuller.", by = "claude-haiku-5-5" }
+L.ERR_LFG_NO_SLOTS_PLAYER = { en = "You do not meet the requirements for the chosen dungeons.", da = "Du opfylder ikke kravene til de valgte dungeons.", by = "madsvcarlsen" }
 L.ERR_LFG_ROLE_CHECK_FAILED_TIMEOUT = { en = "Role Check failed because a group member did not respond.", da = "Rollecheck mislykkedes, fordi et gruppemedlem ikke svarede.", by = "claude-haiku-5-5" }
 L.ERR_LFG_ROLE_CHECK_FAILED_NOT_VIABLE = { en = "Role Check failed because your group is not viable.", da = "Rollecheck mislykkedes, fordi din gruppe ikke kan bruges.", by = "claude-haiku-5-5" }
-L.ERR_LFG_MISMATCHED_SLOTS = { en = "You cannot mix dungeons, raids, and random when picking dungeons.", da = "Du kan ikke blande fangehuller, togter og tilfældig, når du vælger fangehuller.", by = "claude-haiku-5-5" }
-L.ERR_LFG_PARTY_PLAYERS_FROM_DIFFERENT_REALMS = { en = "The dungeon you chose does not support players between your and their gameplay style.", da = "Fangehullet, du valgte, understøtter ikke spillere mellem din og deres spilstil.", by = "claude-haiku-5-5" }
+L.ERR_LFG_MISMATCHED_SLOTS = { en = "You cannot mix dungeons, raids, and random when picking dungeons.", da = "Du kan ikke blande dungeons, togter og tilfældig, når du vælger dungeons.", by = "madsvcarlsen" }
+L.ERR_LFG_PARTY_PLAYERS_FROM_DIFFERENT_REALMS = { en = "The dungeon you chose does not support players between your and their gameplay style.", da = "Dungeonen, du valgte, understøtter ikke spillere mellem din og deres spilstil.", by = "madsvcarlsen" }
 L.ERR_LFG_MEMBERS_NOT_PRESENT = { en = "One or more group members are pending invites or disconnected.", da = "Et eller flere gruppemedlemmer har ventende invitationer eller er afbrudt.", by = "claude-haiku-5-5" }
 L.ERR_LFG_GET_INFO_TIMEOUT = { en = "Could not retrieve information about some party members.", da = "Kunne ikke hente oplysninger om nogle gruppemedlemmer.", by = "claude-haiku-5-5" }
-L.ERR_LFG_INVALID_SLOT = { en = "One or more dungeons was not valid.", da = "Et eller flere fangehuller var ikke gyldige.", by = "claude-haiku-5-5" }
-L.ERR_LFG_DESERTER_PLAYER = { en = "You can not queue for dungeons until your deserter debuff wears off.", da = "Du kan ikke stille op i kø til fangehuller, før din deserterdebuff er forsvundet.", by = "claude-haiku-5-5" }
+L.ERR_LFG_INVALID_SLOT = { en = "One or more dungeons was not valid.", da = "Et eller flere dungeons var ikke gyldige.", by = "madsvcarlsen" }
+L.ERR_LFG_DESERTER_PLAYER = { en = "You can not queue for dungeons until your deserter debuff wears off.", da = "Du kan ikke stille op i kø til dungeons, før din deserterdebuff er forsvundet.", by = "madsvcarlsen" }
 L.ERR_LFG_DESERTER_PARTY = { en = "One or more party members has a deserter debuff.", da = "Et eller flere gruppemedlemmer har en deserterdebuff.", by = "claude-haiku-5-5" }
-L.ERR_LFG_NO_SLOTS_PARTY = { en = "The following players do not meet the requirements for the chosen dungeons: %s", da = "Følgende spillere opfylder ikke kravene til de valgte fangehuller: %s", by = "claude-haiku-5-5" }
-L.TELEPORT_TO_DUNGEON = { en = "Teleport To Dungeon", da = "Teleportér til fangehullet", by = "claude-haiku-5-5" }
+L.ERR_LFG_NO_SLOTS_PARTY = { en = "The following players do not meet the requirements for the chosen dungeons: %s", da = "Følgende spillere opfylder ikke kravene til de valgte dungeons: %s", by = "madsvcarlsen" }
+L.TELEPORT_TO_DUNGEON = { en = "Teleport To Dungeon", da = "Teleportér til dungeonen", by = "madsvcarlsen" }
 L.LFG_STATISTIC_PLAYERS_IN_QUEUE = { en = "%2$d individual players queued for %1$s", da = "%2$d enkeltspillere i kø til %1$s", by = "claude-haiku-5-5" }
 L.LFG_STATISTIC_PARTIES_IN_QUEUE = { en = "%2$d parties looking for more people for %1$s", da = "%2$d grupper søger flere spillere til %1$s", by = "claude-haiku-5-5" }
 L.LFG_STATISTIC_AVERAGE_WAIT = { en = "Average Wait Time: %s", da = "Gennemsnitlig ventetid: %s", by = "claude-haiku-5-5" }
 L.LFG_STATISTIC_MATCHES_MADE = { en = "%2$d matches made for %1$s in the last hour.", da = "%2$d match dannet for %1$s i den sidste time.", by = "claude-haiku-5-5" }
 L.SEARCHING_FOR_GROUPS_NEEDS = { en = "You are queued as:", da = "Du er i kø som:", by = "claude-haiku-5-5" }
-L.DUNGEON_GROUP_FOUND_TOOLTIP = { en = "A Dungeon group has been found.", da = "Der er fundet en fangehulsgruppe.", by = "claude-haiku-5-5" }
+L.DUNGEON_GROUP_FOUND_TOOLTIP = { en = "A Dungeon group has been found.", da = "Der er fundet en dungeongruppe.", by = "madsvcarlsen" }
 L.ROLE_CHECK_IN_PROGRESS_TOOLTIP = { en = "Waiting for all players to confirm their roles...", da = "Venter på, at alle spillere bekræfter deres roller...", by = "claude-haiku-5-5" }
 L.CLICK_HERE_FOR_MORE_INFO = { en = "Click here for more information.", da = "Klik her for mere information.", by = "claude-haiku-5-5" }
 L.ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED_IS = { en = "You can only equip %d |4item:items; in the %s category", da = "Du kan kun påtage %d |4genstand:genstande; i kategorien %s", by = "claude-haiku-5-5" }
-L.YOU_MAY_NOT_QUEUE_FOR_DUNGEON = { en = "You may not queue for this dungeon.", da = "Du kan ikke sætte dig i kø til dette fangehul.", by = "claude-haiku-5-5" }
+L.YOU_MAY_NOT_QUEUE_FOR_DUNGEON = { en = "You may not queue for this dungeon.", da = "Du kan ikke sætte dig i kø til denne dungeon.", by = "madsvcarlsen" }
 L.YOU_MAY_NOT_QUEUE_FOR_THIS = { en = "You may not queue for this.", da = "Du kan ikke sætte dig i kø til dette.", by = "claude-haiku-5-5" }
 L.INSTANCE_UNAVAILABLE_SELF_EXPANSION_TOO_LOW = { en = "You do not have the World of Warcraft expansion.", da = "Du har ikke World of Warcraft-udvidelsen.", by = "claude-haiku-5-5" }
 L.INSTANCE_UNAVAILABLE_SELF_LEVEL_TOO_LOW = { en = "You must advance to a higher level.", da = "Du skal nå et højere niveau.", by = "claude-haiku-5-5" }
@@ -8797,7 +8797,7 @@ L.DUNGEON_FLOOR_VAULTOFARCHAVON1 = { en = "Vault of Archavon", da = "Vault of Ar
 L.DUNGEON_FLOOR_VIOLETHOLD1 = { en = "The Violet Hold", da = "Den Violette Fæstning", by = "madsvcarlsen" }
 L.GAIN_EXPERIENCE = { en = "|cffffffff%d|r Experience", da = "|cffffffff%d|r Erfaring", by = "claude-haiku-5-5" }
 L.ERR_LFG_PROPOSAL_FAILED = { en = "Someone has declined the invite. You have been returned to the front of the queue.", da = "En spiller har afslået invitationen. Du er blevet flyttet tilbage til forenden af køen.", by = "claude-haiku-5-5" }
-L.YOU_ARE_IN_DUNGEON_GROUP = { en = "You are in a dungeon group.", da = "Du er i en fangehulsgruppe.", by = "claude-haiku-5-5" }
+L.YOU_ARE_IN_DUNGEON_GROUP = { en = "You are in a dungeon group.", da = "Du er i en dungeongruppe.", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL1 = { en = "The Lower Citadel", da = "Den nedre citadel", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL2 = { en = "The Rampart of Skulls", da = "Kraniernes Vold", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL3 = { en = "Deathbringer's Rise", da = "Dødbringerens højde", by = "madsvcarlsen" }
@@ -8806,8 +8806,8 @@ L.DUNGEON_FLOOR_ICECROWNCITADEL5 = { en = "The Upper Reaches", da = "De øvre om
 L.DUNGEON_FLOOR_ICECROWNCITADEL6 = { en = "Royal Quarters", da = "Kongelige kvarterer", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL7 = { en = "The Frozen Throne", da = "Den Frosne Trone", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ICECROWNCITADEL8 = { en = "Frostmourne", da = "Frostmourne", by = "claude-haiku-5-5" }
-L.ERR_LFG_RANDOM_COOLDOWN_PLAYER = { en = "You can not queue for random dungeons while on random dungeon cooldown.", da = "Du kan ikke stille op i kø til tilfældige fangehuller, mens du er på nedkøling for tilfældige fangehuller.", by = "claude-haiku-5-5" }
-L.ERR_LFG_RANDOM_COOLDOWN_PARTY = { en = "One or more party members are on random dungeon cooldown.", da = "Et eller flere gruppemedlemmer er på nedkøling for tilfældige fangehuller.", by = "claude-haiku-5-5" }
+L.ERR_LFG_RANDOM_COOLDOWN_PLAYER = { en = "You can not queue for random dungeons while on random dungeon cooldown.", da = "Du kan ikke stille op i kø til tilfældige dungeons, mens du er på nedkøling for tilfældige dungeons.", by = "madsvcarlsen" }
+L.ERR_LFG_RANDOM_COOLDOWN_PARTY = { en = "One or more party members are on random dungeon cooldown.", da = "Et eller flere gruppemedlemmer er på nedkøling for tilfældige dungeons.", by = "madsvcarlsen" }
 L.KBASE_LAG = { en = "Report Lag", da = "Rapportér forsinkelse", by = "claude-haiku-5-5" }
 L.HELPFRAME_LAG_TITLE = { en = "Report Lag", da = "Anmeld lag", by = "claude-haiku-5-5" }
 L.HELPFRAME_LAG_TEXT1 = { en = "Lag is often caused by having a large number of players in one location, such as a city or Battleground. It can also be caused by high latency between your computer and the WoW servers. Submitting this report will help us detect and hopefully address lag problems you might be experiencing. \n\nWhat type of lag are you experiencing? Click on a button below to submit a report.", da = "Lag skyldes ofte, at mange spillere er samlet ét sted, f.eks. i en by eller på et slagmark. Det kan også skyldes høj latenstid mellem din computer og WoW-serverne. Ved at indsende denne rapport hjælper du os med at opdage og forhåbentlig løse de lagproblemer, du måske oplever. \n\nHvilken type lag oplever du? Klik på en knap nedenfor for at indsende en rapport.", by = "claude-haiku-5-5" }
@@ -8841,7 +8841,7 @@ L.TYPE_LFR_COMMENT_HERE = { en = "Type your comment here. This will be seen by o
 L.YOUR_CLASS_MAY_NOT_PERFORM_ROLE = { en = "Your class may not perform this role.", da = "Din klasse kan ikke udføre denne rolle.", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_SHOW_FRIENDLY_TOTEMS = { en = "Totems", da = "Totemer", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAMEPLATES_SHOW_FRIENDLY_TOTEMS = { en = "Turn this on to display Unit Nameplates for friendly totems.", da = "Slå dette til for at vise enhedsnavneskilte for venlige totemer.", by = "claude-haiku-5-5" }
-L.FIND_DUNGEON = { en = "Find Dungeon", da = "Find fangehul", by = "claude-haiku-5-5" }
+L.FIND_DUNGEON = { en = "Find Dungeon", da = "Find dungeon", by = "madsvcarlsen" }
 L.LFD_RANDOM_REWARD_EXPLANATION2 = { en = "You will receive this reward:", da = "Du modtager denne belønning:", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAME_ENEMY_GUARDIANS = { en = "Show enemy guardian names in the game world.", da = "Vis fjendtlige vogteres navne i spilverdenen.", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAMEPLATES_SHOW_ENEMY_GUARDIANS = { en = "Turn this on to display Unit Nameplates for enemy guardians.", da = "Slå dette til for at vise enhedsnavneskilte for fjendtlige vogtere.", by = "claude-haiku-5-5" }
@@ -8881,13 +8881,13 @@ L.CHOOSE_RAID = { en = "Choose Raid", da = "Vælg togt", by = "claude-haiku-5-5"
 L.ACCEPT_COMMENT = { en = "Set Comment", da = "Angiv kommentar", by = "claude-haiku-5-5" }
 L.RAID_BROWSER_DESCRIPTION = { en = "List yourself for Other Raids or assemble a Raid", da = "Meld dig til andre togter eller saml et togt", by = "claude-haiku-5-5" }
 L.OPEN_RAID_BROWSER = { en = "Open Other Raids", da = "Åbn Andre Togter", by = "claude-haiku-5-5" }
-L.NO_LFR_WHILE_LFD = { en = "You may not list yourself for Other Raids while you are queued for a Dungeon.", da = "Du kan ikke opføre dig selv til andre togter, mens du er i kø til et fangehul.", by = "claude-haiku-5-5" }
-L.NO_LFD_WHILE_LFR = { en = "You may not queue for a Dungeon while you are listed for Other Raids.", da = "Du kan ikke søge i et fangehul, mens du er opført til andre togter.", by = "claude-haiku-5-5" }
+L.NO_LFR_WHILE_LFD = { en = "You may not list yourself for Other Raids while you are queued for a Dungeon.", da = "Du kan ikke opføre dig selv til andre togter, mens du er i kø til en dungeon.", by = "madsvcarlsen" }
+L.NO_LFD_WHILE_LFR = { en = "You may not queue for a Dungeon while you are listed for Other Raids.", da = "Du kan ikke søge i en dungeon, mens du er opført til andre togter.", by = "madsvcarlsen" }
 L.BINDING_NAME_TOGGLELFRPARENT = { en = "Toggle Other Raids", da = "Skift andre togter", by = "claude-haiku-5-5" }
 L.LFG_OFFER_CONTINUE = { en = "A player has left your group. Would you like to find another player to finish %s?", da = "En spiller har forladt din gruppe. Vil du finde en anden spiller til at fuldføre %s?", by = "claude-haiku-5-5" }
-L.DUNGEON_COMPLETED = { en = "Dungeon Complete!", da = "Fangehul gennemført!", by = "claude-haiku-5-5" }
+L.DUNGEON_COMPLETED = { en = "Dungeon Complete!", da = "Dungeon gennemført!", by = "madsvcarlsen" }
 L.YOU_RECEIVED = { en = "You Received:", da = "Du modtog:", by = "claude-haiku-5-5" }
-L.TELEPORT_OUT_OF_DUNGEON = { en = "Teleport Out Of Dungeon", da = "Teleportér ud af fangehullet", by = "claude-haiku-5-5" }
+L.TELEPORT_OUT_OF_DUNGEON = { en = "Teleport Out Of Dungeon", da = "Teleportér ud af dungeonen", by = "madsvcarlsen" }
 L.ERR_INVALID_TELEPORT_LOCATION = { en = "You do not have a valid teleport location.", da = "Du har ikke et gyldigt teleportmål.", by = "claude-haiku-5-5" }
 L.ERR_LFG_ROLE_CHECK_INITIATED = { en = "A role check has been initiated. Your group will be queued when all members have selected a role.", da = "Et rollecheck er startet. Din gruppe bliver stillet i kø, når alle medlemmer har valgt en rolle.", by = "claude-haiku-5-5" }
 L.POWER_TYPE_BLOOD_POWER = { en = "Blood Power", da = "Blodkraft", by = "claude-haiku-5-5" }
@@ -8900,7 +8900,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_90 = { en = "Requires level 65", da = "Kræver nivea
 L.ERR_PARTY_LFG_BOOT_NOT_ELIGIBLE_S = { en = "That player can not be kicked for another %s.", da = "Den spiller kan ikke smides ud i yderligere %s.", by = "claude-haiku-5-5" }
 L.MAP_QUEST_DIFFICULTY_TEXT = { en = "Quest Difficulty Color", da = "Farve For Hvervsværhedsgrad", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_MAP_QUEST_DIFFICULTY = { en = "Color quest titles by difficulty when displayed with the World Map.", da = "Farvelæg hvervtitler efter sværhedsgrad, når de vises på verdenskortet.", by = "claude-haiku-5-5" }
-L.THIS_DUNGEON_IN_PROGRESS = { en = "This Dungeon is In Progress.", da = "Dette fangehul er i gang.", by = "claude-haiku-5-5" }
+L.THIS_DUNGEON_IN_PROGRESS = { en = "This Dungeon is In Progress.", da = "Denne dungeon er i gang.", by = "madsvcarlsen" }
 L.PLAYER_DIFFICULTY1 = { en = "Normal", da = "Normal", by = "claude-haiku-5-5" }
 L.PLAYER_DIFFICULTY2 = { en = "Heroic", da = "Heroisk", by = "claude-haiku-5-5" }
 L.ERR_RAID_LOCKOUT_CHANGED_S = { en = "Raid Lockout set to %s.", da = "Togtlåsning er sat til %s.", by = "claude-haiku-5-5" }
@@ -8943,8 +8943,8 @@ L.ERR_LFG_PROPOSAL_DECLINED_PARTY = { en = "You have been removed from the queue
 L.CHAT_MSG_PARTY_LEADER = { en = "Party Leader", da = "Gruppeleder", by = "claude-haiku-5-5" }
 L.CHAT_PARTY_LEADER_GET = { en = "|Hchannel:PARTY|h[Party Leader]|h %s:\\32", da = "|Hchannel:PARTY|h[Gruppeleder]|h %s:\\32", by = "claude-haiku-5-5" }
 L.PARTY_LEADER = { en = "Party Leader", da = "Gruppeleder", by = "claude-haiku-5-5" }
-L.ERR_LFG_CANT_USE_BATTLEGROUND = { en = "You cannot queue for a battleground or arena while using the dungeon or raid queueing systems.", da = "Du kan ikke stille op i kø til et slagfelt eller en arena, mens du bruger kø-systemerne for fangehuller eller togter.", by = "claude-haiku-5-5" }
-L.ERR_LFG_CANT_USE_DUNGEONS = { en = "You cannot queue for a dungeon or raid while using battlegrounds or arenas.", da = "Du kan ikke stille op i kø til et fangehul eller et togt, mens du bruger slagfelter eller arenaer.", by = "claude-haiku-5-5" }
+L.ERR_LFG_CANT_USE_BATTLEGROUND = { en = "You cannot queue for a battleground or arena while using the dungeon or raid queueing systems.", da = "Du kan ikke stille op i kø til et slagfelt eller en arena, mens du bruger kø-systemerne for dungeons eller togter.", by = "madsvcarlsen" }
+L.ERR_LFG_CANT_USE_DUNGEONS = { en = "You cannot queue for a dungeon or raid while using battlegrounds or arenas.", da = "Du kan ikke stille op i kø til en dungeon eller et togt, mens du bruger slagfelter eller arenaer.", by = "madsvcarlsen" }
 L.INSTANCE_UNAVAILABLE_SELF_QUEST_NOT_COMPLETED = { en = "You have not completed the required quest.", da = "Du har ikke gennemført det krævede hverv.", by = "claude-haiku-5-5" }
 L.INSTANCE_UNAVAILABLE_SELF_MISSING_ITEM = { en = "You do not have the required item.", da = "Du har ikke den krævede genstand.", by = "claude-haiku-5-5" }
 L.INSTANCE_UNAVAILABLE_OTHER_QUEST_NOT_COMPLETED = { en = "%s has not completed the required quest.", da = "%s har ikke gennemført det krævede hverv.", by = "claude-haiku-5-5" }
@@ -8972,7 +8972,7 @@ L.LOOT_ROLL_INELIGIBLE_REASON4 = { en = "You do not have an Enchanter of skill %
 L.SPELL_FAILED_CUSTOM_ERROR_93 = { en = "Requires Single-Stage Booster Rockets. Return to Hobart Grapplehammer to get more.", da = "Kræver Single-Stage Booster Rockets. Vend tilbage til Hobart Grapplehammer for at få flere.", by = "claude-haiku-5-5" }
 L.ERR_PARTY_LFG_BOOT_DUNGEON_COMPLETE = { en = "Players cannot be kicked after the instance is complete.", da = "Spillere kan ikke smides ud, når instansen er gennemført.", by = "claude-haiku-5-5" }
 L.ERR_PARTY_LFG_BOOT_LOOT_ROLLS = { en = "Players cannot be kicked during loot rolls.", da = "Spillere kan ikke smides ud under bytteudtræk.", by = "claude-haiku-5-5" }
-L.ERR_PARTY_LFG_TELEPORT_IN_COMBAT = { en = "You cannot teleport out of the dungeon while in combat.", da = "Du kan ikke teleportere ud af fangehullet i kamp.", by = "claude-haiku-5-5" }
+L.ERR_PARTY_LFG_TELEPORT_IN_COMBAT = { en = "You cannot teleport out of the dungeon while in combat.", da = "Du kan ikke teleportere ud af dungeonen i kamp.", by = "madsvcarlsen" }
 L.ERR_SOCKETING_ITEM_TOO_LOW_LEVEL = { en = "The item is too low level to accept that gem", da = "Genstanden er for lavt niveau til at tage imod den ædelsten.", by = "claude-haiku-5-5" }
 L.SOCKETING_ITEM_MIN_LEVEL_I = { en = "Requires Item Level: %d", da = "Kræver genstandsniveau: %d", by = "claude-haiku-5-5" }
 L.TARGETICONS = { en = "Target Icons", da = "Målikoner", by = "claude-haiku-5-5" }
@@ -9022,8 +9022,8 @@ L.POWER_TYPE_ARCANE_ENERGY = { en = "Arcane Energy", da = "Arkanenergi", by = "c
 L.TIME_IN_QUEUE = { en = "Time In Queue: %s", da = "Tid i kø: %s", by = "claude-haiku-5-5" }
 L.ERR_AUCTION_HOUSE_DISABLED = { en = "The auction house is closed at the moment.|nPlease try again later.", da = "Auktionshuset er lukket i øjeblikket.|nPrøv igen senere.", by = "claude-haiku-5-5" }
 L.ERR_AUCTION_ENOUGH_ITEMS = { en = "You do not have enough items.", da = "Du har ikke nok genstande.", by = "claude-haiku-5-5" }
-L.LFG_RANDOM_COOLDOWN_YOU = { en = "You recently queued for a Random Dungeon.\nYou may queue for another in:", da = "Du har for nylig kørt i kø til et tilfældigt fangehul.\nDu kan køre i kø til et nyt om:", by = "claude-haiku-5-5" }
-L.LFG_RANDOM_COOLDOWN_OTHER = { en = "One of your group members has recently queued for a Random Dungeon and may not yet queue for another.", da = "En af dine gruppemedlemmer har for nylig kørt i kø til et tilfældigt fangehul og kan endnu ikke køre i kø til et nyt.", by = "claude-haiku-5-5" }
+L.LFG_RANDOM_COOLDOWN_YOU = { en = "You recently queued for a Random Dungeon.\nYou may queue for another in:", da = "Du har for nylig kørt i kø til et tilfældigt dungeon.\nDu kan køre i kø til et nyt om:", by = "madsvcarlsen" }
+L.LFG_RANDOM_COOLDOWN_OTHER = { en = "One of your group members has recently queued for a Random Dungeon and may not yet queue for another.", da = "En af dine gruppemedlemmer har for nylig kørt i kø til et tilfældigt dungeon og kan endnu ikke køre i kø til et nyt.", by = "madsvcarlsen" }
 L.ON_COOLDOWN = { en = "On Cooldown", da = "I Nedkøling", by = "claude-haiku-5-5" }
 L.LFD_HOLIDAY_REWARD_EXPLANATION1 = { en = "Your first victory per day will earn you:", da = "Din første sejr hver dag giver dig:", by = "claude-haiku-5-5" }
 L.READY = { en = "Ready", da = "Klar", by = "claude-haiku-5-5" }
@@ -9040,8 +9040,8 @@ L.BID_AUCTION_CONFIRMATION = { en = "Bid on auction for:", da = "Byd på auktion
 L.ERR_AUCTION_LIMITED_DURATION_ITEM = { en = "You cannot auction items with a limited duration.", da = "Du kan ikke sætte genstande med begrænset varighed på auktion.", by = "claude-haiku-5-5" }
 L.POWER_TYPE_LIFE_ENERGY = { en = "Life Energy", da = "Livsenergi", by = "claude-haiku-5-5" }
 L.PARTY_PROMOTE_GUIDE = { en = "Promote to Guide", da = "Forfrem til vejleder", by = "claude-haiku-5-5" }
-L.ERR_NEW_GUIDE_S = { en = "%s is now the Dungeon Guide.", da = "%s er nu Fangehulsguiden.", by = "claude-haiku-5-5" }
-L.ERR_NEW_GUIDE_YOU = { en = "You are now the Dungeon Guide.", da = "Du er nu Fangehulsguiden.", by = "claude-haiku-5-5" }
+L.ERR_NEW_GUIDE_S = { en = "%s is now the Dungeon Guide.", da = "%s er nu Dungeonguiden.", by = "madsvcarlsen" }
+L.ERR_NEW_GUIDE_YOU = { en = "You are now the Dungeon Guide.", da = "Du er nu Dungeonguiden.", by = "madsvcarlsen" }
 L.ACTION_DAMAGE_SPLIT_ABSORBED_FULL_TEXT = { en = "%1$s's %2$s damage was absorbed by %4$s %6$s.", da = "%2$s fra %1$s blev absorberet af %4$s %6$s.", by = "claude-haiku-5-5" }
 L.ACTION_DAMAGE_SPLIT_RESULT_FULL_TEXT = { en = "%1$s's %2$s causes %9$s damage to %4$s %6$s.", da = "%2$s fra %1$s forårsager %9$s skade mod %4$s %6$s.", by = "claude-haiku-5-5" }
 L.ERR_ITEM_INVENTORY_FULL_SATCHEL = { en = "Your inventory is full. Your item has been delivered to your mailbox.", da = "Din taske er fuld. Genstanden er blevet sendt til din postkasse.", by = "claude-haiku-5-5" }
@@ -9321,7 +9321,7 @@ L.LEVEL_UP_DUALSPEC = { en = "Dual Specialization", da = "Dobbelt specialisering
 L.LEVEL_UP_TALENT_SUB = { en = "Your power increased!", da = "Din kraft er steget!", by = "claude-haiku-5-5" }
 L.LEVEL_UP_TALENT_MAIN = { en = "New Talent Available", da = "Nyt talent tilgængeligt", by = "claude-haiku-5-5" }
 L.LEVEL_UP_BG_LINK = { en = "|cffFF4E00|Hpvpbgs:|h[Battlegrounds]|h|r", da = "|cffFF4E00|Hpvpbgs:|h[Slagmarker]|h|r", by = "claude-haiku-5-5" }
-L.LEVEL_UP_LFD_LINK = { en = "|cffFF4E00|Hlfd:|h[Dungeon Finder]|h|r", da = "|cffFF4E00|Hlfd:|h[Fangehulssøgeren]|h|r", by = "claude-haiku-5-5" }
+L.LEVEL_UP_LFD_LINK = { en = "|cffFF4E00|Hlfd:|h[Dungeon Finder]|h|r", da = "|cffFF4E00|Hlfd:|h[Dungeonfinderen]|h|r", by = "madsvcarlsen" }
 L.LEVEL_UP_GLYPH1_LINK = { en = "New |cffFF4E00|Hglyphpane:|h[Major Glyph]|h|r Available!", da = "Ny |cffFF4E00|Hglyphpane:|h[Stor glyf]|h|r tilgængelig!", by = "claude-haiku-5-5" }
 L.LEVEL_UP_GLYPH2_LINK = { en = "New |cffFF4E00|Hglyphpane:|h[Minor Glyph]|h|r Available!", da = "Ny |cffFF4E00|Hglyphpane:|h[Mindre glyf]|h|r tilgængelig!", by = "claude-haiku-5-5" }
 L.LEVEL_UP_TALENTPOINT_LINK = { en = "New |cffFF4E00|Htalentpane:|h[Talent]|h|r Available!", da = "Nyt |cffFF4E00|Htalentpane:|h[Talent]|h|r tilgængeligt!", by = "claude-haiku-5-5" }
@@ -10244,14 +10244,14 @@ L.INCLUDED_DUNGEONS = { en = "Included Dungeons", da = "Inkluderede Instanser", 
 L.INCLUDED_DUNGEONS_SUBTEXT = { en = "The following dungeons are included in your level range when queueing for a Random Dungeon:", da = "Følgende instanser er inkluderet i dit niveauinterval, når du går i kø for en tilfældig instans:", by = "claude-haiku-5-5" }
 L.GUILD_FRAME_CHALLENGES = { en = "Guild Challenges", da = "Laugsudfordringer", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_LABEL = { en = "Guild Challenge", da = "Laugsudfordring", by = "claude-haiku-5-5" }
-L.GUILD_CHALLENGE_TYPE1 = { en = "Dungeon", da = "Fangehul", by = "claude-haiku-5-5" }
+L.GUILD_CHALLENGE_TYPE1 = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.GUILD_CHALLENGE_TYPE2 = { en = "Raid", da = "Togt", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_TYPE3 = { en = "Rated Battleground", da = "Rangeret slagmark", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGES_THIS_WEEK = { en = "This week", da = "Denne uge", by = "claude-haiku-5-5" }
 L.HELPFRAME_REPORT_ABUSE_HELP = { en = "The safety and well-being of our players is extremely important to us.  Should you find that a player is behaving in a manner that is personally offensive to you or others, or may have a character name that is in violation of our Terms of Use, you have a quick venue to express those concerns. You can quickly and efficiently report players by right-clicking their name in chat and selecting Report Player.", da = "Spillernes sikkerhed og trivsel er meget vigtig for os. Hvis du oplever, at en spiller opfører sig på en måde, der er personligt stødende for dig eller andre, eller hvis en karakters navn overtræder vores brugervilkår, har du en hurtig mulighed for at give udtryk for dine bekymringer. Du kan hurtigt og effektivt anmelde spillere ved at højreklikke på deres navn i chatten og vælge Anmeld spiller.", by = "claude-haiku-5-5" }
 L.HELPFRAME_SUBMIT_TICKET_TITLE = { en = "Submit a Ticket", da = "Indsend en billet", by = "claude-haiku-5-5" }
 L.GUILD_INTEREST_QUEST = { en = "Questing", da = "Hverv", by = "claude-haiku-5-5" }
-L.GUILD_INTEREST_DUNGEON = { en = "Dungeons", da = "Fangehuller", by = "claude-haiku-5-5" }
+L.GUILD_INTEREST_DUNGEON = { en = "Dungeons", da = "Dungeons", by = "madsvcarlsen" }
 L.GUILD_INTEREST_RAID = { en = "Raids", da = "Togter", by = "claude-haiku-5-5" }
 L.GUILD_INTEREST_PVP = { en = "PvP", da = "PvP", by = "claude-haiku-5-5" }
 L.GUILD_INTEREST_RP = { en = "Role Playing", da = "Rollespil", by = "claude-haiku-5-5" }
@@ -10309,11 +10309,11 @@ L.DUNGEON_FLOOR_ZULGURUB1 = { en = "Zul'Gurub", da = "Zul'Gurub", by = "claude-h
 L.CURRENCY_THIS_WEEK = { en = "%s This Week", da = "%s denne uge", by = "claude-haiku-5-5" }
 L.MAXIMUM_REWARD = { en = "Maximum Reward", da = "Maksimal Belønning", by = "claude-haiku-5-5" }
 L.CURRENCY_RECEIVED_THIS_WEEK = { en = "%s you have received so far this week:", da = "%s, du har modtaget indtil nu denne uge:", by = "claude-haiku-5-5" }
-L.FROM_DUNGEON_FINDER_SOURCES = { en = "Dungeon Finder:", da = "Fangehulsfinder:", by = "claude-haiku-5-5" }
+L.FROM_DUNGEON_FINDER_SOURCES = { en = "Dungeon Finder:", da = "Dungeonfinder:", by = "madsvcarlsen" }
 L.FROM_ALL_SOURCES = { en = "All Sources:", da = "Alle kilder:", by = "claude-haiku-5-5" }
 L.CURRENCY_THIS_WEEK_WITH_AMOUNT = { en = "%s This Week: %d/%d", da = "%s denne uge: %d/%d", by = "claude-haiku-5-5" }
 L.LFD_CURRENCY_CAP_SPECIFIC = { en = "You may only receive a certain number of %s from queueing for %s each week. You have currently received:", da = "Du må kun modtage et bestemt antal %s ved at køre i kø til %s hver uge. Du har indtil nu modtaget:", by = "claude-haiku-5-5" }
-L.LFD_CURRENCY_CAP_ALL = { en = "You may only receive a certain number of %s from all Dungeon Finder sources combined each week. You have currently received:", da = "Du må kun modtage et bestemt antal %s fra alle fangehulssøgerkilder tilsammen hver uge. Du har indtil nu modtaget:", by = "claude-haiku-5-5" }
+L.LFD_CURRENCY_CAP_ALL = { en = "You may only receive a certain number of %s from all Dungeon Finder sources combined each week. You have currently received:", da = "Du må kun modtage et bestemt antal %s fra alle dungeonsøgerkilder tilsammen hver uge. Du har indtil nu modtaget:", by = "madsvcarlsen" }
 L.POWER_TYPE_VENOM = { en = "Venom", da = "Gift", by = "claude-haiku-5-5" }
 L.LFD_REWARD_DESCRIPTION_WEEKLY = { en = "You may receive this reward %d |4more time:more times; this week:", da = "Du kan modtage denne belønning %d |4gang:gange; mere i denne uge:", by = "claude-haiku-5-5" }
 L.LFD_REWARD_DESCRIPTION_DAILY = { en = "You may receive this reward %d |4more time:more times; today:", da = "Du kan modtage denne belønning %d |4gang:gange; mere i dag:", by = "claude-haiku-5-5" }
@@ -10326,12 +10326,12 @@ L.SPELL_FAILED_CUSTOM_ERROR_130 = { en = "Requires Gnomish Engineering", da = "K
 L.SPELL_FAILED_CUSTOM_ERROR_131 = { en = "Requires Goblin Engineering", da = "Kræver Goblin Engineering", by = "claude-haiku-5-5" }
 L.HELPFRAME_TICKET_CLICK_HELP = { en = "Click here to open your ticket.", da = "Klik her for at åbne din billet.", by = "claude-haiku-5-5" }
 L.HELPFRAME_TICKET_TUTORIAL_HELP = { en = "You have submitted a GM ticket.  You may edit or abandon your ticket here.", da = "Du har indsendt en GM-billet. Du kan redigere eller opgive din billet her.", by = "claude-haiku-5-5" }
-L.GUILD_CHALLENGE_TOOLTIP1 = { en = "Complete any dungeon from the current expansion while in a guild group.", da = "Fuldfør et fangehul fra den aktuelle udvidelse, mens du er i en laugsgruppe.", by = "claude-haiku-5-5" }
+L.GUILD_CHALLENGE_TOOLTIP1 = { en = "Complete any dungeon from the current expansion while in a guild group.", da = "Fuldfør en dungeon fra den aktuelle udvidelse, mens du er i en laugsgruppe.", by = "madsvcarlsen" }
 L.GUILD_CHALLENGE_TOOLTIP2 = { en = "Kill any level-appropriate raid boss while in a guild group.", da = "Dræb en togtboss, der passer til dit niveau, mens du er i en laugsgruppe.", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_TOOLTIP3 = { en = "Win a Rated Battleground while in a guild group.", da = "Vind et rangeret slagmark, mens du er i en laugsgruppe.", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_REWARD_XP = { en = "Each guild challenge completed will reward guild experience and gold deposited directly into your guild bank.\n\n|cffffd200Reward:|r\n%d guild experience", da = "Hver fuldført laugsudfordring belønner laugserfaring og guld, der indsættes direkte i din laugsbank.\n\n|cffffd200Belønning:|r\n%d laugserfaring", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_REWARD_GOLD = { en = "Each guild challenge completed will reward gold deposited directly into your guild bank.\n\n|cffffd200Reward:|r\n%s", da = "Hver fuldført laugsudfordring belønner guld, der indsættes direkte i din laugsbank.\n\n|cffffd200Belønning:|r\n%s", by = "claude-haiku-5-5" }
-L.GUILD_CHALLENGE_LABEL1 = { en = "Guild Dungeon Challenge", da = "Laugs fangehulsudfordring", by = "claude-haiku-5-5" }
+L.GUILD_CHALLENGE_LABEL1 = { en = "Guild Dungeon Challenge", da = "Laugs dungeonudfordring", by = "madsvcarlsen" }
 L.GUILD_CHALLENGE_LABEL2 = { en = "Guild Raid Challenge", da = "Laugs togtudfordring", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_LABEL3 = { en = "Guild Rated Battleground Challenge", da = "Laugs rangerede slagmarksudfordring", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_TOOLTIP_PROGRESS = { en = "This challenge can be completed up to %d more |4time:times; this week.", da = "Denne udfordring kan fuldføres op til %d |4gang:gange; mere i denne uge.", by = "claude-haiku-5-5" }
@@ -10357,8 +10357,8 @@ L.SPELL_FAILED_CUSTOM_ERROR_135 = { en = "You can't do that to targets holding t
 L.LFG_CALL_TO_ARMS = { en = "Call To Arms: %s", da = "Kald til våben: %s", by = "claude-haiku-5-5" }
 L.LFG_CALL_TO_ARMS_EXPLANATION = { en = "If you perform this role, you will receive bonus rewards!", da = "Hvis du udfører denne rolle, får du ekstra belønninger!", by = "claude-haiku-5-5" }
 L.GUILD_INTEREST_QUEST_TOOLTIP = { en = "Quests are tasks that can be completed by solo players or groups in the outdoor world.", da = "Hverv er opgaver, som kan fuldføres af solospillere eller grupper i den åbne verden.", by = "claude-haiku-5-5" }
-L.GUILD_INTEREST_DUNGEON_TOOLTIP = { en = "Dungeons are a group activity that requires 5 players to complete.  Monsters are much stronger in dungeons but the loot rewarded is also of higher quality.", da = "Fangehuller er en gruppeaktivitet, der kræver 5 spillere for at blive fuldført. Monstrene er meget stærkere i fangehuller, men belønningsbyttet er også af højere kvalitet.", by = "claude-haiku-5-5" }
-L.GUILD_INTEREST_RAID_TOOLTIP = { en = "Raids are similar to dungeons, but more epic in scale, rewards, and challenge. Raids require groups of 10 to 30 players to complete.", da = "Togter ligner fangehuller, men er mere episke i omfang, belønninger og udfordring. Togter kræver grupper på 10 til 30 spillere for at blive fuldført.", by = "claude-haiku-5-5" }
+L.GUILD_INTEREST_DUNGEON_TOOLTIP = { en = "Dungeons are a group activity that requires 5 players to complete.  Monsters are much stronger in dungeons but the loot rewarded is also of higher quality.", da = "Dungeons er en gruppeaktivitet, der kræver 5 spillere for at blive fuldført. Monstrene er meget stærkere i dungeons, men belønningsbyttet er også af højere kvalitet.", by = "madsvcarlsen" }
+L.GUILD_INTEREST_RAID_TOOLTIP = { en = "Raids are similar to dungeons, but more epic in scale, rewards, and challenge. Raids require groups of 10 to 30 players to complete.", da = "Togter ligner dungeons, men er mere episke i omfang, belønninger og udfordring. Togter kræver grupper på 10 til 30 spillere for at blive fuldført.", by = "madsvcarlsen" }
 L.GUILD_INTEREST_PVP_TOOLTIP = { en = "PVP stands for Player vs. Player content and consist of three main types of gameplay in World of Warcraft.  Battlegrounds, arenas and open-world PVP.", da = "PvP står for spiller mod spiller-indhold og består af tre hovedtyper af spil i World of Warcraft: slagmarker, arenaer og PvP i den åbne verden.", by = "claude-haiku-5-5" }
 L.GUILD_INTEREST_RP_TOOLTIP = { en = "Role Playing is a specific type of gameplay where players stay in character at all times.  Players generally role play via in game emotes and chat.", da = "Rollespil er en bestemt type spil, hvor spillerne hele tiden bliver i deres rolle. Spillere rollespiller typisk via emotes og chat i spillet.", by = "claude-haiku-5-5" }
 L.FACTION_STANDING_CHANGED_GUILDNAME = { en = "You are now %s with %s.", da = "Du er nu %s hos %s.", by = "claude-haiku-5-5" }
@@ -10369,7 +10369,7 @@ L.OPTION_TOOLTIP_MOVE_PAD = { en = "The Move Pad is a mouse click-able UI frame 
 L.SPELL_FAILED_CUSTOM_ERROR_136 = { en = "The portal is not yet open.  Continue helping the druids at the Sanctuary of Malorne.", da = "Portalen er endnu ikke åben. Fortsæt med at hjælpe druiderne i Sanctuary of Malorne.", by = "claude-haiku-5-5" }
 L.GUILD_FINDER_REQUESTS_LEFT = { en = "Requests left: %d", da = "Anmodninger tilbage: %d", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TEMPESTKEEP1 = { en = "The Eye", da = "The Eye", by = "claude-haiku-5-5" }
-L.CALENDAR_TYPE_HEROIC_DUNGEON = { en = "Heroic Dungeon", da = "Heroisk fangehul", by = "claude-haiku-5-5" }
+L.CALENDAR_TYPE_HEROIC_DUNGEON = { en = "Heroic Dungeon", da = "Heroisk dungeon", by = "madsvcarlsen" }
 L.ITEM_REQ_AMOUNT_EARNED = { en = "Requires earning a total of %1$d\n%2$s for the season.", da = "Kræver optjening af i alt %1$d\n%2$s for sæsonen.", by = "claude-haiku-5-5" }
 L.PET_MODE_ASSIST_TOOLTIP = { en = "Your pet will assist you.", da = "Dit kæledyr assisterer dig.", by = "claude-haiku-5-5" }
 L.PET_ASSIST = { en = "Assist", da = "Assistér", by = "claude-haiku-5-5" }
@@ -10441,7 +10441,7 @@ L.ERR_GUILD_UNDELETABLE_DUE_TO_LEVEL = { en = "Your guild is too high level to b
 L.COMPACT_UNIT_FRAME_PROFILE_DISPLAYNONBOSSDEBUFFS = { en = "Show Debuffs", da = "Vis svækkelser", by = "claude-haiku-5-5" }
 L.COMPACT_UNIT_FRAME_PROFILE_HORIZONTALGROUPS = { en = "Horizontal Groups", da = "Vandrette grupper", by = "claude-haiku-5-5" }
 L.WARGAME_MINIMUM = { en = "Minimum %dv%d", da = "Mindst %dv%d", by = "claude-haiku-5-5" }
-L.NEWBIE_TOOLTIP_ENCOUNTER_JOURNAL = { en = "View information about Cataclysm dungeon and raid bosses, including their abilities and treasure.", da = "Vis information om Cataclysm-fangehuls- og togtbosser, herunder deres evner og skatte.", by = "claude-haiku-5-5" }
+L.NEWBIE_TOOLTIP_ENCOUNTER_JOURNAL = { en = "View information about Cataclysm dungeon and raid bosses, including their abilities and treasure.", da = "Vis information om Cataclysm-dungeon- og togtbosser, herunder deres evner og skatte.", by = "madsvcarlsen" }
 L.PVP_CURRENCY_CAP_ARENA = { en = "You may only receive a certain number of %s from queueing for arena battles each week. You have currently received:", da = "Du kan kun modtage et bestemt antal %s ved at melde dig til kø til arenakampe hver uge. Du har indtil nu modtaget:", by = "claude-haiku-5-5" }
 L.PVP_CURRENCY_CAP_RATEDBG = { en = "You may only receive a certain number of %s from queueing for rated battlegrounds each week. You have currently received:", da = "Du kan kun modtage et bestemt antal %s ved at melde dig til kø til rangerede slagmarker hver uge. Du har indtil nu modtaget:", by = "claude-haiku-5-5" }
 L.FROM_ARENA = { en = "Arena Battles:", da = "Arenakampe:", by = "claude-haiku-5-5" }
@@ -10469,7 +10469,7 @@ L.GUILD_RENAMED = { en = "Your Guild Master has changed your guild name.", da = 
 L.BINDING_NAME_TOGGLEENCOUNTERJOURNAL = { en = "Toggle Adventure Guide", da = "Skift eventyrguide", by = "claude-haiku-5-5" }
 L.ENCOUNTER_JOURNAL_SEARCH_RESULTS = { en = "Search Results for \\\"%s\\\"(%d)", da = "Søgeresultater for \\\"%s\\\"(%d)", by = "claude-haiku-5-5" }
 L.ENCOUNTER_JOURNAL_SHOW_SEARCH_RESULTS = { en = "Show All %d Results", da = "Vis alle %d resultater", by = "claude-haiku-5-5" }
-L.ENCOUNTER_JOURNAL_INSTANCE = { en = "Dungeon", da = "Fangehul", by = "claude-haiku-5-5" }
+L.ENCOUNTER_JOURNAL_INSTANCE = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.ENCOUNTER_JOURNAL_ENCOUNTER = { en = "Boss", da = "Boss", by = "claude-haiku-5-5" }
 L.ENCOUNTER_JOURNAL_ENCOUNTER_ADD = { en = "Add", da = "Tilkaldt", by = "claude-haiku-5-5" }
 L.ENCOUNTER_JOURNAL_ABILITY = { en = "Ability", da = "Evne", by = "claude-haiku-5-5" }
@@ -10493,7 +10493,7 @@ L.POWER_TYPE_FLASHFIRE = { en = "Flashfire", da = "Ildglimt", by = "claude-haiku
 L.ERR_TRAVEL_PASS_NOT_WOW = { en = "This friend is not playing World of Warcraft.", da = "Denne ven spiller ikke World of Warcraft.", by = "claude-haiku-5-5" }
 L.EJ_CLASS_FILTER = { en = "Class Filter: %s", da = "Klassefilter: %s", by = "claude-haiku-5-5" }
 L.GEAR_FILTER = { en = "Gear Filter", da = "Udstyrsfilter", by = "claude-haiku-5-5" }
-L.DUNGEONS = { en = "Dungeons", da = "Fangehuller", by = "claude-haiku-5-5" }
+L.DUNGEONS = { en = "Dungeons", da = "Dungeons", by = "madsvcarlsen" }
 L.RAIDS = { en = "Raids", da = "Togter", by = "claude-haiku-5-5" }
 L.GAMEMENU_HELP = { en = "Help", da = "Hjælp", by = "claude-haiku-5-5" }
 L.TUTORIAL4_DWARF = { en = "The |cffffd200Rockjaw Invaders|r are nearby. |cffffd200Left Click|r on any |cffffd200Rockjaw Invaders|r to target it.", da = "De |cffffd200Rockjaw Invaders|r er i nærheden. |cffffd200Venstreklik|r på en |cffffd200Rockjaw Invaders|r for at vælge den som mål.", by = "claude-haiku-5-5" }
@@ -10705,9 +10705,9 @@ L.ERR_SOR_INVALID_EMAIL = { en = "That email address is invalid.", da = "Den e-m
 L.ERR_SOR_INVALID_COMMENT = { en = "That comment has invalid characters.", da = "Kommentaren indeholder ugyldige tegn.", by = "claude-haiku-5-5" }
 L.RF_DESERTER_OTHER = { en = "The following players in your group have recently deserted a group and may not yet queue again:", da = "Følgende spillere i din gruppe har for nylig forladt en gruppe og kan ikke sætte sig i kø igen endnu:", by = "claude-haiku-5-5" }
 L.RF_DESERTER_YOU = { en = "You recently deserted a group and may not queue again for:", da = "Du har for nylig forladt en gruppe og kan ikke stille op igen i:", by = "claude-haiku-5-5" }
-L.NO_LFD_WHILE_RF = { en = "You may not queue for a Dungeon while you are queued for a Raid.", da = "Du kan ikke søge i et fangehul, mens du er i kø til et togt.", by = "claude-haiku-5-5" }
+L.NO_LFD_WHILE_RF = { en = "You may not queue for a Dungeon while you are queued for a Raid.", da = "Du kan ikke søge i en dungeon, mens du er i kø til et togt.", by = "madsvcarlsen" }
 L.NO_LFR_WHILE_RF = { en = "You may not list yourself for Other Raids while you are queued for a Raid.", da = "Du kan ikke opføre dig selv til andre togter, mens du er i kø til et togt.", by = "claude-haiku-5-5" }
-L.NO_RF_WHILE_LFD = { en = "You may not queue for a Raid while you are queued for a Dungeon.", da = "Du kan ikke søge et togt, mens du er i kø til et fangehul.", by = "claude-haiku-5-5" }
+L.NO_RF_WHILE_LFD = { en = "You may not queue for a Raid while you are queued for a Dungeon.", da = "Du kan ikke søge et togt, mens du er i kø til en dungeon.", by = "madsvcarlsen" }
 L.NO_RF_WHILE_LFR = { en = "You may not queue for a Raid while you are listed for Other Raids.", da = "Du kan ikke søge et togt, mens du er opført til andre togter.", by = "claude-haiku-5-5" }
 L.GROUP1_CHAT_TAG1 = { en = "group1", da = "group1", by = "claude-haiku-5-5" }
 L.GROUP1_CHAT_TAG2 = { en = "group1", da = "group1", by = "claude-haiku-5-5" }
@@ -10903,8 +10903,8 @@ L.PET_BATTLE_CURRENT_XP_FORMAT_VERBOSE = { en = "XP: %d/%d", da = "XP: %d/%d", b
 L.PET_BATTLE_WEAK_TO_LABEL = { en = "Weak To:", da = "Svag over for:", by = "claude-haiku-5-5" }
 L.PET_BATTLE_RESISTANT_TO_LABEL = { en = "Resistant To:", da = "Resistent over for:", by = "claude-haiku-5-5" }
 L.PET_BATTLE_TURN_COOLDOWN = { en = "%d Round Cooldown", da = "%d runders nedkøling", by = "claude-haiku-5-5" }
-L.GROUP_FINDER = { en = "Dungeons & Raids", da = "Fangehuller & Togter", by = "claude-haiku-5-5" }
-L.CHALLENGES = { en = "Mythic+ Dungeons", da = "Mytisk+-fangehuller", by = "claude-haiku-5-5" }
+L.GROUP_FINDER = { en = "Dungeons & Raids", da = "Dungeons & Togter", by = "madsvcarlsen" }
+L.CHALLENGES = { en = "Mythic+ Dungeons", da = "Mytisk+-dungeons", by = "madsvcarlsen" }
 L.CHOOSE_PET_ABILITY = { en = "Choose One Ability", da = "Vælg én evne", by = "claude-haiku-5-5" }
 L.ERR_PET_JOURNAL_ALREADY_IN_LOADOUT = { en = "That pet is already in your loadout.", da = "Det kæledyr er allerede i din opstilling.", by = "claude-haiku-5-5" }
 L.CHALLENGES_NO_MEDAL = { en = "- No Medal -", da = "- Ingen medalje -", by = "claude-haiku-5-5" }
@@ -11225,8 +11225,8 @@ L.OPTION_TOOLTIP_ENABLE_PET_BATTLE_MUSIC = { en = "Enable special music during p
 L.LOOT_ROLLS = { en = "Loot Rolls", da = "Udbytteslag", by = "claude-haiku-5-5" }
 L.SCENARIOS = { en = "Scenarios", da = "Scenarier", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_161 = { en = "You can't do that while jumping or falling.", da = "Du kan ikke gøre det, mens du hopper eller falder.", by = "claude-haiku-5-5" }
-L.LEVEL_UP_DUNGEON = { en = "Dungeon Unlocked!", da = "Fangehul låst op!", by = "claude-haiku-5-5" }
-L.LEVEL_UP_DUNGEON2 = { en = "New dungeon unlocked:", da = "Nyt fangehul låst op:", by = "claude-haiku-5-5" }
+L.LEVEL_UP_DUNGEON = { en = "Dungeon Unlocked!", da = "Dungeon låst op!", by = "madsvcarlsen" }
+L.LEVEL_UP_DUNGEON2 = { en = "New dungeon unlocked:", da = "Nyt dungeon låst op:", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_162 = { en = "You must be transformed by Polyformic Acid.", da = "Du skal være forvandlet af Polyformic Acid.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_163 = { en = "There isn't enough acid left to store this transformation.", da = "Der er ikke nok syre tilbage til at gemme denne forvandling.", by = "claude-haiku-5-5" }
 L.LEVEL_UP_SPECIALIZATION_LINK = { en = "|cffFF4E00|Hspecpane:|h[Specializations]|h|r", da = "|cffFF4E00|Hspecpane:|h[Specialiseringer]|h|r", by = "claude-haiku-5-5" }
@@ -11450,15 +11450,15 @@ L.DUNGEON_FLOOR_ANCIENTMOGUCRYPT2 = { en = "Crypt Depths", da = "Krypten Depths"
 L.UNITNAME_TITLE_WAR_BANNER = { en = "%s's War Banner", da = "Krigsbanner tilhørende %s", by = "claude-haiku-5-5" }
 L.UNITNAME_SUMMON_TITLE18 = { en = "%s's War Banner", da = "Krigsbanner tilhørende %s", by = "claude-haiku-5-5" }
 L.PET_BATTLE_UI_VS = { en = "VS", da = "MOD", by = "claude-haiku-5-5" }
-L.LEVEL_UP_RAID = { en = "Raid Dungeon Unlocked!", da = "Raid-fangehul låst op!", by = "claude-haiku-5-5" }
-L.LEVEL_UP_RAID2 = { en = "New raid dungeon unlocked:", da = "Nyt raid-fangehul låst op:", by = "claude-haiku-5-5" }
-L.LEVEL_UP_HEROIC = { en = "Heroic Dungeons Unlocked!", da = "Heroiske fangehuller låst op!", by = "claude-haiku-5-5" }
-L.LEVEL_UP_HEROIC2 = { en = "New heroic dungeons unlocked:", da = "Nye heroiske fangehuller låst op:", by = "claude-haiku-5-5" }
+L.LEVEL_UP_RAID = { en = "Raid Dungeon Unlocked!", da = "Raid-dungeon låst op!", by = "madsvcarlsen" }
+L.LEVEL_UP_RAID2 = { en = "New raid dungeon unlocked:", da = "Nyt raid-dungeon låst op:", by = "madsvcarlsen" }
+L.LEVEL_UP_HEROIC = { en = "Heroic Dungeons Unlocked!", da = "Heroiske dungeons låst op!", by = "madsvcarlsen" }
+L.LEVEL_UP_HEROIC2 = { en = "New heroic dungeons unlocked:", da = "Nye heroiske dungeons låst op:", by = "madsvcarlsen" }
 L.EXPANSION_NAME4 = { en = "Mists of Pandaria", da = "Mists of Pandaria", by = "claude-haiku-5-5" }
 L.COMPANIONS_MICRO_BUTTON_NEW_BATTLE_SLOT = { en = "A new battle slot is available! Click here and drag a pet into the slot.", da = "En ny kampplads er ledig! Klik her og træk et kæledyr hen til pladsen.", by = "claude-haiku-5-5" }
 L.INVITATION_XREALM = { en = "%s invites you to a group.\n\nAccepting this invitation may transfer you to another realm.", da = "%s inviterer dig til en gruppe.\n\nNår du accepterer denne invitation, kan du blive flyttet til et andet rige.", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_TYPE4 = { en = "Scenario", da = "Scenarie", by = "claude-haiku-5-5" }
-L.GUILD_CHALLENGE_TYPE5 = { en = "Mythic+ Dungeon", da = "Mytisk+-fangehul", by = "claude-haiku-5-5" }
+L.GUILD_CHALLENGE_TYPE5 = { en = "Mythic+ Dungeon", da = "Mytisk+-dungeon", by = "madsvcarlsen" }
 L.ACCOUNT_WIDE_ACHIEVEMENT = { en = "Any character on your Account can make \nprogress towards this achievement.", da = "Enhver karakter på din konto kan gøre\nfremskridt mod denne bedrift.", by = "claude-haiku-5-5" }
 L.AUCTION_TIME_LEFT0 = { en = "Completed!", da = "Fuldført!", by = "claude-haiku-5-5" }
 L.AUCTION_TIME_LEFT0_DETAIL = { en = "Auction is done.", da = "Auktionen er afsluttet.", by = "claude-haiku-5-5" }
@@ -11497,7 +11497,7 @@ L.REPORT_PET_NAME_CONFIRMATION = { en = "Are you sure you want to report %s for 
 L.ACCOUNT_LEVEL_MOUNT = { en = "Account Mount", da = "Konto-Mount", by = "claude-haiku-5-5" }
 L.PARTY_IN_PUBLIC_GROUP_MESSAGE = { en = "This player is currently in an instance group.", da = "Denne spiller er i øjeblikket i en instansgruppe.", by = "claude-haiku-5-5" }
 L.GUILD_CHALLENGE_TOOLTIP4 = { en = "Complete any level-appropriate scenario while in a guild group.", da = "Fuldfør et scenarie, der passer til dit niveau, mens du er i en laugsgruppe.", by = "claude-haiku-5-5" }
-L.GUILD_CHALLENGE_TOOLTIP5 = { en = "Complete any dungeon from the current expansion after activating a Mythic Keystone while in a guild group.", da = "Fuldfør et fangehul fra den aktuelle udvidelse efter at have aktiveret en Mytisk-nøglesten, mens du er i en laugsgruppe.", by = "claude-haiku-5-5" }
+L.GUILD_CHALLENGE_TOOLTIP5 = { en = "Complete any dungeon from the current expansion after activating a Mythic Keystone while in a guild group.", da = "Fuldfør en dungeon fra den aktuelle udvidelse efter at have aktiveret en Mytisk-nøglesten, mens du er i en laugsgruppe.", by = "madsvcarlsen" }
 L.THUMBS_DOWN_TOOLTIP = { en = "You may mark up to 2 Battlegrounds\nto not be chosen when using the\nRandom Battleground feature.", da = "Du kan markere op til 2 slagmarker\nså de ikke vælges, når funktionen\nTilfældig slagmark bruges.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_165 = { en = "You have already sampled sap from this Feeder.", da = "Du har allerede udtaget saft fra denne Feeder.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_166 = { en = "Requires you to be near a Mantid Feeder in the Heart of Fear.", da = "Du skal være i nærheden af en Mantid Feeder i Heart of Fear.", by = "claude-haiku-5-5" }
@@ -11733,7 +11733,7 @@ L.BATTLE_PET_COMBAT_LOG_CAPTURED_REDUCED = { en = "You have captured %s %s!  (We
 L.DUNGEON_FLOOR_OONAKAGU16 = { en = "Oona Kagu", da = "Oona Kagu", by = "claude-haiku-5-5" }
 L.NPC_NAMES_DROPDOWN_HOSTILE = { en = "Hostile and Quest NPCs", da = "Fjendtlige og hverv-NPC'er", by = "claude-haiku-5-5" }
 L.NPC_NAMES_DROPDOWN_HOSTILE_TOOLTIP = { en = "Display names for hostile NPC's and those NPCs involved with quests or being tracked.", da = "Vis navne på fjendtlige NPC'er og de NPC'er, der er involveret i hverv, eller som spores.", by = "claude-haiku-5-5" }
-L.LOOKING_FOR_DUNGEON_PVEFRAME = { en = "Dungeon Finder", da = "Fangehulssøgeren", by = "claude-haiku-5-5" }
+L.LOOKING_FOR_DUNGEON_PVEFRAME = { en = "Dungeon Finder", da = "Dungeonfinderen", by = "madsvcarlsen" }
 L.RAID_FINDER_PVEFRAME = { en = "Raid Finder", da = "Togtfinder", by = "claude-haiku-5-5" }
 L.SCENARIOS_PVEFRAME = { en = "Scenarios", da = "Scenarier", by = "claude-haiku-5-5" }
 L.BATTLE_PET_OBJECT_MINE = { en = "Mine", da = "Mine", by = "claude-haiku-5-5" }
@@ -11997,7 +11997,7 @@ L.MAP_BAR_THUNDER_ISLE_ALLIANCE_TOOLTIP3 = { en = "Further contributions to the 
 L.MAP_BAR_THUNDER_ISLE_ALLIANCE_TOOLTIP4 = { en = "Further contributions to the Kirin Tor war effort are needed before the assault on the Foot of Lei Shen can begin.", da = "Der skal flere bidrag til Kirin Tors krigsindsats til, før angrebet på The Foot of Lei Shen kan begynde.", by = "claude-haiku-5-5" }
 L.LFG_BONUS_REPUTATION = { en = "Bonus Reputation:", da = "Bonusomdømme:", by = "claude-haiku-5-5" }
 L.LFG_CHOOSE_BONUS_REPUTATION = { en = "Choose Reputation", da = "Vælg omdømme", by = "claude-haiku-5-5" }
-L.DUNGEON_BONUS_VALOR = { en = "Some dungeons reward bonus valor.", da = "Nogle fangehuller giver ekstra heltemod.", by = "claude-haiku-5-5" }
+L.DUNGEON_BONUS_VALOR = { en = "Some dungeons reward bonus valor.", da = "Nogle dungeons giver ekstra heltemod.", by = "madsvcarlsen" }
 L.SCENARIO_BONUS_VALOR = { en = "Some scenarios reward bonus valor.", da = "Nogle scenarier giver ekstra tapperhed.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CANT_UNTALENT = { en = "You can't change that talent choice while %s is on cooldown.", da = "Du kan ikke ændre dit valgte talent, mens %s er på nedkøling.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_190 = { en = "You are not Electrified.", da = "Du er ikke elektrificeret.", by = "claude-haiku-5-5" }
@@ -12676,7 +12676,7 @@ L.SPLASH_BASE_LABEL = { en = "New in Warlords of Draenor Pre-Patch:", da = "Nyt 
 L.SPLASH_BASE_FEATURE1_TITLE = { en = "Interface Features", da = "Brugerfladefunktioner", by = "claude-haiku-5-5" }
 L.SPLASH_BASE_FEATURE1_DESC = { en = "Check out the new Toy Box, bag improvements, and Reagent Bank.", da = "Se den nye Legetøjskiste, forbedrede tasker og Reagensbanken.", by = "claude-haiku-5-5" }
 L.SPLASH_BASE_FEATURE2_TITLE = { en = "Premade Group Finder", da = "Gruppesøgning", by = "claude-haiku-5-5" }
-L.SPLASH_BASE_FEATURE2_DESC = { en = "List and browse groups for dungeons, raids, PvP, and more.", da = "Se og gennemse grupper til fangehuller, togter, PvP og meget mere.", by = "claude-haiku-5-5" }
+L.SPLASH_BASE_FEATURE2_DESC = { en = "List and browse groups for dungeons, raids, PvP, and more.", da = "Se og gennemse grupper til dungeons, togter, PvP og meget mere.", by = "madsvcarlsen" }
 L.SPLASH_BASE_RIGHT_TITLE = { en = "New Character Models", da = "Nye figurmodeller", by = "claude-haiku-5-5" }
 L.SPLASH_BASE_RIGHT_DESC = { en = "Your character has been upgraded with higher detail and upgraded animations.", da = "Din figur er opgraderet med højere detaljegrad og opdaterede animationer.", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_HEADER = { en = "What's New?", da = "Hvad er nyt?", by = "claude-haiku-5-5" }
@@ -13017,7 +13017,7 @@ L.CAPACITANCE_SHIPMENT_COOLDOWN = { en = "Cooldown: %s", da = "Nedkøling: %s", 
 L.CAPACITANCE_SHIPMENT_READY = { en = "Work Order ready for pickup!", da = "Arbejdsordre klar til afhentning!", by = "claude-haiku-5-5" }
 L.MOUNT_JOURNAL_NO_VALID_FAVORITES = { en = "You have selected no favorite mounts appropriate for this area.\nRight-Click in the Mount Journal to set Favorites.", da = "Du har ikke valgt nogen favorit-Mounts, der passer til dette område.\nHøjreklik i Mount-journalen for at vælge favoritter.", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLEGROUPFINDER = { en = "Toggle Group Finder", da = "Skift gruppesøgning", by = "claude-haiku-5-5" }
-L.BINDING_NAME_TOGGLEDUNGEONSANDRAIDS = { en = "Toggle Dungeons & Raids", da = "Skift fangehuller og togter", by = "claude-haiku-5-5" }
+L.BINDING_NAME_TOGGLEDUNGEONSANDRAIDS = { en = "Toggle Dungeons & Raids", da = "Skift dungeons og togter", by = "madsvcarlsen" }
 L.BINDING_NAME_TOGGLECOLLECTIONS = { en = "Toggle Collections", da = "Skift samlinger", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLETOYBOX = { en = "Toggle Toy Box", da = "Skift legetøjskiste", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HIGHMAULRAID0 = { en = "Path of Victors", da = "Path of Victors", by = "claude-haiku-5-5" }
@@ -13052,7 +13052,7 @@ L.REAGENT_BANK_HELP = { en = "The Reagent Bank gives you additional storage for 
 L.CANNOT_DO_THIS_WITH_LFGLIST_APP = { en = "You can't do this while you have active Premade Group applications.", da = "Du kan ikke gøre dette, mens du har aktive ansøgninger til færdige grupper.", by = "claude-haiku-5-5" }
 L.CANNOT_DO_THIS_WHILE_LFGLIST_LISTED = { en = "You can't do this while your group is listed in Premade Groups.", da = "Du kan ikke gøre dette, mens din gruppe er opført under Færdige grupper.", by = "claude-haiku-5-5" }
 L.CANNOT_DO_THIS_IN_LFG_PARTY = { en = "You can't do this while in a matchmade group.", da = "Du kan ikke gøre dette, mens du er i en matchmaking-gruppe.", by = "claude-haiku-5-5" }
-L.CANNOT_DO_THIS_IN_PVE_QUEUE = { en = "You can't do this while queued for a Dungeon, Raid, or Scenario.", da = "Du kan ikke gøre dette, mens du er i kø til et fangehul, et togt eller et scenarie.", by = "claude-haiku-5-5" }
+L.CANNOT_DO_THIS_IN_PVE_QUEUE = { en = "You can't do this while queued for a Dungeon, Raid, or Scenario.", da = "Du kan ikke gøre dette, mens du er i kø til en dungeon, et togt eller et scenarie.", by = "madsvcarlsen" }
 L.CANNOT_DO_THIS_IN_PVP_QUEUE = { en = "You can't do this while queued for a Battleground or Arena.", da = "Du kan ikke gøre dette, mens du er i kø til en slagmark eller arena.", by = "claude-haiku-5-5" }
 L.CANNOT_DO_THIS_IN_BATTLEGROUND = { en = "You can't do this while queued for or inside a Battleground or Arena.", da = "Du kan ikke gøre dette, mens du er i kø til en slagmark eller arena, eller er inde i en.", by = "claude-haiku-5-5" }
 L.ERR_ALREADY_USING_LFG_LIST = { en = "You can't do that while using Premade Groups.", da = "Du kan ikke gøre det, mens du bruger færdige grupper.", by = "claude-haiku-5-5" }
@@ -13642,9 +13642,9 @@ L.GARRISON_ACTIVE_BONUSES = { en = "Active Bonuses", da = "Aktive bonusser", by 
 L.GARRISON_BONUS_AREA_TITLE = { en = "Area Buff", da = "Områdeforstærkning", by = "claude-haiku-5-5" }
 L.GARRISON_BONUS_EFFECT_TIME_LEFT = { en = "|cffffd200Time Left:|r |cffffffff%s|r", da = "|cffffd200Tid tilbage:|r |cffffffff%s|r", by = "claude-haiku-5-5" }
 L.CANNOT_DO_THIS_WHILE_PVP_QUEUING = { en = "You can't do this while queuing for a Battleground or Arena.", da = "Du kan ikke gøre dette, mens du er i kø til en slagmark eller arena.", by = "claude-haiku-5-5" }
-L.CANNOT_DO_THIS_WHILE_PVE_QUEUING = { en = "You can't do this while queuing for a Dungeon, Raid, or Scenario.", da = "Du kan ikke gøre dette, mens du er i kø til et fangehul, et togt eller et scenarie.", by = "claude-haiku-5-5" }
-L.LFD_TIMEWALKER_RANDOM_EXPLANATION = { en = "Timewalking lets you revisit lower-level dungeons, scaling the dungeon's difficulty and rewards to your level.", da = "Tidsvandring lader dig vende tilbage til fangehuller på lavere niveau og tilpasser fangehullets sværhedsgrad og belønninger til dit niveau.", by = "claude-haiku-5-5" }
-L.LFG_TYPE_RANDOM_TIMEWALKER_DUNGEON = { en = "Random Timewalking Dungeon", da = "Tilfældigt tidsvandringsfangehul", by = "claude-haiku-5-5" }
+L.CANNOT_DO_THIS_WHILE_PVE_QUEUING = { en = "You can't do this while queuing for a Dungeon, Raid, or Scenario.", da = "Du kan ikke gøre dette, mens du er i kø til en dungeon, et togt eller et scenarie.", by = "madsvcarlsen" }
+L.LFD_TIMEWALKER_RANDOM_EXPLANATION = { en = "Timewalking lets you revisit lower-level dungeons, scaling the dungeon's difficulty and rewards to your level.", da = "Tidsvandring lader dig vende tilbage til dungeons på lavere niveau og tilpasser dungeonens sværhedsgrad og belønninger til dit niveau.", by = "madsvcarlsen" }
+L.LFG_TYPE_RANDOM_TIMEWALKER_DUNGEON = { en = "Random Timewalking Dungeon", da = "Tilfældigt tidsvandringsdungeon", by = "madsvcarlsen" }
 L.INCLUDED_DUNGEONS_TIMEWALKER_EMPTY = { en = "The levels of people in your group are not close enough to be eligible for any Random Timewalking Dungeons.", da = "Niveauerne for spillerne i din gruppe er ikke tæt nok på hinanden til at være berettiget til nogen tilfældige Timewalking-instanser.", by = "claude-haiku-5-5" }
 L.GARRISON_SKIP_ANIMATION_LABEL = { en = "Hit the space bar to skip|nmission report animations.", da = "Tryk på mellemrumstasten for at springe|nmissionsrapportens animationer over.", by = "claude-haiku-5-5" }
 L.GARRISON_SKIP_MISSION_LABEL = { en = "Hit the space bar to skip|nmission report animations.", da = "Tryk på mellemrumstasten for at springe|nmissionsrapportens animationer over.", by = "claude-haiku-5-5" }
@@ -13994,7 +13994,7 @@ L.CHALLENGE_MODE_ENEMY_EXTRA_DAMAGE = { en = "Extra Damage", da = "Ekstra skade"
 L.CHALLENGE_MODE_ENEMY_EXTRA_DAMAGE_DESCRIPTION = { en = "Enemies deal %d%% more damage.", da = "Fjender gør %d%% mere skade.", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_INSERT_KEYSTONE = { en = "Insert Mythic Keystone", da = "Indsæt Mytisk-nøgle", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_START_CHALLENGE = { en = "Activate", da = "Aktivér", by = "claude-haiku-5-5" }
-L.ERR_CHALLENGE_MODE_INCORRECT_KEYSTONE = { en = "That keystone is for a different dungeon.", da = "Den nøglesten er til et andet fangehul.", by = "claude-haiku-5-5" }
+L.ERR_CHALLENGE_MODE_INCORRECT_KEYSTONE = { en = "That keystone is for a different dungeon.", da = "Den nøglesten er til et andet dungeon.", by = "madsvcarlsen" }
 L.CHALLENGE_MODE_POWER_LEVEL = { en = "Level %d", da = "Niveau %d", by = "claude-haiku-5-5" }
 L.UPGRADED_RECIPE_LEARNED_TITLE = { en = "Recipe Upgraded!", da = "Opskrift opgraderet!", by = "claude-haiku-5-5" }
 L.BOOST2_PALADINRET_JUDGMENT = { en = "Use |cFFFFFFFFJudgment|r.\n\n|cFFFFFFFFJudgment|r can be cast from range.", da = "Brug |cFFFFFFFFDom|r.\n\n|cFFFFFFFFDom|r kan kastes på afstand.", by = "claude-haiku-5-5" }
@@ -14005,7 +14005,7 @@ L.BOOST2_PALADINRET_TEMPLARSVERDICT = { en = "Use |cFFFFFFFFTemplar's Verdict|r 
 L.BOOST2_PALADINRET_DIVINESHIELD = { en = "Use |cFFFFFFFFDivine Shield|r to become Immune to attacks.", da = "Brug |cFFFFFFFFGudommeligt skjold|r for at blive immun over for angreb.", by = "claude-haiku-5-5" }
 L.BOOST2_PALADINRET_FLASHOFLIGHT = { en = "Use |cFFFFFFFFFlash of Light|r to heal yourself.", da = "Brug |cFFFFFFFFLysets glimt|r for at hele dig selv.", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_ITEM_POWER_LEVEL = { en = "Mythic Level %d", da = "Mytisk-niveau %d", by = "claude-haiku-5-5" }
-L.CHALLENGE_MODE_DUNGEON_MODIFIERS = { en = "Dungeon Modifiers:", da = "Fangehulsmodifikatorer:", by = "claude-haiku-5-5" }
+L.CHALLENGE_MODE_DUNGEON_MODIFIERS = { en = "Dungeon Modifiers:", da = "Dungeonmodifikatorer:", by = "madsvcarlsen" }
 L.CHALLENGE_MODE_KEYSTONE_NAME = { en = "Keystone: %s", da = "Nøglesten: %s", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_KEYSTONE_DEPLETED = { en = "Depleted", da = "Opbrugt", by = "claude-haiku-5-5" }
 L.TRACKER_HEADER_WORLD_QUESTS = { en = "World Quests", da = "Verdenshverv", by = "claude-haiku-5-5" }
@@ -14021,7 +14021,7 @@ L.ORDER_HALL_FOLLOWERS = { en = "Class Hall Followers", da = "Klassehallens føl
 L.GARRISON_MISSION_REQUIRED_CHANCE_NOT_MET = { en = "Required chance not met", da = "Krævet chance ikke opfyldt", by = "claude-haiku-5-5" }
 L.MAP_UNDER_INVASION = { en = "Under Invasion", da = "Under Invasion", by = "claude-haiku-5-5" }
 L.INVASION_TIME_FORMAT = { en = "%s |cFFFF0000|r", da = "%s |cFFFF0000|r", by = "claude-haiku-5-5" }
-L.ERR_NO_CHALLENGE_MODE_REWARD = { en = "Complete a Mythic+ dungeon and return next week to claim your reward.", da = "Gennemfør et Mytisk+-fangehul og vend tilbage i næste uge for at hente din belønning.", by = "claude-haiku-5-5" }
+L.ERR_NO_CHALLENGE_MODE_REWARD = { en = "Complete a Mythic+ dungeon and return next week to claim your reward.", da = "Gennemfør et Mytisk+-dungeon og vend tilbage i næste uge for at hente din belønning.", by = "madsvcarlsen" }
 L.ERR_CLAIMED_CHALLENGE_MODE_REWARD = { en = "You have already claimed your Challenger's Bounty for the week.", da = "Du har allerede hentet din Udfordrerens dusør for ugen.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_280 = { en = "Requires an active Healing Rain.", da = "Kræver en aktiv Healing Rain.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_VOIDWALKER = { en = "Summon your |cFFFFFFFFVoidwalker|r.", da = "Hidkald din |cFFFFFFFFTomrumsvandrer|r.", by = "madsvcarlsen" }
@@ -14050,13 +14050,13 @@ L.BOOST2_SHAMANELE_EARTHSHOCK = { en = "Use |cFFFFFFFFEarth Shock|r to spend |cF
 L.BOOST2_SHAMANELE_LIGHTNINGBOLT = { en = "Use |cFFFFFFFFLightning Bolt|r.", da = "Brug |cFFFFFFFFLynbolt|r.", by = "claude-haiku-5-5" }
 L.ERR_CHALLENGE_MODE_PERIOD_RESET_SS = { en = "This instance will close at %s. (%s remaining)", da = "Denne instans lukker kl. %s. (%s tilbage)", by = "claude-haiku-5-5" }
 L.BINDING_NAME_TOGGLEWINDOWED = { en = "Toggle Windowed Mode", da = "Skift vindustilstand", by = "claude-haiku-5-5" }
-L.CHALLENGE_MODE_KEYSTONE_DEPLETED_AT_START = { en = "You will not receive a loot chest by completing this dungeon. However, finishing the dungeon in time will recharge and upgrade the keystone.", da = "Du får ikke en byttekiste ved at gennemføre dette fangehul. Men hvis du gennemfører fangehullet i tide, bliver nøglestenen genopladet og opgraderet.", by = "claude-haiku-5-5" }
+L.CHALLENGE_MODE_KEYSTONE_DEPLETED_AT_START = { en = "You will not receive a loot chest by completing this dungeon. However, finishing the dungeon in time will recharge and upgrade the keystone.", da = "Du får ikke en byttekiste ved at gennemføre denne dungeon. Men hvis du gennemfører dungeonen i tide, bliver nøglestenen genopladet og opgraderet.", by = "madsvcarlsen" }
 L.GARRISON_MISSION_REQUIRED_FOLLOWERS_NOT_FOUND = { en = "This mission requires specific followers.", da = "Denne mission kræver bestemte følgere.", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_DEPLETED_KEYSTONE = { en = "Depleted Keystone", da = "Opbrugt nøglesten", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_TIMES_UP = { en = "Time's Up", da = "Tiden er gået!", by = "claude-haiku-5-5" }
-L.CHALLENGE_MODE_TIMES_UP_LOOT = { en = "Your keystone will not be upgraded. However, you will still receive a loot chest by completing this dungeon.", da = "Din nøglesten bliver ikke opgraderet. Du får dog stadig en byttekiste, når du gennemfører dette fangehul.", by = "claude-haiku-5-5" }
-L.CHALLENGE_MODE_TIMES_UP_NO_LOOT = { en = "Your keystone will not be upgraded. You will not receive a loot chest by completing this dungeon. To start over, your leader can right-click their portrait and select \"Reset Mythic Dungeon.\"", da = "Din nøglesten bliver ikke opgraderet. Du får ikke en byttekiste ved at gennemføre dette fangehul. For at starte forfra kan din leder højreklikke på sit portræt og vælge \"Nulstil Mytisk-fangehul\".", by = "claude-haiku-5-5" }
-L.CHALLENGE_MODE_TIMES_UP_NO_LOOT_LEADER = { en = "Your keystone will not be upgraded. You will not receive a loot chest by completing this dungeon. To start over, you can right-click your portrait and select \"Reset Mythic Dungeon.\"", da = "Din nøglesten bliver ikke opgraderet. Du får ikke en byttekiste ved at gennemføre dette fangehul. For at starte forfra kan du højreklikke på dit portræt og vælge \"Nulstil Mytisk-fangehul\".", by = "claude-haiku-5-5" }
+L.CHALLENGE_MODE_TIMES_UP_LOOT = { en = "Your keystone will not be upgraded. However, you will still receive a loot chest by completing this dungeon.", da = "Din nøglesten bliver ikke opgraderet. Du får dog stadig en byttekiste, når du gennemfører denne dungeon.", by = "madsvcarlsen" }
+L.CHALLENGE_MODE_TIMES_UP_NO_LOOT = { en = "Your keystone will not be upgraded. You will not receive a loot chest by completing this dungeon. To start over, your leader can right-click their portrait and select \"Reset Mythic Dungeon.\"", da = "Din nøglesten bliver ikke opgraderet. Du får ikke en byttekiste ved at gennemføre denne dungeon. For at starte forfra kan din leder højreklikke på sit portræt og vælge \"Nulstil Mytisk dungeon\".", by = "madsvcarlsen" }
+L.CHALLENGE_MODE_TIMES_UP_NO_LOOT_LEADER = { en = "Your keystone will not be upgraded. You will not receive a loot chest by completing this dungeon. To start over, you can right-click your portrait and select \"Reset Mythic Dungeon.\"", da = "Din nøglesten bliver ikke opgraderet. Du får ikke en byttekiste ved at gennemføre denne dungeon. For at starte forfra kan du højreklikke på dit portræt og vælge \"Nulstil Mytisk dungeon\".", by = "madsvcarlsen" }
 L.SHOW_PRIMARY_PROFESSION_ON_MAP_TEXT = { en = "Primary Profession World Quests", da = "Verdensopgaver for primært håndværk", by = "claude-haiku-5-5" }
 L.SHOW_SECONDARY_PROFESSION_ON_MAP_TEXT = { en = "Secondary Profession World Quests", da = "Verdensopgaver for sekundært håndværk", by = "claude-haiku-5-5" }
 L.ARTIFACT_DK_BLOOD = { en = "Maw of the Damned", da = "Maw of the Damned", by = "claude-haiku-5-5" }
@@ -14114,7 +14114,7 @@ L.ORDER_HALL_MAGE = { en = "Hall of the Guardian", da = "Hall of the Guardian", 
 L.ORDER_HALL_WARLOCK = { en = "Dreadscar Rift", da = "Dreadscar Rift", by = "claude-haiku-5-5" }
 L.ORDER_HALL_DRUID = { en = "The Dreamgrove", da = "The Dreamgrove", by = "claude-haiku-5-5" }
 L.ORDER_HALL_DEMONHUNTER = { en = "The Fel Hammer", da = "The Fel Hammer", by = "claude-haiku-5-5" }
-L.ERR_CHALLENGE_MODE_RESET_KEYSTONE = { en = "You may not reset a Mythic dungeon that was started with an energized Keystone. Complete the dungeon to claim your rewards.", da = "Du kan ikke nulstille et Mytisk fangehul, der blev startet med en opladt nøglesten. Fuldfør fangehullet for at hente dine belønninger.", by = "claude-haiku-5-5" }
+L.ERR_CHALLENGE_MODE_RESET_KEYSTONE = { en = "You may not reset a Mythic dungeon that was started with an energized Keystone. Complete the dungeon to claim your rewards.", da = "Du kan ikke nulstille et Mytisk dungeon, der blev startet med en opladt nøglesten. Fuldfør dungeonen for at hente dine belønninger.", by = "madsvcarlsen" }
 L.BOOST2_SHAMANELE_CHAINLIGHTNING = { en = "Use |cFFFFFFFFChain Lightning|r to strike multiple targets.", da = "Brug |cFFFFFFFFKædelyn|r for at ramme flere mål.", by = "claude-haiku-5-5" }
 L.BOOST2_SHAMANELE_HEALINGSURGE = { en = "Use |cFFFFFFFFHealing Surge|r to heal yourself.", da = "Brug |cFFFFFFFFHelende bølge|r for at hele dig selv.", by = "claude-haiku-5-5" }
 L.BOOST2_SHAMANELE_FIREELEMENTAL = { en = "Summon a |cFFFFFFFFFire Elemental|r when in trouble.", da = "Hidkald et |cFFFFFFFFIldelementar|r, når du er i problemer.", by = "madsvcarlsen" }
@@ -15381,7 +15381,7 @@ L.SPELL_FAILED_NO_BONE_SHIELD = { en = "Requires Bone Shield charges", da = "Kr�
 L.ARTIFACT_SHAMAN_RESTORATION_WEAPONNAME = { en = "Sharas'dal", da = "Sharas'dal", by = "claude-haiku-5-5" }
 L.ERR_INVALID_QUEST_TARGET = { en = "That quest is not a valid target.", da = "Det hverv er ikke et gyldigt mål.", by = "claude-haiku-5-5" }
 L.ARTIFACT_WARLOCK_DEST = { en = "Scepter of Sargeras", da = "Scepter of Sargeras", by = "claude-haiku-5-5" }
-L.ERR_CHALLENGE_MODE_IN_PROGRESS = { en = "You can't enter a Mythic+ dungeon that is in progress", da = "Du kan ikke gå ind i et Mytisk+ fangehul, der er i gang.", by = "claude-haiku-5-5" }
+L.ERR_CHALLENGE_MODE_IN_PROGRESS = { en = "You can't enter a Mythic+ dungeon that is in progress", da = "Du kan ikke gå ind i et Mytisk+ dungeon, der er i gang.", by = "madsvcarlsen" }
 L.GARRISON_ABILITY_UNLOCK_TOOLTIP = { en = "|n|nUpgrade %s to %s quality to unlock this ability.", da = "|n|nOpgrader %s til %s-kvalitet for at låse denne evne op.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_MUST_KNOW_SUPERCEDING_SPELL = { en = "Must know previous spell rank to learn.", da = "Du skal kende den forrige trolddomsrang for at lære den.", by = "claude-haiku-5-5" }
 L.TRANSMOGRIFY_CLEAR_ALL_PENDING = { en = "Undo all pending changes", da = "Fortryd alle ventende ændringer", by = "claude-haiku-5-5" }
@@ -15395,7 +15395,7 @@ L.CHARACTER_SELECT_INFO_TRIAL_BOOST_LOCKED_TOOLTIP_TEXT = { en = "Apply a Charac
 L.CHARACTER_TYPE_FRAME_TRIAL_BOOST_CHARACTER_TOOLTIP_INVALID = { en = "|nClass Trial is not available for Demon Hunters.", da = "|nKlasseprøve er ikke tilgængelig for Dæmonjægere.", by = "claude-haiku-5-5" }
 L.INSANITY = { en = "Insanity", da = "Vanvid", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_WEEKLY_BEST = { en = "Weekly Best", da = "Ugentligt bedste", by = "claude-haiku-5-5" }
-L.CHALLENGE_MODE_NO_RUNS_THIS_WEEK = { en = "You haven't completed any Mythic+ dungeons this week", da = "Du har ikke gennemført nogen Mytisk+-fangehuller denne uge", by = "claude-haiku-5-5" }
+L.CHALLENGE_MODE_NO_RUNS_THIS_WEEK = { en = "You haven't completed any Mythic+ dungeons this week", da = "Du har ikke gennemført nogen Mytisk+-dungeons denne uge", by = "madsvcarlsen" }
 L.CHALLENGE_MODE_GUILD_BEST_LINE_YOU = { en = "|c%s%s (You)|r", da = "|c%s%s (Dig)|r", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_GUILD_BEST_LINE_TOOLTIP_TITLE = { en = "%s|nLevel %d", da = "%s|nNiveau %d", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_WEEKLY_REWARD_AVAILABLE = { en = "You've earned a reward chest for last week's performance.\nVisit your Class Hall to claim it!", da = "Du har optjent en belønningskiste for din præstation i sidste uge.\nBesøg din klassehal for at hente den!", by = "claude-haiku-5-5" }
@@ -15859,8 +15859,8 @@ L.CHAR_LOGIN_LOCKED_BY_RESTRICTION = { en = "Login is currently restricted on th
 L.AUCTION_BROWSE_UNIT_PRICE_SORT = { en = "Price Per Unit", da = "Pris pr. enhed", by = "claude-haiku-5-5" }
 L.BATTLENET_FRIEND_REQUEST_RECEIVED = { en = "You have received a Real ID friend request", da = "Du har modtaget en Real ID-venneanmodning", by = "claude-haiku-5-5" }
 L.SOCIAL_QUEUE_QUEUED_FOR = { en = "queued for", da = "i kø til", by = "claude-haiku-5-5" }
-L.SOCIAL_QUEUE_FORMAT_DUNGEON = { en = "Dungeon: %s", da = "Fangehul: %s", by = "claude-haiku-5-5" }
-L.SOCIAL_QUEUE_FORMAT_HEROIC_DUNGEON = { en = "Dungeon: Heroic %s", da = "Fangehul: Heroisk %s", by = "claude-haiku-5-5" }
+L.SOCIAL_QUEUE_FORMAT_DUNGEON = { en = "Dungeon: %s", da = "Dungeon: %s", by = "madsvcarlsen" }
+L.SOCIAL_QUEUE_FORMAT_HEROIC_DUNGEON = { en = "Dungeon: Heroic %s", da = "Dungeon: Heroisk %s", by = "madsvcarlsen" }
 L.SOCIAL_QUEUE_FORMAT_RAID = { en = "Raid: %s", da = "Togt: %s", by = "claude-haiku-5-5" }
 L.SOCIAL_QUEUE_FORMAT_WORLDPVP = { en = "World PvP: %s", da = "Verden-PvP: %s", by = "claude-haiku-5-5" }
 L.SOCIAL_QUEUE_FORMAT_BATTLEGROUND = { en = "Battleground: %s", da = "Slagmark: %s", by = "claude-haiku-5-5" }
@@ -15884,7 +15884,7 @@ L.SPLASH_LEGION_NEW_7_1_FEATURE1_DESC = { en = "Odyn summons you to vanquish Hel
 L.SPLASH_LEGION_NEW_7_1_FEATURE2_TITLE = { en = "Nightfallen Insurrection", da = "Nightfallen-oprøret", by = "claude-haiku-5-5" }
 L.SPLASH_LEGION_NEW_7_1_FEATURE2_DESC = { en = "Rally the people of Suramar and make ready to siege the Nighthold!", da = "Samle folket i Suramar og gør dig klar til at belejre Nighthold!", by = "claude-haiku-5-5" }
 L.SPLASH_LEGION_NEW_7_1_RIGHT_TITLE = { en = "Return to Karazhan", da = "Tilbage til Karazhan", by = "claude-haiku-5-5" }
-L.SPLASH_LEGION_NEW_7_1_RIGHT_DESC = { en = "This sprawling Mythic-only dungeon awaits. Venture deep within the famed home of Medivh and fight the Legion!", da = "Et vidtstrakt fangehul, kun for Mytisk, venter. Træng dybt ind i Medivhs berømte hjem, og kæmp mod Legion!", by = "claude-haiku-5-5" }
+L.SPLASH_LEGION_NEW_7_1_RIGHT_DESC = { en = "This sprawling Mythic-only dungeon awaits. Venture deep within the famed home of Medivh and fight the Legion!", da = "Et vidtstrakt dungeon, kun for Mytisk, venter. Træng dybt ind i Medivhs berømte hjem, og kæmp mod Legion!", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DEADWINDPASS23 = { en = "The Master's Cellar", da = "Mesterens kælder", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DEADWINDPASS24 = { en = "Lower Cellar", da = "Nedre kælder", by = "claude-haiku-5-5" }
 L.QUICK_JOIN_TOAST_MESSAGE = { en = "%s queued for %s", da = "%s er i kø til %s", by = "claude-haiku-5-5" }
@@ -16069,7 +16069,7 @@ L.SPLASH_LEGION_NEW_7_2_FEATURE2_TITLE = { en = "Transmogrification Sets", da = 
 L.SPLASH_LEGION_NEW_7_2_FEATURE2_DESC = { en = "Collect and track all the appearance sets for your class.", da = "Saml og hold øje med alle udseendesæt til din klasse.", by = "claude-haiku-5-5" }
 L.RELIC_TOOLTIP_RANK_INCREASE_RANDOM = { en = "+%d |4Rank:Ranks;:|r |cFFFFFFFFRandom Minor Trait|r", da = "+%d |4rang:rang;:|r |cFFFFFFFFTilfældig mindre egenskab|r", by = "claude-haiku-5-5" }
 L.MINIMAP_TRACKING_TRIVIAL_QUESTS = { en = "Low-Level Quests", da = "Hverv På Lavt Niveau", by = "claude-haiku-5-5" }
-L.ERR_CLAIMED_CHALLENGE_MODE_REWARD_OLD = { en = "You didn't complete a Mythic+ dungeon last week", da = "Du fuldførte ikke et Mytisk+ fangehul i sidste uge", by = "claude-haiku-5-5" }
+L.ERR_CLAIMED_CHALLENGE_MODE_REWARD_OLD = { en = "You didn't complete a Mythic+ dungeon last week", da = "Du fuldførte ikke et Mytisk+ dungeon i sidste uge", by = "madsvcarlsen" }
 L.MINIMAP_TRACKING_TRANSMOGRIFIER = { en = "Transmogrifier", da = "Transmogrifier", by = "claude-haiku-5-5" }
 L.BRAWL_TOOLTIP_MAP = { en = "Map", da = "Kort", by = "claude-haiku-5-5" }
 L.CONTRIBUTION_POI_TOOLTIP_PERCENTAGE_BUILT = { en = "%s Built", da = "%s opført", by = "claude-haiku-5-5" }
@@ -16362,7 +16362,7 @@ L.LOOT_JOURNAL_LEGENDARIES_SOURCE_QUEST = { en = "Quest", da = "Quest", by = "cl
 L.LOOT_JOURNAL_LEGENDARIES_SOURCE_ACHIEVEMENT = { en = "Achievement", da = "Bedrift", by = "claude-haiku-5-5" }
 L.LOOT_JOURNAL_LEGENDARIES_ITEM_WITH_SOURCE = { en = "%s |cff66bbff(%s)|r", da = "%s |cff66bbff(%s)|r", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_347 = { en = "This item requires a Flight Master's Whistle.", da = "Denne genstand kræver en Flight Master's Whistle.", by = "claude-haiku-5-5" }
-L.ERR_CHALLENGE_MODE_ALREADY_COMPLETE = { en = "This Mythic+ dungeon has already been completed.", da = "Dette Mytisk+ fangehul er allerede fuldført.", by = "claude-haiku-5-5" }
+L.ERR_CHALLENGE_MODE_ALREADY_COMPLETE = { en = "This Mythic+ dungeon has already been completed.", da = "Dette Mytisk+ dungeon er allerede fuldført.", by = "madsvcarlsen" }
 L.SPLASH_LEGION_NEW_7_3_LABEL = { en = "New in Shadows of Argus!", da = "Nyt i Shadows of Argus!", by = "claude-haiku-5-5" }
 L.SPLASH_LEGION_NEW_7_3_RIGHT_TITLE = { en = "Argus", da = "Argus", by = "claude-haiku-5-5" }
 L.SPLASH_LEGION_NEW_7_3_RIGHT_DESC = { en = "Begin the final battle against the Burning Legion.", da = "Begynd den sidste kamp mod Burning Legion.", by = "claude-haiku-5-5" }
@@ -17133,13 +17133,13 @@ L.EMOTE521_CMD3 = { en = "/meow", da = "/meow", by = "claude-haiku-5-5" }
 L.GARRISON_TYPE_8_0_LANDING_PAGE_TITLE = { en = "Missions", da = "Missioner", by = "claude-haiku-5-5" }
 L.GARRISON_TYPE_8_0_LANDING_PAGE_TOOLTIP = { en = "Click to show the Mission report", da = "Klik for at vise missionsrapporten", by = "claude-haiku-5-5" }
 L.MYTHIC_PLUS_BEST_WEEKLY = { en = "Best: |cFFFFFFFF%s (%d)|r", da = "Bedst: |cFFFFFFFF%s (%d)|r", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_INCOMPLETE_WEEKLY_KEYSTONE = { en = "Complete a Mythic dungeon with your Keystone to earn:", da = "Fuldfør et Mytisk-fangehul med din nøglesten for at optjene:", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_MISSING_KEYSTONE_MESSAGE = { en = "In Mythic difficulty, each dungeon you complete increases the difficulty and the rewards of the next dungeon.\n\nEach week you'll receive a selection of rewards based on the Mythic dungeons you completed.\n\nTo get started, set your dungeon difficulty to Mythic and complete any of the dungeons below.", da = "På Mytisk-sværhedsgrad øger hvert fangehul, du gennemfører, sværhedsgraden og belønningerne for det næste fangehul.\n\nHver uge modtager du et udvalg af belønninger baseret på de Mytisk-fangehuller, du har gennemført.\n\nFor at komme i gang skal du sætte din fangehulssværhedsgrad til Mytisk og gennemføre et af fangehullerne nedenfor.", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_INCOMPLETE_WEEKLY_KEYSTONE = { en = "Complete a Mythic dungeon with your Keystone to earn:", da = "Fuldfør et Mytisk-dungeon med din nøglesten for at optjene:", by = "madsvcarlsen" }
+L.MYTHIC_PLUS_MISSING_KEYSTONE_MESSAGE = { en = "In Mythic difficulty, each dungeon you complete increases the difficulty and the rewards of the next dungeon.\n\nEach week you'll receive a selection of rewards based on the Mythic dungeons you completed.\n\nTo get started, set your dungeon difficulty to Mythic and complete any of the dungeons below.", da = "På Mytisk-sværhedsgrad øger hvert dungeon, du gennemfører, sværhedsgraden og belønningerne for det næste dungeon.\n\nHver uge modtager du et udvalg af belønninger baseret på de Mytisk-dungeons, du har gennemført.\n\nFor at komme i gang skal du sætte din dungeonsværhedsgrad til Mytisk og gennemføre et af dungeonsne nedenfor.", by = "madsvcarlsen" }
 L.CALENDAR_CREATE_COMMUNITY_EVENT = { en = "Create Community Event", da = "Opret fællesskabsbegivenhed", by = "claude-haiku-5-5" }
 L.MYTHIC_PLUS_CHEST_KEYSTONE_LEVEL = { en = "Mythic Level %d Chest", da = "Mytisk-Niveau %d-Kiste", by = "claude-haiku-5-5" }
 L.COMMUNITIES_INVITATION_SENT = { en = "You have invited %s to join %s.", da = "Du har inviteret %s til at deltage i %s.", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_CHEST_LEVEL_BELOW_15 = { en = "Completing a Mythic Level %d dungeon will improve your reward to item level %d.", da = "Fuldførelse af et Mytisk-fangehul på niveau %d forbedrer din belønning til genstandsniveau %d.", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_CHEST_LEVEL_ABOVE_15 = { en = "Completing higher level dungeons will result in a larger Artifact Power reward.", da = "Fuldførelse af fangehuller på højere niveau giver en større belønning i Artefaktkraft.", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_CHEST_LEVEL_BELOW_15 = { en = "Completing a Mythic Level %d dungeon will improve your reward to item level %d.", da = "Fuldførelse af et Mytisk-dungeon på niveau %d forbedrer din belønning til genstandsniveau %d.", by = "madsvcarlsen" }
+L.MYTHIC_PLUS_CHEST_LEVEL_ABOVE_15 = { en = "Completing higher level dungeons will result in a larger Artifact Power reward.", da = "Fuldførelse af dungeons på højere niveau giver en større belønning i Artefaktkraft.", by = "madsvcarlsen" }
 L.MYTHIC_PLUS_CHEST_ITEM_LEVEL_REWARD = { en = "Your weekly chest will contain an \nItem Level %d reward.", da = "Din ugentlige kiste indeholder en \nbelønning med genstandsniveau %d.", by = "claude-haiku-5-5" }
 L.REWARD = { en = "Reward", da = "Belønning", by = "claude-haiku-5-5" }
 L.MYTHIC_PLUS_WEEKLY_CHEST_REWARD = { en = "Your weekly chest will contain an Item Level %d reward.", da = "Din ugentlige kiste indeholder en belønning med genstandsniveau %d.", by = "claude-haiku-5-5" }
@@ -17150,7 +17150,7 @@ L.CALENDAR_DELETE_COMMUNITY_EVENT_CONFIRM = { en = "Are you sure you want to del
 L.CALENDAR_COMMUNITYEVENT_INVITEDBY_YOURSELF = { en = "This is your community event", da = "Dette er dit fællesskabsarrangement", by = "claude-haiku-5-5" }
 L.CALENDAR_VIEW_COMMUNITY_EVENT = { en = "View Community Event", da = "Vis fællesskabsbegivenhed", by = "claude-haiku-5-5" }
 L.CALENDAR_EDIT_COMMUNITY_EVENT = { en = "Edit Community Event", da = "Redigér fællesskabsbegivenhed", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_TAB_DISABLE_TEXT = { en = "Mythic+ dungeons are not\ncurrently active", da = "Mytisk+-fangehuller er\nikke aktive i øjeblikket", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_TAB_DISABLE_TEXT = { en = "Mythic+ dungeons are not\ncurrently active", da = "Mytisk+-dungeons er\nikke aktive i øjeblikket", by = "madsvcarlsen" }
 L.REPORT_PLAYER_LABEL = { en = "Report %s for:", da = "Anmeld %s for:", by = "claude-haiku-5-5" }
 L.REPORT_ABUSE = { en = "Abuse", da = "Misbrug", by = "claude-haiku-5-5" }
 L.REPORT_PLAYER_COMMENT_PROMPT = { en = "Provide comments and details here", da = "Angiv kommentarer og detaljer her", by = "claude-haiku-5-5" }
@@ -17307,7 +17307,7 @@ L.COMMUNITY_TYPE_UNAVAILABLE = { en = "Currently Unavailable", da = "Er ikke til
 L.COMMUNITIES_PRESENCE_OFFLINE = { en = "Offline", da = "Offline", by = "claude-haiku-5-5" }
 L.PVP_WAR_MODE_ENABLED = { en = "Enabled", da = "Aktiveret", by = "claude-haiku-5-5" }
 L.CHAR_CREATE_TRIAL_DEMON_HUNTER = { en = "Starter Accounts cannot create Demon Hunters.", da = "Startkonti kan ikke oprette Dæmonjægere.", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_MISSING_WEEKLY_CHEST_REWARD = { en = "Complete a Mythic %d dungeon to earn a piece of Item Level %d gear in your weekly chest.", da = "Gennemfør et Mytisk %d-fangehul for at optjene et stykke udstyr med genstandsniveau %d i din ugentlige kiste.", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_MISSING_WEEKLY_CHEST_REWARD = { en = "Complete a Mythic %d dungeon to earn a piece of Item Level %d gear in your weekly chest.", da = "Gennemfør et Mytisk %d-dungeon for at optjene et stykke udstyr med genstandsniveau %d i din ugentlige kiste.", by = "madsvcarlsen" }
 L.EMOTE522_CMD2 = { en = "/boop", da = "/boop", by = "claude-haiku-5-5" }
 L.EMOTE522_CMD1 = { en = "/boop", da = "/boop", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_374 = { en = "You have no Wood to collect.", da = "Du har intet træ at indsamle.", by = "claude-haiku-5-5" }
@@ -17412,7 +17412,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_1_0_FEATURE2_DESC = { en = "Protect your continent f
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_2_RIGHT_DESC = { en = "War engulfs Zandalar as Alliance and Horde armies clash in this new raid!", da = "Krig hærger Zandalar, når Alliancens og Hordens hære støder sammen i dette nye togt!", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_2_FEATURE1_TITLE = { en = "PvP Season 2", da = "PvP-sæson 2", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_2_FEATURE1_DESC = { en = "Earn updated rewards and a new seasonal mount!", da = "Optjen opdaterede belønninger og en ny sæson-Mount!", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_1_0_2_FEATURE2_TITLE = { en = "Dungeon Update", da = "Fangehulsopdatering", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_1_0_2_FEATURE2_TITLE = { en = "Dungeon Update", da = "Dungeonopdatering", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_1_0_2_FEATURE2_DESC = { en = "Increased challenge, better loot, and a new seasonal Keystone affix: Reaping.", da = "Større udfordring, bedre bytte og et nyt sæsonbestemt Keystone-affix: Høst.", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_HEADER_SEASON = { en = "New Season!", da = "Ny sæson!", by = "claude-haiku-5-5" }
 L.ERR_QUEST_PUSH_TOO_FAR_S = { en = "%s is too far away to accept that quest.", da = "%s er for langt væk til at tage det hverv.", by = "claude-haiku-5-5" }
@@ -17440,8 +17440,8 @@ L.CONQUEST_BAR_REWARD_DONE = { en = "You've earned all available Conquest reward
 L.CONQUEST_BAR_REWARD_COLLECT = { en = "Visit your War Headquarters to collect your reward.", da = "Besøg dit krigshovedkvarter for at hente din belønning.", by = "claude-haiku-5-5" }
 L.WAR_MODE_CALL_TO_ARMS = { en = "War Mode: Call to Arms", da = "Krigstilstand: Til våben", by = "claude-haiku-5-5" }
 L.WAR_MODE_BONUS_INCENTIVE_TOOLTIP = { en = "War Mode bonus increased to %2$d%%.", da = "Krigstilstandsbonus forøget til %2$d%%.", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_SEASON_DESC1 = { en = "Item level of dungeon rewards has increased!", da = "Genstandsniveauet for fangehulsbelønninger er steget!", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_SEASON_DESC2 = { en = "Enemies in Mythic dungeons have grown more powerful!", da = "Fjender i Mytisk-fangehuller er blevet stærkere!", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_SEASON_DESC1 = { en = "Item level of dungeon rewards has increased!", da = "Genstandsniveauet for dungeonbelønninger er steget!", by = "madsvcarlsen" }
+L.MYTHIC_PLUS_SEASON_DESC2 = { en = "Enemies in Mythic dungeons have grown more powerful!", da = "Fjender i Mytisk-dungeons er blevet stærkere!", by = "madsvcarlsen" }
 L.MYTHIC_PLUS_SEASON_DESC3 = { en = "New Seasonal Affix: %s", da = "Ny sæsonaffix: %s", by = "claude-haiku-5-5" }
 L.TOGGLE_ALL_SOUND_SOUND_ENABLED = { en = "Sound Enabled", da = "Lyd aktiveret", by = "claude-haiku-5-5" }
 L.TOGGLE_ALL_SOUND_SOUND_DISABLED = { en = "Sound Disabled", da = "Lyd deaktiveret", by = "claude-haiku-5-5" }
@@ -17769,7 +17769,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_2_0_2_RIGHT_DESC = { en = "Face Queen Azshara's most
 L.SPLASH_BATTLEFORAZEROTH_8_2_0_2_FEATURE2_TITLE = { en = "Operation: Mechagon", da = "Operation: Mechagon", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_2_0_2_FEATURE2_DESC = { en = "Thwart the maniacal King Mechagon before he de-fleshifies all of Azeroth!", da = "Forpur den gale konge Mechagon, før han gør hele Azeroth kødløs!", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_2_0_2_FEATURE1_TITLE = { en = "BfA Season 3", da = "BfA-sæson 3", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_2_0_2_FEATURE1_DESC = { en = "Earn new rewards in Mythic Keystone dungeons and PvP.", da = "Optjen nye belønninger i Mytisk Keystone-fangehuller og PvP.", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_2_0_2_FEATURE1_DESC = { en = "Earn new rewards in Mythic Keystone dungeons and PvP.", da = "Optjen nye belønninger i Mytisk Keystone-dungeons og PvP.", by = "madsvcarlsen" }
 L.ERR_QUEST_SESSION_RESULT_READY_CHECK_FAILED = { en = "A party member declined the Party Sync request.", da = "Et gruppemedlem afslog anmodningen om Gruppesynkronisering.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_412 = { en = "Your target is already affected by Tea Time!", da = "Dit mål er allerede påvirket af Tea Time!", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_413 = { en = "You must complete the quest \"The Heart Forge\" to infuse an Essence", da = "Du skal fuldføre hvervet \"The Heart Forge\" for at indgyde en Essence.", by = "claude-haiku-5-5" }
@@ -18080,7 +18080,7 @@ L.QUEST_SESSION_CHECK_GROUP_INVITE_CONFIRMATION_TITLE_REFERRAL = { en = "Party S
 L.QUEST_SESSION_CHECK_GROUP_INVITE_CONFIRMATION_CONVERT_TO_RAID_BODY = { en = "|cffff0000If this player joins the party, the Party Sync will end and all replay quests will be removed.|r", da = "|cffff0000Hvis denne spiller slutter sig til gruppen, stopper gruppesync, og alle gentagelseshverv fjernes.|r", by = "claude-haiku-5-5" }
 L.QUEST_SESSION_CHECK_INVITE_TITLE = { en = "Invite to Party Sync", da = "Inviter til gruppesync", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_FOCUS_STRING = { en = "Focus: %s", da = "Fokus: %s", by = "claude-haiku-5-5" }
-L.LFG_LEVEL_REDUCED = { en = "Level and skills are restricted to dungeon's max level (%s).", da = "Niveau og færdigheder er begrænset til fangehullets maksimale niveau (%s).", by = "claude-haiku-5-5" }
+L.LFG_LEVEL_REDUCED = { en = "Level and skills are restricted to dungeon's max level (%s).", da = "Niveau og færdigheder er begrænset til dungeonens maksimale niveau (%s).", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_2_5_LABEL = { en = "New in Patch 8.2.5!", da = "Nyt i Patch 8.2.5!", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_2_5_RIGHT_DESC = { en = "Lead the charge in the thrilling conclusion to the War Campaign.", da = "Før an i den spændende afslutning på krigskampagnen.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_2_5_RIGHT_TITLE = { en = "War Campaign", da = "Krigskampagne", by = "claude-haiku-5-5" }
@@ -18131,7 +18131,7 @@ L.CLUB_FINDER_NEW_COMMUNITY_JOINED = { en = "You joined a new community.", da = 
 L.QUEST_SESSION_DISABLED_TOOLTIP_BODY = { en = "You are unable to make progress on this quest because you're in a Party Sync. Once you leave the Party Sync the quest will activate.", da = "Du kan ikke gøre fremskridt på dette hverv, fordi du er i en gruppesync. Når du forlader gruppesync, aktiveres hvervet.", by = "claude-haiku-5-5" }
 L.QUEST_SESSION_DISABLED_TOOLTIP_TITLE = { en = "Quest Disabled", da = "Hverv deaktiveret", by = "claude-haiku-5-5" }
 L.CLUB_FINDER_MAX_MEMBER_COUNT_HIT = { en = "Max member count reached. Remove a player in order to invite.", da = "Det maksimale antal medlemmer er nået. Fjern en spiller for at invitere.", by = "claude-haiku-5-5" }
-L.ERR_QUEST_SESSION_RESULT_LEGACY_LOOT_MODE = { en = "Party Sync failed to start because a party member is in a legacy loot mode dungeon.", da = "Gruppesynkronisering kunne ikke starte, fordi et gruppemedlem er i et fangehul med ældre bytteform.", by = "claude-haiku-5-5" }
+L.ERR_QUEST_SESSION_RESULT_LEGACY_LOOT_MODE = { en = "Party Sync failed to start because a party member is in a legacy loot mode dungeon.", da = "Gruppesynkronisering kunne ikke starte, fordi et gruppemedlem er i en dungeon med ældre bytteform.", by = "madsvcarlsen" }
 L.BUYOUT_AUCTION_CONFIRMATION_EXPENSIVE = { en = "Buyout auction for:|n|n%s |n|nType %s to confirm.", da = "Direkte køb af auktion for:|n|n%s |n|nSkriv %s for at bekræfte.", by = "claude-haiku-5-5" }
 L.QUEST_SESSION_CHECK_REQUEST_TO_JOIN_TITLE = { en = "You're requesting to join a Party Sync group", da = "Du anmoder om at deltage i en gruppesync-gruppe", by = "claude-haiku-5-5" }
 L.QUEST_SESSION_CHECK_REQUEST_TO_JOIN_BODY_UNRESTRICTED = { en = "Sync and replay quests with party members. May restrict level and skills. Are you sure?", da = "Synkronisér og gentag hverv med gruppemedlemmer. Kan begrænse niveau og færdigheder. Er du sikker?", by = "claude-haiku-5-5" }
@@ -18284,7 +18284,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_DESC = { en = "Defend Azeroth against the 
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_TITLE = { en = "N'Zoth Rises", da = "N'Zoth rejser sig", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_DESC = { en = "Return to the front lines in this new Warfront experience.", da = "Vend tilbage til frontlinjen i denne nye krigsfront.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_TITLE = { en = "Heroic: Battle for Darkshore", da = "Heroisk: Slaget om Mørkekysten", by = "madsvcarlsen" }
-L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE2_DESC = { en = "Updated dungeons and PvP rewards, and the new Mythic+ affix: Awakening.", da = "Opdaterede fangehuller og PvP-belønninger samt det nye Mytisk+-affix: Opvågning.", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE2_DESC = { en = "Updated dungeons and PvP rewards, and the new Mythic+ affix: Awakening.", da = "Opdaterede dungeons og PvP-belønninger samt det nye Mytisk+-affix: Opvågning.", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE2_TITLE = { en = "Season 4 Begins", da = "Sæson 4 begynder", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_RIGHT_DESC = { en = "Delve into N'Zoth's Black Empire in this new raid!", da = "Dyk ned i N'Zoths Black Empire i dette nye togt!", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_RIGHT_TITLE = { en = "Ny'alotha", da = "Ny'alotha", by = "claude-haiku-5-5" }
@@ -18372,7 +18372,7 @@ L.NPEV2_STEALTH_TUTORIAL = { en = "Use |cFF00FFFFStealth|r to turn invisible and
 L.NPEV2_EAT_FOOD_P1 = { en = "You're injured! Press |cFF00FFFF%s|r to open your bag.", da = "Du er såret! Tryk på |cFF00FFFF%s|r for at åbne din taske.", by = "claude-haiku-5-5" }
 L.NPEV2_EAT_FOOD_P2_BEGIN = { en = "Eat food to restore health.\n\nRight click{Atlas|NPE_RightClick:20} your |cFF00FFFFTough Jerky|r to eat it.", da = "Spis mad for at gendanne liv.\n\nHøjreklik{Atlas|NPE_RightClick:20} på din |cFF00FFFFTough Jerky|r for at spise den.", by = "claude-haiku-5-5" }
 L.NPEV2_EAT_FOOD_P2_SUCCEEDED = { en = "|cFFFFD200Don't move while eating.|r Watch as your health recovers.", da = "|cFFFFD200Bevæg dig ikke, mens du spiser.|r Se dit liv blive gendannet.", by = "claude-haiku-5-5" }
-L.NPEV2_LFD_INTRO = { en = "Use the |cFF00FFFFDungeon Finder|r to enter Darkmaul Citadel", da = "Brug |cFF00FFFFFangehulssøgeren|r til at gå ind i Darkmaul Citadel", by = "claude-haiku-5-5" }
+L.NPEV2_LFD_INTRO = { en = "Use the |cFF00FFFFDungeon Finder|r to enter Darkmaul Citadel", da = "Brug |cFF00FFFFDungeonfinderen|r til at gå ind i Darkmaul Citadel", by = "madsvcarlsen" }
 L.NPEV2_CALL_QUEST_ABILITY_TUTORIAL = { en = "You've earned a new class ability! Click here to see see it.", da = "Du har optjent en ny klasseevne! Klik her for at se den.", by = "claude-haiku-5-5" }
 L.NPEV2_MOUNT_TUTORIAL_INTRO = { en = "You got a |cFF00FFFFmount|r!\n\nPress |cFF00FFFF%s|r to open your bag.", da = "Du har fået en |cFF00FFFFMount|r!\n\nTryk på |cFF00FFFF%s|r for at åbne din taske.", by = "claude-haiku-5-5" }
 L.NPEV2_MOUNT_TUTORIAL_P2_BEGIN = { en = "|cFF00FFFFRight click|r to add it to your mount collection", da = "|cFF00FFFFHøjreklik|r for at føje det til din Mount-samling", by = "claude-haiku-5-5" }
@@ -18514,7 +18514,7 @@ L.TRACKER_HEADER_CAMPAIGN_QUESTS = { en = "Campaign", da = "Kampagne", by = "cla
 L.SOULBIND_DIALOG_REPLACE_CONDUIT = { en = "Are you sure you want to replace this conduit? The existing conduit will be destroyed.", da = "Er du sikker på, at du vil erstatte denne conduit? Den eksisterende conduit bliver ødelagt.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_465 = { en = "Target is linked to somebody else.", da = "Målet er forbundet med en anden.", by = "claude-haiku-5-5" }
 L.NPEV2_LFD_SPECIFIC_DUNGEON = { en = "Select |cFF00FFFFDarkmaul Citadel|r", da = "Vælg |cFF00FFFFDarkmaul Citadel|r", by = "claude-haiku-5-5" }
-L.NPEV2_LFD_INFO_POINTER_MESSAGE = { en = "|cFF00FFFFWait|r while we search for other players to join your dungeon run", da = "|cFF00FFFFVent|r, mens vi søger efter andre spillere, der kan deltage i din fangehulstur", by = "claude-haiku-5-5" }
+L.NPEV2_LFD_INFO_POINTER_MESSAGE = { en = "|cFF00FFFFWait|r while we search for other players to join your dungeon run", da = "|cFF00FFFFVent|r, mens vi søger efter andre spillere, der kan deltage i din dungeontur", by = "madsvcarlsen" }
 L.CHARACTER_FORM = { en = "%s Form", da = "%s-form", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_VAS_ERROR_INELIGIBLE_TARGET_REALM = { en = "- The selected realm is not accepting character transfers at this time.", da = "- Det valgte rige accepterer ikke karakteroverførsler lige nu.", by = "claude-haiku-5-5" }
 L.RESET_CAMERA = { en = "Reset Camera", da = "Nulstil kamera", by = "claude-haiku-5-5" }
@@ -18642,7 +18642,7 @@ L.OPTION_TOOLTIP_OVERRIDE_SCREEN_FLASH = { en = "Changes the color of full scree
 L.COVENANT_MISSIONS_COOLDOWN = { en = "Cooldown: %d |4round:rounds;", da = "Nedkøling: %d |4runde:runder;", by = "claude-haiku-5-5" }
 L.NPEV2_CHAT_HELP_BANNER = { en = "|A:newplayerchat-chaticon-guide:0:0:0:0|aType %s to ask questions in Newcomer Chat.", da = "|A:newplayerchat-chaticon-guide:0:0:0:0|aSkriv %s for at stille spørgsmål i Nybegynderchat.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_479 = { en = "You do not know how to tame Gargon.", da = "Du ved ikke, hvordan du tæmmer Gargon.", by = "claude-haiku-5-5" }
-L.NPEV2_LFD_SPECIFIC_DUNGEON_ERROR = { en = "Either you or someone in your party is ineligible to enter the dungeon.", da = "Enten du eller en i din gruppe er ikke berettiget til at gå ind i fangehullet.", by = "claude-haiku-5-5" }
+L.NPEV2_LFD_SPECIFIC_DUNGEON_ERROR = { en = "Either you or someone in your party is ineligible to enter the dungeon.", da = "Enten du eller en i din gruppe er ikke berettiget til at gå ind i dungeonen.", by = "madsvcarlsen" }
 L.COVENANT_MISSIONS_TOOLTIP_RETURN_TO_COMPLETE = { en = "Complete - Return to your Covenant Sanctum", da = "Fuldført - Vend tilbage til dit pagthelligdom", by = "claude-haiku-5-5" }
 L.COVENANT_MISSIONS_TOOLTIP_RETURN_TO_START = { en = "Return to your Covenant Sanctum to start this adventure", da = "Vend tilbage til dit pagthelligdom for at starte dette eventyr", by = "claude-haiku-5-5" }
 L.COVENANT_MISSIONS_START_MISSION_QUESTION = { en = "Start the Adventure?", da = "Start eventyret?", by = "claude-haiku-5-5" }
@@ -18746,10 +18746,10 @@ L.SOULBIND_NODE_PREREQ = { en = "Unlocked at Renown %s", da = "Låses op ved Ren
 L.SOULBIND_NODE_ACTIVATE_UNAVAIL = { en = "To activate this power, visit the Forge of Bonds in your Covenant Sanctum", da = "For at aktivere denne kraft, besøg Forge of Bonds i dit Covenant Sanctum", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_CONFIRM_SELECT = { en = "You will be unable to change this reward once it is selected.|n|nAre you sure you wish to select this item?", da = "Du kan ikke ændre denne belønning, når den er valgt.|n|nEr du sikker på, at du vil vælge denne genstand?", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_THRESHOLD_RAID = { en = "data in DisplaySeason is missing", da = "data i DisplaySeason mangler", by = "claude-haiku-5-5" }
-L.WEEKLY_REWARDS_THRESHOLD_MYTHIC = { en = "Complete %d Mythic+ |4Dungeon:Dungeons", da = "Gennemfør %d |4fangehul:fangehuller; på Mytisk+", by = "claude-haiku-5-5" }
+L.WEEKLY_REWARDS_THRESHOLD_MYTHIC = { en = "Complete %d Mythic+ |4Dungeon:Dungeons", da = "Gennemfør %d |4dungeon:dungeons; på Mytisk+", by = "madsvcarlsen" }
 L.WEEKLY_REWARDS_THRESHOLD_PVP = { en = "Earn %d Honor from Rated PvP or Battleground Blitz", da = "Optjen %d ære fra rangeret PvP eller Battleground Blitz", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_SELECT_REWARD = { en = "Select Reward", da = "Vælg belønning", by = "claude-haiku-5-5" }
-L.MYTHIC_DUNGEONS = { en = "Mythic Dungeons", da = "Mytisk-Fangehuller", by = "claude-haiku-5-5" }
+L.MYTHIC_DUNGEONS = { en = "Mythic Dungeons", da = "Mytisk-Dungeons", by = "madsvcarlsen" }
 L.SOULBIND_CONDUIT_ACTIVATE_UNAVAIL = { en = "To activate this Conduit slot, visit the Forge of Bonds in your Covenant Sanctum", da = "For at aktivere denne conduit-plads, besøg Forge of Bonds i dit Covenant Sanctum", by = "claude-haiku-5-5" }
 L.SOULBIND_CONDUIT_INSTALL_UNAVAIL = { en = "Visit the Forge of Bonds to insert this Conduit", da = "Besøg Forge of Bonds for at indsætte denne conduit", by = "claude-haiku-5-5" }
 L.BNET_ERROR_40011 = { en = "(CN Only) Secondary Parental Control", da = "(Kun CN) Sekundær forældrekontrol", by = "claude-haiku-5-5" }
@@ -18829,8 +18829,8 @@ L.WEEKLY_REWARDS_ITEM_LEVEL_RAID = { en = "Item Level %1$d - (%2$s)", da = "Item
 L.WEEKLY_REWARDS_ITEM_LEVEL_MYTHIC = { en = "Item Level %1$d - Mythic (Level %2$d)", da = "Itemniveau %1$d - Mytisk (niveau %2$d)", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_IMPROVE_ITEM_LEVEL = { en = "Improve to Item Level %d:", da = "Forbedr til itemniveau %d:", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_COMPLETE_RAID = { en = "Complete this activity on %s difficulty.", da = "Gennemfør denne aktivitet på %s-sværhedsgrad.", by = "claude-haiku-5-5" }
-L.WEEKLY_REWARDS_COMPLETE_MYTHIC_SHORT = { en = "Complete a Mythic Level %d dungeon or higher to increase this reward's item level.", da = "Gennemfør et fangehul på Mytisk-niveau %d eller højere for at øge denne belønnings itemniveau.", by = "claude-haiku-5-5" }
-L.WEEKLY_REWARDS_COMPLETE_MYTHIC = { en = "Complete Mythic Level %1$d dungeons. The reward is based on the lowest level of your top %2$d runs.", da = "Gennemfør fangehuller på Mytisk-niveau %1$d. Belønningen er baseret på det laveste niveau af dine %2$d bedste gennemspilninger.", by = "claude-haiku-5-5" }
+L.WEEKLY_REWARDS_COMPLETE_MYTHIC_SHORT = { en = "Complete a Mythic Level %d dungeon or higher to increase this reward's item level.", da = "Gennemfør en dungeon på Mytisk-niveau %d eller højere for at øge denne belønnings itemniveau.", by = "madsvcarlsen" }
+L.WEEKLY_REWARDS_COMPLETE_MYTHIC = { en = "Complete Mythic Level %1$d dungeons. The reward is based on the lowest level of your top %2$d runs.", da = "Gennemfør dungeons på Mytisk-niveau %1$d. Belønningen er baseret på det laveste niveau af dine %2$d bedste gennemspilninger.", by = "madsvcarlsen" }
 L.WEEKLY_REWARDS_COMPLETE_PVP = { en = "Reach the %1$s rating (%2$d - %3$d).", da = "Nå %1$s-rating (%2$d - %3$d).", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_MYTHIC_TOP_RUNS = { en = "Top %d Runs This Week", da = "Top %d gennemspilninger denne uge", by = "claude-haiku-5-5" }
 L.CONQUEST_PVP_WEEK_FIRST_CHEST = { en = "Earn %s Conquest to purchase equipment from vendors in Oribos.", da = "Optjen %s erobring for at købe udstyr hos sælgere i Oribos.", by = "claude-haiku-5-5" }
@@ -18923,7 +18923,7 @@ L.NPEV2_CHAT_WELCOME_TO_CHANNEL_NEWCOMER1 = { en = "|A:newplayerchat-chaticon-gu
 L.NPEV2_CHAT_WELCOME_TO_CHANNEL_NEWCOMER2 = { en = "To chat, type |cff00ff00%s|r and your message.", da = "For at chatte skriv |cff00ff00%s|r og din besked.", by = "claude-haiku-5-5" }
 L.SOULBIND_APPLY_CONDUITS_BUTTON = { en = "Apply Conduits", da = "Anvend conduits", by = "claude-haiku-5-5" }
 L.RUNEFORGE_LEGENDARY_POWER_TOOLTIP_SLOT_HEADER = { en = "Runecarve on: %s", da = "Runegrav på: %s", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_COMPLETE_MYTHIC_DUNGEONS = { en = "Complete Mythic+ dungeons to earn:", da = "Fuldfør Mytisk+-fangehuller for at optjene:", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_COMPLETE_MYTHIC_DUNGEONS = { en = "Complete Mythic+ dungeons to earn:", da = "Fuldfør Mytisk+-dungeons for at optjene:", by = "madsvcarlsen" }
 L.MYTHIC_PLUS_COLLECT_GREAT_VAULT = { en = "Visit the Great Vault to collect your reward!", da = "Besøg Det Store Skatkammer for at hente din belønning!", by = "claude-haiku-5-5" }
 L.PLAYER_V_PLAYER_SEASON_LEGACY = { en = "Player vs. Player (Battle for Azeroth Season %d)", da = "Spiller mod spiller (Battle for Azeroth-sæson %d)", by = "claude-haiku-5-5" }
 L.COVENANT_PROGRESS = { en = "Covenant Progress", da = "Pagtfremskridt", by = "claude-haiku-5-5" }
@@ -18935,12 +18935,12 @@ L.CONDUIT_COLLECTION_ITEM_SOCKETED = { en = "Socketed", da = "Indsat", by = "cla
 L.CONDUIT_COLLECTION_ITEM_PENDING = { en = "Pending", da = "Afventer", by = "claude-haiku-5-5" }
 L.CONDUIT_RESET_INELIGIBLE = { en = "No conduits socketed", da = "Ingen kanaler indsat", by = "claude-haiku-5-5" }
 L.GREAT_VAULT_REWARDS = { en = "Great Vault Rewards", da = "Belønninger fra Det Store Skatkammer", by = "claude-haiku-5-5" }
-L.GREAT_VAULT_REWARDS_MYTHIC_INCOMPLETE = { en = "Complete a Heroic or Mythic max level dungeon this week to unlock a Great Vault reward. Timewalking dungeons count as Heroic.|n|nThe item level of your reward will be based on your highest run this week.", da = "Fuldfør et fangehul på Heroisk eller Mytisk maks. niveau denne uge for at låse en belønning i Det Store Skatkammer op. Tidsvandringsfangehuller tæller som Heroisk.|n|nGenstandsniveauet for din belønning baseres på dit højeste forsøg denne uge.", by = "claude-haiku-5-5" }
-L.GREAT_VAULT_REWARDS_MYTHIC_COMPLETED_FIRST = { en = "Complete %1$d more Heroic or Mythic max level |4dungeon:dungeons; this week to unlock a second Great Vault reward. Timewalking dungeons count as Heroic.", da = "Fuldfør %1$d flere |4fangehul:fangehuller; på Heroisk eller Mytisk maks. niveau denne uge for at låse en anden belønning i Det Store Skatkammer op. Tidsvandringsfangehuller tæller som Heroisk.", by = "claude-haiku-5-5" }
-L.GREAT_VAULT_REWARDS_MYTHIC_COMPLETED_SECOND = { en = "Complete %1$d more Heroic or Mythic max level |4dungeon:dungeons; this week to unlock a third Great Vault reward. Timewalking dungeons count as Heroic.", da = "Fuldfør %1$d flere |4fangehul:fangehuller; på Heroisk eller Mytisk maks. niveau denne uge for at låse en tredje belønning i Det Store Skatkammer op. Tidsvandringsfangehuller tæller som Heroisk.", by = "claude-haiku-5-5" }
+L.GREAT_VAULT_REWARDS_MYTHIC_INCOMPLETE = { en = "Complete a Heroic or Mythic max level dungeon this week to unlock a Great Vault reward. Timewalking dungeons count as Heroic.|n|nThe item level of your reward will be based on your highest run this week.", da = "Fuldfør en dungeon på Heroisk eller Mytisk maks. niveau denne uge for at låse en belønning i Det Store Skatkammer op. Tidsvandringsdungeons tæller som Heroisk.|n|nGenstandsniveauet for din belønning baseres på dit højeste forsøg denne uge.", by = "madsvcarlsen" }
+L.GREAT_VAULT_REWARDS_MYTHIC_COMPLETED_FIRST = { en = "Complete %1$d more Heroic or Mythic max level |4dungeon:dungeons; this week to unlock a second Great Vault reward. Timewalking dungeons count as Heroic.", da = "Fuldfør %1$d flere |4dungeon:dungeons; på Heroisk eller Mytisk maks. niveau denne uge for at låse en anden belønning i Det Store Skatkammer op. Tidsvandringsdungeons tæller som Heroisk.", by = "madsvcarlsen" }
+L.GREAT_VAULT_REWARDS_MYTHIC_COMPLETED_SECOND = { en = "Complete %1$d more Heroic or Mythic max level |4dungeon:dungeons; this week to unlock a third Great Vault reward. Timewalking dungeons count as Heroic.", da = "Fuldfør %1$d flere |4dungeon:dungeons; på Heroisk eller Mytisk maks. niveau denne uge for at låse en tredje belønning i Det Store Skatkammer op. Tidsvandringsdungeons tæller som Heroisk.", by = "madsvcarlsen" }
 L.GREAT_VAULT_REWARDS_MYTHIC_COMPLETED_THIRD = { en = "You've unlocked all available rewards for this week. Visit the Great Vault at the start of next week to choose from the rewards you've unlocked!", da = "Du har låst alle tilgængelige belønninger op for denne uge. Besøg Det Store Skatkammer i starten af næste uge for at vælge blandt de belønninger, du har låst op!", by = "claude-haiku-5-5" }
 L.GREAT_VAULT_IMPROVE_REWARD = { en = "Improve Your Reward", da = "Forbedr din belønning", by = "claude-haiku-5-5" }
-L.GREAT_VAULT_REWARDS_MYTHIC_IMPROVE = { en = "Complete %1$d Mythic Level %2$d or higher dungeons to improve your reward.", da = "Fuldfør %1$d fangehuller på Mythisk niveau %2$d eller højere for at forbedre din belønning.", by = "claude-haiku-5-5" }
+L.GREAT_VAULT_REWARDS_MYTHIC_IMPROVE = { en = "Complete %1$d Mythic Level %2$d or higher dungeons to improve your reward.", da = "Fuldfør %1$d dungeons på Mythisk niveau %2$d eller højere for at forbedre din belønning.", by = "madsvcarlsen" }
 L.GREAT_VAULT_REWARDS_WAITING = { en = "You have rewards waiting for you at the Great Vault.", da = "Du har belønninger, der venter på dig i Det Store Skatkammer.", by = "claude-haiku-5-5" }
 L.JAILERS_TOWER_LEVEL_PICKER_PARTY_LOCK = { en = "You or a party member must defeat the previous layer", da = "Du eller et gruppemedlem skal besejre det forrige lag", by = "claude-haiku-5-5" }
 L.CONQUEST_PVP_WEEK_NO_CONQUEST = { en = "Earn Conquest to purchase Rated PvP items.", da = "Optjen erobring for at købe rangerede PvP-genstande.", by = "claude-haiku-5-5" }
@@ -18994,7 +18994,7 @@ L.RCMD_KEY_TEXT = { en = "Right CMD", da = "Højre CMD", by = "claude-haiku-5-5"
 L.SPELL_FAILED_CUSTOM_ERROR_503 = { en = "Must be channelling Mind Sear.", da = "Du skal kanalisere Mind Sear.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_504 = { en = "You don't have any periodic effects active.", da = "Du har ingen periodiske effekter aktive.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_505 = { en = "You are not Best Friends with any Ember Court guests.", da = "Du er ikke bedste venner med nogen Ember Court-gæster.", by = "claude-haiku-5-5" }
-L.LFG_QUEUE_EXPAND_DESCRIPTION = { en = "Dungeon Finder|n|n|cffffd200This search is taking a while.|n|nExpand your search to dungeons from other expansions?|r", da = "Fangehulssøgeren|n|n|cffffd200Denne søgning tager noget tid.|n|nVil du udvide din søgning til fangehuller fra andre udvidelser?|r", by = "claude-haiku-5-5" }
+L.LFG_QUEUE_EXPAND_DESCRIPTION = { en = "Dungeon Finder|n|n|cffffd200This search is taking a while.|n|nExpand your search to dungeons from other expansions?|r", da = "Dungeonfinderen|n|n|cffffd200Denne søgning tager noget tid.|n|nVil du udvide din søgning til dungeons fra andre udvidelser?|r", by = "madsvcarlsen" }
 L.NPEV2_CHAT_NEWCOMER_GRADUATION_REMINDER = { en = "|A:newplayerchat-chaticon-guide:0:0:0:0|a|cff00ff00You've graduated from Newcomer Chat!|r Feel free to ask any questions in General (%s) from now on.", da = "|A:newplayerchat-chaticon-guide:0:0:0:0|a|cff00ff00Du er blevet færdig med Nybegynderchat!|r Du er velkommen til at stille spørgsmål i Generel (%s) fra nu af.", by = "claude-haiku-5-5" }
 L.LOG_IN = { en = "Log In", da = "Log ind", by = "claude-haiku-5-5" }
 L.MUST_LOG_IN_FIRST = { en = "Please log into the game with this character. Then log out and try again.", da = "Log venligst ind i spillet med denne karakter først. Log derefter ud og prøv igen.", by = "claude-haiku-5-5" }
@@ -19106,7 +19106,7 @@ L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_JAINA = { en = "Torment Chamber: Jain
 L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_THRALL = { en = "Torment Chamber: Thrall", da = "Torment Chamber: Thrall", by = "claude-haiku-5-5" }
 L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_ANDUIN = { en = "Torment Chamber: Anduin", da = "Torment Chamber: Anduin", by = "claude-haiku-5-5" }
 L.MINIMAP_TRACKING_BARBER = { en = "Barber", da = "Barber", by = "claude-haiku-5-5" }
-L.MYTHIC_PLUS_FIRST_SEASON = { en = "The first Shadowlands Mythic dungeon season has begun!", da = "Den første Mytisk-fangehulssæson i Shadowlands er begyndt!", by = "claude-haiku-5-5" }
+L.MYTHIC_PLUS_FIRST_SEASON = { en = "The first Shadowlands Mythic dungeon season has begun!", da = "Den første Mytisk-dungeonsæson i Shadowlands er begyndt!", by = "madsvcarlsen" }
 L.MAP_PIN_INVALID_MAP = { en = "You can't place a pin on this map.", da = "Du kan ikke placere en kortnål på dette kort.", by = "claude-haiku-5-5" }
 L.PVP_GEAR_REWARD_BY_RANK = { en = "Winning in this bracket will earn you Great Vault rewards of item level %d.", da = "Ved at vinde i denne række får du belønninger fra Det Store Skatkammer på genstandsniveau %d.", by = "claude-haiku-5-5" }
 L.PVP_GEAR_REWARD_BY_NEXT_RANK = { en = "Winning in this bracket will increase your Great Vault rewards to item level %d.", da = "At vinde i denne række øger dine belønninger fra Det Store Skatkammer til genstandsniveau %d.", by = "claude-haiku-5-5" }
@@ -19393,7 +19393,7 @@ L.CHAT_GUILD_VOICE_SEND = { en = "Guild Voice:\\32", da = "Laugstemme:\\32", by 
 L.CHAT_COMMUNITIES_VOICE_SEND = { en = "Community Voice:\\32", da = "Fællesskabsstemme:\\32", by = "claude-haiku-5-5" }
 L.SPEECH_TO_TEXT_SUBTEXT = { en = "For more information see our |cff00aaff|HurlIndex:15|hPrivacy Policy|h|r", da = "Læs mere i vores |cff00aaff|HurlIndex:15|hFortrolighedspolitik|h|r", by = "claude-haiku-5-5" }
 L.DUNGEON_SCORE = { en = "Mythic+ Rating", da = "Mytisk+-bedømmelse", by = "claude-haiku-5-5" }
-L.DUNGEON_SCORE_DESC = { en = "An overall score based on your best runs for each dungeon. Improve your rating by completing dungeons faster or on higher levels.|n|nRaising your Mythic+ Rating will allow you to upgrade your dungeon equipment to the highest levels.|n|cff1eff00<Shift Click to Link to Chat>|r", da = "En samlet bedømmelse baseret på dine bedste forløb i hvert fangehul. Forbedr din bedømmelse ved at gennemføre fangehuller hurtigere eller på højere niveauer.|n|nNår din Mytisk+-bedømmelse stiger, kan du opgradere dit fangehulsudstyr til de højeste niveauer.|n|cff1eff00<Shift-klik for at linke i chat>|r", by = "claude-haiku-5-5" }
+L.DUNGEON_SCORE_DESC = { en = "An overall score based on your best runs for each dungeon. Improve your rating by completing dungeons faster or on higher levels.|n|nRaising your Mythic+ Rating will allow you to upgrade your dungeon equipment to the highest levels.|n|cff1eff00<Shift Click to Link to Chat>|r", da = "En samlet bedømmelse baseret på dine bedste forløb i hvert dungeon. Forbedr din bedømmelse ved at gennemføre dungeons hurtigere eller på højere niveauer.|n|nNår din Mytisk+-bedømmelse stiger, kan du opgradere dit dungeonudstyr til de højeste niveauer.|n|cff1eff00<Shift-klik for at linke i chat>|r", by = "madsvcarlsen" }
 L.DUNGEON_SCORE_LEADER = { en = "Mythic+ Rating: %s", da = "Mytisk+-bedømmelse: %s", by = "claude-haiku-5-5" }
 L.TEXT_TO_SPEECH_ADJUST_RATE = { en = "Adjust Rate of Speech", da = "Juster talehastighed", by = "claude-haiku-5-5" }
 L.TEXT_TO_SPEECH_ADJUST_VOLUME = { en = "Speech Volume", da = "Lydstyrke for tale", by = "claude-haiku-5-5" }
@@ -19551,7 +19551,7 @@ L.ORIBOS_GREAT_VAULT_POI_TOOLTIP_INSTRUCTIONS = { en = "Right Click to preview t
 L.LEVEL_UP_BATTLEGROUND_WITH_LINK = { en = "New battleground unlocked: |cff66bbff|Hbattleground:%d|h[%s]|h|r", da = "Ny slagmark låst op: |cff66bbff|Hbattleground:%d|h[%s]|h|r", by = "claude-haiku-5-5" }
 L.CHAT_HELP_TEXT_LINE17 = { en = "/tts - enable/disable your chat messages read out loud", da = "/tts - slå oplæsning af dine chatbeskeder til/fra", by = "claude-haiku-5-5" }
 L.HELP_TEXT_LINE16 = { en = "- For a list of Text to Speech commands type /tts help", da = "- Skriv /tts help for en liste over kommandoer til tekst til tale", by = "claude-haiku-5-5" }
-L.LEVEL_UP_DUNGEON_WITH_LINK = { en = "New dungeon unlocked: %s", da = "Nyt fangehul låst op: %s", by = "claude-haiku-5-5" }
+L.LEVEL_UP_DUNGEON_WITH_LINK = { en = "New dungeon unlocked: %s", da = "Nyt dungeon låst op: %s", by = "madsvcarlsen" }
 L.LEVEL_UP_RAID_WITH_LINK = { en = "New raid unlocked: %s", da = "Nyt raid låst op: %s", by = "claude-haiku-5-5" }
 L.ERR_CLUB_FINDER_ERROR_TYPE_REALM_NOT_ELIGIBLE = { en = "You cannot apply to guilds from a different realm.", da = "Du kan ikke ansøge gilder fra et andet rige.", by = "claude-haiku-5-5" }
 L.SLASH_TEXTTOSPEECH_ACHIEVEMENT = { en = "achievement", da = "achievement", by = "claude-haiku-5-5" }
@@ -19971,7 +19971,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_634 = { en = "You have too many temporary enhancemen
 L.SPELL_FAILED_CUSTOM_ERROR_635 = { en = "You have other ways to summon Pocopoc while in Zereth Mortis.", da = "Du har andre måder at hidkalde Pocopoc på, mens du er i Zereth Mortis.", by = "madsvcarlsen" }
 L.REWARD_QUEST = { en = "This quest line will unlock:", da = "Denne hvervrække låser op for:", by = "claude-haiku-5-5" }
 L.DUNGEON_SCORE_LINK_PREVIOUS_HIGH = { en = "Previous High: %s |cff808080(Season %d)", da = "Tidligere højeste: %s |cff808080(sæson %d)", by = "claude-haiku-5-5" }
-L.ERR_CROSS_FACTION_GROUP_JOINED = { en = "This is now a cross-faction instance group. You can do these activities together: dungeons (premade groups), raids (non-queued), Torghast, Unrated and Rated PvP", da = "Dette er nu en gruppe på tværs af fraktioner. I kan sammen deltage i disse aktiviteter: fangehuller (færdige grupper), togter (uden kø), Torghast, ikke-rangerede og rangerede PvP-kampe.", by = "claude-haiku-5-5" }
+L.ERR_CROSS_FACTION_GROUP_JOINED = { en = "This is now a cross-faction instance group. You can do these activities together: dungeons (premade groups), raids (non-queued), Torghast, Unrated and Rated PvP", da = "Dette er nu en gruppe på tværs af fraktioner. I kan sammen deltage i disse aktiviteter: dungeons (færdige grupper), togter (uden kø), Torghast, ikke-rangerede og rangerede PvP-kampe.", by = "madsvcarlsen" }
 L.ERR_TRADE_FACTION_SPECIFIC = { en = "You can't trade a faction specific item to the opposing faction", da = "Du kan ikke bytte en fraktionsbunden genstand til den modsatte fraktion.", by = "claude-haiku-5-5" }
 L.ERR_SOLO_JOIN_BATTLEGROUND_SPEC_S = { en = "You have joined the queue for %s as %s.", da = "Du er gået i kø til %s som %s.", by = "claude-haiku-5-5" }
 L.QUEST_SESSION_TOOLTIP_START_SESSION_NOT_IN_CROSS_FACTION_PARTY = { en = "Can't do this in a cross faction group", da = "Det kan du ikke gøre i en gruppe på tværs af fraktioner", by = "claude-haiku-5-5" }
@@ -20161,7 +20161,7 @@ L.SOCIAL_CONTRACT_TITLE_BAR = { en = "Social Contract", da = "Social kontrakt", 
 L.SOCIAL_CONTRACT_ACCEPT_BUTTON = { en = "Accept", da = "Accepter", by = "claude-haiku-5-5" }
 L.SOCIAL_CONTRACT_DECLINE_BUTTON = { en = "Exit Game", da = "Afslut spillet", by = "claude-haiku-5-5" }
 L.SOCIAL_CONTRACT_TEXT1 = { en = "|cffff2020Read and scroll all the way down to accept the Social Contract.|r|n|n|n|cffffffffHail, traveler, and welcome to the World of Warcraft!|r|n|n|cffffd200Azeroth is a living world full of people like you - other players with different backgrounds, cultures, experiences, and histories who have all come together to play World of Warcraft. Every player deserves to have a world that they feel safe in, so please take a minute to read our Social Contract.|r|n|n|n|cffffffffWhile in Azeroth, do your best to:|r|n|n", da = "|cffff2020Læs hele teksten og rul helt ned for at acceptere den sociale kontrakt.|r|n|n|n|cffffffffVelkommen, vandrer, til World of Warcraft!|r|n|n|cffffd200Azeroth er en levende verden fuld af mennesker som dig - andre spillere med forskellig baggrund, kultur, erfaringer og historie, som alle er samlet for at spille World of Warcraft. Alle spillere fortjener en verden, de føler sig trygge i, så tag et øjeblik og læs vores sociale kontrakt.|r|n|n|n|cffffffffMens du er i Azeroth, så gør dit bedste for at:|r|n|n", by = "claude-haiku-5-5" }
-L.SOCIAL_CONTRACT_TEXT2 = { en = "|cffffd200- Connect with other players and make friends! Being courteous in group content can help you and your teammates have the best time possible. Sending a friendly hello message can help set your group up for success.|n|n- Play as a team with your fellow players - whether in dungeons, raids, battlegrounds, arenas, or out questing in the world. Do your best to support your team through your communication and behaviors so that you can all celebrate your success together.|n|n- Assist other players that you encounter in the world. Maybe they need some help defeating a tough monster, or maybe they could use a little healing!|n|n- Help answer questions others have in chat channels like General or Trade. We were all newbies once - one person offering some help can go a long way!|n|n", da = "|cffffd200- Knyt kontakt til andre spillere og find venner! Høflighed i gruppeindhold kan hjælpe dig og dine holdkammerater med at få den bedst mulige tid. Et venligt hej i en besked kan hjælpe med at få din gruppe godt i gang.|n|n- Spil som et hold med dine medspillere - uanset om det er i fangehuller, togter, slagmarker, arenaer eller ude på hvervejagt i verden. Gør dit bedste for at støtte dit hold gennem din kommunikation og dine handlinger, så I alle kan fejre jeres succes sammen.|n|n- Hjælp andre spillere, du møder i verden. Måske har de brug for hjælp til at besejre et svært uhyre, eller måske kan de bruge lidt heling!|n|n- Hjælp med at svare på spørgsmål, andre stiller i chatkanaler som Generelt eller Handel. Vi har alle været nybegyndere engang - én person, der tilbyder lidt hjælp, kan gøre stor forskel!|n|n", by = "claude-haiku-5-5" }
+L.SOCIAL_CONTRACT_TEXT2 = { en = "|cffffd200- Connect with other players and make friends! Being courteous in group content can help you and your teammates have the best time possible. Sending a friendly hello message can help set your group up for success.|n|n- Play as a team with your fellow players - whether in dungeons, raids, battlegrounds, arenas, or out questing in the world. Do your best to support your team through your communication and behaviors so that you can all celebrate your success together.|n|n- Assist other players that you encounter in the world. Maybe they need some help defeating a tough monster, or maybe they could use a little healing!|n|n- Help answer questions others have in chat channels like General or Trade. We were all newbies once - one person offering some help can go a long way!|n|n", da = "|cffffd200- Knyt kontakt til andre spillere og find venner! Høflighed i gruppeindhold kan hjælpe dig og dine holdkammerater med at få den bedst mulige tid. Et venligt hej i en besked kan hjælpe med at få din gruppe godt i gang.|n|n- Spil som et hold med dine medspillere - uanset om det er i dungeons, togter, slagmarker, arenaer eller ude på hvervejagt i verden. Gør dit bedste for at støtte dit hold gennem din kommunikation og dine handlinger, så I alle kan fejre jeres succes sammen.|n|n- Hjælp andre spillere, du møder i verden. Måske har de brug for hjælp til at besejre et svært uhyre, eller måske kan de bruge lidt heling!|n|n- Hjælp med at svare på spørgsmål, andre stiller i chatkanaler som Generelt eller Handel. Vi har alle været nybegyndere engang - én person, der tilbyder lidt hjælp, kan gøre stor forskel!|n|n", by = "madsvcarlsen" }
 L.SOCIAL_CONTRACT_TEXT3 = { en = "|n|n|cffffffffWe recognize that the Internet is not always a safe haven. With that in mind, please note that the following behaviors are not accepted in Azeroth:|r|n|n|cffffd200- Hate speech, including negative comments that target another player's identity, including aspects like race, gender, or ability|n|n- Harassment, threats, or abusive / derogatory language and behaviors|n|n- Spamming, advertising, or other disruptive behaviors|r|n|n|n|n|cffffffffIf you harm your fellow adventurers with any of the above behaviors, you are subject to punishment up to and including suspension of your account.|r|n|n|cffffd200It's a big world out there, with all sorts of people in it. So please try to be respectful of each other, and if you ever feel like somebody is acting against this code, please report those behaviors so that our team can look into it. Together, you can help us make the World of Warcraft a safe home away from home for everyone.|r", da = "|n|n|cffffffffVi ved, at internettet ikke altid er et trygt sted. Vær derfor opmærksom på, at følgende adfærd ikke accepteres i Azeroth:|r|n|n|cffffd200- Hadefuld tale, herunder negative kommentarer, der rammer en anden spillers identitet, fx race, køn eller evner|n|n- Chikane, trusler eller krænkende / nedsættende sprog og adfærd|n|n- Spam, reklame eller anden forstyrrende adfærd|r|n|n|n|n|cffffffffHvis du skader dine medeventyrere med nogen af ovenstående former for adfærd, kan du blive straffet, op til og med suspension af din konto.|r|n|n|cffffd200Det er en stor verden derude med alle slags mennesker. Vis derfor hinanden respekt, og hvis du nogensinde føler, at nogen handler i strid med denne kodeks, så anmeld adfærden, så vores team kan undersøge den. Sammen kan I hjælpe os med at gøre World of Warcraft til et trygt hjem væk fra hjemmet for alle.|r", by = "claude-haiku-5-5" }
 L.COMBINED_BAG_TITLE = { en = "Combined Backpack", da = "Samlet rygsæk", by = "claude-haiku-5-5" }
 L.LIMITED_CURRENCY_PURCHASE = { en = "This item costs %s. After this, you'll only be able to spend %d more %s.|n|n Are you sure you want to exchange %s for this item?", da = "Denne genstand koster %s. Herefter kan du kun bruge %d mere %s.|n|n Er du sikker på, at du vil bytte %s til denne genstand?", by = "claude-haiku-5-5" }
@@ -20296,7 +20296,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_794 = { en = "You cannot lure an elusive creature to
 L.SPELL_FAILED_CUSTOM_ERROR_795 = { en = "There are no worthwhile creatures in this area to lure out.", da = "Der er ingen værdige væsner i dette område at lokke ud.", by = "claude-haiku-5-5" }
 L.MOUNT_JOURNAL_FILTER_DRAGONRIDING = { en = "Skyriding", da = "Himmelridning", by = "claude-haiku-5-5" }
 L.LFGBROWSE_ACTIVITY_MATCHING_COUNT = { en = "%d matching |4activity:activities;", da = "%d matchende |4aktivitet:aktiviteter;", by = "claude-haiku-5-5" }
-L.MYTHIC_DUNGEON_SEASON = { en = "Mythic+ Dungeons (%s Season %d)", da = "Mytisk+-Fangehuller (%s, Sæson %d)", by = "claude-haiku-5-5" }
+L.MYTHIC_DUNGEON_SEASON = { en = "Mythic+ Dungeons (%s Season %d)", da = "Mytisk+-Dungeons (%s, Sæson %d)", by = "madsvcarlsen" }
 L.FINISHING_REAGENT_TOOLTIP_TITLE = { en = "Finishing Reagent: %s", da = "Afslutningsreagens: %s", by = "claude-haiku-5-5" }
 L.FINISHING_REAGENT_TOOLTIP_CLICK_TO_ADD = { en = "Left Click to add a Finishing Reagent", da = "Venstreklik for at tilføje et afslutningsreagens", by = "claude-haiku-5-5" }
 L.FINISHING_REAGENT_TOOLTIP_CLICK_TO_REMOVE = { en = "|cnDISABLED_FONT_COLOR:Right Click to remove this Finishing Reagent|r", da = "|cnDISABLED_FONT_COLOR:Højreklik for at fjerne dette afslutningsreagens|r", by = "claude-haiku-5-5" }
@@ -21044,7 +21044,7 @@ L.PROFESSIONS_NEW_TUTORIAL = { en = "Click here to view your new Profession", da
 L.PROFESSIONS_NEW_TUTORIAL_TAB = { en = "Click on this tab to view your Professions", da = "Klik på denne fane for at se dine håndværk", by = "claude-haiku-5-5" }
 L.PROFESSIONS_NEW_TUTORIAL_ICON = { en = "Click to view your recipes and start crafting.\r\n\r\nYou can also drag this icon to an action bar for easy access.", da = "Klik for at se dine opskrifter og begynde at fremstille.\n\nDu kan også trække dette ikon til en handlingsbjælke for nem adgang.", by = "claude-haiku-5-5" }
 L.PROFESSIONS_MISSING_REQUIREMENT = { en = "You are missing one or more requirements needed to craft this recipe.", da = "Du mangler et eller flere krav for at fremstille denne opskrift.", by = "claude-haiku-5-5" }
-L.PROFESSIONS_REQUIREMENT_TABLE = { en = "This recipe requires you to be near a special crafting station. These can often be found in dungeons or in the open world.", da = "Denne opskrift kræver, at du står ved en særlig fremstillingsstation. Disse findes ofte i fangehuller eller i den åbne verden.", by = "claude-haiku-5-5" }
+L.PROFESSIONS_REQUIREMENT_TABLE = { en = "This recipe requires you to be near a special crafting station. These can often be found in dungeons or in the open world.", da = "Denne opskrift kræver, at du står ved en særlig fremstillingsstation. Disse findes ofte i dungeons eller i den åbne verden.", by = "madsvcarlsen" }
 L.PROFESSIONS_REQUIREMENT_TOOL = { en = "This recipe requires you to have a special tool in your inventory. Higher tier tools typically satisfy lower tier requirements.", da = "Denne opskrift kræver, at du har et særligt værktøj i din taske. Værktøj af højere trin opfylder typisk krav til lavere trin.", by = "claude-haiku-5-5" }
 L.PROFESSIONS_TUTORIAL_REAGENT_QUALITY = { en = "Using higher quality reagents will improve the Skill at which you craft items. |n|nClick to change which quality will be used.", da = "Brug af reagenser af højere kvalitet forbedrer den færdighed, du fremstiller genstande med. |n|nKlik for at ændre, hvilken kvalitet der bruges.", by = "claude-haiku-5-5" }
 L.PROFESSIONS_TUTORIAL_QUALITY_BAR = { en = "This bar indicates the expected quality of your crafted item. |n|nYou can improve this in a variety of ways such as by using higher quality reagents or increasing your skill.", da = "Denne bjælke viser den forventede kvalitet af din fremstillede genstand. |n|nDu kan forbedre den på mange måder, fx ved at bruge reagenser af højere kvalitet eller øge din færdighed.", by = "claude-haiku-5-5" }
@@ -21715,8 +21715,8 @@ L.PERKS_PROGRAM_FROZEN = { en = "|cffffffffFrozen|r\r\n", da = "|cffffffffFrosse
 L.SPELL_FAILED_CUSTOM_ERROR_841 = { en = "Only usable during Love is in the Air", da = "Kan kun bruges under Love is in the Air", by = "claude-haiku-5-5" }
 L.POWER_TYPE_WAX = { en = "Wax", da = "Voks", by = "claude-haiku-5-5" }
 L.MAP_FILTER = { en = "Map Filter", da = "Kortfilter", by = "claude-haiku-5-5" }
-L.LFG_TYPE_FOLLOWER_DUNGEON = { en = "Follower Dungeons", da = "Følgerfangehuller", by = "claude-haiku-5-5" }
-L.LFD_FOLLOWER_EXPLANATION = { en = "Complete dungeons with NPC teammates", da = "Gennemfør fangehuller med NPC-holdkammerater", by = "claude-haiku-5-5" }
+L.LFG_TYPE_FOLLOWER_DUNGEON = { en = "Follower Dungeons", da = "Følgerdungeons", by = "madsvcarlsen" }
+L.LFD_FOLLOWER_EXPLANATION = { en = "Complete dungeons with NPC teammates", da = "Gennemfør dungeons med NPC-holdkammerater", by = "madsvcarlsen" }
 L.REPUTATION_STATUS_BAR_LABEL_ACCOUNT_WIDE = { en = "(Account)", da = "(Konto)", by = "claude-haiku-5-5" }
 L.FACTION_STANDING_INCREASED_ACCOUNT_WIDE = { en = "Your Account's reputation with %s increased by %d.", da = "Din kontos omdømme hos %s er steget med %d.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_842 = { en = "No smells nearby!", da = "Ingen lugte i nærheden!", by = "claude-haiku-5-5" }
@@ -21742,7 +21742,7 @@ L.REPUTATION_SORT_TYPE_SHOW_ALL = { en = "All", da = "Alle", by = "claude-haiku-
 L.REPUTATION_SORT_TYPE_ACCOUNT = { en = "Account", da = "Konto", by = "claude-haiku-5-5" }
 L.REPUTATION_CHECKBOX_SHOW_LEGACY_REPUTATIONS = { en = "Show Legacy Reputations", da = "Vis arvede omdømmer", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_1007 = { en = "The target has already had some feathers plucked. It would be rude to take more.", da = "Målet er allerede blevet plukket for fjer. Det ville være uhøfligt at tage flere.", by = "claude-haiku-5-5" }
-L.WEEKLY_REWARDS_THRESHOLD_DUNGEONS = { en = "Complete %d Heroic, Mythic, or Timewalking |4Dungeon:Dungeons", da = "Gennemfør %d |4fangehul:fangehuller; på Heroic, Mytisk eller Timewalking", by = "claude-haiku-5-5" }
+L.WEEKLY_REWARDS_THRESHOLD_DUNGEONS = { en = "Complete %d Heroic, Mythic, or Timewalking |4Dungeon:Dungeons", da = "Gennemfør %d |4dungeon:dungeons; på Heroic, Mytisk eller Timewalking", by = "madsvcarlsen" }
 L.HARDCORE_CAUSEOFDEATH_FALLING = { en = "|Hplayer:%s|h[%s]|h fell to their death in %s! They were level %d", da = "|Hplayer:%s|h[%s]|h er død efter et fald i %s! Vedkommende var niveau %d", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_859 = { en = "You can only open this chest in your dreams.", da = "Du kan kun åbne denne kiste i dine drømme.", by = "claude-haiku-5-5" }
 L.PING_CHAT_SETTINGS = { en = "Chat Settings", da = "Chatindstillinger", by = "claude-haiku-5-5" }
@@ -21755,7 +21755,7 @@ L.OPTION_TOOLTIP_ADV_FLY_PITCH_CONTROL = { en = "Helps to address hand motor fun
 L.SPELL_FAILED_CUSTOM_ERROR_1008 = { en = "This creature has already been attuned with recently.", da = "Dette væsen er netop blevet tilpasset.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_646 = { en = "You cannot hold more crests of this type right now.", da = "Du kan ikke bære flere mærker af denne type lige nu.", by = "claude-haiku-5-5" }
 L.PERKS_PROGRAM_PURCHASED_TIME_REMAINING = { en = "|cff808080--|r", da = "|cff808080--|r", by = "claude-haiku-5-5" }
-L.ERR_FOLLOWER_DUNGEON_LIMIT_REACHED = { en = "You've entered too many follower dungeons recently.", da = "Du har for nylig gået ind i for mange følgerfangehuller.", by = "claude-haiku-5-5" }
+L.ERR_FOLLOWER_DUNGEON_LIMIT_REACHED = { en = "You've entered too many follower dungeons recently.", da = "Du har for nylig gået ind i for mange følgerdungeons.", by = "madsvcarlsen" }
 L.ACCESSIBILITY_ADV_FLY_LABEL = { en = "Skyriding", da = "Himmelridning", by = "claude-haiku-5-5" }
 L.ADV_FLY_MINIMUM_PITCH_TEXT = { en = "Min Keyboard Pitch Speed", da = "Min. hastighed for tastatur-hældning", by = "claude-haiku-5-5" }
 L.ADV_FLY_MAXIMUM_PITCH_TEXT = { en = "Max Keyboard Pitch Speed", da = "Maks. hastighed for tastatur-hældning", by = "claude-haiku-5-5" }
@@ -21790,7 +21790,7 @@ L.PERKS_PROGRAM_PURCHASE_IN_PROGRESS = { en = "It's taking longer than usual to 
 L.PERKS_PROGRAM_PURCHASE_PENDING = { en = "Purchase Pending", da = "Køb afventer", by = "claude-haiku-5-5" }
 L.PERKS_PROGRAM_ITEM_PROCESSING_ERROR = { en = "An item is currently being processed. Please try again later.", da = "En genstand behandles i øjeblikket. Prøv igen senere.", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_HEROIC = { en = "Heroic", da = "Heroisk", by = "claude-haiku-5-5" }
-L.WEEKLY_REWARDS_COMPLETE_HEROIC_SHORT = { en = "Complete a dungeon on Mythic difficulty to increase this reward's item level.", da = "Gennemfør et fangehul på Mytisk-sværhedsgrad for at øge denne belønnings itemniveau.", by = "claude-haiku-5-5" }
+L.WEEKLY_REWARDS_COMPLETE_HEROIC_SHORT = { en = "Complete a dungeon on Mythic difficulty to increase this reward's item level.", da = "Gennemfør en dungeon på Mytisk-sværhedsgrad for at øge denne belønnings itemniveau.", by = "madsvcarlsen" }
 L.WEEKLY_REWARDS_ITEM_LEVEL_HEROIC = { en = "Item Level %1$d - Heroic", da = "Itemniveau %1$d - Heroisk", by = "claude-haiku-5-5" }
 L.WEEKLY_REWARDS_UNLOCK_REWARD = { en = "Unlock Reward", da = "Lås belønning op", by = "claude-haiku-5-5" }
 L.GREAT_VAULT_REWARDS_CURRENT_LEVEL_MYTHIC = { en = "The item level of this reward will be based on the lowest of your top %1$d runs this week (currently Mythic Level %2$d).", da = "Genstandsniveauet for denne belønning baseres på det laveste af dine %1$d bedste forsøg denne uge (aktuelt Mytisk niveau %2$d).", by = "claude-haiku-5-5" }
@@ -21800,7 +21800,7 @@ L.QUEST_BG_LIGHT1 = { en = "Brown", da = "Brun", by = "claude-haiku-5-5" }
 L.QUEST_BG_LIGHT2 = { en = "White", da = "Hvid", by = "claude-haiku-5-5" }
 L.QUEST_BG_DARK = { en = "Black", da = "Sort", by = "claude-haiku-5-5" }
 L.QUEST_BG_LIGHT3 = { en = "Grey", da = "Grå", by = "claude-haiku-5-5" }
-L.GREAT_VAULT_REWARDS_HEROIC_IMPROVE = { en = "Complete %1$d dungeons on Mythic difficulty to improve your reward.", da = "Fuldfør %1$d fangehuller på Mythisk sværhedsgrad for at forbedre din belønning.", by = "claude-haiku-5-5" }
+L.GREAT_VAULT_REWARDS_HEROIC_IMPROVE = { en = "Complete %1$d dungeons on Mythic difficulty to improve your reward.", da = "Fuldfør %1$d dungeons på Mythisk sværhedsgrad for at forbedre din belønning.", by = "madsvcarlsen" }
 L.AUCTION_HOUSE_ITEM_QUANTITY_FORMAT = { en = "|cff808080x%s|r", da = "|cff808080x%s|r", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_860 = { en = "You have not proven yourself to this spirit.", da = "Du har ikke bevist dig over for denne ånd.", by = "claude-haiku-5-5" }
 L.BANK_WITHDRAW_MONEY_BUTTON_LABEL = { en = "Withdraw", da = "Hæv", by = "claude-haiku-5-5" }
@@ -21928,7 +21928,7 @@ L.STABLE_EXOTIC_TYPE_LABEL = { en = "Exotic", da = "Eksotisk", by = "claude-haik
 L.STABLE_FILTER_LABEL_TYPE = { en = "Type", da = "Type", by = "claude-haiku-5-5" }
 L.STABLE_FILTER_SORT_BY_LABEL = { en = "Sort By", da = "Sortér efter", by = "claude-haiku-5-5" }
 L.WOW_LABS_REMATCH = { en = "Leave Match", da = "Forlad kamp", by = "claude-haiku-5-5" }
-L.LFG_LIST_BEST_FOR_DUNGEON = { en = "Best for Dungeon", da = "Bedst til fangehullet", by = "claude-haiku-5-5" }
+L.LFG_LIST_BEST_FOR_DUNGEON = { en = "Best for Dungeon", da = "Bedst til dungeonen", by = "madsvcarlsen" }
 L.LFG_LIST_BEST_RUN = { en = "Best Run", da = "Bedste kørsel", by = "claude-haiku-5-5" }
 L.CHARACTER_SELECT_LIST_HEADER = { en = "Account Members", da = "Kontomedlemmer", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOMERROR_1011 = { en = "Already at max.", da = "Allerede på maksimum.", by = "claude-haiku-5-5" }
@@ -22067,7 +22067,7 @@ L.RAID_MANAGER_RESTRICT_PINGS_TO_ASSIST = { en = "Assist", da = "Assistent", by 
 L.RAID_MANAGER_RESTRICT_PINGS_TO_TANKS_HEALERS = { en = "Tanks/Healers", da = "Tanks/healere", by = "claude-haiku-5-5" }
 L.TIMERUNNING_CHOICE_SELECT = { en = "Select", da = "Vælg", by = "claude-haiku-5-5" }
 L.TIMERUNNING_POPUP_QUESTS_HEADER = { en = "Questing & Raids", da = "Hverv og togter", by = "claude-haiku-5-5" }
-L.TIMERUNNING_POPUP_QUESTS_DESCRIPTION = { en = "All Pandaria quests, scenarios, dungeons, and raids are available to play.", da = "Alle Pandaria-hverv, scenarier, fangehuller og togter kan spilles.", by = "claude-haiku-5-5" }
+L.TIMERUNNING_POPUP_QUESTS_DESCRIPTION = { en = "All Pandaria quests, scenarios, dungeons, and raids are available to play.", da = "Alle Pandaria-hverv, scenarier, dungeons og togter kan spilles.", by = "madsvcarlsen" }
 L.TIMERUNNING_POPUP_ITEMS_HEADER = { en = "New Items & Mechanics", da = "Nye genstande og mekanikker", by = "claude-haiku-5-5" }
 L.TIMERUNNING_POPUP_ITEMS_DESCRIPTION = { en = "Completely new itemization and unique spell gems give players access to a new gameplay experience.", da = "Helt nye genstande og unikke trolddomsædelsten giver spillerne en ny spiloplevelse.", by = "claude-haiku-5-5" }
 L.TIMERUNNING_POPUP_REWARDS_HEADER = { en = "Unique Rewards", da = "Unikke belønninger", by = "claude-haiku-5-5" }
@@ -22408,7 +22408,7 @@ L.MAP_LEGEND_RARE = { en = "Rare", da = "Sjælden", by = "claude-haiku-5-5" }
 L.MAP_LEGEND_RARE_TOOLTIP = { en = "A special creature that provides various rewards", da = "Et særligt væsen, der giver forskellige belønninger", by = "claude-haiku-5-5" }
 L.MAP_LEGEND_RAREELITE = { en = "Rare Elite", da = "Sjælden Elite", by = "claude-haiku-5-5" }
 L.MAP_LEGEND_RAREELITE_TOOLTIP = { en = "A rare special creature that has a chance of dropping valuable loot", da = "Et sjældent særligt væsen, der har en chance for at droppe værdifuldt udbytte", by = "claude-haiku-5-5" }
-L.MAP_LEGEND_DUNGEON = { en = "Dungeon", da = "Fangehul", by = "claude-haiku-5-5" }
+L.MAP_LEGEND_DUNGEON = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.MAP_LEGEND_DUNGEON_TOOLTIP = { en = "Instanced content that rewards loot, intended for a party of up to five adventurers", da = "Instanceret indhold, der giver udbytte, beregnet til en gruppe på op til fem eventyrere", by = "claude-haiku-5-5" }
 L.MAP_LEGEND_RAID = { en = "Raid", da = "Togt", by = "claude-haiku-5-5" }
 L.MAP_LEGEND_RAID_TOOLTIP = { en = "Challenging content that is intended for large groups of players, and provides valuable loot", da = "Krævende indhold, der er beregnet til store grupper af spillere, og giver værdifuldt udbytte", by = "claude-haiku-5-5" }
@@ -22486,7 +22486,7 @@ L.QUEST_CLASSIFICATION_RECURRING_WITH_TIME = { en = "Repeatable (%s left)", da =
 L.CHARACTER_SELECT_WARBAND_INTRO_HELPTIP = { en = "All your characters show up on your Account Character List across all realms.", da = "Alle dine karakterer vises på din kontokarakterliste på tværs af alle riger.", by = "claude-haiku-5-5" }
 L.SHOW_LOCAL_STORY_OFFERS_ON_MAP_TEXT = { en = "Local Stories", da = "Lokale historier", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_1044 = { en = "You have already used a Khaz Algar Contract this week.", da = "Du har allerede brugt en Khaz Algar-kontrakt denne uge.", by = "claude-haiku-5-5" }
-L.DUNGEON_MAP_PIN_FALLBACK_NAME = { en = "Dungeon", da = "Fangehul", by = "claude-haiku-5-5" }
+L.DUNGEON_MAP_PIN_FALLBACK_NAME = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.DUNGEON_POI_TOOLTIP_INSTRUCTION_LINE = { en = "<Right Click to open Adventure Guide>", da = "<Højreklik for at åbne Eventyrguiden>", by = "claude-haiku-5-5" }
 L.CREATE_CHARACTER_REALM_CONFIRM_DIALOG_TEXT = { en = "|cnHIGHLIGHT_FONT_COLOR:Your character will be created on the|r %s Realm|cnHIGHLIGHT_FONT_COLOR:. To switch realms, click the \"Realms\" button.|r", da = "|cnHIGHLIGHT_FONT_COLOR:Din karakter bliver oprettet på riget|r %s|cnHIGHLIGHT_FONT_COLOR:. For at skifte rige skal du klikke på knappen \"Riger\".|r", by = "claude-haiku-5-5" }
 L.MOUNT_JOURNAL_STEADY_FLIGHT_ONLY = { en = "Steady Flight Only", da = "Kun Stabil Flyvning", by = "claude-haiku-5-5" }
@@ -23550,7 +23550,7 @@ L.UNIT_NAMEPLATES_PLAYER_AURA_DISPLAY = { en = "Enemy Player Buff/Debuff Display
 L.UNIT_NAMEPLATES_PLAYER_AURA_DISPLAY_TOOLTIP = { en = "Controls how your buffs, debuffs, and forms of crowd control are displayed on the nameplates of enemy players.", da = "Styrer, hvordan dine styrkelser, svækkelser og former for crowd control vises på navneskiltene for fjendtlige spillere.", by = "claude-haiku-5-5" }
 L.TRANSMOG_OUTFIT_SLOT_POPUP_TEXT = { en = "Enter Outfit Name (Max 16 Characters):", da = "Indtast antræknavn (maks. 16 tegn):", by = "claude-haiku-5-5" }
 L.JOURNEYS_LABEL = { en = "Journeys", da = "Rejser", by = "claude-haiku-5-5" }
-L.ERR_START_RESTRICTED_CHALLENGE_MODE = { en = "You have joined a Mythic+ instance. Leaving the instance before the timer ends, without voting to abandon the dungeon, will give you a penalty.", da = "Du er gået ind i en Mytisk+-instans. Hvis du forlader instansen, før timeren er udløbet, uden at stemme om at opgive fangehullet, får du en straf.", by = "claude-haiku-5-5" }
+L.ERR_START_RESTRICTED_CHALLENGE_MODE = { en = "You have joined a Mythic+ instance. Leaving the instance before the timer ends, without voting to abandon the dungeon, will give you a penalty.", da = "Du er gået ind i en Mytisk+-instans. Hvis du forlader instansen, før timeren er udløbet, uden at stemme om at opgive dungeonen, får du en straf.", by = "madsvcarlsen" }
 L.CONFIRM_BUY_OUTFIT_SLOT = { en = "Each outfit slot lets you store a full customization of your equipment's appearance. You can freely swap between outfits.\n\nDo you wish to purchase an outfit slot for:", da = "Hver antrækplads giver dig mulighed for at gemme en fuld tilpasning af dit udstyrs udseende. Du kan frit skifte mellem antræk.\n\nVil du købe en antrækplads for:", by = "claude-haiku-5-5" }
 L.ASSIST_ACTION_LOUNGING_PLAYER_NAME = { en = "Memory of %s", da = "Minde om %s", by = "claude-haiku-5-5" }
 L.HUD_EDIT_MODE_COOLDOWN_VIEWER_SETTINGS = { en = "Advanced Cooldown Settings", da = "Avancerede Nedkølingsindstillinger", by = "claude-haiku-5-5" }
@@ -25951,7 +25951,7 @@ L.TAILORING = { en = "Tailoring", da = "Skrædderi", by = "claude-haiku-5-5" }
 L.JEWELCRAFTING = { en = "Jewelcrafting", da = "Juvelérkunst", by = "claude-haiku-5-5" }
 L.DUAL_WIELD = { en = "Dual Wield", da = "Tohåndsbevæbning", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_2613 = { en = "That herb has already been cultivated.", da = "Den urt er allerede blevet dyrket.", by = "claude-haiku-5-5" }
-L.ERR_FOLLOWER_DUNGEON_INVALID_TRANSFER_REQUEST = { en = "You aren't allowed to go there from a follower dungeon", da = "Du må ikke gå derhen fra et følgerfangehul.", by = "claude-haiku-5-5" }
+L.ERR_FOLLOWER_DUNGEON_INVALID_TRANSFER_REQUEST = { en = "You aren't allowed to go there from a follower dungeon", da = "Du må ikke gå derhen fra et følgerdungeon.", by = "madsvcarlsen" }
 L.TOOLTIP_ITEM_STAT_SPELL_HEALING_DECREASE = { en = "Equip: Decreases healing done by magical spells and effects by up to %1$d.", da = "Påtaget: Reducerer helbredelse fra magiske trolddomme og -effekter med op til %1$d.", by = "claude-haiku-5-5" }
 L.TOOLTIP_ITEM_STAT_SPELL_POWER_DECREASE = { en = "Equip: Decreases damage and healing done by magical spells and effects by up to %1$d.", da = "Påtaget: Reducerer skade og helbredelse fra magiske trolddomme og effekter med op til %1$d.", by = "claude-haiku-5-5" }
 L.TOOLTIP_ITEM_STAT_SPELL_DAMAGE_DECREASE = { en = "Equip: Decreases damage done by magical spells and effects by up to %1$d.", da = "Påtaget: Reducerer skade fra magiske trolddomme og -effekter med op til %1$d.", by = "claude-haiku-5-5" }
@@ -26211,7 +26211,7 @@ L.SOCIAL_UI_BATTLE_NET_FRIEND_TAGS_LABEL = { en = "Add Tags", da = "Tilføj mær
 L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_PROFESSIONS = { en = "Professions", da = "Håndværk", by = "claude-haiku-5-5" }
 L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_PVP = { en = "PvP", da = "PvP", by = "claude-haiku-5-5" }
 L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_RAIDING = { en = "Raiding", da = "Togtdeltagelse", by = "claude-haiku-5-5" }
-L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_DUNGEONS = { en = "Dungeons", da = "Fangehuller", by = "claude-haiku-5-5" }
+L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_DUNGEONS = { en = "Dungeons", da = "Dungeons", by = "madsvcarlsen" }
 L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_DELVE = { en = "Delves", da = "Dyb", by = "claude-haiku-5-5" }
 L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_QUESTING = { en = "Questing", da = "Hvervjagt", by = "claude-haiku-5-5" }
 L.SOCIAL_UI_BATTLE_NET_FRIEND_TAG_LABEL_ROLEPLAYING = { en = "Roleplaying", da = "Rollespil", by = "claude-haiku-5-5" }
@@ -26495,7 +26495,7 @@ L.UNIT_NAMEPLATES_CLASS_COLOR = { en = "Nameplate Class Color", da = "Klassefarv
 L.UNIT_NAMEPLATES_CLASS_COLOR_TOOLTIP = { en = "For player units, the Nameplate Health Bar will be colored based on that player's class.", da = "For spillerenheder farves livsbjælken på navneskiltet efter spillerens klasse.", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_CLASS_COLOR_NONE = { en = "None", da = "Ingen", by = "claude-haiku-5-5" }
 L.GAMETYPE_HARDCORE_TEXT = { en = "This challenging ruleset features permanent player character death. Dead characters may transfer to other rulesets to be resurrected.", da = "Dette udfordrende regelsæt indeholder permanent død for spillerfigurer. Døde figurer kan overføres til andre regelsæt for at blive genoplivet.", by = "claude-haiku-5-5" }
-L.GREAT_VAULT_REWARDS_CONCESSION_THRESHOLD = { en = "Unlock %d or more Raid, Dungeon, or World rewards in the Great Vault to unlock the %s reward.", da = "Lås %d eller flere togt-, fangehul- eller verdensbelønninger op i Det Store Skatkammer for at låse belønningen %s op.", by = "claude-haiku-5-5" }
+L.GREAT_VAULT_REWARDS_CONCESSION_THRESHOLD = { en = "Unlock %d or more Raid, Dungeon, or World rewards in the Great Vault to unlock the %s reward.", da = "Lås %d eller flere togt-, dungeon- eller verdensbelønninger op i Det Store Skatkammer for at låse belønningen %s op.", by = "madsvcarlsen" }
 L.ENDEAVOR_TOOLTIP_CURRENCY_TOTAL_NO_MAX = { en = "Total: %s", da = "I alt: %s", by = "claude-haiku-5-5" }
 L.COLLECTED_APPEARANCE = { en = "Appearance Collection", da = "Udseendesamling", by = "claude-haiku-5-5" }
 L.WORLD_MAP_PLAYER_COORDS = { en = "Player: %.1f, %.1f", da = "Spiller: %.1f, %.1f", by = "claude-haiku-5-5" }

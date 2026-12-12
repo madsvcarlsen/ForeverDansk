@@ -11439,7 +11439,7 @@ text	Stunned and very cold.	Bedøvet og meget kold.	claude-haiku-5-5
 text	You have been made a tribute.	Du er blevet et offer.	claude-haiku-5-5
 text	You are siezed by darkness!	Mørket griber dig!	claude-haiku-5-5
 text	You are incapacitated by a deathly chill! Unable to move or perform actions.	Du er lammet af en dødbringende kulde! Du kan ikke bevæge dig eller handle.	claude-haiku-5-5
-text	Restores {1} mana per {2} seconds. Removed in battlegrounds or dungeons.	Gendanner {1} mana hvert {2} sek. Fjernes i slagmarker eller fangehuller.	claude-haiku-5-5
+text	Restores {1} mana per {2} seconds. Removed in battlegrounds or dungeons.	Gendanner {1} mana hvert {2} sek. Fjernes i slagmarker eller dungeons.	madsvcarlsen
 text	You are now inside the emerald nightmare	Du er nu inde i det smaragdgrønne mareridt.	claude-haiku-5-5
 text	Inflicts magical damage to enemies.	Tilføjer fjender magisk skade.	claude-haiku-5-5
 text	Elemental damage inflicted.	Elementar skade tilføjet.	claude-haiku-5-5
@@ -16357,7 +16357,7 @@ text	This is all just pretend.  \nYou imagine yourself stronger, and more resili
 text	This is all just pretend.  \nYou imagine yourself stronger, and more resilient.  \nAlso, it's really not THAT cold...\nIncreases health by {1}.\nIncreases damage by {2}%.\nIncreases healing by {3}%.\nIncreases frost resist by {4}.	Det hele er kun foregivelse.  \nDu forestiller dig selv stærkere og mere modstandsdygtig.  \nOg det er heller ikke SÅ koldt...\nØger liv med {1}.\nØger skade med {2}%.\nØger helbredelse med {3}%.\nØger frostmodstand med {4}.	claude-haiku-5-5
 text	World effects suspended:\n\n\n\n\n\nWhile a world effect is suspended, you cannot benefit from	Verdenseffekter sat på pause:\n\n\n\n\n\nMens en verdenseffekt er sat på pause, kan du ikke drage fordel af	claude-haiku-5-5
 text	Quest experience increased by {1}%.	Erfaring fra hverv øget med {1}%.	claude-haiku-5-5
-text	|cFFffd200Season of Mastery|r\n\nIncreases experience and gold earned from quests by {1}%. Dungeon and Elite quests grant bonus experience.	|cFFffd200Mestringssæsonen|r\n\nØger erfaring og guld fra hverv med {1}%. Fangehuls- og elitehverv giver bonuserfaring.	claude-haiku-5-5
+text	|cFFffd200Season of Mastery|r\n\nIncreases experience and gold earned from quests by {1}%. Dungeon and Elite quests grant bonus experience.	|cFFffd200Mestringssæsonen|r\n\nØger erfaring og guld fra hverv med {1}%. Dungeon- og elitehverv giver bonuserfaring.	madsvcarlsen
 text	Restoring {1} health over {2}.	Gendanner {1} liv over {2}.	claude-haiku-5-5
 text	Immune to snare and root effects.	Immun over for bevægelseshæmning og rodeffekter.	claude-haiku-5-5
 text	Immune to snare effects.	Immun over for bevægelseshæmning.	claude-haiku-5-5

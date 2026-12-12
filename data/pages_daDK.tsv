@@ -121,7 +121,7 @@ statcat	Statistics	Statistik	unknown
 statcat	Player vs. Player	Spiller mod Spiller	unknown
 statcat	Deaths	Dødsfald	unknown
 statcat	Battlegrounds	Slagmarker	unknown
-statcat	Dungeons and Raids	Fangehuller og Togter	unknown
+statcat	Dungeons and Raids	Dungeons og Togter	madsvcarlsen
 statcat	World	Verden	unknown
 statcat	Resurrection	Genoplivning	unknown
 statcat	Kills	Drab	unknown
@@ -140,7 +140,7 @@ statcat	Reputation	Omdømme	unknown
 statcat	Professions	Håndværk	unknown
 statcat	Secondary Skills	Sekundære Færdigheder	unknown
 statcat	Gear	Udstyr	unknown
-statcat	Dungeons & Raids	Fangehuller & Togter	unknown
+statcat	Dungeons & Raids	Dungeons & Togter	madsvcarlsen
 statcat	Boss Kills	Bossdrab	unknown
 stat	Alterac Valley victories	Sejre i Alterac-dalen	unknown
 stat	Arathi Basin victories	Sejre i Arathi-bassinet	unknown
@@ -173,7 +173,7 @@ stat	First Aid skill	Førstehjælpsfærdighed	unknown
 stat	Total deaths from opposite faction	Dødsfald forårsaget af den modsatte fraktion i alt	unknown
 stat	Duels won	Vundne dueller	unknown
 stat	Duels lost	Tabte dueller	unknown
-stat	Total raid and dungeon deaths	Dødsfald i togter og fangehuller i alt	unknown
+stat	Total raid and dungeon deaths	Dødsfald i togter og dungeons i alt	madsvcarlsen
 stat	Gold from quest rewards	Guld fra hvervbelønninger	unknown
 stat	Total gold acquired	Samlet guld erhvervet	unknown
 stat	Auctions posted	Oprettede auktioner	unknown
@@ -221,7 +221,7 @@ stat	Total healing received	Samlet helbredelse modtaget	unknown
 stat	Battlegrounds played	Spillede slagmarker	unknown
 stat	Battlegrounds won	Vundne slagmarker	unknown
 stat	Total deaths in 10-player raids	Dødsfald i togter for 10 spillere i alt	unknown
-stat	Total deaths in 5-player dungeons	Dødsfald i fangehuller for 5 spillere i alt	unknown
+stat	Total deaths in 5-player dungeons	Dødsfald i dungeons for 5 spillere i alt	madsvcarlsen
 stat	Gold earned from auctions	Guld tjent på auktioner	unknown
 stat	Gold from vendors	Guld fra sælgere	unknown
 stat	Mana potions consumed	Indtagne manadrikke	unknown
@@ -230,7 +230,7 @@ stat	Most Horde factions at Exalted	Flest Horde-fraktioner på Ophøjet	unknown
 stat	Equipped epic items in item slots	Episke genstande påtaget i genstandspladser	unknown
 stat	Extra bank slots purchased	Købte ekstra bankpladser	unknown
 stat	Total factions encountered	Mødte fraktioner i alt	unknown
-stat	Total 5-player dungeons entered	Besøgte fangehuller for 5 spillere i alt	unknown
+stat	Total 5-player dungeons entered	Besøgte dungeons for 5 spillere i alt	madsvcarlsen
 stat	Total 10-player raids entered	Besøgte togter for 10 spillere i alt	unknown
 stat	Total 20-player raids entered	Besøgte togter for 20 spillere i alt	unknown
 stat	Number of hugs	Antal knus	unknown
@@ -349,7 +349,7 @@ stat	Darkspear Islands flags captured	Erobrede flag på Mørkspydsøerne	madsvca
 currencycat	Miscellaneous	Diverse	unknown
 currencycat	Player vs. Player	Spiller mod Spiller	unknown
 currencycat	Unused	Ubrugt	unknown
-currencycat	Dungeon and Raid	Fangehul og Togt	unknown
+currencycat	Dungeon and Raid	Dungeon og Togt	madsvcarlsen
 currencycat	Hidden	Skjult	unknown
 currencycat	Professions & Tradeskills	Håndværk & Fagfærdigheder	unknown
 faction	Alliance Forces	Alliancens Styrker	unknown

@@ -3,6 +3,7 @@
 ## Notes: Viser standardbrugerfladen på dansk.
 ## Version: 0.1.0
 ## X-Curse-Project-ID: 1866135
+## IconTexture: Interface\AddOns\ForeverDansk\Media\logo
 ## SavedVariables: ForeverDanskDB
 ## LoadSavedVariablesFirst: 1
 

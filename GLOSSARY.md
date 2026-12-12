@@ -270,6 +270,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Pyrewood Village | Bållund Landsby | -wood kan være -lund |
 | Moonrage | Månegal | Moonrage Bloodhowler er Månegal Blodhyler |
 | X the Y (navneord) | Y-en X | Kirtonos the Herald er Herolden Kirtonos; med tillægsord bliver navnet stående først: Aggor den Unge |
+| Dungeon | Dungeon (en dungeon, dungeonen) | Dungeon Finder er Dungeonfinder; fangehul kun om et fængselshul |
 | Gadgetzan | Gadgetzan | Forbliver engelsk: gadget er kendt på dansk, og -zan kan ikke oversættes |
 | Leper Gnome | Spedalsk Gnom | Lepra er det medicinske ord; spedalsk er det almindelige |
 | Gnomeregan | Gnomregan | Gnomregans Landflygtige |
