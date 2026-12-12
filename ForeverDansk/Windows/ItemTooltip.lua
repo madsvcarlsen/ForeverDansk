@@ -74,9 +74,22 @@ local speed = ns.lookup({ "SPEED" })[SPEED]
 local sellPrice = ns.lookup({ "SELL_PRICE" })[SELL_PRICE]
 local sellPrefix = SELL_PRICE and SELL_PRICE .. ":"
 
+-- The yellow flavour text: the item's description in quotes, usually inside a colour code.
+local function flavour(text)
+  local pre, body, post = text:match('^(|c%x%x%x%x%x%x%x%x)"(.*)"(|r)$')
+  if not pre then pre, body, post = "", text:match('^"(.*)"$'), "" end
+  local da = body and ns.ITEM_DESCRIPTIONS[body]
+  return da and (pre .. '"' .. da .. '"' .. post)
+end
+
 local function translateUncached(region)
   local text = region:GetText()
   if not text or (issecretvalue and issecretvalue(text)) then return end
+  local quoted = flavour(text)
+  if quoted then
+    region:SetText(quoted)
+    return
+  end
   local whole = map[text] or ns.reformat(text, formats, function(v) return map[v] or words(v) end)
   for en, da in pairs(prefixes) do
     -- A whole-line format such as "%s (%d sec)" must not take a "Use:" line and leave "Use:" in English.

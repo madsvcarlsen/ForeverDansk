@@ -18,7 +18,7 @@ end
 assert(show(mail, "Unread mail from:") == "Ulæst post fra:")
 assert(show(mail, "Unread mail from:\nAlliance Auction House") == "Ulæst post fra:\nAlliancens Auktionshus", "each line is translated")
 assert(show(zone, "Ironforge") == "Jernsmedje")
-assert(show(zone, "(Alliance Territory)") == "(Alliancens territorium)", show(zone, "(Alliance Territory)"))
+assert(show(zone, "(Alliance Territory)") == "(Alliancens territorie)", show(zone, "(Alliance Territory)"))
 assert(show(zone, "World Map |cffffd200(M)|r") == "Verdenskort |cffffd200(M)|r")
 assert(show({}, "Ironforge") == "Ironforge", "other tooltips are not touched")
 print("ok minimap")

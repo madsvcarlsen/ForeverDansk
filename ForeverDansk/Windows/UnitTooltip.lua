@@ -62,22 +62,21 @@ local translate = ns.translator(KEYS, unitWords)
 local translateTitle = ns.translator({ "CORPSE_TOOLTIP" })
 
 -- An NPC's name: a rank word in front ("Courier Hammerfall") or a role word after a place ("Ironforge Guard").
-local function npcName(region)
-  local unitName = region:GetText()
+function ns.npcName(unitName)
+  if ns.NPC_NAMES[unitName] then return ns.NPC_NAMES[unitName] end
   local place, role = unitName:match("^(.+) (%a+)$")
   if role and ns.NPC_ROLES[role] then
-    -- One word with a Danish place name (Jernsmedjevagt), a hyphen after an English one (Theramore-udsending).
-    local da = ns.PLACE_NAMES[place] or ns.FACTION_NAMES[place]
-    local word = ns.NPC_ROLES[role]:lower()
-    region:SetText(da and da ~= place and (da .. word) or (place .. "-" .. word))
-    return
+    -- The place and the role, written as a name: Jernsmedje Vagt, Theramore Udsending.
+    return (ns.PLACE_NAMES[place] or ns.FACTION_NAMES[place] or place) .. " " .. ns.NPC_ROLES[role]
   end
   for _, en in ipairs(ranks) do
-    if unitName:sub(1, #en + 1) == en .. " " then
-      region:SetText(ns.NPC_RANKS[en] .. unitName:sub(#en + 1))
-      return
-    end
+    if unitName:sub(1, #en + 1) == en .. " " then return ns.NPC_RANKS[en] .. unitName:sub(#en + 1) end
   end
+end
+
+local function npcName(region)
+  local da = ns.npcName(region:GetText())
+  if da then region:SetText(da) end
 end
 
 -- A line below the name: an NPC's title ("Fruit Vendor", with or without angle brackets), its faction, or level, race and class.
@@ -129,5 +128,64 @@ if Enum and Enum.TooltipDataType then
     for i = 2, count do
       if left[i] then line(left[i]) end
     end
+  end)
+end
+
+-- The target, focus and party frames and the nameplates show the same NPC names. Blizzard writes the name in UnitFrame_Update and CompactUnitFrame_UpdateName; it is changed after that.
+-- Each frame's English name is kept, so the Alt key can switch it back and forth.
+if hooksecurefunc and UnitFrame_Update then
+  local english = setmetatable({}, { __mode = "k" })
+  local function frameName(frame)
+    local unit, region = frame.unit, frame.name
+    if not (unit and region) then return end
+    english[frame] = nil
+    local isPlayer = UnitIsPlayer(unit)
+    if isPlayer == nil or (issecretvalue and issecretvalue(isPlayer)) or isPlayer then return end
+    local text = region:GetText()
+    if not text or (issecretvalue and issecretvalue(text)) then return end
+    local da = ns.npcName(text)
+    if not da then return end
+    english[frame] = text
+    if not ns.showEnglish() then region:SetText(da) end
+  end
+  hooksecurefunc("UnitFrame_Update", frameName)
+  if CompactUnitFrame_UpdateName then hooksecurefunc("CompactUnitFrame_UpdateName", frameName) end
+  local events = CreateFrame("Frame")
+  events:RegisterEvent("MODIFIER_STATE_CHANGED")
+  events:SetScript("OnEvent", function(_, _, key)
+    if key ~= "LALT" and key ~= "RALT" then return end
+    local showEnglish = ns.showEnglish()
+    for frame, en in pairs(english) do
+      frame.name:SetText(showEnglish and en or ns.npcName(en))
+    end
+  end)
+end
+
+-- "Dead" and "Unconscious" on the target, focus and target-of-target frames are fixed texts from the XML.
+local deadText = ns.translator({ "DEAD", "UNCONSCIOUS" })
+ns.onAddOnLoaded("Blizzard_UnitFrame", function()
+  for _, frame in ipairs({ TargetFrame, FocusFrame }) do
+    local content = frame.TargetFrameContent
+    local bars = content and content.TargetFrameContentMain.HealthBarsContainer
+    local tot = frame.totFrame and frame.totFrame.HealthBar
+    for _, parent in ipairs({ bars, tot }) do
+      if parent then
+        if parent.DeadText then deadText(parent.DeadText) end
+        if parent.UnconsciousText then deadText(parent.UnconsciousText) end
+      end
+    end
+  end
+end)
+
+-- Objects in the world (signposts, chests, herbs) send their name from the server; line 1 is looked up as a place or item name.
+if Enum and Enum.TooltipDataType and Enum.TooltipDataType.Object then
+  ns.tooltipPostCall(Enum.TooltipDataType.Object, function(tooltip)
+    local name = tooltip:GetName()
+    if not name or ns.showEnglish() then return end
+    local line = ns.tooltipLines(name)[1]
+    local text = line and line:GetText()
+    if not text or (issecretvalue and issecretvalue(text)) then return end
+    local da = ns.PLACE_NAMES[text] or ns.ITEM_NAMES[text]
+    if da then line:SetText(da) end
   end)
 end

@@ -11,8 +11,10 @@ Locales/daDK.lua
 Locales/Spells_daDK.lua
 Locales/Pages_daDK.lua
 Locales/Items_daDK.lua
+Locales/ItemDescriptions_daDK.lua
 Locales/Places_daDK.lua
 Locales/Titles_daDK.lua
+Locales/Npcs_daDK.lua
 Locales/Vendelbo.lua
 Locales/VendelboWords.lua
 Locales/Dialect.lua

@@ -379,7 +379,7 @@ def translations():
             if key not in TSV_TABLES and not (key == "NPC_TITLES" and en in tsv_titles):
                 AUTHORS[by] = AUTHORS.get(by, 0) + 1
     texts = set()
-    for name in ("spells", "pages", "items", "places", "titles"):
+    for name in ("spells", "pages", "items", "places", "titles", "npcs", "itemdesc"):
         for line in open(os.path.join(ROOT, "data", name + "_daDK.tsv"), encoding="utf-8"):
             kind, en, da, by = (line.rstrip("\n").split("\t") + ["", "", "unknown"])[:4]
             if da and da != en:
@@ -392,7 +392,7 @@ def translations():
 # Translations per author, from the "by" field: a model ID, "user", or "unknown". Counted once per translation row.
 AUTHORS = {}
 # Word tables generated from data/*_daDK.tsv; their rows are counted from the TSV, which holds the "by" column.
-TSV_TABLES = {"SPELL_NAMES", "PAGE_TEXT", "ITEM_NAMES", "PLACE_NAMES"}
+TSV_TABLES = {"SPELL_NAMES", "PAGE_TEXT", "ITEM_NAMES", "PLACE_NAMES", "NPC_NAMES", "ITEM_DESCRIPTIONS"}
 
 
 def spell_text(texts):
@@ -420,6 +420,7 @@ def lookups(L, words, texts):
         ("TraitDefinition", "OverrideDescription_lang"): spell_text(texts),
         ("TalentTab", "Name_lang"): w("TREE_NAMES"),
         ("ItemSparse", "Display_lang"): w("ITEM_NAMES"),
+        ("ItemSparse", "Description_lang"): w("ITEM_DESCRIPTIONS"),
         ("ItemSubClass", "DisplayName_lang"): w("ITEM_WORDS"),
         ("ItemSubClass", "VerboseName_lang"): w("ITEM_WORDS"),
         ("CreatureType", "Name_lang"): w("UNIT_WORDS"),
@@ -513,6 +514,13 @@ def report(build, wanted=None):
         lines.append(("client", column, n, total, "no lookup"))
         if wanted == column:
             missing_out = missing
+    # NPC names that stay English are rows of data/npcs_daDK.tsv whose Danish equals the English.
+    npc_rows = {line.split("\t")[1] for line in open(os.path.join(ROOT, "data", "npcs_daDK.tsv"), encoding="utf-8") if "\t" in line}
+    words = translated[1]
+    server_lookups = {
+        "Creature.name": lambda text, row: text in words.get("NPC_NAMES", ()) or text in npc_rows,
+        "Creature.title": lambda text, row: text in words.get("NPC_TITLES", ()),
+    }
     newest, commit, server_digest = server_records()
     forever = {k: {normal(t) for t in v} for k, v in server_columns(newest, client_items).items()}
     classic, classic_commit = classic_columns()
@@ -520,9 +528,10 @@ def report(build, wanted=None):
     seen = {}
     for column in sorted(set(forever) | set(classic)):
         texts = forever.get(column, set()) | classic.get(column, set())
-        n, total, missing = count([{"t": t} for t in sorted(texts)], "t", None)
+        done = server_lookups.get(column)
+        n, total, missing = count([{"t": t} for t in sorted(texts)], "t", done)
         seen[column] = len(forever.get(column, ()))
-        lines.append(("server", column, n, total, "no lookup"))
+        lines.append(("server", column, n, total, "" if done else "no lookup"))
         if wanted == column:
             missing_out = missing
     print("UI source: Gethe/wow-ui-source commit %s (literal text outside GlobalStrings, and Blizzard addon titles)." % ui_commit[:12])

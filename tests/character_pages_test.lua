@@ -63,6 +63,9 @@ local bar = { Text = client.region("Honored"), reputationStandingText = "Honored
 local entry = { Content = { Name = client.region("Argent Dawn"), ReputationBar = bar } }
 inits[ReputationFrame.ScrollBox](nil, entry)
 assert(entry.Content.Name.text == "Sølvdaggryet", entry.Content.Name.text)
+local city = { Content = { Name = client.region("Everlook"), ReputationBar = { Text = client.region("Neutral") } } }
+inits[ReputationFrame.ScrollBox](nil, city)
+assert(city.Content.Name.text == "Evigvagt", city.Content.Name.text)
 assert(bar.Text.text == "Æret" and bar.reputationStandingText == "Æret", bar.Text.text)
 assert(bar.barProgressText == "4.401 / 12.000", bar.barProgressText)
 rep:SetPaneTitle("Darnassus", "Honored")

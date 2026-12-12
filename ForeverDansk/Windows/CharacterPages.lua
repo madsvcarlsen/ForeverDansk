@@ -43,6 +43,14 @@ local function translate(region)
   if da then region:SetText(da) else fixed(region) end
 end
 
+-- City factions (Everlook, Booty Bay) are named after their place.
+local function faction(region)
+  local text = region and region:GetText()
+  if not text or (issecretvalue and issecretvalue(text)) then return end
+  local da = not ns.PAGE_TEXT[text] and (ns.FACTION_NAMES[text] or ns.PLACE_NAMES[text])
+  if da then region:SetText(da) else translate(region) end
+end
+
 -- Numbers written with the client's separators ("4,401 / 12,000").
 local function number(region)
   local text = region and region:GetText()
@@ -114,14 +122,14 @@ ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
 
   if ReputationFrame then
     rows(ReputationFrame.ScrollBox, function(frame)
-      translate(frame.Name)
+      faction(frame.Name)
       if frame.Content then
-        translate(frame.Content.Name)
+        faction(frame.Content.Name)
         reputationBar(frame.Content.ReputationBar)
       end
     end)
     local pane = ReputationFrame.ReputationDetailFrame
-    sidePane(pane, translate)
+    sidePane(pane, faction)
     hooksecurefunc(pane, "SetPaneTitle", function(self) reputationBar(self.StandingBar) end)
     checkbox(pane.AtWarCheckbox)
     checkbox(pane.MakeInactiveCheckbox)

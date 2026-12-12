@@ -9,17 +9,17 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                    50214   166587  30.1%
-Client data                                              50214   100686  49.9%
-Server text                                                  0    65901   0.0%
+TOTAL                                                    74328   166587  44.6%
+Client data                                              64214   100686  63.8%
+Server text                                              10114    65901  15.3%
 GlobalStrings in a hooked window                          8246    22389  36.8%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              20020    28691  69.8%
+Vendelbomål                                              22774    33781  67.4%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            45394
-  unknown                     30603
+  claude-haiku-5-5            66738
+  unknown                     33390
   madsvcarlsen                  354
   claude-sonnet-5-5             166
   claude-opus-5-5                60
@@ -33,7 +33,7 @@ AreaConditionalData.AreaName_lang                            0        2   0.0%  
 AreaPOI.Description_lang                                     0       40   0.0%             no lookup
 AreaPOI.Name_lang                                            0      257   0.0%             no lookup
 AreaPOIState.Description_lang                                0        4   0.0%             no lookup
-AreaTable.AreaName_lang                                   1033     1174  88.0%             
+AreaTable.AreaName_lang                                   1044     1174  88.9%             
 AuctionHouse.Name_lang                                       0        8   0.0%             no lookup
 AvailableSuperDistrict.Description_lang                      0        5   0.0%             no lookup
 AvailableSuperDistrict.DisplayName_lang                      0        6   0.0%             no lookup
@@ -96,7 +96,7 @@ DungeonEncounter.Name_lang                                   0      351   0.0%  
 EmotesTextData.Text_lang                                     0     1315   0.0%             no lookup
 Exhaustion.Name_lang                                         0        4   0.0%             no lookup
 Faction.Description_lang                                    53       58  91.4%             
-Faction.Name_lang                                           54      252  21.4%             
+Faction.Name_lang                                           55      252  21.8%             
 FactionGroup.Name_lang                                       0        2   0.0%             no lookup
 FriendshipReputation.Description_lang                        0        1   0.0%             no lookup
 FriendshipReputation.StandingModified_lang                   0        1   0.0%             no lookup
@@ -118,8 +118,8 @@ ItemNameDescription.Description_lang                         0       87   0.0%  
 ItemPetFood.Name_lang                                        0        8   0.0%             no lookup
 ItemSearchName.Display_lang                                  0     6485   0.0%             no lookup
 ItemSet.Name_lang                                            0      413   0.0%             no lookup
-ItemSparse.Description_lang                                  0     3377   0.0%             no lookup
-ItemSparse.Display_lang                                   7614    18599  40.9%             
+ItemSparse.Description_lang                               3365     3377  99.6%             
+ItemSparse.Display_lang                                  16589    18599  89.2%             
 ItemSubClass.DisplayName_lang                               28       86  32.6%             
 ItemSubClass.VerboseName_lang                                8       36  22.2%             
 ItemSubClassMask.Name_lang                                   0        3   0.0%             no lookup
@@ -132,7 +132,7 @@ LockType.Verb_lang                                           0       11   0.0%  
 MailTemplate.Body_lang                                       0       56   0.0%             no lookup
 Map.MapDescription0_lang                                     0        6   0.0%             no lookup
 Map.MapDescription1_lang                                     0        6   0.0%             no lookup
-Map.MapName_lang                                            62       79  78.5%             
+Map.MapName_lang                                            64       79  81.0%             
 Map.PvpLongDescription_lang                                  0        1   0.0%             no lookup
 Map.PvpShortDescription_lang                                 0        1   0.0%             no lookup
 MapDifficulty.Message_lang                                   0       17   0.0%             no lookup
@@ -158,8 +158,8 @@ SharedString.String_lang                                     0       32   0.0%  
 SkillLine.Description_lang                                  38       42  90.5%             
 SkillLine.DisplayName_lang                                  74      134  55.2%             
 SkillLineCategory.Name_lang                                  7        9  77.8%             
-Spell.AuraDescription_lang                                2435     3647  66.8%             
-Spell.Description_lang                                    7562    10569  71.5%             
+Spell.AuraDescription_lang                                3086     3647  84.6%             
+Spell.Description_lang                                    8539    10569  80.8%             
 Spell.NameSubtext_lang                                      25       80  31.2%             
 SpellCategory.Name_lang                                      0      269   0.0%             no lookup
 SpellDiminish.Name_lang                                      0       12   0.0%             no lookup
@@ -196,17 +196,17 @@ UIEventToast.SubIcon_lang                                    0        2   0.0%  
 UIEventToast.Subtitle_lang                                   0        1   0.0%             no lookup
 UIEventToast.Title_lang                                      0        2   0.0%             no lookup
 UIExpansionDisplayInfoIcon.FeatureDescription_lang           0        3   0.0%             no lookup
-UiMap.Name_lang                                             43       57  75.4%             
+UiMap.Name_lang                                             44       57  77.2%             
 UiWidgetStringSource.Value_lang                              0       87   0.0%             no lookup
 Vignette.Name_lang                                           0        2   0.0%             no lookup
-WMOAreaTable.AreaName_lang                                1360     1446  94.1%             
+WMOAreaTable.AreaName_lang                                1377     1446  95.2%             
 
 Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup
 Book.title                                                   0       87   0.0%         87  no lookup
 BroadcastText.text                                           0    11184   0.0%       1601  no lookup
-Creature.name                                                0    12436   0.0%       9380  no lookup
-Creature.title                                               0     1037   0.0%        788  no lookup
+Creature.name                                             9135    12436  73.5%       9380  
+Creature.title                                             979     1037  94.4%        788  
 Gossip.gossip                                                0     3530   0.0%        908  no lookup
 Gossip.greeting                                              0      273   0.0%        137  no lookup
 Gossip.option                                                0     1131   0.0%        445  no lookup

@@ -6,11 +6,43 @@ CORPSE_TOOLTIP, UNITNAME_TITLE_PET, PLAYER, PVP_ENABLED, CORPSE = "Corpse of %s"
 UNITNAME_TITLE_CHARM = "%s's Minion"
 
 local postCall
-Enum = { TooltipDataType = { Unit = 2 } }
-TooltipDataProcessor = { AddTooltipPostCall = function(kind, fn) if kind == Enum.TooltipDataType.Unit then postCall = fn end end }
+local objectCall
+Enum = { TooltipDataType = { Unit = 2, Object = 4 } }
+TooltipDataProcessor = { AddTooltipPostCall = function(kind, fn)
+  if kind == Enum.TooltipDataType.Unit then postCall = fn elseif kind == Enum.TooltipDataType.Object then objectCall = fn end
+end }
 
 C_PlayerInfo = { GUIDIsPlayer = function(guid) return guid:find("^Player") ~= nil end }
+local players = { player = true }
+function UnitIsPlayer(unit) return players[unit] or false end
+function UnitFrame_Update(frame) frame.name:SetText(frame.english) end
+function CompactUnitFrame_UpdateName(frame) frame.name:SetText(frame.english) end
+DEAD, UNCONSCIOUS = "Dead", "Unconscious"
+local bars = { DeadText = region("Dead"), UnconsciousText = region("Unconscious") }
+TargetFrame = { TargetFrameContent = { TargetFrameContentMain = { HealthBarsContainer = bars } }, totFrame = { HealthBar = { DeadText = region("Dead") } } }
+client.loaded.Blizzard_UnitFrame = true
 client.load("Windows/UnitTooltip.lua")
+assert(bars.DeadText.text == "Død" and bars.UnconsciousText.text == "Bevidstløs", bars.DeadText.text)
+assert(TargetFrame.totFrame.HealthBar.DeadText.text == "Død")
+
+local target = { unit = "target", name = region(nil), english = "Courier Hammerfall" }
+UnitFrame_Update(target)
+assert(target.name.text == "Kurer Hammerfald", "target frame: " .. tostring(target.name.text))
+local altEvent = client.lastEvent
+local alt = false
+function IsAltKeyDown() return alt end
+alt = true
+altEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
+assert(target.name.text == "Courier Hammerfall", "Alt shows the English name: " .. target.name.text)
+alt = false
+altEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
+assert(target.name.text == "Kurer Hammerfald", "releasing Alt shows the Danish name")
+local plate = { unit = "nameplate1", name = region(nil), english = "Winter Wolf" }
+CompactUnitFrame_UpdateName(plate)
+assert(plate.name.text == "Vinterulv", "nameplate: " .. tostring(plate.name.text))
+local me = { unit = "player", name = region(nil), english = "Courier Hammerfall" }
+UnitFrame_Update(me)
+assert(me.name.text == "Courier Hammerfall", "a player's frame name is untouched")
 
 local guid = "Creature-1"
 local function show(...)
@@ -31,31 +63,39 @@ assert(lines[1].text == "Rexxar", "the name line is untouched")
 assert(lines[2].text == "Niveau 18 Natelver Magiker (Spiller)", lines[2].text)
 assert(lines[3].text == "PvP")
 lines = show("Courier Hammerfall")
-assert(lines[1].text == "Kurer Hammerfall", lines[1].text)
+assert(lines[1].text == "Kurer Hammerfald", lines[1].text)
+lines = show("Ironforge Mountaineer")
+assert(lines[1].text == "Jernsmedje Bjergjæger", lines[1].text)
+lines = show("Elder Crag Boar")
+assert(lines[1].text == "Ældre Fjeldorne", lines[1].text)
+lines = show("Elder Bladeleaf")
+assert(lines[1].text == "Gamle Bladeleaf", lines[1].text)
+lines = show("Rabbit")
+assert(lines[1].text == "Kanin", lines[1].text)
 guid = "Player-1"
 lines = show("Courier Hammerfall")
 assert(lines[1].text == "Courier Hammerfall", "a player's name is untouched")
 guid = "Creature-1"
 guid = client.secret
 lines = show("Courier Hammerfall", "<Fruit Vendor>")
-assert(lines[1].text == "Kurer Hammerfall" and lines[2].text == "<Frugtsælger>", lines[2].text)
+assert(lines[1].text == "Kurer Hammerfald" and lines[2].text == "<Frugtsælger>", lines[2].text)
 lines = show("Lord Rexxar", "<Fruit Vendor>", "Level 18 Human Mage (Player)")
 assert(lines[1].text == "Lord Rexxar" and lines[2].text == "<Fruit Vendor>", "a player's guild stays")
 lines = show("Bimble Longberry", "Fruit Vendor", "Level 30", "Gnomeregan Exiles", "PvP")
-assert(lines[2].text == "Frugtsælger" and lines[4].text == "Gnomeregan-eksilerne", lines[2].text)
-lines = show("Thief Catcher Shadowdelve", "Level 60 (Elite)", "Ironforge")
-assert(lines[1].text == "Tyvefanger Shadowdelve", lines[1].text)
+assert(lines[2].text == "Frugtsælger" and lines[4].text == "Gnomregans Landflygtige", lines[2].text)
+lines = show("Thief Catcher Testname", "Level 60 (Elite)", "Ironforge")
+assert(lines[1].text == "Tyvefanger Testname", lines[1].text)
 lines = show("Ironforge Guard", "Level 55", "Ironforge", "PvP")
-assert(lines[1].text == "Jernsmedjevagt", lines[1].text)
+assert(lines[1].text == "Jernsmedje Vagt", lines[1].text)
 assert(lines[3].text == "Jernsmedje", lines[3].text)
 lines = show("Theramore Emissary")
-assert(lines[1].text == "Theramore-udsending", lines[1].text)
+assert(lines[1].text == "Theramore Udsending", lines[1].text)
 lines = show("Stormwind Crier")
-assert(lines[1].text == "Stormvindudråber", lines[1].text)
-lines = show("Prospector Ironband")
-assert(lines[1].text == "Malmsøger Ironband", lines[1].text)
-lines = show("Auctioneer Beardo")
-assert(lines[1].text == "Auktionarius Beardo", lines[1].text)
+assert(lines[1].text == "Stormvind Udråber", lines[1].text)
+lines = show("Prospector Testname")
+assert(lines[1].text == "Malmsøger Testname", lines[1].text)
+lines = show("Auctioneer Testname")
+assert(lines[1].text == "Auktionarius Testname", lines[1].text)
 guid = "Creature-1"
 lines = show("Defias Thug", "Klaus's Minion")
 assert(lines[2].text == "Klaus' tjener", lines[2].text)
@@ -92,3 +132,7 @@ guid = "Player-1"
 lines = show("Rexxar", "<Banker>")
 assert(lines[2].text == "<Banker>", "a player's guild named Banker is untouched")
 print("ok unit tooltip")
+
+TipTextLeft1.text = "Ironforge"
+objectCall({ GetName = function() return "Tip" end }, {})
+assert(TipTextLeft1.text == "Jernsmedje", TipTextLeft1.text)

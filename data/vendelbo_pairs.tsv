@@ -1,8 +1,10 @@
+Din Angrebskraft	Dej Angrebskraft
 Din Arnesten	Dej Arnesten
 Din Bristning	Dej Bristning
 Din Cursed	Dej Cursed
 Din Dom giver	Dej Dom giver
 Din Dæmoniske	Dej Dæmoniske
+Din Flænsning	Dej Flænsning
 Din Foryngelse	Dej Foryngelse
 Din Genvækst	Dej Genvækst
 Din Helbredende	Dej Helbredende
@@ -11,14 +13,24 @@ Din Ildnova	Dej Ildnova
 Din Indvielse	Dej Indvielse
 Din Intelligens	Dej Intelligens
 Din Iron	Dej Iron
+Din Kløvning	Dej Kløvning
+Din Kædehelbredelse	Dej Kædehelbredelse
+Din Livsaftapning	Dej Livsaftapning
 Din Lynbolt	Dej Lynbolt
 Din Lysets	Dej Lysets
 Din Mount	Dej Mount
 Din Mytisk	Dej Mytisk
+Din Måneild	Dej Måneild
+Din Pinens	Dej Pinens
 Din Præcisionsørn	Dej Præcisionsørn
+Din Rivning	Dej Rivning
+Din Rustning	Dej Rustning
+Din Sindsflåning	Det Sindsflåning
 Din Sjæleild	Dej Sjæleild
 Din Skyggebolt	Dej Skyggebolt
 Din Skyggeskade	Dej Skyggeskade
+Din Slangebrod	Dej Slangebrod
+Din Smerte	Dej Smerte
 Din Spræt	Dej Spræt
 Din Spøgelsesulv	Dej Spøgelsesulv
 Din Stjerneild	Dej Stjerneild
@@ -30,10 +42,12 @@ Din Timerunner	Dej Timerunner
 Din Udforskersmådjævel	Dej Udforskersmådjævel
 Din aktive	Dej aktive
 Din andel	Dej andel
+Din angrebskraft	Dej angrebskraft
 Din angrebsrating	Dej angrebsrating
 Din anmodning	Dej anmodning
 Din ansøgning	Dej ansøgning
 Din arena	Dej arena
+Din argent	Dej argent
 Din auktion	Dej auktion
 Din bank	Dej bank
 Din bedste	Dej bedste
@@ -54,6 +68,7 @@ Din faste	Dej faste
 Din favoritliste	Dej favoritliste
 Din figur	Dej figur
 Din fisk	Dej fisk
+Din forklædning	Dej forklædning
 Din forudbetalte	Dej forudbetalte
 Din fraktion	Dej fraktion
 Din fysiske	Dej fysiske
@@ -71,6 +86,7 @@ Din gruppeleder	Dej gruppeleder
 Din gruppeopslag	Dej gruppeopslag
 Din gruppes	Dej gruppes
 Din handelspartner	Dej handelspartner
+Din helbredelseskraft	Dej helbredelseskraft
 Din henvendelse	Dej henvendelse
 Din heroiske	Dej heroiske
 Din holdkammerat	Dej holdkammerat
@@ -83,6 +99,7 @@ Din højeste	Dej højeste
 Din højskrider	Dej højskrider
 Din indbakke	Dej indbakke
 Din instanslås	Dej instanslås
+Din intelligens	Dej intelligens
 Din invitation	Dej invitation
 Din karakter	Dej karakter
 Din karakterboost	Dej karakterboost
@@ -137,6 +154,7 @@ Din talentspecialisering	Dej talentspecialisering
 Din taske	Dej taske
 Din tilstedeværelse	Dej tilstedeværelse
 Din tjener	Dej tjener
+Din trolddomsskade	Dej trolddomsskade
 Din udsigt	Dej udsigt
 Din ugentlige	Dej ugentlige
 Din undersøgelse	Dej undersøgelse
@@ -244,6 +262,7 @@ din Lysets	dej Lysets
 din Magikerrustning	dej Magikerrustning
 din Magtens	dej Magtens
 din Malstrømsvåben	dej Malstrømsvåben
+din Mana	dej Mana
 din Manaregenerering	dej Manaregenerering
 din Mechanical	dej Mechanical
 din Mekaniske	dej Mekaniske
@@ -279,6 +298,7 @@ din Rustningsværdi	dej Rustningsværdi
 din Salve	dej Salve
 din Samlerkiste	dej Samlerkiste
 din Sanctum	dej Sanctum
+din Sidste	dej Sidste
 din Sindsflåning	det Sindsflåning
 din Sjælebinding	dej Sjælebinding
 din Sjæleild	dej Sjæleild
@@ -291,7 +311,6 @@ din Skyggeskade	dej Skyggeskade
 din Slangebrod	dej Slangebrod
 din Smådjævel	dej Smådjævel
 din Smådjævels	dej Smådjævels
-din Snapjaw	dej Snapjaw
 din Snestorm	dej Snestorm
 din Snigen	dej Snigen
 din Snit	dej Snit
@@ -310,6 +329,7 @@ din Sviende	dej Sviende
 din Svækkede	dej Svækkede
 din Tiered	dej Tiered
 din Tomrumsvandrers	dej Tomrumsvandrers
+din Trolddomskraft	dej Trolddomskraft
 din Trolddomsskade	dej Trolddomsskade
 din Trolddomssten	dej Trolddomssten
 din Udfordrerens	dej Udfordrerens
@@ -552,6 +572,7 @@ din modstand	dej modstand
 din mount	dej mount
 din musikalske	dej musikalske
 din måls	dej måls
+din nedkøling	dej nedkøling
 din normale	dej normale
 din nuværende	dej nuværende
 din nye	dej nye
@@ -736,11 +757,11 @@ en Helbredende	jej Helbredende
 en Hot Rod	jej Hot Rod
 en Ildnova	jej Ildnova
 en Iron	jej Iron
-en Ironforge	jej Ironforge
 en Jubling	jej Jubling
 en Livssten	jej Livssten
 en Loa	jej Loa
 en Luftspejling	jej Luftspejling
+en Lynbolt	jej Lynbolt
 en Mana	jej Mana
 en Mindre Livssten	jej Mindre Livssten
 en Mithril	jej Mithril
@@ -750,6 +771,7 @@ en Nøglesten	jej Nøglesten
 en Paladins	jej Paladins
 en Real	jej Real
 en Replica	jej Replica
+en Situation	jej Situation
 en Skyggebolt	jej Skyggebolt
 en Smådjævel	jej Smådjævel
 en Spøgelsesulv	jej Spøgelsesulv
@@ -770,6 +792,7 @@ en anden	jej anden
 en angriber	jej angriber
 en ansøgning	jej ansøgning
 en arena	jej arena
+en argent	jej argent
 en auktion	jej auktion
 en bank	jej bank
 en base	jej base
@@ -859,6 +882,7 @@ en kæledyrskamp	jej kæledyrskamp
 en kæmper	jej kæmper
 en kø	jej kø
 en laugsmester	jej laugsmester
+en lejr	jej lejr
 en lejrplads	jej lejrplads
 en lige	jej lige
 en liste	jej liste
@@ -881,6 +905,7 @@ en nøglering	jej nøglering
 en oplevelse	jej oplevelse
 en opskrift	jej opskrift
 en ordre	jej ordre
+en pakke	jej pakke
 en passager	jej passager
 en plads	jej plads
 en postkasse	jej postkasse
@@ -964,14 +989,18 @@ sin egen lejrplads	sej egen lejrplads
 sin egen ressource	sej egen ressource
 sin egen visuelle	sej egen visuelle
 sin finder	sej finder
+sin forklædning	sej forklædning
 sin fraktion	sej fraktion
 sin ild	sej ild
 sin kastetid	sej kastetid
 sin kraft	sej kraft
 sin legendariske	sej legendariske
+sin livskraft	sej livskraft
 sin maksimale	sej maksimale
+sin mana	sej mana
 sin meddelelse	sej meddelelse
 sin mount	sej mount
+sin nedkøling	sej nedkøling
 sin normale	sej normale
 sin nuværende	sej nuværende
 sin oprindelige	sej oprindelige
@@ -982,6 +1011,7 @@ sin side	sej side
 sin skade	sej skade
 sin skikkelse	sej skikkelse
 sin skyggemagi	sej skyggemagi
+sin stav	sej stav
 sin tidligere	sej tidligere
 sin underskrift	sej underskrift
 sin vej	sej vej

@@ -27,11 +27,30 @@ local create, createAll = region(CREATE_PROFESSION), region("Create All [0]")
 local craftingPage = { CreateButton = create, CreateAllButton = createAll }
 function craftingPage:ValidateControls() end
 ProfessionsFrame.CraftingPage = craftingPage
+local listInit
+ScrollUtil = { AddInitializedFrameCallback = function(_, fn) listInit = fn end }
+craftingPage.RecipeList = { ScrollBox = {} }
+local output = region(nil)
+output.SetText = function(self, t) self.text = t end
+local form = { OutputText = output }
+function form:OnReagentSlotCreated() end
+craftingPage.SchematicForm = form
 function ProfessionsFrame:HookScript(_, fn) self.onShow = fn end
 function ProfessionsFrame:SelectBookPage() end
 
 client.load("Windows/Professions.lua")
 client.loadAddOn("Blizzard_Professions")
+
+local row = { Label = region("Linen Cloth") }
+listInit(nil, row)
+assert(row.Label.text == "Hørstof", row.Label.text)
+output:SetText("|cff1eff00Linen Cloth|r")
+assert(output.text == "|cff1eff00Hørstof|r", output.text)
+local slot = { Name = region(nil) }
+function slot:Update() self.Name:SetText("|cffffffff0/2 Linen Cloth|r") end
+form:OnReagentSlotCreated(slot)
+slot:Update()
+assert(slot.Name.text == "|cffffffff0/2 Hørstof|r", slot.Name.text)
 
 ProfessionsFrame:SelectBookPage()
 assert(title.text == "Håndværk", title.text)

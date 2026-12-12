@@ -198,6 +198,39 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Cenarion Circle | Cenarion-kredsen | Fraktionen; Cenarion Circle reputation er omdømme hos Cenarion-kredsen |
 | Mageweave | Magivævet | Tillægsord: Mageweave Cloth er Magivævet Stof; Red Mageweave Gloves er Røde Magivævede Handsker |
 | Argent Dawn | Sølvdaggryet | Fraktionen; genitiv Sølvdaggryets. Andre Argent-navne forbliver engelske |
+| Lich | Lich (en lich, lichen, lichens) | Væsenet bøjes som navneord: Lichens Pegefinger. Lich King forbliver engelsk |
+| Stalker | Pirsker | Stalker's Leather Belt er Pirskerens Læderbælte |
+| Earthen | Jordisk (jordiske) | Earthen Silk Belt er Jordisk Silkebælte; Earthen Leggings er Jordiske Benklæder |
+| Steamwheedle | Damplok | Wheedle er at lokke: Damplokkartellet, Damplokhavnen, Damploks Nødtjenester |
+| Winterspring | Vinterkilden | I sammensætninger Vinterkilde-: Vinterkildefrostsabel |
+| Ratchet | Spærhjul | Byen; Ratchet Quartermaster er Spærhjulforsyningsmester |
+| Warsong | Krigssang | Warsong Gulch er Krigssangslugten; Krigssangforriderne, Krigssangklanen, Krigssangfæstningen |
+| Gulch | slugt | Warsong Gulch er Krigssangslugten; Dustwind Gulch er Støvvindsslugten |
+| Nightclaw | Natklo | Nightclaw Druids er Natklo-druiderne |
+| Barkskin (furbolgstammen) | Barkhud | Barkskin Burrow er Barkhudhulen |
+| Silverwing | Sølvvinge | Silverwing Sentinels er Sølvvinge-skildvagterne |
+| Frostwolf | Frostulve- | Frostwolf Clan er Frostulveklanen; Frostwolf Keep er Frostulveborgen |
+| Stormpike | Stormlanse- | Stormpike Guard er Stormlansegarden. Personnavnet (Vanndar Stormpike) forbliver engelsk |
+| Darkmoon | Mørkemåne- | Darkmoon Faire er Mørkemånemarkedet |
+| Cenarion Scouts | Cenarion-spejderne | |
+| Gnomeregan Exiles | Gnomregans Landflygtige | |
+| Everlook | Evigvagt | Genitiv Evigvagts |
+| Mountaineer (NPC) | Bjergjæger | Ironforge Mountaineer er Jernsmedje Bjergjæger |
+| Elder | Gamle (personer), Ældre (dyr), Ældste (rådstitler) | Elder Bladeleaf er Gamle Bladeleaf; Elder Crag Boar er Ældre Klippeorne; Elder of the High Order er Ældste af Den Høje Orden |
+| NPC-navne (sted, klan eller folk + rolle) | Navn Rolle, med mellemrum og stort begyndelsesbogstav | Ironforge Guard er Jernsmedje Vagt; Stormwind City Guard er Stormvind Byvagt. Stednavne og løbende tekst bruger bindestreg: Alterac-bjergene |
+| Abomination | Vederstyggelighed | Svøbets sammensyede væsen |
+| Klannavne af almindelige ord | Oversættes | Scarlet = Skarlagen (Scarlet Crusade er Skarlagenkorstoget), Twilight = Tusmørke (Twilight's Hammer er Tusmørkehammeren), Blackrock = Sortklippe, Shadowforge = Skyggesmedje, Dragonmaw = Dragegab, Bristleback = Børsteryg, Riverpaw = Flodpote, Witherbark = Vissenbark, Razorfen = Ragermose |
+| North- / South- / East- / West- i sammensatte navne | Nørre- / Sønder- / Øster- / Vester- | Westfall er Vesterfald, Northshire er Nørreherred, Southshore er Sønderstrand (ubestemt: bynavne står i ubestemt form), Eastvale er Østerdal, Southsea er Søndersø. Selvstændige ord forbliver Nordlige, Nord- osv.: Eastern Kingdoms er Østlige Kongeriger |
+| Thunderbrew | Tordenbryg | Thunderbrew Distillery er Tordenbryg-destilleriet |
+| Crag | Fjeld | Crag Boar er Fjeldorne; Windshear Crag er Vindskær-fjeldet |
+| Royal Guard, Kingsguard (NPC) | Livgardist | Stormwind Royal Guard er Stormvind Livgardist |
+| Highlord | Højherre | Highlord Bolvar Fordragon er Højherre Bolvar Fordragon |
+| X Keep, X Hold, X Tower (stednavn) | X Borg, X Fæstning, X Tårn | Stormwind Keep er Stormvind Borg; Grommash Hold er Grommash Fæstning; Tower of Azora er Azora Tårn |
+| Gadgetzan | Gadgetzan | Forbliver engelsk: gadget er kendt på dansk, og -zan kan ikke oversættes |
+| Leper Gnome | Spedalsk Gnom | Lepra er det medicinske ord; spedalsk er det almindelige |
+| Gnomeregan | Gnomregan | Gnomregans Landflygtige |
+| Stednavne og klannavne af almindelige ord | Oversættes | Lakeshire = Søherred, Goldshire = Guldherred, Moonbrook = Månebæk, Sentinel Hill = Vagthøj, Deadmines = Dødeminerne, Shadowfang = Skyggetand, Blackfathom = Sortfavn, Grimtotem = Dystertotem, Bloodhoof = Blodhov, Burning Blade = Brændende Klinge, Venture Co. = Vovemod Co., Frostmane = Frostmanke, Dreadmaul = Rædselskølle, Boulderfist = Klippenæve, Stormstout = Stormstærk |
+| Klan- og stammenavne (NPC'er) | Oversættes | Caverndeep = Huledyb, Razormane = Ragermanke, Vilebranch = Ondgren, Bloodscalp = Blodskalp, Skullsplitter = Kraniekløver, Sandfury = Sandfurie, Anvilrage = Amboltvrede, Bloodaxe = Blodøkse, Redridge = Rødkam, Dark Iron = Mørkjern, Rockjaw = Klippekæbe, Moonrage = Månevrede, Blackhand = Sorthånd |
 | Squall | Stormstød | The Crimson Squall er Den Blodrøde Bølge |
 | Might | Vælde (undtagen Blessing of Might: Magtens Velsignelse) | Might of Stormwind er Stormvinds Vælde; Power er Kraft, Strength er Styrke |
 | Wrath | Vrede | Bestial Wrath er Dyrisk Vrede |
@@ -299,6 +332,6 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Desolace | Ødetrøst | |
 | Ashenvale | Askdal | |
 | The Barrens | Barlandet | De Nordlige/Sydlige Barlande |
-| Guard / Emissary / Crier (efter sted i NPC-navn) | Vagt / Udsending / Udråber | sammensat: Jernsmedjevagt, Theramore-udsending (bindestreg efter engelsk navn) |
+| Guard / Emissary / Crier / Mountaineer (efter sted i NPC-navn) | Vagt / Udsending / Udråber / Bjergjæger | Sted Rolle: Jernsmedje Vagt, Theramore Udsending |
 | Tabard | Tabard | ikke Våbenkjortel; Fraktionstabard |
 | Damage Done / Healing Done | Skade gjort / Helbredelse gjort | |

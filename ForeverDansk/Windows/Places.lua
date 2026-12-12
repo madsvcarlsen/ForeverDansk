@@ -20,12 +20,21 @@ frame:SetScript("OnEvent", function()
   for _, region in ipairs({ PVPInfoTextString, PVPArenaTextString }) do territory(region) end
 end)
 
--- The zone name under the mouse on the world map.
+-- The zone name under the mouse on the world map. On a continent Blizzard adds the zone's levels in colour: "Elwynn Forest|cff..(1-10)|r".
+local function areaName(region)
+  local text = region:GetText()
+  if not text or (issecretvalue and issecretvalue(text)) then return end
+  local name, levels = text:match("^(.-)(|c.*)$")
+  if not name then name, levels = text, "" end
+  local da = ns.PLACE_NAMES[name]
+  if da then region:SetText(da .. levels) end
+end
+
 ns.onAddOnLoaded("Blizzard_WorldMap", function()
   for provider in pairs(WorldMapFrame and WorldMapFrame.dataProviders or {}) do
     local label = type(provider) == "table" and provider.Label
     if label and label.EvaluateLabels and label.Name then
-      hooksecurefunc(label, "EvaluateLabels", function(self) ns.translate(self.Name, ns.PLACE_NAMES) end)
+      hooksecurefunc(label, "EvaluateLabels", function(self) areaName(self.Name) end)
     end
   end
 end)

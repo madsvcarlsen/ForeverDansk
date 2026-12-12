@@ -21,6 +21,7 @@ COLUMNS = {
     "CurrencyTypes.Name_lang": "ID",
     "CurrencyTypes.Description_lang": "ID",
     "Faction.Name_lang": "ID",
+    "ItemSparse.Description_lang": "ID",
 }
 
 
@@ -38,6 +39,14 @@ def clean(text):
 def main(build, wanted):
     out_dir = os.path.join(ROOT, "data", "reference")
     os.makedirs(out_dir, exist_ok=True)
+    os.chmod(out_dir, 0o755)
+    try:
+        write(build, wanted, out_dir)
+    finally:
+        os.chmod(out_dir, 0o555)
+
+
+def write(build, wanted, out_dir):
     tables = {}
     for name in wanted:
         tables.setdefault(name.split(".")[0], []).append(name)
@@ -50,8 +59,13 @@ def main(build, wanted):
             for k, en in texts["enUS"].items():
                 if en.strip():
                     lines.append("\t".join([k] + [clean(texts[locale].get(k, "")) for locale in LOCALES]))
-            with open(os.path.join(out_dir, name + ".tsv"), "w", encoding="utf-8") as f:
+            # The files are read-only, so a search-and-replace over data/ cannot change Blizzard's text; this tool replaces them whole.
+            path = os.path.join(out_dir, name + ".tsv")
+            if os.path.exists(path):
+                os.remove(path)
+            with open(path, "w", encoding="utf-8") as f:
                 f.write("\n".join(lines) + "\n")
+            os.chmod(path, 0o444)
             print("%s: %d rows" % (name, len(lines) - 1))
 
 

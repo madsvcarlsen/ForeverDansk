@@ -8,7 +8,7 @@ PVPInfoTextString, PVPArenaTextString = region("(Alliance Territory)"), region("
 client.load("Windows/Places.lua")
 client.lastEvent(nil, "ZONE_CHANGED_NEW_AREA")
 assert(ZoneTextString.text == "Østlige Pestlande", ZoneTextString.text)
-assert(PVPInfoTextString.text == "(Alliancens territorium)", PVPInfoTextString.text)
+assert(PVPInfoTextString.text == "(Alliancens territorie)", PVPInfoTextString.text)
 assert(PVPArenaTextString.text == "(Fristed)", PVPArenaTextString.text)
 assert(MinimapZoneText.text == "Jernsmedje", MinimapZoneText.text)
 assert(SubZoneTextString.text == "Orgrimmar", "an invented name stays as written")
@@ -20,4 +20,7 @@ client.loadAddOn("Blizzard_WorldMap")
 mapName.text = "Ironforge"
 mapLabel:EvaluateLabels()
 assert(mapName.text == "Jernsmedje", mapName.text)
+mapName.text = "Westfall|cffffff00 (10-20)|r"
+mapLabel:EvaluateLabels()
+assert(mapName.text == "Vesterfald|cffffff00 (10-20)|r", mapName.text)
 print("ok places")

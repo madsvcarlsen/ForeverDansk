@@ -14,6 +14,18 @@ local CRAFT_KEYS = {
   "PROFESSIONS_CREATE_ALL_FORMAT",
 }
 
+-- A recipe, its output or a reagent ("0/2 Dream Dust"), with or without a colour code; the name is a spell or an item.
+local function craftName(region)
+  local text = region and region:GetText()
+  if not text or (issecretvalue and issecretvalue(text)) then return end
+  local pre, body, post = text:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
+  if not pre then pre, body, post = "", text, "" end
+  local count, name = body:match("^(%d+/%d+ )(.+)$")
+  name = name or body
+  local da = ns.SPELL_NAMES[name] or ns.ITEM_NAMES[name]
+  if da then region:SetText(pre .. (count or "") .. da .. post) end
+end
+
 ns.onAddOnLoaded("Blizzard_Professions", function()
   local frame = ProfessionsFrame
   if not frame then return end
@@ -32,6 +44,20 @@ ns.onAddOnLoaded("Blizzard_Professions", function()
       if self.CreateButton then translateButton(self.CreateButton) end
       if self.CreateAllButton then translateButton(self.CreateAllButton) end
     end)
+  end
+
+  local list = page and page.RecipeList and page.RecipeList.ScrollBox
+  if list then
+    ScrollUtil.AddInitializedFrameCallback(list, function(_, row) craftName(row.Label) end, ns, true)
+  end
+  local form = page and page.SchematicForm
+  if form and form.OutputText then
+    hooksecurefunc(form.OutputText, "SetText", craftName)
+    if form.OnReagentSlotCreated then
+      hooksecurefunc(form, "OnReagentSlotCreated", function(_, slot)
+        if slot.Update then hooksecurefunc(slot, "Update", function(self) craftName(self.Name) end) end
+      end)
+    end
   end
 
   frame:HookScript("OnShow", sweep)
