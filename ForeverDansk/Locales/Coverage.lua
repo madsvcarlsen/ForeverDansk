@@ -13,5 +13,5 @@ ns.COVERAGE = {
   { "Objekter", 3767, 4118 },
   { "Questtitler", 4643, 4702 },
   { "Questtekster", 5154, 5162 },
-  { "Vendelbomål", 26071, 39467 },
+  { "Vendelbomål", 26071, 39469 },
 }

@@ -838,7 +838,7 @@
 0/6	Thorium Shield Spike	Thoriumskjoldpig	unknown
 0/6	Wild Leather Armor Kit	Vildlæderrustningssæt	unknown
 0/7	Alterac Heavy Runecloth Bandage	Kraftig Runestofforbinding fra Alterac	unknown
-0/7	Arathi Basin Mageweave Bandage	Arathi-bassinet Magivævet Bandage	unknown
+0/7	Arathi Basin Mageweave Bandage	Arathibækkenet Magivævet Bandage	madsvcarlsen
 0/7	Arathi Basin Runecloth Bandage	Arathi Basin-Runestofforbinding	unknown
 0/7	Arathi Basin Silk Bandage	Arathi Basin-Silkeforbinding	unknown
 0/7	Crystal Infused Bandage	Krystalindgydt Forbinding	unknown
@@ -3934,7 +3934,7 @@
 15/0	Agent of Nozdormu	Nozdormus Agent	claude-haiku-5-5
 15/0	Proxy of Nozdormu	Nozdormus Stedfortræder	claude-haiku-5-5
 0/8	Warsong Gulch Mark of Honor	Krigssangslugtens Æresmærke	madsvcarlsen
-0/8	Arathi Basin Mark of Honor	Arathi-bassinets Æresmærke	claude-haiku-5-5
+0/8	Arathi Basin Mark of Honor	Arathibækkenets Æresmærke	madsvcarlsen
 0/8	Alterac Valley Mark of Honor	Alterac-dalens Æresmærke	claude-haiku-5-5
 4/5	Sturdy Female Dwarf Mask	Solid Kvindelig Dværgemaske	claude-haiku-5-5
 4/5	Sturdy Female Gnome Mask	Solid Kvindelig Gnommaske	claude-haiku-5-5
@@ -12745,7 +12745,7 @@
 0/8	Solid Weightstone	Robust Vægtsten	claude-haiku-5-5
 15/3	Green Garden Tea	Grøn Havetee	claude-haiku-5-5
 0/8	Warsong Gulch Field Ration	Feltration fra Krigssangslugten	madsvcarlsen
-0/8	Arathi Basin Field Ration	Feltration fra Arathi-bassinet	claude-haiku-5-5
+0/8	Arathi Basin Field Ration	Feltration fra Arathibækkenet	madsvcarlsen
 0/8	Defiler's Field Ration	Besmitterens Feltration	claude-haiku-5-5
 0/8	Highlander's Field Ration	Højlænderens Feltration	claude-haiku-5-5
 12/0	Flayed Demon Skin	Flået Dæmonhud	claude-haiku-5-5
@@ -13246,7 +13246,7 @@
 2/16	Wicked Throwing Dagger	Ond Kastedolk	claude-haiku-5-5
 0/8	Combat Healing Potion	Helbredende Kampdrik	claude-haiku-5-5
 0/8	Warsong Gulch Iron Ration	Krigssangslugtens Jernration	madsvcarlsen
-0/8	Arathi Basin Iron Ration	Arathi-bassinets Jernration	claude-haiku-5-5
+0/8	Arathi Basin Iron Ration	Arathibækkenets Jernration	madsvcarlsen
 0/8	Defiler's Iron Ration	Vanhelligers Jernration	claude-haiku-5-5
 0/8	Highlander's Iron Ration	Højlænders Jernration	claude-haiku-5-5
 15/0	Partial Mystical Notes	Ufuldstændige Mystiske Noter	claude-haiku-5-5
@@ -13881,7 +13881,7 @@
 0/8	Blessed Sunfruit Juice	Velsignet Solfrugtsaft	claude-haiku-5-5
 12/0	Chambermaid Pillaclencher's Pillow	Stuepige Pillaclenchers Pude	claude-haiku-5-5
 0/8	Warsong Gulch Enriched Ration	Krigssangslugtens Beriget Ration	madsvcarlsen
-0/8	Arathi Basin Enriched Ration	Arathi-bassinets Beriget Ration	claude-haiku-5-5
+0/8	Arathi Basin Enriched Ration	Arathibækkenets Beriget Ration	madsvcarlsen
 0/8	Defiler's Enriched Ration	Vanhelligers Beriget Ration	claude-haiku-5-5
 0/8	Highlander's Enriched Ration	Højlænders Beriget Ration	claude-haiku-5-5
 15/0	Deadwood Ritual Totem	Dødtræ-ritualtotem	claude-haiku-5-5

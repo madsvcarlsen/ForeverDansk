@@ -381,6 +381,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Mauler | Lemlæster | X the Mauler er Lemlæsteren X; våbnet Mauler er Slagkølle |
 | Scar (yetistammer) | Flænge | Feral Scar er Vildflænge, Rage Scar er Raseriflænge; Ferocious er Glubsk |
 | Hulking (væsner) | Kluntet | genstande: Massiv |
+| Basin (landområde) | Bækken | Arathi Basin er Arathibækkenet; et vandbassin er stadig bassin |
 | Stranglethorn (Vale) | Kvæletorn(sdalen) | Kap Kvæletorn, Kvæletornsfrø |
 | Westfall | Vestfald | Vestfaldfyrtårnet, Vestfaldgryde |
 | Dustwallow (Marsh) | Støvsøle(sumpen) | Støvsølebugten |

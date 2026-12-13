@@ -5032,7 +5032,7 @@ text	Heals yourself for 15% of your maximum health, and increases your maximum h
 text	Heals yourself for {1}% of your maximum health, and increases your maximum health by {2}% for 20 sec.	Helbreder dig for {1}% af dit maksimale liv og øger dit maksimale liv med {2}% i 20 sek.	unknown
 text	Heals {1} damage over {2}, assuming you don't bite down on a poison sac.	Helbreder {1} skade over {2}, forudsat at du ikke bider i en giftsæk.	unknown
 text	Heals {1} damage over {2}.	Helbreder {1} skade over {2}.	unknown
-text	Heals {1} damage over {2}.  Usable only inside Arathi Basin.	Helbreder {1} skade over {2}.  Kan kun bruges i Arathi-bassinet.	unknown
+text	Heals {1} damage over {2}.  Usable only inside Arathi Basin.	Helbreder {1} skade over {2}.  Kan kun bruges i Arathibækkenet.	madsvcarlsen
 text	Heals {1} damage over {2}.  Usable only inside Warsong Gulch.	Helbreder {1} skade over {2}.  Kan kun bruges i Krigssangslugten.	unknown
 text	Heals {1} damage over {2}. Usable only inside Darkspear Islands.	Helbreder {1} skade over {2}. Kan kun bruges på Mørkspydsøerne.	madsvcarlsen
 text	Helps gather termites from a termite mound in Eastern Plaguelands.	Hjælper med at samle termitter fra et termitbo i Østlige Pestlande.	unknown
@@ -5963,7 +5963,7 @@ text	Restores {1} health and mana.	Gendanner {1} liv og mana.	unknown
 text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende mens der spises.	unknown
 text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating. 	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende mens der spises. 	unknown
 text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become refreshed and gain {4} Mana every 5 seconds for {5}.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende mens der spises.  Bruger du mindst 10 sekunder på at spise, bliver du forfrisket og får {4} Mana hvert 5. sekund i {5}.	unknown
-text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.  Usable only inside Arathi Basin.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende mens der spises.  Kan kun bruges i Arathi-bassinet.	unknown
+text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.  Usable only inside Arathi Basin.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende mens der spises.  Kan kun bruges i Arathibækkenet.	madsvcarlsen
 text	Restores {1} health and {2} mana over {3}.  Must remain seated while eating.  Usable only inside Warsong Gulch.	Gendanner {1} liv og {2} mana over {3}.  Skal forblive siddende mens der spises.  Kan kun bruges i Krigssangslugten.	unknown
 text	Restores {1} health and {2} mana over {3}. Must remain seated while eating.	Gendanner {1} liv og {2} mana over {3}. Skal forblive siddende mens der spises.	unknown
 text	Restores {1} health and {2} mana over {3}. Must remain seated while eating. Usable only inside Darkspear Islands.	Gendanner {1} liv og {2} mana over {3}. Skal forblive siddende mens der spises. Kan kun bruges i Mørkspydsøerne.	madsvcarlsen

@@ -14,14 +14,14 @@ Client data                                              64719   100686  64.3%
 Server text                                              45142    65901  68.5%
 GlobalStrings in a hooked window                          8105    22389  36.2%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              26071    39467  66.1%
+Vendelbomål                                              26071    39469  66.1%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            93127
-  unknown                     36691
-  madsvcarlsen                 9288
-  claude-sonnet-5-5             150
+  claude-haiku-5-5            93086
+  unknown                     36680
+  madsvcarlsen                 9341
+  claude-sonnet-5-5             149
   claude-opus-5-5                62
 
 Client data (wago.tools, build 1.60.1.71346)
