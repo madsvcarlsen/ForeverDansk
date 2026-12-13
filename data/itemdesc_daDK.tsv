@@ -224,7 +224,7 @@ desc	Teaches you how to cook a Murloc Fin Soup.	Lærer dig at tilberede en Murlo
 desc	Teaches you how to cook a Crocolisk Gumbo.	Lærer dig at tilberede en Krokoliskgumbo.	claude-haiku-5-5
 desc	Teaches you how to cook a Curiously Tasty Omelet.  Don't ask, you don't want to know.	Lærer dig at tilberede en Mærkværdigt Lækker Omelet. Spørg ikke, du vil ikke vide det.	claude-haiku-5-5
 desc	Teaches you how to cook a Gooey Spider Cake.	Lærer dig at tilberede en Klæbrig Edderkoppekage.	claude-haiku-5-5
-desc	To be opened by Lord Varimathras.	Skal åbnes af Lord Varimathras.	claude-haiku-5-5
+desc	To be opened by Lord Varimathras.	Skal åbnes af Herre Varimathras.	madsvcarlsen
 desc	Its letters are enshrouded in magic.	Dets bogstaver er indhyllet i magi.	claude-haiku-5-5
 desc	Used to effortlessly enhance the flavor in cooking recipes.	Bruges til at forstærke smagen i madopskrifter uden besvær.	claude-haiku-5-5
 desc	Its magic has faded.	Dens magi er svundet.	claude-haiku-5-5
@@ -1507,12 +1507,12 @@ desc	Hot lips.	Varme læber.	claude-haiku-5-5
 desc	This one is missing...	Denne her mangler...	claude-haiku-5-5
 desc	Fel and Elemental, two great tastes...	Fel og elementar, to smage der klæder hinanden...	claude-haiku-5-5
 desc	The evil trapped within this fragment seems to be growing stronger...	Det onde, der er fanget i dette fragment, synes at blive stærkere...	claude-haiku-5-5
-desc	This still-smoldering chunk of Lord Incendius will make for an excellent coal.	Dette endnu ulmende stykke af Lord Incendius vil blive en fremragende kul.	claude-haiku-5-5
+desc	This still-smoldering chunk of Lord Incendius will make for an excellent coal.	Dette endnu ulmende stykke af Herre Incendius vil blive en fremragende kul.	madsvcarlsen
 desc	This one's far too hot to touch... better wrap it in something nonflammable!	Den her er alt for varm at røre ved... Pak den hellere ind i noget ikkebrændbart!	claude-haiku-5-5
 desc	This visceral chunk of the Duke burns on, fueled by his hatred for you.	Dette blodige stykke af hertugen brænder videre, nært af hans had til dig.	claude-haiku-5-5
 desc	This section of the amulet vibrates with a palpable fervor to be rejoined with its sibling pieces.	Dette stykke af amuletten vibrerer af en mærkbar higen efter at blive genforenet med sine søskendestykker.	claude-haiku-5-5
 desc	This object feels wrong to the touch, as if an evil within is trying to escape.	Denne genstand føles forkert at røre ved, som om noget ondt indeni forsøger at slippe ud.	claude-haiku-5-5
-desc	Reunited into its whole form, the amulet pulses strongly with the evil spirit of Lord Valthalak.	Genforenet til sin hele form pulserer amuletten kraftigt af Lord Valthalaks onde ånd.	claude-haiku-5-5
+desc	Reunited into its whole form, the amulet pulses strongly with the evil spirit of Lord Valthalak.	Genforenet til sin hele form pulserer amuletten kraftigt af Herre Valthalaks onde ånd.	madsvcarlsen
 desc	Its red juice can leave an indelible stain on your clothing, so be careful.	Dens røde saft kan efterlade en uudslettelig plet på dit tøj, så vær forsigtig.	claude-haiku-5-5
 desc	Crudely crafted, mostly from dark iron, these bracers exhibit trace amounts of a shiny metal.	Grovt smedet, mest af mørkt jern, har disse armskinner spor af et blankt metal.	claude-haiku-5-5
 desc	Teaches you how to make a Jagged Obsidian Shield.	Lærer dig at fremstille et Takket Obsidianskjold.	claude-haiku-5-5
@@ -1950,7 +1950,7 @@ desc	Strange energy emanates from the bag. Best to not look.	Mærkelig energi ud
 desc	It appears to attract shadow energy.	Den ser ud til at tiltrække skyggeenergi.	claude-haiku-5-5
 desc	This small reliquary is filled with a small sample of blood. There is a partially torn parchment label on the underside that bears a single word: "Uther".	Dette lille relikvieskrin er fyldt med en lille blodprøve. På undersiden sidder en delvist revet pergamentetiket med ét enkelt ord: »Uther«.	claude-haiku-5-5
 desc	A small scrap of cloth from Uther the Lightbringer's tunic containing a few flecks of blood.	Et lille stykke klæde fra Uther Lysbringerens tunika med et par blodpletter.	claude-haiku-5-5
-desc	For close personal friends of Lord Victor Nefarius only!	Kun for nære, personlige venner af Lord Viktor Nefarius!	claude-haiku-5-5
+desc	For close personal friends of Lord Victor Nefarius only!	Kun for nære, personlige venner af Herre Viktor Nefarius!	madsvcarlsen
 desc	Teaches you how to make a Dense Runecloth Bandage.	Lærer dig at fremstille et tæt runestofsforbinding.	claude-haiku-5-5
 desc	Teaches you how to cook Darkclaw Bisque.	Lærer dig at tilberede mørkeklobisque.	claude-haiku-5-5
 desc	Teaches you how to cook Smoked Redgill.	Lærer dig at tilberede røget rødgælle.	claude-haiku-5-5

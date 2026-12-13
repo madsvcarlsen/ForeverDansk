@@ -3619,8 +3619,8 @@ L.PVP_RANK_3_0_FEMALE = { en = "Exiled", da = "Forvist", by = "claude-haiku-5-5"
 L.PVP_RANK_5_0_FEMALE = { en = "Scout", da = "Spejder", by = "claude-haiku-5-5" }
 L.PVP_RANK_5_1 = { en = "Private", da = "Menig", by = "claude-haiku-5-5" }
 L.PVP_RANK_5_1_FEMALE = { en = "Private", da = "Menig", by = "claude-haiku-5-5" }
-L.PVP_RANK_6_0 = { en = "Grunt", da = "Fodsoldat", by = "claude-haiku-5-5" }
-L.PVP_RANK_6_0_FEMALE = { en = "Grunt", da = "Fodsoldat", by = "claude-haiku-5-5" }
+L.PVP_RANK_6_0 = { en = "Grunt", da = "Krigskarl", by = "madsvcarlsen" }
+L.PVP_RANK_6_0_FEMALE = { en = "Grunt", da = "Krigskarl", by = "madsvcarlsen" }
 L.PVP_RANK_6_1 = { en = "Corporal", da = "Korporal", by = "claude-haiku-5-5" }
 L.PVP_RANK_6_1_FEMALE = { en = "Corporal", da = "Korporal", by = "claude-haiku-5-5" }
 L.PVP_RANK_7_0 = { en = "Sergeant", da = "Sergent", by = "claude-haiku-5-5" }
@@ -9677,7 +9677,7 @@ L.DUNGEON_FLOOR_SHADOWFANGKEEP7 = { en = "The Wall Walk", da = "Muren", by = "cl
 L.DUNGEON_FLOOR_SHADOWFANGKEEP3 = { en = "The Vacant Den", da = "Den tomme hule", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWFANGKEEP4 = { en = "Lower Observatory", da = "Nedre observatorium", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWFANGKEEP5 = { en = "Upper Observatory", da = "Øvre observatorium", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWFANGKEEP6 = { en = "Lord Godfrey's Chamber", da = "Lord Godfrey's Chamber", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_SHADOWFANGKEEP6 = { en = "Lord Godfrey's Chamber", da = "Herre Godfreys Kammer", by = "madsvcarlsen" }
 L.ERR_WARGAME_REQUEST_FAILURE = { en = "War Game request failed", da = "Anmodning om krigsspil mislykkedes.", by = "claude-haiku-5-5" }
 L.BATTLEGROUND_RATING = { en = "Current Rating", da = "Nuværende rating", by = "claude-haiku-5-5" }
 L.BATTLEGROUND_YOUR_AVERAGE_RATING = { en = "Your Team's Matchmaking Value: |cffffffff%d|r", da = "Dit holds matchmaking-værdi: |cffffffff%d|r", by = "claude-haiku-5-5" }
@@ -12756,7 +12756,7 @@ L.GARRISON_MISSION_RARE = { en = "Rare!", da = "Sjælden!", by = "claude-haiku-5
 L.SPELL_FAILED_CUSTOM_ERROR_225 = { en = "A mysterious force prevents you from opening the chest.", da = "En mystisk kraft forhindrer dig i at åbne kisten.", by = "claude-haiku-5-5" }
 L.ASHRAN_PICK_POCKET = { en = "Your bags have been pickpocketed. You've lost 5 Artifact Fragments.", da = "Dine tasker er blevet lommetyvet. Du har mistet 5 artefaktfragmenter.", by = "claude-haiku-5-5" }
 L.SCENE_ACTOR_NAME_005 = { en = "Bomb Cart", da = "Bombevogn", by = "claude-haiku-5-5" }
-L.SCENE_ACTOR_NAME_006 = { en = "Iron Horde Grunt", da = "Jernhorde-grunt", by = "claude-haiku-5-5" }
+L.SCENE_ACTOR_NAME_006 = { en = "Iron Horde Grunt", da = "Jernhorde-krigskarl", by = "madsvcarlsen" }
 L.GUILD_TAB_PERKS_ABBR = { en = "Perks", da = "Fordele", by = "claude-haiku-5-5" }
 L.GUILD_TAB_PERKS = { en = "Perks", da = "Fordele", by = "claude-haiku-5-5" }
 L.GARRISON_GATHERING_RECRUITS = { en = "Gathering Recruits...", da = "Hverver følgere...", by = "claude-haiku-5-5" }
@@ -13197,7 +13197,7 @@ L.SCENE_ACTOR_NAME_F_001 = { en = "Liberated Frostwolf Prisoner", da = "Befriet 
 L.SCENE_ACTOR_NAME_F_002 = { en = "Liberated Karabor Prisoner", da = "Befriet Karabor-fange", by = "claude-haiku-5-5" }
 L.SCENE_ACTOR_NAME_F_003 = { en = "Frostwolf Slave", da = "Frostulv-slave", by = "claude-haiku-5-5" }
 L.SCENE_ACTOR_NAME_F_004 = { en = "Karabor Slave", da = "Karabor-slave", by = "claude-haiku-5-5" }
-L.SCENE_ACTOR_NAME_F_006 = { en = "Iron Horde Grunt", da = "Jernhorde-grunt", by = "claude-haiku-5-5" }
+L.SCENE_ACTOR_NAME_F_006 = { en = "Iron Horde Grunt", da = "Jernhorde-krigskarl", by = "madsvcarlsen" }
 L.OPTION_TOOLTIP_AUDIO_LOCALE = { en = "Select which language you would like audio to play in.", da = "Vælg hvilket sprog lyden skal afspilles på.", by = "claude-haiku-5-5" }
 L.LOCALE_TEXT_LABEL = { en = "Text", da = "Tekst", by = "claude-haiku-5-5" }
 L.LOCALE_AUDIO_LABEL = { en = "Audio", da = "Lyd", by = "claude-haiku-5-5" }
@@ -15541,7 +15541,7 @@ L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON1 = { en = "The Ravenscrypt", da = "The Rave
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON2 = { en = "The Grand Hall", da = "Den Store Sal", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON3 = { en = "Ravenshold", da = "Ravenshold", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON4 = { en = "The Rook's Roost", da = "The Rook's Roost", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON5 = { en = "Lord Ravencrest's Chamber", da = "Lord Ravencrest's Chamber", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON5 = { en = "Lord Ravencrest's Chamber", da = "Herre Ravencrests Kammer", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROOKHOLDDUNGEON6 = { en = "The Raven's Crown", da = "The Raven's Crown", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HELHEIMDUNGEONDOCK0 = { en = "Helmouth Cliffs", da = "Helmouth Cliffs", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_HELHEIMDUNGEONDOCK1 = { en = "The Hold", da = "The Hold", by = "claude-haiku-5-5" }

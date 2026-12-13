@@ -7695,6 +7695,7 @@ ns.DIALECT_WORDS = {
   ["Krigsindsatskommandant"] = "Krigsejsatskommandant",
   ["Krigsindsatsrekrutterer"] = "Krigsejsatsrekrutterer",
   ["Krigskampagne"] = "Krigskampagn",
+  ["Krigskarlsvest"] = "Krigskarlswest",
   ["Krigskniv"] = "Krigskniw",
   ["Krigskodo"] = "Krigskuo",
   ["Krigskræge"] = "Krigskræje",

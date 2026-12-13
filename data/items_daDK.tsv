@@ -2873,7 +2873,7 @@
 4/1	High Apothecary Cloak	Overapotekerens Kappe	claude-haiku-5-5
 4/2	Ribbed Breastplate	Ribbet Brystplade	claude-haiku-5-5
 4/3	Mercenary Leggings	Lejesoldaternes Benklæder	claude-haiku-5-5
-4/1	Grunt Vest	Gruntvest	claude-haiku-5-5
+4/1	Grunt Vest	Krigskarlsvest	madsvcarlsen
 4/2	Shepherd's Girdle	Hyrdens Bælte	claude-haiku-5-5
 4/2	Shepherd's Gloves	Hyrdens Handsker	claude-haiku-5-5
 2/0	Fish Gutter	Fiskeudtager	claude-haiku-5-5
@@ -7410,7 +7410,7 @@
 12/0	Blessed Arcanite Barding	Velsignet Arkanithestepanser	claude-haiku-5-5
 12/0	Charger's Redeemed Soul	Stridshestens Forløste Sjæl	claude-haiku-5-5
 12/0	Shadowy Potion	Skyggefuld Drik	claude-haiku-5-5
-12/0	Lord Grayson's Satchel	Lord Graysons Taske	claude-haiku-5-5
+12/0	Lord Grayson's Satchel	Herre Graysons Taske	madsvcarlsen
 12/0	Mor'zul's Instructions	Mor'zuls Anvisninger	claude-haiku-5-5
 12/0	Rohan's Exorcism Censer	Rohans Eksorcismens Røgelseskar	claude-haiku-5-5
 12/0	Darkreaver's Head	Darkreavers Hoved	claude-haiku-5-5
@@ -7838,16 +7838,16 @@
 15/3	Gift of Adoration: Stormwind	Gave af Hengivenhed: Stormvind	claude-haiku-5-5
 12/0	Ogre Warbeads	Ogerkrigsperler	madsvcarlsen
 12/0	Incomplete Banner of Provocation	Ufuldstændigt Provokationsbanner	claude-haiku-5-5
-12/0	Left Piece of Lord Valthalak's Amulet	Venstre Stykke af Lord Valthalaks Amulet	claude-haiku-5-5
+12/0	Left Piece of Lord Valthalak's Amulet	Venstre Stykke af Herre Valthalaks Amulet	madsvcarlsen
 12/0	Sealed Blood Container	Forseglet Blodbeholder	claude-haiku-5-5
 12/0	Banner of Provocation	Provokationsbanner	madsvcarlsen
 12/0	Incendicite of Incendius	Incendius' Incendicit	claude-haiku-5-5
 12/0	Ember of Emberseer	Emberseerens Glød	claude-haiku-5-5
 12/0	Cinder of Cynders	Cynders' Aske	claude-haiku-5-5
 12/0	Hallowed Brazier	Helligt Brasero	claude-haiku-5-5
-12/0	Right Piece of Lord Valthalak's Amulet	Højre Stykke af Lord Valthalaks Amulet	claude-haiku-5-5
-12/0	Top Piece of Lord Valthalak's Amulet	Øverste Stykke af Lord Valthalaks Amulet	claude-haiku-5-5
-12/0	Lord Valthalak's Amulet	Lord Valthalaks Amulet	claude-haiku-5-5
+12/0	Right Piece of Lord Valthalak's Amulet	Højre Stykke af Herre Valthalaks Amulet	madsvcarlsen
+12/0	Top Piece of Lord Valthalak's Amulet	Øverste Stykke af Herre Valthalaks Amulet	madsvcarlsen
+12/0	Lord Valthalak's Amulet	Herre Valthalaks Amulet	madsvcarlsen
 12/0	Brazier of Beckoning	Brasero af Vinken	claude-haiku-5-5
 12/0	Brazier of Invocation	Brasero af Påkaldelse	claude-haiku-5-5
 15/3	Valentine's Day Stationery	Valentinsdagens Brevpapir	claude-haiku-5-5
@@ -7866,7 +7866,7 @@
 12/0	Ysida's Locket	Ysidas Medaljon	claude-haiku-5-5
 15/3	Sentinel's Card	Skildvagtens Kort	claude-haiku-5-5
 15/3	Ironforge Guard's Card	Jernsmedje-vagtens Kort	madsvcarlsen
-15/3	Grunt's Card	Grunts Kort	claude-haiku-5-5
+15/3	Grunt's Card	Krigskarls Kort	madsvcarlsen
 15/3	Stormwind Guard's Card	Stormvind-vagtens Kort	madsvcarlsen
 15/3	Bluffwatcher's Card	Tordenklint-vogterens Kort	claude-haiku-5-5
 12/0	Anthion's Holy Water	Anthions Helligt Vand	claude-haiku-5-5
@@ -12092,7 +12092,7 @@
 4/3	Rough Bronze Leggings	Ru Bronzebenklæder	claude-haiku-5-5
 4/1	Heavy Woolen Cloak	Tung Uldkappe	claude-haiku-5-5
 2/3	Deadly Blunderbuss	Dødbringende Donnerbøsse	claude-haiku-5-5
-2/0	Grunt Axe	Grunt-økse	claude-haiku-5-5
+2/0	Grunt Axe	Krigskarl-økse	madsvcarlsen
 4/2	Fine Leather Pants	Fine Læderbukser	claude-haiku-5-5
 4/2	Deviate Scale Gloves	Deviant Skælhandsker	claude-haiku-5-5
 4/0	Seer's Fine Stein	Skuerens Fine Krus	claude-haiku-5-5
@@ -12545,7 +12545,7 @@
 9/0	Libram: Seal of Salvation	Libram: Frelsens Segl	claude-haiku-5-5
 9/0	Grimoire of Life Drain II	Grimoire om Dræn Liv II	claude-haiku-5-5
 9/0	Grimoire of Curse of Tongues	Grimoire om Tungernes Forbandelse	claude-haiku-5-5
-4/2	Grunt's Harness	Grunts Harnisk	claude-haiku-5-5
+4/2	Grunt's Harness	Krigskarls Harnisk	madsvcarlsen
 4/1	Exotic Silk Dress	Eksotisk Silkekjole	claude-haiku-5-5
 9/0	Book of Remove Curse	Bog om Fjern Forbandelse	claude-haiku-5-5
 9/0	Book of Soothe Animal	Bog om Berolig Dyr	claude-haiku-5-5
@@ -19194,7 +19194,7 @@ server	Drakewing Bands	Dragevingebånd	claude-haiku-5-5
 server	Staff of Hale Magefire	Hale Magefires Stav	claude-haiku-5-5
 server	Maiden's Circle	Jomfruens Kreds	claude-haiku-5-5
 server	Lady Alizabeth's Pendant	Lady Alizabeths Vedhæng	claude-haiku-5-5
-server	Lord Alexander's Battle Axe	Lord Alexanders Slagøkse	claude-haiku-5-5
+server	Lord Alexander's Battle Axe	Herre Alexanders Slagøkse	madsvcarlsen
 server	Torch of Austen	Austens Fakkel	claude-haiku-5-5
 server	Amy's Blanket	Amys Tæppe	claude-haiku-5-5
 server	Mass of McGowan	McGowans Masse	claude-haiku-5-5
@@ -20403,15 +20403,15 @@ server	Outrunner's Cloak	Løberens Kappe	claude-haiku-5-5
 server	Outrunner's Gloves	Løberens Handsker	claude-haiku-5-5
 server	Outrunner's Legguards	Løberens Benskinner	claude-haiku-5-5
 server	Outrunner's Shield	Løberens Skjold	claude-haiku-5-5
-server	Grunt's AnkleWraps	Grunts Ankelbind	claude-haiku-5-5
-server	Grunt's Bracers	Grunts Armskinner	claude-haiku-5-5
-server	Grunt's Cape	Grunts Kappe	claude-haiku-5-5
-server	Grunt's Handwraps	Grunts Håndbind	claude-haiku-5-5
-server	Grunt's Belt	Grunts Bælte	claude-haiku-5-5
-server	Grunt's Legguards	Grunts Benskinner	claude-haiku-5-5
-server	Grunt's Shield	Grunts Skjold	claude-haiku-5-5
-server	Grunt's Pauldrons	Grunts Skulderstykker	claude-haiku-5-5
-server	Grunt's Chestpiece	Grunts Bryststykke	claude-haiku-5-5
+server	Grunt's AnkleWraps	Krigskarls Ankelbind	madsvcarlsen
+server	Grunt's Bracers	Krigskarls Armskinner	madsvcarlsen
+server	Grunt's Cape	Krigskarls Kappe	madsvcarlsen
+server	Grunt's Handwraps	Krigskarls Håndbind	madsvcarlsen
+server	Grunt's Belt	Krigskarls Bælte	madsvcarlsen
+server	Grunt's Legguards	Krigskarls Benskinner	madsvcarlsen
+server	Grunt's Shield	Krigskarls Skjold	madsvcarlsen
+server	Grunt's Pauldrons	Krigskarls Skulderstykker	madsvcarlsen
+server	Grunt's Chestpiece	Krigskarls Bryststykke	madsvcarlsen
 server	Spiked Chain Belt	Pigget Kædebælte	claude-haiku-5-5
 server	Spiked Chain Slippers	Piggede Kædetøfler	claude-haiku-5-5
 server	Spiked Chain Wristbands	Piggede Kædearmbånd	claude-haiku-5-5
@@ -22176,7 +22176,7 @@ server	Saltwater Shawl	Saltvandssjal	claude-haiku-5-5
 server	Emerald Watcher's Dreamstaff	Smaragdvogterens Drømmestav	claude-haiku-5-5
 server	Wyrmak's Cuirass	Wyrmaks Brystpanser	claude-haiku-5-5
 server	Ravaged Leather Leggings	Hærgede Læderbenklæder	claude-haiku-5-5
-server	Tusk of Grunter	Grunters Stødtand	claude-haiku-5-5
+server	Tusk of Grunter	Grynters Stødtand	madsvcarlsen
 server	Corsepickers	Ligplukkere	claude-haiku-5-5
 server	Twisted Shadow Staff	Snoet Skyggestav	claude-haiku-5-5
 server	Braided Seer Stones	Flettede Seersten	claude-haiku-5-5

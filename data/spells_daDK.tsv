@@ -4633,7 +4633,7 @@ text	Combines 5 Bluffwatcher's Cards into a Satchel of Cards.	Kombinerer 5 Bluff
 text	Combines 5 Dwarven Homebrews into a Case of Homebrew.	Kombinerer 5 Dwarven Homebrews til en Case of Homebrew.	unknown
 text	Combines 5 Freshly Baked Pies into a Box of Fresh Pies.	Kombinerer 5 Freshly Baked Pies til en Box of Fresh Pies.	unknown
 text	Combines 5 Freshly Picked Flowers into a Basket of Flowers.	Kombinerer 5 Freshly Picked Flowers til en Basket of Flowers.	unknown
-text	Combines 5 Grunt's Cards into a Package of Cards.	Kombinerer 5 Grunt's Cards til en Package of Cards.	unknown
+text	Combines 5 Grunt's Cards into a Package of Cards.	Kombinerer 5 Krigskarl's Cards til en Package of Cards.	madsvcarlsen
 text	Combines 5 Guardian's Moldy Cards into a Sheaf of Cards.	Kombinerer 5 Guardian's Moldy Cards til en Sheaf of Cards.	unknown
 text	Combines 5 Handmade Woodcrafts into a Box of Woodcrafts.	Kombinerer 5 Handmade Woodcrafts til en Box of Woodcrafts.	unknown
 text	Combines 5 Ironforge Guard's Cards into a Parcel of Cards.	Kombinerer 5 Jernsmedje Guard's Cards til en Parcel of Cards.	unknown
@@ -5893,7 +5893,7 @@ text	Receive Cenarius' Gift for {1}.	Modtager Cenarius' Gift i {1}.	unknown
 text	Recently smacked!	Har lige fået en lussing!	unknown
 text	Reclaim the lost soul of death knight's charger, judging it redeemed.	Genvinder den fortabte sjæl fra dødsridderens stridshest og erklærer den forløst.	unknown
 text	Reclaim the lost soul of the death knight's charger, transforming it into a spirit of retribution.	Genvinder den fortabte sjæl fra dødsridderens stridshest og forvandler den til en gengældelsens ånd.	unknown
-text	Recombines the left, right and top pieces of Lord Valthalak's Amulet into one whole.	Samler venstre, højre og øverste stykke af Lord Valthalak's Amulet til ét hele.	unknown
+text	Recombines the left, right and top pieces of Lord Valthalak's Amulet into one whole.	Samler venstre, højre og øverste stykke af Herre Valthalak's Amulet til ét hele.	madsvcarlsen
 text	Recover Highborne Relic Fragments.	Henter Highborne Relic Fragments.	unknown
 text	Reduce the cast time and global cooldown of Searing Pain and Shadow Cleave by {1} sec for {2}.	Sænker kastetiden og den globale nedkøling for Sviende Smerte og Skyggekløvning med {1} sek i {2}.	unknown
 text	Reduce your threat to the current target making them less likely to attack you.	Sænker din trussel mod det nuværende mål, så det er mindre tilbøjeligt til at angribe dig.	unknown
@@ -6170,7 +6170,7 @@ text	Summon the Spirit of Agamaggan. May only be used at the top of the Spiral o
 text	Summon the remains of Jarien and Sothos.	Hidkalder resterne af Jarien og Sothos.	unknown
 text	Summon the spirit of Isalien.	Hidkalder Isaliens ånd.	unknown
 text	Summon the spirit of Kormok.	Hidkalder Kormoks ånd.	unknown
-text	Summon the spirit of Lord Valthalak.	Hidkalder Lord Valthalaks ånd.	unknown
+text	Summon the spirit of Lord Valthalak.	Hidkalder Herre Valthalaks ånd.	madsvcarlsen
 text	Summon the spirit of Mor Grayhoof.	Hidkalder Mor Grayhoofs ånd.	unknown
 text	Summon the spirits of the dead at haunted locations.	Hidkalder de dødes ånder på hjemsøgte steder.	unknown
 text	Summons Aquementas.	Hidkalder Aquementas.	unknown
@@ -6218,7 +6218,7 @@ text	Take a water sample from a well at a Westfall farm.	Tager en vandprøve fra
 text	Take on the aspect of the Swarmguard, attacking nearby enemies in a whirlwind of blades that lasts {1}.	Antager Swarmguards aspekt og angriber fjender i nærheden i en hvirvelvind af klinger, der varer {1}.	unknown
 text	Take on the guise of a ninja assassin.	Antager skikkelse af en ninjasnigmorder.	unknown
 text	Tap your mind, restoring {1} mana over {2}, but reducing Intellect by {3} for {4}.	Tapper dit sind og gendanner {1} mana over {2}, men sænker Intelligens med {3} i {4}.	unknown
-text	Target Lord Valthalak's corpse to instill his spirit from the amulet.	Vælg Lord Valthalaks lig som mål for at overføre hans ånd fra amuletten.	unknown
+text	Target Lord Valthalak's corpse to instill his spirit from the amulet.	Vælg Herre Valthalaks lig som mål for at overføre hans ånd fra amuletten.	madsvcarlsen
 text	Target a friendly player to deputize them as an Agent of Nozdormu. As an Agent of Nozdormu, only you and your deputies may take the Silithid Carapace Fragments from the corpses of the silithid. Keep your badge in your pack at all times.	Vælg en venlig spiller som mål for at udnævne vedkommende til din stedfortræder som Agent of Nozdormu. Som Agent of Nozdormu kan kun du og dine stedfortrædere tage Silithid Carapace Fragments fra silitidernes lig. Hav altid dit skilt i din taske.	unknown
 text	Target and click to take a snapshot.	Vælg et mål, og klik for at tage et billede.	unknown
 text	Target enemy loses {1} health and mana every {2} sec for {3}.	Den valgte fjende mister {1} liv og mana hvert {2}. sek i {3}.	unknown
@@ -13678,7 +13678,7 @@ name	Share Twin Information	Del Tvillingeinformation	claude-haiku-5-5
 name	Gammerita Turtle Camera	Gammerita-skildpaddekamera	claude-haiku-5-5
 name	Artisan Alchemist	Fagmand Alkemist	claude-haiku-5-5
 name	Potent Alcohol	Potent Alkohol	claude-haiku-5-5
-name	Summon Orgrimmar Grunt	Hidkald Orgrimmar Grunt	madsvcarlsen
+name	Summon Orgrimmar Grunt	Hidkald Orgrimmar Krigskarl	madsvcarlsen
 name	Summon Thunderbluff Brave	Hidkald Tordenklint-kriger	madsvcarlsen
 name	Summon Darnassus Sentinel	Hidkald Darnassus-vagt	madsvcarlsen
 name	Summon Ironforge Mountaineer	Hidkald Jernsmedje Fjeldmand	madsvcarlsen
@@ -14597,7 +14597,7 @@ text	Inflicts {1} Shadow damage over {2}. to nearby enemies.	Påfører {1} Skygg
 text	Kills the caster to summon a copy of itself.	Dræber besværgeren for at fremkalde en kopi af sig selv.	claude-haiku-5-5
 text	Increases the caster's attack speed by {1}% for {2}., but reduces the Physical damage dealt by {3}.	Øger besværgerens angrebstempo med {1}% i {2}, men sænker den fysiske skade, den gør, med {3}.	claude-haiku-5-5
 text	Attack speed increased by {1}%.\nPhysical damage dealt is reduced by {2}.	Angrebstempo øget med {1}%.\nFysisk skade, der gøres, er sænket med {2}.	claude-haiku-5-5
-text	Summons Sloth and Sludge, the minions of Lord Malathrom. Each minion lasts {1}.	Hidkalder Sloth og Sludge, Lord Malathroms lakajer. Hver lakaj varer {1}.	madsvcarlsen
+text	Summons Sloth and Sludge, the minions of Lord Malathrom. Each minion lasts {1}.	Hidkalder Sloth og Sludge, Herre Malathroms lakajer. Hver lakaj varer {1}.	madsvcarlsen
 text	Allows a Blacksmith to make masterful weapons and armor up to a maximum potential skill of 225.	Giver en smed mulighed for at lave mesterlige våben og rustninger med en maksimal potentiel færdighed på 225.	claude-haiku-5-5
 text	Drives the caster into a maddened frenzy for {1}. Increases the caster's attack speed by {2}%, but slows its movement by {3}% and reduces the Physical damage it deals by {4}.	Sætter besværgeren i et rasende vanvid i {1}. Øger besværgerens angrebstempo med {2}%, men sænker dens bevægelsesfart med {3}% og den fysiske skade, den gør, med {4}.	claude-haiku-5-5
 text	Attack speed increased by {1}%.\nPhysical damage dealt is reduced by {2}.\nMovement speed reduced by {3}%.	Angrebstempo øget med {1}%.\nFysisk skade, der gøres, er sænket med {2}.\nBevægelsesfart sænket med {3}%.	claude-haiku-5-5

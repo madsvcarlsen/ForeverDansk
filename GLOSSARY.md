@@ -426,3 +426,5 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Fallow Sanctuary | Den Golde Helligdom | |
 | Reed | Siv | Misty Reed Strand er Tågesiv-stranden |
 | Wyrmkin | Ormefrænde | Sort Ormefrænde, Ormefrænde Drømmevandrer |
+| Lord | Herre | Herre Alexei Barov, Klippenæve Herre |
+| Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
