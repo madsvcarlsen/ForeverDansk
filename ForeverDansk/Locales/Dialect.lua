@@ -26,7 +26,7 @@ end
 ns.dialectWord = swap
 
 for _, entry in pairs(ns.L) do entry.da = swap(entry.da) end
-for _, tbl in ipairs({ ns.SPELL_NAMES, ns.PAGE_TEXT, ns.ITEM_NAMES, ns.ITEM_WORDS, ns.UNIT_WORDS, ns.NPC_TITLES, ns.CLASSES, ns.TREE_NAMES, ns.PLACE_NAMES, ns.FACTION_NAMES, ns.NPC_RANKS, ns.NPC_ROLES, ns.SPELL_SUBTEXTS, ns.ITEM_DESCRIPTIONS }) do
+for _, tbl in ipairs({ ns.SPELL_NAMES, ns.PAGE_TEXT, ns.ITEM_NAMES, ns.ITEM_WORDS, ns.UNIT_WORDS, ns.NPC_TITLES, ns.CLASSES, ns.TREE_NAMES, ns.PLACE_NAMES, ns.FACTION_NAMES, ns.NPC_RANKS, ns.NPC_ROLES, ns.SPELL_SUBTEXTS, ns.ITEM_DESCRIPTIONS, ns.SPEECH }) do
   for en, da in pairs(tbl) do
     if type(da) == "string" then tbl[en] = swap(da) end
   end

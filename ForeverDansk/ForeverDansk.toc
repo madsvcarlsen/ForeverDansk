@@ -18,6 +18,7 @@ Locales/Titles_daDK.lua
 Locales/Npcs_daDK.lua
 Locales/Objects_daDK.lua
 Locales/Quests_daDK.lua
+Locales/Speech_daDK.lua
 Locales/Vendelbo.lua
 Locales/VendelboWords.lua
 Locales/Coverage.lua
@@ -48,6 +49,7 @@ Windows/TrainerFrame.lua
 Windows/TradeFrame.lua
 Windows/Places.lua
 Windows/Quest.lua
+Windows/Speech.lua
 Windows/Minimap.lua
 Windows/Communities.lua
 Windows/Currency.lua

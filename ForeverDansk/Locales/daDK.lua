@@ -99,7 +99,7 @@ L.DEFAULT_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance
 L.DEFAULT_INTELLECT_TOOLTIP = { en = "Increases |cFFFFFFFFMana|r by %d\nIncreases |cFFFFFFFFSpell Critical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFWeapon Skill|r improvement rate", da = "Øger |cFFFFFFFFmana|r med %d\nØger chancen for |cFFFFFFFFkritisk trolddom|r med %.1f%%\nØger, hvor hurtigt |cFFFFFFFFvåbenfærdighed|r forbedres" }
 L.DEFAULT_SPIRIT_TOOLTIP = { en = "Increases |cFFFFFFFFHealth Regeneration|r by %d per 5 sec while not in combat\n\nIncreases |cFFFFFFFFMana Regeneration|r by %d per 5 sec while not casting\n\n|cffBCBCBCMana Regeneration from Spirit is halted for 5 sec after spending Mana|r", da = "Øger |cFFFFFFFFlivsregenerering|r med %d pr. 5 sek. uden for kamp\n\nØger |cFFFFFFFFmanaregenerering|r med %d pr. 5 sek., når du ikke kaster trolddom\n\n|cffBCBCBCManaregenerering fra Ånd stopper i 5 sek., efter du har brugt mana|r" }
 L.DEFAULT_STAMINA_TOOLTIP = { en = "Increases |cFFFFFFFFHealth|r by %s", da = "Øger |cFFFFFFFFliv|r med %s" }
-L.DEFAULT_STATDEFENSE_TOOLTIP = { en = "Increases |cFFFFFFFFDodge|r, |cFFFFFFFFBlock|r, and |cFFFFFFFFParry|r chance by %.2f%%, and decreases chance to be |cFFFFFFFFHit|r or |cFFFFFFFFCritically Hit|r by %.2f%%\n\n|cffBCBCBCCritical Strikes from creatures deal 200%% damage. Creatures 3+ levels above you can land Crushing Blows for 150%% damage\n\n|cffBCBCBCAt 440 Defense, cannot be Critically Hit by|r |cFFFF5A5ARaid Bosses|r |cFFBCBCBC(-5.60%% Critical Strike chance)|r", da = "Øger chancen for |cFFFFFFFFundvigelse|r, |cFFFFFFFFblokering|r og |cFFFFFFFFparering|r med %.2f%% og mindsker chancen for at blive |cFFFFFFFFramt|r eller |cFFFFFFFFramt kritisk|r med %.2f%%\n\n|cffBCBCBCKritiske slag fra væsner giver 200%% skade. Væsner 3+ niveauer over dig kan lande knusende slag med 150%% skade\n\n|cffBCBCBCVed 440 forsvar kan du ikke rammes kritisk af|r |cFFFF5A5Atogtbosser|r |cFFBCBCBC(-5.60%% chance for kritisk slag)|r" }
+L.DEFAULT_STATDEFENSE_TOOLTIP = { en = "Increases |cFFFFFFFFDodge|r, |cFFFFFFFFBlock|r, and |cFFFFFFFFParry|r chance by %.2f%%, and decreases chance to be |cFFFFFFFFHit|r or |cFFFFFFFFCritically Hit|r by %.2f%%\n\n|cffBCBCBCCritical Strikes from creatures deal 200%% damage. Creatures 3+ levels above you can land Crushing Blows for 150%% damage\n\n|cffBCBCBCAt 440 Defense, cannot be Critically Hit by|r |cFFFF5A5ARaid Bosses|r |cFFBCBCBC(-5.60%% Critical Strike chance)|r", da = "Øger chancen for |cFFFFFFFFundvigelse|r, |cFFFFFFFFblokering|r og |cFFFFFFFFparering|r med %.2f%% og mindsker chancen for at blive |cFFFFFFFFramt|r eller |cFFFFFFFFkritisk ramt|r med %.2f%%\n\n|cffBCBCBCKritiske slag fra væsner giver 200%% skade. Væsner 3+ niveauer over dig kan ramme med knusende slag, der giver 150%% skade\n\n|cffBCBCBCVed 440 forsvar kan du ikke blive kritisk ramt af|r |cFFFF5A5Atogtbosser|r |cFFBCBCBC(-5.60%% chance for kritisk slag)|r", by = "madsvcarlsen" }
 L.DEFAULT_STRENGTH_TOOLTIP = { en = "Increases |cFFFFFFFFAttack Power|r by %d", da = "Øger |cFFFFFFFFangrebskraft|r med %d" }
 L.DODGE_CHANCE = { en = "Dodge Chance", da = "Undvigelseschance" }
 L.DRUID_AGILITY_TOOLTIP = { en = "Increases |cFFFFFFFFCritical Strike|r chance by %.1f%%\nIncreases |cFFFFFFFFAttack Power|r in Cat Form by %d\nIncreases |cFFFFFFFFArmor|r by %d\nIncreases |cFFFFFFFFDodge|r chance by %.1f%%", da = "Øger chancen for |cFFFFFFFFkritisk slag|r med %.1f%%\nØger |cFFFFFFFFangrebskraft|r i kattehammen med %d\nØger |cFFFFFFFFrustning|r med %d\nØger chancen for |cFFFFFFFFundvigelse|r med %.1f%%" }
@@ -186,7 +186,7 @@ L.ELITE = { en = "Elite", da = "Elite" }
 L.PLAYER = { en = "Player", da = "Spiller" }
 L.PVP_ENABLED = { en = "PvP", da = "PvP" }
 L.UNITNAME_TITLE_PET = { en = "%s's Pet", da = "%G kæledyr" }
-L.UNITNAME_TITLE_MINION = { en = "%s's Minion", da = "%G tjener" }
+L.UNITNAME_TITLE_MINION = { en = "%s's Minion", da = "%G lakaj", by = "madsvcarlsen" }
 L.UNITNAME_TITLE_GUARDIAN = { en = "%s's Guardian", da = "%G vogter" }
 L.UNITNAME_TITLE_CREATION = { en = "%s's Creation", da = "%G skabning" }
 L.UNITNAME_TITLE_COMPANION = { en = "%s's Companion", da = "%G følgesvend" }
@@ -220,6 +220,7 @@ ns.NPC_RANKS = {
   ["Auctioneer"] = "Auktionarius",
   ["Courier"] = "Kurer",
   ["Captain"] = "Kaptajn",
+  ["Caretaker"] = "Forvalter",
   ["Sergeant"] = "Sergent",
   ["Lieutenant"] = "Løjtnant",
   ["Commander"] = "Kommandant",
@@ -267,7 +268,7 @@ ns.NPC_ROLES = {
 
 -- Faction names on an NPC's tooltip; city factions use the place names.
 ns.FACTION_NAMES = {
-  ["Gnomeregan Exiles"] = "Gnomregans Landflygtige",
+  ["Gnomeregan Exiles"] = "Gnomregan-eksilerne",
   ["Shatterspear Trolls"] = "Knusspydstroldene",
   ["Wildhammer Clan"] = "Vildhammerklanen",
   ["Bloodsail Buccaneers"] = "Blodsejlspiraterne",
@@ -826,7 +827,7 @@ L.SPELL_RECAST_TIME_DAYS = { en = "%.2g day cooldown", da = "%.2g dages nedkøli
 L.TOOLTIP_TALENT_RANK_CURRENT_ONLY = { en = "Rank %d", da = "Rang %d" }
 
 -- Unit tooltips: lines the client writes
-L.UNITNAME_TITLE_CHARM = { en = "%s's Minion", da = "%G tjener" }
+L.UNITNAME_TITLE_CHARM = { en = "%s's Minion", da = "%G lakaj", by = "madsvcarlsen" }
 L.SELL_PRICE = { en = "Sell Price", da = "Salgspris" }
 
 -- Character pages: reputation, skills and currency
@@ -2661,7 +2662,7 @@ L.VOICEMACRO_5_Ni_1_FEMALE = { en = "My mana is nearly gone!", da = "Min mana er
 L.VOICEMACRO_10_Ni_0_FEMALE = { en = "Strike quickly!", da = "Slå hurtigt til!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_4_Sc_0 = { en = "Join my fight!", da = "Slut dig til min kamp!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_7_Sc_1 = { en = "Stay here.", da = "Bliv her.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_2_Sc_1_FEMALE = { en = "For the forsaken!", da = "For the Forsaken!", by = "claude-haiku-5-5" }
+L.VOICEMACRO_2_Sc_1_FEMALE = { en = "For the forsaken!", da = "For De Forladte!", by = "madsvcarlsen" }
 L.VOICEMACRO_6_Sc_0_FEMALE = { en = "This way.", da = "Den vej.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_7_Ta_0 = { en = "Rest a moment.", da = "Hvil dig et øjeblik.", by = "claude-haiku-5-5" }
 L.VOICEMACRO_1_Ta_0_FEMALE = { en = "Danger approaches!", da = "Fare nærmer sig!", by = "claude-haiku-5-5" }
@@ -2950,7 +2951,7 @@ L.VOICEMACRO_1_Ni_1_FEMALE = { en = "Be alert!", da = "Vær på udkig!", by = "c
 L.VOICEMACRO_3_Ni_1_FEMALE = { en = "Our foe is too strong!", da = "Vores fjende er for stærk!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_4_Ni_1_FEMALE = { en = "Over here!", da = "Herovre!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_8_Ni_0_FEMALE = { en = "Heal me!", da = "Helbred mig!", by = "claude-haiku-5-5" }
-L.VOICEMACRO_2_Sc_0 = { en = "For the forsaken!", da = "For the Forsaken!", by = "claude-haiku-5-5" }
+L.VOICEMACRO_2_Sc_0 = { en = "For the forsaken!", da = "For De Forladte!", by = "madsvcarlsen" }
 L.VOICEMACRO_10_Sc_0 = { en = "Shoot to kill!", da = "Skyd for at dræbe!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_4_Sc_1_FEMALE = { en = "Help me attack!", da = "Hjælp mig med at angribe!", by = "claude-haiku-5-5" }
 L.VOICEMACRO_1_Ta_0 = { en = "Danger approaches!", da = "Fare nærmer sig!", by = "claude-haiku-5-5" }
@@ -5854,7 +5855,7 @@ L.ENCHSLOT_WEAPON = { en = "Weapon", da = "Våben", by = "claude-haiku-5-5" }
 L.ENCHSLOT_2HWEAPON = { en = "2H Weapon", da = "Tohåndsvåben", by = "claude-haiku-5-5" }
 L.LFM_NAME_TEMPLATE = { en = "%s - Level %s %s", da = "%s - niveau %s %s", by = "claude-haiku-5-5" }
 L.RESILIENCE = { en = "PvP Resilience", da = "PvP-robusthed", by = "claude-haiku-5-5" }
-L.RESILIENCE_TOOLTIP = { en = "Provides damage reduction against all damage done by players and their pets or minions.", da = "Giver skadereduktion mod al skade forvoldt af spillere og deres kæledyr eller tjenere.", by = "claude-haiku-5-5" }
+L.RESILIENCE_TOOLTIP = { en = "Provides damage reduction against all damage done by players and their pets or minions.", da = "Giver skadereduktion mod al skade forvoldt af spillere og deres kæledyr eller lakajer.", by = "madsvcarlsen" }
 L.STOP_AUTO_ATTACK = { en = "Stop Auto Attack", da = "Stop automatisk angreb", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_STOP_AUTO_ATTACK = { en = "Stop auto attacking when you switch targets.", da = "Stop automatisk angreb, når du skifter mål.", by = "claude-haiku-5-5" }
 L.SHOW_TARGET = { en = "Show Target", da = "Vis mål", by = "claude-haiku-5-5" }
@@ -6706,10 +6707,10 @@ L.UNIT_NAME_ENEMY_TOTEMS = { en = "Totems", da = "Totemer", by = "claude-haiku-5
 L.UNIT_NAME_GUILD = { en = "Guild Names", da = "Lavnavne", by = "claude-haiku-5-5" }
 L.UNIT_NAME_PLAYER_TITLE = { en = "Titles", da = "Titler", by = "claude-haiku-5-5" }
 L.UNIT_NAME_ENEMY = { en = "Enemy Players", da = "Fjendtlige spillere", by = "claude-haiku-5-5" }
-L.UNIT_NAME_ENEMY_MINIONS = { en = "Minions", da = "Tjenere", by = "claude-haiku-5-5" }
+L.UNIT_NAME_ENEMY_MINIONS = { en = "Minions", da = "Lakajer", by = "madsvcarlsen" }
 L.UNIT_NAME_NONCOMBAT_CREATURE = { en = "Critters and Companions", da = "Smådyr og følgesvende", by = "claude-haiku-5-5" }
 L.UNIT_NAME_FRIENDLY = { en = "Friendly Players", da = "Venlige spillere", by = "claude-haiku-5-5" }
-L.UNIT_NAME_FRIENDLY_MINIONS = { en = "Minions", da = "Tjenere", by = "claude-haiku-5-5" }
+L.UNIT_NAME_FRIENDLY_MINIONS = { en = "Minions", da = "Lakajer", by = "madsvcarlsen" }
 L.UNIT_NAME_FRIENDLY_TOTEMS = { en = "Totems", da = "Totemer", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAME_NONCOMBAT_CREATURE = { en = "Show critter and vanity pet names in the game world.", da = "Vis navne på småkryb og kosmetiske kæledyr i spilverdenen.", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAME_ENEMY = { en = "Show enemy players' names in the game world.", da = "Vis fjendtlige spilleres navne i spilverdenen.", by = "claude-haiku-5-5" }
@@ -7313,7 +7314,7 @@ L.TEXT_MODE_A_STRING_RESULT_OVERHEALING = { en = "(%s Overhealed)", da = "(%s ov
 L.ERR_QUEST_ALREADY_DONE_DAILY = { en = "You have completed that daily quest today.", da = "Du har gennemført det daglige hverv i dag.", by = "claude-haiku-5-5" }
 L.UNITNAME_SUMMON_TITLE1 = { en = "%s's Pet", da = "Kæledyr tilhørende %s", by = "claude-haiku-5-5" }
 L.UNITNAME_SUMMON_TITLE2 = { en = "%s's Guardian", da = "Vogter tilhørende %s", by = "claude-haiku-5-5" }
-L.UNITNAME_SUMMON_TITLE3 = { en = "%s's Minion", da = "Tjener tilhørende %s", by = "claude-haiku-5-5" }
+L.UNITNAME_SUMMON_TITLE3 = { en = "%s's Minion", da = "Lakaj tilhørende %s", by = "madsvcarlsen" }
 L.REQUIRES_RUNIC_POWER = { en = "Requires Runic Power", da = "Kræver runekraft", by = "claude-haiku-5-5" }
 L.UNIT_SKINNABLE_BOLTS = { en = "Requires Engineering", da = "Kræver Ingeniørkunst", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_5 = { en = "You must be closer to a plague wagon in order to drop off your 7th Legion Siege Engineer.", da = "Du skal være tættere på en pestvogn for at aflevere din 7th Legion Siege Engineer.", by = "claude-haiku-5-5" }
@@ -8749,8 +8750,8 @@ L.INSTANCE_UNAVAILABLE_OTHER_RAID_LOCKED = { en = "%s is already locked to this 
 L.INSTANCE_UNAVAILABLE_OTHER_OTHER = { en = "%s does not meet the requirements for this dungeon.", da = "%s opfylder ikke kravene til denne instans.", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES = { en = "Unit Nameplates", da = "Enhedsnavneskilte", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_SHOW_ENEMY_TOTEMS = { en = "Totems", da = "Totemer", by = "claude-haiku-5-5" }
-L.UNIT_NAMEPLATES_SHOW_ENEMY_MINIONS = { en = "Minions", da = "Tjenere", by = "claude-haiku-5-5" }
-L.UNIT_NAMEPLATES_SHOW_FRIENDLY_MINIONS = { en = "Minions", da = "Tjenere", by = "claude-haiku-5-5" }
+L.UNIT_NAMEPLATES_SHOW_ENEMY_MINIONS = { en = "Minions", da = "Lakajer", by = "madsvcarlsen" }
+L.UNIT_NAMEPLATES_SHOW_FRIENDLY_MINIONS = { en = "Minions", da = "Lakajer", by = "madsvcarlsen" }
 L.UNIT_NAMEPLATES_ALLOW_OVERLAP = { en = "Allow Overlapping Unit Nameplates", da = "Tillad overlappende enhedsnavneskilte", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAMEPLATES_ALLOW_OVERLAP = { en = "Unit Nameplates can overlap if units are visually in a line. Turn this off to keep each Unit Nameplate seperate from each other.", da = "Enhedsskiltene kan overlappe, hvis enhederne visuelt står på en linje. Slå dette fra for at holde hvert enhedsskilt adskilt fra de andre.", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_UNIT_NAMEPLATES_SHOW_ENEMY_MINIONS = { en = "Turn this on to display Unit Nameplates for enemy pets, guardians, and totems.", da = "Slå dette til for at vise enhedsnavneskilte for fjendtlige kæledyr, vogtere og totemer.", by = "claude-haiku-5-5" }
@@ -9404,7 +9405,7 @@ L.REVERT = { en = "Revert", da = "Gendan", by = "claude-haiku-5-5" }
 L.ERR_GUILD_DECLINE_AUTO_S = { en = "%s is declining all guild invitations.", da = "%s afslår alle gildeinvitationer.", by = "claude-haiku-5-5" }
 L.PET_ACTION_MOVE_TO = { en = "Move To", da = "Flyt til", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_113 = { en = "Not enough health", da = "For lidt liv", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_114 = { en = "You already have enough Forsaken Troopers.", da = "Du har allerede nok Forsaken Troopers.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_114 = { en = "You already have enough Forsaken Troopers.", da = "Du har allerede nok soldater fra De Forladte.", by = "madsvcarlsen" }
 L.ERR_TALENT_FAILED_NOT_ENOUGH_TALENTS_IN_PRIMARY_TREE = { en = "You need to spend more talents in your primary talent tree before you can put points here.", da = "Du skal bruge flere talenter i dit primære talenttræ, før du kan placere point her.", by = "claude-haiku-5-5" }
 L.ERR_TALENT_FAILED_NO_PRIMARY_TREE_SELECTED = { en = "Please select a primary talent tree before spending talents.", da = "Vælg et primært talenttræ, før du bruger talenter.", by = "claude-haiku-5-5" }
 L.BONUS_SKILLPOINTS = { en = "%s Skill", da = "%s-færdighed", by = "claude-haiku-5-5" }
@@ -10670,7 +10671,7 @@ L.DUNGEON_FLOOR_DRAGONSOUL1 = { en = "Maw of Go'rath", da = "Go'raths Svælg", b
 L.DUNGEON_FLOOR_DRAGONSOUL2 = { en = "Maw of Shu'ma", da = "Shu'mas Svælg", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAGONSOUL3 = { en = "Eye of Eternity", da = "Eye of Eternity", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONSOUL4 = { en = "Skyfire Airship", da = "Skyfire Airship", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAGONSOUL5 = { en = "Spine of Deathwing", da = "Spine of Deathwing", by = "claude-haiku-5-5" }
+L.DUNGEON_FLOOR_DRAGONSOUL5 = { en = "Spine of Deathwing", da = "Spine of Dødsvinge", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAGONSOUL6 = { en = "The Maelstrom", da = "Malstrømmen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_WELLOFETERNITY = { en = "Well of Eternity", da = "Evighedens brønd", by = "claude-haiku-5-5" }
 L.LOOT_ROLL_ROLLED_NEED_ROLE_BONUS = { en = "Need Roll - %d for %s by %s + Role Bonus", da = "Behov-slag - %d for %s af %s + rollebonus", by = "claude-haiku-5-5" }
@@ -13829,7 +13830,7 @@ L.PVP_PRESTIGE_RANK_UP_ACCEPT = { en = "Rank Up", da = "Rangop", by = "claude-ha
 L.LEGION_MASTER = { en = "Legion Master", da = "Legionsmester", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_LEGION_PURCHASE_READY_DESCRIPTION = { en = "You must log out for the expansion upgrade to take effect.", da = "Du skal logge ud, før udvidelsesopgraderingen træder i kraft.", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_LEGION_PURCHASE_READY = { en = "Your expansion purchase is ready!", da = "Dit udvidelseskøb er klar!", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_275 = { en = "Requires a Leyspine Missile", da = "Kræver et Leyspine Missile", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_275 = { en = "Requires a Leyspine Missile", da = "Kræver et Kraftrygmissil", by = "madsvcarlsen" }
 L.DH_HAVOC_CORE_ABILITY_1 = { en = "Melee attack that generates Fury.", da = "Nærkampsangreb, der genererer furie.", by = "claude-haiku-5-5" }
 L.DH_HAVOC_CORE_ABILITY_2 = { en = "Strong melee attack that consumes Fury. If it critical strikes, some Fury is refunded.", da = "Kraftigt nærkampsangreb, der forbruger Furie. Hvis det giver et kritisk slag, refunderes noget Furie.", by = "claude-haiku-5-5" }
 L.DH_HAVOC_CORE_ABILITY_3 = { en = "Area attack with a long cooldown that consumes Fury, dealing massive damage to enemies in front of you.", da = "Områdeangreb med lang nedkøling, der forbruger Furie og giver massiv skade til fjender foran dig.", by = "claude-haiku-5-5" }
@@ -14031,7 +14032,7 @@ L.BOOST2_WARLOCKAFF_DRAINLIFE = { en = "Use |cFFFFFFFFDrain Life|r.", da = "Brug
 L.BOOST2_WARLOCKAFF_UNSABLEAFFLICTION = { en = "Use |cFFFFFFFFUnstable Affliction|r.", da = "Brug |cFFFFFFFFUstabil lidelse|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_LIFETAP = { en = "Use |cFFFFFFFFLife Tap|r to sacrifice your |cFFFFFFFFhealth|r for |cFFFFFFFFmana|r.", da = "Brug |cFFFFFFFFLivstap|r for at ofre dit |cFFFFFFFFliv|r for |cFFFFFFFFmana|r.", by = "claude-haiku-5-5" }
 L.BOOST2_WARLOCKAFF_FEAR = { en = "Use |cFFFFFFFFFear|r to frighten your target.", da = "Brug |cFFFFFFFFFrygt|r for at skræmme dit mål.", by = "claude-haiku-5-5" }
-L.BOOST2_WARLOCKAFF_DOOMGUARD = { en = "Summon your |cFFFFFFFFDoomguard|r when you need help in battle.", da = "Hidkald din |cFFFFFFFFDommevagt|r, når du har brug for hjælp i kamp.", by = "madsvcarlsen" }
+L.BOOST2_WARLOCKAFF_DOOMGUARD = { en = "Summon your |cFFFFFFFFDoomguard|r when you need help in battle.", da = "Hidkald din |cFFFFFFFFDomsgardist|r, når du har brug for hjælp i kamp.", by = "madsvcarlsen" }
 L.BOOST2_HUNTERBEAST_REMIND_BESTIALWRATH = { en = "Use |cFFFFFFFFBestial Wrath|r.", da = "Brug |cFFFFFFFFDyrisk vrede|r.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_KILLCOMMAND = { en = "Use |cFFFFFFFFKill Command|r to cause your pet to deal heavy damage.", da = "Brug |cFFFFFFFFDrabskommando|r for at få dit kæledyr til at påføre stor skade.", by = "claude-haiku-5-5" }
 L.BOOST2_HUNTERBEAST_REMIND_DIREBEAST = { en = "Use |cFFFFFFFFDire Beast|r.\n\nWatch for it to reset early.", da = "Brug |cFFFFFFFFGrusomt udyr|r.\n\nVær opmærksom på, at det kan nulstilles tidligt.", by = "claude-haiku-5-5" }
@@ -14181,7 +14182,7 @@ L.BOOST2_PRIEST_SMITE = { en = "Use |cFFFFFFFFSmite|r.", da = "Brug |cFFFFFFFFHe
 L.BOOST2_PRIESTDISC_PWSHIELD = { en = "Use |cFFFFFFFFPower Word: Shield|r to protect yourself.", da = "Brug |cFFFFFFFFKraftord: Skjold|r for at beskytte dig selv.", by = "claude-haiku-5-5" }
 L.BOOST2_PRIEST_PSYCHICSCREAM = { en = "Use |cFFFFFFFFPsychic Scream|r to fear enemies.", da = "Brug |cFFFFFFFFPsykisk skrig|r for at skræmme fjender.", by = "claude-haiku-5-5" }
 L.BOOST2_PRIESTDISC_PLEA = { en = "Use |cFFFFFFFFPlea|r to heal your wounds.", da = "Brug |cFFFFFFFFBøn|r for at hele dine sår.", by = "claude-haiku-5-5" }
-L.BOOST2_DEATHKNIGHTUNHOLY_RAISEDEAD = { en = "Use |cFFFFFFFFRaise Dead|r to summon a minion.", da = "Brug |cFFFFFFFFRejs de døde|r for at kalde en tjener.", by = "claude-haiku-5-5" }
+L.BOOST2_DEATHKNIGHTUNHOLY_RAISEDEAD = { en = "Use |cFFFFFFFFRaise Dead|r to summon a minion.", da = "Brug |cFFFFFFFFRejs de døde|r for at kalde en lakaj.", by = "madsvcarlsen" }
 L.BOOST2_DEATHKNIGHTUNHOLY_OUTBREAK = { en = "Use |cFFFFFFFFOutbreak|r.", da = "Brug |cFFFFFFFFUdbrud|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_FESTERINGSTRIKE = { en = "Use |cFFFFFFFFFestering Strike|r to inflict |cFFFFFFFFFestering Wounds|r.", da = "Brug |cFFFFFFFFVæddende slag|r for at påføre |cFFFFFFFFVæddende sår|r.", by = "claude-haiku-5-5" }
 L.BOOST2_DEATHKNIGHTUNHOLY_SCOURGESTRIKE = { en = "Use |cFFFFFFFFScourge Strike|r to burst a |cFFFFFFFFFestering Wound|r.", da = "Brug |cFFFFFFFFSvøbeslag|r for at sprænge et |cFFFFFFFFVæddende sår|r.", by = "claude-haiku-5-5" }
@@ -15068,8 +15069,8 @@ L.RACE_INFO_ORC_FEMALE = { en = "The orc race originated on the planet Draenor. 
 L.RACE_INFO_PANDAREN = { en = "Shrouded in fog for ages, the ancient realm of Pandaria has remained unspoiled by war. Now that it has been rediscovered, Pandaren heroes are stepping forward to declare their allegiance to either the Alliance or the Horde. The most adventurous of the Pandaren come from the Wandering Island, a mysterious land cut off from the rest of Azeroth and Pandaria itself.", da = "Indhyllet i tåge i tidsaldre har den gamle verden Pandaria forblevet urørt af krig. Nu, hvor den er genopdaget, træder pandarer-helte frem for at erklære deres loyalitet over for enten Alliance eller Horde. De mest eventyrlystne pandarer kommer fra Wandering Island, et mystisk land, der er afskåret fra resten af Azeroth og fra Pandaria selv.", by = "claude-haiku-5-5" }
 L.RACE_INFO_SCOURGE = { en = "Once mindless slaves to the terrible Lich King, the gruesome Forsaken have overthrown his rule and now pledge loyalty to the wicked banshee queen Sylvanas. Under her reign Forsaken armies have reclaimed the ruined kingdom of Lordaeron. Every day is a struggle against vengeful humans who wish to wipe them out, and a constant battle of wills against Horde allies who distrust the sinister motives of the undead.", da = "Engang tankeløse slaver under den forfærdelige Lich King har de grufulde Forladte gjort oprør mod hans herredømme og sværger nu troskab til den onde banshee-dronning Sylvanas. Under hendes styre har Forladte-hære genvundet det ødelagte kongerige Lordaeron. Hver dag er en kamp mod hævngerrige mennesker, der vil udslette dem, og en konstant kamp om viljer mod Horde-allierede, der mistror de udødes onde motiver.", by = "claude-haiku-5-5" }
 L.RACE_INFO_SCOURGE_FEMALE = { en = "Once mindless slaves to the terrible Lich King, the gruesome Forsaken have overthrown his rule and now pledge loyalty to the wicked banshee queen Sylvanas. Under her reign Forsaken armies have reclaimed the ruined kingdom of Lordaeron. Every day is a struggle against vengeful humans who wish to wipe them out, and a constant battle of wills against Horde allies who distrust the sinister motives of the undead.", da = "Engang tankeløse slaver under den forfærdelige Lich King har de grufulde Forladte gjort oprør mod hans herredømme og sværger nu troskab til den onde banshee-dronning Sylvanas. Under hendes styre har Forladte-hære genvundet det ødelagte kongerige Lordaeron. Hver dag er en kamp mod hævngerrige mennesker, der vil udslette dem, og en konstant kamp om viljer mod Horde-allierede, der mistror de udødes onde motiver.", by = "claude-haiku-5-5" }
-L.RACE_INFO_TAUREN = { en = "Always the tauren strive to preserve the balance of nature and heed the will of their goddess, the Earth Mother. Many of the nomadic wandering tribes of tauren have gathered together under a single banner to settle in the fertile plains of Mulgore. Were it not for the timely intervention of the orcs, the whole race may have been wiped out by marauding centaur. The tauren honor their blood-debt to this day, fighting alongside the Horde to protect their land.", da = "Tauren stræber altid efter at bevare naturens balance og adlyder deres gudinde, Jordmoderen. Mange af de nomadiske, vandrende tauren-stammer har samlet sig under et enkelt banner for at slå sig ned på de frugtbare sletter i Mulgore. Havde orkerne ikke grebet ind i tide, kunne hele racen være blevet udryddet af plyndrende centaurer. Tauren ærer den dag i dag deres blodgæld og kæmper sammen med Horde for at beskytte deres land.", by = "claude-haiku-5-5" }
-L.RACE_INFO_TAUREN_FEMALE = { en = "Always the tauren strive to preserve the balance of nature and heed the will of their goddess, the Earth Mother. Many of the nomadic wandering tribes of tauren have gathered together under a single banner to settle in the fertile plains of Mulgore. Were it not for the timely intervention of the orcs, the whole race may have been wiped out by marauding centaur. The tauren honor their blood-debt to this day, fighting alongside the Horde to protect their land.", da = "Tauren stræber altid efter at bevare naturens balance og adlyder deres gudinde, Jordmoderen. Mange af de nomadiske, vandrende tauren-stammer har samlet sig under et enkelt banner for at slå sig ned på de frugtbare sletter i Mulgore. Havde orkerne ikke grebet ind i tide, kunne hele racen være blevet udryddet af plyndrende centaurer. Tauren ærer den dag i dag deres blodgæld og kæmper sammen med Horde for at beskytte deres land.", by = "claude-haiku-5-5" }
+L.RACE_INFO_TAUREN = { en = "Always the tauren strive to preserve the balance of nature and heed the will of their goddess, the Earth Mother. Many of the nomadic wandering tribes of tauren have gathered together under a single banner to settle in the fertile plains of Mulgore. Were it not for the timely intervention of the orcs, the whole race may have been wiped out by marauding centaur. The tauren honor their blood-debt to this day, fighting alongside the Horde to protect their land.", da = "Tauren stræber altid efter at bevare naturens balance og adlyder deres gudinde, Moder Jord. Mange af de nomadiske, vandrende tauren-stammer har samlet sig under et enkelt banner for at slå sig ned på de frugtbare sletter i Mulgore. Havde orkerne ikke grebet ind i tide, kunne hele racen være blevet udryddet af plyndrende centaurer. Tauren ærer den dag i dag deres blodgæld og kæmper sammen med Horde for at beskytte deres land.", by = "madsvcarlsen" }
+L.RACE_INFO_TAUREN_FEMALE = { en = "Always the tauren strive to preserve the balance of nature and heed the will of their goddess, the Earth Mother. Many of the nomadic wandering tribes of tauren have gathered together under a single banner to settle in the fertile plains of Mulgore. Were it not for the timely intervention of the orcs, the whole race may have been wiped out by marauding centaur. The tauren honor their blood-debt to this day, fighting alongside the Horde to protect their land.", da = "Tauren stræber altid efter at bevare naturens balance og adlyder deres gudinde, Moder Jord. Mange af de nomadiske, vandrende tauren-stammer har samlet sig under et enkelt banner for at slå sig ned på de frugtbare sletter i Mulgore. Havde orkerne ikke grebet ind i tide, kunne hele racen være blevet udryddet af plyndrende centaurer. Tauren ærer den dag i dag deres blodgæld og kæmper sammen med Horde for at beskytte deres land.", by = "madsvcarlsen" }
 L.RACE_INFO_TROLL = { en = "Once at home in the jungles of Stranglethorn Vale, the fierce trolls of the Darkspear tribe were besieged on all sides by warring factions. The orcish Horde came to their aid, convincing the Darkspear to sail across the Great Sea and settle in the untamed lands of Kalimdor. Though they cling to their shadowy heritage, the Darkspear remain vocal advocates of a united Horde, lending the strength of their arms and powerful tribal magics to the common cause.", da = "Engang hjemme i junglerne i Kvæletornsdalen blev de voldsomme trolde af Mørkspydsstammen belejret fra alle sider af krigende fraktioner. Horde kom dem til hjælp og overtalte Mørkspydstroldene til at sejle over det store hav og bosætte sig i de utæmmede lande i Kalimdor. Selv om de holder fast i deres mørke arv, er Mørkspydstroldene fortsat højrøstede fortalere for en forenet Horde og stiller styrken i deres våben og kraftfulde stammemagi til rådighed for den fælles sag.", by = "madsvcarlsen" }
 L.RACE_INFO_TROLL_FEMALE = { en = "Once at home in the jungles of Stranglethorn Vale, the fierce trolls of the Darkspear tribe were besieged on all sides by warring factions. The orcish Horde came to their aid, convincing the Darkspear to sail across the Great Sea and settle in the untamed lands of Kalimdor. Though they cling to their shadowy heritage, the Darkspear remain vocal advocates of a united Horde, lending the strength of their arms and powerful tribal magics to the common cause.", da = "Engang hjemme i junglerne i Kvæletornsdalen blev de voldsomme trolde af Mørkspydsstammen belejret fra alle sider af krigende fraktioner. Horde kom dem til hjælp og overtalte Mørkspydstroldene til at sejle over det store hav og bosætte sig i de utæmmede lande i Kalimdor. Selv om de holder fast i deres mørke arv, er Mørkspydstroldene fortsat højrøstede fortalere for en forenet Horde og stiller styrken i deres våben og kraftfulde stammemagi til rådighed for den fælles sag.", by = "madsvcarlsen" }
 L.RACE_INFO_WORGEN = { en = "The worgen were first unleashed upon the Eastern Kingdoms by Archmage Arugal during the Third War. Primarily used as a weapon against the Scourge, the beasts soon proved to be a burden greater than the humans of Lordaeron could bear. A mysterious curse began to spread among those who fought alongside the wolf-men, causing them to become worgen themselves.  The curse rapidly spread as it reached Gilneas, trapping its inhabitants behind the very walls built to protect them.  The survivors of the curse now seek to find a new fate for their people -- their destiny unwritten...", da = "Worgen blev første gang sluppet løs i Østlige Kongeriger af Archmage Arugal under Den Tredje Krig. Væsenerne blev primært brugt som våben mod Pesten, men de viste sig snart at være en større byrde, end menneskerne i Lordaeron kunne bære. En mystisk forbandelse begyndte at brede sig blandt dem, der kæmpede side om side med ulvemændene, og gjorde dem selv til worgen.  Forbandelsen spredte sig hurtigt, da den nåede Gilneas og fangede dets indbyggere bag de samme mure, der var bygget for at beskytte dem.  De overlevende fra forbandelsen søger nu en ny skæbne for deres folk. Deres skæbne er endnu ikke skrevet...", by = "madsvcarlsen" }
@@ -15454,7 +15455,7 @@ L.CONVERT_ERROR_OTHER = { en = "An error has occurred. Please try again later.",
 L.CAPACITANCE_ALL_RECRUITMENT_COMPLETE = { en = "All troops will be recruited in: %s", da = "Alle tropper er rekrutteret om: %s", by = "claude-haiku-5-5" }
 L.ARTIFACT_TUTORIAL_SLOT_RELIC = { en = "Right Click this relic to open your equipped artifact. Place it in the matching socket.", da = "Højreklik på denne relik for at åbne dit udrustede artefakt. Placér den i den tilsvarende åbning.", by = "claude-haiku-5-5" }
 L.CAPACITANCE_RECRUIT_COUNT = { en = "%d recruits remaining", da = "%d rekrutter tilbage", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_302 = { en = "Unknown phenomenon is preventing a connection to the Leyline.", da = "Et ukendt fænomen forhindrer forbindelse til Leyline.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_302 = { en = "Unknown phenomenon is preventing a connection to the Leyline.", da = "Et ukendt fænomen forhindrer forbindelse til kraftlinjen.", by = "madsvcarlsen" }
 L.GARRISON_TALENT_ORDER_ADVANCEMENT = { en = "Order Advancement", da = "Ordrefremskridt", by = "claude-haiku-5-5" }
 L.GARRISON_TALENT_RESEARCH_COMPLETE = { en = "Research Complete", da = "Forskning fuldført", by = "claude-haiku-5-5" }
 L.ERR_CANNOT_ABANDON_LAST_PET = { en = "Cannot Release Last Pet", da = "Kan ikke frigive sidste kæledyr", by = "claude-haiku-5-5" }
@@ -18280,7 +18281,7 @@ L.SPLASH_BATTLEFORAZEROTH_8_3_0_FEATURE1_TITLE = { en = "Horrific Visions", da =
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_FEATURE2_DESC = { en = "New items can bear N'Zoth's touch, offering great power, at a cost.", da = "Nye genstande kan bære N'Zoths berøring, som giver stor kraft til en pris.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_FEATURE2_TITLE = { en = "Corrupted Items", da = "Korrumperede genstande", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_LABEL = { en = "New in Visions of N'Zoth!", da = "Nyt i Visions of N'Zoth!", by = "claude-haiku-5-5" }
-L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_DESC = { en = "Defend Azeroth against the Assaults of the Old God's minions.", da = "Forsvar Azeroth mod angrebene fra den Gamle Guds tjenere.", by = "claude-haiku-5-5" }
+L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_DESC = { en = "Defend Azeroth against the Assaults of the Old God's minions.", da = "Forsvar Azeroth mod angrebene fra den Gamle Guds lakajer.", by = "madsvcarlsen" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_RIGHT_TITLE = { en = "N'Zoth Rises", da = "N'Zoth rejser sig", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_DESC = { en = "Return to the front lines in this new Warfront experience.", da = "Vend tilbage til frontlinjen i denne nye krigsfront.", by = "claude-haiku-5-5" }
 L.SPLASH_BATTLEFORAZEROTH_8_3_0_2_FEATURE1_TITLE = { en = "Heroic: Battle for Darkshore", da = "Heroisk: Slaget om Mørkekysten", by = "madsvcarlsen" }
@@ -19213,7 +19214,7 @@ L.COVENANT_SANCTUM_FEATURE_ADVENTURES_VENTHYR = { en = "Restore pride in Revendr
 L.COVENANT_SANCTUM_FEATURE_ADVENTURES_KYRIAN = { en = "Lead and inspire our forces as we fight to deny the Forsworn and combat any threats to Bastion. Recruit companions and troops to send them out on a series of adventures across the Shadowlands.", da = "Led og inspirer vores styrker, mens vi kæmper for at besejre de Forsvorne og bekæmper trusler mod Bastion. Rekrutter følgesvende og tropper og send dem ud på en række eventyr i Shadowlands.", by = "claude-haiku-5-5" }
 L.COVENANT_SANCTUM_FEATURE_ADVENTURES_NIGHTFAE = { en = "Help protect the realm, and maintain balance in Ardenweald. Recruit companions and troops to send them out on a series of adventures across the Shadowlands.", da = "Hjælp med at beskytte riget og opretholde balancen i Ardenweald. Rekrutter følgesvende og tropper og send dem ud på en række eventyr i Shadowlands.", by = "claude-haiku-5-5" }
 L.COVENANT_SANCTUM_FEATURE_ADVENTURES_NECROLORD = { en = "Marshal our forces as we reclaim Maldraxxus from those who would oppose us. Recruit companions and troops to send them out on a series of adventures across the Shadowlands.", da = "Led vores styrker, mens vi genvinder Maldraxxus fra dem, der vil modsætte sig os. Rekrutter følgesvende og tropper og send dem ud på en række eventyr i Shadowlands.", by = "claude-haiku-5-5" }
-L.COVENANT_MISSIONS_TUTORIAL_STRATEGY1 = { en = "The Threatening Necromancer is protected by his minions. If you're not hitting him from range, you'll need to deal with them to hurt him.", da = "Den truende nekromancer beskyttes af sine håndlangere. Hvis du ikke rammer ham på afstand, må du tage dig af dem for at skade ham.", by = "claude-haiku-5-5" }
+L.COVENANT_MISSIONS_TUTORIAL_STRATEGY1 = { en = "The Threatening Necromancer is protected by his minions. If you're not hitting him from range, you'll need to deal with them to hurt him.", da = "Den truende nekromancer beskyttes af sine lakajer. Hvis du ikke rammer ham på afstand, må du tage dig af dem for at skade ham.", by = "madsvcarlsen" }
 L.COVENANT_MISSIONS_TUTORIAL_STRATEGY2 = { en = "The Threatening Necromancer will hurl his Shadow magic here. Make sure your ally can absorb the blow.", da = "Den truende nekromancer vil slynge sin skyggemagi her. Sørg for, at din allierede kan absorbere slaget.", by = "claude-haiku-5-5" }
 L.SCENARIO_TRACKER_ABILITY_HELPTIP = { en = "This ability may prove helpful in your current situation.", da = "Denne evne kan være nyttig i din nuværende situation.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_531 = { en = "Target must be weakened.", da = "Målet skal være svækket.", by = "claude-haiku-5-5" }
@@ -20876,7 +20877,7 @@ L.ORGRIMMAR = { en = "Orgrimmar", da = "Orgrimmar", by = "claude-haiku-5-5" }
 L.STORMWIND = { en = "Stormwind", da = "Stormvind", by = "madsvcarlsen" }
 L.HUD_EDIT_MODE_SETTING_OBJECTIVE_TRACKER_HEIGHT = { en = "Height", da = "Højde", by = "claude-haiku-5-5" }
 L.PVP_SPECIALIZATION_RANK = { en = "%s: Rank #%d", da = "%s: Rang #%d", by = "claude-haiku-5-5" }
-L.EMPTY_SOCKET_TINKER = { en = "Tinker Socket", da = "Bastlerindsats", by = "claude-haiku-5-5" }
+L.EMPTY_SOCKET_TINKER = { en = "Tinker Socket", da = "Nørklerindfatning", by = "madsvcarlsen" }
 L.GEM_TEXT_TINKER = { en = "Matches a Tinker Socket.", da = "Passer i en bastlerindsats.", by = "claude-haiku-5-5" }
 L.BATTLEGROUND_YOUR_PERSONAL_RATING = { en = "Your Matchmaking Value: %s", da = "Din matchmaking-værdi: %s", by = "claude-haiku-5-5" }
 L.BATTLEGROUND_MATCH_AVERAGE_RATING = { en = "Match Average Matchmaking Value: %s", da = "Gennemsnitlig matchmaking-værdi i kampen: %s", by = "claude-haiku-5-5" }
@@ -21503,7 +21504,7 @@ L["10_1_5_TIME_RIFTS_MINIGAME_06A_SELECT_MATCHING_MURLOC"] = { en = "Find the mu
 L["10_1_5_TIME_RIFTS_MINIGAME_06B_SELECT_MATCHING_TITAN"] = { en = "Find the titan-imbued beasts and plants!", da = "Find de titanbesjælede bæster og planter!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06C_SELECT_MATCHING_SCOURGE"] = { en = "Find the Scourge creatures!", da = "Find Svøbevæsnerne!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06D_SELECT_MATCHING_DEMON"] = { en = "Find the demons!", da = "Find dæmonerne!", by = "claude-haiku-5-5" }
-L["10_1_5_TIME_RIFTS_MINIGAME_06E_SELECT_MATCHING_BLACK_EMPIRE"] = { en = "Find the Old God minions!", da = "Find Old God-håndlangerne!", by = "claude-haiku-5-5" }
+L["10_1_5_TIME_RIFTS_MINIGAME_06E_SELECT_MATCHING_BLACK_EMPIRE"] = { en = "Find the Old God minions!", da = "Find Old God-lakajerne!", by = "madsvcarlsen" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06F_SELECT_MATCHING_HvA"] = { en = "Find the Horde and Alliance units!", da = "Find enhederne fra Horde og Alliance!", by = "claude-haiku-5-5" }
 L["10_1_5_TIME_RIFTS_MINIGAME_06G_SELECT_MATCHING_ROBOT"] = { en = "Find the robots!", da = "Find robotterne!", by = "claude-haiku-5-5" }
 L.TRANSMOG_SLOT_APPEARANCE_INVISIBLE = { en = "This appearance isn't visible on your character", da = "Dette udseende er ikke synligt på din karakter", by = "claude-haiku-5-5" }
@@ -23488,7 +23489,7 @@ L.REPORT_RESULT_REQUIRES_CHAT_OR_VOICE = { en = "Report failed. Report type only
 L.DISCORD_GUILD_SETTING_SEPARATE_STREAM = { en = "Separate Discord chat from Guild chat", da = "Adskil Discord-chat fra lauschat", by = "claude-haiku-5-5" }
 L.ERR_NEIGHBORHOOD_OWNER_TRANSFERRED_S = { en = "%s has accepted the Neighborhood Owner transfer", da = "%s har accepteret overdragelsen af nabolagsejerskabet.", by = "claude-haiku-5-5" }
 L.TRANSMOGRIFY_TOOLTIP_HIDDEN = { en = "Hidden", da = "Skjult", by = "claude-haiku-5-5" }
-L.UNITNAME_SUMMON_TITLE59 = { en = "%s's Oathbound Minion", da = "Edsbundet tjener tilhørende %s", by = "claude-haiku-5-5" }
+L.UNITNAME_SUMMON_TITLE59 = { en = "%s's Oathbound Minion", da = "Edsbundet lakaj tilhørende %s", by = "madsvcarlsen" }
 L.TRANSMOG_SAVE_OUTFIT = { en = "Save Outfit", da = "Gem Antræk", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_1107 = { en = "You have no Stormarion Cores.", da = "Du har ingen Stormarion Cores.", by = "claude-haiku-5-5" }
 L.ASSISTED_COMBAT_LABEL = { en = "Combat Assistant", da = "Kampassistent", by = "claude-haiku-5-5" }
@@ -23694,7 +23695,7 @@ L.KIOSK_HOUSING_RESET_FAILED = { en = "The House reset failed. Please notify an 
 L.HOUSEFINDER_SEARCH_DEFAULT_TEXT = { en = "Search Battle.net Friends", da = "Søg blandt Battle.net-venner", by = "claude-haiku-5-5" }
 L.GENERIC_TRAIT_FRAME_RESHII_WRAPS_TITLE = { en = "Reshii Wraps", da = "Reshii-indpakninger", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_SIMPLIFIED = { en = "Simplify Nameplates", da = "Forenkl navneskilte", by = "claude-haiku-5-5" }
-L.UNIT_NAMEPLATES_SIMPLIFIED_MINIONS = { en = "Minions", da = "Tjenere", by = "claude-haiku-5-5" }
+L.UNIT_NAMEPLATES_SIMPLIFIED_MINIONS = { en = "Minions", da = "Lakajer", by = "madsvcarlsen" }
 L.UNIT_NAMEPLATES_SIMPLIFIED_MINUS_MOBS = { en = "Minor", da = "Mindre", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_SIMPLIFIED_FRIENDLY_PLAYERS = { en = "Friendly Players", da = "Venlige spillere", by = "claude-haiku-5-5" }
 L.UNIT_NAMEPLATES_SIMPLIFIED_TOOLTIP = { en = "Controls whether the nameplates of certain types of units are displayed in a more simple and streamlined way.", da = "Styrer, om navneskilte for visse typer enheder vises på en enklere og mere strømlinet måde.", by = "claude-haiku-5-5" }

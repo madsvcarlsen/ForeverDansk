@@ -5,6 +5,8 @@ ZoneTextString, SubZoneTextString, MinimapZoneText = region("Eastern Plaguelands
 FACTION_CONTROLLED_TERRITORY, FACTION_ALLIANCE, SANCTUARY_TERRITORY = "(%s Territory)", "Alliance", "(Sanctuary)"
 PVPInfoTextString, PVPArenaTextString = region("(Alliance Territory)"), region("(Sanctuary)")
 
+local menuShow
+EventRegistry = { RegisterCallback = function(_, event, fn) if event == "MenuProxy.OnShow" then menuShow = fn end end }
 local ns = client.load("Windows/Places.lua")
 client.lastEvent(nil, "ZONE_CHANGED_NEW_AREA")
 assert(ZoneTextString.text == "Østlige Pestlande", ZoneTextString.text)
@@ -34,3 +36,8 @@ alt = true; client.lastEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
 assert(MinimapZoneText.text == "Ironforge", MinimapZoneText.text)
 alt = false; client.lastEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
 assert(MinimapZoneText.text == "Jernsmedje", MinimapZoneText.text)
+
+local entry = region("Wetlands")
+local menu = { IsProtected = function() return false end, GetRegions = function() return entry end, GetChildren = function() end }
+menuShow(nil, menu)
+assert(entry.text == "Vådlandene", entry.text)

@@ -141,7 +141,7 @@ desc	Teaches you how to sew a Red Linen Robe.	Lærer dig at sy en Rød Linnedkå
 desc	Teaches you how to sew a Gray Woolen Robe.	Lærer dig at sy en Grå Uldkåbe.	claude-haiku-5-5
 desc	Used to somewhat enhance the flavor in cooking recipes.	Bruges i madopskrifter til at forstærke smagen en smule.	claude-haiku-5-5
 desc	Used to dangerously enhance the flavor in cooking recipes.	Bruges i madopskrifter til at forstærke smagen farligt.	claude-haiku-5-5
-desc	Teaches you how to cook a Goretusk Liver Pie.	Lærer dig at tilberede en Pastej med Blodhovtandlever.	claude-haiku-5-5
+desc	Teaches you how to cook a Goretusk Liver Pie.	Lærer dig at tilberede en Spiddetandslevertærte.	madsvcarlsen
 desc	Teaches you how to cook a Crab Claw.	Lærer dig at tilberede en Krabbeklo.	claude-haiku-5-5
 desc	Teaches you how to cook a delicious Redridge Goulash.	Lærer dig at tilberede en lækker Rødkamgulasch.	claude-haiku-5-5
 desc	Teaches you how to cook Succulent Pork Ribs.	Lærer dig at tilberede Saftige Svineribben.	claude-haiku-5-5
@@ -360,7 +360,7 @@ desc	Only 40th level or higher players will be able to open this gift.	Kun spill
 desc	This gift will require 150 lockpicking to open.	Denne gave kræver 150 Låseoplukning for at blive åbnet.	claude-haiku-5-5
 desc	'Thin' is a relative term....	'Tynd' er et relativt begreb....	claude-haiku-5-5
 desc	Teaches you how to craft a Kodo Hide Bag.	Lærer dig at fremstille en Kodoskindstaske.	claude-haiku-5-5
-desc	Venture Co. Document 534x9	Vovemod Co.-dokument 534x9	claude-haiku-5-5
+desc	Venture Co. Document 534x9	Foretagendet-dokument 534x9	madsvcarlsen
 desc	Learn how to disguise yourself as a Defias Footpad.	Lærer dig at forklæde dig som en Defias-snigtyv.	claude-haiku-5-5
 desc	Learn how to disguise yourself as a South Seas pirate.	Lærer dig at forklæde dig som en Sydhavspirat.	claude-haiku-5-5
 desc	Learn how to disguise yourself as a Dark Iron Dwarf.	Lærer dig at forklæde dig som en Mørkjern-dværg.	claude-haiku-5-5
@@ -493,7 +493,7 @@ desc	Teaches you how to permanently enchant a piece of chest armor to give +3 In
 desc	Teaches you how to permanently enchant a bracer to give +3 Strength.	Lærer dig at fortrylle armskinner permanent, så de giver +3 Styrke.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a melee weapon so it does +2 damage to beasts.	Lærer dig at fortrylle et nærkampsvåben permanent, så det gør +2 skade mod bæster.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a two-handed weapon so it grants +5 intellect.	Lærer dig at fortrylle et tohåndsvåben permanent, så det giver +5 Intelligens.	claude-haiku-5-5
-desc	Venture Company Supplies	Vovemod Co.s forsyninger.	claude-haiku-5-5
+desc	Venture Company Supplies	Foretagendets forsyninger.	madsvcarlsen
 desc	Teaches you how to cook Rainbow Fin Albacore.	Lærer dig at tilberede Regnbuefinne-tun.	claude-haiku-5-5
 desc	Teaches you how to cook Rockscale Cod.	Lærer dig at tilberede Stenskæl-torsk.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a bracer to give +4 Spirit.	Lærer dig at fortrylle armskinner permanent, så de giver +4 Ånd.	claude-haiku-5-5
@@ -694,7 +694,7 @@ desc	The flame never falters	Flammen vakler aldrig.	claude-haiku-5-5
 desc	The symbol emanates old magic	Symbolet udstråler gammel magi.	claude-haiku-5-5
 desc	Bears the mark of Velarok the Deceiver	Bærer mærket af Bedrageren Velarok.	madsvcarlsen
 desc	A dull and gray patch of black dragon skin	Et stumpt, gråt stykke sort drageskind.	claude-haiku-5-5
-desc	Using this stone binds someone to aid Ysera's Dragonflight.	Brug af denne sten binder en til at hjælpe Yseras Drageflugt.	claude-haiku-5-5
+desc	Using this stone binds someone to aid Ysera's Dragonflight.	Brug af denne sten binder en til at hjælpe Yseras Drageslægt.	madsvcarlsen
 desc	Teaches you how to make Bright-Eye Goggles.	Lærer dig at fremstille Skarpøjede Briller.	claude-haiku-5-5
 desc	Teaches you how to make a Deadly Scope.	Lærer dig at fremstille en Dødbringende Sigtekikkert.	claude-haiku-5-5
 desc	Teaches you how to make Catseye Ultra Goggles.	Lærer dig at fremstille Kattøje-Ultrabriller.	claude-haiku-5-5
@@ -762,7 +762,7 @@ desc	Teaches you how to permanently enchant a bracer to give +7 Defense.	Lærer 
 desc	Teaches you how to permanently enchant a shield to grant 8 frost resistance.	Lærer dig at fortrylle et skjold permanent, så det giver 8 i Frostmodstand.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a bracer to give +7 Stamina.	Lærer dig at fortrylle armskinner permanent, så de giver +7 i Udholdenhed.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant gloves to give a minor bonus to riding speed.	Lærer dig at fortrylle handsker permanent, så de giver en mindre bonus til ridefart.	claude-haiku-5-5
-desc	The fiery essence of Bael'Gar wrapped tightly inside black dragonflight molt.	Bael'Gars brændende essens er stramt viklet ind i sort drageflugtshud.	claude-haiku-5-5
+desc	The fiery essence of Bael'Gar wrapped tightly inside black dragonflight molt.	Bael'Gars brændende essens er stramt viklet ind i sort drageham.	madsvcarlsen
 desc	The dark, pale skin feels like clay.	Den mørke, blege hud føles som ler.	claude-haiku-5-5
 desc	Unbreakable bindings.	Ubrydelige bånd.	claude-haiku-5-5
 desc	Bears the Seal of Stormwind	Bærer Stormvinds segl.	claude-haiku-5-5
@@ -783,7 +783,7 @@ desc	The smoldering remains of something...	De ulmende rester af noget...	claude
 desc	The putrid scent of burned blood assaults your senses.	Den rådne lugt af brændt blod overfalder dine sanser.	claude-haiku-5-5
 desc	The pupil tracks your every move.	Pupillen følger hver eneste af dine bevægelser.	claude-haiku-5-5
 desc	Teaches you how to make a smoking heart of the mountain.	Lærer dig at fremstille et røgende bjerghjerte.	claude-haiku-5-5
-desc	Teaches you how to make your own Lil' Smoky robot.	Lærer dig at fremstille din egen Lil' Smoky-robot.	claude-haiku-5-5
+desc	Teaches you how to make your own Lil' Smoky robot.	Lærer dig at fremstille din egen Bette Røgi-robot.	madsvcarlsen
 desc	Teaches you how to make a Pet Bombling.	Lærer dig at fremstille en Kæledyrs-Bombling.	claude-haiku-5-5
 desc	A chest full of "junk"	En kiste fuld af "skrammel"	claude-haiku-5-5
 desc	Teaches you how to make a Hardened Iron Shortsword.	Lærer dig at fremstille et Hærdet Jernkortsværd.	claude-haiku-5-5
@@ -1224,7 +1224,7 @@ desc	Keep away from Thorium Brotherhood.	Hold dig væk fra Thoriumbroderskabet.	
 desc	Teaches you how to craft Barbaric Bracers.	Lærer dig at fremstille barbariske armskinner.	claude-haiku-5-5
 desc	This is one big pillow.	Dette er én stor pude.	claude-haiku-5-5
 desc	A letter of command from Rend Blackhand.	Et befalingsbrev fra Rend Blackhand.	claude-haiku-5-5
-desc	The head of Nefarian: Brood of Deathwing.	Nefarians hoved: Deathwings afkom.	claude-haiku-5-5
+desc	The head of Nefarian: Brood of Deathwing.	Nefarians hoved: Dødsvinges afkom.	madsvcarlsen
 desc	Limited Edition	Begrænset udgave	claude-haiku-5-5
 desc	Teaches you how to make a Snake Burst Firework.	Lærer dig at fremstille et Slangeudbrudsfyrværkeri.	claude-haiku-5-5
 desc	Teaches you how to make a Heavy Timbermaw Belt.	Lærer dig at fremstille et tungt Tømmergab-bælte.	claude-haiku-5-5
@@ -1358,7 +1358,7 @@ desc	This bow has no real variance.	Denne bue afviger ikke rigtigt.	claude-haiku
 desc	Only ONE May Rise... (and consequently, only ONE may loot this head)	Kun EN må rejse sig... (og følgelig kan kun EN plyndre dette hoved)	claude-haiku-5-5
 desc	Filled with a potent funk!	Fyldt med en kraftig stank!	claude-haiku-5-5
 desc	As an Agent of Nozdormu, only you may take the Silithid Carapace Fragments from the corpses of the silithid. Keep your badge in your pack at all times.	Som agent for Nozdormu må kun du tage Silithidpanserfragmenter fra silithidernes kadavere. Hold dit mærke i din rygsæk til enhver tid.	claude-haiku-5-5
-desc	Bears the Seal of the Bronze Flight	Bærer Bronzeflugtens segl.	claude-haiku-5-5
+desc	Bears the Seal of the Bronze Flight	Bærer Bronzedrageslægtens segl.	madsvcarlsen
 desc	These words are unintelligible	Ordene er uforståelige.	claude-haiku-5-5
 desc	This tome appears freshly inked.	Blækket i dette tykke bind ser friskt ud.	claude-haiku-5-5
 desc	For use with Glyphed Crystals.	Til brug med glyfprydede krystaller.	claude-haiku-5-5
@@ -1723,7 +1723,7 @@ desc	Not exactly a 'cold one' per-se	Ikke helt en "kold en", om man så må sige
 desc	Eats through swamp critters like they're nothing. Great for marinades!	Æder sig let igennem sumpskabningerne. Fantastisk til marinader!	claude-haiku-5-5
 desc	Hoarded and closely guarded by the Gelkis centaur tribe, these are said to grant their wielder the protection of the earthen spirits.	Gemt væk og nidkært vogtet af Gelkis-centaurstammen, siges det, at disse giver bæreren jordåndernes beskyttelse.	claude-haiku-5-5
 desc	Hoarded and closely guarded by the Gelkis centaur tribe, these are said to grant their weilder the protection of the earthen spirits.	Gemt væk og nidkært vogtet af Gelkis-centaurstammen, siges det, at disse giver bæreren jordåndernes beskyttelse.	claude-haiku-5-5
-desc	The water is so crystal clear that the vial seems empty.	Vandet er så krystalklart, at phiolen ser tom ud.	claude-haiku-5-5
+desc	The water is so crystal clear that the vial seems empty.	Vandet er så krystalklart, at flakonen ser tom ud.	madsvcarlsen
 desc	A potent salve capable of cleansing deep corruption.	En kraftfuld salve, der kan rense dyb korruption.	claude-haiku-5-5
 desc	It appears the previous owner played with fire one too few times.	Det ser ud til, at den forrige ejer har leget med ild en gang for mange.	claude-haiku-5-5
 desc	Taunt 2 or more enemies with Challenging Roar, and kill at least one of them. After 3 kills, use this idol to learn a new ability.	Provoker 2 eller flere fjender med Udfordrende Brøl, og dræb mindst én af dem. Efter 3 drab kan du bruge denne idol til at lære en ny evne.	claude-haiku-5-5
@@ -1751,7 +1751,7 @@ desc	Teaches you how to craft a Rad-Resistant Scale Hood.	Lærer dig at fremstil
 desc	Teaches you how to make a set of Polished Truesilver Gears.	Lærer dig at fremstille et sæt polerede sandsølvstandhjul.	claude-haiku-5-5
 desc	Teaches you how to make a bundle of High-Yield Radiation Bombs.	Lærer dig at fremstille et bundt højeffektive strålingsbomber.	claude-haiku-5-5
 desc	Teaches you how to make an Ez-Thro Radiation Bombs.	Lærer dig at fremstille EZ-Thro strålingsbomber.	claude-haiku-5-5
-desc	Teaches you how to distill a vial of Insulating Gniodine.	Lærer dig at destillere en phiole isolerende Gniodin.	claude-haiku-5-5
+desc	Teaches you how to distill a vial of Insulating Gniodine.	Lærer dig at destillere en flakon isolerende Gniodin.	madsvcarlsen
 desc	This ornate warhammer is stamped with the insigina of the Silver Hand	Dette udsmykkede krigshammer er præget med Sølvhåndens insignier.	claude-haiku-5-5
 desc	The remains of the shattered orb glow faintly and are warm to the touch.	Resterne af den knuste kugle gløder svagt og er varme at røre ved.	claude-haiku-5-5
 desc	Told you so.	Det sagde jeg jo.	claude-haiku-5-5
@@ -1957,7 +1957,7 @@ desc	Teaches you how to cook Smoked Redgill.	Lærer dig at tilberede røget rød
 desc	Proof of assisting the Shadowtooth Emissary. Redeemable at the Rune Broker in capital cities.	Bevis for hjælp til Skyggetand-udsendingen. Kan indløses hos runehandleren i hovedstæderne.	madsvcarlsen
 desc	Proof of confronting Illari Duskfeather. Redeemable at the Rune Broker in capital cities.	Bevis på konfrontation med Illari Skumringsfjer. Kan indløses hos runehandleren i hovedstæderne.	claude-haiku-5-5
 desc	Proof of victory over the Dark Riders. Redeemable at the Rune Broker in capital cities.	Bevis på sejr over de Mørke Ryttere. Kan indløses hos runehandleren i hovedstæderne.	claude-haiku-5-5
-desc	Proof of attuning to the Leyline Confluxes. Redeemable at the Rune Broker in capital cities.	Bevis på afstemning med leylinjesammenløbene. Kan indløses hos runehandleren i hovedstæderne.	claude-haiku-5-5
+desc	Proof of attuning to the Leyline Confluxes. Redeemable at the Rune Broker in capital cities.	Bevis på afstemning med kraftlinjesammenløbene. Kan indløses hos runehandleren i hovedstæderne.	madsvcarlsen
 desc	Teaches you how to create Magnificent Trollshine.	Lærer dig at skabe prægtig trollsprit.	claude-haiku-5-5
 desc	A fetish used in summoning the god Hakkar to receive a bodily sacrifice.	En fetich, der bruges til at hidkalde guden Hakkar, så han kan modtage et kropsligt offer.	madsvcarlsen
 desc	An ancient text that details properties of long-lost rituals of the druids.	En gammel tekst, der beskriver egenskaberne ved længe glemte druideritualer.	claude-haiku-5-5
@@ -2402,19 +2402,19 @@ desc	Teaches you how to craft Dark Leather Boots.	Lærer dig at fremstille Mørk
 desc	Teaches you how to craft Murloc Scale Shoes.	Lærer dig at fremstille Murlokskælssko.	madsvcarlsen
 desc	Teaches you how to craft Moonglow Boots.	Lærer dig at fremstille Månelysstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Belt.	Lærer dig at fremstille Slagsbrorens Læderbælte.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Belt.	Lærer dig at fremstille Fælderens Læderbælte.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Belt.	Lærer dig at fremstille Fangstmandens Læderbælte.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Belt.	Lærer dig at fremstille Forsvarerens Læderbælte.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Belt.	Lærer dig at fremstille et Totemisk Læderbælte.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Belt.	Lærer dig at fremstille Stormrytterens Læderbælte.	claude-haiku-5-5
 desc	Teaches you how to craft Wisdom's Leather Belt.	Lærer dig at fremstille Visdommens Læderbælte.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Armor.	Lærer dig at fremstille Slagsbrorens Læderrustning.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Armor.	Lærer dig at fremstille Fælderens Læderrustning.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Armor.	Lærer dig at fremstille Fangstmandens Læderrustning.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Armor.	Lærer dig at fremstille Forsvarerens Læderrustning.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Armor.	Lærer dig at fremstille Totemisk Læderrustning.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Armor.	Lærer dig at fremstille Stormrytterens Læderrustning.	claude-haiku-5-5
 desc	Teaches you how to craft Wisdom's Leather Armor.	Lærer dig at fremstille Visdommens Læderrustning.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Gloves.	Lærer dig at fremstille Slagsbrorens Læderhandsker.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Gloves.	Lærer dig at fremstille Fælderens Læderhandsker.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Gloves.	Lærer dig at fremstille Fangstmandens Læderhandsker.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Gloves.	Lærer dig at fremstille Forsvarerens Læderhandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Gloves.	Lærer dig at fremstille Totemiske Læderhandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Gloves.	Lærer dig at fremstille Stormrytterens Læderhandsker.	claude-haiku-5-5
@@ -2422,26 +2422,26 @@ desc	Teaches you how to craft Wisdom's Leather Gloves.	Lærer dig at fremstille 
 desc	Teaches you how to craft Mystic Medium Armor Kit.	Lærer dig at fremstille et Mystisk Mellemrustningssæt.	claude-haiku-5-5
 desc	Teaches you how to craft Forceful Medium Armor Kit.	Lærer dig at fremstille et Kraftfuldt Mellemrustningssæt.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Boots.	Lærer dig at fremstille Slagsbrorens Læderstøvler.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Boots.	Lærer dig at fremstille Fælderens Læderstøvler.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Boots.	Lærer dig at fremstille Fangstmandens Læderstøvler.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Boots.	Lærer dig at fremstille Forsvarerens Læderstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Boots.	Lærer dig at fremstille Totemiske Læderstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Boots.	Lærer dig at fremstille Stormrytterens Læderstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Wisdom's Leather Boots.	Lærer dig at fremstille Visdommens Læderstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Pants.	Lærer dig at fremstille Slagsbrorens Læderbukser.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Pants.	Lærer dig at fremstille Fælderens Læderbukser.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Pants.	Lærer dig at fremstille Fangstmandens Læderbukser.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Pants.	Lærer dig at fremstille Forsvarerens Læderbukser.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Pants.	Lærer dig at fremstille Totemiske Læderbukser.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Pants.	Lærer dig at fremstille Stormrytterens Læderbukser.	claude-haiku-5-5
 desc	Teaches you how to craft Wisdom's Leather Pants.	Lærer dig at fremstille Visdommens Læderbukser.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Hood.	Lærer dig at fremstille Slagsbrorens Læderhætte.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Hood.	Lærer dig at fremstille Fælderens Læderhætte.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Hood.	Lærer dig at fremstille Fangstmandens Læderhætte.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Hood.	Lærer dig at fremstille Forsvarerens Læderhætte.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Hood.	Lærer dig at fremstille Totemisk Læderhætte.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Hood.	Lærer dig at fremstille Stormrytterens Læderhætte.	claude-haiku-5-5
 desc	Teaches you how to craft Wisdom's Leather Hood.	Lærer dig at fremstille Visdommens Læderhætte.	claude-haiku-5-5
 desc	Teaches you how to craft Hillman's Leather Boots.	Lærer dig at fremstille Bakkevagtens Læderstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Brawler's Leather Tunic.	Lærer dig at fremstille Slagsbrorens Lædertunika.	claude-haiku-5-5
-desc	Teaches you how to craft Trapper's Leather Tunic.	Lærer dig at fremstille Fælderens Lædertunika.	claude-haiku-5-5
+desc	Teaches you how to craft Trapper's Leather Tunic.	Lærer dig at fremstille Fangstmandens Lædertunika.	madsvcarlsen
 desc	Teaches you how to craft Defender's Leather Tunic.	Lærer dig at fremstille Forsvarerens Lædertunika.	claude-haiku-5-5
 desc	Teaches you how to craft Totemic Leather Tunic.	Lærer dig at fremstille Totemisk Lædertunika.	claude-haiku-5-5
 desc	Teaches you how to craft Stormrider's Leather Tunic.	Lærer dig at fremstille Stormrytterens Lædertunika.	claude-haiku-5-5
@@ -2723,7 +2723,7 @@ desc	Only the procurer could tell whether it was pulled from a harpy or a hippog
 desc	Retractable claw, like a razor, on the middle toe.	Indtrækkelig klo, skarp som et barberblad, på mellemtåen.	claude-haiku-5-5
 desc	A large fragment of an even larger crystal. Residual magic can be felt trickling between your fingers.	Et stort stykke af en endnu større krystal. Man kan mærke restmagi sive mellem fingrene.	claude-haiku-5-5
 desc	While this is in your possession, you are able to safely interact with unstable mana found throughout Shen'dralas.	Så længe du har dette på dig, kan du trygt omgå den ustabile mana, der findes i hele Shen'dralas.	claude-haiku-5-5
-desc	A small glowing stone empowered with the magical essence of Skywall. It is often used as both a currency and a source of magical energy on Zephras Isle.	En lille, glødende sten, fyldt med den magiske essens fra Himmelmuren. Den bruges ofte både som valuta og som kilde til magisk energi på Zephras-øen.	claude-haiku-5-5
+desc	A small glowing stone empowered with the magical essence of Skywall. It is often used as both a currency and a source of magical energy on Zephras Isle.	En lille, glødende sten, fyldt med den magiske essens fra Himmelmuren. Den bruges ofte både som valuta og som kilde til magisk energi på Zefras-øen.	madsvcarlsen
 desc	Teaches you how to make a Greater Healing Potion.	Lærer dig at fremstille en Større Helbredende Drik.	claude-haiku-5-5
 desc	Teaches you how to make a Clever Poultice.	Lærer dig at fremstille et Snedigt Mudderomslag.	claude-haiku-5-5
 desc	Teaches you how to make a Superior Healing Potion.	Lærer dig at fremstille en Fortrinlig Helbredende Drik.	claude-haiku-5-5
@@ -2949,7 +2949,7 @@ desc	Teaches you how to place Cookie's Feast at a campsite.	Lærer dig at placer
 desc	Teaches you how to place an Arcane Salvager at a campsite.	Lærer dig at placere en arkangenvinder i en lejr.	claude-haiku-5-5
 desc	Teaches you how to place a Toxin Study at a campsite.	Lærer dig at placere en toksinstudie i en lejr.	claude-haiku-5-5
 desc	Teaches you how to place a Greenhouse at a campsite.	Lærer dig at placere et drivhus i en lejr.	claude-haiku-5-5
-desc	Teaches you how to place a Trapper's Workbench at a campsite.	Lærer dig at placere en fangerens værkbænk i en lejr.	claude-haiku-5-5
+desc	Teaches you how to place a Trapper's Workbench at a campsite.	Lærer dig at placere en fangstmands værkbænk i en lejr.	claude-haiku-5-5
 desc	Teaches you how to place an Alchemy Laboratory at a campsite.	Lærer dig at placere et alkemilaboratorium i en lejr.	claude-haiku-5-5
 desc	Teaches you how to place a Master Forge at a campsite.	Lærer dig at placere en mestersmedje i en lejr.	claude-haiku-5-5
 desc	Teaches you how to place a Iron Oven at a campsite.	Lærer dig at placere en jernovn i en lejr.	claude-haiku-5-5
@@ -3167,7 +3167,7 @@ desc	The official version, with a compass in the stock and a gnomish contraption
 desc	A disappointing handful of coins.	En skuffende håndfuld mønter.	claude-haiku-5-5
 desc	An unimpressive payout of coin.	En lidet imponerende udbetaling i mønter.	claude-haiku-5-5
 desc	A reasonable award of coin.	En rimelig belønning i mønter.	claude-haiku-5-5
-desc	Mazu'kon of the Earthen Ring would be very interested in this fragment of elemental energy.	Mazu'kon fra Jordringen ville være meget interesseret i dette fragment af elementarenergi.	claude-haiku-5-5
+desc	Mazu'kon of the Earthen Ring would be very interested in this fragment of elemental energy.	Mazu'kon fra Den Jordiske Ring ville være meget interesseret i dette fragment af elementarenergi.	madsvcarlsen
 desc	Contains supplies needed by a level 23 Hunter.	Indeholder forsyninger, som en jæger på niveau 23 har brug for.	claude-haiku-5-5
 desc	Contains supplies needed by a level 38 Hunter.	Indeholder forsyninger, som en jæger på niveau 38 har brug for.	claude-haiku-5-5
 desc	Contains supplies needed by a level 57 Hunter.	Indeholder forsyninger, som en jæger på niveau 57 har brug for.	claude-haiku-5-5

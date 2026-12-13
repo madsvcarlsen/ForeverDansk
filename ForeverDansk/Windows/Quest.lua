@@ -16,8 +16,8 @@ local function fill(text, name, class, race, male)
   end))
 end
 
-local function buildFilled()
-  filled = {}
+-- Fills the tokens of every text in `source` into `target`, English and Danish, for this character.
+function ns.fillTokens(source, target)
   local name = UnitName("player") or ""
   local classEn, classFile = UnitClass("player")
   local raceEn = UnitRace("player") or ""
@@ -25,21 +25,22 @@ local function buildFilled()
   local classDa = ns.CLASSES and ns.CLASSES[classFile or ""] or classEn or ""
   local raceDa = ns.UNIT_WORDS and ns.UNIT_WORDS[raceEn] or raceEn
   classEn = classEn or ""
-  for en, da in pairs(ns.QUEST_TEXT) do
+  for en, da in pairs(source) do
     if en:find("$", 1, true) then
-      filled[fill(en, name, classEn, raceEn, male)] = fill(da, name, classDa, raceDa, male)
+      target[fill(en, name, classEn, raceEn, male)] = fill(da, name, classDa, raceDa, male)
       -- $c and $r appear both as a word in a sentence ("Greetings, warrior.") and capitalised.
       if en:find("%$[cr]") then
-        filled[fill(en, name, classEn:lower(), raceEn:lower(), male)] = fill(da, name, classDa:lower(), raceDa:lower(), male)
+        target[fill(en, name, classEn:lower(), raceEn:lower(), male)] = fill(da, name, classDa:lower(), raceDa:lower(), male)
       end
     end
   end
+  return target
 end
 
 function ns.questText(text)
   local da = ns.QUEST_TEXT[text]
   if da then return da end
-  if not filled then buildFilled() end
+  filled = filled or ns.fillTokens(ns.QUEST_TEXT, {})
   return filled[text]
 end
 

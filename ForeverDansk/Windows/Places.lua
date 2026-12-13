@@ -75,3 +75,15 @@ if TaxiNodeOnButtonEnter then hooksecurefunc("TaxiNodeOnButtonEnter", flightTool
 ns.onAddOnLoaded("Blizzard_FlightMap", function()
   if FlightMap_FlightPointPinMixin then hooksecurefunc(FlightMap_FlightPointPinMixin, "OnMouseEnter", flightTooltip) end
 end)
+
+-- Dropdown menus that list zones (the world map's zone list): place names in an open menu.
+if EventRegistry then
+  local function place(region)
+    local text = region:GetText()
+    local da = text and not (issecretvalue and issecretvalue(text)) and ns.PLACE_NAMES[text]
+    if da then region:SetText(da) end
+  end
+  EventRegistry:RegisterCallback("MenuProxy.OnShow", function(_, menu)
+    if not ns.showEnglish() then ns.sweep(menu, place) end
+  end, ns)
+end
