@@ -1,0 +1,1335 @@
+ID	enUS	deDE	frFR
+1	%s agrees with %s.	%1$s stimmt %2$s zu.	%s est d’accord avec %s.
+2	%s agrees with you.	%s stimmt Euch zu.	%s est d’accord avec vous.
+3	You agree with %s.	Ihr stimmt %s zu.	Vous êtes d’accord avec %s.
+4	%s agrees.	%s stimmt zu.	%s est d’accord.
+5	You agree.	Ihr stimmt zu.	Vous êtes d’accord.
+6	%s is amazed by %s!	%1$s wundert sich über %2$s!	%s est stupéfait par %s !
+7	%s is amazed by you!	%s wundert sich über Euch!	Vous stupéfiez %s !
+8	You are amazed by %s!	Ihr wundert Euch über %s!	Vous êtes stupéfait par %s !
+9	%s is amazed!	%s wundert sich!	%s est stupéfait !
+10	You are amazed!	Ihr wundert Euch!	Vous êtes stupéfait !
+11	%s raises his fist in anger at %s.	%1$s erhebt erbost seine Faust gegen %2$s.	%s agite un poing vengeur vers %s.
+12	%s raises his fist in anger at you.	%s erhebt erbost seine Faust gegen Euch.	%s agite un poing vengeur vers vous.
+13	You raise your fist in anger at %s.	Ihr erhebt erbost Eure Faust gegen %s.	Vous agitez un poing vengeur vers %s.
+14	%s raises his fist in anger.	%s erhebt erbost seine Faust.	%s agite un poing vengeur.
+15	You raise your fist in anger.	Ihr erhebt erbost Eure Faust.	Vous agitez un poing vengeur.
+16	%s raises her fist in anger at %s.	%1$s erhebt erbost ihre Faust gegen %2$s.	%s agite un poing vengeur vers %s.
+17	%s raises her fist in anger at you.	%s erhebt erbost ihre Faust gegen Euch.	%s agite un poing vengeur vers vous.
+18	%s raises her fist in anger.	%s erhebt erbost ihre Faust.	%s agite un poing vengeur.
+19	%s apologizes to %s.  Sorry!	%1$s entschuldigt sich bei %2$s. Tut mir Leid!	%s fait ses excuses à %s. Désolé !
+20	%s apologizes to you.  Sorry!	%s entschuldigt sich bei Euch. Tut mir Leid!	%s vous fait ses excuses.  Désolé !
+21	You apologize to %s.  Sorry!	Ihr entschuldigt Euch bei %s. Tut mir Leid!	Vous faites vos excuses à %s. Désolé !
+22	%s apologizes to everyone.  Sorry!	%s entschuldigt sich bei allen. Tut mir Leid!	%s fait ses excuses à tout le monde.  Désolé !
+23	You apologize to everyone.  Sorry!	Ihr entschuldigt Euch bei allen. Tut mir Leid!	Vous faites vos excuses à tout le monde.  Désolé !
+24	%s applauds at %s.  Bravo!	%1$s applaudiert %2$s. Bravo!	%s applaudit %s. Bravo !
+25	%s applauds at you.  Bravo!	%s applaudiert Euch. Bravo!	%s vous applaudit.  Bravo !
+26	You applaud at %s.  Bravo!	Ihr applaudiert %s. Bravo!	Vous applaudissez %s. Bravo !
+27	%s applauds.  Bravo!	%s applaudiert. Bravo!	%s applaudit.  Bravo !
+28	You applaud.  Bravo!	Ihr applaudiert. Bravo!	Vous applaudissez.  Bravo !
+29	%s is so bashful...too bashful to get %s's attention.	%1$s ist so schüchtern... zu schüchtern, um die Aufmerksamkeit von %2$s zu erregen.	%s est trop timide pour attirer l’attention |2 %s.
+30	%s is so bashful...too bashful to get your attention.	%s ist so schüchtern... zu schüchtern, um Eure Aufmerksamkeit zu erregen.	%s est trop timide pour attirer votre attention.
+31	You are so bashful...too bashful to get %s's attention.	Ihr seid so schüchtern... zu schüchtern, um die Aufmerksamkeit von %s zu erregen.	Vous êtes trop timide pour attirer l’attention |2 %s.
+32	%s is bashful.	%s ist schüchtern.	%s est très timide.
+33	You are bashful.	Ihr seid schüchtern.	Vous êtes très timide.
+34	%s beckons %s over.	%1$s winkt %2$s herüber.	%s fait signe d’approcher à %s.
+35	%s beckons you over.	%s winkt Euch herüber.	%s vous fait signe d’approcher.
+36	You beckon %s over.	Ihr winkt %s herüber.	Vous faites signe d’approcher à %s.
+37	%s beckons everyone over.	%s winkt alle herüber.	%s fait signe à tout le monde d’approcher.
+38	You beckon everyone over to you.	Ihr winkt alle zu Euch herüber.	Vous faites signe à tout le monde d’approcher.
+39	%s begs %s.  How pathetic.	%1$s fleht %2$s an. Wie erbärmlich!	%s supplie %s. Pitoyable !
+40	%s begs you.  How pathetic.	%s fleht Euch an. Wie erbärmlich!	%s vous supplie.  Pitoyable !
+41	You beg %s.  How pathetic.	Ihr fleht %s an. Wie erbärmlich!	Vous suppliez %s. Pitoyable !
+42	%s begs everyone around him.  How pathetic.	%s fleht alle um sich herum an. Wie erbärmlich!	%s supplie tout le monde autour de lui.  Pitoyable !
+43	You beg everyone around you. How pathetic.	Ihr fleht alle um Euch herum an. Wie erbärmlich!	Vous suppliez tout le monde autour de vous. Pitoyable !
+44	%s begs everyone around her.  How pathetic.	%s fleht alle um sich herum an. Wie erbärmlich!	%s supplie tout le monde autour d’elle.  Pitoyable !
+45	%s bites %s.  Ouch!	%1$s beißt %2$s. Autsch!	%s mord %s. Aïe !
+46	%s bites you.  Ouch!	%s beißt Euch. Autsch!	%s vous mord.  Aïe !
+47	You bite %s.  Ouch!	Ihr beißt %s. Autsch!	Vous mordez %s. Aïe !
+48	%s looks around for someone to bite.	%s sieht sich um, ob es jemanden zum Beißen gibt.	%s cherche à mordre quelqu’un.
+49	You look around for someone to bite.	Ihr seht Euch um, ob es jemanden zum Beißen gibt.	Vous cherchez à mordre quelqu’un.
+50	Blood oozes from %s's wounds.	Blut quillt aus den Wunden von %s.	Le sang coule des blessures |2 %s.
+51	Blood oozes from your wounds.	Blut quillt aus Euren Wunden.	Le sang coule de vos blessures.
+52	%s blinks at %s.	%1$s zwinkert %2$s zu.	%s fait un clin d’œil à %s.
+53	%s blinks at you.	%s zwinkert Euch zu.	%s vous fait un clin d’oeil.
+54	You blink at %s.	Ihr zwinkert %s zu.	Vous faites un clin d’œil à %s.
+55	%s blinks.	%s zwinkert.	%s fait un clin d’oeil.
+56	You blink your eyes.	Ihr zwinkert mit den Augen.	Vous faites un clin d’oeil.
+57	%s blushes at %s.	%1$s errötet in Gegenwart von %2$s.	%s regarde %s en rougissant.
+58	%s blushes at you.	%s sieht Euch an und errötet.	%s vous regarde en rougissant.
+59	You blush at %s.	Ihr seht %s an und errötet.	Vous regardez %s en rougissant.
+60	%s blushes.	%s errötet.	%s rougit.
+61	You blush.	Ihr errötet.	Vous rougissez.
+62	%s bonks %s on the noggin.  Doh!	%1$s haut %2$s kräftig auf den Schädel. Ätsch!	%s frappe %s sur la tête.  Aïe !
+63	%s bonks you on the noggin.  Doh!	%s haut Euch kräftig auf den Schädel. Ätsch!	%s vous frappe sur la tête.  Aïe !
+64	You bonk %s on the noggin.  Doh!	Ihr haut %s kräftig auf den Schädel. Ätsch!	Vous frappez %s sur la tête.  Aïe !
+65	%s bonks his own noggin.  Doh!	%s haut sich selbst kräftig auf den Schädel. Ätsch!	%s se frappe sur la tête.  Aïe !
+66	You bonk yourself on the noggin.  Doh!	Ihr haut Euch selbst kräftig auf den Schädel. Ätsch!	Vous vous frappez sur la tête.  Aïe !
+67	%s bonks her own noggin.  Doh!	%s haut sich selbst kräftig auf den Schädel. Ätsch!	%s se frappe sur la tête.  Aïe !
+68	%s is terribly bored with %s.	%1$s ist schrecklich gelangweilt von %2$s.	%s s’ennuie à mourir avec %s.
+69	%s is terribly bored with you.	%s ist schrecklich gelangweilt von Euch.	%s s’ennuie à mourir avec vous.
+70	You are terribly bored with %s.	Ihr seid schrecklich gelangweilt von %s.	Vous vous ennuyez à mourir avec %s.
+71	%s is overcome with boredom.  Oh the drudgery!	%s stirbt fast vor Langeweile. Das Leben ist ja sooo hart!	%s s’ennuie à mourir.  Quelle corvée !
+72	You are overcome with boredom.  Oh the drudgery!	Ihr sterbt fast vor Langeweile. Das Leben ist ja sooo hart!	Vous vous ennuyez à mourir.  Quelle corvée !
+73	%s bounces up and down in front of %s.	%1$s hüpft vor %2$s auf und ab.	%s saute sans arrêt devant %s.
+74	%s bounces up and down in front of you.	%s hüpft vor Euch auf und ab.	%s se met à sauter devant vous.
+75	You bounce up and down in front of %s.	Ihr hüpft vor %s auf und ab.	Vous vous mettez à sauter devant %s.
+76	%s bounces up and down.	%s hüpft auf und ab.	%s saute sans arrêt.
+77	You bounce up and down.	Ihr hüpft auf und ab.	Vous sautez sans arrêt.
+78	%s will be right back.  Sit tight, %s.	%1$s kommt gleich zurück. Bleibt wo Ihr seid, %2$s.	%s revient tout de suite. Ne bougez pas, %s !
+79	%s will be right back.  Sit tight.	%s kommt gleich zurück. Bleibt, wo Ihr seid.	%s revient tout de suite.  Ne bougez pas.
+80	You let %s know you'll be right back.	Ihr teilt %s mit, dass Ihr gleich zurück seid.	Vous dites à %s que vous revenez tout de suite.
+81	%s will be right back.	%s kommt gleich zurück.	%s revient tout de suite.
+82	You let everyone know you'll be right back.	Ihr teilt allen mit, dass Ihr gleich zurück seid.	Vous dites à tout le monde que vous revenez tout de suite.
+83	%s bows before %s.	%1$s verbeugt sich vor %2$s.	%s s’incline devant %s.
+84	%s bows before you.	%s verbeugt sich vor Euch.	%s s’incline devant vous.
+85	You bow before %s.	Ihr verbeugt Euch vor %s.	Vous vous inclinez devant %s.
+86	%s bows down graciously.	%s verbeugt sich huldvoll.	%s s’incline avec grâce.
+87	You bow down graciously.	Ihr verbeugt Euch huldvoll.	Vous vous inclinez avec grâce.
+88	%s burps rudely in %s's face.	%1$s rülpst %2$s geradewegs ins Gesicht.	%s rote sans façon au nez |2 %s.
+89	%s burps rudely in your face.	%s rülpst Euch geradewegs ins Gesicht.	%s vous rote au nez sans façon.
+90	You burp rudely in %s's face.	Ihr rülpst %s geradewegs ins Gesicht.	Vous rotez sans façon au nez |2 %s.
+91	%s lets out a loud belch.	%s entfährt ein lauter Rülpser.	%s rote bruyamment.
+92	You let out a loud belch.	Euch entfährt ein lauter Rülpser.	Vous éructez bruyamment.
+93	%s waves goodbye to %s.  Farewell!	%1$s winkt %2$s zum Abschied. Lebt wohl!	%s dit au revoir à %s. Adieu !
+94	%s waves goodbye to you.  Farewell!	%s winkt Euch zum Abschied. Lebt wohl!	%s vous dit au revoir.  Adieu !
+95	You wave goodbye to %s.  Farewell!	Ihr winkt %s zum Abschied. Lebt wohl!	Vous dites au revoir à %s. Adieu !
+96	%s waves goodbye to everyone.  Farewell!	%s winkt allen zum Abschied. Lebt wohl!	%s dit au revoir à tout le monde.  Adieu !
+97	You wave goodbye to everyone.  Farewell!	Ihr winkt allen zum Abschied. Lebt wohl!	Vous dites au revoir à tout le monde.  Adieu !
+98	%s cackles maniacally at %s.	%1$s kichert %2$s angesichts der Situation wie irre an.	%s rit hystériquement en regardant %s.
+99	%s cackles maniacally at you.	%s kichert Euch angesichts der Situation wie irre an.	%s rit hystériquement en vous regardant.
+100	You cackle maniacally at %s.	Ihr kichert %s angesichts der Situation wie irre an.	Vous riez hystériquement en regardant %s.
+101	%s cackles maniacally at the situation.	%s kichert angesichts der Situation wie irre.	%s rit hystériquement de la situation.
+304	%s laughs at %s.	%1$s lacht %2$s aus.	%s se moque |2 %s.
+102	You cackle maniacally at the situation.	Ihr kichert angesichts der Situation wie irre.	Vous riez hystériquement de la situation.
+103	%s cheers at %s!	%1$s bejubelt %2$s!	%s encourage %s !
+104	%s cheers at you.	%s bejubelt Euch.	%s vous encourage.
+105	You cheer at %s.	Ihr bejubelt %s.	Vous encouragez %s.
+106	%s cheers!	%s jubelt!	%s lance des encouragements !
+107	You cheer!	Ihr jubelt!	Vous lancez des encouragements !
+108	With arms flapping, %s struts around %s.  Cluck, Cluck, Chicken!	%1$s flattert mit den Armen und stolziert um %2$s herum. Koooooom, putt, putt, putt, putt!	%s se pavane autour |2 %s en agitant les bras. Cot, cot, cot, codec !
+109	With arms flapping, %s struts around you.  Cluck, Cluck, Chicken!	%s flattert mit den Armen und stolziert um Euch herum. Koooooom, putt, putt, putt, putt!	%s se pavane autour de vous en agitant les bras.  Cot, cot, cot, codec !
+110	With arms flapping, you strut around %s.  Cluck, Cluck, Chicken!	Ihr flattert mit den Armen und stolziert um %s herum. Koooooom, putt, putt, putt, putt!	Vous vous pavanez autour |2 %s en agitant les bras. Cot, cot, cot, codec !
+111	With arms flapping, %s struts around.  Cluck, Cluck, Chicken!	%s flattert mit den Armen und stolziert herum. Koooooom, putt, putt, putt, putt!	%s se pavane en agitant les bras.  Cot, cot, cot, codec !
+112	With arms flapping, you strut around.  Cluck, Cluck, Chicken!	Ihr flattert mit den Armen und stolziert herum. Koooooom, putt, putt, putt, putt!	Vous vous pavanez en agitant les bras.  Cot, cot, cot, codec !
+113	%s chuckles at %s.	%1$s kichert %2$s freundlich an.	%s regarde %s en riant.
+114	%s chuckles at you.	%s kichert Euch freundlich an.	%s vous regarde en riant.
+115	You chuckle at %s.	Ihr kichert %s freundlich an.	Vous regardez %s en riant.
+116	%s lets out a hearty chuckle.	%s bricht in herzhaftes freundliches Gekicher aus.	%s rit bruyamment.
+117	You let out a hearty chuckle.	Ihr brecht in herzhaftes freundliches Gekicher aus.	Vous riez bruyamment.
+118	%s claps excitedly for %s.	%1$s klatscht aufgeregt für %2$s in die Hände.	%s applaudit chaleureusement %s.
+119	%s claps excitedly for you.	%s klatscht aufgeregt für Euch in die Hände.	%s vous applaudit chaleureusement.
+120	You clap excitedly for %s.	Ihr klatscht aufgeregt für %s in die Hände.	Vous applaudissez chaleureusement %s.
+121	%s claps excitedly.	%s klatscht aufgeregt in die Hände.	%s applaudit chaleureusement.
+122	You clap excitedly.	Ihr klatscht aufgeregt in die Hände.	Vous applaudissez chaleureusement.
+123	%s looks at %s with a confused look.	%1$s sieht %2$s verwirrt an.	%s regarde %s l’air confus.
+124	%s looks at you with a confused look.	%s sieht Euch verwirrt an.	%s vous regarde l’air confus.
+125	You look at %s with a confused look.	Ihr seht %s verwirrt an.	Vous regardez %s l’air confus.
+126	%s is hopelessly confused.	%s ist total verwirrt.	%s est vraiment confus.
+127	You are hopelessly confused.	Ihr seid total verwirrt.	Vous êtes vraiment confus.
+128	%s congratulates %s.	%1$s gratuliert %2$s.	%s félicite %s.
+129	%s congratulates you.	%s gratuliert Euch.	%s vous félicite.
+130	You congratulate %s.	Ihr gratuliert %s.	Vous félicitez %s.
+131	%s congratulates everyone.	%s gratuliert allen.	%s félicite tout le monde.
+132	You congratulate everyone around you.	Ihr gratuliert allen um Euch herum.	Vous félicitez tout le monde autour de vous.
+133	%s coughs at %s.	%1$s hustet %2$s an.	%s tousse au nez |2 %s.
+134	%s coughs at you.	%s hustet Euch an.	%s vous regarde en toussant.
+135	You cough at %s.	Ihr hustet %s an.	Vous regardez %s en toussant.
+136	%s lets out a hacking cough.	%s bricht in lautes Husten aus.	%s tousse bruyamment.
+137	You let out a hacking cough.	Ihr brecht in lautes Husten aus.	Vous toussez bruyamment.
+138	%s cowers in fear at the sight of %s.	%1$s krümmt sich beim Anblick von %2$s verängstigt zusammen.	%s se recroqueville de peur en voyant %s.
+139	%s cowers in fear at the sight of you.	%s krümmt sich bei Eurem Anblick verängstigt zusammen.	%s se recroqueville de peur en vous voyant.
+140	You cower in fear at the sight of %s.	Ihr krümmt Euch beim Anblick von %s verängstigt zusammen.	Vous vous recroquevillez de peur en voyant %s.
+141	%s cowers in fear.	%s krümmt sich verängstigt zusammen.	%s se recroqueville de peur.
+142	You cower in fear.	Ihr krümmt Euch verängstigt zusammen.	Vous vous recroquevillez de peur.
+143	%s cracks his knuckles while staring at %s.	%1$s lässt seine Knöchel knacken und starrt dabei %2$s an.	%s se fait craquer les doigts en regardant fixement %s.
+144	%s cracks his knuckles while staring at you.	%s lässt seine Knöchel knacken und starrt Euch dabei an.	%s se fait craquer les doigts en vous regardant fixement.
+145	You crack your knuckles while staring at %s.	Ihr lasst Eure Knöchel knacken und starrt dabei %s an.	Vous vous faites craquer les doigts en regardant fixement %s.
+146	%s cracks his knuckles.	%s lässt seine Knöchel knacken.	%s se fait craquer les doigts.
+147	You crack your knuckles.	Ihr lasst Eure Knöchel knacken.	Vous vous faites craquer les doigts.
+148	%s cracks her knuckles while staring at %s.	%1$s lässt ihre Knöchel knacken und starrt dabei %2$s an.	%s se fait craquer les doigts en regardant fixement %s.
+149	%s cracks her knuckles while staring at you.	%s lässt ihre Knöchel knacken und starrt Euch dabei an.	%s se fait craquer les doigts en vous regardant fixement.
+150	%s cracks her knuckles.	%s lässt ihre Knöchel knacken.	%s se fait craquer les doigts.
+151	%s cringes away from %s.	%1$s zuckt ängstlich vor %2$s zusammen.	%s recule devant %s.
+152	%s cringes away from you.	%s zuckt ängstlich vor Euch zusammen.	%s recule devant vous.
+153	You cringe away from %s.	Ihr zuckt ängstlich vor %s zusammen.	Vous reculez devant %s.
+154	%s cringes in fear.	%s erschauert vor lauter Furcht.	%s recule de peur.
+155	You cringe in fear.	Ihr erschauert vor lauter Furcht.	Vous reculez de peur.
+156	%s cries on %s's shoulder.	%1$s heult sich an der Schulter von %2$s aus.	%s pleure sur l’épaule |2 %s.
+157	%s cries on your shoulder.	%s heult sich an Eurer Schulter aus.	%s pleure sur votre épaule.
+158	You cry on %s's shoulder.	Ihr heult Euch an der Schulter von %s aus.	Vous pleurez sur l’épaule |2 %s.
+159	%s cries.	%s heult.	%s pleure.
+160	You cry.	Ihr heult.	Vous pleurez.
+161	%s is curious what %s is up to.	%1$s wüsste zu gern, was %2$s vorhat.	%s veut savoir ce que %s va faire.
+162	%s is curious what you are up to.	%s wüsste zu gern, was Ihr vorhabt.	%s veut savoir ce que vous allez faire.
+163	You are curious what %s is up to.	Ihr wüsstet zu gern, was %s vorhat.	Vous voulez savoir ce que %s va faire.
+164	%s expresses his curiosity to everyone.	%s zeigt allen, wie neugierig er ist.	%s fait part à tout le monde de sa curiosité.
+165	You express your curiosity to those around you.	Ihr bringt Eure Neugier allen gegenüber zum Ausdruck.	Vous faites état de votre curiosité autour de vous.
+166	%s expresses her curiosity to everyone.	%s zeigt allen, wie neugierig sie ist.	%s fait part à tout le monde de sa curiosité.
+167	%s curtsies before %s.	%1$s macht einen Knicks vor %2$s.	%s fait une révérence devant %s.
+168	%s curtsies before you.	%s macht einen Knicks vor Euch.	%s vous fait une révérence.
+169	You curtsey before %s.	Ihr macht einen Knicks vor %s.	Vous faites une révérence à %s.
+170	%s curtsies.	%s macht einen Knicks.	%s fait une révérence.
+171	You curtsey.	Ihr macht einen Knicks.	Vous faites la révérence.
+172	%s dances with %s.	%1$s tanzt mit %2$s.	%s danse avec %s.
+173	%s dances with you.	%s tanzt mit Euch.	%s danse avec vous.
+174	You dance with %s.	Ihr tanzt mit %s.	Vous dansez avec %s.
+175	%s bursts into dance.	%s fängt spontan zu tanzen an.	%s se met à danser.
+176	You burst into dance.	Ihr fangt spontan zu tanzen an.	Vous vous mettez à danser.
+177	%s raises a drink to %s.  Cheers!	%1$s erhebt sein Glas auf %2$s. Prost!	%s trinque à la santé |2 %s. Chin-chin !
+178	%s raises a drink to you.  Cheers!	%s erhebt das Glas auf Euch. Prost!	%s lève son verre à votre santé.  Chin-chin !
+179	You raise a drink to %s.  Cheers!	Ihr erhebt Euer Glas auf %s. Prost!	Vous levez votre verre à la santé |2 %s. Chin-chin !
+180	%s raises a drink in the air before chugging it down.  Cheers!	%s erhebt das Glas zum Gruß, bevor er es leert. Prost!	%s porte un toast avant de vider son verre.  Chin-chin !
+181	You raise a drink in the air before chugging it down.  Cheers!	Ihr erhebt das Glas zum Gruß, bevor Ihr es leert. Prost!	Vous portez un toast avant de vider votre verre.  Chin-chin !
+182	%s looks at %s and begins to drool.	%1$s sieht %2$s an und fängt an zu sabbern.	%s regarde %s et commence à baver.
+183	%s looks at you and begins to drool.	%s sieht Euch an und fängt an zu sabbern.	%s vous regarde et commence à baver.
+184	You look at %s and begin to drool.	Ihr seht %s an und fangt an zu sabbern.	Vous regardez %s et vous vous mettez à baver.
+185	A tendril of drool runs down %s's lip.	Der Sabberfaden läuft %s aus dem Mund.	Un filet de bave coule des lèvres |2 %s.
+186	A tendril of drool runs down your lip.	Ein Sabberfaden läuft Euch aus dem Mund.	Un filet de bave coule de vos lèvres.
+187	%s begins to eat in front of %s.	%1$s fängt vor %2$s zu essen an.	%s commence à manger devant %s.
+188	%s begins to eat rations in front of you.	%s fängt vor Euch an, Rationen zu essen.	%s commence à manger des rations devant vous.
+189	You begin to eat in front of %s.	Ihr fangt vor %s zu essen an.	Vous commencez à manger devant %s.
+190	%s begins to eat.	%s fängt zu essen an.	%s commence à manger.
+191	You begin to eat.	Ihr fangt an zu essen.	Vous commencez à manger.
+192	%s eyes %s up and down.	%1$s mustert %2$s von oben bis unten.	%s regarde %s de haut en bas.
+193	%s eyes you up and down.	%s mustert Euch von oben bis unten.	%s vous regarde de haut en bas.
+194	You eye %s up and down.	Ihr mustert %s von oben bis unten.	Vous regardez %s de haut en bas.
+195	%s looks at you with crossed eyes.	%s schielt Euch an.	%s vous regarde en louchant.
+196	You cross your eyes.	Ihr schielt.	Vous louchez.
+197	%s brushes up against %s and farts loudly.	%1$s stellt sich neben %2$s und lässt einen lauten Furz entweichen.	%s se frotte contre %s et pète bruyamment.
+198	%s brushes up against you and farts loudly.	%s stellt sich neben Euch und lässt einen lauten Furz entweichen.	%s se frotte contre vous et pète bruyamment.
+199	You brush up against %s and fart loudly.	Ihr stellt Euch neben %s und lasst einen lauten Furz entweichen.	Vous vous frottez contre %s et vous pétez bruyamment.
+200	%s farts loudly.  Whew...what stinks?	%s lässt einen lauten Furz entweichen. Igitt, was stinkt hier nur so?	%s pète bruyamment.  Pouah… C’est quoi cette odeur ?
+201	You fart loudly.  Whew...what stinks?	Ihr lasst einen lauten Furz entweichen. Igitt, was stinkt hier nur so?	Vous pétez bruyamment.  Pouah… C’est quoi cette odeur ?
+202	%s fidgets impatiently while waiting for %s.	%1$s zappelt beim Warten auf %2$s nervös herum.	%s remue impatiemment en attendant %s.
+203	%s fidgets impatiently while waiting for you.	%s zappelt beim Warten auf Euch nervös herum.	%s remue impatiemment en vous attendant.
+204	You fidget impatiently while waiting for %s.	Ihr zappelt beim Warten auf %s nervös herum.	Vous remuez impatiemment en attendant %s.
+205	%s fidgets.	%s zappelt herum.	%s remue impatiemment.
+206	You fidget.	Ihr zappelt herum.	Vous remuez impatiemment.
+207	%s flexes at %s.  Oooooh so strong!	%1$s lässt %2$s gegenüber die Muskeln spielen. Oh, echt stark!	%s bande ses muscles devant %s. Oooooh quelle force !
+208	%s flexes at you.  Oooooh so strong!	%s lässt Euch gegenüber die Muskeln spielen. Oh, echt stark!	%s vous montre ses muscles...  Ouh la la, quelle force !
+209	You flex at %s.  Oooooh so strong!	Ihr lasst %s gegenüber Eure Muskeln spielen. Oh, echt stark!	Vous montrez vos muscles à %s. Ouh la la, quelle force !
+210	%s flexes his muscles.  Oooooh so strong!	%s lässt seine Muskeln spielen. Oh, echt stark!	%s bande ses muscles. Oooooh quelle force !
+211	You flex your muscles.  Oooooh so strong!	Ihr lasst Eure Muskeln spielen. Oh, echt stark!	Vous bandez vos muscles. Oooooh quelle force !
+212	%s flexes her muscles.  Oooooh so strong!	%s lässt ihre Muskeln spielen. Oh, echt stark!	%s montre ses muscles.  Ouh la la, quelle force !
+213	%s frowns with disappointment at %s.	%1$s ist enttäuscht und zeigt es %2$s durch ein Stirnrunzeln.	%s regarde %s en fronçant les sourcils.
+214	%s frowns with disappointment at you.	%s ist enttäuscht und zeigt es Euch durch ein Stirnrunzeln.	%s vous regarde en fronçant les sourcils.
+215	You frown with disappointment at %s.	Ihr seid enttäuscht und zeigt es %s durch ein Stirnrunzeln.	Vous froncez les sourcils à %s.
+216	%s frowns.	%s runzelt die Stirn.	%s fronce les sourcils.
+217	You frown.	Ihr runzelt die Stirn.	Vous froncez les sourcils.
+218	%s gasps at %s.	%1$s keucht %2$s an.	%s regarde %s en suffoquant.
+219	%s gasps at you.	%s keucht Euch an.	%s vous regarde en suffoquant.
+220	You gasp at %s.	Ihr keucht %s an.	Vous regardez %s en suffoquant.
+221	%s gasps.	%s schnappt nach Luft.	%s suffoque.
+222	You gasp.	Ihr schnappt nach Luft.	Vous suffoquez.
+223	%s gazes eagerly at %s.	%1$s starrt %2$s begierig an.	%s regarde fixement %s.
+224	%s gazes eagerly at you.	%s starrt Euch begierig an.	%s vous regarde fixement.
+225	You gaze eagerly at %s.	Ihr starrt %s begierig an.	Vous regardez passionnément en direction |2 %s.
+226	%s gazes off into the distance.	%s starrt in die Ferne.	%s regarde dans le vide.
+227	You gaze off into the distance.	Ihr starrt in die Ferne.	Vous regardez fixement au loin.
+228	%s giggles at %s.	%1$s kichert %2$s an.	%s rit en regardant %s.
+229	%s giggles at you.	%s kichert Euch an.	%s vous regarde en riant.
+230	You giggle at %s.	Ihr kichert %s an.	Vous regardez %s en riant.
+231	%s giggles.	%s kichert.	%s rigole.
+232	You giggle.	Ihr kichert.	Vous rigolez.
+233	%s glares angrily at %s.	%1$s starrt %2$s wütend an.	%s lance un regard furieux à %s.
+234	%s glares angrily at you.	%s starrt Euch wütend an.	%s vous lance un regard furieux.
+235	You glare angrily at %s.	Ihr starrt %s wütend an.	Vous lancez un regard furieux à %s.
+236	%s glares angrily.	%s schaut wütend drein.	%s a un regard furieux.
+237	You glare angrily.	Ihr schaut wütend drein.	Vous avez un regard furieux.
+238	%s gloats over %s's misfortune.	%1$s freut sich hämisch über das Unglück von %2$s.	La malchance de %2$s fait jubiler %1$s.
+239	%s gloats over your misfortune.	%s freut sich hämisch über Euer Unglück.	Votre malchance fait jubiler %s.
+240	You gloat over %s's misfortune.	Ihr freut Euch hämisch am Unglück von %s.	La malchance |2 %s vous fait jubiler.
+241	%s gloats over everyone's misfortune.	%s freut sich hämisch über das Unglück aller.	La malchance des autres fait jubiler %s.
+242	You gloat over everyone's misfortune.	Ihr erfreut Euch hämisch am Unglück aller.	La malchance des autres vous fait jubiler.
+243	%s greets %s warmly.	%1$s begrüßt %2$s herzlich.	%s salue chaleureusement %s.
+244	%s greets you warmly.	%s begrüßt Euch herzlich.	%s vous accueille chaleureusement.
+245	You greet %s warmly.	Ihr begrüßt %s herzlich.	Vous accueillez %s chaleureusement.
+246	%s greets everyone warmly.	%s begrüßt alle herzlich.	%s salue tout le monde chaleureusement !
+247	You greet everyone warmly.	Ihr begrüßt alle herzlich.	Vous accueillez tout le monde chaleureusement.
+248	%s grins wickedly at %s.	%1$s grinst %2$s böse an.	%s sourit méchamment à %s.
+249	%s grins at you wickedly.	%s grinst Euch böse an.	%s vous sourit méchamment.
+250	You grin wickedly at %s.	Ihr grinst %s böse an.	Vous souriez méchamment à %s.
+251	%s grins wickedly.	%s grinst böse.	%s sourit méchamment.
+252	You grin wickedly.	Ihr grinst böse.	Vous souriez méchamment.
+253	%s looks at %s and groans.	%1$s sieht %2$s an und stöhnt.	%s regarde %s en grognant.
+254	%s looks at you and groans.	%s sieht Euch an und stöhnt.	%s vous regarde en grognant.
+255	You look at %s and groan.	Ihr seht %s an und stöhnt.	Vous regardez %s en grognant.
+256	%s begins to groan.	%s fängt an zu stöhnen.	%s commence à grogner.
+257	You begin to groan.	Ihr fangt an zu stöhnen.	Vous commencez à grogner.
+258	%s grovels before %s like a subservient peon.	%1$s kriecht vor %2$s wie ein unterwürfiger Diener.	%s rampe devant %s comme un péon servile.
+259	%s grovels before you like a subservient peon.	%s kriecht vor Euch wie ein unterwürfiger Diener.	%s rampe devant vous comme un péon servile.
+260	You grovel before %s like a subservient peon.	Ihr kriecht vor %s wie ein unterwürfiger Diener.	Vous rampez devant %s comme un péon servile.
+261	%s grovels on the ground, wallowing in subservience.	%s kriecht vor lauter Unterwürfigkeit auf dem Boden.	%s rampe par terre, en se complaisant dans la servilité.
+262	You grovel on the ground, wallowing in subservience.	Ihr kriecht vor lauter Unterwürfigkeit auf dem Boden.	Vous rampez par terre, en vous complaisant dans la servilité.
+263	%s takes one look at %s and lets out a guffaw!	%1$s wirft nur einen Blick auf %2$s und bricht in schallendes Gelächter aus.	%s regarde %s et éclate de rire !
+264	%s takes one look at you and lets out a guffaw!	%s wirft nur einen Blick auf Euch und bricht in schallendes Gelächter aus.	%s vous regarde et éclate de rire !
+265	You take one look at %s and let out a guffaw!	Ihr werft nur einen Blick auf %s und brecht in schallendes Gelächter aus.	Vous regardez %s et vous éclatez de rire !
+266	%s lets out a boisterous guffaw!	%s bricht in schallendes Gelächter aus.	%s éclate de rire bruyamment !
+267	You let out a boisterous guffaw!	Ihr brecht in schallendes Gelächter aus.	Vous éclatez de rire bruyamment !
+268	%s hails %s.	%1$s grüßt %2$s.	%s salue %s.
+269	%s hails you.	%s grüßt Euch.	%s vous salue.
+270	You hail %s.	Ihr grüßt %s.	Vous saluez %s.
+271	%s hails everyone around him.	%s grüßt alle um sich herum.	%s salue tout le monde autour de lui.
+272	You hail those around you.	Ihr grüßt alle um Euch herum.	Vous saluez autour de vous.
+273	%s hails everyone around her.	%s grüßt alle um sich herum.	%s salue tout le monde autour d’elle.
+274	%s is very happy with %s!	%1$s ist sehr glücklich mit %2$s!	%s est très content |2 %s !
+275	%s is very happy with you!	%s ist sehr glücklich mit Euch!	%s est très content de vous.
+276	You are very happy with %s!	Ihr seid sehr glücklich mit %s!	Vous êtes très content |2 %s.
+277	%s is filled with happiness!	%s ist von Glück erfüllt!	%s est enchanté !
+278	You are filled with happiness!	Ihr seid von Glück erfüllt!	Vous êtes enchanté !
+279	%s greets %s with a hearty hello!	%1$s begrüßt %2$s mit einem herzlichen Hallo!	%s salue %s chaleureusement !
+280	%s greets you with a hearty hello!	%s begrüßt Euch mit einem herzlichen Hallo!	%s vous salue chaleureusement !
+281	You greet %s with a hearty hello!	Ihr begrüßt %s mit einem herzlichen Hallo!	Vous saluez %s chaleureusement !
+282	%s greets everyone with a hearty hello!	%s begrüßt alle mit einem herzlichen Hallo!	%s salue tout le monde chaleureusement !
+283	You greet everyone with a hearty hello!	Ihr begrüßt alle mit einem herzlichen Hallo!	Vous saluez tout le monde chaleureusement !
+284	%s hugs %s.	%1$s umarmt %2$s.	%s serre %s dans ses bras.
+285	%s hugs you.	%s umarmt Euch.	%s vous serre dans ses bras.
+286	You hug %s.	Ihr umarmt %s.	Vous serrez %s dans vos bras.
+287	%s needs a hug!	%s muss in den Arm genommen werden!	%s veut être serré dans les bras.
+288	You need a hug!	Ihr müsst in den Arm genommen werden!	Vous voulez qu’on vous serre dans les bras !
+289	%s is hungry.  Maybe %s has some food...	%1$s hat Hunger. Vielleicht hat %2$s ja etwas zu essen...	%s a faim. %s a peut-être quelque chose à manger…
+290	%s is hungry.  Maybe you have some food...	%s hat Hunger. Vielleicht habt Ihr ja etwas zu essen...	%s a faim. Vous avez peut-être quelque chose à manger…
+291	You are hungry.  Maybe %s has some food...	Ihr habt Hunger. Vielleicht hat %s ja etwas zu essen...	Vous avez faim. %s a peut-être quelque chose à manger…
+292	%s is hungry!	%s hat Hunger!	%s a faim !
+293	You are hungry!	Ihr habt Hunger!	Vous avez faim !
+294	%s blows %s a kiss.	%1$s wirft %2$s einen Kuss zu.	%s envoie un baiser à %s.
+295	%s blows you a kiss.	%s haucht Euch einen Kuss zu.	%s vous envoie un baiser.
+296	You blow a kiss to %s.	Ihr haucht %s einen Kuss zu.	Vous envoyez un baiser à %s.
+297	%s blows a kiss into the wind.	%s haucht einen Kuss in die Luft.	%s envoie un baiser.
+298	You blow a kiss into the wind.	Ihr haucht einen Kuss in die Luft.	Vous envoyez un baiser dans le vent.
+299	%s kneels before %s.	%1$s kniet vor %2$s.	%s se met à genoux devant %s.
+300	%s kneels before you.	%s kniet vor Euch.	%s se met à genoux devant vous.
+301	You kneel before %s.	Ihr kniet vor %s.	Vous vous mettez à genoux devant %s.
+302	%s kneels down.	%s kniet nieder.	%s se met à genoux.
+303	You kneel down.	Ihr kniet nieder.	Vous vous mettez à genoux.
+305	%s laughs at you.	%s lacht Euch aus.	%s se moque de vous.
+306	You laugh at %s.	Ihr lacht %s aus.	Vous vous moquez |2 %s.
+307	%s laughs.	%s lacht.	%s rit.
+308	You laugh.	Ihr lacht.	Vous riez.
+309	%s lies down before %s.	%1$s legt sich vor %2$s nieder.	%s se couche par terre devant %s.
+310	%s lies down before you.	%s legt sich vor Euch nieder.	%s se couche par terre devant vous.
+311	You lie down before %s.	Ihr legt Euch vor %s nieder.	Vous vous couchez devant %s.
+312	%s lies down.	%s legt sich nieder.	%s se couche par terre.
+313	You lie down.	Ihr legt Euch nieder.	Vous vous couchez.
+314	%s massages %s's shoulders.	%1$s massiert die Schultern von %2$s.	%s masse les épaules |2 %s.
+315	%s massages your shoulders.	%s massiert Eure Schultern.	%s vous masse les épaules.
+316	You massage %s's shoulders.	Ihr massiert die Schultern von %s.	Vous massez les épaules |2 %s.
+317	%s needs a massage!	%s braucht eine Massage!	%s veut un massage !
+318	You need a massage!	Ihr braucht eine Massage!	Vous voulez un massage !
+319	%s moans suggestively at %s.	%1$s stöhnt %2$s vielsagend an.	%s regarde %s en gémissant de façon suggestive.
+320	%s moans suggestively at you.	%s stöhnt Euch vielsagend an.	%s vous regarde en gémissant de façon suggestive.
+321	You moan suggestively at %s.	Ihr stöhnt %s vielsagend an.	Vous regardez %s en gémissant de façon suggestive.
+322	%s moans suggestively.	%s stöhnt vielsagend.	%s gémit de façon suggestive.
+323	You moan suggestively.	Ihr stöhnt vielsagend.	Vous gémissez de façon suggestive.
+324	%s drops his trousers and moons %s.	%1$s lässt die Hose runter und zeigt %2$s das blanke Hinterteil.	%s baisse son pantalon et montre ses fesses à %s.
+325	%s drops his trousers and moons you.	%s lässt die Hose runter und zeigt Euch das blanke Hinterteil.	%s baisse son pantalon et vous montre ses fesses.
+326	You drop your trousers and moon %s.	Ihr lasst die Hose runter und zeigt %s das blanke Hinterteil.	Vous baissez votre pantalon et montrez vos fesses à %s.
+327	%s drops his trousers and moons everyone.	%s lässt die Hose runter und zeigt allen das blanke Hinterteil.	%s baisse son pantalon et montre ses fesses à tout le monde.
+328	You drop your trousers and moon everyone.	Ihr lasst die Hose runter und zeigt allen das blanke Hinterteil.	Vous baissez votre pantalon et montrez vos fesses à tout le monde.
+329	%s drops her trousers and moons %s.	%1$s lässt die Hose runter und zeigt %2$s das blanke Hinterteil.	%s baisse son pantalon et montre ses fesses à %s.
+330	%s drops her trousers and moons you.	%s lässt die Hose runter und zeigt Euch das blanke Hinterteil.	%s baisse son pantalon et vous montre ses fesses.
+331	%s drops her trousers and moons everyone.	%s lässt die Hose runter und zeigt allen das blanke Hinterteil.	%s baisse son pantalon et montre ses fesses à tout le monde.
+332	In quiet contemplation, %s mourns the death of %s.	In stillem Nachdenken versunken betrauert %1$s den Tod von %2$s.	Plongé dans ses pensées, %s pleure la mort |2 %s.
+333	In quiet contemplation, %s mourns your death.	In stillem Nachdenken versunken betrauert %s Euren Tod.	Plongé dans ses pensées, %s pleure votre mort.
+334	In quiet contemplation, you mourn the death of %s.	In stillem Nachdenken versunken betrauert Ihr den Tod von %s.	Plongé dans vos pensées, vous pleurez la mort |2 %s.
+335	In quiet contemplation, %s mourns the loss of the dead.	In stillem Nachdenken versunken betrauert %s die Toten.	Plongé dans ses pensées, %s pleure les morts.
+336	In quiet contemplation, you mourn the loss of the dead.	In stillem Nachdenken versunken betrauert Ihr die Toten.	Plongé dans vos pensées, vous pleurez les morts.
+337	%s tells %s NO.  Not going to happen.	%1$s sagt NEIN zu %2$s. Auf keinen Fall.	%s dit NON à %s. Pas question.
+338	%s tells you NO.  Not going to happen.	%s sagt NEIN zu Euch. Auf keinen Fall.	%s vous dit NON. Pas question.
+339	You tell %s NO.  Not going to happen.	Ihr sagt NEIN zu %s. Auf keinen Fall.	Vous dites NON à %s. Pas question.
+340	%s clearly states, NO.	%s sagt deutlich NEIN.	%s le dit clairement, NON.
+341	You clearly state, NO.	Ihr sagt deutlich: NEIN.	Vous affirmez clairement, NON.
+342	%s nods at %s.	%1$s nickt %2$s zu.	%s fait un signe de la tête affirmatif à %s.
+343	%s nods at you.	%s nickt Euch zu.	%s vous regarde en acquiesçant.
+344	You nod at %s.	Ihr nickt %s zu.	Vous regardez %s en acquiesçant.
+345	%s nods.	%s nickt.	%s acquiesce.
+346	You nod.	Ihr nickt.	Vous acquiescez.
+347	%s picks his nose and shows it to %s.	%1$s popelt in der Nase und zeigt %2$s seine Ausbeute.	%s se cure le nez et fait voir à %s.
+348	%s picks his nose and shows it to you.	%s popelt in der Nase und zeigt Euch seine Ausbeute.	%s se cure le nez et vous fait voir.
+349	You pick your nose and show it to %s.	Ihr popelt in der Nase und zeigt %s Eure Ausbeute.	Vous vous curez le nez et vous faites voir à %s.
+350	%s passes the time with a finger deep in one nostril.	%s vertreibt sich die Zeit mit ausgiebigem Nasepopeln.	%s a toujours un doigt dans le nez.
+351	With a finger deep in one nostril, you pass the time.	Ihr vertreibt Euch die Zeit mit ausgiebigem Nasepopeln.	Vous avez toujours un doigt dans le nez.
+352	%s picks her nose and shows it to %s.	%1$s popelt in der Nase und zeigt %2$s ihre Ausbeute.	%s se cure le nez et fait voir à %s.
+353	%s picks her nose and shows it to you.	%s popelt in der Nase und zeigt Euch ihre Ausbeute.	%s se cure le nez et vous fait voir.
+354	%s takes one look at %s and panics.	%1$s wirft einen Blick auf %2$s und bricht in Panik aus.	%s regarde %s et prend peur.
+355	%s takes one look at you and panics.	%s wirft einen Blick auf Euch und bricht in Panik aus.	%s vous regarde et prend peur.
+356	You take one look at %s and panic.	Ihr werft einen Blick auf %s und brecht in Panik aus.	Vous regardez %s et vous prenez peur.
+357	%s runs around in a frenzied state of panic.	%s rennt voller Panik in der Gegend herum.	%s court hystériquement dans tous les sens.
+358	You run around in a frenzied state of panic.	Ihr rennt voller Panik in der Gegend herum.	Vous courez hystériquement dans tous les sens.
+359	%s peers at %s searchingly.	%1$s starrt %2$s forschend an.	%s regarde %s d’un air inquisiteur.
+360	%s peers at you searchingly.	%s starrt Euch forschend an.	%s vous regarde d’un air inquisiteur.
+361	You peer at %s searchingly.	Ihr starrt %s forschend an.	Vous regardez %s d’un air inquisiteur.
+362	%s peers around, searchingly.	%s blickt forschend in der Gegend herum.	%s regarde autour de lui d’un air inquisiteur.
+363	You peer around, searchingly.	Ihr blickt forschend in der Gegend herum.	Vous regardez autour de vous d’un air inquisiteur.
+364	%s pleads with %s.	%1$s fleht %2$s an.	%s implore %s.
+365	%s pleads with you.	%s fleht Euch an.	%s vous implore.
+366	You plead with %s.	Ihr fleht %s an.	Vous implorez %s.
+367	%s drops to his knees and pleads in desperation.	%s fällt auf die Knie und fleht verzweifelt.	%s se met à genoux et implore désespérément.
+368	You drop to your knees and plead in desperation.	Ihr fallt auf die Knie und fleht verzweifelt.	Vous vous mettez à genoux et implorez désespérément.
+369	%s drops to her knees and plead in desperation.	%s fällt auf die Knie und fleht verzweifelt.	%s se met à genoux et implore désespérément.
+370	%s points at %s.	%1$s zeigt auf %2$s.	%s montre %s du doigt.
+371	%s points at you.	%s zeigt auf Euch.	%s vous pointe du doigt.
+372	You point at %s.	Ihr zeigt auf %s.	Vous pointez du doigt en direction |2 %s.
+373	%s points over yonder.	%s zeigt dort drüben hin.	%s désigne un endroit éloigné.
+374	You point over yonder.	Ihr zeigt dort drüben hin.	Vous pointez du doigt l’horizon.
+375	%s pokes %s.  Hey!	%2$s wird von %1$s geknufft. He!	%s donne une tape à %s. Hé !
+376	%s pokes you.  Hey!	%s knufft Euch. He!	%s vous donne une tape.  Hé !
+377	You poke %s.  Hey!	%s wird von Euch geknufft. He!	Vous donnez une tape à %s. Hé !
+378	%s pokes his belly and giggles.	%s knufft sich in den Bauch und kichert.	%s se tape le ventre et rigole.
+379	You poke your belly and giggle.	Ihr knufft Euch in den Bauch und kichert.	Vous vous tapez le ventre et rigolez.
+380	%s pokes her belly and giggles.	%s knufft sich in den Bauch und kichert.	%s se tape le ventre et rigole.
+381	%s says a prayer for %s.	%1$s spricht ein Gebet für %2$s.	%s dit une prière pour %s.
+382	%s says a prayer for you.	%s spricht ein Gebet für Euch.	%s dit une prière pour vous.
+383	You say a prayer for %s.	Ihr sprecht ein Gebet für %s.	Vous dites une prière pour %s.
+384	%s prays to the Gods.	%s betet zu den Göttern.	%s prie les dieux.
+385	You pray to the Gods.	Ihr betet zu den Göttern.	Vous priez les dieux.
+386	%s roars with bestial vigor at %s.  So fierce!	%1$s brüllt %2$s wie ein wildes Tier an. Wie furchterregend!	%s rugit bestialement en direction |2 %s. Quelle férocité !
+387	%s roars with bestial vigor at you.  So fierce!	%s brüllt Euch wie ein wildes Tier an. Wie furchterregend!	%s vous hurle dessus.  Quelle violence !
+388	You roar with bestial vigor at %s.  So fierce!	Ihr brüllt %s wie ein wildes Tier an. Wie furchterregend!	Vous hurlez sur %s. Quelle violence !
+389	%s roars with bestial vigor.  So fierce!	%s brüllt wie ein wildes Tier. Wie furchterregend!	%s rugit bestialement. Quelle férocité !
+390	You roar with bestial vigor.  So fierce!	Ihr brüllt wie ein wildes Tier. Wie furchterregend!	Vous rugissez bestialement. Quelle férocité !
+391	%s rolls on the floor laughing at %s.	%1$s lacht %2$s aus und wälzt sich dabei vor Vergnügen auf dem Boden.	%s roule au sol en se moquant |2 %s.
+392	%s rolls on the floor laughing at you.	%s lacht Euch aus und wälzt sich dabei vor Vergnügen auf dem Boden.	%s se roule au sol en se moquant de vous.
+393	You roll on the floor laughing at %s.	Ihr lacht %s aus und wälzt Euch dabei vor Vernügen auf dem Boden.	Vous vous roulez au sol en vous moquant |2 %s.
+394	%s rolls on the floor laughing.	%s wälzt sich vor Lachen auf dem Boden.	%s se roule au sol en riant.
+395	You roll on the floor laughing.	Ihr wälzt Euch vor Lachen auf dem Boden.	Vous vous roulez au sol en riant.
+396	%s makes a rude gesture at %s.	%1$s zeigt %2$s eine unflätige Geste.	%s fait un geste grossier à %s.
+397	%s makes a rude gesture at you.	%s macht Euch gegenüber eine unflätige Geste.	%s vous fait un geste grossier.
+398	You make a rude gesture at %s.	Ihr zeigt %s eine unflätige Geste.	Vous faites un geste grossier à %s.
+399	%s makes a rude gesture.	%s macht eine unflätige Geste.	%s fait un geste grossier.
+400	You make a rude gesture.	Ihr macht eine unflätige Geste.	Vous faites un geste grossier.
+401	%s salutes %s with respect.	%1$s grüßt %2$s voller Respekt.	%s salue %s avec respect.
+402	%s salutes you with respect.	%s grüßt Euch voller Respekt.	%s salue avec respect.
+830	%s feels the love.	%s spürt die Liebe.	%s sait qu’on l’aime.
+403	You salute %s with respect.	Ihr grüßt %s voller Respekt.	Vous saluez %s respectueusement.
+404	%s stands at attention and salutes.	%s steht stramm und grüßt.	%s est au garde-à-vous et salue.
+405	You stand at attention and salute.	Ihr steht stramm und grüßt.	Vous êtes au garde-à-vous et saluez.
+406	%s scratches %s.  How catty!	%1$s kratzt %2$s. Wie unerwartet!	%s griffe %s. Comme chien et chat !
+407	%s scratches you.  How catty!	%s kratzt Euch. Wie unerwartet!	%s vous griffe.  Comme chien et chat !
+408	You scratch %s.  How catty!	Ihr kratzt %s. Wie unerwartet!	Vous griffez %s. Comme chien et chat !
+409	%s scratches himself.  Ah, much better!	%s kratzt sich. Ah, das ist besser!	%s se gratte.  Ah, beaucoup mieux !
+410	You scratch yourself.  Ah, much better!	Ihr kratzt Euch. Ah, das ist besser!	Vous vous grattez.  Ah, beaucoup mieux !
+411	%s scratches herself.  Ah, much better!	%s kratzt sich. Ah, das ist besser!	%s se gratte.  Ah, beaucoup mieux !
+412	%s thinks %s is a sexy devil.	%1$s denkt, dass %2$s total sexy ist.	%s trouve %s très sexy.
+413	%s thinks you are a sexy devil.	%s denkt, dass Ihr total sexy seid.	%s vous trouve très sexy.
+414	You think %s is a sexy devil.	Ihr denkt, dass %s total sexy ist.	Vous trouvez %s très sexy.
+415	%s is too sexy for his tunic...so sexy it hurts.	%s ist einfach zu sexy.	%s est vraiment trop sexy… sexy à mourir.
+416	You're too sexy for your tunic...so sexy it hurts.	Ihr seid einfach zu sexy.	Vous êtes vraiment trop sexy… sexy à mourir.
+417	%s is too sexy for her tunic...so sexy it hurts.	%s ist einfach zu sexy.	%s est vraiment trop sexy… sexy à mourir.
+418	%s shakes his rear at %s.	%1$s zeigt %2$s seinen Hintern.	%s remue son derrière devant %s.
+419	%s shakes his rear at you.	%s zeigt Euch seinen Hintern.	%s remue son derrière devant vous.
+420	You shake your rear at %s.	Ihr zeigt %s Euren Hintern.	Vous remuez votre derrière devant %s.
+421	%s shakes his rear.	%s wackelt mit seinem Hintern.	%s remue son derrière.
+422	You shake your rear.	Ihr wackelt mit Eurem Hintern.	Vous remuez votre derrière.
+423	%s shakes her rear at %s.	%1$s zeigt %2$s ihren Hintern.	%s remue son derrière devant %s.
+424	%s shakes her rear at you.	%s zeigt Euch ihren Hintern.	%s remue son derrière devant vous.
+425	%s shakes her rear.	%s wackelt mit ihrem Hintern.	%s remue son derrière.
+426	%s shouts at %s.	%1$s schreit %2$s an.	%s crie sur %s.
+427	%s shouts at you.	%s schreit Euch an.	%s vous crie dessus.
+428	You shout at %s.	Ihr schreit %s an.	Vous criez sur %s.
+429	%s shouts.	%s schreit.	%s crie.
+430	You shout.	Ihr schreit.	Vous criez.
+431	%s shrugs at %s.  Who knows?	%1$s zeigt %2$s ein Achselzucken. Wer weiß?	%s regarde %s en haussant les épaules. Qui sait ?
+432	%s shrugs at you.  Who knows?	%s zeigt Euch ein Achselzucken. Wer weiß?	%s vous regarde en haussant les épaules.  Qui sait ?
+433	You shrug at %s.  Who knows?	Ihr zeigt %s ein Achselzucken. Wer weiß?	Vous regardez %s en haussant les épaules. Qui sait ?
+434	%s shrugs.  Who knows?	%s zuckt mit den Achseln. Wer weiß?	%s hausse les épaules. Qui sait ?
+435	You shrug.  Who knows?	Ihr zuckt mit den Achseln. Wer weiß?	Vous haussez les épaules.  Qui sait ?
+436	%s smiles shyly at %s.	%1$s lächelt %2$s schüchtern an.	%s sourit timidement à %s.
+437	%s smiles shyly at you.	%s lächelt Euch schüchtern an.	%s vous sourit timidement.
+438	You smile shyly at %s.	Ihr lächelt %s schüchtern an.	Vous souriez timidement à %s.
+439	%s smiles shyly.	%s lächelt schüchtern!	%s sourit timidement.
+440	You smile shyly.	Ihr lächelt schüchtern.	Vous souriez timidement.
+441	%s sighs at %s.	%1$s schmachtet %2$s an.	%s regarde %s en soupirant.
+442	%s sighs at you.	%s schmachtet Euch an.	%s vous regarde en soupirant.
+443	You sigh at %s.	Ihr schmachtet %s an.	Vous regardez %s en soupirant.
+444	%s lets out a long, drawn-out sigh.	%s entfährt ein langer, tiefer Seufzer.	%s laisse échapper un soupir interminable.
+445	You let out a long, drawn-out sigh.	Euch entfährt ein langer, tiefer Seufzer.	Vous laissez échapper un soupir interminable.
+448	%s falls asleep. Zzzzzzz.	%s schläft ein. Zzzzzzz.	%s s’endort. Zzzzzzz.
+449	You fall asleep.  Zzzzzzz.	Ihr schlaft ein. Zzzzzzz.	Vous vous endormez.  Zzzzzzz.
+450	%s bares his teeth and snarls at %s.	%1$s zeigt seine Zähne und knurrt %2$s an.	%s montre les dents et regarde %s en grognant.
+451	%s bares his teeth and snarls at you.	%s zeigt seine Zähne und knurrt Euch an.	%s montre les dents et vous regarde en grognant.
+452	You bare your teeth and snarl at %s.	Ihr zeigt Eure Zähne und knurrt %s an.	Vous montrez les dents et regardez %s en grognant.
+453	%s bares his teeth and snarls.	%s zeigt seine Zähne und knurrt.	%s montre les dents et grogne.
+454	You bare your teeth and snarl.	Ihr zeigt Eure Zähne und knurrt.	Vous montrez les dents et grognez.
+455	%s bares her teeth and snarls at %s.	%1$s zeigt ihre Zähne und knurrt %2$s an.	%s montre les dents et regarde %s en grognant.
+456	%s bares her teeth and snarls at you.	%s zeigt ihre Zähne und knurrt Euch an.	%s montre les dents et vous regarde en grognant.
+457	%s bares her teeth and snarls.	%s zeigt ihre Zähne und knurrt.	%s montre les dents et grogne.
+458	%s spits on the ground.	%s spuckt auf den Boden.	%s crache par terre.
+459	%s spits on the ground.	%s spuckt auf den Boden.	%s crache par terre.
+460	You spit on the ground.	Ihr spuckt auf den Boden.	Vous crachez par terre.
+461	%s spits on the ground.	%s spuckt auf den Boden.	%s crache par terre.
+462	You spit on the ground.	Ihr spuckt auf den Boden.	Vous crachez par terre.
+463	%s stares %s down.	%1$s stiert %2$s an.	%s fait baisser les yeux à %s.
+464	%s stares you down.	%s stiert Euch an.	%s vous fait baisser les yeux.
+465	You stare %s down.	Ihr stiert %s an.	Vous faites baisser les yeux à %s.
+466	%s stares off into the distance.	%s starrt in die Ferne.	%s regarde fixement au loin.
+467	You stare off into the distance.	Ihr starrt in die Ferne.	Vous regardez fixement au loin.
+468	%s is surprised by %s's actions.	%1$s ist von den Taten von %2$s überrascht.	%s est surpris par les agissements |2 %s.
+469	%s is surprised by your actions.	%s ist von Euren Taten überrascht.	Vos actes surprennent %s.
+470	You are surprised by %s's actions.	Ihr seid von den Taten von %s überrascht.	Vous êtes surpris par les agissements |2 %s.
+471	%s is so surprised!	%s ist total überrascht!	%s est vraiment surpris !
+472	You are so surprised!	Ihr seid echt überrascht!	Vous êtes tellement surpris !
+473	%s surrenders before %s.  Such is the agony of defeat...	%1$s ergibt sich %2$s. Niederlagen tun weh...	%s capitule devant %s. Telles sont les affres de la défaite...
+474	%s surrenders before you.  Such is the agony of defeat...	%s ergibt sich Euch. Niederlagen tun weh...	%s capitule devant vous.  Telles sont les affres de la défaite…
+475	You surrender before %s.  Such is the agony of defeat...	Ihr ergebt Euch %s. Niederlagen tun weh...	Vous capitulez devant %s. Telles sont les affres de la défaite...
+476	%s surrenders to his opponents.	%s ergibt sich seinen Gegnern.	%s se rend à ses adversaires..
+477	You surrender to your opponents.	Ihr ergebt Euch Euren Gegnern.	Vous capitulez.
+478	%s surrenders to her opponents.	%s ergibt sich ihren Gegnern.	%s capitule.
+479	%s wants to talk things over with %s.	%1$s will mit %2$s reden.	%s veut discuter avec %s.
+480	%s wants to talk things over with you.	%s will mit Euch reden.	%s veut discuter avec vous.
+481	You want to talk things over with %s.	Ihr wollt mit %s reden.	Vous voulez discuter avec %s.
+482	%s talks to himself since no one else seems interested.	%s spricht mit sich selbst, da wohl kein anderer interessiert ist.	%s parle tout seul puisque personne ne s’intéresse à lui.
+483	You talk to yourself since no one else seems interested.	Ihr sprecht mit Euch selbst, da wohl kein anderer interessiert ist.	Vous parlez tout seul puisque personne ne s’intéresse à vous.
+484	%s talks to herself since no one else seems interested.	%s spricht mit sich selbst, da wohl kein anderer interessiert ist.	%s parle toute seule puisque personne ne s’intéresse à elle.
+485	%s talks excitedly with %s.	%1$s spricht aufgeregt mit %2$s.	%s parle sur un ton animé à %s.
+486	%s talks excitedly with you.	%s spricht aufgeregt mit Euch.	%s vous parle sur un ton animé.
+487	You talk excitedly with %s.	Ihr sprecht aufgeregt mit %s.	Vous parlez sur un ton animé à %s.
+488	%s talks excitedly with everyone.	%s spricht aufgeregt mit jedem.	%s parle à quelqu’un sur un ton animé.
+489	You talk excitedly with everyone.	Ihr sprecht aufgeregt mit jedem.	Vous parlez sur un ton animé avec quelqu’un.
+490	%s questions %s.	%1$s befragt %2$s.	%s pose des questions à %s.
+491	%s questions you.	%s befragt Euch.	%s vous pose des questions.
+492	You question %s.	Ihr befragt %s.	Vous posez des questions à %s.
+493	%s wants to know the meaning of life.	%s will wissen, was der Sinn des Lebens ist.	%s veut connaître le sens de la vie.
+494	You want to know the meaning of life.	Ihr wollt wissen, was der Sinn des Lebens ist.	Vous voulez connaître le sens de la vie.
+495	%s taps his foot as he waits for %s.	%1$s klopft mit dem Fuß auf den Boden, während er auf %2$s wartet.	%s tape du pied en attendant %s.
+496	%s taps his foot as he waits for you.	%s klopft mit dem Fuß auf den Boden, während er auf Euch wartet.	%s tape du pied en vous attendant.
+497	You tap your foot as you wait for %s.	Ihr klopft mit dem Fuß auf den Boden, während Ihr auf %s wartet.	Vous tapez du pied en attendant %s.
+498	%s taps his foot.  Hurry up already!	%s klopft mit dem Fuß. Jetzt aber Tempo!	%s tape du pied.  Allez, plus vite !
+499	You tap your foot.  Hurry up already!	Ihr klopft mit dem Fuß. Jetzt aber Tempo!	Vous tapez du pied.  Allez, plus vite !
+500	%s taps her foot as she waits for %s.	%1$s klopft mit dem Fuß auf den Boden, während sie auf %2$s wartet.	%s tape du pied en attendant %s.
+501	%s taps her foot as she waits for you.	%s klopft mit dem Fuß auf den Boden, während sie auf Euch wartet.	%s tape du pied en vous attendant.
+831	You feel the love.	Ihr spürt die Liebe.	Vous ressentez de l’amour.
+502	%s taps her foot.  Hurry up already!	%s klopft mit dem Fuß. Jetzt aber Tempo!	%s tape du pied.  Allez, plus vite !
+503	%s thanks %s.	%1$s dankt %2$s.	%s remercie %s.
+504	%s thanks you.	%s dankt Euch.	%s vous remercie.
+505	You thank %s.	Ihr dankt %s.	Vous remerciez %s.
+506	%s thanks everyone.	%s dankt allen.	%s remercie quelqu’un.
+507	You thank everyone around you.	Ihr dankt allen um Euch herum.	Vous remerciez quelqu’un proche de vous.
+508	%s threatens %s with the wrath of doom.	%1$s droht %2$s mit der ewigen Verdammnis.	%s menace %s d'un sort cruel.
+509	%s threatens you with the wrath of doom.	%s droht Euch mit der ewigen Verdammnis.	%s vous menace d'un sort cruel.
+510	You threaten %s with the wrath of doom.	Ihr droht %s mit der ewigen Verdammnis.	Vous menacez %s d'un sort cruel.
+511	%s threatens everyone with the wrath of doom.	%s droht allen mit der ewigen Verdammnis.	%s menace tout le monde d'un sort cruel.
+512	You threaten everyone with the wrath of doom.	Ihr droht allen mit der ewigen Verdammnis.	Vous menacez tout le monde d'un sort cruel.
+513	%s lets %s know that he is tired.	%1$s teilt %2$s mit, dass er müde ist.	%s dit à %s qu’il est fatigué.
+514	%s lets you know that he is tired.	%s teilt Euch mit, dass er müde ist.	%s vous dit qu’il est fatigué.
+515	You let %s know that you are tired.	Ihr teilt %s mit, dass Ihr müde seid.	Vous dites à %s que vous êtes fatigué.
+516	%s lets everyone know that he is tired.	%s teilt allen mit, dass er müde ist.	%s dit à tout le monde qu’il est fatigué.
+517	You let everyone know that you are tired.	Ihr teilt allen mit, dass Ihr müde seid.	Vous dites à tout le monde que vous êtes fatigué.
+518	%s lets %s know that she is tired.	%1$s teilt %2$s mit, dass sie müde ist.	%s dit à %s qu’elle est fatiguée.
+519	%s lets you know that she is tired.	%s teilt Euch mit, dass sie müde ist.	%s vous dit qu’elle est fatiguée.
+520	%s lets everyone know that she is tired.	%s teilt allen mit, dass sie müde ist.	%s dit à tout le monde qu’elle est fatiguée.
+521	%s basks in the glory of victory with %s.	%1$s sonnt sich mit %2$s im Glanz des Sieges.	%s savoure cette glorieuse victoire avec %s.
+522	%s basks in the glory of victory with you.	%s sonnt sich mit Euch im Glanz des Sieges.	%s savoure cette glorieuse victoire avec vous.
+523	You bask in the glory of victory with %s.	Ihr sonnt Euch mit %s im Glanz des Sieges.	Vous savourez cette glorieuse victoire avec %s.
+524	%s basks in the glory of victory.	%s sonnt sich im Glanz des Sieges.	%s savoure cette glorieuse victoire.
+525	You bask in the glory of victory.	Ihr sonnt Euch im Glanz des Sieges.	Vous savourez cette glorieuse victoire.
+526	%s waves at %s.	%1$s winkt %2$s zu.	%s fait signe à %s.
+527	%s waves at you.	%s winkt Euch zu.	%s vous fait signe.
+528	You wave at %s.	Ihr winkt %s zu.	Vous faites signe à %s.
+529	%s waves.	%s winkt.	%s fait un signe de la main.
+530	You wave.	Ihr winkt.	Vous faites un signe de la main.
+531	%s welcomes %s.	%1$s heißt %2$s willkommen.	%s annonce à %s que ce n'était rien.
+532	%s welcomes you.	%s heißt Euch willkommen.	%s vous explique que ce n'était rien.
+533	You welcome %s.	Ihr sagt: 'Gern geschehen, %s.'	Vous expliquez à %s que ce n'était rien.
+534	%s welcomes everyone.	%s sagt: 'Bitte sehr.'	%s explique qu'il n'y a pas de quoi.
+535	You welcome everyone.	Ihr sagt: 'Bitte sehr.'	Vous expliquez à tout le monde qu'il n'y a pas de quoi.
+536	%s whines pathetically at %s.	%1$s heult %2$s herzzerreißend an.	%s pleurniche auprès |2 %s.
+537	%s whines pathetically at you.	%s heult Euch herzzerreißend an.	%s pleurniche auprès de vous.
+538	You whine pathetically at %s.	Ihr heult %s herzzerreißend an.	Vous pleurnichez auprès |2 %s.
+539	%s whines pathetically.	%s heult herzzerreißend.	%s pleurniche.
+540	You whine pathetically.	Ihr heult herzzerreißend.	Vous pleurnichez lamentablement.
+541	%s whistles at %s.	%1$s pfeift %2$s zu.	%s siffle en direction |2 %s.
+542	%s whistles at you.	%s pfeift Euch zu.	%s siffle dans votre direction.
+543	You whistle at %s.	Ihr pfeift %s zu.	Vous sifflez en direction |2 %s.
+544	%s lets forth a sharp whistle.	%s lässt ein lautes Pfeifen hören.	%s siffle bruyamment.
+545	You let forth a sharp whistle.	Ihr lasst ein lautes Pfeifen hören.	Vous émettez un sifflement aigu.
+546	%s works with %s.	%1$s arbeitet mit %2$s.	%s travaille avec %s.
+547	%s works with you.	%s arbeitet mit Euch.	%s travaille avec vous.
+548	You work with %s.	Ihr arbeitet mit %s.	Vous travaillez avec %s.
+549	%s begins to work.	%s beginnt mit der Arbeit.	%s commence à travailler.
+550	You begin to work.	Ihr beginnt mit der Arbeit.	Vous commencez à travailler.
+551	%s yawns sleepily at %s.	%1$s gähnt %2$s müde an.	%s bâille au nez |2 %s.
+552	%s yawns sleepily at you.	%s gähnt Euch müde an.	%s vous bâille au nez.
+553	You yawn sleepily at %s.	Ihr gähnt %s müde an.	Vous bâillez au nez |2 %s.
+554	%s yawns sleepily.	%s gähnt müde.	%s bâille.
+555	You yawn sleepily.	Ihr gähnt müde.	Vous bâillez.
+556	%s boggles at %s.	%1$s sieht %2$s ungläubig an.	%s regarde %s avec stupéfaction.
+557	%s boggles at you.	%s sieht Euch ungläubig an.	%s vous regarde avec stupéfaction.
+558	You boggle at %s.	Ihr seht %s ungläubig an.	Vous reculez devant %s.
+559	%s boggles at the situation.	%s schaut angesichts der Situation ungläubig drein.	%s est stupéfié par la situation.
+560	You boggle at the situation.	Ihr schaut angesichts der Situation ungläubig drein.	Vous êtes stupéfié par la situation.
+561	%s tries to calm %s down.	%1$s versucht, %2$s zu beruhigen.	%s essaie de calmer %s.
+562	%s tries to calm you down.	%s versucht, Euch zu beruhigen.	%s essaie de vous calmer.
+563	You try to calm %s down.	Ihr versucht, %s zu beruhigen.	Vous essayez de calmer %s.
+564	%s remains calm.	%s bleibt ruhig.	%s reste calme.
+565	You remain calm.	Ihr bleibt ruhig.	Vous restez calme.
+566	%s lets %s know that he is cold.	%1$s teilt %2$s mit, dass ihm kalt ist.	%s dit à %s qu’il a froid.
+567	%s lets you know that he is cold.	%s teilt Euch mit, dass ihm kalt ist.	%s vous dit qu’il a froid.
+568	You let %s know that you are cold.	Ihr teilt %s mit, dass Euch kalt ist.	Vous dites à %s que vous avez froid.
+569	%s lets everyone know that he is cold.	%s teilt allen mit, dass ihm kalt ist.	%s dit à tout le monde qu’il a froid.
+570	You let everyone know that you are cold.	Ihr teilt allen mit, dass Euch kalt ist.	Vous dites à tout le monde que vous avez froid.
+571	%s lets %s know that she is cold.	%1$s teilt %2$s mit, dass ihr kalt ist.	%s dit à %s qu’elle a froid.
+572	%s lets you know that she is cold.	%s teilt Euch mit, dass ihr kalt ist.	%s vous dit qu’elle a froid.
+573	%s lets everyone know that she is cold.	%s teilt allen mit, dass ihr kalt ist.	%s dit à tout le monde qu’elle a froid.
+574	%s comforts %s.	%1$s tröstet %2$s.	%s console %s.
+575	%s comforts you.	%s tröstet Euch.	%s vous console.
+576	You comfort %s.	Ihr tröstet %s.	Vous consolez %s.
+577	%s needs comforting.	%s braucht Trost.	%s a besoin d’être consolé.
+578	You need to be comforted.	Ihr müsst getröstet werden.	Vous avez besoin d’être consolé.
+579	%s cuddles up against %s.	%1$s kuschelt sich an %2$s.	%s se pelotonne contre %s.
+580	%s cuddles up against you.	%s kuschelt sich an Euch.	%s se pelotonne contre vous.
+581	You cuddle up against %s.	Ihr kuschelt Euch an %s.	Vous vous pelotonnez contre %s.
+582	%s needs cuddling.	%s braucht eine Umarmung.	%s veut un câlin.
+583	You need to be cuddled.	Ihr müsst umarmt werden.	Vous avez besoin d’être cajolé.
+584	%s ducks behind %s.	%1$s duckt sich hinter %2$s.	%s se cache derrière %s.
+585	%s ducks behind you.	%s duckt sich hinter Euch.	%s se cache derrière vous.
+586	You duck behind %s.	Ihr duckt Euch hinter %s.	Vous vous cachez derrière %s.
+587	%s ducks for cover.	%s duckt sich zum Schutz.	%s se cache.
+588	You duck for cover.	Ihr duckt Euch zum Schutz.	Vous vous cachez.
+589	%s thinks %s is the son of a motherless ogre.	%1$s findet, %2$s sei der Sohn eines mutterlosen Ogers.	%s pense que %s est le fils d’un Ogre sans mère.
+590	%s thinks you are the son of a motherless ogre.	%s findet, Ihr seid der Sohn eines mutterlosen Ogers.	%s pense que vous êtes le fils d’un Ogre sans mère.
+591	You think %s is the son of a motherless ogre.	Ihr findet, %s sei der Sohn eines mutterlosen Ogers.	Vous pensez que %s est le fils d’un Ogre orphelin.
+592	%s thinks everyone around him is a son of a motherless ogre.	%s findet, dass alle um ihn herum Söhne eines mutterlosen Ogers seien.	%s pense que tous ceux qui sont là sont les fils d’un Ogre orphelin.
+593	You think everyone around you is a son of a motherless ogre.	Ihr findet, dass alle um Euch herum Söhne eines mutterlosen Ogers seien.	Vous pensez que quiconque autour de vous est un fils d’Ogre sans mère.
+594	%s thinks everyone around her is a son of a motherless ogre.	%s findet, dass alle um sie herum Söhne eines mutterlosen Ogers seien.	%s pense que quiconque autour d’elle est un fils d'Ogre sans mère.
+595	%s introduces himself to %s.	%1$s stellt sich %2$s vor.	%s se présente à %s.
+596	%s introduces himself to you.	%s stellt sich Euch vor.	%s se présente à vous.
+597	You introduce yourself to %s.	Ihr stellt Euch %s vor.	Vous vous présentez à %s.
+598	%s introduces himself to everyone.	%s stellt sich allen vor.	%s se présente à tout le monde.
+599	You introduce yourself to everyone.	Ihr stellt Euch allen vor.	Vous vous présentez à tout le monde.
+600	%s introduces herself to %s.	%1$s stellt sich %2$s vor.	%s se présente à %s.
+601	%s introduces herself to you.	%s stellt sich Euch vor.	%s se présente à vous.
+602	%s introduces herself to everyone.	%s stellt sich allen vor.	%s se présente à tout le monde.
+603	%s lets %s know that he was just kidding!	%1$s zeigt %2$s, dass er nur Spaß gemacht hat!	%s dit à %s qu’il plaisantait.
+604	%s lets you know that he was just kidding!	%s zeigt Euch, dass er nur Spaß gemacht hat!	%s vous dit qu’il plaisantait.
+605	You let %s know that you were just kidding!	Ihr zeigt %s, dass Ihr nur Spaß gemacht habt!	Vous dites à %s que vous plaisantiez !
+606	%s was just kidding!	%s hat nur Spaß gemacht!	%s plaisantait !
+607	You were just kidding!	Ihr habt nur Spaß gemacht!	Vous plaisantiez !
+608	%s lets %s know that she was just kidding!	%1$s zeigt %2$s, dass sie nur Spaß gemacht hat!	%s dit à %s qu’elle plaisantait !
+609	%s lets you know that she was just kidding!	%s zeigt Euch, dass sie nur Spaß gemacht hat!	%s vous dit qu’elle plaisantait.
+610	%s licks %s.	%1$s leckt %2$s.	%s donne un coup de langue à %s.
+611	%s licks you.	%s leckt Euch.	%s vous donne un coup de langue.
+612	You lick %s.	Ihr leckt %s.	Vous donnez un coup de langue à %s.
+613	%s licks his lips.	%s leckt sich die Lippen.	%s se pourlèche les babines.
+614	You lick your lips.	Ihr leckt Eure Lippen.	Vous vous pourléchez les babines.
+615	%s licks her lips.	%s leckt sich die Lippen.	%s se pourlèche les babines.
+616	%s listens intently to %s.	%1$s hört %2$s aufmerksam zu.	%s écoute attentivement %s.
+617	%s listens intently to you.	%s hört Euch aufmerksam zu.	%s vous écoute attentivement.
+618	You listen intently to %s.	Ihr hört %s aufmerksam zu.	Vous écoutez attentivement %s.
+619	%s is listening!	%s hört zu!	%s écoute !
+620	You are listening!	Ihr hört zu!	Vous écoutez !
+621	%s wants %s to know that he is hopelessly lost.	%1$s lässt %2$s wissen, dass er sich total verirrt hat.	%s veut que %s sache qu’il est perdu.
+622	%s wants you to know that he is hopelessly lost.	%s lässt Euch wissen, dass er sich total verirrt hat.	%s veut que vous sachiez qu’il est perdu.
+623	You want %s to know that you are hopelessly lost.	Ihr lasst %s wissen, dass Ihr Euch total verirrt habt.	Vous voulez que %s sache que vous êtes perdu.
+624	%s is hopelessly lost.	%s hat sich total verirrt.	%s est vraiment perdu.
+625	You are hopelessly lost.	Ihr habt Euch total verirrt.	Vous êtes vraiment perdu.
+626	%s wants %s to know that she is hopelessly lost.	%1$s lässt %2$s wissen, dass sie sich total verirrt hat.	%s veut que %s sache qu’elle est perdue.
+627	%s wants you to know that she is hopelessly lost.	%s lässt Euch wissen, dass sie sich total verirrt hat.	%s veut que vous sachiez qu’elle est perdue.
+628	%s mocks the foolishness of %s.	%1$s macht sich über die Dummheit von %2$s lustig.	%s se moque de la stupidité |2 %s.
+629	%s mocks your foolishness.	%s macht sich über Eure Dummheit lustig.	%s se moque de votre stupidité.
+630	You mock the foolishness of %s.	Ihr macht Euch über die Dummheit von %s lustig.	Vous vous moquez de la stupidité |2 %s.
+631	%s mocks life and all it stands for.	%s macht sich über das Leben und alles, wofür es steht, lustig.	%s se moque de la vie et de ce qu’elle représente.
+632	You mock life and all it stands for.	Ihr macht Euch über das Leben und alles, wofür es steht, lustig.	Vous vous moquez de la vie et de ce qu’elle représente.
+633	%s ponders %s's actions.	%1$s denkt über die Taten von %2$s nach.	%s réfléchit aux actes |2 %s.
+634	%s ponders your actions.	%s macht sich Gedanken über Euer Tun.	%s réfléchit à vos actes.
+635	You ponder %s's actions.	Ihr macht Euch Gedanken über das Tun von %s.	Vous réfléchissez aux actes |2 %s.
+636	%s ponders the situation.	%s macht sich Gedanken über die Situation.	%s réfléchit à la situation.
+637	You ponder the situation.	Ihr denkt über die Situation nach.	Vous réfléchissez à la situation.
+638	%s pounces on top of %s.	%1$s springt auf %2$s.	%s saute sur %s.
+639	%s pounces on top of you.	%s springt auf Euch.	%s vous saute dessus.
+640	You pounce on top of %s.	Ihr springt auf %s.	Vous sautez sur %s.
+641	%s pounces out from the shadows.	%s springt aus dem Schatten.	%s bondit hors de l’ombre.
+642	You pounce out from the shadows.	Ihr springt aus dem Schatten.	Vous bondissez hors de l’ombre.
+643	%s lavishes praise upon %s.	%1$s überschüttet %2$s mit Lob.	%s fait l’éloge |2 %s.
+644	%s lavishes praise upon you.	%s überschüttet Euch mit Lob.	%s fait votre éloge.
+645	You lavish praise upon %s.	Ihr überschüttet %s mit Lob.	Vous faites l’éloge |2 %s.
+646	%s praises the Light.	%s preist das Licht.	%s glorifie la Lumière.
+647	You praise the Light.	Ihr preist das Licht.	Vous glorifiez les Puissances.
+648	%s purrs at %s.	%1$s schnurrt %2$s an.	%s s’adresse à %s en ronronnant.
+649	%s purrs at you.	%s schnurrt Euch an.	%s s’adresse à vous en ronronnant.
+650	You purr at %s.	Ihr schnurrt %s an.	Vous vous adressez à %s en ronronnant.
+651	%s purrs like a kitten.	%s schnurrt wie ein Kätzchen.	%s ronronne comme un chat.
+652	You purr like a kitten.	Ihr schnurrt wie ein Kätzchen.	Vous ronronnez comme un chat.
+653	%s is puzzled by %s.	%1$s ist von %2$s verwirrt!	%s est intrigué par %s.
+654	%s puzzled by you. What are you doing?	Ihr verwirrt %s. Was macht Ihr da bloß?	%s essaye de vous comprendre. Qu’est-ce que vous faites ?
+655	You are puzzled by %s.	%s verwirrt Euch.	Vous essayez de comprendre %s.
+656	%s is puzzled. What's going on here?	%s ist verwirrt. Was ist denn hier nur los?	%s est intrigué. Qu’est-ce qui se passe ici ?
+657	You are puzzled. What's going on here?	Ihr seid verwirrt. Was ist denn hier nur los?	Vous essayez de comprendre. Qu’est-ce qui se passe ici ?
+658	%s looks at %s and raises his hand in the air.	%1$s sieht %2$s an und streckt seine Hand in die Luft.	%s regarde %s et lève la main.
+659	%s looks at you and raises his hand.	%s sieht Euch an und hebt seine Hand.	%s vous regarde en levant la main.
+660	You look at %s and raise your hand.	Ihr seht %s an und hebt Eure Hand.	Vous regardez %s en levant la main.
+661	%s raises his hand in the air.	%s streckt seine Hand in die Luft.	%s lève la main.
+662	You raise your hand in the air.	Ihr streckt Eure Hand in die Luft.	Vous levez la main.
+663	%s looks at %s and raises her hand in the air.	%1$s sieht %2$s an und streckt ihre Hand in die Luft.	%s regarde %s en levant la main.
+664	%s looks at you and raises her hand.	%s sieht Euch an und hebt ihre Hand.	%s vous regarde en levant la main.
+665	%s raises her hand in the air.	%s streckt ihre Hand in die Luft.	%s lève la main.
+666	%s lets %s know that he is ready!	%1$s teilt %2$s mit, dass er bereit ist!	%s dit à %s qu’il est prêt !
+667	%s lets you know that he is ready!	%s teilt Euch mit, dass er bereit ist!	%s vous dit qu’il est prêt !
+668	You let %s know that you are ready!	Ihr teilt %s mit, dass Ihr bereit seid!	Vous dites à %s que vous êtes prêt !
+669	%s lets everyone know that he is ready!	%s teilt allen mit, dass er bereit ist!	%s dit à tout le monde qu’il est prêt !
+670	You let everyone know that you are ready!	Ihr teilt allen mit, dass Ihr bereit seid!	Vous dites à tout le monde que vous êtes prêt !
+671	%s lets you know that she is ready!	%s teilt Euch mit, dass sie bereit ist!	%s vous dit qu’elle est prête !
+672	%s lets everyone know that she is ready!	%s teilt allen mit, dass sie bereit ist!	%s dit à tout le monde qu’elle est prête !
+673	%s shimmies before %s.	%1$s tänzelt vor %2$s herum.	%s se trémousse devant %s.
+674	%s shimmies before you.	%s tänzelt vor Euch herum.	%s se trémousse devant vous.
+675	You shimmy before %s.	Ihr tänzelt vor %s herum.	Vous vous trémoussez devant %s.
+676	%s shimmies before the masses.	%s tänzelt vor den Massen herum.	%s se trémousse devant tout le monde.
+677	You shimmy before the masses.	Ihr tänzelt vor den Massen herum.	Vous vous trémoussez devant tout le monde.
+678	%s shivers beside %s. Chilling!	%1$s fröstelt neben %2$s. Eiskalt!	%s tremble à côté |2 %s.  Ca fait froid dans le dos !
+679	%s shivers beside you. Chilling!	%s fröstelt neben Euch. Eiskalt!	%s tremble à côté de vous. Ça fait froid dans le dos !
+680	You shiver beside %s. Chilling!	Euch fröstelt neben %s. Eiskalt!	Vous tremblez à côté |2 %s. Ca fait froid dans le dos !
+681	%s shivers in his boots. Chilling!	%s fröstelt bis ins Mark. Eiskalt!	%s tremble dans ses bottes. Ca fait froid dans le dos !
+682	You shiver in your boots. Chilling!	Ihr fröstelt bis ins Mark. Eiskalt!	Vous tremblez dans vos bottes. Ca fait froid dans le dos !
+683	%s shivers in her boots. Chilling!	%s fröstelt bis ins Mark. Eiskalt!	%s tremble dans ses godasses. Froid dans le dos !
+684	%s shoos %s away. Be gone pest!	%1$s verscheucht %2$s. Hinfort, nervige Pest!	%s chasse %s. Du vent, sale teigne !
+685	%s shoos you away. Be gone pest!	%s verscheucht Euch. Hinfort, nervige Pest!	%s vous chasse. Du vent, sale teigne !
+686	You shoo %s away. Be gone pest!	Ihr scheucht %s weg. Hinfort, nervige Pest!	Vous chassez %s. Du vent, sale teigne !
+687	%s shoos the measly pests away.	%s verscheucht die nervige Pest.	%s chasse les sales teignes.
+688	You shoo the measly pests away.	Ihr verscheucht die nervige Pest.	Vous chassez les sales teignes.
+689	%s slaps %s across the face. Ouch!	%1$s gibt %2$s eine Ohrfeige. Aua!	%s donne une gifle à %s. Aïe !
+690	%s slaps you across the face. Ouch!	%s gibt Euch eine Ohrfeige. Aua!	%s vous donne une gifle. Aïe !
+691	You slap %s across the face. Ouch!	Ihr gebt %s eine Ohrfeige. Aua!	Vous giflez %s. Aïe !
+692	%s slaps himself across the face. Ouch!	%s gibt sich selbst eine Ohrfeige. Aua!	%s se donne une gifle. Aïe !
+693	You slap yourself across the face. Ouch!	Ihr gebt Euch selbst eine Ohrfeige. Aua!	Vous vous giflez. Aïe !
+694	%s slaps herself across the face. Ouch!	%s gibt sich selbst eine Ohrfeige. Aua!	%s se gifle elle-même. Aïe !
+695	%s smirks slyly at %s.	%1$s grinst %2$s verstohlen an.	%s fait un sourire narquois à %s.
+696	%s smirks slyly at you.	%s grinst Euch verstohlen an.	%s vous fait un sourire narquois.
+697	You smirk slyly at %s.	Ihr grinst %s verstohlen an.	Vous faites un sourire narquois à %s.
+698	A sly smirk spreads across %s's face.	Ein verstohlenes Grinsen breitet sich auf dem Gesicht von %s aus.	%s a un sourire narquois.
+699	A sly smirk spreads across your face.	Ein verstohlenes Grinsen breitet sich auf Eurem Gesicht aus.	Vous avez un sourire narquois.
+700	%s sniffs %s.	%1$s schnüffelt an %2$s.	%s renifle %s.
+701	%s sniffs you.	%s schnüffelt an Euch.	%s vous renifle.
+702	You sniff %s.	Ihr schnüffelt an %s.	Vous reniflez %s.
+703	%s sniffs the air around him.	%s schnüffelt die Luft um sich herum.	%s renifle l’air autour de lui.
+704	You sniff the air around you.	Ihr schnüffelt die Luft um Euch herum.	Vous reniflez autour de vous.
+705	%s sniffs the air around her.	%s schnüffelt die Luft um sich herum.	%s renifle autour d’elle.
+706	%s snubs %s.	%1$s beleidigt %2$s.	%s repousse %s.
+707	%s snubs you.	%s beleidigt Euch.	%s vous repousse.
+708	You snub %s.	Ihr beleidigt %s.	Vous repoussez %s.
+709	%s snubs all of the lowly peons around him.	%s beleidigt alle niederen Peons um sich herum.	%s repousse toutes les pauvres larves autour de lui.
+710	You snub all of the lowly peons around you.	Ihr beleidigt alle niederen Peons um Euch herum.	Vous repoussez toutes les pauvres larves autour de vous.
+711	%s snubs all of the lowly peons around her.	%s beleidigt all das niedere Volk um sich herum.	%s repousse toutes les pauvres larves qui l'entourent.
+712	%s soothes %s. There, there...things will be ok.	%1$s besänftigt %2$s. Keine Panik... alles wird wieder gut...	%s rassure %s. Là, là… ça va aller.
+713	%s soothes you. There, there...things will be ok.	%s besänftigt Euch. Keine Panik... alles wird wieder gut...	%s vous rassure.. Là, là… ça va aller.
+714	You soothe %s. There, there...things will be ok.	Ihr besänftigt %s. Keine Panik... alles wird wieder gut...	Vous rassurez %s. Là, là… ça va aller.
+715	%s needs to be soothed.	%s muss besänftigt werden.	%s a besoin d’être rassuré.
+716	You need to be soothed.	Ihr müsst besänftigt werden.	Vous avez besoin d’être rassuré.
+717	%s smells %s. Wow, someone stinks!	%1$s riecht an %2$s. Igitt, hier stinkt jemand!	%s renifle %s. Pouah ! Il y quelqu’un qui pue !
+718	%s smells you. Wow, someone stinks!	%s riecht an Euch. Igitt, hier stinkt jemand!	%s vous renifle. Pouah ! Il y a quelqu’un qui pue !
+719	You smell %s. Wow, someone stinks!	Ihr riecht an %s. Igitt, hier stinkt jemand!	Vous reniflez %s. Pouah ! Il y quelqu’un qui pue !
+720	%s smells the air around him. Wow, someone stinks!	%s riecht die Luft um sich herum. Igitt, hier stinkt jemand!	%s renifle autour de lui. Pouah ! Il y a quelqu’un qui pue !
+721	You smell the air around you. Wow, someone stinks!	Ihr riecht die Luft um Euch herum. Igitt, hier stinkt jemand!	Vous reniflez autour de vous. Pouah ! Il y a quelqu’un qui pue !
+722	%s smells the air around her. Wow, someone stinks!	%s riecht die Luft um sich herum. Igitt, hier stinkt jemand!	%s renifle autour d’elle Pouah ! Il y a quelqu’un qui pue !
+723	%s makes a taunting gesture at %s. Bring it!	%1$s macht %2$s gegenüber eine spöttische Geste. Na los doch!	%s nargue %s. Il faut être à la hauteur !
+724	%s makes a taunting gesture at you. Bring it!	%s macht Euch gegenüber eine spöttische Geste. Na los doch!	%s vous nargue. Il faut être à la hauteur !
+725	You make a taunting gesture at %s. Bring it!	Ihr macht %s gegenüber eine spöttische Geste. Na los doch!	Vous narguez %s. Il faut être à la hauteur !
+726	%s taunts everyone around him. Bring it fools!	%s verspottet alle um sich herum. Na los doch, Ihr Dummköpfe!	%s défie tout le monde autour de lui. Montrez-vous à la hauteur, crétins !
+727	You taunt everyone around you. Bring it fools!	Ihr verspottet alle um Euch herum. Na los doch, Ihr Dummköpfe!	Vous narguez tout le monde autour de vous. Montrez-vous à la hauteur, crétins !
+728	%s taunts everyone around her. Bring it fools!	%s verspottet alle um sich herum. Na los doch, Ihr Dummköpfe!	%s nargue tout le monde autour d’elle. Montrez-vous à la hauteur, crétins !
+729	%s teases %s.	%1$s zieht %2$s auf.	%s taquine %s.
+730	%s teases you.	%s zieht Euch auf.	%s vous provoque.
+731	You tease %s.	Ihr zieht %s auf.	Vous provoquez %s.
+732	%s is such a tease.	%s zieht alle Leute so gern auf.	%s fait dans la provocation.
+733	You are such a tease.	Ihr zieht alle Leute so gern auf.	Vous faites dans la provocation.
+734	%s lets %s know he is thirsty. Spare a drink?	%1$s teilt %2$s mit, dass er durstig ist. Habt Ihr was zu trinken übrig?	%s dit à %s qu’il a soif. Quelque chose à boire ?
+735	%s lets you know he is thirsty. Spare a drink?	%s teilt Euch mit, dass er durstig ist. Habt Ihr was zu trinken übrig?	%s vous dit qu’il a soif. Vous avez à boire ?
+736	You let %s know you are thirsty. Spare a drink?	Ihr teilt %s mit, dass Ihr durstig seid. Habt Ihr was zu trinken übrig?	Vous dites à %s que vous avez soif. Vous avez à boire ?
+737	%s is so thirsty. Can anyone spare a drink?	%s ist ja so durstig. Hat jemand was zu trinken übrig?	%s a tellement soif ! Est-ce que quelqu’un a à boire ?
+738	You are so thirsty. Can anyone spare a drink?	Ihr seid ja so durstig. Hat jemand was zu trinken übrig?	Vous avez tellement soif. Est-ce que quelqu’un a à boire ?
+739	%s lets %s know she is thirsty. Spare a drink?	%1$s teilt %2$s mit, dass sie durstig ist. Habt Ihr was zu trinken übrig?	%s dit à %s qu’elle a soif. Quelque chose à boire ?
+740	%s lets you know she is thirsty. Spare a drink?	%s teilt Euch mit, dass sie durstig ist. Habt Ihr was zu trinken übrig?	%s vous dit qu’elle a soif. Vous avez à boire ?
+741	%s vetoes %s's motion.	%1$s lehnt den Antrag von %2$s ab.	%s s’oppose à la proposition |2 %s.
+742	%s vetoes your motion.	%s lehnt Euren Antrag ab.	%s s’oppose à votre proposition.
+743	You veto %s's motion.	Ihr lehnt den Antrag von %s ab.	Vous vous opposez à la proposition |2 %s.
+744	%s vetoes the motion on the floor.	%s lehnt den gestellten Antrag ab.	%s s’oppose à la proposition en cours.
+745	You veto the motion on the floor.	Ihr lehnt den gestellten Antrag ab.	Vous vous opposez à la proposition en cours.
+746	%s snickers at %s.	%1$s kichert %2$s belustigt an.	%s regarde %s en ricanant.
+747	%s snickers at you.	%s kichert Euch belustigt an.	%s vous regarde en ricanant.
+748	You snicker at %s.	Ihr kichert %s belustigt an.	Vous regardez %s en ricanant.
+749	%s quietly snickers to himself.	%s kichert leise belustigt in sich hinein.	%s rit sous cape.
+750	You quietly snicker to yourself.	Ihr kichert leise belustigt in Euch hinein.	Vous riez sous cape.
+751	%s quietly snickers to herself.	%s kichert leise belustigt in sich hinein.	%s rit sous cape.
+752	%s tickles %s.  Hee hee!	%1$s kitzelt %2$s. Ha ha ha!	%s chatouille %s. Hi hi hi !
+753	%s tickles you.  Hee hee!	%s kitzelt Euch. Ha ha ha!	%s vous chatouille.  Hi hi hi !
+754	You tickle %s.  Hee hee!	Ihr kitzelt %s. Ha ha ha!	Vous chatouillez %s. Hi hi hi !
+755	%s wants to be tickled.  Hee hee!	%s will gekitzelt werden. Ha ha ha!	%s veut des chatouilles.  Hi hi hi !
+756	You want to be tickled.  Hee hee!	Ihr wollt gekitzelt werden. Ha ha ha!	Vous voulez des chatouilles.  Hi hi hi !
+757	%s plays the world's smallest violin for %s.	%1$s spielt der Welt kleinste Geige für %2$s.	%s s’apitoie sur %s.
+758	%s plays the world's smallest violin for you.	%s spielt der Welt kleinste Geige für Euch.	%s s’apitoie sur vous.
+759	You play the world's smallest violin for %s.	Ihr spielt der Welt kleinste Geige für %s.	Vous vous apitoyez sur %s.
+760	%s begins to play the world's smallest violin.	%s fängt an, der Welt kleinste Geige zu spielen.	%s commence à s’apitoyer.
+761	You begin to play the world's smallest violin.	Ihr fangt an, der Welt kleinste Geige zu spielen.	Vous commencez à vous apitoyer.
+762	%s smiles at %s.	%1$s lächelt %2$s an.	%s sourit à %s.
+763	%s smiles at you.	%s lächelt Euch an.	%s vous sourit.
+764	You smile at %s.	Ihr lächelt %s an.	Vous souriez à %s.
+765	%s smiles.	%s lächelt.	%s sourit.
+766	You smile.	Ihr lächelt.	Vous souriez.
+777	%s lets %s know that she is ready!	%1$s teilt %2$s mit, dass sie bereit ist!	%s dit à %s qu’elle est prête !
+778	%s makes a rude gesture at %s.	%1$s zeigt %2$s eine unflätige Geste.	%s fait un geste grossier à %s.
+779	%s makes a rude gesture at you.	%s macht Euch gegenüber eine unflätige Geste.	%s vous fait un geste grossier.
+780	You make a rude gesture at %s.	Ihr zeigt %s eine unflätige Geste.	Vous faites un geste grossier à %s.
+781	%s makes a rude gesture.	%s macht eine unflätige Geste.	%s fait un geste grossier.
+782	You make a rude gesture.	Ihr macht eine unflätige Geste.	Vous faites un geste grossier.
+797	%s looks down upon %s with pity.	%1$s blickt mitleidig auf %2$s herab.	%s regarde %s avec pitié.
+798	%s looks down upon you with pity.	%s blickt mitleidig auf Euch herab.	%s vous regarde de haut avec pitié.
+799	You look down upon %s with pity.	Ihr blickt mitleidig auf %s herab.	Vous regardez %s de haut avec pitié.
+800	%s pities those around him.	%s hat Mitleid mit allen um sich herum.	%s a pitié de ceux qui l’entourent.
+801	%s pities those around her.	%s hat Mitleid mit allen um sich herum.	%s a pitié de ceux qui l’entourent.
+802	You pity those around you.	Ihr habt Mitleid mit allen um Euch herum.	Vous avez pitié de ceux qui vous entourent.
+803	%s growls menacingly at %s.	%s knurrt %s bedrohlich an.	%s grogne d’un air menaçant en direction |2 %s.
+804	%s growls menacingly at you.	%s knurrt Euch bedrohlich an.	%s grogne d’un air menaçant dans votre direction.
+805	You growl menacingly at %s.	Ihr knurrt %s bedrohlich an.	Vous grognez d’un air menaçant en direction |2 %s.
+806	%s growls menacingly.	%s knurrt bedrohlich.	%s grogne d’un air menaçant.
+807	You growl menacingly.	Ihr knurrt bedrohlich.	Vous grognez d’un air menaçant.
+808	%s barks at %s.	%1$s bellt %2$s an.	%s aboie sur %s.
+809	%s barks at you.	%s bellt Euch an.	%s aboie dans votre direction.
+810	You bark at %s	Ihr bellt %s an.	Vous aboyez après %s.
+811	%s barks. Woof woof!	%s bellt. Wuff, wuff!	%s aboie. Wouf wouf !
+812	You bark. Woof woof!	Ihr bellt! Wuff, wuff!	Vous aboyez. Ouah ! Ouah !
+817	%s is scared of %s.	%1$s hat Angst vor %2$s.	%s a peur |2 %s.
+818	%s is scared of you.	%s hat Angst vor Euch.	%s a peur de vous.
+819	You are scared of %s.	Ihr habt Angst vor %s.	Vous avez peur |2 %s.
+820	%s is scared!	%s hat Angst!	%s est apeuré !
+821	You are scared!	Ihr habt Angst!	Vous êtes apeuré !
+822	%s flops about helplessly around %s.	%1$s wälzt sich hilflos um %2$s herum.	%s s’effondre désespérément à côté |2 %s.
+823	%s flops about helplessly around you.	%s wälzt sich hilflos um Euch herum.	%s s’effondre désespérément à côté de vous.
+824	You flop about helplessly around %s.	Ihr wälzt Euch hilflos um %s herum.	Vous vous effondrez désespérément à côté |2 %s.
+825	%s flops about helplessly.	%s wälzt sich hilflos herum.	%s s’effondre désespérément.
+826	You flop about helplessly.	Ihr wälzt Euch hilflos herum.	Vous vous effondrez désespérément.
+827	%s loves %s.	%1$s liebt %2$s.	%s aime %s.
+828	%s loves you.	%s liebt Euch.	%s vous aime.
+829	You love %s.	Ihr liebt %s.	Vous aimez %s.
+832	%s moos at %s. Mooooooooooo.	%2$s wird von %1$s angemuht. Muuuuh!	%s mugit en direction |2 %s. Meuuuuuuuuuh.
+833	%s moos at you. Mooooooooooo.	%s muht Euch an. Muuuuh!	%s mugit en votre direction. Meuuuuuuuuuh.
+834	You moo at %s. Mooooooooooo.	%s wird von Euch angemuht. Muuuuh!	Vous mugissez en direction |2 %s. Meuuuuuuuuuh.
+835	%s moos. Mooooooooooo.	%1$s muht. Muuuuh!	%s fait meuh. Meeuuuuuh.
+836	Mooooooooooo.	Muuuuh!	Meuuuuuuuuuh.
+837	%s commends %s on a job well done.	%1$s lobt %2$s für die gute Arbeit.	%s félicite %s pour un travail bien fait.
+838	%s commends you on a job well done.	%s lobt Euch für Eure gute Arbeit.	%s vous félicite pour du bon travail.
+839	You commend %s on a job well done.	Ihr lobt %s für seine gute Arbeit.	Vous félicitez %s pour un travail bien fait.
+840	%s commends everyone on a job well done.	%s lobt alle für ihre gute Arbeit.	%s félicite tout le monde pour un travail bien fait.
+841	You commend everyone on a job well done.	Ihr lobt alle für ihre gute Arbeit.	Vous félicitez tout le monde pour un travail bien fait.
+865	%s cries out for help!	%s ruft um Hilfe!	%s appelle à l'aide !
+866	You cry out for help!	Ihr ruft um Hilfe!	Vous appelez à l'aide !
+870	%s yells incoming enemies!	%s ruft, dass die Feinde kommen!	%s hurle que des ennemis approchent !
+871	You yell incoming enemies!	Ihr ruft, dass die Feinde kommen!	Vous hurlez que des ennemis approchent !
+875	%s starts to charge.	%s greift an.	%s commence à charger.
+876	You start to charge.	Ihr greift an.	Vous commencez à charger.
+877	%s yells for %s to flee!	%s ruft %s zu, schnell zu fliehen!	%s hurle à %s qu'il faut fuir !
+878	%s yells for you to flee!	%s ruft, dass Ihr fliehen sollt!	%s vous hurle qu'il faut fuir !
+879	You yell for %s to flee!	Ihr ruft %s zu, schnell zu fliehen!	Vous hurlez à %s qu'il faut fuir !
+880	%s yells for everyone to flee!	%s ruft, dass alle fliehen sollen!	%s hurle à tout le monde qu'il faut fuir !
+881	You yell for everyone to flee!	Ihr ruft, dass alle fliehen sollen!	Vous hurlez à tout le monde de fuir !
+882	%s tells you to attack %s.	%1$s sagt Euch, dass Ihr %2$s angreifen sollt.	%s vous dit d'attaquer %s.
+883	%s tells everyone to attack you.	%s sagt allen, dass sie Euch angreifen sollen.	%s dit à tout le monde de vous attaquer.
+884	You tell everyone to attack %s.	Ihr sagt allen, dass sie %s angreifen sollen.	Vous dites à tout le monde d'attaquer %s.
+885	%s tells you to attack something.	%s sagt Euch, dass Ihr etwas angreifen sollt.	%s vous dit d'attaquer quelque chose.
+886	You tell everyone to attack something.	Ihr sagt allen, dass sie etwas angreifen sollen.	Vous dites à tout le monde d'attaquer quelque chose.
+887	%s is low on mana.	%s hat wenig Mana.	%s n'a plus guère de mana.
+888	You announce that you have low mana!	Ihr verkündet, dass Ihr wenig Mana habt!	Vous annoncez que vous n'avez plus guère de mana.
+889	%s motions for %s to follow.	%1$s gibt %2$s ein Zeichen zu folgen.	%s fait signe à %s de suivre.
+890	%s motions for you to follow.	%s gibt Euch ein Zeichen zu folgen.	%s vous fait signe de suivre.
+891	You motion for %s to follow.	Ihr gebt %s ein Zeichen zu folgen.	Vous faites signe à %s de suivre.
+892	%s motions for you to follow.	%s gibt Euch ein Zeichen zu folgen.	%s vous fait signe de suivre.
+893	You motion for everyone to follow.	Ihr gebt allen ein Zeichen zu folgen.	Vous faites signe à tout le monde de suivre.
+894	%s asks %s to wait.	%1$s bittet %2$s zu warten.	%s demande à %s d'attendre.
+895	%s asks you to wait.	%s bittet Euch zu warten.	%s vous demande d'attendre.
+896	You ask %s to wait.	Ihr bittet %s zu warten.	Vous demandez à %s d'attendre.
+897	%s asks you to wait.	%s bittet Euch zu warten.	%s vous demande d'attendre.
+898	You ask everyone to wait.	Ihr bittet alle zu warten.	Vous demandez à tout le monde d'attendre.
+899	%s calls out for healing!	%s ruft nach Heilung!	%s demande des soins.
+900	You call out for healing!	Ihr ruft nach Heilung!	Vous demandez des soins.
+901	%s orders you to open fire.	%s befiehlt Euch, das Feuer zu eröffnen.	%s vous ordonne d'ouvrir le feu.
+902	You give the order to open fire.	Ihr gebt den Befehl, das Feuer zu eröffnen.	Vous donnez l'ordre d'ouvrir le feu.
+903	%s flirts with %s.	%1$s flirtet mit %2$s.	%s flirte avec %s.
+904	%s flirts with you.	%1$s flirtet mit Euch.	%s flirte avec vous.
+905	You flirt with %s.	Ihr flirtet mit %s.	Vous flirtez avec %s.
+906	%s flirts.	%s flirtet.	%s flirte.
+907	You flirt.	Ihr flirtet.	Vous flirtez.
+908	%s tells a joke to %s.	%1$s erzählt %2$s einen Witz.	%s dit une blague à %s.
+909	%s tells you a joke.	%s erzählt Euch einen Witz.	%s vous dit une blague.
+910	You tell %s a joke.	Ihr erzählt %s einen Witz.	Vous dites une blague à %s.
+911	%s tells a joke.	%s erzählt einen Witz.	%s dit une blague.
+912	You tell a joke.	Ihr erzählt einen Witz.	Vous dites une blague.
+913	%s claps for %s, clearly unimpressed.	%1$s klatscht für %2$s, offensichtlich unbeeindruckt.	%s applaudit %s, sans paraître enthousiaste.
+914	%s claps for you, clearly unimpressed.	%s klatscht für Euch, offensichtlich unbeeindruckt.	%s vous applaudit, sans paraître enthousiaste.
+915	You clap for %s, clearly unimpressed.	Ihr klatscht für %s, offensichtlich unbeeindruckt.	Vous applaudissez %s, sans paraître enthousiaste.
+916	%s claps half heartedly, clearly unimpressed.	%s klatscht halbherzig, offensichtlich unbeeindruckt.	%s applaudit poliment, sans paraître enthousiaste.
+917	You clap half heartedly, clearly unimpressed.	Ihr klatscht halbherzig, offensichtlich unbeeindruckt.	Vous applaudissez poliment, sans paraître enthousiaste.
+918	%s winks slyly at %s.	%s zwinkert %s verschmitzt zu.	%s fait un clin d'œil à %s.
+919	%s winks slyly at you.	%s zwinkert euch verschmitzt zu.	%s vous fait un clin d'œil.
+920	You wink slyly at %s.	Ihr zwinkert %s verschmitzt zu.	Vous faites un clin d'œil à %s.
+921	%s winks slyly.	%s zwinkert verschmitzt.	%s fait un clin d'œil.
+922	You wink slyly.	Ihr zwinkert verschmitzt.	Vous faites un clin d'œil.
+923	%s gently pats %s.	%s gibt %s einen freundschaftlichen Klaps.	%s donne une tape dans le dos |2 %s.
+924	%s gently pats you.	%s gibt Euch einen freundschaftlichen Klaps.	%s vous donne une tape dans le dos.
+925	You gently pat %s.	Ihr gebt %s einen freundschaftlichen Klaps.	Vous donnez une tape dans le dos |2 %s.
+926	%s needs a pat.	%s braucht eine Aufmunterung.	%s a besoin qu'on lui tape dans le dos.
+927	You need a pat.	Ihr braucht eine Aufmunterung.	Vous avez besoin qu'on vous tape dans le dos.
+928	%s thinks %s is serious.	%s denkt, %s meint es ernst.	Selon %s, %s ne plaisante pas.
+929	%s thinks you are serious.	%s denkt, Ihr meint es ernst.	%s pense que vous ne plaisantez pas.
+930	You think %s is serious.	Ihr denkt, %s meint es ernst.	Selon vous, %s ne plaisante pas.
+931	%s thinks this is serious business.	%s hält dies für eine ernste Angelegenheit.	%s pense que cette affaire n’est pas une plaisanterie.
+932	You think this is serious business.	Ihr haltet dies für eine ernste Angelegenheit.	Vous pensez que cette affaire n’est pas une plaisanterie.
+933	%s wishes %s good luck.	%s wünscht %s viel Glück.	%s souhaite bonne chance à %s.
+934	%s wishes you good luck.	%s wünscht Euch viel Glück.	%s vous souhaite bonne chance.
+935	You wish %s good luck.	Ihr wünscht %s viel Glück.	Vous souhaitez bonne chance à %s.
+936	%s wishes for some good luck.	%s wünscht viel Glück.	%s souhaite avoir de la chance.
+937	You wish for some good luck.	Ihr wünscht viel Glück.	Vous souhaitez avoir de la chance.
+938	%s blames %s for everything.	%s gibt %s an allem die Schuld.	%s dit que tout est de la faute |2 %s.
+939	%s blames you for everything.	%s gibt Euch an allem die Schuld.	%s dit que tout est de votre faute.
+940	You blame %s for everything.	Ihr gebt %s an allem die Schuld.	Vous dites que tout est de la faute |2 %s.
+941	%s blames everyone but himself.	%s gibt allen außer sich selbst die Schuld.	%s dit que tout est de la faute des autres.
+942	You blame everyone but yourself.	Ihr gebt allen außer Euch selbst die Schuld.	Vous dites que tout est de la faute des autres.
+943	%s blames everyone but herself.	%s gibt allen außer sich selbst die Schuld.	%s dit que tout est de la faute des autres.
+944	%s stares blankly at %s.	%s starrt %s ausdruckslos an.	%s gratifie %s d’un regard inexpressif.
+945	%s stares blankly at you.	%s starrt Euch ausdruckslos an.	%s vous gratifie d’un regard inexpressif.
+946	You stare blankly at %s.	Ihr starrt %s ausdruckslos an.	Vous gratifiez %s d’un regard inexpressif.
+947	%s stares blankly at his surroundings,	%s starrt ausdruckslos ins Leere.	%s regarde autour de lui d’un air inexpressif.
+948	You stare blankly at your surroundings.	Ihr starrt ausdruckslos ins Leere.	Vous regardez autour de vous d’un air inexpressif.
+949	%s stares blankly at her surroundings,	%s starrt ausdruckslos ins Leere.	%s regarde autour d’elle d’un air inexpressif.
+950	%s brandishes his weapon fiercely at %s.	%s richtet bedrohlich seine Waffe auf %s.	%s brandit son arme en regardant %s d’un air féroce.
+951	%s brandishes his weapon fiercely at you.	%s richtet bedrohlich seine Waffe auf Euch.	%s brandit son arme en vous regardant d’un air féroce.
+952	You brandish your weapon fiercely at %s.	Ihr richtet bedrohlich Eure Waffe auf %s.	Vous brandissez votre arme en regardant %s d’un air féroce.
+953	%s brandishes his weapon fiercely.	%s schwenkt bedrohlich seine Waffe.	%s brandit son arme d’un air féroce.
+954	You brandish your weapon fiercely.	Ihr schwenkt bedrohlich Eure Waffe.	Vous brandissez votre arme d’un air féroce.
+955	%s brandishes her weapon fiercely at %s.	%s richtet bedrohlich ihre Waffe auf %s.	%s brandit son arme en regardant %s d’un air féroce.
+956	%s brandishes her weapon fiercely at you.	%s richtet bedrohlich ihre Waffe auf Euch.	%s brandit son arme en vous regardant d’un air féroce.
+957	%s brandishes her weapon fiercely.	%s schwenkt bedrohlich ihre Waffe.	%s brandit son arme d’un air féroce.
+958	%s tells %s to take a deep breath.	%s rät %s tief durchzuatmen.	%s dit à %s de respirer un bon coup.
+959	%s tells you to take a deep breath.	%s rät Euch tief durchzuatmen.	%s vous dit de respirer un bon coup.
+960	You tell %s to take a deep breath.	Ihr ratet %s tief durchzuatmen.	Vous dites à %s de respirer un bon coup.
+961	%s takes a deep breath.	%s holt tief Luft.	%s prend une profonde inspiration.
+962	You take a deep breath.	Ihr atmet tief durch.	Vous prenez une profonde inspiration.
+963	%s disagrees with %s.	%s ist anderer Meinung als %s.	%s n’est pas d’accord avec %s.
+964	%s disagrees with you.	%s ist anderer Meinung als Ihr.	%s n’est pas d’accord avec vous.
+965	You disagree with %s.	Ihr seid anderer Meinung als %s.	Vous n’êtes pas d’accord avec %s.
+966	%s disagrees.	%s ist anderer Meinung.	%s n’est pas d’accord.
+967	You disagree.	Ihr seid anderer Meinung.	Vous n’êtes pas d’accord.
+968	%s doubts %s.	%s zweifelt an %s.	%s doute des paroles |2 %s.
+969	%s doubts you.	%s zweifelt an Euch.	%s doute de vos paroles.
+970	You doubt %s.	Ihr zweifelt an %s.	Vous doutez des paroles |2 %s.
+971	%s highly doubts the situation will end in his favor.	%s zweifelt stark daran, dass die Situation gut ausgehen wird.	%s doute sérieusement que la situation prenne un tour favorable.
+972	You highly doubt the situation will end in your favor.	Ihr zweifelt stark daran, dass die Situation gut ausgehen wird.	Vous doutez sérieusement que la situation prenne un tour favorable.
+973	%s highly doubts the situation will end in her favor.	%s zweifelt stark daran, dass die Situation gut ausgehen wird.	%s doute sérieusement que la situation prenne un tour favorable.
+974	%s is embarrassed by %s.	%s schämt sich für %s.	%s a honte |2 %s.
+975	%s is embarrassed by you.	%s schämt sich für Euch.	%s a honte de vous.
+976	You are embarrassed by %s.	Ihr schämt Euch für %s.	Vous avez honte de %s.
+977	%s flushes with embarrassment.	%s wird rot vor Scham.	%s rougit de honte.
+978	You flush with embarrassment.	Ihr werdet rot vor Scham.	Vous rougissez de honte.
+979	%s encourages %s. You can do it!	%s muntert %s auf. Ihr schafft das!	%s encourage %s. Allez !
+980	%s encourages you. You can do it!	%s muntert Euch auf. Ihr schafft das!	%s vous encourage. Allez !
+981	You encourage %s. You can do it!	Ihr muntert %s auf. Ihr schafft das!	Vous encouragez %s. Allez !
+982	%s encourages everyone around him. You can do it!	%s muntert alle auf. Ihr schafft das!	%s encourage tous ceux qui l’entourent ! Vous allez y arriver !
+983	You encourage everyone around you. You can do it!	Ihr muntert alle auf. Ihr schafft das!	Vous encouragez tous ceux qui vous entourent ! Vous allez y arriver !
+984	%s encourages everyone around her. You can do it!	%s muntert alle auf. Ihr schafft das!	%s encourage tous ceux qui l’entourent ! Vous allez y arriver !
+985	%s warns %s that an enemy is near.	%s warnt %s, dass Feinde in der Nähe sind.	%s prévient %s qu’un ennemi se trouve à proximité.
+986	%s warns you that an enemy is near.	%s warnt Euch, dass Feinde in der Nähe sind.	%s vous prévient qu’un ennemi se trouve à proximité.
+987	You warn %s that an enemy is near.	Ihr warnt %s, dass Feinde in der Nähe sind.	Vous prévenez %s qu’un ennemi se trouve à proximité.
+988	%s warns everyone that an enemy is near.	%s warnt alle, dass Feinde in der Nähe sind.	%s prévient tout le monde qu’un ennemi se trouve à proximité.
+989	You warn everyone that an enemy is near.	Ihr warnt alle, dass Feinde in der Nähe sind.	Vous prévenez tout le monde qu’un ennemi se trouve à proximité.
+990	%s raises his eyebrow inquisitively at %s.	%s betrachtet %s mit hochgezogener Augenbraue.	%s lève un sourcil interrogateur en direction |2 %s.
+991	%s raises his eyebrow inquisitively at you.	%s betrachtet Euch mit hochgezogener Augenbraue.	%s lève un sourcil interrogateur dans votre direction.
+992	You raise your eyebrow inquisitively at %s.	Ihr betrachtet %s mit hochgezogener Augenbraue.	Vous levez un sourcil interrogateur en direction |2 %s.
+993	%s raises his eyebrow inquisitively.	%s hebt fragend eine Augenbraue.	%s lève un sourcil interrogateur.
+994	You raise your eyebrow inquisitively.	Ihr hebt fragend eine Augenbraue.	Vous levez un sourcil interrogateur.
+995	%s raises her eyebrow inquisitively at %s.	%s betrachtet %s mit hochgezogener Augenbraue.	%s lève un sourcil interrogateur en direction |2 %s.
+996	%s raises her eyebrow inquisitively at you.	%s betrachtet Euch mit hochgezogener Augenbraue.	%s lève un sourcil interrogateur dans votre direction.
+997	%s raises her eyebrow inquisitively.	%s hebt fragend eine Augenbraue.	%s lève un sourcil interrogateur.
+998	%s raises a drink to %s.  Cheers!	%1$s erhebt das Glas auf %2$s. Prost!	%s lève son verre en l’honneur |2 %s. Santé !
+999	%s raises a drink to you. Cheers!	%s erhebt das Glas auf Euch. Prost!	%s lève son verre en votre honneur. Santé !
+1000	You raise a drink to %s.  Cheers!	Ihr erhebt Euer Glas auf %s. Prost!	Vous levez votre verre en l’honneur |2 %s. Santé !
+1001	%s raises a drink in the air before chugging it down.  Cheres!	%s erhebt das Glas zum Gruß, bevor er es leert. Prost!	%s lève son verre à la cantonade avant de le vider d’un trait. Santé !
+1002	You raise a drink in the air before chugging it down.  Cheers!	Ihr erhebt das Glas zum Gruß, bevor Ihr es leert. Prost!	Vous levez votre verre à la cantonade avant de le vider d’un trait. Santé !
+1003	%s thinks %s has failed.	%s glaubt, dass %s versagt hat.	Selon %s, %s a échoué.
+1004	%s thinks you have failed.	%s glaubt, dass Ihr versagt habt.	%s pense que vous avez échoué.
+1007	You think %s has failed.	Ihr glaubt, dass %s versagt hat.	Selon vous, %s a échoué.
+1008	%s has failed.	%s hat versagt.	%s a échoué.
+1009	You have failed.	Ihr habt versagt.	Vous avez échoué.
+1010	%s gives %s a high five!	%s schlägt in die Hand von %s ein!	%s en tape cinq avec %s !
+1011	%s gives you a high five!	%s gibt Euch Fünf!	%s vous en tape cinq !
+1012	You give %s a high five!	Ihr gebt %s Fünf!	Vous en tapez cinq avec %s !
+1013	%s puts up his hand for a high five.	%s hebt seine Hand - schlägt jemand ein?	%s lève la main pour en taper cinq.
+1014	You put up your hand for a high five.	Ihr hebt die Hand - hoffentlich schlägt jemand ein.	Vous levez la main pour en taper cinq.
+1015	%s puts up her hand for a high five.	%s hebt ihre Hand - schlägt jemand ein?	%s lève la main pour en taper cinq.
+1016	%s looks at %s absently.	%s blickt %s abwesend an.	%s regarde %s d’un air distrait.
+1017	%s looks at you absently.	%s blickt Euch abwesend an.	%s vous regarde d’un air distrait.
+1018	You look at %s absently.	Ihr blickt %s abwesend an.	Vous regardez %s d’un air distrait.
+1019	%s looks absent-minded.	%s blickt abwesend in die Ferne.	%s a l’air ailleurs.
+1020	You look absent-minded.	Ihr blickt abwesend in die Ferne.	Vous avez l’air distrait.
+1021	%s puts his arm around %s's shoulder.	%s legt einen Arm um die Schultern von %s.	%s met son bras autour de l’épaule |2 %s.
+1022	%s puts his arm around your shoulder.	%s legt einen Arm um Eure Schultern.	%s met son bras autour de votre épaule.
+1023	You put your arm around %s's shoulder.	Ihr legt einen Arm um die Schultern von %s.	Vous mettez votre bras autour de l’épaule |2 %s.
+1024	%s puts her arm around %s's shoulder.	%s legt einen Arm um die Schultern von %s.	%s met son bras autour de l’épaule |2 %s.
+1025	%s puts her arm around your shoulder.	%s legt einen Arm um Eure Schultern.	%s met son bras autour de votre épaule.
+1026	%s stares at %s in awe.	%s starrt %s ehrfürchtig an.	%s regarde %s avec admiration.
+1027	%s stares at you in awe.	%s starrt Euch ehrfürchtig an.	%s vous regarde avec admiration.
+1028	You stare at %s in awe.	Ihr starrt %s ehrfürchtig an.	Vous regardez %s avec admiration.
+1029	%s looks around in awe.	%s sieht sich von Ehrfurcht erfüllt um.	%s regarde autour de lui avec admiration.
+1030	You look around in awe.	Ihr seht Euch von Ehrfurcht erfüllt um.	Vous regardez autour de vous avec admiration.
+1031	%s digs through his backpack.	%s durchwühlt seine Taschen.	%s cherche dans son sac à dos.
+1032	You dig through your backpack.	Ihr wühlt Euch durch Eure Taschen.	Vous cherchez dans votre sac à dos.
+1033	%s digs through her backpack	%s durchwühlt ihre Taschen.	%s cherche dans son sac à dos.
+1034	%s has a bad feeling about this...	%s ahnt Schlimmes...	%s a un mauvais pressentiment…
+1035	You have a bad feeling about this...	Ihr ahnt Schlimmes...	Vous avez un mauvais pressentiment…
+1036	%s challenges %s to a duel.	%s fordert %s zu einem Duell heraus.	%s défie %s en duel.
+1037	%s challenges you to a duel.	%s fordert Euch zu einem Duell heraus.	%s vous propose un duel.
+1038	You challenge %s to a duel.	Ihr fordert %s zu einem Duell heraus.	Vous défiez %s en duel.
+1039	%s puts out a challenge to everyone. Bring it on!	%s fordert alle heraus. Na los, zeigt's mir!	%s défie tout le monde. C’est quand vous voulez !
+1040	You put out a challenge to everyone. Bring it on!	Ihr fordert alle heraus. Na los, zeigt's mir!	Vous défiez tout le monde. C’est quand vous voulez !
+1041	%s encourages %s to chug. CHUG! CHUG! CHUG!	%s feuert %s an, einen zu exen. SAUF! SAUF! SAUF!	%s encourage %s à faire teuf-teuf. TEUF-TEUF !
+1042	%s encourages you to chug. CHUG! CHUG! CHUG!	%s feuert Euch an, einen zu exen. SAUF! SAUF! SAUF!	%s vous encourage à faire teuf-teuf. TEUF-TEUF !
+1043	You encourage %s to chug. CHUG! CHUG! CHUG!	Ihr feuert %s an, einen zu exen. SAUF! SAUF! SAUF!	Vous encouragez %s à faire teuf-teuf. TEUF-TEUF !
+1044	%s takes a mighty quaff of his beverage.	%s nimmt einen gewaltigen Schluck von seinem Getränk.	%s prend une grande gorgée de sa boisson.
+1045	You take a mighty quaff of your beverage.	Ihr nehmt einen gewaltigen Schluck von Eurem Getränk.	Vous prenez une grande gorgée de votre boisson.
+1046	%s takes a mighty quaff of her beverage.	%s nimmt einen gewaltigen Schluck von ihrem Getränk.	%s prend une grande gorgée de sa boisson.
+1053	%s reached a new level. DING!	%s hat eine neue Stufe erreicht. DING!	%s a obtenu un niveau supplémentaire. DING !
+1054	You reached a new level. DING!	Ihr habt eine neue Stufe erreicht. DING!	Vous avez obtenu un niveau supplémentaire. DING !
+1056	%s looks at %s and covers his face with his palm.	%s sieht %s an und schlägt die Hände vor sein Gesicht.	%s regarde %s et se passe la main sur la figure.
+1057	%s looks at you and covers his face with his palm.	%s sieht Euch an und schlägt die Hände vor sein Gesicht.	%s vous regarde et se passe la main sur la figure.
+1058	You look at %s and cover your face with your palm.	Ihr seht %s an und schlagt die Hände vors Gesicht.	Vous regardez %s et vous vous passez la main sur la figure.
+1059	%s covers his face with his palm.	%s schlägt die Hände vor sein Gesicht.	%s se passe la main sur la figure.
+1060	You cover your face with your palm.	Ihr schlagt die Hände vors Gesicht.	Vous vous passez la main sur la figure.
+1061	%s looks at %s and covers her face with her palm.	%s sieht %s an und schlägt die Hände vor ihr Gesicht.	%s regarde %s et se passe la main sur la figure.
+1062	%s looks at you and covers her face with her palm.	%s sieht Euch an und schlägt die Hände vor ihr Gesicht.	%s vous regarde et se passe la main sur la figure.
+1063	%s covers her face with her palm.	%s schlägt die Hände vor ihr Gesicht.	%s se passe la main sur la figure.
+1064	%s faints at the sight of %s.	%s fällt beim Anblick von %s in Ohnmacht.	%s défaille à la vue |2 %s.
+1065	%s faints at the sight of you.	%s fällt bei Eurem Anblick in Ohnmacht.	%s défaille à votre vue.
+1066	You faint at the sight of %s.	Ihr fallt beim Anblick von %s in Ohnmacht.	Vous défaillez à la vue |2 %s.
+1067	%s faints.	%s wird ohnmächtig.	%s perd connaissance.
+1068	You faint.	Ihr fallt in Ohnmacht.	Vous perdez connaissance.
+1069	%s tells %s to go.	%s bittet %s, zu gehen.	%s dit à %s de s’en aller.
+1070	%s tells you to go.	%s bittet Euch, zu gehen.	%s vous dit de vous en aller.
+1071	You tell %s to go.	Ihr bittet %s, zu gehen.	Vous dites à %s de s’en aller.
+1072	%s tells everyone to go.	%s bittet alle, zu gehen.	%s dit à tout le monde de s’en aller.
+1073	You tell everyone to go.	Ihr bittet alle, zu gehen.	Vous dites à tout le monde de s’en aller.
+1074	%s tells %s that he must be going.	%s teilt %s mit, dass er gehen muss.	%s dit à %s qu’il doit s’en aller.
+1075	%s tells you that he must be going.	%s teilt Euch mit, dass er gehen muss.	%s vous dit qu’il doit s’en aller.
+1076	You tell %s that you must be going.	Ihr teilt %s mit, dass Ihr gehen müsst.	Vous dites à %s que vous devez vous en aller.
+1077	%s must be going.	%s muss gehen.	%s doit s’en aller.
+1078	You must be going.	Ihr müsst gehen.	Vous devez vous en aller.
+1079	%s tells %s that she must be going.	%s teilt %s mit, dass sie gehen muss.	%s dit à %s qu’elle doit s’en aller.
+1080	%s tells you that she must be going.	%s teilt Euch mit, dass sie gehen muss.	%s vous dit qu’elle doit s’en aller.
+1081	%s glowers at %s.	%s sieht %s übellaunig an.	%s lance un regard noir à %s.
+1082	%s glowers at you.	%s sieht Euch übellaunig an.	%s vous lance un regard noir.
+1083	You glower at %s.	Ihr seht %s übellaunig an.	Vous lancez un regard noir à %s.
+1084	%s glowers at everyone around him.	%s verbreitet eine düstere Stimmung.	%s lance un regard noir à tous ceux qui l’entourent.
+1085	You glower at averyone around you.	Ihr verbreitet eine düstere Stimmung.	Vous lancez un regard noir à tous ceux qui vous entourent.
+1086	%s glowers at everyone around her.	%s verbreitet eine düstere Stimmung.	%s lance un regard noir à tous ceux qui l’entourent.
+1087	%s is getting a headache from %s's antics.	%s bekommt Kopfschmerzen von dem Theater, das %s veranstaltet.	Les singeries |2 %s donnent mal à la tête à %s.
+1088	%s is getting a headache from your antics.	%s bekommt Kopfschmerzen von Eurem Theater.	Vos singeries donnent mal à la tête à %s.
+1089	You are getting a headache from %s's antics.	Ihr bekommt Kopfschmerzen von dem Theater, das %s veranstaltet.	Les singeries |2 %s vous donnent mal à la tête.
+1090	%s is getting a headache.	%s bekommt Kopfschmerzen.	%s commence à avoir mal à la tête.
+1091	You are getting a headache.	Ihr bekommt Kopfschmerzen.	Vous commencez à avoir mal à la tête.
+1092	%s hiccups loudly.	%s hat einen mächtigen Schluckauf.	%s hoquette avec bruit.
+1093	You hiccup loudly.	Ihr habt einen mächtigen Schluckauf.	Vous hoquetez avec bruit.
+1100	%s hisses at %s.	%s faucht %s an.	%s siffle en direction |2 %s.
+1101	%s hisses at you.	%s faucht Euch an.	%s siffle dans votre direction.
+1102	You hiss at %s.	Ihr faucht %s an.	Vous sifflez en direction de %s.
+1103	%s hisses at everyone around him.	%s faucht alle an.	%s siffle en direction de tous ceux qui l’entourent.
+1104	You hiss at everyone around you.	Ihr faucht alle an.	Vous sifflez en direction de tous ceux qui vous entourent.
+1105	%s hisses at everyone around her.	%s faucht alle an.	%s siffle en direction de tous ceux qui l’entourent.
+1106	%s holds %s's hand.	%s hält die Hand von %s.	%s tient la main |2 %s.
+1107	%s holds your hand.	%s hält Eure Hand.	%s vous tient la main.
+1108	You hold %s's hand.	Ihr haltet die Hand von %s.	Vous tenez la main |2 %s.
+1114	%s tells %s to hurry up.	%s drängt %s zur Eile.	%s dit à %s de se dépêcher.
+1115	%s tells you to hurry up.	%s drängt Euch zur Eile.	%s vous dit de vous dépêcher.
+1116	You tell %s to hurry up.	Ihr drängt %s zur Eile.	Vous dites à %s de se dépêcher.
+1117	%s tries to pick up the pace.	%s versucht, sich zu beeilen.	%s essaie de suivre le rythme.
+1118	You try to pick up the pace.	Ihr versucht, Euch zu beeilen.	Vous essayez de suivre le rythme.
+1119	%s has an idea!	%s hat eine Idee!	%s a une idée !
+1120	You have an idea!	Ihr habt eine Idee!	Vous avez une idée !
+1121	%s is jealous of %s.	%s ist eifersüchtig auf %s.	%s jalouse %s.
+1122	%s is jealous of you.	%s ist eifersüchtig auf Euch.	%s vous jalouse.
+1123	You are jealous of %s.	Ihr seid eifersüchtig auf %s.	Vous jalousez %s.
+1124	%s is jealous of everyone around him.	%s ist eifersüchtig auf alle.	%s jalouse tous ceux qui l’entourent.
+1125	You are jealous of everyone around you.	Ihr seid eifersüchtig auf alle.	Vous jalousez tous ceux qui vous entourent.
+1126	%s is jealous of everyone around her.	%s ist eifersüchtig auf alle.	%s jalouse tous ceux qui l’entourent.
+1127	%s wishes %s the best of luck.	%s wünscht %s alles Gute.	%s souhaite bonne chance à %s.
+1128	%s wishes you the best of luck.	%s wünscht Euch alles Gute.	%s vous souhaite bonne chance.
+1129	You wish %s the best of luck.	Ihr wünscht %s alles Gute.	Vous souhaitez bonne chance à %s.
+1130	%s wishes everyone good luck.	%s wünscht allen viel Erfolg.	%s souhaite bonne chance à tout le monde.
+1131	You wish everyone good luck.	Ihr wünscht allen viel Erfolg.	Vous souhaitez bonne chance à tout le monde.
+1132	%s pulls out his map.	%s faltet seine Karte auf.	%s sort sa carte.
+1133	You pull out your map.	Ihr faltet die Karte auf.	Vous sortez votre carte.
+1134	%s pulls out her map.	%s faltet ihre Karte auf.	%s sort sa carte.
+1135	%s pleads with %s for mercy.	%s fleht %s um Gnade an.	%s implore la clémence |2 %s.
+1136	%s pleads with you for mercy.	%s fleht Euch um Gnade an.	%s vous demande d’avoir pitié.
+1137	You plead with %s for mercy.	Ihr fleht %s um Gnade an.	Vous implorez la clémence |2 %s.
+1138	%s pleads for mercy.	%s fleht um Gnade.	%s demande pitié.
+1139	You plead for mercy.	Ihr fleht um Gnade.	Vous demandez pitié.
+1140	%s mutters angrily at %s. Hmmmph!	%s murmelt über %s verärgert vor sich hin. Hmmmph!	%s marmonne avec colère en direction |2 %s. Humpf !
+1141	%s mutters angrily at you. Hmmmph!	%s murmelt über Euch verärgert vor sich hin. Hmmmph!	%s marmonne avec colère dans votre direction. Humpf !
+1142	You mutter angrily at %s. Hmmmph!	Ihr murmelt über %s verärgert vor Euch hin. Hmmmph!	Vous marmonnez avec colère en direction |2 %s. Humpf !
+1143	%s mutters angrily to himself. Hmmmph!	%s murmelt verärgert vor sich hin. Hmmmph!	%s marmonne avec colère contre lui-même. Humpf !
+1144	You mutter angrily to yourself. Hmmmph!	Ihr murmelt verärgert vor Euch hin. Hmmmph!	Vous marmonnez avec colère contre vous-même. Humpf !
+1145	%s mutters angrily to herself. Hmmmph!	%s murmelt verärgert vor sich hin. Hmmmph!	%s marmonne avec colère contre elle-même. Humpf !
+1146	%s looks at %s nervously.	%s sieht %s nervös an.	%s regarde %s avec nervosité.
+1147	%s looks at you nervously.	%s sieht Euch nervös an.	%s vous regarde avec nervosité.
+1148	You look at %s nervously.	Ihr seht %s nervös an.	Vous regardez %s avec nervosité.
+1149	%s looks around nervously.	%s sieht sich nervös um.	%s lance un regard nerveux alentour.
+1150	You look around nervously.	Ihr seht Euch nervös um.	Vous lancez un regard nerveux alentour.
+1151	%s attempts to make %s an offer they can't refuse.	%s versucht, %s ein unwiderstehliches Angebot zu machen.	%s essaie de faire une offre impossible à refuser à %s.
+1152	%s attempts to make you an offer you can't refuse.	%s versucht, Euch ein unwiderstehliches Angebot zu machen.	%s essaie de vous faire une offre impossible à refuser.
+1153	You attempt to make %s an offer they can't refuse.	Ihr versucht, %s ein unwiderstehliches Angebot zu machen.	Vous essayez de faire à %s une offre impossible à refuser.
+1154	%s pets %s.	%s streichelt %s.	%s cajole %s.
+1155	%s pets you.	%s streichelt Euch.	%s vous cajole.
+1156	You pet %s.	Ihr streichelt %s.	Vous cajolez %s.
+1157	%s pinches %s.	%s kneift %s.	%s pince %s.
+1158	%s pinches you.	%s kneift Euch.	%s vous pince.
+1159	You pinch %s.	Ihr kneift %s.	Vous pincez %s.
+1160	%s pinches himself.	%s kneift sich.	%s se pince.
+1161	You pinch yourself.	Ihr kneift Euch.	Vous vous pincez.
+1162	%s pinches herself.	%s kneift sich.	%s se pince.
+1168	%s is proud of %s.	%s ist stolz auf %s.	%s éprouve de la fierté envers %s.
+1169	%s is proud of you.	%s ist stolz auf Euch.	Vous faites la fierté |2 %s.
+1170	You are proud of %s.	Ihr seid stolz auf %s.	%s fait votre fierté.
+1171	%s is proud of himself.	%s ist stolz auf sich.	%s est fier de lui.
+1172	You are proud of yourself.	Ihr seid stolz auf Euch.	Vous éprouvez une certaine fierté.
+1173	%s is proud of herself.	%s ist stolz auf sich.	%s est fière d’elle.
+1174	%s makes %s a promise.	%s macht %s ein Versprechen.	%s fait une promesse à %s.
+1175	%s makes you a promise.	%s macht Euch ein Versprechen.	%s vous fait une promesse.
+1176	You make %s a promise.	Ihr macht %s ein Versprechen.	Vous faites une promesse à %s.
+1177	%s checks %s for a pulse. Oh no!	%s prüft den Puls von %s. Oh nein!	%s cherche le pouls |2 %s. Oh non !
+1178	%s checks you for a pulse.	%s prüft Euren Puls.	%s cherche votre pouls.
+1179	You check %s for a pulse. Oh no!	Ihr prüft den Puls von %s. Oh nein!	Vous cherchez le pouls |2 %s. Oh non !
+1180	%s checks his own pulse.	%s prüft seinen Puls.	%s cherche son propre pouls.
+1181	You check your own pulse.	Ihr prüft Euren Puls.	Vous cherchez votre propre pouls.
+1182	%s punches %s's shoulder.	%s boxt %s gegen die Schulter.	%s donne un coup sur l’épaule |2 %s.
+1183	%s punches your shoulder.	%s boxt Euch gegen die Schulter.	%s donne un coup de poing sur votre épaule.
+1184	You punch %s's shoulder.	Ihr boxt %s gegen die Schulter.	Vous donnez un coup sur l’épaule |2 %s.
+1185	%s pouts at %s.	%s schmollt %s an.	%s fait la moue à %s.
+1186	%s pouts at you.	%s schmollt Euch an.	%s vous fait la moue.
+1187	You pout at %s.	Ihr schmollt %s an.	Vous faites la moue à %s.
+1188	%s pouts at everyone around him.	%s schmollt alle an.	%s fait la moue à tous ceux qui l’entourent.
+1189	You pout at everyone around you.	Ihr schmollt alle an.	Vous faites la moue à tous ceux qui vous entourent.
+1190	%s pouts at everyone around her.	%s schmollt alle an.	%s fait la moue à tous ceux qui l’entourent.
+1191	%s is filled with regret.	%s ist von Reue erfüllt.	%s ressent du regret.
+1192	You are filled with regret.	Ihr seid von Reue erfüllt.	Vous ressentez du regret.
+1199	%s vows revenge on %s.	%s schwört %s Rache.	%s jure de se venger |2 %s.
+1200	%s vows revenge on you.	%s schwört Euch Rache.	%s jure de se venger de vous.
+1201	You vow revenge on %s.	Ihr schwört %s Rache.	Vous jurez de vous venger |2 %s.
+1202	%s vows he will have his revenge.	%s schwört, dass er seine Rache haben wird.	%s jure qu’il se vengera.
+1203	You vow you will have your revenge.	Ihr schwört, dass Ihr Eure Rache haben werdet.	Vous jurez que vous vous vengerez.
+1204	%s vows she will have her revenge.	%s schwört, dass sie ihre Rache haben wird.	%s jure qu’elle se vengera.
+1205	%s rolls his eyes at %s.	%s rollt wegen %s mit den Augen.	%s roule des yeux en regardant %s.
+1206	%s rolls his eyes at you.	%s rollt Euretwegen mit den Augen.	%s roule des yeux en vous regardant.
+1207	You roll your eyes at %s.	Ihr rollt wegen %s mit den Augen.	Vous roulez des yeux en regardant %s.
+1208	%s rolls his eyes.	%s rollt mit den Augen.	%s roule des yeux.
+1209	You roll your eyes.	Ihr rollt mit den Augen.	Vous roulez des yeux.
+1210	%s rolls her eyes at %s.	%s rollt wegen %s mit den Augen.	%s roule des yeux en regardant %s.
+1211	%s rolls her eyes at you.	%s rollt Euretwegen mit den Augen.	%s roule des yeux en vous regardant.
+1212	%s rolls her eyes.	%s rollt mit den Augen.	%s roule des yeux.
+1213	%s ruffles %s's hair.	%s wuschelt %s durchs Haar.	%s décoiffe %s.
+1214	%s ruffles your hair.	%s wuschelt Euch durchs Haar.	%s vous décoiffe.
+1215	You ruffle %s's hair.	Ihr wuschelt %s durchs Haar.	Vous décoiffez %s.
+1216	%s ruffles his hair.	%s rauft sich die Haare.	%s se décoiffe.
+1217	You ruffle your hair.	Ihr rauft Euch die Haare.	Vous vous décoiffez.
+1218	%s ruffles her hair.	%s rauft sich die Haare.	%s se décoiffe.
+1219	%s hangs his head dejectedly.	%s lässt seinen Kopf hängen.	%s baisse la tête de découragement.
+1220	You hang your head dejectedly.	Ihr lasst den Kopf hängen.	Vous baissez la tête de découragement.
+1221	%s hangs her head dejectedly.	%s lässt ihren Kopf hängen.	%s baisse la tête de découragement.
+1222	%s scoffs at %s.	%s verhöhnt %s.	%s ricane en regardant %s.
+1223	%s scoffs at you.	%s verhöhnt Euch.	%s ricane en vous regardant.
+1224	You scoff at %s.	Ihr verhöhnt %s.	Vous ricanez en regardant %s.
+1225	%s scoffs.	%s spöttelt.	%s ricane.
+1226	You scoff.	Ihr spöttelt.	Vous ricanez.
+1227	%s scolds %s.	%s fährt %s an.	%s gronde %s.
+1228	%s scolds you.	%s fährt Euch an.	%s vous gronde.
+1229	You scold %s.	Ihr fahrt %s an.	Vous grondez %s.
+1230	%s scolds himself.	%s ärgert sich über sich selbst.	%s se gronde.
+1231	You scold yourself.	Ihr ärgert Euch über Euch selbst.	Vous vous grondez.
+1232	%s scolds herself.	%s ärgert sich über sich selbst.	%s se gronde.
+1233	%s scowls at %s.	%s blickt %s finster an.	%s grimace en regardant %s.
+1234	%s scowls at you.	%s blickt Euch finster an.	%s grimace en vous regardant.
+1235	You scowl at %s.	Ihr blickt %s finster an.	Vous grimacez en regardant %s.
+1236	%s scowls.	%s starrt finster vor sich hin.	%s prend un air renfrogné.
+1237	You scowl.	Ihr starrt finster vor Euch hin.	Vous prenez un air renfrogné.
+1238	%s scowls.	%s starrt finster vor sich hin.	%s prend un air renfrogné.
+1239	%s searches for something.	%s sucht nach etwas.	%s cherche quelque chose.
+1240	You search for something.	Ihr sucht nach etwas.	Vous cherchez quelque chose.
+1241	%s shakes his fist at %s.	%s schüttelt die Faust gen %s.	%s agite le poing en direction |2 %s.
+1242	%s shakes his fist at you.	%s schüttelt Euch gegenüber die Faust.	%s agite le poing dans votre direction.
+1243	You shake your fist at %s.	Ihr schüttelt die Faust gen %s.	Vous agitez le poing en direction |2 %s.
+1244	%s shakes his fist.	%s schüttelt seine Faust.	%s agite le poing.
+1245	You shake your fist.	Ihr schüttelt Eure Faust.	Vous agitez le poing.
+1246	%s shakes her fist at %s.	%s schüttelt die Faust gen %s.	%s agite le poing en direction |2 %s.
+1247	%s shakes her fist at you.	%s schüttelt Euch gegenüber die Faust.	%s agite son poing dans votre direction.
+1248	%s shakes her fist.	%s schüttelt ihre Faust.	%s agite le poing.
+1249	%s's eyes shift back and forth suspiciously.	%s beäugt argwöhnisch die Gegend.	Les yeux |2 %s tournent de tous les côtés avec méfiance.
+1250	Your eyes shift back and forth suspiciously.	Ihr beäugt argwöhnisch die Gegend.	Vos yeux tournent de tous les côtés avec méfiance.
+1251	%s shudders at the sight of %s.	%s erschaudert beim Anblick von %s.	%s frissonne à la vue |2 %s.
+1252	%s shudders at the sight of you.	%s erschaudert bei Eurem Anblick.	%s frissonne à votre vue.
+1253	You shudder at the sight of %s.	Ihr erschaudert beim Anblick von %s.	Vous frissonnez à la vue |2 %s.
+1254	%s shudders.	%s schaudert.	%s frissonne.
+1255	You shudder.	Ihr schaudert.	Vous frissonnez.
+1256	%s gives %s the signal.	%s gibt %s das Zeichen.	%s donne le signal à %s.
+1257	%s gives you the signal.	%s gibt Euch das Zeichen.	%s vous donne le signal.
+1258	You give %s the signal.	Ihr gebt %s das Zeichen.	Vous donnez le signal à %s.
+1259	%s gives the signal.	%s gibt das Zeichen.	%s donne le signal.
+1260	You give the signal.	Ihr gebt das Signal.	Vous donnez le signal.
+1262	%s tells %s to be quiet. Shhh!	%s mahnt %s zur Stille. Schhh!	%s dit à %s de se taire. Chut !
+1263	%s tells you to be quiet. Shhh!	%s mahnt Euch zur Stille. Schhh!	%s vous dit de vous taire. Chut !
+1264	You tell %s to be quiet. Shhh!	Ihr mahnt %s zur Stille. Schhh!	Vous dites à %s de se taire. Chut !
+1265	%s tells everyone to be quiet. Shhh!	%s mahnt alle zur Stille. Schhh!	%s dit à tout le monde de se taire. Chut !
+1266	You tell everyone to be quiet. Shhh!	Ihr mahnt alle zur Stille. Schhh!	Vous dites à tout le monde de se taire. Chut !
+1267	%s serenades %s with a song.	%s beruhigt %s mit einem Lied.	%s chante une sérénade à %s.
+1268	%s serenades you with a song.	%s beruhigt Euch mit einem Lied.	%s vous chante une sérénade.
+1269	You serenade %s with a song.	Ihr beruhigt %s mit einem Lied.	Vous chantez une sérénade à %s.
+1270	%s bursts into song.	%s beginnt zu singen.	%s se met à chanter.
+1271	You burst into song.	Ihr beginnt zu singen.	Vous vous mettez à chanter.
+1272	%s smacks %s upside the head.	%s verpasst %s einen Klaps auf den Hinterkopf.	%s frappe %s sur la tête.
+1273	%s smacks you upside the head.	%s verpasst Euch einen Klaps auf den Hinterkopf.	%s vous frappe sur la tête.
+1274	You smack %s upside the head.	Ihr verpasst %s einen Klaps auf den Hinterkopf.	Vous frappez %s sur la tête.
+1275	%s tries to sneak away from %s.	%s versucht, von %s fort zu schleichen.	%s essaie de fuir %s discrètement.
+1276	%s tries to sneak away from you.	%s versucht, von Euch fort zu schleichen.	%s essaie de vous fuir discrètement.
+1277	You try to sneak away from %s.	Ihr versucht, von %s fort zu schleichen.	Vous essayez de fuir %s discrètement.
+1278	%s tries to sneak away.	%s versucht, fort zu schleichen.	%s essaie de s’éloigner discrètement.
+1279	You try to sneak away.	Ihr versucht, fort zu schleichen.	Vous essayez de vous éloigner discrètement.
+1280	%s sneezes on %s. Achoo!	%s niest %s an. Hatschi!	%s éternue sur %s. Atchoum !
+1281	%s sneezes on you. Achoo!	%s niest Euch an. Hatschi!	%s éternue sur vous. Atchoum !
+1282	You sneeze on %s. Achoo!	Ihr niest %s an. Hatschi!	Vous éternuez sur %s. Atchoum !
+1283	%s sneezes. Achoo!	%s niest. Hatschi!	%s éternue. Atchoum !
+1284	You sneeze. Achoo!	Ihr niest. Hatschi!	Vous éternuez. Atchoum !
+1285	%s snorts derisively at %s.	%s schnaubt verächtlich über %s.	%s renifle avec dérision en regardant %s.
+1286	%s snorts derisively at you.	%s schnaubt verächtlich über Euch.	%s renifle avec dérision en vous regardant.
+1287	You snort derisively at %s.	Ihr schnaubt verächtlich über %s.	Vous reniflez avec dérision en regardant %s.
+1288	%s snorts.	%s schnaubt.	%s renifle.
+1289	You snort.	Ihr schnaubt.	Vous reniflez.
+1290	%s squeals at %s.	%s quiekt %s an.	%s couine en direction |2 %s.
+1291	%s squeals at you.	%s quiekt Euch an.	%s couine dans votre direction.
+1292	You squeal at %s.	Ihr quiekt %s an.	Vous couinez en direction |2 %s.
+1293	%s squeals like a pig.	%s quiekt wie ein Schwein.	%s couine comme un cochon.
+1294	You squeal like a pig.	Ihr quiekt wie ein Schwein.	Vous couinez comme un cochon.
+1295	%s tells %s to stop attacking.	%s befiehlt %s, den Angriff abzubrechen.	%s dit à %s d’arrêter d’attaquer.
+1296	%s tells you to stop attacking.	%s befiehlt Euch, den Angriff abzubrechen.	%s vous dit d’arrêter d’attaquer.
+1297	You tell %s to stop attacking.	Ihr befehlt %s, den Angriff abzubrechen.	Vous dites à %s d’arrêter d’attaquer.
+1298	%s tells everyone to stop attacking.	%s befiehlt allen, den Angriff abzubrechen.	%s dit à tout le monde d’arrêter d’attaquer.
+1299	You tell everyone to stop attacking.	Ihr befehlt allen, den Angriff abzubrechen.	Vous dites à tout le monde d’arrêter d’attaquer.
+1300	%s is suspicious of %s.	%s sieht %s misstrauisch an.	%s se méfie |2 %s.
+1301	%s is suspicious of you.	%s sieht Euch misstrauisch an.	%s se méfie de vous.
+1302	You are suspicious of %s.	Ihr seht %s misstrauisch an.	Vous vous méfiez |2 %s.
+1303	%s narrows his eyes in suspicion.	%s verengt misstrauisch die Augen.	%s plisse les yeux avec méfiance.
+1304	You narrow your eyes in suspicion.	Ihr verengt misstrauisch die Augen.	Vous plissez les yeux avec méfiance.
+1305	%s thinks about %s.	%s denkt über %s nach.	%s pense à %s.
+1306	%s thinks about you.	%s denkt über Euch nach.	%s pense à vous.
+1307	You think about %s.	Ihr denkt über %s nach.	Vous pensez à %s.
+1308	%s is lost in thought.	%s grübelt still vor sich hin.	%s est dans ses pensées.
+1309	You are lost in thought.	Ihr grübelt still vor Euch hin.	Vous êtes dans vos pensées.
+1310	%s offers %s a truce.	%s bietet %s einen Waffenstillstand an.	%s propose une trêve à %s.
+1311	%s offers you a truce.	%s bietet Euch einen Waffenstillstand an.	%s vous propose une trêve.
+1312	You offer %s a truce.	Ihr bietet %s einen Waffenstillstand an.	Vous proposez une trêve à %s.
+1313	%s twiddles his thumbs.	%s dreht Däumchen.	%s se tourne les pouces.
+1314	You twiddle your thumbs.	Ihr dreht Däumchen.	Vous vous tournez les pouces.
+1315	%s twiddles her thumbs.	%s dreht Däumchen.	%s se tourne les pouces.
+1316	%s warns %s.	%s warnt %s.	%s avertit %s.
+1317	%s warns you.	%s warnt Euch.	%s vous avertit.
+1318	You warn %s.	Ihr warnt %s.	Vous avertissez %s.
+1319	%s warns everyone.	%s warnt alle.	%s avertit tout le monde.
+1320	You warn everyone.	Ihr warnt alle.	Vous avertissez tout le monde.
+1321	%s snaps his fingers at %s.	%s schnippt mit den Fingern nach %s.	%s claque des doigts en direction |2 %s.
+1322	%s snaps his fingers at you.	%s schnippt mit den Fingern nach Euch.	%s claque des doigts dans votre direction.
+1323	You snap your fingers at %s.	Ihr schnippt mit den Fingern nach %s.	Vous claquez des doigts en direction |2 %s.
+1324	%s snaps his fingers.	%s schnippt mit den Fingern.	%s claque des doigts.
+1325	You snap your fingers.	Ihr schnippt mit den Fingern.	Vous claquez des doigts.
+1326	%s snaps her fingers at %s.	%s schnippt mit den Fingern nach %s.	%s claque des doigts en direction |2 %s.
+1327	%s snaps her fingers at you.	%s schnippt mit den Fingern nach Euch.	%s claque des doigts dans votre direction.
+1328	%s snaps her fingers.	%s schnippt mit den Fingern.	%s claque des doigts.
+1329	%s narrows her eyes in suspicion.	%s verengt misstrauisch die Augen.	%s plisse les yeux avec méfiance.
+1330	%s stretches his arms out.	%s streckt seine Arme aus.	%s tend les bras.
+1331	You stretch your arms out.	Ihr streckt Eure Arme aus.	Vous tendez les bras.
+1332	%s stretches her arms out.	%s streckt ihre Arme aus.	%s tend les bras.
+1333	%s has a bad feeling about %s.	%s hat ein schlechtes Gefühl bei %s.	%s a un mauvais pressentiment concernant %s.
+1334	%s has a bad feeling about you.	%s hat ein schlechtes Gefühl bei Euch.	%s a un mauvais pressentiment vous concernant.
+1335	You have a bad feeling about %s.	Ihr habt ein schlechtes Gefühl bei %s.	Vous avez un mauvais pressentiment concernant %s.
+1336	%s thinks %s is charming.	%s findet %s wirklich anziehend.	Selon %s, %s ne manque pas de charme.
+1337	%s thinks you're charming.	%s findet Euch charmant.	%s trouve que vous avez du charme.
+1338	You think %s is charming.	Ihr findet %s charmant.	Selon vous, %s ne manque pas de charme.
+1339	%s puts on the charm.	%s lässt seinen Charme spielen.	%s met son charme en avant.
+1340	You put on the charm.	Ihr lasst Euren Charme spielen.	Vous mettez votre charme en avant.
+1341	%s covers %s's ears.	%s hält %s die Ohren zu.	%s bouche les oreilles |2 %s.
+1342	%s covers your ears.	%s hält Euch die Ohren zu.	%s bouche vos oreilles.
+1343	You cover %s's ears.	Ihr haltet %s die Ohren zu.	Vous bouchez les oreilles |2 %s.
+1344	%s covers his ears.	%s hält sich die Ohren zu.	%s se bouche les oreilles.
+1345	You cover your ears.	Ihr haltet Euch die Ohren zu.	Vous vous bouchez les oreilles.
+1346	%s covers her ears.	%s hält sich die Ohren zu.	%s se bouche les oreilles.
+1347	%s crosses his arms at %s. Hmph!	%s verschränkt die Arme. %s... Hmph!	%s croise les bras face à %s. Humpf !
+1348	%s crosses his arms at you. Hmph!	%s verschränkt die Arme. Hmph! - Er meint wohl Euch.	%s croise les bras face à vous. Humpf !
+1349	You cross your arms at %s. Hmph!	Ihr verschränkt die Arme. %s... Hmph!	Vous croisez les bras face à %s. Humpf !
+1350	%s crosses his arms.	%s verschränkt die Arme.	%s croise les bras.
+1351	You cross your arms.	Ihr verschränkt die Arme.	Vous croisez les bras.
+1352	%s crosses her arms at %s. Hmph!	%s verschränkt die Arme. %s... Hmph!	%s croise les bras face à %s. Humpf !
+1353	%s crosses her arms at you. Hmph!	%s verschränkt die Arme. Hmph! - Sie meint wohl Euch.	%s croise les bras face à vous. Humpf !
+1354	%s crosses her arms.	%s verschränkt ihre Arme.	%s croise les bras.
+1355	%s congratulates %s on a new level. DING!	%s gratuliert %s zur neuen Stufe. DING!	%s félicite %s pour son niveau supplémentaire. DING !
+1356	%s congratulates you on a new level. DING!	%s gratuliert Euch zur neuen Stufe. DING!	%s vous félicite pour votre niveau supplémentaire. DING !
+1357	You congratulate %s on a new level. DING!	Ihr gratuliert %s zur neuen Stufe. DING!	Vous félicitez %s pour son niveau supplémentaire. DING !
+1358	%s looks at %s.	%s sieht %s an.	%s regarde %s.
+1359	%s looks at you.	%s sieht Euch an.	%s vous regarde.
+1360	You look at %s.	Ihr seht %s an.	Vous regardez %s.
+1361	%s looks around.	%s sieht sich um.	%s observe les alentours.
+1362	You look around.	Ihr seht Euch um.	Vous observe les alentours.
+1363	%s wishes someone would hold his hand.	%s wünscht sich, jemand würde seine Hand halten.	%s aimerait que quelqu’un lui tienne la main.
+1364	You wish someone would hold your hand.	Ihr wünscht Euch, jemand würde Eure Hand halten.	Vous aimeriez que quelqu’un vous tienne la main.
+1365	%s wishes someone would hold her hand.	%s wünscht sich, jemand würde ihre Hand halten.	%s aimerait que quelqu’un lui tienne la main.
+1366	%s wants to make an offer.	%s möchte ein Angebot machen.	%s veut faire une offre.
+1367	You want to make an offer.	Ihr möchtet ein Angebot machen.	Vous voulez faire une offre.
+1368	%s needs to be petted.	%s braucht Streicheleinheiten.	%s veut des cajoleries.
+1369	You need to be petted.	Ihr braucht Streicheleinheiten.	Vous voulez que quelqu’un vous cajole.
+1370	%s punches himself.	%s schlägt sich selbst.	%s se frappe.
+1371	You punch yourself.	Ihr schlagt Euch selbst.	Vous vous frappez.
+1372	%s punches herself.	%s schlägt sich selbst.	%s se frappe.
+1373	%s thinks that %s will regret it.	%s glaubt, dass %s das noch bereuen wird.	Selon %s, %s le regrettera.
+1374	%s thinks that you will regret it.	%s glaubt, dass Ihr das noch bereuen werdet.	%s pense que vous allez le regretter.
+1375	You think that %s will regret it.	Ihr glaubt, dass %s das noch bereuen wird.	Selon vous, %s le regrettera.
+1376	%s searches %s for something.	%s durchsucht %s nach etwas.	%s fouille %s à la recherche de quelque chose.
+1377	%s searches you for something.	%s durchsucht Euch nach etwas.	%s vous fouille à la recherche de quelque chose.
+1378	You search %s for something.	Ihr durchsucht %s nach etwas.	Vous fouillez %s à la recherche de quelque chose.
+1379	%s objects to %s.	%s widerspricht %s.	%s s’oppose à %s.
+1380	%s objects to you.	%s widerspricht Euch.	%s s’oppose à vous.
+1381	You object to %s.	Ihr widersprecht %s.	Vous vous opposez à %s.
+1382	%s OBJECTS!	%s erhebt EINSPRUCH!	%s OBJECTE !
+1383	You OBJECT!	Ihr erhebt EINSPRUCH!	Vous OBJECTEZ !
+1384	%s gives %s a shifty look.	%s späht gerissen zu %s hinüber.	%s jette un regard louche à %s.
+1385	%s gives you a shifty look.	%s späht gerissen zu Euch hinüber.	%s vous jette un regard louche.
+1386	You give %s a shifty look.	Ihr späht gerissen zu %s hinüber.	Vous jetez un regard louche à %s.
+1387	%s smacks his forehead.	%s schlägt sich die Stirn.	%s se frappe le front.
+1388	You smack your forehead.	Ihr schlagt Euch die Stirn.	Vous vous frappez le front.
+1389	%s smacks her forehead.	%s schlägt sich die Stirn.	%s se frappe le front.
+1390	%s offers a truce.	%s bietet einen Waffenstillstand an.	%s propose une trêve.
+1391	You offer a truce.	Ihr bietet einen Waffenstillstand an.	Vous proposez une trêve.
+1392	%s sweats at the sight of %s.	%s kommt angesichts von %s ins Schwitzen.	%s est en sueur à la vue |2 %s.
+1393	%s sweats at the sight of you.	%s kommt Euch gegenüber ins Schwitzen.	%s est en sueur à votre vue.
+1394	You sweat at the sight of %s.	Ihr kommt angesichts von %s ins Schwitzen.	Vous êtes en sueur à la vue |2 %s.
+1395	%s is sweating.	%s schwitzt.	%s est en sueur.
+1396	You are sweating.	Ihr schwitzt.	Vous êtes en sueur.
+1397	%s checks her own pulse.	%s prüft ihren Puls.	%s cherche son propre pouls.
+1398	%s was happy to help %s.	%s hat %s gern geholfen.	%s s’est fait un plaisir d’aider %s.
+1399	%s was happy to help you.	%s hat Euch gern geholfen.	%s s’est fait un plaisir de vous aider.
+1400	You were happy to help %s.	Ihr habt %s gern geholfen.	Vous vous êtes fait un plaisir d’aider %s.
+1401	%s was happy to help.	%s hat gern geholfen.	%s s’est fait un plaisir d’aider.
+1402	You were happy to help.	Ihr habt gern geholfen.	Vous vous êtes fait un plaisir d’aider.
+1729	%s is blown away by %s.	%s ist von %s begeistert.	%s reste bouche bée en regardant %s.
+1730	%s is blown away by you.	%s ist von Euch begeistert.	Vous faites forte impression à %s.
+1731	You are blown away by %s.	Ihr seid von %s begeistert.	%s vous fait forte impression.
+1732	%s is blown away.	%s ist begeistert.	%s n’en croit pas ses yeux.
+1733	You are blown away.	Ihr seid begeistert.	Vous n’en croyez pas vos yeux.
+1734	%s is blown away.	%s ist begeistert.	%s n’en croit pas ses yeux.
+1735	%s made a mistake.	%s hat einen Fehler gemacht.	%s a fait une erreur.
+1736	%s made a mistake.	%s hat einen Fehler gemacht.	%s a fait une erreur.
+1737	You made a mistake.	Ihr habt einen Fehler gemacht.	Vous avez fait une erreur.
+1738	%s made a mistake.	%s hat einen Fehler gemacht.	%s a fait une erreur.
+1739	You made a mistake.	Ihr habt einen Fehler gemacht.	Vous avez fait une erreur.
+1740	%s made a mistake.	%s hat einen Fehler gemacht.	%s a fait une erreur.
+1751	%s meows at %s.	%s miaut %s an.	%s miaule sur %s.
+1752	%s meows at you.	%s miaut Euch an.	%s vous miaule dessus.
+1753	You meow at %s.	Ihr miaut %s an.	Vous miaulez sur %s.
+1754	%s meows.	%s miaut.	%s miaule.
+1755	You meow.	Ihr miaut.	Vous miaulez.
+1756	%s boops %s's nose.	%s gibt %s einen Nasenstupser.	%s fait une pichenette sur le nez |2 %s.
+1757	%s boops your nose.	%s gibt Euch einen Nasenstupser.	%s vous fait une pichenette sur le nez.
+1758	You boop %s's nose.	Ihr gebt %s einen Nasenstupser.	Vous faites une pichenette sur le nez |2 %s.
+1759	%s boops his own nose.	%s stupst seine eigene Nase an.	%s se fait une pichenette sur le nez.
+1760	You boop your own nose. Boop!	Ihr stupst Eure eigene Nase an. Stups!	Vous vous faites une pichenette sur le nez.
+1761	%s boops her own nose.	%s stupst ihre eigene Nase an.	%s se fait une pichenette sur le nez.

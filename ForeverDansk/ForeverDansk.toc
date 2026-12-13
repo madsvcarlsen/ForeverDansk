@@ -19,6 +19,7 @@ Locales/Npcs_daDK.lua
 Locales/Objects_daDK.lua
 Locales/Quests_daDK.lua
 Locales/Speech_daDK.lua
+Locales/Emotes_daDK.lua
 Locales/Vendelbo.lua
 Locales/VendelboWords.lua
 Locales/Coverage.lua
@@ -38,6 +39,7 @@ Windows/QuestFrame.lua
 Windows/MerchantFrame.lua
 Windows/LootFrame.lua
 Windows/ChatMessages.lua
+Windows/Emotes.lua
 Windows/ObjectiveTracker.lua
 Windows/MailFrame.lua
 Windows/FriendsFrame.lua

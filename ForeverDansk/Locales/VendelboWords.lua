@@ -11077,6 +11077,7 @@ ns.DIALECT_WORDS = {
   ["Polarulv"] = "Polarulw",
   ["Polstrede"] = "Polstr",
   ["Polykromatisk"] = "Pulykromatisk",
+  ["Pomeroj"] = "Pumeroj",
   ["Pomeroy"] = "Pumeroy",
   ["Portaleffekt"] = "Powrtaleffekt",
   ["Portalen"] = "Portali",

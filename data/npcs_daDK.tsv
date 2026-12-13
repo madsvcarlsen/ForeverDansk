@@ -1398,11 +1398,11 @@ name	Chomper	Tygger	claude-haiku-5-5
 name	Christi Galvanis	Christi Galvanis	claude-haiku-5-5
 name	Christi Stockton	Christi Stockton	claude-haiku-5-5
 name	Christina Von Stavern	Christina Von Stavern	claude-haiku-5-5
-name	Christoph Faral	Kristoffer Faral	madsvcarlsen
-name	Christoph Jeffcoat	Kristoffer Jeffcoat	madsvcarlsen
-name	Christoph Walker	Kristoffer Walker	madsvcarlsen
-name	Christopher Drakul	Christoffer Drakul	claude-haiku-5-5
-name	Christopher Hewen	Christoffer Hewen	claude-haiku-5-5
+name	Christoph Faral	Christoph Faral	madsvcarlsen
+name	Christoph Jeffcoat	Christoph Jeffcoat	madsvcarlsen
+name	Christoph Walker	Christoph Walker	madsvcarlsen
+name	Christopher Drakul	Christopher Drakul	madsvcarlsen
+name	Christopher Hewen	Christopher Hewen	madsvcarlsen
 name	Chromatic Dragonspawn	Kromatisk Drageafkom	claude-haiku-5-5
 name	Chromatic Elite Guard	Kromatisk Elitevagt	madsvcarlsen
 name	Chromatic Whelp	Kromatisk Dragehvalp	madsvcarlsen
@@ -3652,8 +3652,8 @@ name	Herak the Pillager	Plyndreren Herak	madsvcarlsen
 name	Heralath Fallowbrook	Heralath Brakbæk	claude-haiku-5-5
 name	Herald	Herold	claude-haiku-5-5
 name	Herald Moonstalker	Herold Månesmyger	claude-haiku-5-5
-name	Herald of Thrall	Herold af Thrall	claude-haiku-5-5
-name	Herbalist Pomeroy	Urtekyndig Pomeroy	claude-haiku-5-5
+name	Herald of Thrall	Herold af Træll	madsvcarlsen
+name	Herbalist Pomeroy	Urtekyndig Pomeroj	madsvcarlsen
 name	Herble Baubbletump	Herble Baubbletump	claude-haiku-5-5
 name	Here!	Here!	claude-haiku-5-5
 name	Herod	Herod	claude-haiku-5-5
@@ -5393,7 +5393,7 @@ name	Morok'ra	Morok'ra	claude-haiku-5-5
 name	Morphaz	Morfaz	madsvcarlsen
 name	Morqhan Arkanev	Morqhan Arkanev	claude-haiku-5-5
 name	Morridune	Morridune	claude-haiku-5-5
-name	Morris Lawry	Morris Lawry	claude-haiku-5-5
+name	Morris Lawry	Morris Lavri	madsvcarlsen
 name	Morta'gya the Keeper	Vogteren Morta'gya	madsvcarlsen
 name	Mortar	Mortér	claude-haiku-5-5
 name	Mortimer Montague	Mortimer Montague	claude-haiku-5-5
@@ -5796,7 +5796,7 @@ name	Off-Duty Pack Mule	Frit Pakkemuldyr	claude-haiku-5-5
 name	Officer Areyn	Officer Areyn	claude-haiku-5-5
 name	Officer Brady	Betjent Brady	claude-haiku-5-5
 name	Officer Jaxon	Betjent Jaksen	madsvcarlsen
-name	Officer Pomeroy	Betjent Pomeroy	claude-haiku-5-5
+name	Officer Pomeroy	Betjent Pomeroj	madsvcarlsen
 name	Ogg'marr	Ogg'marr	claude-haiku-5-5
 name	Oggleflint	Oggleflint	claude-haiku-5-5
 name	Oglethorpe Obnoticus	Oglethorpe Obnoticus	claude-haiku-5-5
@@ -8057,7 +8057,7 @@ name	Thotar	Thotar	claude-haiku-5-5
 name	Thra	Thra	claude-haiku-5-5
 name	Thrag Stonehoof	Thrag Stenhov	claude-haiku-5-5
 name	Thragomm	Thragomm	claude-haiku-5-5
-name	Thrall	Thrall	claude-haiku-5-5
+name	Thrall	Træll	madsvcarlsen
 name	Thralosh	Thralosh	claude-haiku-5-5
 name	Thrash	Thrash	claude-haiku-5-5
 name	Thrashtail Basilisk	Piskehale Basilisk	claude-haiku-5-5

@@ -62,6 +62,7 @@ local function formatPattern(fmt)
   end
   return table.concat(out) .. "$", args
 end
+ns.formatPattern = formatPattern
 
 -- The singular (1) or plural (2) form of each "|4day:days;" in `text`; 0 keeps the raw code, which a font string resolves only when drawn.
 local function pluralForm(text, n)

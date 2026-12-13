@@ -24,6 +24,7 @@ COLUMNS = {
     "ItemSparse.Description_lang": "ID",
     "ItemSparse.Display_lang": "ID",
     "Spell.Description_lang": "ID",
+    "EmotesTextData.Text_lang": "ID",
 }
 
 

@@ -10412,7 +10412,7 @@ L.PLAYER_FRAME_SHOW_CASTBARS = { en = "Cast Bar Underneath", da = "Kastebjælke 
 L.SPELL_FAILED_CUSTOM_ERROR_137 = { en = "You need to be closer to Aggra's Air Totem, in the west.", da = "Du skal være tættere på Aggras luft-totem i vest.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_138 = { en = "You need to be closer to Aggra's Water Totem, in the north.", da = "Du skal være tættere på Aggras vand-totem i nord.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_139 = { en = "You need to be closer to Aggra's Earth Totem, in the east.", da = "Du skal være tættere på Aggras jord-totem i øst.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_140 = { en = "You need to be closer to Aggra's Fire Totem, near Thrall.", da = "Du skal være tættere på Aggras ild-totem ved Thrall.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_140 = { en = "You need to be closer to Aggra's Fire Totem, near Thrall.", da = "Du skal være tættere på Aggras ild-totem ved Træll.", by = "madsvcarlsen" }
 L.POWER_TYPE_CONSUMING_FLAME = { en = "Consuming Flame", da = "Fortærende flamme", by = "claude-haiku-5-5" }
 L.DEFAULT_CUF_PROFILE_NAME = { en = "Primary", da = "Primær", by = "claude-haiku-5-5" }
 L.START_WARGAME = { en = "Start War Game", da = "Start krigsspil", by = "claude-haiku-5-5" }
@@ -12820,7 +12820,7 @@ L.ITEM_DELTA_DUAL_WIELD_COMPARISON_OFFHAND_DESCRIPTION = { en = "(With |c%s%s|r 
 L.ITEM_DELTA_DUAL_WIELD_COMPARISON_MAINHAND_DESCRIPTION = { en = "(With |c%s%s|r equipped in your main-hand)", da = "(Med |c%s%s|r påtaget i primærhånden)", by = "claude-haiku-5-5" }
 L.ITEM_COMPARISON_SWAP_ITEM_OFFHAND_DESCRIPTION = { en = "Press %s to cycle through your off-hand items.", da = "Tryk på %s for at skifte mellem dine genstande i anden hånd.", by = "claude-haiku-5-5" }
 L.ITEM_COMPARISON_SWAP_ITEM_MAINHAND_DESCRIPTION = { en = "Press %s to cycle through your main-hand items.", da = "Tryk på %s for at skifte mellem dine genstande i primærhånden.", by = "claude-haiku-5-5" }
-L.SPLASH_BOOST_RIGHT_DESC_HORDE = { en = "Head to the Blasted Lands and talk to Thrall.", da = "Tag til De Hærgede Lande og tal med Thrall.", by = "madsvcarlsen" }
+L.SPLASH_BOOST_RIGHT_DESC_HORDE = { en = "Head to the Blasted Lands and talk to Thrall.", da = "Tag til De Hærgede Lande og tal med Træll.", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_226 = { en = "You can't do that while holding Empowered Ore.", da = "Du kan ikke gøre det, mens du bærer Empowered Ore.", by = "claude-haiku-5-5" }
 L.GARRISON_TROPHY_NOT_SELECTED_TOOLTIP = { en = "Monument Not Yet Placed", da = "Monument ikke placeret endnu", by = "claude-haiku-5-5" }
 L.CLEAN_UP_BAGS_TUTORIAL = { en = "Click this button to clean up your bags.|n|nIt auto-sorts and moves items out of the way to make room for new items.", da = "Klik på denne knap for at rydde op i dine tasker.|n|nDen sorterer automatisk og flytter genstande væk for at skabe plads til nye genstande.", by = "claude-haiku-5-5" }
@@ -19104,7 +19104,7 @@ L.NPEV2_REGIONAL_CHAT_AVAILABLE = { en = "Regional Chat Service is now available
 L.SPELL_FAILED_CUSTOM_ERROR_513 = { en = "You have already built this construct", da = "Du har allerede bygget denne konstruktion.", by = "claude-haiku-5-5" }
 L.JAILERS_TOWER_LEVEL_TOAST_ARKOBAN_HALL = { en = "Arkoban Hall", da = "Arkoban Hall", by = "claude-haiku-5-5" }
 L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_JAINA = { en = "Torment Chamber: Jaina", da = "Torment Chamber: Jaina", by = "claude-haiku-5-5" }
-L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_THRALL = { en = "Torment Chamber: Thrall", da = "Torment Chamber: Thrall", by = "claude-haiku-5-5" }
+L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_THRALL = { en = "Torment Chamber: Thrall", da = "Torment Chamber: Træll", by = "madsvcarlsen" }
 L.JAILERS_TOWER_LEVEL_TOAST_TORMENTCHAMBER_ANDUIN = { en = "Torment Chamber: Anduin", da = "Torment Chamber: Anduin", by = "claude-haiku-5-5" }
 L.MINIMAP_TRACKING_BARBER = { en = "Barber", da = "Barber", by = "claude-haiku-5-5" }
 L.MYTHIC_PLUS_FIRST_SEASON = { en = "The first Shadowlands Mythic dungeon season has begun!", da = "Den første Mytisk-dungeonsæson i Shadowlands er begyndt!", by = "madsvcarlsen" }
@@ -19829,7 +19829,7 @@ L.PCT_FLOW_DESTINATION_REALM_LABEL = { en = "Destination Realm |cFF7F7F7F(option
 L.PCT_FLOW_DESTINATION_ACCOUNT_LABEL_DROPDOWN = { en = "Destination Account |cFF7F7F7F(optional)|r", da = "Bestemmelseskonto |cFF7F7F7F(valgfri)|r", by = "claude-haiku-5-5" }
 L.PCT_FLOW_DESTINATION_ACCOUNT_LABEL_EDIT = { en = "Destination Blizzard Account", da = "Bestemmelsens Blizzard-konto", by = "claude-haiku-5-5" }
 L.CLICK_BIND_MODE = { en = "Click Casting", da = "Klikbesværgelse", by = "claude-haiku-5-5" }
-L.THRALL_NAME = { en = "Thrall", da = "Thrall", by = "claude-haiku-5-5" }
+L.THRALL_NAME = { en = "Thrall", da = "Træll", by = "madsvcarlsen" }
 L.PCT_FLOW_DESTINATION_ACCOUNT_DROPDOWN_NONE = { en = "None", da = "Ingen", by = "claude-haiku-5-5" }
 L.VIDEO_OPTIONS_RESAMPLE_QUALITY_POINT = { en = "An upscale resulting in a hard, pixelated image.", da = "En opskalering, der giver et hårdt, pixelleret billede.", by = "claude-haiku-5-5" }
 L.VIDEO_OPTIONS_RESAMPLE_QUALITY_BILINEAR = { en = "An upscale resulting in a very soft image or standard quality SSAA if above 100% render scale.", da = "En opskalering, der giver et meget blødt billede, eller SSAA i standardkvalitet, hvis gengivelsesskalaen er over 100 %.", by = "claude-haiku-5-5" }
@@ -24544,7 +24544,7 @@ L.DAMAGE_METER_TYPE_AVOIDABLE_DAMAGE_TAKEN = { en = "Avoidable Damage Taken", da
 L.DAMAGE_METER_EDIT_MODE_SOURCE_1 = { en = "Arthas", da = "Arthas", by = "claude-haiku-5-5" }
 L.DAMAGE_METER_EDIT_MODE_SOURCE_2 = { en = "Jaina", da = "Jaina", by = "claude-haiku-5-5" }
 L.DAMAGE_METER_EDIT_MODE_SOURCE_3 = { en = "Gul'dan", da = "Gul'dan", by = "claude-haiku-5-5" }
-L.DAMAGE_METER_EDIT_MODE_SOURCE_4 = { en = "Thrall", da = "Thrall", by = "claude-haiku-5-5" }
+L.DAMAGE_METER_EDIT_MODE_SOURCE_4 = { en = "Thrall", da = "Træll", by = "madsvcarlsen" }
 L.DAMAGE_METER_EDIT_MODE_SOURCE_5 = { en = "Uther", da = "Uther", by = "claude-haiku-5-5" }
 L.DAMAGE_METER_EDIT_MODE_SOURCE_6 = { en = "Illidan", da = "Illidan", by = "claude-haiku-5-5" }
 L.DAMAGE_METER_EDIT_MODE_SOURCE_7 = { en = "Sylvanas", da = "Sylvanas", by = "claude-haiku-5-5" }

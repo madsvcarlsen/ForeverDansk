@@ -360,7 +360,6 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Courier (foran navn) | Kurer | Courier Hammerfall er Kurer Hammerfall |
 | High Explorer / Librarian / Prospector / Curator / Advisor / Historian / Auctioneer (foran navn) | Overudforsker / Bibliotekar / Malmsøger / Kurator / Rådgiver / Historiker / Auktionarius | Prospector Ironband er Malmsøger Ironband |
 | NPC-rang foran navn | Captain = Kaptajn, Sergeant = Sergent, Lieutenant = Løjtnant, Commander = Kommandant, Marshal = Marskal, General = General, Corporal = Korporal, Private = Menig, Footman = Fodsoldat, Scout = Spejder, Deputy = Vicesherif, Mayor = Borgmester, Magistrate = Magistrat, Archmage = Ærkemagiker, Warlord = Krigsherre, Overseer = Opsynsmand, Foreman = Formand, Elder = Ældste, Brother = Broder, Sister = Søster, Father = Fader, Mother = Moder, Apprentice = Lærling, King = Kong, Queen = Dronning, Prince = Prins, Princess = Prinsesse, Lord = Herre, Lady = Frue | |
-| Grunt | Grunt | uændret; udtales på dansk |
 | Honor Points / Rank Points | Ærepoint / Rangpoint | |
 | Merchant's Favor | Købmandsgunst | |
 | Tarnished Undermine Real | Anløben Undermine-real | |
@@ -428,4 +427,6 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Wyrmkin | Ormefrænde | Sort Ormefrænde, Ormefrænde Drømmevandrer |
 | Lord | Herre | Herre Alexei Barov, Klippenæve Herre |
 | Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
+| Thrall (navnet) | Træll (genitiv Trælls) | Herold af Træll, Trælls Fæstning; træl som almindeligt ord forbliver Træl; Thrallmar forbliver uændret |
+| Adept | Adept (bestemt form adepten) | Skarlagen Adept, Adeptens Kappe, Kraftig Adeptkåbe |
 | Minor, Lesser, Greater, Superior, Major (genstande og besværgelser) | Ringe, Let, Kraftig, Overlegen, Mægtig | Let Helbredende Drik, Kraftig Manadrik; væsner beholder Mindre og Større |

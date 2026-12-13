@@ -7,7 +7,7 @@ for en, da in pairs({
   ["Accessories Quartermaster"] = "Tilbehørsforsyningsmester",
   ["Adventurer"] = "Eventyrer",
   ["Advisor"] = "Rådgiver",
-  ["Advisor to Thrall"] = "Rådgiver for Thrall",
+  ["Advisor to Thrall"] = "Rådgiver for Træll",
   ["Agent of Therazane"] = "Agent for Therazane",
   ["Agent of the Black Market"] = "Agent for det sorte marked",
   ["Al'Aketh Missionary"] = "Al'Aketh-missionær",
