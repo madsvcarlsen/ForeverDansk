@@ -18,9 +18,9 @@ Vendelbomål                                              31720    50184  63.2%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5           102979
-  unknown                     42485
-  madsvcarlsen                10773
+  claude-haiku-5-5           102656
+  unknown                     42329
+  madsvcarlsen                11248
   claude-sonnet-5-5             148
   claude-opus-5-5                65
 

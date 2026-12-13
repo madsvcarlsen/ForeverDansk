@@ -53,33 +53,33 @@
 0/1	Free Action Potion	Drik med Fri Handling	unknown
 0/1	Frenzy Potion	Vanvidsdrik	unknown
 0/1	Frost Protection Potion	Frostbeskyttelsesdrik	unknown
-0/1	Greater Arcane Protection Potion	Større Arkanbeskyttelsesdrik	unknown
-0/1	Greater Discolored Healing Potion	Større Misfarvet Helbredende Drik	unknown
-0/1	Greater Dreamless Sleep Potion	Større Drik med Drømmeløs Søvn	unknown
-0/1	Greater Fire Protection Potion	Større Ildbeskyttelsesdrik	unknown
-0/1	Greater Frenzy Potion	Større Vanvidsdrik	unknown
-0/1	Greater Frost Protection Potion	Større Frostbeskyttelsesdrik	unknown
-0/1	Greater Healing Potion	Større Helbredende Drik	unknown
-0/1	Greater Holy Protection Potion	Større Helligbeskyttelsesdrik	unknown
-0/1	Greater Mana Potion	Større Manadrik	unknown
-0/1	Greater Mender's Potion	Større Lægedrik	unknown
-0/1	Greater Nature Protection Potion	Større Naturbeskyttelsesdrik	unknown
-0/1	Greater Shadow Protection Potion	Større Skyggebeskyttelsesdrik	unknown
-0/1	Greater Spellblasting Potion	Større Magisprængningsdrik	unknown
-0/1	Greater Stoneshield Potion	Større Stenskjoldsdrik	unknown
+0/1	Greater Arcane Protection Potion	Kraftig Arkanbeskyttelsesdrik	madsvcarlsen
+0/1	Greater Discolored Healing Potion	Kraftig Misfarvet Helbredende Drik	madsvcarlsen
+0/1	Greater Dreamless Sleep Potion	Kraftig Drik med Drømmeløs Søvn	madsvcarlsen
+0/1	Greater Fire Protection Potion	Kraftig Ildbeskyttelsesdrik	madsvcarlsen
+0/1	Greater Frenzy Potion	Kraftig Vanvidsdrik	madsvcarlsen
+0/1	Greater Frost Protection Potion	Kraftig Frostbeskyttelsesdrik	madsvcarlsen
+0/1	Greater Healing Potion	Kraftig Helbredende Drik	madsvcarlsen
+0/1	Greater Holy Protection Potion	Kraftig Helligbeskyttelsesdrik	madsvcarlsen
+0/1	Greater Mana Potion	Kraftig Manadrik	madsvcarlsen
+0/1	Greater Mender's Potion	Kraftig Lægedrik	madsvcarlsen
+0/1	Greater Nature Protection Potion	Kraftig Naturbeskyttelsesdrik	madsvcarlsen
+0/1	Greater Shadow Protection Potion	Kraftig Skyggebeskyttelsesdrik	madsvcarlsen
+0/1	Greater Spellblasting Potion	Kraftig Magisprængningsdrik	madsvcarlsen
+0/1	Greater Stoneshield Potion	Kraftig Stenskjoldsdrik	madsvcarlsen
 0/1	Great Rage Potion	Stor Raseridrik	unknown
 0/1	Healing Potion	Helbredende Drik	unknown
 0/1	Holy Protection Potion	Helligbeskyttelsesdrik	unknown
 0/1	Invisibility Potion	Usynlighedsdrik	unknown
 0/1	Jungle Remedy	Junglemiddel	unknown
-0/1	Lesser Discolored Healing Potion	Mindre Misfarvet Helbredende Drik	unknown
-0/1	Lesser Frenzy Potion	Mindre Vanvidsdrik	unknown
-0/1	Lesser Healing Potion	Mindre Helbredende Drik	unknown
-0/1	Lesser Invisibility Potion	Mindre Usynlighedsdrik	unknown
-0/1	Lesser Mana Potion	Mindre Manadrik	unknown
-0/1	Lesser Mender's Potion	Mindre Lægedrik	unknown
-0/1	Lesser Spellblasting Potion	Mindre Magisprængningsdrik	unknown
-0/1	Lesser Stoneshield Potion	Mindre Stenskjoldsdrik	unknown
+0/1	Lesser Discolored Healing Potion	Let Misfarvet Helbredende Drik	madsvcarlsen
+0/1	Lesser Frenzy Potion	Let Vanvidsdrik	madsvcarlsen
+0/1	Lesser Healing Potion	Let Helbredende Drik	madsvcarlsen
+0/1	Lesser Invisibility Potion	Let Usynlighedsdrik	madsvcarlsen
+0/1	Lesser Mana Potion	Let Manadrik	madsvcarlsen
+0/1	Lesser Mender's Potion	Let Lægedrik	madsvcarlsen
+0/1	Lesser Spellblasting Potion	Let Magisprængningsdrik	madsvcarlsen
+0/1	Lesser Stoneshield Potion	Let Stenskjoldsdrik	madsvcarlsen
 0/1	Limited Invulnerability Potion	Begrænset Usårlighedsdrik	unknown
 0/1	Living Action Potion	Drik med Levende Handling	unknown
 0/1	Magic Resistance Potion	Magimodstandsdrik	unknown
@@ -106,7 +106,7 @@
 0/1	Mug of Shimmer Stout	Krus Shimmer Stout	unknown
 0/1	Nature Protection Potion	Naturbeskyttelsesdrik	unknown
 0/1	Perishable Healing Potion	Letfordærvelig Helbredende Drik	unknown
-0/1	Perishable Lesser Healing Potion	Letfordærvelig Mindre Helbredende Drik	unknown
+0/1	Perishable Lesser Healing Potion	Letfordærvelig Let Helbredende Drik	madsvcarlsen
 0/1	Perishable Minor Healing Potion	Letfordærvelig Ringe Helbredende Drik	unknown
 0/1	Potion of Beast Slaying	Bæstedræberdrik	unknown
 0/1	Potion of Elemental Purging	Elementarudrensningsdrik	unknown
@@ -181,10 +181,10 @@
 0/2	Cleric's Elixir	Klerikereliksir	unknown
 0/2	Distilled Firewater	Destilleret Ildvand	unknown
 0/2	Draught of Detect Demon	Trank: Opdag Dæmon	unknown
-0/2	Draught of Detect Lesser Invisibility	Trank: Opdag Mindre Usynlighed	unknown
+0/2	Draught of Detect Lesser Invisibility	Trank: Opdag Let Usynlighed	madsvcarlsen
 0/2	Draught of Detect Undead	Trank: Opdag Udøde	unknown
 0/2	Draught of Dream Vision	Drømmesynstrank	unknown
-0/2	Draught of Greater Water Breathing	Større Vandåndingstrank	unknown
+0/2	Draught of Greater Water Breathing	Kraftig Vandåndingstrank	madsvcarlsen
 0/2	Draught of Water Breathing	Vandåndingstrank	unknown
 0/2	Draught of Water Walking	Vandgangstrank	unknown
 0/2	Elixir of Agility	Adræthedseliksir	unknown
@@ -204,19 +204,19 @@
 0/2	Elixir of Fortitude	Standhaftighedseliksir	unknown
 0/2	Elixir of Frost Power	Frostkraftseliksir	unknown
 0/2	Elixir of Giant Growth	Kæmpevæksteliksir	unknown
-0/2	Elixir of Greater Agility	Større Adræthedseliksir	unknown
-0/2	Elixir of Greater Defense	Større Forsvarseliksir	unknown
-0/2	Elixir of Greater Fortitude	Større Standhaftighedseliksir	unknown
-0/2	Elixir of Greater Intellect	Større Intelligenseliksir	unknown
-0/2	Elixir of Greater Spirit	Større Åndseliksir	unknown
-0/2	Elixir of Greater Strength	Større Styrkeeliksir	unknown
+0/2	Elixir of Greater Agility	Kraftig Adræthedseliksir	madsvcarlsen
+0/2	Elixir of Greater Defense	Kraftig Forsvarseliksir	madsvcarlsen
+0/2	Elixir of Greater Fortitude	Kraftig Standhaftighedseliksir	madsvcarlsen
+0/2	Elixir of Greater Intellect	Kraftig Intelligenseliksir	madsvcarlsen
+0/2	Elixir of Greater Spirit	Kraftig Åndseliksir	madsvcarlsen
+0/2	Elixir of Greater Strength	Kraftig Styrkeeliksir	madsvcarlsen
 0/2	Elixir of Holy Power	Eliksir med Hellig Kraft	unknown
 0/2	Elixir of Intellect	Intelligenseliksir	unknown
-0/2	Elixir of Lesser Agility	Mindre Adræthedseliksir	unknown
-0/2	Elixir of Lesser Defense	Mindre Forsvarseliksir	unknown
-0/2	Elixir of Lesser Fortitude	Mindre Standhaftighedseliksir	unknown
-0/2	Elixir of Lesser Intellect	Mindre Intelligenseliksir	unknown
-0/2	Elixir of Lesser Spirit	Mindre Åndseliksir	unknown
+0/2	Elixir of Lesser Agility	Let Adræthedseliksir	madsvcarlsen
+0/2	Elixir of Lesser Defense	Let Forsvarseliksir	madsvcarlsen
+0/2	Elixir of Lesser Fortitude	Let Standhaftighedseliksir	madsvcarlsen
+0/2	Elixir of Lesser Intellect	Let Intelligenseliksir	madsvcarlsen
+0/2	Elixir of Lesser Spirit	Let Åndseliksir	madsvcarlsen
 0/2	Elixir of Minor Agility	Ringe Adræthedseliksir	unknown
 0/2	Elixir of Minor Defense	Ringe Forsvarseliksir	unknown
 0/2	Elixir of Minor Force	Ringe Krafteliksir	unknown
@@ -237,13 +237,13 @@
 0/2	Elixir of Wicked Regeneration	Eliksir med Ond Regenerering	unknown
 0/2	Elixir of Wisdom	Visdomseliksir	unknown
 0/2	Gift of Arthas	Arthas' Gave	unknown
-0/2	Greater Arcane Elixir	Større Arkaneliksir	unknown
-0/2	Greater Cleric's Elixir	Større Klerikereliksir	unknown
-0/2	Greater Mageblood Elixir	Større Magikerblodseliksir	unknown
-0/2	Lesser Arcane Elixir	Mindre Arkaneliksir	unknown
-0/2	Lesser Cleric's Elixir	Mindre Klerikereliksir	unknown
-0/2	Lesser Mageblood Elixir	Mindre Magikerblodseliksir	unknown
-0/2	Lesser Troll's Blood Elixir	Mindre Troldeblodseliksir	unknown
+0/2	Greater Arcane Elixir	Kraftig Arkaneliksir	madsvcarlsen
+0/2	Greater Cleric's Elixir	Kraftig Klerikereliksir	madsvcarlsen
+0/2	Greater Mageblood Elixir	Kraftig Magikerblodseliksir	madsvcarlsen
+0/2	Lesser Arcane Elixir	Let Arkaneliksir	madsvcarlsen
+0/2	Lesser Cleric's Elixir	Let Klerikereliksir	madsvcarlsen
+0/2	Lesser Mageblood Elixir	Let Magikerblodseliksir	madsvcarlsen
+0/2	Lesser Troll's Blood Elixir	Let Troldeblodseliksir	madsvcarlsen
 0/2	Mageblood Elixir	Magikerblodseliksir	unknown
 0/2	Major Troll's Blood Elixir	Mægtig Troldeblodseliksir	unknown
 0/2	Minor Arcane Elixir	Ringe Arkaneliksir	unknown
@@ -282,17 +282,17 @@
 0/4	Scroll of Endless Fortitude	Skriftrulle med Endeløs Standhaftighed	unknown
 0/4	Scroll of Endless Speed	Skriftrulle med Endeløs Fart	unknown
 0/4	Scroll of Frog Familiar	Skriftrulle med Frøfamiliar	unknown
-0/4	Scroll of Greater Cryoblast	Skriftrulle med Større Kryostød	unknown
+0/4	Scroll of Greater Cryoblast	Skriftrulle med Kraftigt Kryostød	madsvcarlsen
 0/4	Scroll of Imbue Accuracy	Skriftrulle: Indgyd Nøjagtighed	unknown
 0/4	Scroll of Imbue Baleflame	Skriftrulle: Indgyd Fordærvsflamme	unknown
 0/4	Scroll of Imbue Balefrost	Skriftrulle: Indgyd Fordærvsfrost	unknown
 0/4	Scroll of Imbue Chillknife	Skriftrulle: Indgyd Kuldekniv	unknown
 0/4	Scroll of Imbue Flame	Skriftrulle: Indgyd Flamme	unknown
 0/4	Scroll of Imbue Frost	Skriftrulle: Indgyd Frost	unknown
-0/4	Scroll of Imbue Greater Flame	Skriftrulle: Indgyd Større Flamme	unknown
-0/4	Scroll of Imbue Greater Frost	Skriftrulle: Indgyd Større Frost	unknown
+0/4	Scroll of Imbue Greater Flame	Skriftrulle: Indgyd Kraftig Flamme	madsvcarlsen
+0/4	Scroll of Imbue Greater Frost	Skriftrulle: Indgyd Kraftig Frost	madsvcarlsen
 0/4	Scroll of Imbue Iceknife	Skriftrulle: Indgyd Iskniv	unknown
-0/4	Scroll of Imbue Lesser Flame	Skriftrulle: Indgyd Mindre Flamme	unknown
+0/4	Scroll of Imbue Lesser Flame	Skriftrulle: Indgyd Let Flamme	madsvcarlsen
 0/4	Scroll of Imbue Manablade	Skriftrulle: Indgyd Manaklinge	unknown
 0/4	Scroll of Imbue Precision	Skriftrulle: Indgyd Præcision	unknown
 0/4	Scroll of Imbue Quickening	Skriftrulle: Indgyd Fremskyndelse	unknown
@@ -642,13 +642,13 @@
 0/6	Enchant 2H Weapon - Agility	Fortryl Tohåndsvåben - Adræthed	unknown
 0/6	Enchant 2H Weapon - Grand Arcanist	Fortryl Tohåndsvåben - Storarkanist	unknown
 0/6	Enchant 2H Weapon - Grand Inquisitor	Fortryl Tohåndsvåben - Storinkvisitor	unknown
-0/6	Enchant 2H Weapon - Greater Impact	Fortryl Tohåndsvåben - Større Sammenstød	unknown
+0/6	Enchant 2H Weapon - Greater Impact	Fortryl Tohåndsvåben - Kraftigt Sammenstød	madsvcarlsen
 0/6	Enchant 2H Weapon - Impact	Fortryl Tohåndsvåben - Sammenstød	unknown
-0/6	Enchant 2H Weapon - Lesser Agility	Fortryl Tohåndsvåben - Mindre Adræthed	unknown
-0/6	Enchant 2H Weapon - Lesser Impact	Fortryl Tohåndsvåben - Mindre Sammenstød	unknown
-0/6	Enchant 2H Weapon - Lesser Intellect	Fortryl Tohåndsvåben - Mindre Intelligens	unknown
-0/6	Enchant 2H Weapon - Lesser Spirit	Fortryl Tohåndsvåben - Mindre Ånd	unknown
-0/6	Enchant 2H Weapon - Lesser Strength	Fortryl Tohåndsvåben - Mindre Styrke	unknown
+0/6	Enchant 2H Weapon - Lesser Agility	Fortryl Tohåndsvåben - Let Adræthed	madsvcarlsen
+0/6	Enchant 2H Weapon - Lesser Impact	Fortryl Tohåndsvåben - Let Sammenstød	madsvcarlsen
+0/6	Enchant 2H Weapon - Lesser Intellect	Fortryl Tohåndsvåben - Let Intelligens	madsvcarlsen
+0/6	Enchant 2H Weapon - Lesser Spirit	Fortryl Tohåndsvåben - Let Ånd	madsvcarlsen
+0/6	Enchant 2H Weapon - Lesser Strength	Fortryl Tohåndsvåben - Let Styrke	madsvcarlsen
 0/6	Enchant 2H Weapon - Major Intellect	Fortryl Tohåndsvåben - Mægtig Intelligens	unknown
 0/6	Enchant 2H Weapon - Major Spirit	Fortryl Tohåndsvåben - Mægtig Ånd	unknown
 0/6	Enchant 2H Weapon - Mighty Healing Power	Fortryl Tohåndsvåben - Vældig Helbredelseskraft	unknown
@@ -657,11 +657,11 @@
 0/6	Enchant 2H Weapon - Spellblasting	Fortryl Tohåndsvåben - Trolddomsbrag	unknown
 0/6	Enchant 2H Weapon - Superior Impact	Fortryl Tohåndsvåben - Overlegent Sammenstød	unknown
 0/6	Enchant Boots - Agility	Fortryl Støvler - Adræthed	unknown
-0/6	Enchant Boots - Greater Agility	Fortryl Støvler - Større Adræthed	unknown
-0/6	Enchant Boots - Greater Stamina	Fortryl Støvler - Større Udholdenhed	unknown
-0/6	Enchant Boots - Lesser Agility	Fortryl Støvler - Mindre Adræthed	unknown
-0/6	Enchant Boots - Lesser Spirit	Fortryl Støvler - Mindre Ånd	unknown
-0/6	Enchant Boots - Lesser Stamina	Fortryl Støvler - Mindre Udholdenhed	unknown
+0/6	Enchant Boots - Greater Agility	Fortryl Støvler - Kraftig Adræthed	madsvcarlsen
+0/6	Enchant Boots - Greater Stamina	Fortryl Støvler - Kraftig Udholdenhed	madsvcarlsen
+0/6	Enchant Boots - Lesser Agility	Fortryl Støvler - Let Adræthed	madsvcarlsen
+0/6	Enchant Boots - Lesser Spirit	Fortryl Støvler - Let Ånd	madsvcarlsen
+0/6	Enchant Boots - Lesser Stamina	Fortryl Støvler - Let Udholdenhed	madsvcarlsen
 0/6	Enchant Boots - Minor Agility	Fortryl Støvler - Ringe Adræthed	unknown
 0/6	Enchant Boots - Minor Speed	Fortryl Støvler - Ringe Fart	unknown
 0/6	Enchant Boots - Minor Stamina	Fortryl Støvler - Ringe Udholdenhed	unknown
@@ -670,22 +670,22 @@
 0/6	Enchant Boots - Stamina	Fortryl Støvler - Udholdenhed	unknown
 0/6	Enchant Bracer - Agility	Fortryl Armskinne - Adræthed	unknown
 0/6	Enchant Bracer - Deflection	Fortryl Armskinne - Afbøjning	unknown
-0/6	Enchant Bracer - Greater Agility	Fortryl Armskinne - Større Adræthed	unknown
-0/6	Enchant Bracer - Greater Intellect	Fortryl Armskinne - Større Intelligens	unknown
-0/6	Enchant Bracer - Greater Spellpower	Fortryl Armskinne - Større Trolddomskraft	unknown
-0/6	Enchant Bracer - Greater Spirit	Fortryl Armskinne - Større Ånd	unknown
-0/6	Enchant Bracer - Greater Stamina	Fortryl Armskinne - Større Udholdenhed	unknown
-0/6	Enchant Bracer - Greater Strength	Fortryl Armskinne - Større Styrke	unknown
+0/6	Enchant Bracer - Greater Agility	Fortryl Armskinne - Kraftig Adræthed	madsvcarlsen
+0/6	Enchant Bracer - Greater Intellect	Fortryl Armskinne - Kraftig Intelligens	madsvcarlsen
+0/6	Enchant Bracer - Greater Spellpower	Fortryl Armskinne - Kraftig Trolddomskraft	madsvcarlsen
+0/6	Enchant Bracer - Greater Spirit	Fortryl Armskinne - Kraftig Ånd	madsvcarlsen
+0/6	Enchant Bracer - Greater Stamina	Fortryl Armskinne - Kraftig Udholdenhed	madsvcarlsen
+0/6	Enchant Bracer - Greater Strength	Fortryl Armskinne - Kraftig Styrke	madsvcarlsen
 0/6	Enchant Bracer - Healing Power	Fortryl Armskinne - Helbredelseskraft	unknown
 0/6	Enchant Bracer - Inferior Stamina	Fortryl Armskinne - Underlegen Udholdenhed	unknown
 0/6	Enchant Bracer - Intellect	Fortryl Armskinne - Intelligens	unknown
-0/6	Enchant Bracer - Lesser Agility	Fortryl Armskinne - Mindre Adræthed	unknown
-0/6	Enchant Bracer - Lesser Deflection	Fortryl Armskinne - Mindre Afbøjning	unknown
-0/6	Enchant Bracer - Lesser Healing Power	Fortryl Armskinne - Mindre Helbredelseskraft	unknown
-0/6	Enchant Bracer - Lesser Intellect	Fortryl Armskinne - Mindre Intelligens	unknown
-0/6	Enchant Bracer - Lesser Spirit	Fortryl Armskinne - Mindre Ånd	unknown
-0/6	Enchant Bracer - Lesser Stamina	Fortryl Armskinne - Mindre Udholdenhed	unknown
-0/6	Enchant Bracer - Lesser Strength	Fortryl Armskinne - Mindre Styrke	unknown
+0/6	Enchant Bracer - Lesser Agility	Fortryl Armskinne - Let Adræthed	madsvcarlsen
+0/6	Enchant Bracer - Lesser Deflection	Fortryl Armskinne - Let Afbøjning	madsvcarlsen
+0/6	Enchant Bracer - Lesser Healing Power	Fortryl Armskinne - Let Helbredelseskraft	madsvcarlsen
+0/6	Enchant Bracer - Lesser Intellect	Fortryl Armskinne - Let Intelligens	madsvcarlsen
+0/6	Enchant Bracer - Lesser Spirit	Fortryl Armskinne - Let Ånd	madsvcarlsen
+0/6	Enchant Bracer - Lesser Stamina	Fortryl Armskinne - Let Udholdenhed	madsvcarlsen
+0/6	Enchant Bracer - Lesser Strength	Fortryl Armskinne - Let Styrke	madsvcarlsen
 0/6	Enchant Bracer - Mana Regeneration	Fortryl Armskinne - Manaregenerering	unknown
 0/6	Enchant Bracer - Minor Agility	Fortryl Armskinne - Ringe Adræthed	unknown
 0/6	Enchant Bracer - Minor Deflect	Fortryl Armskinne - Ringe Afbøjning	unknown
@@ -705,15 +705,15 @@
 0/6	Enchant Bracer - Superior Stamina	Fortryl Armskinne - Overlegen Udholdenhed	unknown
 0/6	Enchant Bracer - Superior Strength	Fortryl Armskinne - Overlegen Styrke	unknown
 0/6	Enchant Chest - Absorption	Fortryl Bryst - Absorption	unknown
-0/6	Enchant Chest - Greater Intellect	Fortryl Bryst - Større Intelligens	unknown
-0/6	Enchant Chest - Greater Stamina	Fortryl Bryst - Større Udholdenhed	unknown
-0/6	Enchant Chest - Greater Stats	Fortryl Bryst - Større Attributter	unknown
+0/6	Enchant Chest - Greater Intellect	Fortryl Bryst - Kraftig Intelligens	madsvcarlsen
+0/6	Enchant Chest - Greater Stamina	Fortryl Bryst - Kraftig Udholdenhed	madsvcarlsen
+0/6	Enchant Chest - Greater Stats	Fortryl Bryst - Kraftige Attributter	madsvcarlsen
 0/6	Enchant Chest - Inferior Stamina	Fortryl Bryst - Underlegen Udholdenhed	unknown
 0/6	Enchant Chest - Intellect	Fortryl Bryst - Intelligens	unknown
-0/6	Enchant Chest - Lesser Absorption	Fortryl Bryst - Mindre Absorption	unknown
-0/6	Enchant Chest - Lesser Intellect	Fortryl Bryst - Mindre Intelligens	unknown
-0/6	Enchant Chest - Lesser Stamina	Fortryl Bryst - Mindre Udholdenhed	unknown
-0/6	Enchant Chest - Lesser Stats	Fortryl Bryst - Mindre Attributter	unknown
+0/6	Enchant Chest - Lesser Absorption	Fortryl Bryst - Let Absorption	madsvcarlsen
+0/6	Enchant Chest - Lesser Intellect	Fortryl Bryst - Let Intelligens	madsvcarlsen
+0/6	Enchant Chest - Lesser Stamina	Fortryl Bryst - Let Udholdenhed	madsvcarlsen
+0/6	Enchant Chest - Lesser Stats	Fortryl Bryst - Lette Attributter	madsvcarlsen
 0/6	Enchant Chest - Living Stats	Fortryl Bryst - Levende Attributter	unknown
 0/6	Enchant Chest - Major Intellect	Fortryl Bryst - Mægtig Intelligens	unknown
 0/6	Enchant Chest - Major Stamina	Fortryl Bryst - Mægtig Udholdenhed	unknown
@@ -729,14 +729,14 @@
 0/6	Enchant Cloak - Defense	Fortryl Kappe - Forsvar	unknown
 0/6	Enchant Cloak - Dodge	Fortryl Kappe - Undvigelse	unknown
 0/6	Enchant Cloak - Fire Resistance	Fortryl Kappe - Ildmodstand	unknown
-0/6	Enchant Cloak - Greater Defense	Fortryl Kappe - Større Forsvar	unknown
-0/6	Enchant Cloak - Greater Fire Resistance	Fortryl Kappe - Større Ildmodstand	unknown
-0/6	Enchant Cloak - Greater Nature Resistance	Fortryl Kappe - Større Naturmodstand	unknown
-0/6	Enchant Cloak - Greater Resistance	Fortryl Kappe - Større Modstand	unknown
-0/6	Enchant Cloak - Lesser Agility	Fortryl Kappe - Mindre Adræthed	unknown
-0/6	Enchant Cloak - Lesser Fire Resistance	Fortryl Kappe - Mindre Ildmodstand	unknown
-0/6	Enchant Cloak - Lesser Protection	Fortryl Kappe - Mindre Beskyttelse	unknown
-0/6	Enchant Cloak - Lesser Shadow Resistance	Fortryl Kappe - Mindre Skyggemodstand	unknown
+0/6	Enchant Cloak - Greater Defense	Fortryl Kappe - Kraftigt Forsvar	madsvcarlsen
+0/6	Enchant Cloak - Greater Fire Resistance	Fortryl Kappe - Kraftig Ildmodstand	madsvcarlsen
+0/6	Enchant Cloak - Greater Nature Resistance	Fortryl Kappe - Kraftig Naturmodstand	madsvcarlsen
+0/6	Enchant Cloak - Greater Resistance	Fortryl Kappe - Kraftig Modstand	madsvcarlsen
+0/6	Enchant Cloak - Lesser Agility	Fortryl Kappe - Let Adræthed	madsvcarlsen
+0/6	Enchant Cloak - Lesser Fire Resistance	Fortryl Kappe - Let Ildmodstand	madsvcarlsen
+0/6	Enchant Cloak - Lesser Protection	Fortryl Kappe - Let Beskyttelse	madsvcarlsen
+0/6	Enchant Cloak - Lesser Shadow Resistance	Fortryl Kappe - Let Skyggemodstand	madsvcarlsen
 0/6	Enchant Cloak - Minor Agility	Fortryl Kappe - Ringe Adræthed	unknown
 0/6	Enchant Cloak - Minor Protection	Fortryl Kappe - Ringe Beskyttelse	unknown
 0/6	Enchant Cloak - Minor Resistance	Fortryl Kappe - Ringe Modstand	unknown
@@ -752,8 +752,8 @@
 0/6	Enchant Gloves - Fire Power	Fortryl Handsker - Ildkraft	unknown
 0/6	Enchant Gloves - Fishing	Fortryl Handsker - Fiskeri	unknown
 0/6	Enchant Gloves - Frost Power	Fortryl Handsker - Frostkraft	unknown
-0/6	Enchant Gloves - Greater Agility	Fortryl Handsker - Større Adræthed	unknown
-0/6	Enchant Gloves - Greater Strength	Fortryl Handsker - Større Styrke	unknown
+0/6	Enchant Gloves - Greater Agility	Fortryl Handsker - Kraftig Adræthed	madsvcarlsen
+0/6	Enchant Gloves - Greater Strength	Fortryl Handsker - Kraftig Styrke	madsvcarlsen
 0/6	Enchant Gloves - Healing Power	Fortryl Handsker - Helbredelseskraft	unknown
 0/6	Enchant Gloves - Herbalism	Fortryl Handsker - Urtebrug	unknown
 0/6	Enchant Gloves - Holy Power	Fortryl Handsker - Hellig Kraft	unknown
@@ -779,13 +779,13 @@
 0/6	Enchant Shield - Critical Strike	Fortryl Skjold - Kritisk Slag	unknown
 0/6	Enchant Shield - Excellent Stamina	Fortryl Skjold - Fremragende Udholdenhed	unknown
 0/6	Enchant Shield - Frost Resistance	Fortryl Skjold - Frostmodstand	unknown
-0/6	Enchant Shield - Greater Spirit	Fortryl Skjold - Større Ånd	unknown
-0/6	Enchant Shield - Greater Stamina	Fortryl Skjold - Større Udholdenhed	unknown
+0/6	Enchant Shield - Greater Spirit	Fortryl Skjold - Kraftig Ånd	madsvcarlsen
+0/6	Enchant Shield - Greater Stamina	Fortryl Skjold - Kraftig Udholdenhed	madsvcarlsen
 0/6	Enchant Shield - Law of Nature	Fortryl Skjold - Naturens Lov	unknown
-0/6	Enchant Shield - Lesser Block	Fortryl Skjold - Mindre Blokering	unknown
-0/6	Enchant Shield - Lesser Protection	Fortryl Skjold - Mindre Beskyttelse	unknown
-0/6	Enchant Shield - Lesser Spirit	Fortryl Skjold - Mindre Ånd	unknown
-0/6	Enchant Shield - Lesser Stamina	Fortryl Skjold - Mindre Udholdenhed	unknown
+0/6	Enchant Shield - Lesser Block	Fortryl Skjold - Let Blokering	madsvcarlsen
+0/6	Enchant Shield - Lesser Protection	Fortryl Skjold - Let Beskyttelse	madsvcarlsen
+0/6	Enchant Shield - Lesser Spirit	Fortryl Skjold - Let Ånd	madsvcarlsen
+0/6	Enchant Shield - Lesser Stamina	Fortryl Skjold - Let Udholdenhed	madsvcarlsen
 0/6	Enchant Shield - Minor Stamina	Fortryl Skjold - Ringe Udholdenhed	unknown
 0/6	Enchant Shield - Spirit	Fortryl Skjold - Ånd	unknown
 0/6	Enchant Shield - Stamina	Fortryl Skjold - Udholdenhed	unknown
@@ -797,13 +797,13 @@
 0/6	Enchant Weapon - Fiery Weapon	Fortryl Våben - Flammende Våben	unknown
 0/6	Enchant Weapon - Grand Crusader	Fortryl Våben - Storkorsfarer	unknown
 0/6	Enchant Weapon - Grand Sorcerer	Fortryl Våben - Stortroldmand	unknown
-0/6	Enchant Weapon - Greater Striking	Fortryl Våben - Større Slagkraft	unknown
+0/6	Enchant Weapon - Greater Striking	Fortryl Våben - Kraftig Slagkraft	madsvcarlsen
 0/6	Enchant Weapon - Healing Power	Fortryl Våben - Helbredelseskraft	unknown
 0/6	Enchant Weapon - Icy Chill	Fortryl Våben - Isnende Kulde	unknown
 0/6	Enchant Weapon - Insight	Fortryl Våben - Indsigt	unknown
-0/6	Enchant Weapon - Lesser Beastslayer	Fortryl Våben - Mindre Bæstedræber	unknown
-0/6	Enchant Weapon - Lesser Elemental Slayer	Fortryl Våben - Mindre Elementarbanemand	unknown
-0/6	Enchant Weapon - Lesser Striking	Fortryl Våben - Mindre Slagkraft	unknown
+0/6	Enchant Weapon - Lesser Beastslayer	Fortryl Våben - Let Bæstedræber	madsvcarlsen
+0/6	Enchant Weapon - Lesser Elemental Slayer	Fortryl Våben - Let Elementarbanemand	madsvcarlsen
+0/6	Enchant Weapon - Lesser Striking	Fortryl Våben - Let Slagkraft	madsvcarlsen
 0/6	Enchant Weapon - Lifestealing	Fortryl Våben - Livstyveri	unknown
 0/6	Enchant Weapon - Mighty Intellect	Fortryl Våben - Vældig Intelligens	unknown
 0/6	Enchant Weapon - Mighty Spirit	Fortryl Våben - Vældig Ånd	unknown
@@ -1241,7 +1241,7 @@
 7/11	Lava Core	Lavakerne	unknown
 7/11	Leaded Vial	Blyholdig Flakon	unknown
 7/11	Leather Tourniquet	Læderårepresse	unknown
-7/11	Lesser Moonstone	Mindre Månesten	unknown
+7/11	Lesser Moonstone	Let Månesten	madsvcarlsen
 7/11	Lightning Eel	Elektrisk Ål	unknown
 7/11	Long Elegant Feather	Lang Elegant Fjer	unknown
 7/11	Magenta Dye	Magenta Farvestof	unknown
@@ -1308,7 +1308,7 @@
 7/11	Waylaid Supplies: Dusky Belts	Opsnappede Forsyninger: Dunkle Bælter	unknown
 7/11	Waylaid Supplies: Elixir of Firepower	Opsnappede Forsyninger: Ildkraftseliksir	unknown
 7/11	Waylaid Supplies: Elixirs of Agility	Opsnappede Forsyninger: Adræthedseliksirer	unknown
-7/11	Waylaid Supplies: Elixirs of Greater Defense	Opsnappede Forsyninger: Større Forsvarseliksirer	unknown
+7/11	Waylaid Supplies: Elixirs of Greater Defense	Opsnappede Forsyninger: Kraftige Forsvarseliksirer	madsvcarlsen
 7/11	Waylaid Supplies: Embossed Leather Vests	Opsnappede Forsyninger: Prægede Lædervester	unknown
 7/11	Waylaid Supplies: Enchanted Thorium Bars	Opsnappede Forsyninger: Fortryllede Thoriumbarrer	unknown
 7/11	Waylaid Supplies: Fadeleaf	Opsnappede Forsyninger: Blegblad	unknown
@@ -1320,7 +1320,7 @@
 7/11	Waylaid Supplies: Goblin Mortars	Opsnappede Forsyninger: Goblinmorterer	unknown
 7/11	Waylaid Supplies: Gold Bars	Opsnappede Forsyninger: Guldbarrer	unknown
 7/11	Waylaid Supplies: Gray Woolen Shirts	Opsnappede Forsyninger: Grå Uldskjorter	unknown
-7/11	Waylaid Supplies: Greater Healing Potions	Opsnappede Forsyninger: Større Helbredende Drikke	unknown
+7/11	Waylaid Supplies: Greater Healing Potions	Opsnappede Forsyninger: Kraftige Helbredende Drikke	madsvcarlsen
 7/11	Waylaid Supplies: Green Iron Bracers	Opsnappede Forsyninger: Grønne Jernarmskinner	unknown
 7/11	Waylaid Supplies: Guardian Gloves	Opsnappede Forsyninger: Vogterhandsker	unknown
 7/11	Waylaid Supplies: Handstitched Leather Belts	Opsnappede Forsyninger: Håndsyede Læderbælter	unknown
@@ -1335,9 +1335,9 @@
 7/11	Waylaid Supplies: Hi-Explosive Bombs	Opsnappede Forsyninger: Højeksplosive Bomber	unknown
 7/11	Waylaid Supplies: Hillman's Shoulders	Opsnappede Forsyninger: Bakkemandens Skulderstykker	unknown
 7/11	Waylaid Supplies: Khadgar's Whisker	Opsnappede Forsyninger: Khadgars Overskæg	unknown
-7/11	Waylaid Supplies: Lesser Magic Wands	Opsnappede Forsyninger: Mindre Magiske Tryllestave	unknown
-7/11	Waylaid Supplies: Lesser Mana Potions	Opsnappede Forsyninger: Mindre Manadrikke	unknown
-7/11	Waylaid Supplies: Lesser Stoneshield Potions	Opsnappede Forsyninger: Mindre Stenskjoldsdrikke	unknown
+7/11	Waylaid Supplies: Lesser Magic Wands	Opsnappede Forsyninger: Lette Magiske Tryllestave	madsvcarlsen
+7/11	Waylaid Supplies: Lesser Mana Potions	Opsnappede Forsyninger: Lette Manadrikke	madsvcarlsen
+7/11	Waylaid Supplies: Lesser Stoneshield Potions	Opsnappede Forsyninger: Lette Stenskjoldsdrikke	madsvcarlsen
 7/11	Waylaid Supplies: Light Leather	Opsnappede Forsyninger: Let Læder	unknown
 7/11	Waylaid Supplies: Major Healing Potions	Opsnappede Forsyninger: Mægtige Helbredende Drikke	unknown
 7/11	Waylaid Supplies: Massive Iron Axes	Opsnappede Forsyninger: Massive Jernøkser	unknown
@@ -1405,24 +1405,24 @@
 7/12	Crude Wax Effigy	Primitiv Voksfigur	unknown
 7/12	Dream Dust	Drømmestøv	unknown
 7/12	Golden Rod	Gylden Stang	unknown
-7/12	Greater Astral Essence	Større Astral Essens	unknown
-7/12	Greater Eternal Essence	Større Evig Essens	unknown
-7/12	Greater Magic Essence	Større Magisk Essens	unknown
-7/12	Greater Mystic Essence	Større Mystisk Essens	unknown
-7/12	Greater Nether Essence	Større Netheressens	unknown
+7/12	Greater Astral Essence	Kraftig Astral Essens	madsvcarlsen
+7/12	Greater Eternal Essence	Kraftig Evig Essens	madsvcarlsen
+7/12	Greater Magic Essence	Kraftig Magisk Essens	madsvcarlsen
+7/12	Greater Mystic Essence	Kraftig Mystisk Essens	madsvcarlsen
+7/12	Greater Nether Essence	Kraftig Netheressens	madsvcarlsen
 7/12	Hexed Pendant	Forhekset Vedhæng	unknown
 7/12	Illusion Dust	Illusionsstøv	unknown
 7/12	Large Brilliant Shard	Stort Funklende Skår	unknown
 7/12	Large Glimmering Shard	Stort Glimtende Skår	unknown
 7/12	Large Glowing Shard	Stort Glødende Skår	unknown
 7/12	Large Radiant Shard	Stort Strålende Skår	unknown
-7/12	Lesser Astral Essence	Mindre Astral Essens	unknown
-7/12	Lesser Eternal Essence	Mindre Evig Essens	unknown
-7/12	Lesser Magic Essence	Mindre Magisk Essens	unknown
-7/12	Lesser Mana Oil	Mindre Manaolie	unknown
-7/12	Lesser Mystic Essence	Mindre Mystisk Essens	unknown
-7/12	Lesser Nether Essence	Mindre Netheressens	unknown
-7/12	Lesser Wizard Oil	Mindre Troldmandsolie	unknown
+7/12	Lesser Astral Essence	Let Astral Essens	madsvcarlsen
+7/12	Lesser Eternal Essence	Let Evig Essens	madsvcarlsen
+7/12	Lesser Magic Essence	Let Magisk Essens	madsvcarlsen
+7/12	Lesser Mana Oil	Let Manaolie	madsvcarlsen
+7/12	Lesser Mystic Essence	Let Mystisk Essens	madsvcarlsen
+7/12	Lesser Nether Essence	Let Netheressens	madsvcarlsen
+7/12	Lesser Wizard Oil	Let Troldmandsolie	madsvcarlsen
 7/12	Luminous Residue	Lysende Rester	unknown
 7/12	Malleable Essence of Nature	Formbar Naturessens	unknown
 7/12	Mote of Magic	Magipartikel	unknown
@@ -1611,7 +1611,7 @@
 7/8	Raw Brilliant Smallfish	Rå Funklende Småfisk	unknown
 7/8	Raw Bristle Whisker Catfish	Rå Børsteskægget Malle	unknown
 7/8	Raw Glossy Mightfish	Rå Blank Magtfisk	unknown
-7/8	Raw Greater Sagefish	Rå Større Salviefisk	unknown
+7/8	Raw Greater Sagefish	Rå Kraftig Salviefisk	madsvcarlsen
 7/8	Raw Loch Frenzy	Rå Loch-Vanvid	unknown
 7/8	Raw Longjaw Mud Snapper	Rå Langkæbet Muddersnapper	unknown
 7/8	Raw Mithril Head Trout	Rå Mithrilhovedørred	unknown
@@ -2669,8 +2669,8 @@
 12/0	Freya's Sigil	Freyas Segl	claude-haiku-5-5
 15/4	Extravagant Extravaganza Coin	Ekstravagant Ekstravaganzamønt	claude-haiku-5-5
 13/0	Glowing Kaleidoscope	Lysende Kaleidoskop	claude-haiku-5-5
-4/0	Greater Insignia of the Horde	Hordens Større Insignie	claude-haiku-5-5
-4/0	Greater Insignia of the Alliance	Alliancens Større Insignie	claude-haiku-5-5
+4/0	Greater Insignia of the Horde	Hordens Kraftigt Insignie	madsvcarlsen
+4/0	Greater Insignia of the Alliance	Alliancens Kraftigt Insignie	madsvcarlsen
 15/0	Level 23 Cloth Gear	Niveau 23 Stofudstyr	claude-haiku-5-5
 15/0	Level 23 Leather Gear	Niveau 23 Lædersudstyr	claude-haiku-5-5
 15/0	Level 23 Mail Gear	Niveau 23 Panserudstyr	claude-haiku-5-5
@@ -2827,7 +2827,7 @@
 4/0	Ring of Scorn	Foragtens Ring	claude-haiku-5-5
 4/1	Captain Sander's Sash	Kaptajn Sanders Skærf	claude-haiku-5-5
 9/6	Recipe: Limited Invulnerability Potion	Opskrift: Begrænset Usårlighedsdrik	claude-haiku-5-5
-9/6	Recipe: Elixir of Lesser Agility	Opskrift: Mindre Adræthedseliksir	claude-haiku-5-5
+9/6	Recipe: Elixir of Lesser Agility	Opskrift: Let Adræthedseliksir	madsvcarlsen
 4/2	Bone-studded Leather	Benbeslået Læder	claude-haiku-5-5
 2/5	Bonecracker	Benknuser	claude-haiku-5-5
 2/10	Darkwood Staff	Mørktræsstav	claude-haiku-5-5
@@ -2885,7 +2885,7 @@
 4/1	Mantis Boots	Mantisstøvler	claude-haiku-5-5
 4/3	Brigand's Pauldrons	Røverens Skulderstykker	claude-haiku-5-5
 2/8	Runic Darkblade	Runisk Mørkklinge	claude-haiku-5-5
-9/6	Recipe: Elixir of Detect Lesser Invisibility	Opskrift: Eliksir til Afsløring af Mindre Usynlighed	claude-haiku-5-5
+9/6	Recipe: Elixir of Detect Lesser Invisibility	Opskrift: Eliksir til Afsløring af Let Usynlighed	madsvcarlsen
 9/4	Plans: Jade Serpentblade	Smedeplan: Jadeslangeklinge	claude-haiku-5-5
 9/4	Plans: Frost Tiger Blade	Smedeplan: Frosttigerklinge	claude-haiku-5-5
 9/4	Plans: Shadow Crescent Axe	Smedeplan: Skyggemånøkse	claude-haiku-5-5
@@ -3110,10 +3110,10 @@
 9/8	Formula: Imbue Chest - Spirit	Formel: Besjæl Brystplade - Ånd	claude-haiku-5-5
 9/8	Formula: Enchant Bracer - Minor Spirit	Formel: Fortryl Armskinne - Ringe Ånd	claude-haiku-5-5
 9/8	Formula: Imbue Cloak - Protection	Formel: Besjæl Kappe - Beskyttelse	claude-haiku-5-5
-9/8	Formula: Enchant Chest - Lesser Intellect	Formel: Fortryl Brystplade - Mindre Intelligens	claude-haiku-5-5
+9/8	Formula: Enchant Chest - Lesser Intellect	Formel: Fortryl Brystplade - Let Intelligens	madsvcarlsen
 9/8	Formula: Enchant Bracer - Minor Strength	Formel: Fortryl Armskinne - Ringe Styrke	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Minor Beastslayer	Formel: Fortryl Våben - Ringe Bæstdræber	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Lesser Spirit	Formel: Fortryl Armskinne - Mindre Ånd	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Lesser Spirit	Formel: Fortryl Armskinne - Let Ånd	madsvcarlsen
 9/8	Formula: Enchant Boots - Minor Stamina	Formel: Fortryl Støvler - Ringe Udholdenhed	claude-haiku-5-5
 9/8	Formula: Enchant Boots - Minor Agility	Formel: Fortryl Støvler - Ringe Adræthed	claude-haiku-5-5
 9/2	Pattern: Stylish Blue Shirt	Mønster: Stilfuld Blå Skjorte	claude-haiku-5-5
@@ -3233,7 +3233,7 @@
 4/0	Arcane Orb	Arkankugle	claude-haiku-5-5
 4/0	Ley Orb	Kraftkugle	madsvcarlsen
 4/1	Manaweave Robe	Manavævet Robe	madsvcarlsen
-4/1	Lesser Spellfire Robes	Mindre Trolddomsildrobe	claude-haiku-5-5
+4/1	Lesser Spellfire Robes	Let Trolddomsildrobe	madsvcarlsen
 4/1	Astral Knot Robe	Astralknuderobe	claude-haiku-5-5
 4/1	Nether-lace Robe	Netherblonderobe	claude-haiku-5-5
 4/1	Evergreen Gloves	Stedsegrønne Handsker	claude-haiku-5-5
@@ -3434,46 +3434,46 @@
 4/1	Sower's Cloak	Sæmandens Kappe	claude-haiku-5-5
 2/10	Staff of Lore	Stav af Lærdom	claude-haiku-5-5
 4/2	Surveyor's Tunic	Landmålertunika	claude-haiku-5-5
-9/8	Formula: Enchant 2H Weapon - Lesser Spirit	Formel: Fortryl Tohåndsvåben - Mindre Ånd	claude-haiku-5-5
+9/8	Formula: Enchant 2H Weapon - Lesser Spirit	Formel: Fortryl Tohåndsvåben - Let Ånd	madsvcarlsen
 9/8	Formula: Enchant Cloak - Minor Agility	Formel: Fortryl Kappe - Ringe Adræthed	claude-haiku-5-5
-9/8	Formula: Enchant Shield - Lesser Protection	Formel: Fortryl Skjold - Mindre Beskyttelse	claude-haiku-5-5
-9/8	Formula: Enchant Cloak - Lesser Shadow Resistance	Formel: Fortryl Kappe - Mindre Skyggemodstand	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Lesser Strength	Formel: Fortryl Armskinne - Mindre Styrke	claude-haiku-5-5
+9/8	Formula: Enchant Shield - Lesser Protection	Formel: Fortryl Skjold - Let Beskyttelse	madsvcarlsen
+9/8	Formula: Enchant Cloak - Lesser Shadow Resistance	Formel: Fortryl Kappe - Let Skyggemodstand	madsvcarlsen
+9/8	Formula: Enchant Bracer - Lesser Strength	Formel: Fortryl Armskinne - Let Styrke	madsvcarlsen
 2/4	Belgrom's Hammer	Belgroms Hammer	claude-haiku-5-5
 9/8	Formula: Enchant Gloves - Mining	Formel: Fortryl Handsker - Minedrift	claude-haiku-5-5
 9/8	Formula: Enchant Gloves - Herbalism	Formel: Fortryl Handsker - Urtebrug	claude-haiku-5-5
 9/8	Formula: Enchant Gloves - Fishing	Formel: Fortryl Handsker - Fiskeri	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Lesser Deflection	Formel: Fortryl Armskinne - Mindre Afbøjning	claude-haiku-5-5
-9/8	Formula: Enchant Weapon - Lesser Beastslayer	Formel: Fortryl Våben - Mindre Bæstedræber	claude-haiku-5-5
-9/8	Formula: Enchant Weapon - Lesser Elemental Slayer	Formel: Fortryl Våben - Mindre Elementarbanemand	madsvcarlsen
+9/8	Formula: Enchant Bracer - Lesser Deflection	Formel: Fortryl Armskinne - Let Afbøjning	madsvcarlsen
+9/8	Formula: Enchant Weapon - Lesser Beastslayer	Formel: Fortryl Våben - Let Bæstedræber	madsvcarlsen
+9/8	Formula: Enchant Weapon - Lesser Elemental Slayer	Formel: Fortryl Våben - Let Elementarbanemand	madsvcarlsen
 9/8	Formula: Enchant Gloves - Skinning	Formel: Fortryl Handsker - Pelsfangst	claude-haiku-5-5
-9/8	Formula: Enchant Boots - Lesser Spirit	Formel: Fortryl Støvler - Mindre Ånd	claude-haiku-5-5
-9/8	Formula: Enchant Shield - Lesser Block	Formel: Fortryl Skjold - Mindre Blokering	claude-haiku-5-5
+9/8	Formula: Enchant Boots - Lesser Spirit	Formel: Fortryl Støvler - Let Ånd	madsvcarlsen
+9/8	Formula: Enchant Shield - Lesser Block	Formel: Fortryl Skjold - Let Blokering	madsvcarlsen
 4/2	Blazewind Breastplate	Flammevindbrystplade	claude-haiku-5-5
 4/3	Prismscale Hauberk	Prismaskælskædebrynje	claude-haiku-5-5
 4/4	Warforged Chestplate	Krigssmedet Brystplade	claude-haiku-5-5
 4/0	Mindburst Medallion	Sindsudbrudsmedaljon	claude-haiku-5-5
 9/8	Formula: Enchant Shield - Stamina	Formel: Fortryl Skjold - Udholdenhed	claude-haiku-5-5
 9/8	Formula: Enchant Gloves - Advanced Mining	Formel: Fortryl Handsker - Avanceret Minedrift	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Greater Spirit	Formel: Fortryl Armskinne - Større Ånd	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Greater Spirit	Formel: Fortryl Armskinne - Kraftig Ånd	madsvcarlsen
 9/8	Formula: Enchant Gloves - Advanced Herbalism	Formel: Fortryl Handsker - Avanceret Urtebrug	claude-haiku-5-5
-9/8	Formula: Enchant Cloak - Lesser Agility	Formel: Fortryl Kappe - Mindre Adræthed	claude-haiku-5-5
+9/8	Formula: Enchant Cloak - Lesser Agility	Formel: Fortryl Kappe - Let Adræthed	madsvcarlsen
 9/8	Formula: Enchant Weapon - Fiery Weapon	Formel: Fortryl Våben - Flammende Våben	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Demonslaying	Formel: Fortryl Våben - Dæmondrab	claude-haiku-5-5
 9/8	Formula: Enchant Bracer - Deflection	Formel: Fortryl Armskinne - Afbøjning	claude-haiku-5-5
 9/8	Formula: Enchant Shield - Frost Resistance	Formel: Fortryl Skjold - Frostmodstand	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Greater Stamina	Formel: Fortryl Armskinne - Større Udholdenhed	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Greater Stamina	Formel: Fortryl Armskinne - Kraftig Udholdenhed	madsvcarlsen
 9/8	Formula: Enchant Gloves - Riding Skill	Formel: Fortryl Handsker - Ridefærdighed	claude-haiku-5-5
 4/3	Brightscale Girdle	Lysskælsbælte	claude-haiku-5-5
 4/1	Bloodband Bracers	Blodbånd-Armskinner	claude-haiku-5-5
 4/2	Loreskin Shoulders	Lærdomsskind-Skulderstykker	claude-haiku-5-5
 9/4	Plans: Dark Iron Mail	Smedeplan: Mørkjernsbrynje	claude-haiku-5-5
 9/4	Plans: Dark Iron Shoulders	Smedeplan: Mørkjernsskulderstykker	claude-haiku-5-5
-12/0	Lesser Arcanum of Rumination	Mindre Arkanum af Eftertanke	claude-haiku-5-5
-12/0	Lesser Arcanum of Constitution	Mindre Arkanum af Konstitution	claude-haiku-5-5
-12/0	Lesser Arcanum of Tenacity	Mindre Arkanum af Seighed	claude-haiku-5-5
-12/0	Lesser Arcanum of Resilience	Mindre Arkanum af Modstandskraft	claude-haiku-5-5
-12/0	Lesser Arcanum of Voracity	Mindre Arkanum af Fråseri	claude-haiku-5-5
+12/0	Lesser Arcanum of Rumination	Let Arkanum af Eftertanke	madsvcarlsen
+12/0	Lesser Arcanum of Constitution	Let Arkanum af Konstitution	madsvcarlsen
+12/0	Lesser Arcanum of Tenacity	Let Arkanum af Seighed	madsvcarlsen
+12/0	Lesser Arcanum of Resilience	Let Arkanum af Modstandskraft	madsvcarlsen
+12/0	Lesser Arcanum of Voracity	Let Arkanum af Fråseri	madsvcarlsen
 12/0	Black Diamond	Sort Diamant	claude-haiku-5-5
 9/8	Formula: Smoking Heart of the Mountain	Formel: Bjergets Rygende Hjerte	claude-haiku-5-5
 9/3	Schematic: Lil' Smoky	Tegning: Bette Røgi	madsvcarlsen
@@ -3587,16 +3587,16 @@
 9/6	Recipe: Transmute Water to Undeath	Opskrift: Transmutér Vand til Udødhed	claude-haiku-5-5
 9/6	Recipe: Transmute Life to Earth	Opskrift: Transmutér Liv til Jord	claude-haiku-5-5
 9/6	Recipe: Transmute Earth to Life	Opskrift: Transmutér Jord til Liv	claude-haiku-5-5
-9/6	Recipe: Greater Stoneshield Potion	Opskrift: Større Stenskjoldsdrik	claude-haiku-5-5
+9/6	Recipe: Greater Stoneshield Potion	Opskrift: Kraftig Stenskjoldsdrik	madsvcarlsen
 9/6	Recipe: Elixir of the Mongoose	Opskrift: Mangustens Eliksir	claude-haiku-5-5
 9/6	Recipe: Purification Potion	Opskrift: Luttringsdrik	claude-haiku-5-5
-9/6	Recipe: Greater Arcane Elixir	Opskrift: Større Arkaneliksir	claude-haiku-5-5
-9/6	Recipe: Greater Fire Protection Potion	Opskrift: Større Ildbeskyttelsesdrik	claude-haiku-5-5
-9/6	Recipe: Greater Frost Protection Potion	Opskrift: Større Frostbeskyttelsesdrik	claude-haiku-5-5
-9/6	Recipe: Greater Nature Protection Potion	Opskrift: Større Naturbeskyttelsesdrik	claude-haiku-5-5
-9/6	Recipe: Greater Arcane Protection Potion	Opskrift: Større Arkanbeskyttelsesdrik	claude-haiku-5-5
-9/6	Recipe: Greater Shadow Protection Potion	Opskrift: Større Skyggebeskyttelsesdrik	claude-haiku-5-5
-9/6	Recipe: Greater Holy Protection Potion	Opskrift: Større Helligbeskyttelsesdrik	claude-haiku-5-5
+9/6	Recipe: Greater Arcane Elixir	Opskrift: Kraftig Arkaneliksir	madsvcarlsen
+9/6	Recipe: Greater Fire Protection Potion	Opskrift: Kraftig Ildbeskyttelsesdrik	madsvcarlsen
+9/6	Recipe: Greater Frost Protection Potion	Opskrift: Kraftig Frostbeskyttelsesdrik	madsvcarlsen
+9/6	Recipe: Greater Nature Protection Potion	Opskrift: Kraftig Naturbeskyttelsesdrik	madsvcarlsen
+9/6	Recipe: Greater Arcane Protection Potion	Opskrift: Kraftig Arkanbeskyttelsesdrik	madsvcarlsen
+9/6	Recipe: Greater Shadow Protection Potion	Opskrift: Kraftig Skyggebeskyttelsesdrik	madsvcarlsen
+9/6	Recipe: Greater Holy Protection Potion	Opskrift: Kraftig Helligbeskyttelsesdrik	madsvcarlsen
 9/6	Recipe: Major Mana Potion	Opskrift: Mægtig Manadrik	claude-haiku-5-5
 9/6	Recipe: Flask of Petrification	Opskrift: Forstenelseskolbe	claude-haiku-5-5
 9/6	Recipe: Flask of the Titans	Opskrift: Titanernes Kolbe	claude-haiku-5-5
@@ -3756,17 +3756,17 @@
 9/3	Schematic: Arcanite Dragonling	Tegning: Arkanitdrageunge	claude-haiku-5-5
 9/3	Schematic: Arcane Bomb	Tegning: Arkanbombe	claude-haiku-5-5
 9/3	Schematic: Flawless Arcanite Rifle	Tegning: Fejlfri Arkanitbøsse	madsvcarlsen
-9/8	Formula: Enchant Bracer - Greater Intellect	Formel: Fortryl Armskinne - Større Intelligens	claude-haiku-5-5
-9/8	Formula: Enchant Boots - Greater Stamina	Formel: Fortryl Støvler - Større Udholdenhed	claude-haiku-5-5
-9/8	Formula: Enchant Cloak - Greater Resistance	Formel: Fortryl Kappe - Større Modstand	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Greater Intellect	Formel: Fortryl Armskinne - Kraftig Intelligens	madsvcarlsen
+9/8	Formula: Enchant Boots - Greater Stamina	Formel: Fortryl Støvler - Kraftig Udholdenhed	madsvcarlsen
+9/8	Formula: Enchant Cloak - Greater Resistance	Formel: Fortryl Kappe - Kraftig Modstand	madsvcarlsen
 9/8	Formula: Enchant Bracer - Superior Spirit	Formel: Fortryl Armskinne - Overlegen Ånd	claude-haiku-5-5
-9/8	Formula: Enchant Gloves - Greater Agility	Formel: Fortryl Handsker - Større Adræthed	claude-haiku-5-5
+9/8	Formula: Enchant Gloves - Greater Agility	Formel: Fortryl Handsker - Kraftig Adræthed	madsvcarlsen
 9/8	Formula: Enchant Boots - Spirit	Formel: Fortryl Støvler - Ånd	claude-haiku-5-5
 9/8	Formula: Enchant Shield - Superior Spirit	Formel: Fortryl Skjold - Overlegen Ånd	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Icy Chill	Formel: Fortryl Våben - Isnende Kulde	claude-haiku-5-5
 9/8	Formula: Enchant Chest - Major Intellect	Formel: Fortryl Bryst - Mægtig Intelligens	claude-haiku-5-5
-9/8	Formula: Enchant Gloves - Greater Strength	Formel: Fortryl Handsker - Større Styrke	claude-haiku-5-5
-9/8	Formula: Enchant Boots - Greater Agility	Formel: Fortryl Støvler - Større Adræthed	claude-haiku-5-5
+9/8	Formula: Enchant Gloves - Greater Strength	Formel: Fortryl Handsker - Kraftig Styrke	madsvcarlsen
+9/8	Formula: Enchant Boots - Greater Agility	Formel: Fortryl Støvler - Kraftig Adræthed	madsvcarlsen
 9/8	Formula: Enchant Bracer - Superior Strength	Formel: Fortryl Armskinne - Overlegen Styrke	claude-haiku-5-5
 9/8	Formula: Enchant 2H Weapon - Superior Impact	Formel: Fortryl Tohåndsvåben - Overlegent Sammenstød	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Unholy Weapon	Formel: Fortryl Våben - Vanhelligt Våben	claude-haiku-5-5
@@ -3774,7 +3774,7 @@
 9/8	Formula: Enchant Weapon - Superior Striking	Formel: Fortryl Våben - Overlegen Slagkraft	claude-haiku-5-5
 9/8	Formula: Enchant Bracer - Superior Stamina	Formel: Fortryl Armskinne - Overlegen Udholdenhed	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Crusader	Formel: Fortryl Våben - Korsfarer	claude-haiku-5-5
-9/8	Formula: Enchant Chest - Greater Stats	Formel: Fortryl Bryst - Større Attributter	claude-haiku-5-5
+9/8	Formula: Enchant Chest - Greater Stats	Formel: Fortryl Bryst - Kraftige Attributter	madsvcarlsen
 9/8	Formula: Enchant 2H Weapon - Major Spirit	Formel: Fortryl Tohåndsvåben - Mægtig Ånd	claude-haiku-5-5
 4/1	Moon Robes of Elune	Elunes Månekåber	claude-haiku-5-5
 4/1	Friar's Robes of the Light	Lysets Munkekåber	claude-haiku-5-5
@@ -4058,9 +4058,9 @@
 12/0	Broken Hammer	Ødelagt Hammer	claude-haiku-5-5
 0/8	Student Fodder	Studenterblanding	claude-haiku-5-5
 12/0	Spent Voidcore	Opbrugt Tomrumskerne	claude-haiku-5-5
-9/6	Recipe: Lesser Arcane Elixir	Opskrift: Mindre Arkan Eliksir	claude-haiku-5-5
+9/6	Recipe: Lesser Arcane Elixir	Opskrift: Let Arkan Eliksir	madsvcarlsen
 15/0	Starsilver Ore	Stjernesølvmalm	claude-haiku-5-5
-15/0	Greater Moonstone	Større Månesten	claude-haiku-5-5
+15/0	Greater Moonstone	Kraftig Månesten	madsvcarlsen
 12/0	Deputization Authorization: Duskwood Mission I	Bemyndigelse som Vicesherif: Skumringsskoven-mission I	claude-haiku-5-5
 12/0	Deputization Authorization: Duskwood Mission II	Bemyndigelse som Vicesherif: Skumringsskoven-mission II	claude-haiku-5-5
 12/0	Deputization Authorization: Duskwood Mission III	Bemyndigelse som Vicesherif: Skumringsskoven-mission III	claude-haiku-5-5
@@ -4198,22 +4198,22 @@
 9/8	Formula: Enchant Weapon - Insight	Formel: Fortryl Våben - Indsigt	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Recovery	Formel: Fortryl Våben - Bedring	claude-haiku-5-5
 9/8	Formula: Enchant Weapon - Revelation	Formel: Fortryl Våben - Åbenbaring	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Lesser Agility	Formel: Fortryl Armskinne - Mindre Adræthed	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Lesser Agility	Formel: Fortryl Armskinne - Let Adræthed	madsvcarlsen
 9/8	Formula: Enchant Bracer - Agility	Formel: Fortryl Armskinne - Adræthed	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Lesser Healing Power	Formel: Fortryl Armskinne - Mindre Helbredelseskraft	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Lesser Healing Power	Formel: Fortryl Armskinne - Let Helbredelseskraft	madsvcarlsen
 9/8	Formula: Enchant Necklace - Strength	Formel: Fortryl Halskæde - Styrke	claude-haiku-5-5
 9/8	Formula: Enchant Necklace - Spell Power	Formel: Fortryl Halskæde - Trolddomskraft	claude-haiku-5-5
 9/8	Formula: Enchant Necklace - Healing Power	Formel: Fortryl Halskæde - Helbredelseskraft	claude-haiku-5-5
 9/8	Formula: Enchant Necklace - Agility	Formel: Fortryl Halskæde - Adræthed	claude-haiku-5-5
 9/8	Formula: Enchant Necklace - Deflection	Formel: Fortryl Halskæde - Afbøjning	claude-haiku-5-5
 9/8	Formula: Enchant Chest - Absorption	Formel: Fortryl Bryst - Absorption	claude-haiku-5-5
-9/8	Formula: Enchant 2H Weapon - Lesser Agility	Formel: Fortryl Tohåndsvåben - Mindre Adræthed	claude-haiku-5-5
+9/8	Formula: Enchant 2H Weapon - Lesser Agility	Formel: Fortryl Tohåndsvåben - Let Adræthed	madsvcarlsen
 9/8	Formula: Dreambough Wand	Formel: Drømmegren-tryllestav	madsvcarlsen
-9/8	Formula: Enchant 2H Weapon - Lesser Strength	Formel: Fortryl Tohåndsvåben - Mindre Styrke	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Greater Agility	Formel: Fortryl Armskinne - Større Adræthed	claude-haiku-5-5
-9/8	Formula: Lesser Eternal Wand	Formel: Mindre Evig Tryllestav	claude-haiku-5-5
+9/8	Formula: Enchant 2H Weapon - Lesser Strength	Formel: Fortryl Tohåndsvåben - Let Styrke	madsvcarlsen
+9/8	Formula: Enchant Bracer - Greater Agility	Formel: Fortryl Armskinne - Kraftig Adræthed	madsvcarlsen
+9/8	Formula: Lesser Eternal Wand	Formel: Let Evig Tryllestav	madsvcarlsen
 9/8	Formula: Enchant Gloves - Advanced Skinning	Formel: Fortryl Handsker - Avanceret Pelsfangst	claude-haiku-5-5
-9/8	Formula: Greater Eternal Wand	Formel: Større Evig Tryllestav	claude-haiku-5-5
+9/8	Formula: Greater Eternal Wand	Formel: Kraftig Evig Tryllestav	madsvcarlsen
 9/8	Formula: Enchant 2H Weapon - Strength	Formel: Fortryl Tohåndsvåben - Styrke	claude-haiku-5-5
 9/8	Formula: Enchant Bracer - Superior Agility	Formel: Fortryl Armskinne - Overlegen Adræthed	claude-haiku-5-5
 9/8	Formula: Enchant 2H Weapon - Mighty Spell Power	Formel: Fortryl Tohåndsvåben - Vældig Trolddomskraft	claude-haiku-5-5
@@ -4302,7 +4302,7 @@
 9/1	Pattern: Forceful Rugged Armor Kit	Mønster: Kraftfuldt Robust Rustningssæt	claude-haiku-5-5
 15/0	Tenn's Road-Worn Flute	Tenns Vejslidte Fløjte	claude-haiku-5-5
 2/7	A'sharahm, the Roiling Tempest	A'sharahm, den Hvirvlende Storm	claude-haiku-5-5
-9/7	Manual: Greater Healing Potion	Håndbog: Større Helbredende Drik	claude-haiku-5-5
+9/7	Manual: Greater Healing Potion	Håndbog: Kraftig Helbredende Drik	madsvcarlsen
 9/7	Manual: Clever Poultice	Håndbog: Snedigt Omslag	claude-haiku-5-5
 9/7	Manual: Superior Healing Potion	Håndbog: Overlegen Helbredende Drik	claude-haiku-5-5
 9/7	Manual: Leather Tourniquet	Håndbog: Læderårepresse	claude-haiku-5-5
@@ -4847,7 +4847,7 @@
 12/0	Unknown Reward	Ukendt Belønning	claude-haiku-5-5
 12/0	Underbelly Whelp Scale	Dragehvalpens Bugskæl	madsvcarlsen
 12/0	Gramma Stonefield's Note	Oma Stonefields Seddel	claude-haiku-5-5
-4/0	Lesser Firestone	Mindre Ildsten	claude-haiku-5-5
+4/0	Lesser Firestone	Let Ildsten	madsvcarlsen
 12/0	Crystal Kelp Frond	Krystaltangvedel	claude-haiku-5-5
 12/0	Invisibility Liquor	Usynlighedssprit	claude-haiku-5-5
 12/0	Tharil'zun's Head	Tharil'zuns Hoved	claude-haiku-5-5
@@ -5252,7 +5252,7 @@
 9/5	Recipe: Soothing Turtle Bisque	Opskrift: Beroligende Skildpaddebisque	claude-haiku-5-5
 12/0	Bloodstone Pendant	Blodstensvedhæng	claude-haiku-5-5
 12/0	Rune of Opening	Åbningsrune	claude-haiku-5-5
-9/6	Recipe: Elixir of Lesser Fortitude	Opskrift: Mindre Standhaftighedseliksir	claude-haiku-5-5
+9/6	Recipe: Elixir of Lesser Fortitude	Opskrift: Let Standhaftighedseliksir	madsvcarlsen
 9/6	Recipe: Troll's Blood Elixir	Opskrift: Trolleblodseliksir	claude-haiku-5-5
 4/1	Adept's Cloak	Adeptens Kappe	claude-haiku-5-5
 4/1	Sturdy Cloth Trousers	Solide Stofbukser	claude-haiku-5-5
@@ -5307,7 +5307,7 @@
 12/0	Snapjaw Crocolisk Skin	Snapkæbekrokoliskhud	claude-haiku-5-5
 12/0	Elder Crocolisk Skin	Ældre Krokoliskhud	madsvcarlsen
 12/0	Tumbled Crystal	Slebet Krystal	claude-haiku-5-5
-12/0	Lesser Bloodstone Ore	Mindre Blodstensmalm	claude-haiku-5-5
+12/0	Lesser Bloodstone Ore	Let Blodstensmalm	madsvcarlsen
 4/0	Stylish Red Shirt	Stilfuld Rød Skjorte	claude-haiku-5-5
 4/0	Bright Yellow Shirt	Lysegul Skjorte	claude-haiku-5-5
 4/0	Dark Silk Shirt	Mørk Silkeskjorte	claude-haiku-5-5
@@ -5381,7 +5381,7 @@
 2/14	Ryedol's Lucky Pick	Ryedols Heldige Hakke	claude-haiku-5-5
 12/0	Ambassador Infernus' Bracer	Ambassadør Infernus' Armskinne	claude-haiku-5-5
 12/0	Sealed Note to Advisor Belgrum	Forseglet Seddel til Rådgiver Belgrum	claude-haiku-5-5
-9/6	Recipe: Lesser Stoneshield Potion	Opskrift: Mindre Stenskjoldsdrik	claude-haiku-5-5
+9/6	Recipe: Lesser Stoneshield Potion	Opskrift: Let Stenskjoldsdrik	madsvcarlsen
 12/0	Small Stone Shard	Lille Stenskår	claude-haiku-5-5
 12/0	Large Stone Slab	Stor Stenplade	claude-haiku-5-5
 12/0	Bracers of Rock Binding	Armskinner af Stenbinding	claude-haiku-5-5
@@ -5597,7 +5597,7 @@
 12/0	Melenas' Head	Melenas' Hoved	claude-haiku-5-5
 0/8	Empty Mana Gem	Tom Manaædelsten	claude-haiku-5-5
 0/8	Empty Mana Jewel	Tom Manajuvel	claude-haiku-5-5
-0/8	Empty Greater Bloodstone	Tom Større Blodsten	claude-haiku-5-5
+0/8	Empty Greater Bloodstone	Tom Kraftig Blodsten	madsvcarlsen
 0/8	Minor Soulstone	Ringe Sjælesten	claude-haiku-5-5
 12/0	Stone of Relu	Relus Sten	claude-haiku-5-5
 12/0	Flagongut's Fossil	Flagonguts Fossil	madsvcarlsen
@@ -5944,7 +5944,7 @@
 9/2	Pattern: Blue Linen Vest	Mønster: Blå Hørvest	claude-haiku-5-5
 9/2	Pattern: Blue Linen Robe	Mønster: Blå Hørkåbe	claude-haiku-5-5
 9/2	Pattern: Blue Overalls	Mønster: Blå Overall	claude-haiku-5-5
-9/2	Pattern: Greater Adept's Robe	Mønster: Større Adeptkåbe	claude-haiku-5-5
+9/2	Pattern: Greater Adept's Robe	Mønster: Kraftig Adeptkåbe	madsvcarlsen
 12/0	Musty Note	Mugnet Seddel	claude-haiku-5-5
 12/0	Musty Parchment	Mugnet Pergament	claude-haiku-5-5
 12/0	Musty Scroll	Mugnet Skriftrulle	madsvcarlsen
@@ -5965,7 +5965,7 @@
 9/5	Recipe: Longjaw Mud Snapper	Opskrift: Langkæbet Mudderlutjan	claude-haiku-5-5
 9/5	Recipe: Loch Frenzy Delight	Opskrift: Loch Vanvidsdelikatesse	claude-haiku-5-5
 9/5	Recipe: Bristle Whisker Catfish	Opskrift: Børstesnurremalle	claude-haiku-5-5
-9/8	Formula: Enchant 2H Weapon - Lesser Intellect	Formel: Fortryl Tohåndsvåben - Mindre Intelligens	claude-haiku-5-5
+9/8	Formula: Enchant 2H Weapon - Lesser Intellect	Formel: Fortryl Tohåndsvåben - Let Intelligens	madsvcarlsen
 15/4	Dented Crate	Bulet Kasse	claude-haiku-5-5
 15/4	Waterlogged Crate	Gennemblødt Kasse	claude-haiku-5-5
 15/0	Small Chest	Lille Kiste	claude-haiku-5-5
@@ -6093,7 +6093,7 @@
 12/0	Thick Bear Fur	Tyk Bjørnepels	claude-haiku-5-5
 12/0	Felhunter Summoning Scroll	Fæljæger-hidkaldelsesskriftrulle	madsvcarlsen
 12/0	Vial of Hatefury Blood	Flakon med Hadefurieblod	madsvcarlsen
-12/0	Lesser Infernal Stone	Mindre Infernalsten	claude-haiku-5-5
+12/0	Lesser Infernal Stone	Let Infernalsten	madsvcarlsen
 12/0	Jordan's Ore Shipment	Jordans Malmforsendelse	claude-haiku-5-5
 12/0	Jordan's Refined Ore Shipment	Jordans Raffinerede Malmforsendelse	claude-haiku-5-5
 12/0	Corrupted Kor Gem	Fordærvet Kor-ædelsten	claude-haiku-5-5
@@ -6988,12 +6988,12 @@
 12/0	Shellfish	Skaldyr	claude-haiku-5-5
 0/8	Remains of Trey Lightforge	Trey Lightforges Rester	claude-haiku-5-5
 12/0	Keepsake of Remembrance	Erindringens Minde	madsvcarlsen
-4/0	Greater Spellstone	Større Trolddomssten	claude-haiku-5-5
+4/0	Greater Spellstone	Kraftig Trolddomssten	madsvcarlsen
 4/0	Major Spellstone	Mægtig Trolddomssten	claude-haiku-5-5
 12/0	Soulbound Keepsake	Sjælbundet Minde	claude-haiku-5-5
 12/0	Human Head of Ras Frostwhisper	Ras Frostwhispers Menneskehoved	claude-haiku-5-5
 4/0	Firestone	Ildsten	claude-haiku-5-5
-4/0	Greater Firestone	Større Ildsten	claude-haiku-5-5
+4/0	Greater Firestone	Kraftig Ildsten	madsvcarlsen
 4/0	Major Firestone	Mægtig Ildsten	claude-haiku-5-5
 12/0	Doom Weed	Fordømmelsesurt	claude-haiku-5-5
 0/8	Kodo Bone	Kodoknogle	claude-haiku-5-5
@@ -7187,7 +7187,7 @@
 12/0	Enchanted Gaea Seeds	Fortryllede Gaea-frø	claude-haiku-5-5
 12/0	Podrig's Order	Podrigs Ordre	claude-haiku-5-5
 12/0	Gordon's Crate	Gordons Kasse	claude-haiku-5-5
-9/8	Formula: Enchant Shield - Greater Stamina	Formel: Fortryl Skjold - Større Udholdenhed	claude-haiku-5-5
+9/8	Formula: Enchant Shield - Greater Stamina	Formel: Fortryl Skjold - Kraftig Udholdenhed	madsvcarlsen
 9/8	Formula: Enchant Chest - Major Stamina	Formel: Fortryl Bryst - Mægtig Udholdenhed	claude-haiku-5-5
 9/8	Formula: Enchant Cloak - Superior Defense	Formel: Fortryl Kappe - Overlegent Forsvar	claude-haiku-5-5
 9/8	Formula: Runed Arcanite Rod	Formel: Runeristet Arkanitstav	claude-haiku-5-5
@@ -7248,9 +7248,9 @@
 15/0	Sturdy Junkbox	Solid Skrammelkasse	claude-haiku-5-5
 15/0	Heavy Junkbox	Tung Skrammelkasse	claude-haiku-5-5
 12/0	Dull Drakefire Amulet	Sløv Drageildsamulet	claude-haiku-5-5
-0/8	Lesser Soulstone	Mindre Sjælesten	claude-haiku-5-5
+0/8	Lesser Soulstone	Let Sjælesten	madsvcarlsen
 0/8	Soulstone	Sjælesten	claude-haiku-5-5
-0/8	Greater Soulstone	Større Sjælesten	claude-haiku-5-5
+0/8	Greater Soulstone	Kraftig Sjælesten	madsvcarlsen
 0/8	Major Soulstone	Mægtig Sjælesten	claude-haiku-5-5
 15/0	Feralas Ahi	Feralas-tun	claude-haiku-5-5
 12/0	Sar'theris Striker	Sar'theris' Angriber	claude-haiku-5-5
@@ -7564,7 +7564,7 @@
 12/0	For the Light!	For Lyset!	claude-haiku-5-5
 12/0	The Horde's Hellscream	Hordens Hellscream	claude-haiku-5-5
 9/6	Recipe: Mageblood Elixir	Opskrift: Magiblodeliksir	claude-haiku-5-5
-9/6	Recipe: Greater Dreamless Sleep	Opskrift: Større Drømmeløs Søvn	claude-haiku-5-5
+9/6	Recipe: Greater Dreamless Sleep	Opskrift: Kraftig Drømmeløs Søvn	madsvcarlsen
 9/6	Recipe: Living Action Potion	Opskrift: Levende Handlingsdrik	claude-haiku-5-5
 9/6	Recipe: Major Troll's Blood Elixir	Opskrift: Mægtig Trollblodseliksir	claude-haiku-5-5
 15/0	Perfect Courser Antler	Perfekt Gangergevir	madsvcarlsen
@@ -7697,12 +7697,12 @@
 15/0	Holy Mightstone	Hellig Vældesten	claude-haiku-5-5
 15/0	Orange Murloc Egg	Orange Murlokæg	madsvcarlsen
 15/0	Tightly Sealed Trunk	Tæt Forseglet Kuffert	claude-haiku-5-5
-9/8	Formula: Enchant Cloak - Greater Fire Resistance	Formel: Fortryl Kappe - Større Ildmodstand	claude-haiku-5-5
-9/8	Formula: Enchant Cloak - Greater Nature Resistance	Formel: Fortryl Kappe - Større Naturmodstand	claude-haiku-5-5
+9/8	Formula: Enchant Cloak - Greater Fire Resistance	Formel: Fortryl Kappe - Kraftig Ildmodstand	madsvcarlsen
+9/8	Formula: Enchant Cloak - Greater Nature Resistance	Formel: Fortryl Kappe - Kraftig Naturmodstand	madsvcarlsen
 15/0	Singed Corestone	Svidet Kernesten	claude-haiku-5-5
 9/8	Formula: Minor Mana Oil	Formel: Ringe Manaolie	claude-haiku-5-5
-9/8	Formula: Lesser Wizard Oil	Formel: Mindre Troldmandsolie	claude-haiku-5-5
-9/8	Formula: Lesser Mana Oil	Formel: Mindre Manaolie	claude-haiku-5-5
+9/8	Formula: Lesser Wizard Oil	Formel: Let Troldmandsolie	madsvcarlsen
+9/8	Formula: Lesser Mana Oil	Formel: Let Manaolie	madsvcarlsen
 9/8	Formula: Wizard Oil	Formel: Troldmandsolie	claude-haiku-5-5
 9/8	Formula: Brilliant Wizard Oil	Formel: Strålende Troldmandsolie	claude-haiku-5-5
 9/8	Formula: Brilliant Mana Oil	Formel: Strålende Manaolie	claude-haiku-5-5
@@ -7818,7 +7818,7 @@
 0/8	Lucky Red Envelope	Rød Lykkekuvert	madsvcarlsen
 15/3	Festival Firecracker	Festknalder	claude-haiku-5-5
 13/0	Scarab Coffer Key	Skarabæskistenøgle	claude-haiku-5-5
-13/0	Greater Scarab Coffer Key	Større Skarabæskistenøgle	claude-haiku-5-5
+13/0	Greater Scarab Coffer Key	Kraftig Skarabæskistenøgle	madsvcarlsen
 0/8	Love Token	Kærlighedstegn	claude-haiku-5-5
 15/3	Perfume Bottle	Parfumeflakon	claude-haiku-5-5
 15/3	Empty Wrapper	Tom Indpakning	claude-haiku-5-5
@@ -9292,7 +9292,7 @@
 15/0	Iridescent Insect Carapace	Irisserende Insektpanser	claude-haiku-5-5
 15/0	Bloodfly Proboscis	Blodflue-snabel	claude-haiku-5-5
 15/0	Cracked Windstone	Revnet Vindsten	claude-haiku-5-5
-15/0	Lesser Essence of the Four Winds	Mindre Essens af de Fire Vinde	claude-haiku-5-5
+15/0	Lesser Essence of the Four Winds	Let Essens af de Fire Vinde	madsvcarlsen
 15/0	Spittle	Spyt	claude-haiku-5-5
 15/0	Tusk Ring	Hugtandsring	claude-haiku-5-5
 4/1	Polished Bronze Safety Goggles	Polerede Bronzesikkerhedsbriller	claude-haiku-5-5
@@ -9657,7 +9657,7 @@
 9/8	Formula: Enchant Gloves - Superior Strength	Formel: Fortryl Handsker - Overlegen Styrke	claude-haiku-5-5
 9/8	Formula: Enchant Cloak - Agility	Formel: Fortryl Kappe - Adræthed	claude-haiku-5-5
 9/8	Formula: Enchant Shield - Critical Strike	Formel: Fortryl Skjold - Kritisk Slag	claude-haiku-5-5
-9/8	Formula: Enchant Bracer - Greater Spellpower	Formel: Fortryl Armskinne - Større Trolddomskraft	claude-haiku-5-5
+9/8	Formula: Enchant Bracer - Greater Spellpower	Formel: Fortryl Armskinne - Kraftig Trolddomskraft	madsvcarlsen
 9/2	Pattern: Venomspew Gloves	Mønster: Giftspyterens Handsker	claude-haiku-5-5
 9/2	Pattern: Venomspew Cord	Mønster: Giftspyterens Kordel	claude-haiku-5-5
 9/2	Pattern: Venomspew Footpads	Mønster: Giftspyterens Fodpolstre	claude-haiku-5-5
@@ -9727,8 +9727,8 @@
 4/5	Hidden Gloves	Skjulte Handsker	claude-haiku-5-5
 4/5	Hidden Chestpiece	Skjult Brystplade	claude-haiku-5-5
 4/5	Hidden Boots	Skjulte Støvler	claude-haiku-5-5
-0/8	Lesser Deathstone	Mindre Dødssten	claude-haiku-5-5
-0/8	Greater Deathstone	Større Dødssten	claude-haiku-5-5
+0/8	Lesser Deathstone	Let Dødssten	madsvcarlsen
+0/8	Greater Deathstone	Kraftig Dødssten	madsvcarlsen
 0/8	Rune of Teleportation: Antechamber	Teleporteringsrune: Forkammeret	claude-haiku-5-5
 0/8	Orb of Corruption	Kugle af Fordærvelse	claude-haiku-5-5
 9/0	Spell Notes: Living Flame	Trolddomsnoter: Levende Flamme	claude-haiku-5-5
@@ -9974,7 +9974,7 @@
 0/8	Jubilant Epiphany	Jublende Åbenbaring	claude-haiku-5-5
 0/8	Oneiric Epiphany	Drømmende Åbenbaring	claude-haiku-5-5
 0/8	Aperitive Epiphany	Appetitvækkende Åbenbaring	claude-haiku-5-5
-0/8	Scroll of Lesser Spatial Mending	Skriftrulle med Mindre Rumlig Heling	claude-haiku-5-5
+0/8	Scroll of Lesser Spatial Mending	Skriftrulle med Let Rumlig Heling	madsvcarlsen
 12/0	Suspicious Supplies	Mistænkelige Forsyninger	claude-haiku-5-5
 0/8	Glowing Scroll of Spatial Mending	Lysende Skriftrulle med Rumlig Heling	claude-haiku-5-5
 12/0	Shadow Carving	Skyggeudskæring	claude-haiku-5-5
@@ -9998,8 +9998,8 @@
 0/8	From Arcanist to Archmage	Fra Arkanist til Ærkemager	madsvcarlsen
 0/8	If You Give a Crusader an Enchant	Hvis Du Giver en Korsfarer en Fortryllelse	claude-haiku-5-5
 0/8	Who, What, Where, When, and Die! Five Keys to a Good Inquisition	Hvem, Hvad, Hvor, Hvornår og Dø! Fem Nøgler til en God Inkvisition	claude-haiku-5-5
-9/6	Recipe: Greater Spellblasting Potion	Opskrift: Større Magisprængningsdrik	claude-haiku-5-5
-9/6	Recipe: Greater Frenzy Potion	Opskrift: Større Vanvidsdrik	claude-haiku-5-5
+9/6	Recipe: Greater Spellblasting Potion	Opskrift: Kraftig Magisprængningsdrik	madsvcarlsen
+9/6	Recipe: Greater Frenzy Potion	Opskrift: Kraftig Vanvidsdrik	madsvcarlsen
 9/3	Schematic: Sludge Suppressor	Tegning: Slamundertrykker	claude-haiku-5-5
 9/3	Schematic: Enormous Tranquilizer Dart	Tegning: Enorm Bedøvelsespil	claude-haiku-5-5
 9/3	Schematic: G.R.R.-Nade	Tegning: G.R.R.-Granat	claude-haiku-5-5
@@ -10378,9 +10378,9 @@
 12/0	Dim Necrotic Stone	Mat Nekrotisk Sten	claude-haiku-5-5
 12/0	Cracked Necrotic Crystal	Revnet Nekrotisk Krystal	claude-haiku-5-5
 12/0	Faint Necrotic Crystal	Svag Nekrotisk Krystal	claude-haiku-5-5
-0/8	Lesser Mark of the Dawn	Mindre Daggryets Mærke	claude-haiku-5-5
+0/8	Lesser Mark of the Dawn	Daggryets Lette Mærke	madsvcarlsen
 0/8	Mark of the Dawn	Daggryets Mærke	claude-haiku-5-5
-0/8	Greater Mark of the Dawn	Større Daggryets Mærke	claude-haiku-5-5
+0/8	Greater Mark of the Dawn	Daggryets Kraftige Mærke	madsvcarlsen
 0/8	Toasted Smorc	Ristet Smorc	claude-haiku-5-5
 0/8	Bag of Smorc Ingredients	Pose med Smorc-ingredienser	claude-haiku-5-5
 0/8	Midsummer Sausage	Sankthanspølse	claude-haiku-5-5
@@ -10688,42 +10688,42 @@
 9/6	Recipe: Elixir of Cunning	Opskrift: Snedighedseliksir	claude-haiku-5-5
 9/6	Recipe: Elixir of the Phalanx	Opskrift: Falanksens Eliksir	claude-haiku-5-5
 9/6	Recipe: Minor Cleric's Elixir	Opskrift: Ringe Klerikereliksir	claude-haiku-5-5
-9/6	Recipe: Lesser Cleric's Elixir	Opskrift: Mindre Klerikereliksir	claude-haiku-5-5
+9/6	Recipe: Lesser Cleric's Elixir	Opskrift: Let Klerikereliksir	madsvcarlsen
 9/6	Recipe: Cleric's Elixir	Opskrift: Klerikereliksir	claude-haiku-5-5
-9/6	Recipe: Greater Cleric's Elixir	Opskrift: Større Klerikereliksir	claude-haiku-5-5
+9/6	Recipe: Greater Cleric's Elixir	Opskrift: Kraftig Klerikereliksir	madsvcarlsen
 9/6	Recipe: Elixir of Fortitude	Opskrift: Standhaftighedseliksir	claude-haiku-5-5
-9/6	Recipe: Elixir of Greater Fortitude	Opskrift: Større Standhaftighedseliksir	claude-haiku-5-5
+9/6	Recipe: Elixir of Greater Fortitude	Opskrift: Kraftig Standhaftighedseliksir	madsvcarlsen
 9/6	Recipe: Elixir of Wicked Regeneration	Opskrift: Eliksir med Ond Regenerering	claude-haiku-5-5
 9/6	Recipe: Elixir of the Owl	Opskrift: Uglens Eliksir	claude-haiku-5-5
 9/6	Recipe: Elixir of Sages	Opskrift: De Vises Eliksir	claude-haiku-5-5
 9/6	Recipe: Minor Mageblood Elixir	Opskrift: Ringe Magikerblodseliksir	claude-haiku-5-5
-9/6	Recipe: Lesser Mageblood Elixir	Opskrift: Mindre Magikerblodseliksir	claude-haiku-5-5
-9/6	Recipe: Greater Mageblood Elixir	Opskrift: Større Magikerblodseliksir	claude-haiku-5-5
+9/6	Recipe: Lesser Mageblood Elixir	Opskrift: Let Magikerblodseliksir	madsvcarlsen
+9/6	Recipe: Greater Mageblood Elixir	Opskrift: Kraftig Magikerblodseliksir	madsvcarlsen
 9/6	Recipe: Elixir of Nature Power	Opskrift: Naturkraftseliksir	claude-haiku-5-5
 9/6	Recipe: Elixir of Minor Spirit	Opskrift: Ringe Åndseliksir	claude-haiku-5-5
-9/6	Recipe: Elixir of Lesser Spirit	Opskrift: Mindre Åndseliksir	claude-haiku-5-5
+9/6	Recipe: Elixir of Lesser Spirit	Opskrift: Let Åndseliksir	madsvcarlsen
 9/6	Recipe: Elixir of Spirit	Opskrift: Åndseliksir	claude-haiku-5-5
-9/6	Recipe: Elixir of Greater Spirit	Opskrift: Større Åndseliksir	claude-haiku-5-5
+9/6	Recipe: Elixir of Greater Spirit	Opskrift: Kraftig Åndseliksir	madsvcarlsen
 9/6	Recipe: Elixir of the Whale	Opskrift: Hvalens Eliksir	claude-haiku-5-5
 9/6	Recipe: Elixir of Strength	Opskrift: Styrkeeliksir	claude-haiku-5-5
 9/6	Recipe: Elixir of Ferocity	Opskrift: Glubskhedseliksir	claude-haiku-5-5
 9/6	Recipe: Elixir of the Grizzly	Opskrift: Grizzlybjørnens Eliksir	claude-haiku-5-5
-9/6	Recipe: Elixir of Lesser Intellect	Opskrift: Mindre Intelligenseliksir	claude-haiku-5-5
+9/6	Recipe: Elixir of Lesser Intellect	Opskrift: Let Intelligenseliksir	madsvcarlsen
 9/6	Recipe: Elixir of Intellect	Opskrift: Intelligenseliksir	claude-haiku-5-5
 9/6	Recipe: Minor Spellblasting Potion	Opskrift: Ringe Magisprængningsdrik	claude-haiku-5-5
-9/6	Recipe: Lesser Spellblasting Potion	Opskrift: Mindre Magisprængningsdrik	claude-haiku-5-5
+9/6	Recipe: Lesser Spellblasting Potion	Opskrift: Let Magisprængningsdrik	madsvcarlsen
 9/6	Recipe: Spellblasting Potion	Opskrift: Magisprængningsdrik	claude-haiku-5-5
 9/6	Recipe: Superior Spellblasting Potion	Opskrift: Overlegen Magisprængningsdrik	claude-haiku-5-5
 9/6	Recipe: Major Spellblasting Potion	Opskrift: Mægtig Magisprængningsdrik	claude-haiku-5-5
 9/6	Recipe: Minor Frenzy Potion	Opskrift: Ringe Vanvidsdrik	claude-haiku-5-5
-9/6	Recipe: Lesser Frenzy Potion	Opskrift: Mindre Vanvidsdrik	claude-haiku-5-5
+9/6	Recipe: Lesser Frenzy Potion	Opskrift: Let Vanvidsdrik	madsvcarlsen
 9/6	Recipe: Frenzy Potion	Opskrift: Vanvidsdrik	claude-haiku-5-5
 9/6	Recipe: Superior Frenzy Potion	Opskrift: Overlegen Vanvidsdrik	claude-haiku-5-5
 9/6	Recipe: Major Frenzy Potion	Opskrift: Mægtig Vanvidsdrik	claude-haiku-5-5
 9/6	Recipe: Minor Mender's Potion	Opskrift: Ringe Lægedrik	claude-haiku-5-5
-9/6	Recipe: Lesser Mender's Potion	Opskrift: Mindre Lægedrik	claude-haiku-5-5
+9/6	Recipe: Lesser Mender's Potion	Opskrift: Let Lægedrik	madsvcarlsen
 9/6	Recipe: Mender's Potion	Opskrift: Lægedrik	claude-haiku-5-5
-9/6	Recipe: Greater Mender's Potion	Opskrift: Større Lægedrik	claude-haiku-5-5
+9/6	Recipe: Greater Mender's Potion	Opskrift: Kraftig Lægedrik	madsvcarlsen
 9/6	Recipe: Superior Mender's Potion	Opskrift: Overlegen Lægedrik	claude-haiku-5-5
 9/6	Recipe: Major Mender's Potion	Opskrift: Mægtig Lægedrik	claude-haiku-5-5
 9/6	Recipe: Potion of Venomous Blood	Opskrift: Drik med Giftigt Blod	claude-haiku-5-5
@@ -11146,7 +11146,7 @@
 2/4	Stone Gnoll Hammer	Stengnolhammer	madsvcarlsen
 9/0	Tablet of Serpent Totem	Slangetotemets Tavle	claude-haiku-5-5
 9/0	Codex of Shadow Word: Pain	Skyggeord: Smertes Kodeks	claude-haiku-5-5
-9/0	Codex of Lesser Heal II	Mindre Helbredelses Kodeks II	claude-haiku-5-5
+9/0	Codex of Lesser Heal II	Let Helbredelses Kodeks II	madsvcarlsen
 9/0	Libram: Divine Favor	Libram: Guddommelig Gunst	claude-haiku-5-5
 9/0	Book of Moonfire	Måneilds Bog	claude-haiku-5-5
 4/6	Warrior's Shield	Krigerens Skjold	claude-haiku-5-5
@@ -11228,7 +11228,7 @@
 2/3	Rough Boomstick	Rå Bragbøsse	claude-haiku-5-5
 4/1	Brown Linen Robe	Brun Hørkåbe	claude-haiku-5-5
 4/1	White Linen Robe	Hvid Hørkåbe	claude-haiku-5-5
-2/19	Lesser Magic Wand	Mindre Magisk Tryllestav	claude-haiku-5-5
+2/19	Lesser Magic Wand	Let Magisk Tryllestav	madsvcarlsen
 4/0	Journeyman's Stave	Svendens Stav	claude-haiku-5-5
 4/0	Beaded Orb	Perlekugle	claude-haiku-5-5
 4/7	Libram of Discovery	Libram af Opdagelse	claude-haiku-5-5
@@ -11611,11 +11611,11 @@
 0/8	Sealed Artisan's Writ	Forseglet Fagmandsbefaling	claude-haiku-5-5
 0/8	Craftsman's Writ: Elixir of Ogre's Strength	Håndværkerbefaling: Ogerstyrkeeliksir	madsvcarlsen
 0/8	Craftsman's Writ: Elixir of Wisdom	Håndværkerbefaling: Visdomseliksir	madsvcarlsen
-0/8	Craftsman's Writ: Lesser Mana Potion	Håndværkerbefaling: Mindre Manadrik	claude-haiku-5-5
+0/8	Craftsman's Writ: Lesser Mana Potion	Håndværkerbefaling: Let Manadrik	madsvcarlsen
 0/8	Craftsman's Writ: Shadow Protection Potion	Håndværkerbefaling: Skyggebeskyttelsesdrik	claude-haiku-5-5
 0/8	Craftsman's Writ: Free Action Potion	Håndværkerpåbud: Drik med Fri Handling	madsvcarlsen
-0/8	Craftsman's Writ: Elixir of Lesser Agility	Håndværkerpåbud: Mindre Adræthedseliksir	madsvcarlsen
-0/8	Craftsman's Writ: Lesser Troll's Blood Elixir	Håndværkerpåbud: Mindre Troldeblodseliksir	claude-haiku-5-5
+0/8	Craftsman's Writ: Elixir of Lesser Agility	Håndværkerpåbud: Let Adræthedseliksir	madsvcarlsen
+0/8	Craftsman's Writ: Lesser Troll's Blood Elixir	Håndværkerpåbud: Let Troldeblodseliksir	madsvcarlsen
 0/8	Craftsman's Writ: Elixir of Defense	Håndværkerpåbud: Forsvarseliksir	madsvcarlsen
 0/8	Craftsman's Writ: Draught of Water Breathing	Håndværkerpåbud: Vandåndingstrank	madsvcarlsen
 0/8	Craftsman's Writ: Pearl-Handled Dagger	Håndværkerpåbud: Perlehåndtagsdolk	claude-haiku-5-5
@@ -11644,18 +11644,18 @@
 0/8	Craftsman's Writ: Dark Leather Shoulders	Håndværkerpåbud: Mørke Læderskulderstykker	madsvcarlsen
 0/8	Craftsman's Writ: Barbaric Gloves	Håndværkerpåbud: Barbariske Handsker	madsvcarlsen
 0/8	Craftsman's Writ: Red Whelp Gloves	Håndværkerpåbud: Røde Dragehvalpehandsker	madsvcarlsen
-0/8	Craftsman's Writ: Lesser Wizard's Robe	Håndværkerpåbud: Mindre Troldmandskåbe	claude-haiku-5-5
+0/8	Craftsman's Writ: Lesser Wizard's Robe	Håndværkerpåbud: Let Troldmandskåbe	madsvcarlsen
 0/8	Craftsman's Writ: Blue Overalls	Håndværkerpåbud: Blå Overall	madsvcarlsen
 0/8	Craftsman's Writ: Azure Silk Hood	Håndværkerpåbud: Azurblå Silkehætte	madsvcarlsen
 0/8	Craftsman's Writ: Small Silk Pack	Håndværkerpåbud: Lille Silkepakke	claude-haiku-5-5
 0/8	Craftsman's Writ: Phoenix Pants	Håndværkerpåbud: Føniksbukser	claude-haiku-5-5
 0/8	Craftsman's Writ: Red Woolen Boots	Håndværkerpåbud: Røde Uldstøvler	claude-haiku-5-5
 0/8	Craftsman's Writ: Colorful Kilt	Håndværkerpåbud: Farverig Kilt	madsvcarlsen
-0/8	Craftsman's Writ: Greater Adept's Robe	Håndværkerpåbud: Større Adeptkåbe	claude-haiku-5-5
+0/8	Craftsman's Writ: Greater Adept's Robe	Håndværkerpåbud: Kraftig Adeptkåbe	madsvcarlsen
 0/8	Craftsman's Writ: Spider Silk Slippers	Håndværkerpåbud: Edderkoppesilketøfler	claude-haiku-5-5
 0/8	Craftsman's Writ: Frost Protection Potion	Håndværkerpåbud: Frostbeskyttelsesdrik	madsvcarlsen
-0/8	Craftsman's Writ: Lesser Invisibility Potion	Håndværkerpåbud: Mindre Usynlighedsdrik	claude-haiku-5-5
-0/8	Craftsman's Writ: Lesser Stoneshield Potion	Håndværkerpåbud: Mindre Stenskjoldsdrik	claude-haiku-5-5
+0/8	Craftsman's Writ: Lesser Invisibility Potion	Håndværkerpåbud: Let Usynlighedsdrik	madsvcarlsen
+0/8	Craftsman's Writ: Lesser Stoneshield Potion	Håndværkerpåbud: Let Stenskjoldsdrik	madsvcarlsen
 0/8	Craftsman's Writ: Nature Protection Potion	Håndværkerpåbud: Naturbeskyttelsesdrik	claude-haiku-5-5
 0/8	Craftsman's Writ: Catseye Draught	Håndværkerpåbud: Katteøjetrank	madsvcarlsen
 0/8	Craftsman's Writ: Great Rage Potion	Håndværkerpåbud: Stor Raseridrik	claude-haiku-5-5
@@ -11713,7 +11713,7 @@
 0/8	Craftsman's Writ: Earthen Silk Belt	Håndværkerbrev: Jordisk Silkebælte	madsvcarlsen
 0/8	Craftsman's Writ: Potion of Demonslaying	Håndværkerbrev: Dæmondræberdrik	claude-haiku-5-5
 0/8	Craftsman's Writ: Dreamless Sleep Potion	Håndværkerbrev: Drik med Drømmeløs Søvn	claude-haiku-5-5
-0/8	Craftsman's Writ: Greater Fire Protection Potion	Håndværkerbrev: Større Ildbeskyttelsesdrik	claude-haiku-5-5
+0/8	Craftsman's Writ: Greater Fire Protection Potion	Håndværkerbrev: Kraftig Ildbeskyttelsesdrik	madsvcarlsen
 0/8	Craftsman's Writ: Draught of Detect Demon	Håndværkerbrev: Trank: Opdag Dæmon	claude-haiku-5-5
 0/8	Craftsman's Writ: Gift of Arthas	Håndværkerbrev: Arthas' Gave	claude-haiku-5-5
 0/8	Craftsman's Writ: Flask of Chromatic Resistance	Håndværkerbrev: Kolbe med Kromatisk Modstand	claude-haiku-5-5
@@ -11781,7 +11781,7 @@
 9/0	Tablet of Lightning Bolt II	Tavle: Lynbolt II	claude-haiku-5-5
 9/0	Codex of Resurrection	Kodeks: Genopstandelse	claude-haiku-5-5
 9/0	Codex of Shadow Word: Pain II	Kodeks for Skyggeord: Smerte II	claude-haiku-5-5
-9/0	Codex of Lesser Heal III	Kodeks: Mindre Helbredelse III	claude-haiku-5-5
+9/0	Codex of Lesser Heal III	Kodeks: Let Helbredelse III	madsvcarlsen
 2/5	Giant Mace	Kæmpekølle	claude-haiku-5-5
 9/0	Grimoire of Demon Skin II	Besværgelsesbog: Dæmonhud II	claude-haiku-5-5
 9/0	Grimoire of Immolate II	Besværgelsesbog: Offerbrand II	claude-haiku-5-5
@@ -11909,7 +11909,7 @@
 9/0	Grimoire of Soul Funnel	Grimoire med Sjæletragt	claude-haiku-5-5
 4/1	Stonesplinter Rags	Stensplinterklude	claude-haiku-5-5
 9/0	Book of Regrowth	Bog med Genvækst	claude-haiku-5-5
-0/8	Lesser Healthstone	Mindre Livssten	claude-haiku-5-5
+0/8	Lesser Healthstone	Let Livssten	madsvcarlsen
 9/0	Tablet of Ghost Wolf	Tavle med Spøgelsesulv	claude-haiku-5-5
 9/0	Tablet of Healing Totem II	Tavle med Helbredende Totem II	claude-haiku-5-5
 9/0	Libram: Seal of Wisdom	Libram: Visdommens Segl	claude-haiku-5-5
@@ -11945,7 +11945,7 @@
 4/3	Rough Bronze Boots	Ru Bronzestøvler	claude-haiku-5-5
 4/1	Deviate Scale Cloak	Deviant Skælkappe	claude-haiku-5-5
 4/2	Moonglow Vest	Månelysvest	claude-haiku-5-5
-2/19	Greater Magic Wand	Større Magisk Tryllestav	claude-haiku-5-5
+2/19	Greater Magic Wand	Kraftig Magisk Tryllestav	madsvcarlsen
 4/0	Runic Stave	Runisk Stav	claude-haiku-5-5
 2/16	Satchel of Copper Bombs	Ransel med Kobberbomber	claude-haiku-5-5
 4/1	Dalaran Wizard's Robe	Dalaran-troldmandens Kåbe	claude-haiku-5-5
@@ -11985,7 +11985,7 @@
 9/0	Tome of Arcane Intellect II	Foliant af Arkanintelligens II	claude-haiku-5-5
 9/0	Tome of Fire Blast II	Foliant af Ildstød II	claude-haiku-5-5
 9/0	Grimoire of Life Drain	Grimoire af Dræn Liv	claude-haiku-5-5
-9/0	Grimoire of Create Lesser Bloodstone	Grimoire af Skab Mindre Blodsten	claude-haiku-5-5
+9/0	Grimoire of Create Lesser Bloodstone	Grimoire af Skab Let Blodsten	madsvcarlsen
 9/0	Grimoire of Pestilence	Grimoire af Pest	claude-haiku-5-5
 9/0	Book of Thorns II	Bog af Torne II	claude-haiku-5-5
 9/0	Book of Wrath III	Bog af Vrede III	claude-haiku-5-5
@@ -12215,7 +12215,7 @@
 4/6	Owl's Disk	Uglens Skive	claude-haiku-5-5
 2/15	Pearl-handled Dagger	Perlegrebsdolk	claude-haiku-5-5
 4/2	Dark Leather Pants	Mørke Læderbukser	claude-haiku-5-5
-4/1	Greater Adept's Robe	Større Adeptkåbe	claude-haiku-5-5
+4/1	Greater Adept's Robe	Kraftig Adeptkåbe	madsvcarlsen
 4/0	Buccaneer's Orb	Bukanierens Kugle	claude-haiku-5-5
 4/0	Mystic's Sphere	Mystikerens Sfære	claude-haiku-5-5
 12/0	Silverwing Sentinel Charm	Sølvvinge-vagtens Amulet	madsvcarlsen
@@ -12240,7 +12240,7 @@
 9/0	Tablet of Agitating Totem II	Tavle: Ophidsende Totem II	claude-haiku-5-5
 4/2	Scouting Spaulders	Spejderskulderstykker	claude-haiku-5-5
 9/0	Book of Regrowth II	Bog: Genvækst II	claude-haiku-5-5
-9/0	Tome of Remove Lesser Curse	Foliant: Fjern Mindre Forbandelse	claude-haiku-5-5
+9/0	Tome of Remove Lesser Curse	Foliant: Fjern Let Forbandelse	madsvcarlsen
 9/0	Tome of Amplify Magic	Foliant: Forstærk Magi	claude-haiku-5-5
 9/0	Tablet of Flame Shock II	Tavle: Flammechok II	claude-haiku-5-5
 9/0	Tablet of Stoneclaw Totem II	Tavle: Stenklototem II	claude-haiku-5-5
@@ -12488,7 +12488,7 @@
 4/3	Silvered Bronze Gauntlets	Forsølvede Bronzepanserhandsker	claude-haiku-5-5
 2/0	Blurred Axe	Sløret Økse	claude-haiku-5-5
 4/1	Nightwind Belt	Nattevindsbælte	claude-haiku-5-5
-4/1	Lesser Wizard's Robe	Mindre Troldmandskåbe	claude-haiku-5-5
+4/1	Lesser Wizard's Robe	Let Troldmandskåbe	madsvcarlsen
 4/2	Herbalist's Gloves	Urtekyndigens Handsker	claude-haiku-5-5
 4/2	Earthen Leather Shoulders	Jordiske Læderskulderstykker	madsvcarlsen
 2/1	Bronze Battle Axe	Bronzestridsøkse	claude-haiku-5-5
@@ -12766,16 +12766,16 @@
 4/0	Cerulean Talisman	Himmelblå Talisman	claude-haiku-5-5
 4/0	Gnomeregan Amulet	Gnomregan-amulet	madsvcarlsen
 4/3	Silvered Bronze Leggings	Forsølvede Bronzebenskinner	claude-haiku-5-5
-2/19	Lesser Mystic Wand	Mindre Mystikerstav	claude-haiku-5-5
+2/19	Lesser Mystic Wand	Let Mystikerstav	madsvcarlsen
 2/1	Merciless Axe	Ubarmhjertig Økse	claude-haiku-5-5
 4/0	Silver-thread Rod	Sølvtrådsstav	claude-haiku-5-5
 4/0	Raincaller Scepter	Regnkalderscepter	claude-haiku-5-5
 2/13	Iron Fists	Jernnæver	claude-haiku-5-5
-9/0	Tome of Lesser Invisibility	Foliant: Mindre Usynlighed	claude-haiku-5-5
+9/0	Tome of Lesser Invisibility	Foliant: Let Usynlighed	madsvcarlsen
 9/0	Tablet of Nullify Poison II	Tavle: Annuller Gift II	claude-haiku-5-5
 9/0	Tablet of Nullify Disease II	Tavle: Annuller Sygdom II	claude-haiku-5-5
 9/0	Grimoire of Siphon Mana	Grimoire: Manahævert	claude-haiku-5-5
-9/0	Grimoire of Detect Lesser Invisibility	Grimoire: Opdag Mindre Usynlighed	claude-haiku-5-5
+9/0	Grimoire of Detect Lesser Invisibility	Grimoire: Opdag Let Usynlighed	madsvcarlsen
 9/0	Tome of Frost Nova II	Foliant: Frostnova II	claude-haiku-5-5
 9/0	Codex of Resurrection II	Kodeks: Genopstandelse II	claude-haiku-5-5
 9/0	Codex of Shadow Word: Pain IV	Kodeks: Skyggeord: Smerte IV	claude-haiku-5-5
@@ -12921,9 +12921,9 @@
 4/0	Elder's Amber Stave	Den Gamles Ravstav	madsvcarlsen
 4/3	Barbaric Iron Helm	Barbarisk Jernhjelm	claude-haiku-5-5
 2/2	Dense Shortbow	Tæt Kortbue	claude-haiku-5-5
-0/8	Lesser Darkmoon Prize	Mindre Mørkemåne-præmie	madsvcarlsen
+0/8	Lesser Darkmoon Prize	Let Mørkemåne-præmie	madsvcarlsen
 15/4	Tattered Note	Laset Notits	claude-haiku-5-5
-2/19	Greater Mystic Wand	Større Mystisk Tryllestav	claude-haiku-5-5
+2/19	Greater Mystic Wand	Kraftig Mystisk Tryllestav	madsvcarlsen
 4/1	Earthen Leggings	Jordiske Benklæder	madsvcarlsen
 4/1	Soggy Boots	Gennemblødte Støvler	claude-haiku-5-5
 4/3	Deckswabber's Mitts	Dækskrubberens Vanter	claude-haiku-5-5
@@ -13119,7 +13119,7 @@
 9/0	Grimoire of Curse of the Elements	Grimoire: Elementernes Forbandelse	claude-haiku-5-5
 0/8	Wound Poison	Sårgift	claude-haiku-5-5
 9/0	Grimoire of Sacrifice (Rank 3)	Grimoire: Offer (Rang 3)	claude-haiku-5-5
-9/0	Grimoire of Lesser Invisibility	Grimoire: Mindre Usynlighed	claude-haiku-5-5
+9/0	Grimoire of Lesser Invisibility	Grimoire: Let Usynlighed	madsvcarlsen
 9/0	Grimoire of Tainted Blood (Rank 1)	Grimoire: Besmittet Blod (Rang 1)	claude-haiku-5-5
 2/10	Metal Stave	Metalstav	claude-haiku-5-5
 4/1	Interlaced Vest	Sammenflettet Vest	claude-haiku-5-5
@@ -13286,7 +13286,7 @@
 9/0	Codex of Shadow Word: Befuddle II	Kodeks: Skyggeord: Forvirring II	claude-haiku-5-5
 9/0	Codex of Dispel Magic II	Kodeks: Fordriv Magi II	claude-haiku-5-5
 9/0	Codex of Holy Word: Fortitude IV	Kodeks: Helligt Ord: Standhaftighed IV	claude-haiku-5-5
-0/8	Greater Healthstone	Større Livssten	claude-haiku-5-5
+0/8	Greater Healthstone	Kraftig Livssten	madsvcarlsen
 9/0	Libram: Seal of Righteousness III	Libram: Retskaffenhedens Segl III	claude-haiku-5-5
 9/0	Libram: Exorcism III	Libram: Eksorcisme III	claude-haiku-5-5
 9/0	Libram: Seal of Sacrifice	Libram: Offerets Segl	claude-haiku-5-5
@@ -13373,7 +13373,7 @@
 0/8	Mana Jade	Manajade	claude-haiku-5-5
 9/0	Libram: Turn Undead II	Libram: Fordriv Udøde II	claude-haiku-5-5
 9/0	Grimoire of Pestilence III	Grimoire: Pest III	claude-haiku-5-5
-9/0	Grimoire of Create Greater Bloodstone	Grimoire: Skab Større Blodsten	claude-haiku-5-5
+9/0	Grimoire of Create Greater Bloodstone	Grimoire: Skab Kraftig Blodsten	madsvcarlsen
 0/8	Mind-numbing Poison II	Sindsbedøvende Gift II	claude-haiku-5-5
 9/0	Book of Healing Touch VII	Bog: Helbredende Berøring VII	claude-haiku-5-5
 9/0	Book of Soothe Animal II	Bog: Berolig Dyr II	claude-haiku-5-5
@@ -13577,7 +13577,7 @@
 2/10	War Staff	Krigsstav	claude-haiku-5-5
 9/0	Tome of Ice Armor II	Foliant: Isrustning II	claude-haiku-5-5
 9/0	Tome of Frost Nova III	Foliant: Frostnova III	claude-haiku-5-5
-9/0	Codex of Greater Heal	Kodeks: Større Helbredelse	claude-haiku-5-5
+9/0	Codex of Greater Heal	Kodeks: Kraftig Helbredelse	madsvcarlsen
 4/0	Holy Relic Water	Helligt Relikvievand	claude-haiku-5-5
 4/0	Hallowed Relic Charm	Helliget Relikvieamulet	claude-haiku-5-5
 9/0	Tome of Polymorph: Sheep	Foliant: Forheksning: Får	claude-haiku-5-5
@@ -13839,7 +13839,7 @@
 4/4	Thorium Armor	Thoriumrustning	claude-haiku-5-5
 4/4	Thorium Belt	Thoriumbælte	claude-haiku-5-5
 4/0	Alchemist's Stone	Alkemistens Sten	claude-haiku-5-5
-0/8	Greater Darkmoon Prize	Større Mørkemåne-præmie	madsvcarlsen
+0/8	Greater Darkmoon Prize	Kraftig Mørkemåne-præmie	madsvcarlsen
 2/3	Berdun's Trusty Rifle	Berduns Pålidelige Bøsse	madsvcarlsen
 4/3	Brigandine Vest	Brigantinevest	claude-haiku-5-5
 4/3	Brigandine Belt	Brigantinebælte	claude-haiku-5-5
@@ -13914,7 +13914,7 @@
 9/0	Libram: Crusader Strike IV	Libram: Korsfarerslag IV	claude-haiku-5-5
 9/0	Libram: Holy Light VII	Libram: Helligt Lys VII	claude-haiku-5-5
 0/8	Deadly Poison III	Dødbringende Gift III	claude-haiku-5-5
-9/0	Codex of Greater Heal II	Kodeks af Større Helbredelse II	claude-haiku-5-5
+9/0	Codex of Greater Heal II	Kodeks af Kraftig Helbredelse II	madsvcarlsen
 9/0	Codex of Mind Blast VII	Kodeks af Sindsstød VII	claude-haiku-5-5
 9/0	Codex of Holy Smite VII	Kodeks af Hellig Straf VII	claude-haiku-5-5
 9/0	Tablet of Molten Blast VI	Tavle af Smeltet Stød VI	claude-haiku-5-5
@@ -14076,7 +14076,7 @@
 4/2	Runic Leather Gauntlets	Runiske Læderpanserhandsker	claude-haiku-5-5
 4/0	Venomshroud Orb	Giftslørkugle	claude-haiku-5-5
 4/3	Ornate Bracers	Udsmykkede Armskinner	claude-haiku-5-5
-2/19	Lesser Eternal Wand	Mindre Evig Tryllestav	claude-haiku-5-5
+2/19	Lesser Eternal Wand	Let Evig Tryllestav	madsvcarlsen
 4/4	Blessed Plate Gauntlet	Velsignet Pladepanserhandske	claude-haiku-5-5
 4/1	Earthenweave Boots	Jordvævede Støvler	claude-haiku-5-5
 12/0	Flute of Xavaric	Xavarics Fløjte	madsvcarlsen
@@ -14195,7 +14195,7 @@
 9/0	Tome of Frostbolt IX	Foliant: Frostbolt IX	claude-haiku-5-5
 9/0	Tome of Conjure Water VI	Foliant: Fremman Vand VI	claude-haiku-5-5
 9/0	Tome of Fire Ward IV	Foliant: Ildværn IV	claude-haiku-5-5
-9/0	Tome of Greater Invisibility	Foliant: Større Usynlighed	claude-haiku-5-5
+9/0	Tome of Greater Invisibility	Foliant: Kraftig Usynlighed	madsvcarlsen
 9/0	Libram: Judgement II	Libram: Dom II	claude-haiku-5-5
 9/0	Libram: Seal of Wrath III	Libram: Vredens Segl III	claude-haiku-5-5
 9/0	Libram: Lay on Hands III	Libram: Håndspålæggelse III	claude-haiku-5-5
@@ -14300,7 +14300,7 @@
 0/8	Instant Poison V	Øjeblikkelig Gift V	claude-haiku-5-5
 9/0	Libram: Turn Undead III	Libram: Fordriv Udøde III	claude-haiku-5-5
 9/0	Libram: Exorcism V	Libram: Eksorcisme V	claude-haiku-5-5
-9/0	Codex of Greater Heal III	Kodeks: Større Helbredelse III	claude-haiku-5-5
+9/0	Codex of Greater Heal III	Kodeks: Kraftig Helbredelse III	madsvcarlsen
 9/0	Codex of Mind Soothe III	Kodeks: Sindsberoligelse III	claude-haiku-5-5
 9/0	Codex of Mind Blast VIII	Kodeks: Sindsstød VIII	claude-haiku-5-5
 9/0	Tablet of Strength of Earth Totem IV	Tavle: Jordens Styrke-totem IV	claude-haiku-5-5
@@ -14786,7 +14786,7 @@
 0/8	Permanent Swiftness of Zanza	Zanzas Varige Ilen	claude-haiku-5-5
 0/8	Specklefin Feast	Pletfinnefest	claude-haiku-5-5
 0/8	Grand Lobster Banquet	Stort Hummerbanket	claude-haiku-5-5
-2/19	Greater Eternal Wand	Større Evig Tryllestav	claude-haiku-5-5
+2/19	Greater Eternal Wand	Kraftig Evig Tryllestav	madsvcarlsen
 4/4	Blessed Plate Helm	Velsignet Pladehjelm	claude-haiku-5-5
 4/2	Tooled Leather Epaulets	Kunstfærdige Læderskulderklapper	claude-haiku-5-5
 4/2	Blue Suede Bracers	Blå Ruskindsarmskinner	claude-haiku-5-5
@@ -14823,8 +14823,8 @@
 12/0	Craftsman's Writ - Thorium Tube	Håndværkerbrev - Thoriumrør	claude-haiku-5-5
 12/0	Craftsman's Writ - Major Mana Potion	Håndværkerbrev - Mægtig Manadrik	claude-haiku-5-5
 12/0	Craftsman's Writ - Major Healing Potion	Håndværkerbrev - Mægtig Helbredende Drik	claude-haiku-5-5
-12/0	Craftsman's Writ - Greater Frost Protection Potion	Håndværkerbrev - Større Frostbeskyttelsesdrik	claude-haiku-5-5
-12/0	Craftsman's Writ - Greater Arcane Protection Potion	Håndværkerbrev - Større Arkanbeskyttelsesdrik	claude-haiku-5-5
+12/0	Craftsman's Writ - Greater Frost Protection Potion	Håndværkerbrev - Kraftig Frostbeskyttelsesdrik	madsvcarlsen
+12/0	Craftsman's Writ - Greater Arcane Protection Potion	Håndværkerbrev - Kraftig Arkanbeskyttelsesdrik	madsvcarlsen
 12/0	Craftsman's Writ - Flask of Petrification	Håndværkerbrev - Forstenelseskolbe	claude-haiku-5-5
 12/0	Craftsman's Writ - Stonescale Eel	Håndværkerbrev - Stenskælsål	claude-haiku-5-5
 12/0	Craftsman's Writ - Plated Armorfish	Håndværkerbrev - Pansret Panserfisk	claude-haiku-5-5
@@ -15162,7 +15162,7 @@
 9/0	Tome of Conjure Mana Gem IV	Bog om Fremtryl af Manaædelsten IV	claude-haiku-5-5
 9/0	Libram: Crusader Strike V	Libram: Korsfarerslag V	claude-haiku-5-5
 9/0	Codex of Mind Control III	Kodeks om Sindskontrol III	claude-haiku-5-5
-9/0	Codex of Greater Heal IV	Kodeks om Større Helbredelse IV	claude-haiku-5-5
+9/0	Codex of Greater Heal IV	Kodeks om Kraftig Helbredelse IV	madsvcarlsen
 9/0	Codex of Resurrection IV	Kodeks om Genopstandelse IV	claude-haiku-5-5
 9/0	Codex of Mind Blast IX	Kodeks om Sindsstød IX	claude-haiku-5-5
 9/0	Codex of Shadow Word: Pain VIII	Kodeks om Skyggeord: Smerte VIII	claude-haiku-5-5
@@ -16303,7 +16303,7 @@
 9/0	Grimoire of Shadow Bolt X	Besværgelsesbog: Skyggebolt X	claude-haiku-5-5
 9/0	Grimoire of Immolate VIII	Besværgelsesbog: Offerbrand VIII	claude-haiku-5-5
 9/0	Grimoire of Corruption VII	Besværgelsesbog: Fordærvelse VII	claude-haiku-5-5
-9/0	Codex of Greater Heal V	Kodeks: Større Helbredelse V	claude-haiku-5-5
+9/0	Codex of Greater Heal V	Kodeks: Kraftig Helbredelse V	madsvcarlsen
 9/0	Codex of Renew X	Kodeks: Forny X	claude-haiku-5-5
 9/0	Codex of Prayer of Healing V	Kodeks: Bøn om Helbredelse V	claude-haiku-5-5
 9/0	Libram: Blessing of Wisdom VI	Libram: Visdommens Velsignelse VI	claude-haiku-5-5
@@ -17058,8 +17058,8 @@ server	Giant Tarantula Fang	Kæmpe Tarantelhugtand	claude-haiku-5-5
 server	Butcher's Cleaver	Slagterens Kløvebil	claude-haiku-5-5
 server	Blackrock Mace	Sortklippe-kølle	claude-haiku-5-5
 server	Robes of the Shadowcaster	Skyggebesværgerens Kåber	claude-haiku-5-5
-server	Lesser Belt of the Spire	Spirets Mindre Bælte	claude-haiku-5-5
-server	Lesser Staff of the Spire	Spirets Mindre Stav	claude-haiku-5-5
+server	Lesser Belt of the Spire	Spirets Let Bælte	madsvcarlsen
+server	Lesser Staff of the Spire	Spirets Let Stav	madsvcarlsen
 server	Ghoul Fingers	Ghulfingre	claude-haiku-5-5
 server	Lei of Lilies	Krans af Liljer	claude-haiku-5-5
 server	Hardened Root Staff	Hærdet Rodstav	claude-haiku-5-5
@@ -20214,7 +20214,7 @@ server	Ridge Cleaver	Højderyghakker	claude-haiku-5-5
 server	Splitting Hatchet	Kløvende Hakkeøkse	claude-haiku-5-5
 server	Hacking Cleaver	Hugende Klinge	claude-haiku-5-5
 server	Savage Axe	Vild Økse	claude-haiku-5-5
-server	Greater Scythe	Større Le	claude-haiku-5-5
+server	Greater Scythe	Kraftig Le	madsvcarlsen
 server	Crescent Edge	Halvmåneæg	claude-haiku-5-5
 server	Moon Cleaver	Månehakker	claude-haiku-5-5
 server	Corpse Harvester	Likhøster	claude-haiku-5-5
@@ -20242,7 +20242,7 @@ server	Divine Warblade	Guddommelig Krigsklinge	claude-haiku-5-5
 server	Hefty Battlehammer	Tung Kampshammer	claude-haiku-5-5
 server	Stone Hammer	Stenhammer	claude-haiku-5-5
 server	Sequoia Branch	Sekvoiagren	claude-haiku-5-5
-server	Greater Maul	Større Slagkølle	claude-haiku-5-5
+server	Greater Maul	Kraftig Slagkølle	madsvcarlsen
 server	Royal Mallet	Kongelig Klubbe	claude-haiku-5-5
 server	Backbreaker	Rygknækker	claude-haiku-5-5
 server	Painbringer	Smertebringer	claude-haiku-5-5

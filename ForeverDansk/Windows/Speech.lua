@@ -37,7 +37,7 @@ end
 -- Every chat window runs the filter for the same message; the line ID makes the miss count once.
 local lastLine
 local function filter(_, _, message, author, ...)
-  if type(message) ~= "string" or secret(message) or secret(author) then return false end
+  if type(message) ~= "string" or ns.paused() or secret(message) or secret(author) then return false end
   local da = ns.speechText(message)
   if not da then
     local lineID = select(9, ...)
@@ -53,6 +53,7 @@ end
 
 -- Bubbles outside instances can be read and written; inside instances the client hides them from addons.
 local function bubbles()
+  if ns.paused() then return end
   for _, bubble in pairs(C_ChatBubbles.GetAllChatBubbles()) do
     local child = not bubble:IsForbidden() and bubble:GetChildren()
     local region = child and child.String

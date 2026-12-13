@@ -99,7 +99,7 @@ name	Precision	Præcision	unknown
 name	Presence of Mind	Åndsnærværelse	unknown
 name	Pyroblast	Ildbrag	unknown
 name	Regeneration	Genoprettelse	unknown
-name	Remove Lesser Curse	Fjern Mindre Forbandelse	unknown
+name	Remove Lesser Curse	Fjern Let Forbandelse	madsvcarlsen
 name	Rewind Time	Spol Tiden Tilbage	unknown
 name	Scorch	Svidning	unknown
 name	Shatter	Knus	unknown
@@ -1400,7 +1400,7 @@ name	Feedback	Tilbagekobling	unknown
 name	Flash Heal	Lynhelbredelse	unknown
 name	Focused Casting	Fokuseret Kastning	unknown
 name	Force of Will	Viljens Kraft	unknown
-name	Greater Heal	Større Helbredelse	unknown
+name	Greater Heal	Kraftig Helbredelse	madsvcarlsen
 name	Heal	Helbredelse	unknown
 name	Hex of Weakness	Svaghedens Heksning	unknown
 name	Holy Fire	Hellig Ild	unknown
@@ -1423,7 +1423,7 @@ name	Increased Fortitude	Øget Standhaftighed	unknown
 name	Inner Fire	Indre Ild	unknown
 name	Inner Focus	Indre Fokus	unknown
 name	Inspiration	Inspiration	unknown
-name	Lesser Heal	Mindre Helbredelse	unknown
+name	Lesser Heal	Let Helbredelse	madsvcarlsen
 name	Levitate	Svæv	unknown
 name	Lightwell	Lysbrønd	unknown
 name	Lightwell Renew	Lysbrøndens Fornyelse	unknown
@@ -1606,9 +1606,9 @@ text	Rains starshards down on the enemy target's head, causing {1} Arcane damage
 text	Reduced threat level.	Sænket trusselsniveau.	unknown
 text	Reduces all damage by {1}%, and you regenerate {2}% mana every {3} sec for {4}.  Cannot attack or cast spells. Immune to snare and movement impairing effects.	Sænker al skade med {1}%, og du gendanner {2}% mana hvert {3}. sek i {4}.  Kan ikke angribe eller kaste trolddomme. Immun over for bremseeffekter og effekter, der hæmmer bevægelse.	unknown
 text	Reduces all spell damage taken by {1}%.	Sænker al trolddomsskade, der tages, med {1}%.	unknown
-text	Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by {1}%.	Sænker manaprisen for dine trolddomme Mindre Helbredelse, Helbredelse, Større Helbredelse, Bod og Bøn om Heling med {1}%.	unknown
+text	Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by {1}%.	Sænker manaprisen for dine trolddomme Let Helbredelse, Helbredelse, Kraftig Helbredelse, Bod og Bøn om Heling med {1}%.	madsvcarlsen
 text	Reduces the casting time of your Mana Burn spell by {1} sec.	Sænker kastetiden for dit Manabrand med {1} sek.	unknown
-text	Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by {1} sec.	Sænker kastetiden for dine trolddomme Hellig Straf, Hellig Ild, Helbredelse og Større Helbredelse med {1} sek.	unknown
+text	Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by {1} sec.	Sænker kastetiden for dine trolddomme Hellig Straf, Hellig Ild, Helbredelse og Kraftig Helbredelse med {1} sek.	madsvcarlsen
 text	Reduces the chance you'll be hit by melee and ranged attacks by {1}% for {2} or until you are missed {3} times.	Sænker chancen for, at du rammes af nærkamps- og skydevåbenangreb, med {1}% i {2}, eller indtil {3} angreb har ramt forbi dig.	unknown
 text	Reduces the cooldown of your Mind Blast spell by {1} sec.	Sænker nedkølingen for dit Sindsstød med {1} sek.	unknown
 text	Reduces the cooldown of your Psychic Scream spell by {1} sec.	Sænker nedkølingen for dit Psykiske Skrig med {1} sek.	unknown
@@ -1706,9 +1706,9 @@ name	Eye for an Eye	Øje for Øje	unknown
 name	Fire Resistance Aura	Ildmodstandsaura	unknown
 name	Flash of Light	Lysglimt	unknown
 name	Frost Resistance Aura	Frostmodstandsaura	unknown
-name	Greater Blessing of Kings	Kongernes Større Velsignelse	unknown
-name	Greater Blessing of Might	Magtens Større Velsignelse	unknown
-name	Greater Blessing of Wisdom	Visdommens Større Velsignelse	unknown
+name	Greater Blessing of Kings	Kongernes Kraftig Velsignelse	madsvcarlsen
+name	Greater Blessing of Might	Magtens Kraftig Velsignelse	madsvcarlsen
+name	Greater Blessing of Wisdom	Visdommens Kraftig Velsignelse	madsvcarlsen
 name	Guardian's Favor	Vogterens Gunst	unknown
 name	Hammer of Justice	Retfærdighedens Hammer	unknown
 name	Hammer of Wrath	Vredens Hammer	unknown
@@ -1823,9 +1823,9 @@ text	Fills you with divine fury for {1}, causing melee attacks to inflict an add
 text	Fills you with holy spirit for {1}, causing each of your melee attacks to deal {2}% weapon damage to your target, but you lose health equal to {3}% of the damage inflicted. While this seal is active, your party and raid members within {4} yards each gain mana equal to {5}% of damage you take from this seal.\n\n\nUnleashing this Seal's energy will judge an enemy, instantly causing {6}% weapon damage at the cost of health equal to {7}% of the damage inflicted.\n\nThis ability's Seal and Judgement benefit from talents and effects that modify the Seal or Judgement of Seal of Righteousness.	Fylder dig med hellig ånd i {1}, så hvert af dine nærkampsangreb gør {2}% våbenskade på dit mål, men du mister liv svarende til {3}% af den påførte skade. Mens dette segl er aktivt, får dine gruppe- og togtmedlemmer inden for {4} meter hver mana svarende til {5}% af den skade, du tager fra dette segl.\n\n\nNår dette Segls energi udløses, dømmes en fjende og tager straks {6}% våbenskade, mod at du mister liv svarende til {7}% af den påførte skade.\n\nDenne evnes Segl og Dom får gavn af talenter og effekter, der ændrer Seglet eller Dommen fra Retskaffenhedens Segl.	unknown
 text	Gives a {1}% chance of ignoring spell interruption when damaged to all party members within {2} yards.  Players may only have one Aura on them per Paladin at any one time.	Giver alle gruppemedlemmer inden for {2} meter {1}% chance for at undgå afbrydelse af trolddomme, når de tager skade.  En spiller kan kun have én Aura fra hver Paladin ad gangen.	unknown
 text	Gives a {1}% chance of ignoring spell interruption when damaged.	Giver {1}% chance for at undgå afbrydelse af trolddomme ved skade.	unknown
-text	Gives all members of the raid or group that share the same class with the target the Greater Blessing of Kings, increasing total stats by {1}% for {2}.  Players may only have one Blessing on them per Paladin at any one time.	Giver alle togt- eller gruppemedlemmer af samme klasse som målet Kongernes Større Velsignelse, der øger alle attributter med {1}% i {2}.  En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	unknown
-text	Gives all members of the raid or group that share the same class with the target the Greater Blessing of Might, increasing melee attack power by {1} for {2}.  Players may only have one Blessing on them per Paladin at any one time.	Giver alle togt- eller gruppemedlemmer af samme klasse som målet Magtens Større Velsignelse, der øger angrebskraft i nærkamp med {1} i {2}.  En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	unknown
-text	Gives all members of the raid or group that share the same class with the target the Greater Blessing of Wisdom, restoring {1} mana every {2} seconds for {3}.  Players may only have one Blessing on them per Paladin at any one time.	Giver alle togt- eller gruppemedlemmer af samme klasse som målet Visdommens Større Velsignelse, der gendanner {1} mana hvert {2}. sekund i {3}.  En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	unknown
+text	Gives all members of the raid or group that share the same class with the target the Greater Blessing of Kings, increasing total stats by {1}% for {2}.  Players may only have one Blessing on them per Paladin at any one time.	Giver alle togt- eller gruppemedlemmer af samme klasse som målet Kongernes Kraftig Velsignelse, der øger alle attributter med {1}% i {2}.  En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	madsvcarlsen
+text	Gives all members of the raid or group that share the same class with the target the Greater Blessing of Might, increasing melee attack power by {1} for {2}.  Players may only have one Blessing on them per Paladin at any one time.	Giver alle togt- eller gruppemedlemmer af samme klasse som målet Magtens Kraftig Velsignelse, der øger angrebskraft i nærkamp med {1} i {2}.  En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	madsvcarlsen
+text	Gives all members of the raid or group that share the same class with the target the Greater Blessing of Wisdom, restoring {1} mana every {2} seconds for {3}.  Players may only have one Blessing on them per Paladin at any one time.	Giver alle togt- eller gruppemedlemmer af samme klasse som målet Visdommens Kraftig Velsignelse, der gendanner {1} mana hvert {2}. sekund i {3}.  En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	madsvcarlsen
 text	Gives the Paladin a chance to deal additional Holy damage equal to {1}% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts {2}.\n\nUnleashing this Seal's energy will judge an enemy, instantly causing {3} Holy damage, {4} if the target is stunned or incapacitated.	Giver Paladinen en chance for at gøre ekstra Hellig skade svarende til {1}% af normal våbenskade.  Paladinen kan kun have ét Segl aktivt ad gangen.  Varer {2}.\n\nNår dette Segls energi udløses, dømmes en fjende og tager straks {3} Hellig skade, eller {4}, hvis målet er lammet eller ukampdygtigt.	unknown
 text	Gives you a {1}% chance after Blocking and a {2}% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to {3} extra attacks. Cannot occur from Blocks more than once every {4} sec.	Giver dig {1}% chance efter Blokering og {2}% chance efter et ikke-periodisk kritisk slag mod dig for at få et ekstra angreb. Gemmer op til {3} ekstra angreb. Kan højst udløses af Blokering én gang pr. {4} sek.	unknown
 text	Gives your Flash of Light, Holy Light, and Light's Vigil spells a {1}% chance to not lose casting time when you take damage.	Giver dit Lysglimt, dit Hellige Lys og din Lysets Vagt {1}% chance for ikke at miste kastetid, når du tager skade.	unknown
@@ -2097,14 +2097,14 @@ text	Controlling Eye of Kilrogg.	Styrer Kilroggs Øje.	unknown
 text	Converts {1} Health into {2} Mana for you. Spirit increases the amount converted.	Omdanner {1} Liv til {2} Mana for dig. Ånd øger den omdannede mængde.	unknown
 text	Corrupts the target, causing {1} Shadow damage over {2}.	Fordærver målet og gør {1} Skyggeskade over {2}.	unknown
 text	Creates a Firestone which can be used to enchant your weapon with Fire, increasing your spell critical strike chance by {1}% and the damage done by your Fire spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Ildsten, der kan bruges til at fortrylle dit våben med Ild, så din chance for kritisk slag med trolddomme øges med {1}% og skaden fra dine Ildtrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Greater Firestone which can be used to enchant your weapon with Fire, increasing your spell critical strike chance by {1}% and the damage done by your Fire spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Større Ildsten, der kan bruges til at fortrylle dit våben med Ild, så din chance for kritisk slag med trolddomme øges med {1}% og skaden fra dine Ildtrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Greater Healthstone that can be used to instantly restore {1} health.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Større Livssten, der straks kan gendanne {1} liv.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Greater Soulstone.  The Soulstone can be used to store one target's soul.  If the target dies while their soul is stored, they will be able to resurrect with {1} health and {2} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Større Sjælesten.  Sjælestenen kan bruges til at opbevare ét måls sjæl.  Dør målet, mens sjælen er opbevaret, kan det genopstå med {1} liv og {2} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Greater Spellstone which can be used to enchant your weapon with Shadow, increasing your spell haste by {1}% and the damage done by your Shadow spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Større Trolddomssten, der kan bruges til at fortrylle dit våben med Skygge, så din trolddomshast øges med {1}% og skaden fra dine Skyggetrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
+text	Creates a Greater Firestone which can be used to enchant your weapon with Fire, increasing your spell critical strike chance by {1}% and the damage done by your Fire spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Kraftig Ildsten, der kan bruges til at fortrylle dit våben med Ild, så din chance for kritisk slag med trolddomme øges med {1}% og skaden fra dine Ildtrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
+text	Creates a Greater Healthstone that can be used to instantly restore {1} health.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Kraftig Livssten, der straks kan gendanne {1} liv.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
+text	Creates a Greater Soulstone.  The Soulstone can be used to store one target's soul.  If the target dies while their soul is stored, they will be able to resurrect with {1} health and {2} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Kraftig Sjælesten.  Sjælestenen kan bruges til at opbevare ét måls sjæl.  Dør målet, mens sjælen er opbevaret, kan det genopstå med {1} liv og {2} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
+text	Creates a Greater Spellstone which can be used to enchant your weapon with Shadow, increasing your spell haste by {1}% and the damage done by your Shadow spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Kraftig Trolddomssten, der kan bruges til at fortrylle dit våben med Skygge, så din trolddomshast øges med {1}% og skaden fra dine Skyggetrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
 text	Creates a Healthstone that can be used to instantly restore {1} health.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Livssten, der straks kan gendanne {1} liv.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Lesser Firestone which can be used to enchant your weapon with Fire, increasing your spell critical strike chance by {1}% and the damage done by your Fire spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Mindre Ildsten, der kan bruges til at fortrylle dit våben med Ild, så din chance for kritisk slag med trolddomme øges med {1}% og skaden fra dine Ildtrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Lesser Healthstone that can be used to instantly restore {1} health.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Mindre Livssten, der straks kan gendanne {1} liv.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
-text	Creates a Lesser Soulstone.  The Soulstone can be used to store one target's soul.  If the target dies while their soul is stored, they will be able to resurrect with {1} health and {2} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Mindre Sjælesten.  Sjælestenen kan bruges til at opbevare ét måls sjæl.  Dør målet, mens sjælen er opbevaret, kan det genopstå med {1} liv og {2} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
+text	Creates a Lesser Firestone which can be used to enchant your weapon with Fire, increasing your spell critical strike chance by {1}% and the damage done by your Fire spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Let Ildsten, der kan bruges til at fortrylle dit våben med Ild, så din chance for kritisk slag med trolddomme øges med {1}% og skaden fra dine Ildtrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
+text	Creates a Lesser Healthstone that can be used to instantly restore {1} health.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Let Livssten, der straks kan gendanne {1} liv.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
+text	Creates a Lesser Soulstone.  The Soulstone can be used to store one target's soul.  If the target dies while their soul is stored, they will be able to resurrect with {1} health and {2} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Let Sjælesten.  Sjælestenen kan bruges til at opbevare ét måls sjæl.  Dør målet, mens sjælen er opbevaret, kan det genopstå med {1} liv og {2} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	madsvcarlsen
 text	Creates a Major Firestone which can be used to enchant your weapon with Fire, increasing your spell critical strike chance by {1}% and the damage done by your Fire spells by up to {2}.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Mægtig Ildsten, der kan bruges til at fortrylle dit våben med Ild, så din chance for kritisk slag med trolddomme øges med {1}% og skaden fra dine Ildtrolddomme med op til {2}.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
 text	Creates a Major Healthstone that can be used to instantly restore {1} health.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Mægtig Livssten, der straks kan gendanne {1} liv.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
 text	Creates a Major Soulstone.  The Soulstone can be used to store one target's soul.  If the target dies while their soul is stored, they will be able to resurrect with {1} health and {2} mana.\n\nConjured items disappear if logged out for more than 15 minutes.	Skaber en Mægtig Sjælesten.  Sjælestenen kan bruges til at opbevare ét måls sjæl.  Dør målet, mens sjælen er opbevaret, kan det genopstå med {1} liv og {2} mana.\n\nFremmanede genstande forsvinder, hvis du er logget ud i mere end 15 minutter.	unknown
@@ -2170,7 +2170,7 @@ text	Increases the damage done by your Fire spells by {1}% and reduces the cast 
 text	Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by {1}% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of {2}%.	Øger skaden eller det drænede liv fra dine trolddomme Dræn Liv, Dræn Sjæl og Pinsel med {1}% for hver af dine effekter Fordærvelse, Livshævert og Pinens Bane, der er aktive på målet, op til højst {2}%.	unknown
 text	Increases the damage of your Imp's Firebolt spell by {1}% and the effect of its Fire Shield spell by {2}%.	Øger skaden fra din Smådjævels Ildbolt med {1}% og effekten af dens Ildskjold med {2}%.	unknown
 text	Increases the effect of your Curse of Weakness by {1}%.	Øger effekten af din Svaghedens Forbandelse med {1}%.	unknown
-text	Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by {1}%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by {2}%.	Øger effekten af din Sukkubus' og Inkubus' Smertepisk og Beroligende Kys med {1}% og varigheden af din Sukkubus' og Inkubus' Forførelse og Mindre Usynlighed med {2}%.	unknown
+text	Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by {1}%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by {2}%.	Øger effekten af din Sukkubus' og Inkubus' Smertepisk og Beroligende Kys med {1}% og varigheden af din Sukkubus' og Inkubus' Forførelse og Let Usynlighed med {2}%.	madsvcarlsen
 text	Increases the effect of your next Curse of Weakness or Bane of Agony by {1}%, or your next Curse of Exhaustion by {2}%.  Lasts {3}.	Øger effekten af din næste Svaghedens Forbandelse eller Pinens Bane med {1}% eller af din næste Udmattelsens Forbandelse med {2}%.  Varer {3}.	unknown
 text	Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by {1}%.	Øger virkningen af din Tomrumsvandrers Kval, Fortær Skygger, Offer og Lidelse med {1}%.	unknown
 text	Increases the initial damage of your Immolate spell by {1}% and your Conflagrate spell has a {2}% chance to Daze the target, reducing the target's movement speed by {3}% for {4}.	Øger startskaden fra din Offerbrand med {1}%, og din Storbrand har {2}% chance for at Omtåge målet, så målets bevægelsesfart sænkes med {3}% i {4}.	unknown
@@ -2246,11 +2246,11 @@ name	Burning Shadow	Brændende Skygge	unknown
 name	Defender's Resolve	Forsvarerens Beslutsomhed	unknown
 name	Fel Energy	Fælenergi	unknown
 name	Fel Stamina	Fæludholdenhed	unknown
-name	Greater Healthstone	Større Livssten	unknown
+name	Greater Healthstone	Kraftig Livssten	madsvcarlsen
 name	Healthstone	Livssten	unknown
 name	Increase Fire Dam	Øg Ildskade	unknown
 name	Increase Shadow Dam	Øg Skyggeskade	unknown
-name	Lesser Healthstone	Mindre Livssten	unknown
+name	Lesser Healthstone	Let Livssten	madsvcarlsen
 name	Major Healthstone	Mægtig Livssten	unknown
 name	Minor Healthstone	Ringe Livssten	unknown
 name	OLDSoul Link Effect	OLDSjælebåndeffekt	unknown
@@ -2332,7 +2332,7 @@ name	Improved Lightning Shield	Forbedret Lynskjold	unknown
 name	Improved Reincarnation	Forbedret Reinkarnation	unknown
 name	Improved Weapon Totems	Forbedrede Våbentotemer	unknown
 name	Lava Lash	Lavapisk	unknown
-name	Lesser Healing Wave	Mindre Helbredende Bølge	unknown
+name	Lesser Healing Wave	Let Helbredende Bølge	madsvcarlsen
 name	Lightning Bolt	Lynbolt	unknown
 name	Lightning Mastery	Lynbeherskelse	unknown
 name	Lightning Shield	Lynskjold	unknown
@@ -2657,7 +2657,7 @@ text	Spirit increased by {1}%.	Ånd øget med {1}%.	unknown
 text	Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by {1}% for {2}.	Dit Sindsstød og fuldt kanaliseret Sindsflåning udløser Mørk Inspiration, der øger din og din gruppes Ånd med {1}% i {2}.	unknown
 text	Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by {1}% for {2}.\n	Dit Sindsstød og fuldt kanaliseret Sindsflåning udløser Mørk Inspiration, der øger din og din gruppes Ånd med {1}% i {2}.\n	unknown
 text	Your Smite and Penance spells deal {1}% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain.	Dine trolddomme Hellig Straf og Bod gør {1}% mere skade på mål, der er ramt af din Hellige Ild eller dit Skyggeord: Smerte.	unknown
-text	Your heals from Flash Heal, Lesser Heal, Heal, Greater Heal, and Penance gain {1}% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by {2} sec.	Dine helbredelser med Lynhelbredelse, Mindre Helbredelse, Helbredelse, Større Helbredelse og Bod får {1}% større chance for kritisk slag, når de kastes på mål med Svækket Sjæl, og sænker den resterende varighed af Svækket Sjæl på målet med {2} sek.	unknown
+text	Your heals from Flash Heal, Lesser Heal, Heal, Greater Heal, and Penance gain {1}% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by {2} sec.	Dine helbredelser med Lynhelbredelse, Let Helbredelse, Helbredelse, Kraftig Helbredelse og Bod får {1}% større chance for kritisk slag, når de kastes på mål med Svækket Sjæl, og sænker den resterende varighed af Svækket Sjæl på målet med {2} sek.	madsvcarlsen
 text	Your non-periodic critical heals create a protective shield on the target, absorbing {1}% of the amount healed. Shields up to {2} damage and lasts {3}.	Dine ikke-periodiske kritiske helbredelser skaber et beskyttende skjold på målet, der opsuger {1}% af helbredelsen. Skjoldet opsuger op til {2} skade og varer {3}.	unknown
 name	Blood Splatter	Blodsprøjt	unknown
 name	Composure	Fatning	unknown
@@ -2767,7 +2767,7 @@ name	Harass	Chikanér	unknown
 name	Hunter Pet Scaling	Jægerkæledyrsskalering	unknown
 name	Lash of Pain	Smertepisk	unknown
 name	Lava Breath	Lavaånde	unknown
-name	Lesser Invisibility	Mindre Usynlighed	unknown
+name	Lesser Invisibility	Let Usynlighed	madsvcarlsen
 name	Lightning Breath	Lynånde	unknown
 name	Mine!	Min!	unknown
 name	Natural Armor	Naturlig Rustning	unknown
@@ -2836,7 +2836,7 @@ text	Drains {1} melee attack power when hit.  Stacks up to 5 times.	Dræner {1} 
 text	Emits a piercing shriek, inflicting {1} Nature damage and increasing the casting time of all spells by {2}% for {3}.	Udstøder et gennemtrængende skrig, gør {1} Naturskade og øger kastetiden for alle trolddomme med {2}% i {3}.	unknown
 text	Entangles an enemy in a corrosive web, immobilizing them and dealing {1} Nature damage over {2}.	Fanger en fjende i et ætsende spind, fastholder den og gør {1} Naturskade over {2}.	unknown
 text	Focus regeneration increased by {1}%.	Fokusregenerering øget med {1}%.	unknown
-text	Gives your summoned demon Lesser Invisibility for up to {1}.  This spell can only be used out of combat.	Giver din hidkaldte dæmon Mindre Usynlighed i op til {1}.  Denne trolddom kan kun bruges uden for kamp.	unknown
+text	Gives your summoned demon Lesser Invisibility for up to {1}.  This spell can only be used out of combat.	Giver din hidkaldte dæmon Let Usynlighed i op til {1}.  Denne trolddom kan kun bruges uden for kamp.	madsvcarlsen
 text	Grabs an enemy's weapon with its talons, causing {1} damage and disarming them for {2}.	Griber en fjendes våben med kløerne, gør {1} skade og afvæbner den i {2}.	unknown
 text	Immobilize the target for {1}.	Fastholder målet i {1}.	unknown
 text	Increases Arcane resistance by {1}.	Øger Arkanmodstand med {1}.	unknown
@@ -3620,7 +3620,7 @@ name	Engrave Pants - Everlasting Affliction	Indgravér Bukser - Evig Plage	unkno
 name	Engrave Pants - Flanking Strike	Indgravér Bukser - Flankeslag	unknown
 name	Engrave Pants - Frenzied Assault	Indgravér Bukser - Rasende Angreb	unknown
 name	Engrave Pants - Furious Thunder	Indgravér Bukser - Vred Torden	unknown
-name	Engrave Pants - Greater Ghost Wolf	Indgravér Bukser - Større Spøgelsesulv	unknown
+name	Engrave Pants - Greater Ghost Wolf	Indgravér Bukser - Kraftig Spøgelsesulv	madsvcarlsen
 name	Engrave Pants - Hand of Sacrifice	Indgravér Bukser - Opofrelsens Hånd	unknown
 name	Engrave Pants - Homunculi	Indgravér Bukser - Homunculi	unknown
 name	Engrave Pants - Icy Veins	Indgravér Bukser - Iskolde Årer	unknown
@@ -3846,7 +3846,7 @@ text	Increases damage done by Chain Lightning and Lightning Bolt by up to {1}.	�
 text	Increases damage done to Beasts with physical attacks by {1}. 	Øger skaden på Bæster fra fysiske angreb med {1}. 	unknown
 text	Increases damage done to Undead by magical spells and effects by up to {1}.  Allows the acquisition of Scourgestones on behalf of the Argent Dawn.	Øger skaden fra trolddomme og magiske effekter på Udøde med op til {1}.  Gør det muligt at samle Svøbesten for Sølvdaggryet.	unknown
 text	Increases healing done by Flash of Light by up to {1}.	Øger helbredelsen fra Lysglimt med op til {1}.	unknown
-text	Increases healing done by Lesser Healing Wave by up to {1}.	Øger helbredelsen fra Mindre Helbredende Bølge med op til {1}.	unknown
+text	Increases healing done by Lesser Healing Wave by up to {1}.	Øger helbredelsen fra Let Helbredende Bølge med op til {1}.	madsvcarlsen
 text	Increases healing done by Nourish by up to {1}.	Øger helbredelsen fra Næring med op til {1}.	unknown
 text	Increases healing done by magical spells and effects of all party members within {1} yards by up to {2}. 	Øger helbredelse fra trolddomme og magiske effekter for alle gruppemedlemmer inden for {1} meter med op til {2}. 	unknown
 text	Increases healing done by up to {1} and damage done by up to {2} for all magical spells and effects of all party members within {3}.  This specific effect does not stack from multiple sources.	Øger helbredelse med op til {1} og skade med op til {2} fra alle trolddomme og magiske effekter for alle gruppemedlemmer inden for {3}.  Netop denne effekt kan ikke stables fra flere kilder.	unknown
@@ -3897,10 +3897,10 @@ text	Increases the critical hit chance of Holy Shock by {1}%.	Øger chancen for 
 text	Increases the critical hit chance of Wrath and Starfire by {1}%.	Øger chancen for kritisk slag med Vrede og Stjerneild med {1}%.	unknown
 text	Increases the critical strike chance of Lightning Bolt by {1}%.	Øger chancen for kritisk slag med Lynbolt med {1}%.	unknown
 text	Increases the critical strike chance of your Flash of Light by {1}%.\n	Øger chancen for kritisk slag med dit Lysglimt med {1}%.\n	unknown
-text	Increases the critical strike chance of your Healing Wave and Lesser Healing Wave spells by {1}%.	Øger chancen for kritisk slag med dine trolddomme Helbredende Bølge og Mindre Helbredende Bølge med {1}%.	unknown
+text	Increases the critical strike chance of your Healing Wave and Lesser Healing Wave spells by {1}%.	Øger chancen for kritisk slag med dine trolddomme Helbredende Bølge og Let Helbredende Bølge med {1}%.	madsvcarlsen
 text	Increases the critical strike chance of your Holy Shock by {1}%.	Øger chancen for kritisk slag med dit Hellige Chok med {1}%.	unknown
 text	Increases the critical strike chance of your Holy Shock spell by {1}%.	Øger chancen for kritisk slag med din trolddom Helligt Chok med {1}%.	unknown
-text	Increases the critical strike chance of your Lesser Healing Wave spell by {1}%.	Øger chancen for kritisk slag med din trolddom Mindre Helbredende Bølge med {1}%.	unknown
+text	Increases the critical strike chance of your Lesser Healing Wave spell by {1}%.	Øger chancen for kritisk slag med din trolddom Let Helbredende Bølge med {1}%.	madsvcarlsen
 text	Increases the critical strike chance of your Lightning Bolt spell by {1}%.	Øger chancen for kritisk slag med din trolddom Lynbolt med {1}%.	unknown
 text	Increases the damage absorbed by your Mana Shield by {1}.	Øger den skade, dit Manaskjold opsuger, med {1}.	unknown
 text	Increases the damage caused by your Ferocious Bite by {1}%.	Øger skaden fra dit Glubske Bid med {1}%.	unknown
@@ -4041,7 +4041,7 @@ text	Reduces the mana cost of your totems by {1}%.	Sænker manaprisen for dine t
 text	Reduces the rage cost of your Shield Slam ability by {1}.	Sænker raseriprisen for dit Skjoldslag med {1}.	unknown
 text	Reduces the target enemy's attack power by {1} for {2}.	Sænker fjendens angrebskraft med {1} i {2}.	unknown
 text	Reduces your damage taken by {1}% in the Battle Ring and The Maul.	Sænker den skade, du tager, med {1}% i Kampringen og Slaghammeren.	unknown
-text	Regain up to {1} mana each time you cast Lesser Healing Wave.	Genvinder op til {1} mana, hver gang du kaster Mindre Helbredende Bølge.	unknown
+text	Regain up to {1} mana each time you cast Lesser Healing Wave.	Genvinder op til {1} mana, hver gang du kaster Let Helbredende Bølge.	madsvcarlsen
 text	Regular melee attacks inflict enemy players with Thirst of Vis'era.	Almindelige nærkampsangreb påfører fjendtlige spillere Vis'eras Tørst.	unknown
 text	Remaining in Cat Form for {1} seconds, causes your Energy Regeneration to increase by {2}%.	Når du har været i Katteham i {1} sekunder, øges din Energiregenerering med {2}%.	unknown
 text	Restores {1} Health per 5 sec in Swamp areas.	Gendanner {1} Liv pr. 5 sek i Sumpområder.	unknown
@@ -4156,7 +4156,7 @@ text	Your Regrowth spell energizes you for {1} mana when it heals a target.	Din 
 text	Your Stormstrike spell causes you to gain {1} attack power for {2}. (More effective with a two-handed weapon).	Dit Stormslag giver dig {1} angrebskraft i {2}. (Mere effektivt med et tohåndsvåben).	unknown
 text	Your Well Fed buffs metabolize {1}% slower. This effect is increased by an additional {2}% in Wasteland areas.	Dine Velnæret-effekter forbrændes {1}% langsommere. Denne effekt øges med yderligere {2}% i Ødemarksområder.	unknown
 text	Your attacks have a chance to Wax, dealing {1} Arcane damage or Wane, granting {2} Strength for {3}.	Dine angreb har en chance for at Tiltage og gøre {1} Arkanskade eller Aftage og give {2} Styrke i {3}.	unknown
-text	Your casts of $?s2060[Greater Heal]?s5185[Healing Touch]?s331[Healing Wave]?s635[Holy Light][Greater Heal, Healing Touch, Healing Wave, or Holy Light] in combat grant up to {1} increased healing and up to {2} increased damage for {3}.	Dine kast af $?s2060[Større Helbredelse]?s5185[Helbredende Berøring]?s331[Helbredende Bølge]?s635[Helligt Lys][Større Helbredelse, Helbredende Berøring, Helbredende Bølge eller Helligt Lys] i kamp giver op til {1} øget helbredelse og op til {2} øget skade i {3}.	unknown
+text	Your casts of $?s2060[Greater Heal]?s5185[Healing Touch]?s331[Healing Wave]?s635[Holy Light][Greater Heal, Healing Touch, Healing Wave, or Holy Light] in combat grant up to {1} increased healing and up to {2} increased damage for {3}.	Dine kast af $?s2060[Kraftig Helbredelse]?s5185[Helbredende Berøring]?s331[Helbredende Bølge]?s635[Helligt Lys][Kraftig Helbredelse, Helbredende Berøring, Helbredende Bølge eller Helligt Lys] i kamp giver op til {1} øget helbredelse og op til {2} øget skade i {3}.	madsvcarlsen
 text	Your damaging Judgements deal {1} additional damage.	Dine skadende Domme gør {1} ekstra skade.	unknown
 text	Your damaging non-periodic Nature spell critical strikes have a chance to grant you {1} increased spell damage for {2}.	Dine skadende, ikke-periodiske kritiske slag med Naturtrolddomme har en chance for at give dig {1} øget trolddomsskade i {2}.	unknown
 text	Your damaging non-periodic spells increase your spell damage by {1} for {2}.  If the target is player controlled, gain {3} spell penetration for {4} instead.	Dine skadende, ikke-periodiske trolddomme øger din trolddomsskade med {1} i {2}.  Hvis målet styres af en spiller, får du i stedet {3} magigennemboring i {4}.	unknown
@@ -5906,8 +5906,8 @@ text	Reduces target's attack power by {1} for {2}.	Sænker målets angrebskraft 
 text	Reduces targets armor by {1} for {2}.	Sænker målets rustning med {1} i {2}.	unknown
 text	Reduces the Mana cost of all spells by {1} for {2}.	Sænker Manaprisen for alle trolddomme med {1} i {2}.	unknown
 text	Reduces the Mana cost of your next Revive Pet cast within {1} by {2}%.	Sænker Manaprisen for dit næste Genopliv Kæledyr inden for {1} med {2}%.	unknown
-text	Reduces the casting time of your Greater Heal spells by {1}%, and reduces the mana cost of your healing spells by {2}% for {3}.	Sænker kastetiden for din Større Helbredelse med {1}% og manaprisen for dine helbredende trolddomme med {2}% i {3}.	unknown
-text	Reduces the casting time of your Greater Heal spells by {1}%, reduces the mana cost of your healing spells by {2}%, and casts of Penance on allies will target up to {3} additional targets for {4}.	Sænker kastetiden for din Større Helbredelse med {1}%, sænker manaprisen for dine helbredende trolddomme med {2}%, og Bod kastet på allierede rammer op til {3} ekstra mål i {4}.	unknown
+text	Reduces the casting time of your Greater Heal spells by {1}%, and reduces the mana cost of your healing spells by {2}% for {3}.	Sænker kastetiden for din Kraftig Helbredelse med {1}% og manaprisen for dine helbredende trolddomme med {2}% i {3}.	madsvcarlsen
+text	Reduces the casting time of your Greater Heal spells by {1}%, reduces the mana cost of your healing spells by {2}%, and casts of Penance on allies will target up to {3} additional targets for {4}.	Sænker kastetiden for din Kraftig Helbredelse med {1}%, sænker manaprisen for dine helbredende trolddomme med {2}%, og Bod kastet på allierede rammer op til {3} ekstra mål i {4}.	madsvcarlsen
 text	Reduces the casting time of your Healing Touch spells by {1}%, and reduces the mana cost of your healing spells by {2}% for {3}.	Sænker kastetiden for din Helbredende Berøring med {1}% og manaprisen for dine helbredende trolddomme med {2}% i {3}.	unknown
 text	Reduces the range enemies detect you by {1} yds for {2}.	Sænker den afstand, fjender opdager dig fra, med {1} meter i {2}.	unknown
 text	Reduces the threat you generate by {1}% for {2}.	Sænker den trussel, du skaber, med {1}% i {2}.	unknown
@@ -6241,7 +6241,7 @@ text	Teaches Blood Boil (Rank 2).	Lærer Blodkog (Rang 2).	unknown
 text	Teaches Blood Boil (Rank 3).	Lærer Blodkog (Rang 3).	unknown
 text	Teaches Burning Spirit (Rank 4).	Lærer Brændende Ånd (Rang 4).	unknown
 text	Teaches Call Spirit (Rank 2).	Lærer Kald Ånd (Rang 2).	unknown
-text	Teaches Create Greater Healthstone.	Lærer Skab Større Livssten.	unknown
+text	Teaches Create Greater Healthstone.	Lærer Skab Kraftig Livssten.	madsvcarlsen
 text	Teaches Defensive Stance, Sunder Armor (Rank 1), and Taunt (Rank 1).	Lærer Forsvarsstilling, Sønderbryd Rustning (Rang 1) og Hån (Rang 1).	unknown
 text	Teaches Divine Escape (Rank 1).	Lærer Guddommelig Flugt (Rang 1).	unknown
 text	Teaches Ethereal Form (Rank 1).	Lærer Æterisk Ham (Rang 1).	unknown
@@ -6322,7 +6322,7 @@ text	Teaches Succubus or Incubus Lash of Pain (Rank 3).	Lærer Sukkubus eller In
 text	Teaches Succubus or Incubus Lash of Pain (Rank 4).	Lærer Sukkubus eller Inkubus Smertepisk (Rang 4).	unknown
 text	Teaches Succubus or Incubus Lash of Pain (Rank 5).	Lærer Sukkubus eller Inkubus Smertepisk (Rang 5).	unknown
 text	Teaches Succubus or Incubus Lash of Pain (Rank 6).	Lærer Sukkubus eller Inkubus Smertepisk (Rang 6).	unknown
-text	Teaches Succubus or Incubus Lesser Invisibility.	Lærer Sukkubus eller Inkubus Mindre Usynlighed.	unknown
+text	Teaches Succubus or Incubus Lesser Invisibility.	Lærer Sukkubus eller Inkubus Let Usynlighed.	madsvcarlsen
 text	Teaches Succubus or Incubus Seduction.	Lærer Sukkubus eller Inkubus Forførelse.	unknown
 text	Teaches Succubus or Incubus Soothing Kiss (Rank 1).	Lærer Sukkubus eller Inkubus Beroligende Kys (Rang 1).	unknown
 text	Teaches Succubus or Incubus Soothing Kiss (Rank 2).	Lærer Sukkubus eller Inkubus Beroligende Kys (Rang 2).	unknown
@@ -7072,7 +7072,7 @@ name	Fatal Wound	Dødeligt Sår	claude-haiku-5-5
 name	Uppercut	Uppercut	claude-haiku-5-5
 name	Fixate	Fiksering	claude-haiku-5-5
 name	Summon Burning Imp	Hidkald Brændende Smådjævel	madsvcarlsen
-name	Greater Arcane Amalgamation	Større Arkanamalgam	claude-haiku-5-5
+name	Greater Arcane Amalgamation	Kraftig Arkanamalgam	madsvcarlsen
 name	Berserker Charge	Berserkerstormløb	claude-haiku-5-5
 name	Elemental Shield	Elementarskjold	claude-haiku-5-5
 name	Debilitate	Svækkelse	claude-haiku-5-5
@@ -7388,8 +7388,8 @@ name	Invisibility	Usynlighed	madsvcarlsen
 name	Holy Word: Protect	Helligt Ord: Beskyt	claude-haiku-5-5
 name	Lockpicking	Låsedirkning	claude-haiku-5-5
 name	Rejuvenation Potion	Foryngelsesdrik	claude-haiku-5-5
-name	Lesser Agility	Mindre Adræthed	claude-haiku-5-5
-name	Lesser Intellect	Mindre Intelligens	claude-haiku-5-5
+name	Lesser Agility	Let Adræthed	madsvcarlsen
+name	Lesser Intellect	Let Intelligens	madsvcarlsen
 name	Trueshot	Fuldtræffer	claude-haiku-5-5
 name	Improved Blocking	Forbedret Blokering	claude-haiku-5-5
 name	Consume Flesh	Fortær Kød	claude-haiku-5-5
@@ -7411,7 +7411,7 @@ name	Sapta Sight	Sapta-syn	claude-haiku-5-5
 name	Ghost	Spøgelse	claude-haiku-5-5
 name	Unholy Frenzy	Vanhellig Vanvid	claude-haiku-5-5
 name	Blight	Forpestning	claude-haiku-5-5
-name	Greater Intellect	Større Intelligens	claude-haiku-5-5
+name	Greater Intellect	Kraftig Intelligens	madsvcarlsen
 name	Create Healthstone (Major)	Skab Mægtig Livssten	claude-haiku-5-5
 name	Shield Spike	Skjoldtorn	claude-haiku-5-5
 name	Improved Inner Rage	Forbedret Indre Raseri	claude-haiku-5-5
@@ -7552,7 +7552,7 @@ text	Inflicts {1} Shadow damage every {2} sec.	Gør {1} Skyggeskade hvert {2}. s
 text	Inflicts {1} damage to an enemy and increases the Holy damage it takes by {2} per Crusader Strike. Can be applied up to 5 times. Lasts {3}.	Gør {1} skade til en fjende og øger den hellige skade, den tager, med {2} pr. Korsfarerstød. Kan påføres op til 5 gange. Varer {3}.	claude-haiku-5-5
 text	Curses an enemy with agony, inflicting Shadow damage every {1} sec. over {2}. Only one curse per warlock can be active on any one target.	Forbander en fjende med pine og gør Skyggeskade hvert {1}. sek. i {2}. Kun én forbandelse fra en Heksemester kan være aktiv på samme mål.	claude-haiku-5-5
 text	Forced to dismount.	Tvunget til at stige af.	claude-haiku-5-5
-text	Reduces the casting time of your Heal and Greater Heal spells by {1} sec.	Reducerer støbetiden for din Helbredelse og Større Helbredelse med {1} sek.	claude-haiku-5-5
+text	Reduces the casting time of your Heal and Greater Heal spells by {1} sec.	Reducerer støbetiden for din Helbredelse og Kraftig Helbredelse med {1} sek.	madsvcarlsen
 text	Inflicts {1} damage on enemies in a cone behind the caster, knocking them back.	Gør {1} skade til fjender i en kegle bag besværgeren og slår dem tilbage.	claude-haiku-5-5
 text	Inflicts Frost damage to enemies in a cone in front of the caster, stealing their mana and reducing their movement speed for {1}.	Gør Frostskade til fjender i en kegle foran besværgeren, stjæler deres mana og sænker deres bevægelsesfart i {1}.	claude-haiku-5-5
 text	Heals an ally for a fixed amount, then heals additional damage every {1} sec. for {2}.	Helbreder en allieret for en fast mængde og derefter yderligere hvert {1}. sek. i {2}.	claude-haiku-5-5
@@ -7613,7 +7613,7 @@ name	Quick Shot	Hurtigt Skud	claude-haiku-5-5
 name	Free Master	Befri Herren	claude-haiku-5-5
 name	Holy Affinity	Hellig Affinitet	claude-haiku-5-5
 name	Sanctuary	Helligdom	claude-haiku-5-5
-name	Lesser Strength	Mindre Styrke	claude-haiku-5-5
+name	Lesser Strength	Let Styrke	madsvcarlsen
 name	Resistance	Modstand	claude-haiku-5-5
 name	Deadly Poison II	Dødeligt Gift II	claude-haiku-5-5
 name	Poisons	Gifte	claude-haiku-5-5
@@ -7668,7 +7668,7 @@ name	Bomb	Bombe	claude-haiku-5-5
 name	Radiation	Stråling	claude-haiku-5-5
 name	Decimate	Decimér	claude-haiku-5-5
 name	Shackle Shatter	Knus Lænker	claude-haiku-5-5
-name	Greater Agility	Større Adræthed	claude-haiku-5-5
+name	Greater Agility	Kraftig Adræthed	madsvcarlsen
 name	Deadly Poison III	Dødeligt Gift III	claude-haiku-5-5
 name	Deadly Poison IV	Dødeligt Gift IV	claude-haiku-5-5
 name	Puncture Armor	Gennemstik Rustning	claude-haiku-5-5
@@ -7812,7 +7812,7 @@ name	Warlord	Krigsherre	claude-haiku-5-5
 name	Frayed Wiring	Frynsede Ledninger	claude-haiku-5-5
 name	Screeching Terror	Hylende Rædsel	claude-haiku-5-5
 name	Furnace Surge	Ovnbølge	claude-haiku-5-5
-name	Lesser Arcane Elixir	Mindre Arkan Eliksir	claude-haiku-5-5
+name	Lesser Arcane Elixir	Let Arkan Eliksir	madsvcarlsen
 name	Imbue Blade	Indgyd Klinge	claude-haiku-5-5
 name	Bubbling Blood	Boblende Blod	claude-haiku-5-5
 name	Murky Sapta Sight	Mørk Sapta Syn	claude-haiku-5-5
@@ -8209,7 +8209,7 @@ name	Instant Poison V	Øjeblikkelig Gift V	claude-haiku-5-5
 name	Instant Poison VI	Øjeblikkelig Gift VI	claude-haiku-5-5
 name	Gift of Arthas	Arthas' Gave	claude-haiku-5-5
 name	Mind-numbing Poison III	Sindsbedøvende Gift III	claude-haiku-5-5
-name	Greater Strength	Større Styrke	claude-haiku-5-5
+name	Greater Strength	Kraftig Styrke	madsvcarlsen
 name	Withered Touch	Visnende Berøring	claude-haiku-5-5
 name	Electrified Net	Elektrisk Net	claude-haiku-5-5
 name	Dark Plague	Mørk Pest	claude-haiku-5-5
@@ -8238,7 +8238,7 @@ name	Head Smash	Hovedsmadder	claude-haiku-5-5
 name	Venomhide Poison	Giftsekret	claude-haiku-5-5
 name	Signing	Underskrivning	claude-haiku-5-5
 name	Shadow Storm	Skyggestorm	claude-haiku-5-5
-name	Greater Mystic Wand	Større Mystisk Tryllestav	claude-haiku-5-5
+name	Greater Mystic Wand	Kraftig Mystisk Tryllestav	madsvcarlsen
 name	Drunken Rage	Beruset Raseri	claude-haiku-5-5
 name	Summon Voidwalkers	Hidkald Tomrumsvandrere	madsvcarlsen
 name	Mark of Flames	Flammernes Mærke	claude-haiku-5-5
@@ -8253,7 +8253,7 @@ name	Putrid Bile	Råddent Galde	claude-haiku-5-5
 name	Shahram	Shahram	claude-haiku-5-5
 name	Warchief's Blessing	Krigshøvdingens Velsignelse	claude-haiku-5-5
 name	Thorium Shield Spike	Thoriumskjoldpig	claude-haiku-5-5
-name	Greater Arcane Elixir	Større Arkaneliksir	claude-haiku-5-5
+name	Greater Arcane Elixir	Kraftig Arkaneliksir	madsvcarlsen
 name	The Green Tower	Det Grønne Tårn	madsvcarlsen
 name	Arcane Protection	Arkanbeskyttelse	claude-haiku-5-5
 name	Petrification	Forstening	claude-haiku-5-5
@@ -8389,7 +8389,7 @@ name	Tarnished Soul	Anløben Sjæl	claude-haiku-5-5
 name	Transparent	Gennemsigtig	claude-haiku-5-5
 name	Call Meteor	Kald Meteor	claude-haiku-5-5
 name	Electrostatic Discharge	Elektrostatisk Udladning	claude-haiku-5-5
-name	Greater Mender's Potion	Større Helbrederdrik	claude-haiku-5-5
+name	Greater Mender's Potion	Kraftig Helbrederdrik	madsvcarlsen
 name	Chromatic Essence	Kromatisk Essens	claude-haiku-5-5
 name	Tactical Charge	Taktisk Stormløb	claude-haiku-5-5
 name	Hiding Behind Ice	Gem Dig Bag Isen	claude-haiku-5-5
@@ -9192,7 +9192,7 @@ name	Mending	Lægning	claude-haiku-5-5
 name	Handstitched Leather Pants	Håndsyede Læderbukser	claude-haiku-5-5
 name	Minor Mana Potion	Ringe Manadrik	claude-haiku-5-5
 name	Draught of Tongues	Drik af Tunger	claude-haiku-5-5
-name	Lesser Healing Potion	Mindre Helbredende Drik	claude-haiku-5-5
+name	Lesser Healing Potion	Let Helbredende Drik	madsvcarlsen
 name	Health	Liv	claude-haiku-5-5
 name	Generic	Generisk	claude-haiku-5-5
 name	Find Herbs	Find Urter	claude-haiku-5-5
@@ -9211,7 +9211,7 @@ name	Armor +16, Stamina +2	Rustning +16, Udholdenhed +2	claude-haiku-5-5
 name	Curse of Stalvan	Stalvans Forbandelse	claude-haiku-5-5
 name	Rabies	Hundegalskab	claude-haiku-5-5
 name	Minor Troll's Blood Elixir	Ringe Trolblodseliksir	claude-haiku-5-5
-name	Lesser Troll's Blood Elixir	Mindre Trolblodseliksir	claude-haiku-5-5
+name	Lesser Troll's Blood Elixir	Let Trolblodseliksir	madsvcarlsen
 name	Troll's Blood Elixir	Trolblodseliksir	claude-haiku-5-5
 name	Rancid Blood	Harsk Blod	claude-haiku-5-5
 name	Bloody Explosion	Blodig Eksplosion	claude-haiku-5-5
@@ -9346,7 +9346,7 @@ name	Contagion of Rot	Rådnesmitte	claude-haiku-5-5
 name	Fake Shot	Falsk Skud	claude-haiku-5-5
 name	Blood Tap	Blodtapning	claude-haiku-5-5
 name	Illusion Passive	Illusion (Passiv)	claude-haiku-5-5
-name	Greater Healing Potion	Større Helbredende Drik	claude-haiku-5-5
+name	Greater Healing Potion	Kraftig Helbredende Drik	madsvcarlsen
 name	Weapon Counterweight	Våbenmodvægt	claude-haiku-5-5
 name	Immune to Disarm	Immun mod Afvæbning	claude-haiku-5-5
 name	Bottle of Poison	Giftflaske	claude-haiku-5-5
@@ -9354,13 +9354,13 @@ name	Water Bubble	Vandboble	claude-haiku-5-5
 name	Minor Absorption	Ringe Absorption	claude-haiku-5-5
 name	Minor Resistance	Ringe Modstand	claude-haiku-5-5
 name	Minor Intellect	Ringe Intelligens	claude-haiku-5-5
-name	Lesser Absorption	Mindre Absorption	claude-haiku-5-5
+name	Lesser Absorption	Let Absorption	madsvcarlsen
 name	Minor Spirit	Ringe Ånd	claude-haiku-5-5
 name	Butcher Drain	Slagterdræn	claude-haiku-5-5
 name	Increased Critical 1	Øget Kritisk 1	claude-haiku-5-5
 name	Foul Odor	Ækel Lugt	claude-haiku-5-5
 name	Expert Fishing	Ekspert i Fiskeri	claude-haiku-5-5
-name	Lesser Stamina	Mindre Udholdenhed	claude-haiku-5-5
+name	Lesser Stamina	Let Udholdenhed	madsvcarlsen
 name	Expert First Aid	Ekspert i Førstehjælp	claude-haiku-5-5
 name	Anti-Venom	Modgift	claude-haiku-5-5
 name	Strong Anti-Venom	Stærkt Modgift	claude-haiku-5-5
@@ -9417,7 +9417,7 @@ name	Self Destruct	Selvdestruktion	claude-haiku-5-5
 name	Touch of Zanzil Cure	Modgift mod Zanzils Berøring	claude-haiku-5-5
 name	Harsh Winds	Barske Vinde	claude-haiku-5-5
 name	Sand Storms	Sandstorme	claude-haiku-5-5
-name	Greater Invisibility	Større Usynlighed	claude-haiku-5-5
+name	Greater Invisibility	Kraftig Usynlighed	madsvcarlsen
 name	Thick Armor Kit	Tykt Rustningssæt	claude-haiku-5-5
 name	Rebuild	Genopbyg	claude-haiku-5-5
 name	Turtle Scale Gloves	Skildpaddeskælshandsker	claude-haiku-5-5
@@ -9491,19 +9491,19 @@ name	Fell Curse Effect	Fæl Forbandelseseffekt	claude-haiku-5-5
 name	Shrink Ray	Krympestråle	claude-haiku-5-5
 name	Dragon's Call	Dragens Kald	madsvcarlsen
 name	Throw Wrench	Kast Skruenøgle	claude-haiku-5-5
-name	Enchant Chest - Lesser Absorption	Fortryl Bryst - Mindre Absorption	claude-haiku-5-5
+name	Enchant Chest - Lesser Absorption	Fortryl Bryst - Let Absorption	madsvcarlsen
 name	Aqua Jet	Vandstråle	claude-haiku-5-5
 name	Increase Arcane Dam 20	Øg Arkanskade 20	claude-haiku-5-5
 name	Wracking Pains Proc	Pinende Smerter Udløsning	claude-haiku-5-5
-name	Greater Stamina	Større Udholdenhed	claude-haiku-5-5
+name	Greater Stamina	Kraftig Udholdenhed	madsvcarlsen
 name	Resistance - Fire	Modstand - Ild	claude-haiku-5-5
 name	Increased Dodge 1	Forøget Undvigelse 1	claude-haiku-5-5
-name	Enchant Chest - Lesser Stats	Fortryl Bryst - Mindre Egenskaber	claude-haiku-5-5
+name	Enchant Chest - Lesser Stats	Fortryl Bryst - Lette Egenskaber	madsvcarlsen
 name	Create Samophlange Manual	Skab Samoflange-håndbog	madsvcarlsen
 name	Superior Stamina	Overlegen Udholdenhed	claude-haiku-5-5
 name	Fist of Ragnaros	Ragnaros' Knytnæve	claude-haiku-5-5
 name	Superior Intellect	Overlegen Intelligens	claude-haiku-5-5
-name	Enchant 2H Weapon - Greater Impact	Fortryl Tohåndsvåben - Større Sammenstød	claude-haiku-5-5
+name	Enchant 2H Weapon - Greater Impact	Fortryl Tohåndsvåben - Kraftigt Sammenstød	madsvcarlsen
 name	Spikes	Pigge	claude-haiku-5-5
 name	Item - Purify	Genstand - Rensning	claude-haiku-5-5
 name	Sticky Tar	Klistret Tjære	claude-haiku-5-5
@@ -9659,11 +9659,11 @@ name	Increased Staff	Øget Stav	claude-haiku-5-5
 name	Sleepwalk	Søvngang	claude-haiku-5-5
 name	Summon Treant Allies	Hidkald Treant-allierede	madsvcarlsen
 name	Sand Breath	Sandånde	claude-haiku-5-5
-name	Greater Dragon Slayer 25	Større Dragebanemand 25	madsvcarlsen
+name	Greater Dragon Slayer 25	Kraftig Dragebanemand 25	madsvcarlsen
 name	Beast Slaying 15	Bæstedræbning 15	claude-haiku-5-5
 name	Attack Power 15	Angrebskraft 15	claude-haiku-5-5
 name	Destroy Karang's Banner	Ødelæg Karangs Banner	claude-haiku-5-5
-name	Greater Beast Slayer 25	Større Bæstbanemand 25	madsvcarlsen
+name	Greater Beast Slayer 25	Kraftig Bæstbanemand 25	madsvcarlsen
 name	Capture Soul	Indfang Sjæl	claude-haiku-5-5
 name	Crush Armor	Knus Rustning	claude-haiku-5-5
 name	Summon Theradrim Shardling	Hidkald Theradrim-stenling	madsvcarlsen
@@ -9847,8 +9847,8 @@ name	Summon RC Blimp	Hidkald Fjernstyret Luftskib	madsvcarlsen
 name	Hallow's End Fright	Allehelgensaftens Skræk	claude-haiku-5-5
 name	Minor Wizard Oil	Ringe Trolddomsolie	claude-haiku-5-5
 name	Minor Mana Oil	Ringe Manaolie	claude-haiku-5-5
-name	Lesser Wizard Oil	Mindre Trolddomsolie	claude-haiku-5-5
-name	Lesser Mana Oil	Mindre Manaolie	claude-haiku-5-5
+name	Lesser Wizard Oil	Let Trolddomsolie	madsvcarlsen
+name	Lesser Mana Oil	Let Manaolie	madsvcarlsen
 name	Wizard Oil	Trolddomsolie	claude-haiku-5-5
 name	Brilliant Wizard Oil	Glimrende Trolddomsolie	claude-haiku-5-5
 name	Brilliant Mana Oil	Glimrende Manaolie	claude-haiku-5-5
@@ -10078,7 +10078,7 @@ name	Precise Timing	Præcis Timing	claude-haiku-5-5
 name	Endless Rage	Endeløst Raseri	claude-haiku-5-5
 name	Furious Thunder	Rasende Torden	claude-haiku-5-5
 name	Master Channeler	Kanaliseringsmester	claude-haiku-5-5
-name	Greater Frostbolt	Større Frostbolt	claude-haiku-5-5
+name	Greater Frostbolt	Kraftig Frostbolt	madsvcarlsen
 name	Duel The Swordsman	Duel Mod Sværdmanden	claude-haiku-5-5
 name	Triple Puncture	Tredobbelt Punktur	claude-haiku-5-5
 name	Learn Relic	Lær Relikvie	claude-haiku-5-5
@@ -10100,7 +10100,7 @@ name	Coherence	Sammenhæng	claude-haiku-5-5
 name	Melee Specialist	Nærkampsspecialist	claude-haiku-5-5
 name	Catlike Reflexes	Kattelignende Reflekser	claude-haiku-5-5
 name	Improved Swipe	Forbedret Hug	claude-haiku-5-5
-name	Greater Ghost Wolf	Større Spøgelsesulv	claude-haiku-5-5
+name	Greater Ghost Wolf	Kraftig Spøgelsesulv	madsvcarlsen
 name	Gale Winds	Stormvinde	claude-haiku-5-5
 name	Thrash (Bear)	Tæsk (Bjørn)	claude-haiku-5-5
 name	Near Death Experience	Nærdødsoplevelse	claude-haiku-5-5
@@ -10486,9 +10486,9 @@ name	Expelling Mana	Manaudstødning	claude-haiku-5-5
 name	Focal Blast	Fokuseret Stød	claude-haiku-5-5
 name	Soothed	Beroliget	claude-haiku-5-5
 name	Quenched	Stillet Tørst	claude-haiku-5-5
-name	Lesser Discolored Healing Potion	Mindre Misfarvet Helbredende Drik	claude-haiku-5-5
+name	Lesser Discolored Healing Potion	Let Misfarvet Helbredende Drik	madsvcarlsen
 name	Discolored Healing Potion	Misfarvet Helbredende Drik	claude-haiku-5-5
-name	Greater Discolored Healing Potion	Større Misfarvet Helbredende Drik	claude-haiku-5-5
+name	Greater Discolored Healing Potion	Kraftig Misfarvet Helbredende Drik	madsvcarlsen
 name	Superior Discolored Healing Potion	Overlegen Misfarvet Helbredende Drik	claude-haiku-5-5
 name	Shadow Bolts	Skyggebolte	claude-haiku-5-5
 name	Frost Bolts	Frostbolte	claude-haiku-5-5
@@ -10509,42 +10509,42 @@ name	Revealing Draught	Afslørende Drik	claude-haiku-5-5
 name	Elixir of Cunning	Listeeliksir	claude-haiku-5-5
 name	Elixir of the Phalanx	Falankseliksir	claude-haiku-5-5
 name	Minor Cleric's Elixir	Ringe Klerikereliksir	claude-haiku-5-5
-name	Lesser Cleric's Elixir	Mindre Klerikereliksir	claude-haiku-5-5
+name	Lesser Cleric's Elixir	Let Klerikereliksir	madsvcarlsen
 name	Cleric's Elixir	Klerikereliksir	claude-haiku-5-5
-name	Greater Cleric's Elixir	Større Klerikereliksir	claude-haiku-5-5
+name	Greater Cleric's Elixir	Kraftig Klerikereliksir	madsvcarlsen
 name	Elixir of Fortitude	Standhaftighedseliksir	claude-haiku-5-5
-name	Elixir of Greater Fortitude	Større Standhaftighedseliksir	claude-haiku-5-5
+name	Elixir of Greater Fortitude	Kraftig Standhaftighedseliksir	madsvcarlsen
 name	Elixir of Wicked Regeneration	Ond Regenerationseliksir	claude-haiku-5-5
 name	Elixir of the Owl	Ugleeliksir	claude-haiku-5-5
 name	Elixir of Sages	Vismandseliksir	claude-haiku-5-5
 name	Minor Mageblood Elixir	Ringe Magierblodseliksir	claude-haiku-5-5
-name	Lesser Mageblood Elixir	Mindre Magierblodseliksir	claude-haiku-5-5
-name	Greater Mageblood Elixir	Større Magierblodseliksir	claude-haiku-5-5
+name	Lesser Mageblood Elixir	Let Magierblodseliksir	madsvcarlsen
+name	Greater Mageblood Elixir	Kraftig Magierblodseliksir	madsvcarlsen
 name	Elixir of Nature Power	Naturkraftseliksir	claude-haiku-5-5
 name	Elixir of Minor Spirit	Ringe Åndseliksir	claude-haiku-5-5
-name	Elixir of Lesser Spirit	Mindre Åndseliksir	claude-haiku-5-5
+name	Elixir of Lesser Spirit	Let Åndseliksir	madsvcarlsen
 name	Elixir of Spirit	Åndseliksir	claude-haiku-5-5
-name	Elixir of Greater Spirit	Større Åndseliksir	claude-haiku-5-5
+name	Elixir of Greater Spirit	Kraftig Åndseliksir	madsvcarlsen
 name	Elixir of the Whale	Hvaleliksir	claude-haiku-5-5
 name	Elixir of Strength	Styrkeeliksir	claude-haiku-5-5
 name	Elixir of Ferocity	Vildhedseliksir	claude-haiku-5-5
-name	Elixir of Lesser Intellect	Mindre Intelligenseliksir	claude-haiku-5-5
+name	Elixir of Lesser Intellect	Let Intelligenseliksir	madsvcarlsen
 name	Elixir of Intellect	Intelligenseliksir	claude-haiku-5-5
 name	Paeonia's Melody	Paeonias Melodi	claude-haiku-5-5
 name	Minor Spellblasting Potion	Ringe Trolddomsstøddrik	claude-haiku-5-5
-name	Lesser Spellblasting Potion	Mindre Trolddomsstøddrik	claude-haiku-5-5
+name	Lesser Spellblasting Potion	Let Trolddomsstøddrik	madsvcarlsen
 name	Spellblasting Potion	Trolddomsstøddrik	claude-haiku-5-5
-name	Greater Spellblasting Potion	Større Trolddomsstøddrik	claude-haiku-5-5
+name	Greater Spellblasting Potion	Kraftig Trolddomsstøddrik	madsvcarlsen
 name	Superior Spellblasting Potion	Overlegen Trolddomsstøddrik	claude-haiku-5-5
 name	Major Spellblasting Potion	Mægtig Trolddomsstøddrik	claude-haiku-5-5
 name	Minor Frenzy Potion	Ringe Vanvidsdrik	claude-haiku-5-5
-name	Lesser Frenzy Potion	Mindre Vanvidsdrik	claude-haiku-5-5
+name	Lesser Frenzy Potion	Let Vanvidsdrik	madsvcarlsen
 name	Frenzy Potion	Vanvidsdrik	claude-haiku-5-5
-name	Greater Frenzy Potion	Større Vanvidsdrik	claude-haiku-5-5
+name	Greater Frenzy Potion	Kraftig Vanvidsdrik	madsvcarlsen
 name	Superior Frenzy Potion	Overlegen Vanvidsdrik	claude-haiku-5-5
 name	Major Frenzy Potion	Mægtig Vanvidsdrik	claude-haiku-5-5
 name	Minor Mender's Potion	Ringe Helbrederdrik	claude-haiku-5-5
-name	Lesser Mender's Potion	Mindre Helbrederdrik	claude-haiku-5-5
+name	Lesser Mender's Potion	Let Helbrederdrik	madsvcarlsen
 name	Mender's Potion	Helbrederdrik	claude-haiku-5-5
 name	Superior Mender's Potion	Overlegen Helbrederdrik	claude-haiku-5-5
 name	Major Mender's Potion	Mægtig Helbrederdrik	claude-haiku-5-5
@@ -10863,7 +10863,7 @@ name	Freeze Water	Frys Vand	claude-haiku-5-5
 name	Disrupt Barrier	Forstyr Barriere	claude-haiku-5-5
 name	Blue Transmutation	Blå Transmutation	claude-haiku-5-5
 name	Radiating Heat	Udstrålende Varme	claude-haiku-5-5
-text	Lesser Invisibility.	Mindre Usynlighed.	claude-haiku-5-5
+text	Lesser Invisibility.	Let Usynlighed.	madsvcarlsen
 text	Trips the enemy humanoid, causing {1} damage and knocking the opponent down for {2}.  Awards {3} combo point.	Fælder det humanoide mål, forårsager {1} skade og slår modstanderen omkuld i {2}.  Giver {3} kombopoint.	claude-haiku-5-5
 text	Reduces movement by {1}% and attack speed by {2}%.	Sænker bevægelsen med {1}% og angrebstempoet med {2}%.	claude-haiku-5-5
 text	Increase party's armor until duration expires or the priest stops praying.	Øger gruppens Rustning, indtil varigheden udløber, eller præsten holder op med at bede.	claude-haiku-5-5
@@ -11800,7 +11800,7 @@ name	Arcane Burst	Arkanudbrud	claude-haiku-5-5
 name	Prayer of Protection	Bøn om Beskyttelse	claude-haiku-5-5
 name	Mind Rot	Sindsforfald	claude-haiku-5-5
 name	Curse of Archimonde	Archimondes Forbandelse	claude-haiku-5-5
-name	Create Greater Healthstone	Skab Større Livssten	claude-haiku-5-5
+name	Create Greater Healthstone	Skab Kraftig Livssten	madsvcarlsen
 name	Common	Fællessprog	claude-haiku-5-5
 name	Orcish	Orcisk	claude-haiku-5-5
 name	Taurahe	Taurisk	claude-haiku-5-5
@@ -11823,7 +11823,7 @@ name	Natural Resistance	Naturmodstand	claude-haiku-5-5
 name	Nightmare Riding	Mareridtsridning	claude-haiku-5-5
 name	Thickskull	Tyk Skalle	claude-haiku-5-5
 name	Green Tea	Grøn Te	claude-haiku-5-5
-name	Lesser Armor	Mindre Rustning	claude-haiku-5-5
+name	Lesser Armor	Svag Rustning	madsvcarlsen
 name	Haste II	Hast II	claude-haiku-5-5
 name	Elemental Armor	Elementar Rustning	claude-haiku-5-5
 name	Polymorph: Sheep	Forheksning: Får	claude-haiku-5-5
@@ -11835,7 +11835,7 @@ name	Create Fervor Potion	Skab Gløddrik	claude-haiku-5-5
 name	Replenish Spirit II	Genopfyld Ånd II	claude-haiku-5-5
 name	Feral Spirit II	Vild Ånd II	claude-haiku-5-5
 name	Prayer of Protection II	Bøn om Beskyttelse II	claude-haiku-5-5
-name	Lesser Firestone Effect	Mindre Ildstenseffekt	claude-haiku-5-5
+name	Lesser Firestone Effect	Let Ildstenseffekt	madsvcarlsen
 name	Slow Poison II	Langsomt Gift II	claude-haiku-5-5
 name	Firebolt III	Ildbolt III	claude-haiku-5-5
 name	Firebolt IV	Ildbolt IV	claude-haiku-5-5
@@ -11929,8 +11929,8 @@ name	Twirling Novastrike II	Snurrende Novaslag II	claude-haiku-5-5
 name	Teleport Anvilmar	Teleportér: Anvilmar	claude-haiku-5-5
 name	Rocket Blast	Raketstød	claude-haiku-5-5
 name	Fire Imp	Ildsmådjævel	claude-haiku-5-5
-name	Greater Imp	Større Smådjævel	claude-haiku-5-5
-name	Greater Fire Imp	Større Ildsmådjævel	claude-haiku-5-5
+name	Greater Imp	Kraftig Smådjævel	madsvcarlsen
+name	Greater Fire Imp	Kraftig Ildsmådjævel	madsvcarlsen
 name	Nether Imp	Nether-smådjævel	claude-haiku-5-5
 name	Bombard	Bombardement	claude-haiku-5-5
 name	Fire II	Ild II	claude-haiku-5-5
@@ -11978,7 +11978,7 @@ name	Apprentice Alchemist	Alkemilærling	claude-haiku-5-5
 name	Journeyman Alchemist	Alkemisvend	claude-haiku-5-5
 name	Elixir of Minor Strength	Eliksir af Ringe Styrke	claude-haiku-5-5
 name	Minor Rejuvenation Potion	Ringe Foryngende Drik	claude-haiku-5-5
-name	Elixir of Lesser Agility	Eliksir af Mindre Adræthed	claude-haiku-5-5
+name	Elixir of Lesser Agility	Eliksir af Let Adræthed	madsvcarlsen
 name	Elixir of Minor Fortitude	Eliksir af Ringe Standhaftighed	claude-haiku-5-5
 name	Swiftness Potion	Hastdrik	claude-haiku-5-5
 name	Sanctuary II	Helligdom II	claude-haiku-5-5
@@ -12148,10 +12148,10 @@ name	Crazed Hunger	Vanvittig Sult	claude-haiku-5-5
 name	Invulnerability	Usårlighed	claude-haiku-5-5
 name	Elixir of Wisdom	Eliksir af Visdom	claude-haiku-5-5
 name	Minor Magic Resistance Potion	Ringe Magimodstandsdrik	claude-haiku-5-5
-name	Lesser Mana Potion	Mindre Manadrik	claude-haiku-5-5
+name	Lesser Mana Potion	Let Manadrik	madsvcarlsen
 name	Potion of Poison Cleansing	Giftrensningsdrik	claude-haiku-5-5
 name	Limited Invulnerability Potion	Begrænset Usårlighedsdrik	claude-haiku-5-5
-name	Elixir of Lesser Defense	Eliksir af Mindre Forsvar	claude-haiku-5-5
+name	Elixir of Lesser Defense	Eliksir af Let Forsvar	madsvcarlsen
 name	Recipe: Limited Invulnerability Potion	Opskrift: Begrænset Usårlighedsdrik	claude-haiku-5-5
 name	Elixir of Ogre Strength	Eliksir af Ogerstyrke	madsvcarlsen
 name	Sapper Explode	Pionereksplosion	claude-haiku-5-5
@@ -12225,10 +12225,10 @@ name	Tainted Howl	Besmittet Hyl	claude-haiku-5-5
 name	Summon Flesh Eating Worms	Hidkald Kødædende Orme	madsvcarlsen
 name	Enslave	Slavgør	claude-haiku-5-5
 name	Enchanted Quickness	Fortryllet Hurtighed	claude-haiku-5-5
-name	Lesser Invisibility Potion	Mindre Usynlighedsdrik	claude-haiku-5-5
-name	Elixir of Lesser Fortitude	Eliksir af Mindre Standhaftighed	claude-haiku-5-5
+name	Lesser Invisibility Potion	Let Usynlighedsdrik	madsvcarlsen
+name	Elixir of Lesser Fortitude	Eliksir af Let Standhaftighed	madsvcarlsen
 name	Mana Potion	Manadrik	claude-haiku-5-5
-name	Draught of Detect Lesser Invisibility	Opdagelsesdrik for Mindre Usynlighed	claude-haiku-5-5
+name	Draught of Detect Lesser Invisibility	Opdagelsesdrik for Let Usynlighed	madsvcarlsen
 name	Recipe: Mighty Troll's Blood Elixir	Opskrift: Vældig Troldeblodeliksir	claude-haiku-5-5
 name	Expert Alchemist	Ekspert Alkemist	claude-haiku-5-5
 name	Spirit Steal	Åndstyveri	claude-haiku-5-5
@@ -12436,7 +12436,7 @@ name	Prismatic Form: Thunder	Prismatisk Ham: Torden	claude-haiku-5-5
 name	Summon Prismatic Exiles	Hidkald Prismatiske Eksiler	madsvcarlsen
 name	Myzrael Earthquake	Myzraels Jordskælv	claude-haiku-5-5
 name	Stoneshield	Stenskjold	claude-haiku-5-5
-name	Lesser Stoneshield Potion	Mindre Stenskjoldsdrik	claude-haiku-5-5
+name	Lesser Stoneshield Potion	Let Stenskjoldsdrik	madsvcarlsen
 name	Summon Dagun	Hidkald Dagun	madsvcarlsen
 name	Summon Tamed Wolf	Tilkald Tæmmet Ulv	madsvcarlsen
 name	Magic Backlash	Magisk Tilbageslag	claude-haiku-5-5
@@ -12615,7 +12615,7 @@ name	Goblin Deviled Clams	Krydrede Goblinmuslinger	claude-haiku-5-5
 name	Clam Chowder	Muslingesuppe	claude-haiku-5-5
 name	Battle Roar	Kampbrøl	claude-haiku-5-5
 name	Blinding Powder	Blændepulver	claude-haiku-5-5
-name	Detect Lesser Invisibility	Opdag Mindre Usynlighed	claude-haiku-5-5
+name	Detect Lesser Invisibility	Opdag Let Usynlighed	madsvcarlsen
 name	Resist Poison	Modstå Gift	claude-haiku-5-5
 name	Sharp Weapon +2	Skarpt Våben +2	claude-haiku-5-5
 name	Sharp Weapon +3	Skarpt Våben +3	claude-haiku-5-5
@@ -12666,7 +12666,7 @@ name	Immunity: Disease	Immunitet: Sygdom	claude-haiku-5-5
 name	Piercing Shot	Gennemborende Skud	claude-haiku-5-5
 name	Red Linen Bag	Rød Hørtaske	claude-haiku-5-5
 name	Red Woolen Bag	Rød Uldtaske	claude-haiku-5-5
-name	Lesser Wizard's Robe	Mindre Troldmandskåbe	claude-haiku-5-5
+name	Lesser Wizard's Robe	Let Troldmandskåbe	madsvcarlsen
 name	Robes of Arcana	Kåber af Arkana	claude-haiku-5-5
 name	Green Silk Pack	Grøn Silkepakke	claude-haiku-5-5
 name	Black Silk Pack	Sort Silkepakke	claude-haiku-5-5
@@ -12824,7 +12824,7 @@ name	Imbue Weapon - Beastslayer	Indgyd Våben - Bæstbane	claude-haiku-5-5
 name	Break Stuff	Knæk Tingene	claude-haiku-5-5
 name	Imbue Cloak - Minor Resistance	Indgyd Kappe - Ringe Modstand	claude-haiku-5-5
 name	Enchant Chest - Minor Intellect	Fortryl Bryst - Ringe Intelligens	claude-haiku-5-5
-name	Imbue Chest - Lesser Absorb	Indgyd Bryst - Mindre Absorption	claude-haiku-5-5
+name	Imbue Chest - Lesser Absorb	Indgyd Bryst - Let Absorption	madsvcarlsen
 name	Imbue Chest - Minor Spirit	Indgyd Bryst - Ringe Ånd	claude-haiku-5-5
 name	Enchant Cloak - Minor Resistance	Fortryl Kappe - Ringe Modstand	claude-haiku-5-5
 name	Minor Stamina	Ringe Udholdenhed	claude-haiku-5-5
@@ -12888,7 +12888,7 @@ name	Blue Linen Robe	Blå Hørkåbe	claude-haiku-5-5
 name	Green Woolen Robe	Grøn Uldkåbe	claude-haiku-5-5
 name	Potion Toss	Drikkekast	claude-haiku-5-5
 name	Blue Overalls	Blå Overall	claude-haiku-5-5
-name	Greater Adept's Robe	Større Adeptkåbe	claude-haiku-5-5
+name	Greater Adept's Robe	Kraftig Adeptkåbe	madsvcarlsen
 name	Bethor's Potion	Bethors Drik	claude-haiku-5-5
 name	Nether Gem	Nether-ædelsten	claude-haiku-5-5
 name	Increase Healing 2	Øg Helbredelse 2	claude-haiku-5-5
@@ -12942,7 +12942,7 @@ name	Summoned Demon	Hidkaldt Dæmon	madsvcarlsen
 name	Immunity: Shadow	Immunitet: Skygge	claude-haiku-5-5
 name	Will of the Forsaken	De Forladtes Vilje	claude-haiku-5-5
 name	Enchant 2H Weapon - Minor Impact	Fortryl Tohåndsvåben - Ringe Sammenstød	claude-haiku-5-5
-name	Enchant Chest - Lesser Stamina	Fortryl Bryststykke - Mindre Udholdenhed	claude-haiku-5-5
+name	Enchant Chest - Lesser Stamina	Fortryl Bryststykke - Let Udholdenhed	madsvcarlsen
 name	Brilliant Smallfish	Strålende Småfisk	claude-haiku-5-5
 name	Slitherskin Mackerel	Glatskindmakrel	claude-haiku-5-5
 name	Longjaw Mud Snapper	Langkæbet Mudderbider	claude-haiku-5-5
@@ -12954,9 +12954,9 @@ name	Teach Summon Imp	Lær Hidkald Smådjævel	madsvcarlsen
 name	Wisdom of Agamaggan	Agamaggans Visdom	claude-haiku-5-5
 name	Projection	Projektion	claude-haiku-5-5
 name	Enchant Bracer - Minor Spirit	Fortryl Armbeskytter - Ringe Ånd	claude-haiku-5-5
-name	Lesser Wisdom	Mindre Visdom	claude-haiku-5-5
+name	Lesser Wisdom	Let Visdom	madsvcarlsen
 name	Enchant Cloak - Minor Protection	Fortryl Kappe - Ringe Beskyttelse	claude-haiku-5-5
-name	Enchant Chest - Lesser Intellect	Fortryl Bryststykke - Mindre Intelligens	claude-haiku-5-5
+name	Enchant Chest - Lesser Intellect	Fortryl Bryststykke - Let Intelligens	madsvcarlsen
 name	Minor Agility	Ringe Adræthed	claude-haiku-5-5
 name	Enchant Bracer - Minor Agility	Fortryl Armbeskytter - Ringe Adræthed	claude-haiku-5-5
 name	Minor Strength	Ringe Styrke	claude-haiku-5-5
@@ -12964,7 +12964,7 @@ name	Enchant Bracer - Minor Strength	Fortryl Armskinne - Ringe Styrke	claude-hai
 name	Beastslayer	Bæstbane	claude-haiku-5-5
 name	Enchant Weapon - Minor Beastslayer	Fortryl Våben - Ringe Bæstbane	claude-haiku-5-5
 name	Enchant Weapon - Minor Striking	Fortryl Våben - Ringe Slagkraft	claude-haiku-5-5
-name	Enchant 2H Weapon - Lesser Intellect	Fortryl Tohåndsvåben - Mindre Intelligens	claude-haiku-5-5
+name	Enchant 2H Weapon - Lesser Intellect	Fortryl Tohåndsvåben - Let Intelligens	madsvcarlsen
 name	Runed Silver Rod	Runeristet Sølvstav	claude-haiku-5-5
 name	Thundershock	Tordenchok	claude-haiku-5-5
 name	Rough Bronze Boots	Grove Bronzestøvler	claude-haiku-5-5
@@ -12982,14 +12982,14 @@ name	Swim Speed	Svømmefart	claude-haiku-5-5
 name	Swim Speed Potion	Svømmefartsdrik	claude-haiku-5-5
 name	Fire Damage Bonus	Ildskadebonus	claude-haiku-5-5
 name	Elixir of Fire Power	Ildkraftseliksir	claude-haiku-5-5
-name	Lesser Resistance - Fire	Mindre Ildmodstand	claude-haiku-5-5
-name	Imbue Chest - Lesser Spirit	Indgyd Bryst - Mindre Ånd	claude-haiku-5-5
+name	Lesser Resistance - Fire	Let Ildmodstand	madsvcarlsen
+name	Imbue Chest - Lesser Spirit	Indgyd Bryst - Let Ånd	madsvcarlsen
 name	Imbue Chest - Absorb	Indgyd Bryst - Absorbér	claude-haiku-5-5
 name	Enchant Chest - Stamina	Fortryl Bryst - Udholdenhed	claude-haiku-5-5
-name	Enchant Bracer - Lesser Spirit	Fortryl Armskinne - Mindre Ånd	claude-haiku-5-5
-name	Enchant Cloak - Lesser Fire Resistance	Fortryl Kappe - Mindre Ildmodstand	claude-haiku-5-5
+name	Enchant Bracer - Lesser Spirit	Fortryl Armskinne - Let Ånd	madsvcarlsen
+name	Enchant Cloak - Lesser Fire Resistance	Fortryl Kappe - Let Ildmodstand	madsvcarlsen
 name	Enchant Boots - Minor Stamina	Fortryl Støvler - Ringe Udholdenhed	claude-haiku-5-5
-name	Imbue Cloak - Lesser Protection	Indgyd Kappe - Mindre Beskyttelse	claude-haiku-5-5
+name	Imbue Cloak - Lesser Protection	Indgyd Kappe - Let Beskyttelse	madsvcarlsen
 name	Enchant Boots - Minor Agility	Fortryl Støvler - Ringe Adræthed	claude-haiku-5-5
 name	Gift of Ragnaros	Ragnaros' Gave	claude-haiku-5-5
 name	Stylish Blue Shirt	Stilfuld Blå Skjorte	claude-haiku-5-5
@@ -13607,7 +13607,7 @@ name	 Teach Ornate Mithril Helm	Lær Udsmykket Mithrilhjelm	claude-haiku-5-5
 name	 Teach Ornate Mithril Boots	Lær Udsmykkede Mithrilstøvler	claude-haiku-5-5
 name	 Teach Ornate Mithril Breastplate	Lær Udsmykket Mithrilbrystplade	claude-haiku-5-5
 name	Summon Smithing Hammer	Hidkald Smedehammer	madsvcarlsen
-name	Greater Armor	Større Rustning	claude-haiku-5-5
+name	Greater Armor	Kraftig Rustning	madsvcarlsen
 name	Red Firework for trap	Rødt Fyrværkeri til fælde	claude-haiku-5-5
 name	Teleport to Gnomeregan	Teleportér til Gnomregan	madsvcarlsen
 name	Bly's Band's Escape	Flugten fra Bly's Band	claude-haiku-5-5
@@ -13624,7 +13624,7 @@ name	Opening Chest	Åbner Kiste	claude-haiku-5-5
 name	Join Map Fragments	Sammensæt Kortfragmenter	claude-haiku-5-5
 name	Quest - Blow Pirate Ship	Hverv - Spræng Piratskibet	claude-haiku-5-5
 name	Draught of Water Walking	Drik af Vandgang	claude-haiku-5-5
-name	Greater Mana Potion	Større Manadrik	claude-haiku-5-5
+name	Greater Mana Potion	Kraftig Manadrik	madsvcarlsen
 name	Elixir of Agility	Eliksir af Adræthed	claude-haiku-5-5
 name	Elixir of Defense	Eliksir af Forsvar	claude-haiku-5-5
 name	Oil of Immolation	Olie af Ildebrand	claude-haiku-5-5
@@ -13636,13 +13636,13 @@ name	Philosopher's Stone	De Vises Sten	claude-haiku-5-5
 name	Draught of Detect Undead	Drik af Udødeopdagelse	claude-haiku-5-5
 name	Summon Treasure Hunting Pirate	Hidkald Skattejagende Pirat	madsvcarlsen
 name	Invisibility Potion	Usynlighedsdrik	claude-haiku-5-5
-name	Elixir of Greater Intellect	Eliksir af Større Intelligens	claude-haiku-5-5
-name	Elixir of Greater Agility	Eliksir af Større Adræthed	claude-haiku-5-5
+name	Elixir of Greater Intellect	Eliksir af Kraftig Intelligens	madsvcarlsen
+name	Elixir of Greater Agility	Eliksir af Kraftig Adræthed	madsvcarlsen
 name	Draught of Dream Vision	Drik af Drømmesyn	claude-haiku-5-5
 name	Deadly Toxin IV	Dødbringende Toksin IV	claude-haiku-5-5
 name	Deadly Toxin III	Dødbringende Toksin III	claude-haiku-5-5
 name	Deadly Toxin II	Dødbringende Toksin II	claude-haiku-5-5
-name	Elixir of Greater Strength	Eliksir af Større Styrke	claude-haiku-5-5
+name	Elixir of Greater Strength	Eliksir af Kraftig Styrke	madsvcarlsen
 name	Ghost Dye	Spøgelsesfarve	claude-haiku-5-5
 name	Summon Stormwind City Guard	Hidkald Stormvindvagt	madsvcarlsen
 name	Elixir of Shadow Power	Eliksir af Skyggekraft	claude-haiku-5-5
@@ -13853,29 +13853,29 @@ name	Enchant Gloves - Mining	Fortryl Handsker - Minedrift	claude-haiku-5-5
 name	Enchant Gloves - Herbalism	Fortryl Handsker - Urtebrug	claude-haiku-5-5
 name	Wracking Pains	Pinende Smerter	claude-haiku-5-5
 name	Enchant Gloves - Fishing	Fortryl Handsker - Fiskeri	claude-haiku-5-5
-name	Enchant Bracer - Lesser Intellect	Fortryl Armskinne - Mindre Intelligens	claude-haiku-5-5
+name	Enchant Bracer - Lesser Intellect	Fortryl Armskinne - Let Intelligens	madsvcarlsen
 name	Minor Stats	Ringe Egenskaber	claude-haiku-5-5
-name	Lesser Stats	Mindre Egenskaber	claude-haiku-5-5
+name	Lesser Stats	Lette Egenskaber	madsvcarlsen
 name	Enchant Chest - Minor Stats	Fortryl Bryst - Ringe Egenskaber	claude-haiku-5-5
 name	Scraping	Skrabning	claude-haiku-5-5
-name	Enchant Shield - Lesser Stamina	Fortryl Skjold - Mindre Udholdenhed	claude-haiku-5-5
-name	Greater Mystic Essence	Større Mystikeressens	claude-haiku-5-5
-name	Lesser Mystic Essence	Mindre Mystikeressens	claude-haiku-5-5
+name	Enchant Shield - Lesser Stamina	Fortryl Skjold - Let Udholdenhed	madsvcarlsen
+name	Greater Mystic Essence	Kraftig Mystikeressens	madsvcarlsen
+name	Lesser Mystic Essence	Let Mystikeressens	madsvcarlsen
 name	Enchant Cloak - Defense	Fortryl Kappe - Forsvar	claude-haiku-5-5
-name	Enchant Boots - Lesser Agility	Fortryl Støvler - Mindre Adræthed	claude-haiku-5-5
-name	Enchant Chest - Greater Stamina	Fortryl Bryst - Større Udholdenhed	claude-haiku-5-5
+name	Enchant Boots - Lesser Agility	Fortryl Støvler - Let Adræthed	madsvcarlsen
+name	Enchant Chest - Greater Stamina	Fortryl Bryst - Kraftig Udholdenhed	madsvcarlsen
 name	Enchant Bracer - Spirit	Fortryl Armskinne - Ånd	claude-haiku-5-5
-name	Enchant Boots - Lesser Stamina	Fortryl Støvler - Mindre Udholdenhed	claude-haiku-5-5
-name	Enchant Bracer - Lesser Deflection	Fortryl Armskinne - Mindre Afbøjning	claude-haiku-5-5
+name	Enchant Boots - Lesser Stamina	Fortryl Støvler - Let Udholdenhed	madsvcarlsen
+name	Enchant Bracer - Lesser Deflection	Fortryl Armskinne - Let Afbøjning	madsvcarlsen
 name	Enchant Bracer - Stamina	Fortryl Armskinne - Udholdenhed	claude-haiku-5-5
-name	Lesser Beast Slayer	Mindre Bæstbanemand	madsvcarlsen
-name	Lesser Elemental Slayer	Mindre Elementarbanemand	madsvcarlsen
-name	Enchant Weapon - Lesser Beastslayer	Fortryl Våben - Mindre Bæstdræber	claude-haiku-5-5
-name	Enchant Weapon - Lesser Elemental Slayer	Fortryl Våben - Mindre Elementarbanemand	madsvcarlsen
+name	Lesser Beast Slayer	Let Bæstbanemand	madsvcarlsen
+name	Lesser Elemental Slayer	Let Elementarbanemand	madsvcarlsen
+name	Enchant Weapon - Lesser Beastslayer	Fortryl Våben - Let Bæstdræber	madsvcarlsen
+name	Enchant Weapon - Lesser Elemental Slayer	Fortryl Våben - Let Elementarbanemand	madsvcarlsen
 name	Enchant Cloak - Fire Resistance	Fortryl Kappe - Ildmodstand	claude-haiku-5-5
 name	Enchant Shield - Spirit	Fortryl Skjold - Ånd	claude-haiku-5-5
 name	Enchant Bracer - Strength	Fortryl Armskinne - Styrke	claude-haiku-5-5
-name	Enchant Chest - Greater Intellect	Fortryl Bryst - Større Intelligens	claude-haiku-5-5
+name	Enchant Chest - Greater Intellect	Fortryl Bryst - Kraftig Intelligens	madsvcarlsen
 name	Increased Parry 1	Øget Parering 1	claude-haiku-5-5
 name	Increased Parry 2	Øget Parering 2	claude-haiku-5-5
 name	Increased Parry 3	Øget Parering 3	claude-haiku-5-5
@@ -13883,9 +13883,9 @@ name	Increased Dodge 2	Øget Undvigelse 2	claude-haiku-5-5
 name	Increased Dodge 3	Øget Undvigelse 3	claude-haiku-5-5
 name	Increased Dodge 4	Øget Undvigelse 4	claude-haiku-5-5
 name	Increased Dodge 5	Øget Undvigelse 5	claude-haiku-5-5
-name	Enchant Boots - Lesser Spirit	Fortryl Støvler - Mindre Ånd	claude-haiku-5-5
-name	Enchant Shield - Lesser Block	Fortryl Skjold - Mindre Blokering	claude-haiku-5-5
-name	Lesser Blocking	Mindre Blokering	claude-haiku-5-5
+name	Enchant Boots - Lesser Spirit	Fortryl Støvler - Let Ånd	madsvcarlsen
+name	Enchant Shield - Lesser Block	Fortryl Skjold - Let Blokering	madsvcarlsen
+name	Lesser Blocking	Let Blokering	madsvcarlsen
 name	Dire Growl	Frygtindgydende Knur	claude-haiku-5-5
 name	Enchant Weapon - Striking	Fortryl Våben - Slag	claude-haiku-5-5
 name	Enchant 2H Weapon - Impact	Fortryl Tohåndsvåben - Sammenstød	claude-haiku-5-5
@@ -13894,29 +13894,29 @@ name	Formula: Enchant Gloves - Skinning	Formel: Fortryl Handsker - Pelsfangst	cl
 name	Runed Truesilver Rod	Runeret Sandsølvstav	claude-haiku-5-5
 name	Break Samophlange	Bryd Samoflange	madsvcarlsen
 name	Increased Agility 15	Øget Adræthed 15	claude-haiku-5-5
-name	Greater Nether Essence	Større Nether-essens	claude-haiku-5-5
-name	Lesser Nether Essence	Mindre Nether-essens	claude-haiku-5-5
+name	Greater Nether Essence	Kraftig Nether-essens	madsvcarlsen
+name	Lesser Nether Essence	Let Nether-essens	madsvcarlsen
 name	Blazing Emblem	Flammende Emblem	claude-haiku-5-5
-name	Enchant Cloak - Greater Defense	Fortryl Kappe - Større Forsvar	claude-haiku-5-5
+name	Enchant Cloak - Greater Defense	Fortryl Kappe - Kraftigt Forsvar	madsvcarlsen
 name	Enchant Cloak - Resistance	Fortryl Kappe - Modstand	claude-haiku-5-5
 name	M73 Frag Grenade	M73 Splintgranat	claude-haiku-5-5
 name	Enchant Gloves - Agility	Fortryl Handsker - Adræthed	claude-haiku-5-5
 name	Enchant Shield - Stamina	Fortryl Skjold - Udholdenhed	claude-haiku-5-5
 name	Enchant Bracer - Intellect	Fortryl Armskinne - Intelligens	claude-haiku-5-5
 name	Stats	Egenskaber	claude-haiku-5-5
-name	Greater Spirit	Større Ånd	claude-haiku-5-5
+name	Greater Spirit	Kraftig Ånd	madsvcarlsen
 name	Increase Fire Dam 29	Øg Ildskade 29	claude-haiku-5-5
 name	Increase Frost Dam 29	Øg Frostskade 29	claude-haiku-5-5
 name	Unkillable Off	Ukuelig Fra	claude-haiku-5-5
 name	Enchant Boots - Stamina	Fortryl Støvler - Udholdenhed	claude-haiku-5-5
 name	Advanced Mining	Avanceret Minedrift	claude-haiku-5-5
 name	Advanced Herbalism	Avanceret Urtebrug	claude-haiku-5-5
-name	Lesser Stealth	Mindre Snigen	claude-haiku-5-5
+name	Lesser Stealth	Let Snigen	madsvcarlsen
 name	Enchant Gloves - Advanced Mining	Fortryl Handsker - Avanceret Minedrift	claude-haiku-5-5
-name	Enchant Bracer - Greater Spirit	Fortryl Armskinne - Større Ånd	claude-haiku-5-5
+name	Enchant Bracer - Greater Spirit	Fortryl Armskinne - Kraftig Ånd	madsvcarlsen
 name	Enchant Chest - Superior Stamina	Fortryl Bryst - Overlegen Udholdenhed	claude-haiku-5-5
 name	Enchant Gloves - Advanced Herbalism	Fortryl Handsker - Avanceret Urtebrug	claude-haiku-5-5
-name	Enchant Cloak - Lesser Agility	Fortryl Kappe - Mindre Adræthed	claude-haiku-5-5
+name	Enchant Cloak - Lesser Agility	Fortryl Kappe - Let Adræthed	madsvcarlsen
 name	Withering Poison	Visnende Gift	claude-haiku-5-5
 name	Withering Poison Proc	Visnende Gift Proc	claude-haiku-5-5
 name	Enchant Gloves - Strength	Fortryl Handsker - Styrke	claude-haiku-5-5
@@ -13927,7 +13927,7 @@ name	Fiery Weapon	Flammende Våben	claude-haiku-5-5
 name	Enchant Weapon - Fiery Weapon	Fortryl Våben - Flammende Våben	claude-haiku-5-5
 name	Fire Storm	Ildstorm	claude-haiku-5-5
 name	Seal of Sacrifice	Offerets Segl	claude-haiku-5-5
-name	Enchant Shield - Greater Spirit	Fortryl Skjold - Større Ånd	claude-haiku-5-5
+name	Enchant Shield - Greater Spirit	Fortryl Skjold - Kraftig Ånd	madsvcarlsen
 name	Smite Demon	Hellig Straf mod Dæmon	claude-haiku-5-5
 name	Create Elemental Totem	Skab Elementartotem	claude-haiku-5-5
 name	Force Create Elemental Totem	Tving Skab Elementartotem	claude-haiku-5-5
@@ -13937,14 +13937,14 @@ name	Enchant Chest - Superior Intellect	Fortryl Bryst - Overlegen Intelligens	cl
 name	Artisan Enchanting	Fortryllelsesfagmand	claude-haiku-5-5
 name	Minor Mount Speed	Ringe Ridefart	claude-haiku-5-5
 name	Minor Haste	Ringe Hast	claude-haiku-5-5
-name	Lesser Deflection	Mindre Afbøjning	claude-haiku-5-5
+name	Lesser Deflection	Let Afbøjning	madsvcarlsen
 name	Enchant Bracer - Deflection	Fortryl Armskinne - Afbøjning	claude-haiku-5-5
 name	Enchant Shield - Frost Resistance	Fortryl Skjold - Frostmodstand	claude-haiku-5-5
 name	Enchant Boots - Agility	Fortryl Støvler - Adræthed	claude-haiku-5-5
-name	Enchant Bracer - Greater Strength	Fortryl Armskinne - Større Styrke	claude-haiku-5-5
+name	Enchant Bracer - Greater Strength	Fortryl Armskinne - Kraftig Styrke	madsvcarlsen
 name	Enchant Chest - Stats	Fortryl Bryst - Egenskaber	claude-haiku-5-5
-name	Enchant Weapon - Greater Striking	Fortryl Våben - Større Slag	claude-haiku-5-5
-name	Enchant Bracer - Greater Stamina	Fortryl Armskinne - Større Udholdenhed	claude-haiku-5-5
+name	Enchant Weapon - Greater Striking	Fortryl Våben - Kraftigt Slag	madsvcarlsen
+name	Enchant Bracer - Greater Stamina	Fortryl Armskinne - Kraftig Udholdenhed	madsvcarlsen
 name	Enchant Gloves - Riding Skill	Fortryl Handsker - Ridefærdighed	claude-haiku-5-5
 name	Enchant Gloves - Minor Haste	Fortryl Handsker - Ringe Hast	claude-haiku-5-5
 name	Create Krom'zar's Banner	Skab Krom'zars Banner	claude-haiku-5-5
@@ -13982,7 +13982,7 @@ name	Capture Grark	Fang Grark	claude-haiku-5-5
 name	Summon Enraged Felbat	Hidkald Rasende Fælflagermus	madsvcarlsen
 name	Increase Spell Dam 19	Øg Trolddomsskade 19	claude-haiku-5-5
 name	Fling Torch	Fakkelkast	claude-haiku-5-5
-name	Lesser Magic Wand	Mindre Magisk Tryllestav	claude-haiku-5-5
+name	Lesser Magic Wand	Let Magisk Tryllestav	madsvcarlsen
 name	Summon Enraged Wyvern	Hidkald Rasende Vingedrage	madsvcarlsen
 name	Summon Enraged Gryphon	Hidkald Rasende Grif	madsvcarlsen
 name	Summon Enraged Hippogryph	Hidkald Rasende Hippogryf	madsvcarlsen
@@ -14328,8 +14328,8 @@ name	Increase Spell Dam 20	Øg Trolddomsskade 20	claude-haiku-5-5
 name	Increased Armor 200	Øget Rustning 200	claude-haiku-5-5
 name	Copy of Release Rageclaw	Kopi af Frigiv Rageclaw	claude-haiku-5-5
 name	Bloodpetal Zapper	Blodblomsterskyder	madsvcarlsen
-name	Greater Magic Wand	Større Magisk Tryllestav	claude-haiku-5-5
-name	Lesser Mystic Wand	Mindre Mystisk Tryllestav	claude-haiku-5-5
+name	Greater Magic Wand	Kraftig Magisk Tryllestav	madsvcarlsen
+name	Lesser Mystic Wand	Let Mystisk Tryllestav	madsvcarlsen
 name	Dark Iron Drunk Mug	Mørkjern-fuldkrus	claude-haiku-5-5
 name	Throw Dark Iron Ale	Kast Mørkjern-øl	claude-haiku-5-5
 name	Empathy	Empati	claude-haiku-5-5
@@ -14464,7 +14464,7 @@ text	Teaches Nullify Disease (Rank 1).	Lærer Annuller Sygdom (Rang 1).	claude-h
 text	Immune to Poison.	Immun over for Gift.	claude-haiku-5-5
 text	Mana drain, {1} points every 5 seconds.	Manadræn, {1} point hvert 5. sek.	claude-haiku-5-5
 text	Teaches Holy Smite (Rank 2).	Lærer Hellig Straf (Rang 2).	claude-haiku-5-5
-text	Teaches Lesser Heal (Rank 2).	Lærer Mindre Helbredelse (Rang 2).	claude-haiku-5-5
+text	Teaches Lesser Heal (Rank 2).	Lærer Let Helbredelse (Rang 2).	madsvcarlsen
 text	Teaches Dispel Magic (Rank 1).	Lærer Fordriv Magi (Rang 1).	claude-haiku-5-5
 text	Teaches Shadow Word: Pain (Rank 2).	Lærer Skyggeord: Smerte (Rang 2).	claude-haiku-5-5
 text	Teaches Prayer of Healing (Rank 1).	Lærer Bøn om Helbredelse (Rang 1).	claude-haiku-5-5
@@ -14610,7 +14610,7 @@ text	Tosses mud into an enemy's eyes, reducing its chance to hit by {1}% for {2}
 text	Gives the caster {1}% chance to reflect spells for {2}. at the cost of rendering it unable to move or cast spells.	Giver besværgeren {1}% chance for at kaste trolddomme tilbage i {2}, men besværgeren kan ikke bevæge sig eller kaste trolddomme.	claude-haiku-5-5
 text	{1}% chance to reflect spells.\nCannot move or cast spells.	{1}% chance for at kaste trolddomme tilbage.\nKan ikke bevæge sig eller kaste trolddomme.	claude-haiku-5-5
 text	Creates a Soul Gem	Skaber en Sjæleædelsten.	claude-haiku-5-5
-text	Lesser Invisibility	Mindre Usynlighed	claude-haiku-5-5
+text	Lesser Invisibility	Let Usynlighed	madsvcarlsen
 text	Throws a Syndicate Bomb.	Kaster en Syndikatbombe.	claude-haiku-5-5
 text	Teaches Demon Breath.	Lærer Dæmonånde.	claude-haiku-5-5
 text	Allows a leatherworker to make high quality leather armors, up to a maximum potential skill of 225.	Giver en læderarbejder mulighed for at lave læderrustninger af høj kvalitet med en maksimal potentiel færdighed på 225.	claude-haiku-5-5
@@ -14864,7 +14864,7 @@ text	Creates a Tiny Bronze Key that is a reagent for mage unlocking spells.	Skab
 text	Creates a Tiny Iron Key that is a reagent for mage unlocking spells.	Skaber en Tiny Iron Key, som er en reagens til magikeres oplåsningstrolddomme.	claude-haiku-5-5
 text	Increases the Physical damage dealt by nearby party members by {1} for {2}.	Øger den fysiske skade, som nærliggende gruppemedlemmer gør, med {1} i {2}.	claude-haiku-5-5
 text	Create the reagent for the Blind ability.	Skaber reagensen til evnen Blænd.	claude-haiku-5-5
-text	Detecting Lesser Invisiblity.	Registrerer Mindre Usynlighed.	claude-haiku-5-5
+text	Detecting Lesser Invisiblity.	Registrerer Let Usynlighed.	madsvcarlsen
 text	Immune to poison.	Immun over for gift.	claude-haiku-5-5
 text	A razor edge increases your damage with this weapon by 2.	En skarp kant øger skaden fra dette våben med 2.	claude-haiku-5-5
 text	A razor edge increases your damage with this weapon by 3.	En skarp kant øger skaden fra dette våben med 3.	claude-haiku-5-5
@@ -15673,7 +15673,7 @@ text	Hurls boulders at nearby enemies, inflicting Physical damage.	Kaster klippe
 text	Causes {1} arcane damage to any creature that strikes a nearby minion.	Påfører enhver skabning, der rammer en tjener i nærheden, {1} arkanskade.	claude-haiku-5-5
 text	Dispels magic on nearbv targets, removing {1} harmful spells from allies.	Fordriver magi fra mål i nærheden og fjerner {1} skadelige trolddomme fra allierede.	claude-haiku-5-5
 text	Your Arcane Intellect provides +{1} more Intellect than normal.	Din Arkanintelligens giver +{1} mere intelligens end normalt.	claude-haiku-5-5
-text	{1}% chance your next Smite after casting Greater Heal requires {2} less mana to cast.	{1}% chance for, at din næste Hellig Straf efter Større Helbredelse koster {2} mindre mana at kaste.	claude-haiku-5-5
+text	{1}% chance your next Smite after casting Greater Heal requires {2} less mana to cast.	{1}% chance for, at din næste Hellig Straf efter Kraftig Helbredelse koster {2} mindre mana at kaste.	madsvcarlsen
 text	Your next Smite requires less mana.	Din næste Hellig Straf kræver mindre mana.	claude-haiku-5-5
 text	Your Power Word: Fortitude provides +{1} more Stamina than normal.	Dit Kraftord: Robusthed giver +{1} mere udholdenhed end normalt.	claude-haiku-5-5
 text	Instills awe and wonder amongst worshippers of Ragnaros.	Vækker ærefrygt og forundring blandt Ragnaros' tilbedere.	claude-haiku-5-5
@@ -15740,7 +15740,7 @@ text	Lashes an enemy, inflicting Shadow damage.	Pisker en fjende og påfører Sk
 text	Lightning Shield	Lynskjold	claude-haiku-5-5
 text	{1}% chance after casting Arcane Missiles, Fireball, or Frostbolt that your next spell with a casting time under 10 seconds cast instantly.	Efter at have kastet Arkanmissiler, Ildkugle eller Frostbolt er der {1}% chance for, at din næste trolddom med en kastetid under 10 sek. kastes straks.	claude-haiku-5-5
 text	Your next spell casts instantly.	Din næste trolddom kastes straks.	claude-haiku-5-5
-text	Your Greater Heals now have a heal over time component equivalent to a rank 5 Renew.	Dine Større Helbredelser har nu også en helbredelse over tid, svarende til Forny rang 5.	claude-haiku-5-5
+text	Your Greater Heals now have a heal over time component equivalent to a rank 5 Renew.	Dine Kraftige Helbredelser har nu også en helbredelse over tid, svarende til Forny rang 5.	madsvcarlsen
 text	Summons a Testing Totem with {1} health at your feet for {2} that rapidly attacks an enemy within {3} yards for {4} Fire damage.	Hidkalder en Testing Totem med {1} liv ved dine fødder i {2}, der hurtigt angriber en fjende inden for {3} meter og gør {4} Ildskade.	madsvcarlsen
 text	Movement speed reduced by {1}%.\nTime between attacks increased by {2}%.\nCasting speed reduced by {3}%.	Bevægelsesfart reduceret med {1}%.\nTid mellem angreb øget med {2}%.\nKastehastighed reduceret med {3}%.	claude-haiku-5-5
 text	Resurrect the target player with {1}% health and mana.  Can be used while dead.	Genopliver den valgte spiller med {1}% liv og mana. Kan bruges, mens du er død.	claude-haiku-5-5
@@ -15844,7 +15844,7 @@ text	Increases parry by {1}%.	Øger parering med {1}%.	claude-haiku-5-5
 text	{1}% chance to parry the next attack after a block.	{1}% chance for at parere det næste angreb efter en blokering.	claude-haiku-5-5
 text	Increases the radius of Arcane Explosion, Flamestrike, and Blizzard by {1}%.	Øger radius for Arkaneksplosion, Flammeslag og Snestorm med {1}%.	claude-haiku-5-5
 text	Increases your chance of a critical hit with Prayer of Healing by {1}%.	Øger din chance for et kritisk slag med Bøn om Helbredelse med {1}%.	claude-haiku-5-5
-text	When you cast a Healing Wave or Lesser Healing Wave, there is a 25% chance the target also receives a free Lightning Shield that causes {1} Nature damage to attacker on hit.	Når du kaster Helbredende Bølge eller Mindre Helbredende Bølge, er der 25% chance for, at målet også får et gratis Lynskjold, der gør {1} Naturskade til angriberen ved træf.	claude-haiku-5-5
+text	When you cast a Healing Wave or Lesser Healing Wave, there is a 25% chance the target also receives a free Lightning Shield that causes {1} Nature damage to attacker on hit.	Når du kaster Helbredende Bølge eller Let Helbredende Bølge, er der 25% chance for, at målet også får et gratis Lynskjold, der gør {1} Naturskade til angriberen ved træf.	madsvcarlsen
 text	Causes {1} Nature damage to attacker on hit.  {2} charges.	Gør {1} Naturskade til angriberen ved træf.  {2} ladninger.	claude-haiku-5-5
 text	Mana cost of Shadow spells reduced by {1}%.	Sænker manaprisen for Skyggetrolddomme med {1}%.	claude-haiku-5-5
 text	Health or Mana gained from Drain Life and Drain Mana increased by {1}%.	Liv eller mana, du får fra Dræn Liv og Dræn Mana, øges med {1}%.	claude-haiku-5-5
@@ -15857,7 +15857,7 @@ text	Increases the attack power granted by Battle Shout by {1}.	Øger den angreb
 text	Increases the chance of triggering a Judgement of Light heal by {1}%.	Øger chancen for at udløse en helbredelse fra Lysets Dom med {1}%.	claude-haiku-5-5
 text	Increases the radius of a Paladin's auras by {1}.	Øger radius for en Paladins auraer med {1}.	claude-haiku-5-5
 text	Increases the damage of Multi-shot and Volley by {1}%.	Øger skaden fra Multiskud og Salve med {1}%.	claude-haiku-5-5
-text	After casting your Healing Wave or Lesser Healing Wave spell, gives you a 25% chance to gain Mana equal to 35% of the base cost of the spell.	Efter du har kastet Helbredende Bølge eller Mindre Helbredende Bølge, giver det dig 25% chance for at få mana svarende til 35% af trolddommens grundlæggende manapris.	claude-haiku-5-5
+text	After casting your Healing Wave or Lesser Healing Wave spell, gives you a 25% chance to gain Mana equal to 35% of the base cost of the spell.	Efter du har kastet Helbredende Bølge eller Let Helbredende Bølge, giver det dig 25% chance for at få mana svarende til 35% af trolddommens grundlæggende manapris.	madsvcarlsen
 text	Your Healing Wave will now jump to additional nearby targets. Each jump reduces the effectiveness of the heal by 80%, and the spell will jump to up to two additional targets.	Din Helbredende Bølge springer nu til yderligere nærliggende mål. Hvert spring reducerer helbredelsens effektivitet med 80%, og trolddommen springer til op til to ekstra mål.	claude-haiku-5-5
 text	You have a chance whenever you deal ranged damage to apply an Expose Weakness effect to the target. Expose Weakness increases the Ranged Attack Power of all attackers against that target by {1} for {2}.	Når du gør skade med skydevåben, har du en chance for at give målet effekten Svaghedsafsløring. Svaghedsafsløring øger skydekraften for alle angribere mod målet med {1} i {2}.	claude-haiku-5-5
 text	Heals {1} damage per second.	Helbreder {1} skade pr. sek.	claude-haiku-5-5
@@ -15942,7 +15942,7 @@ text	Reduces the casting time of your Flamestrike spell by {1} sec.	Reducerer ka
 text	Healing Touch casting time decreased by {1}%.\nHealing spell mana cost reduced by {2}%.	Kastetiden for Helbredende Berøring er sænket med {1}%.\nManaprisen for helbredelsestrolddomme er sænket med {2}%.	claude-haiku-5-5
 text	Destruction spell critical hit chance increased by {1}%.	Chancen for et kritisk slag med Destruktionstrolddomme er øget med {1}%.	claude-haiku-5-5
 text	Arcane spell critical hit chance increased by {1}%.\nArcane spell critical hit damage increased by {2}%.	Chancen for et kritisk slag med arkantrolddomme er øget med {1}%.\nSkaden fra kritiske slag med arkantrolddomme er øget med {2}%.	claude-haiku-5-5
-text	Greater Heal casting time decreased by {1}%.\nHealing spell mana cost reduced by {2}%.	Kastetiden for Større Helbredelse er sænket med {1}%.\nManaprisen for helbredelsestrolddomme er sænket med {2}%.	claude-haiku-5-5
+text	Greater Heal casting time decreased by {1}%.\nHealing spell mana cost reduced by {2}%.	Kastetiden for Kraftig Helbredelse er sænket med {1}%.\nManaprisen for helbredelsestrolddomme er sænket med {2}%.	madsvcarlsen
 text	Chance to fall down.\nChance to drop melee weapon in combat.	Chance for at falde omkuld.\nChance for at tabe nærkampsvåbnet i kamp.	claude-haiku-5-5
 text	{1} mana burned every {2} sec.\nCannot cast spells.	Brænder {1} mana af hvert {2} sek.\nKan ikke kaste trolddomme.	claude-haiku-5-5
 text	Skeleton Costume.	Skeletkostume.	claude-haiku-5-5
@@ -16025,7 +16025,7 @@ text	Teaches Backstab (Rank 9).	Lærer Rygstik (Rang 9).	claude-haiku-5-5
 text	Teaches Deadly Poison (Rank 5).	Lærer Dødbringende Gift (Rang 5).	claude-haiku-5-5
 text	Teaches Feint (Rank 5).	Lærer Finte (Rang 5).	claude-haiku-5-5
 text	Teaches Arcane Missiles (Rank 8).	Lærer Arkanmissiler (Rang 8).	claude-haiku-5-5
-text	Teaches Greater Heal (Rank 5).	Lærer Større Helbredelse (Rang 5).	claude-haiku-5-5
+text	Teaches Greater Heal (Rank 5).	Lærer Kraftig Helbredelse (Rang 5).	madsvcarlsen
 text	Deals {1} damage every {2} sec.\nSlows movement by {3}%.	Gør {1} skade hver {2} sek.\nSænker bevægelsesfarten med {3}%.	claude-haiku-5-5
 text	Restores {1}% of your health and mana per second.  Mmmm... fruitcake...	Gendanner {1}% af dit liv og din mana pr. sek.  Mmmm... frugtkage...	claude-haiku-5-5
 text	Increase your reputation permanently with the Brood of Nozdormu.	Øger dit omdømme permanent hos Nozdormus Brut.	claude-haiku-5-5
@@ -16242,7 +16242,7 @@ text	All attributes reduced by {1}%.\nDeals {2} nature damage every {3} sec.	All
 text	Each spell you cast can trigger an Epiphany, increasing your mana regeneration by {1} for {2}.	Hver trolddom, du kaster, kan udløse en Åbenbaring, der øger din manaregenerering med {1} i {2}.	claude-haiku-5-5
 text	Reduces the mana cost of your Renew spell by {1}%.	Sænker manaprisen for din trolddom Forny med {1}%.	claude-haiku-5-5
 text	Reduces the threat from your healing spells.	Sænker truslen fra dine helbredende trolddomme.	claude-haiku-5-5
-text	On Greater Heal critical hits, your target will gain Armor of Faith, absorbing up to {1} damage.	Ved kritisk slag med Større Helbredelse får dit mål Troens Rustning, der opsuger op til {1} skade.	claude-haiku-5-5
+text	On Greater Heal critical hits, your target will gain Armor of Faith, absorbing up to {1} damage.	Ved kritisk slag med Kraftig Helbredelse får dit mål Troens Rustning, der opsuger op til {1} skade.	madsvcarlsen
 text	Absorbs {1} damage.  Lasts {2}.  While the shield holds, spellcasting will not be interrupted by damage.	Opsuger {1} skade.  Varer {2}.  Mens skjoldet holder, bliver trolddomme ikke afbrudt af skade.	claude-haiku-5-5
 text	Reduces the threat from your Backstab, Sinister Strike, Hemorrhage, and Eviscerate abilities.	Sænker truslen fra dine evner Rygstik, Lumsk Slag, Blodstyrtning og Spræt Op.	claude-haiku-5-5
 text	Your Backstab, Sinister Strike, and Hemorrhage critical hits cause you to regain {1} energy.	Kritiske slag med dine evner Rygstik, Lumsk Slag og Blodstyrtning gendanner {1} energi.	claude-haiku-5-5
@@ -16253,7 +16253,7 @@ text	Critical strike chance of your next Sinister Strike, Backstab, or Hemorrhag
 text	Your normal melee swings have a chance to Invigorate you, healing you for {1}.	Dine normale nærkampsangreb har en chance for at vitalisere dig og helbreder dig for {1}.	claude-haiku-5-5
 text	Reduces the mana cost of your totem spells by {1}%.	Sænker manaprisen for dine totemtrolddomme med {1}%.	claude-haiku-5-5
 text	Your Lightning Shield spell also grants you {1} mana per 5 sec. while active.	Din trolddom Lynskjold giver dig også {1} mana pr. 5 sek., mens den er aktiv.	claude-haiku-5-5
-text	Your Healing Wave and Lesser Healing Wave spells have a chance to imbue your target with Totemic Power.	Dine trolddomme Helbredende Bølge og Mindre Helbredende Bølge har en chance for at fylde dit mål med Totemisk Kraft.	claude-haiku-5-5
+text	Your Healing Wave and Lesser Healing Wave spells have a chance to imbue your target with Totemic Power.	Dine trolddomme Helbredende Bølge og Let Helbredende Bølge har en chance for at fylde dit mål med Totemisk Kraft.	madsvcarlsen
 text	Increases damage caused by your Corruption by {1}%.	Øger skaden fra din Fordærvelse med {1}%.	claude-haiku-5-5
 text	Reduces health cost of your Life Tap by {1}%.	Sænker livsprisen for din Livsaftapning med {1}%.	claude-haiku-5-5
 text	Your Shadow Bolts now have a chance to heal you for {1}.	Dine Skyggebolte har nu en chance for at helbrede dig for {1}.	claude-haiku-5-5
@@ -16511,8 +16511,8 @@ text	Each time your Drain Life, Drain Soul, or Shadowbolt spell deals damage, yo
 text	Increases the critical strike chance of all attacks for you and your summoned Demon by {1}% while the Demon is active.	Øger chancen for kritisk slag for alle angreb for dig og din hidkaldte dæmon med {1}%, mens dæmonen er aktiv.	madsvcarlsen
 text	Choke your enemy with a surge of Shadowy energy that deals {1} damage, interrupts spellcasting, and prevents any spell in that school from being cast for {2}.	Kvæler din fjende med en bølge af skyggeenergi, der gør {1} skade, afbryder trolddomskastning og forhindrer, at nogen trolddom i den skole kan kastes i {2}.	claude-haiku-5-5
 text	Leap through the air and slam down on all enemies within {1} yards of the target area, causing {2} Shadow damage and Stunning them for {3}.	Springer gennem luften og smadrer ned over alle fjender inden for {1} meter fra målområdet, gør {2} Skyggeskade og bedøver dem i {3}.	claude-haiku-5-5
-text	Cast time of next Lesser Heal, Heal, Greater Heal, or Prayer of Healing reduced by {1}%.	Kastetiden for din næste Mindre Helbredelse, Helbredelse, Større Helbredelse eller Bøn om Helbredelse sænkes med {1}%.	claude-haiku-5-5
-text	Healing with Flash Heal reduces the cast time of your next Lesser Heal, Heal, Greater Heal, or Prayer of Healing by {1}% for {2}, stacking up to {3} times.	Når du helbreder med Lynhelbredelse, sænkes kastetiden for din næste Mindre Helbredelse, Helbredelse, Større Helbredelse eller Bøn om Helbredelse med {1}% i {2}, og stables op til {3} gange.	claude-haiku-5-5
+text	Cast time of next Lesser Heal, Heal, Greater Heal, or Prayer of Healing reduced by {1}%.	Kastetiden for din næste Let Helbredelse, Helbredelse, Kraftig Helbredelse eller Bøn om Helbredelse sænkes med {1}%.	madsvcarlsen
+text	Healing with Flash Heal reduces the cast time of your next Lesser Heal, Heal, Greater Heal, or Prayer of Healing by {1}% for {2}, stacking up to {3} times.	Når du helbreder med Lynhelbredelse, sænkes kastetiden for din næste Let Helbredelse, Helbredelse, Kraftig Helbredelse eller Bøn om Helbredelse med {1}% i {2}, og stables op til {3} gange.	madsvcarlsen
 text	Mind Blast, Mind Spike, and Mind Flay refresh the duration of your one of your Shadow Word: Pain, Void Plague, or Vampiric Touch abilities on the target back to its maximum duration. The ability with the shortest remaining duration will always be the one refreshed.	Sindsstød, Sindspig og Sindsflåning fornyer varigheden af en af dine evner Skyggeord: Smerte, Tomrumspest eller Vampyrisk Berøring på målet til dens maksimale varighed. Den evne med kortest resterende varighed fornys altid.	claude-haiku-5-5
 text	Killing an enemy worth experience or Honor generates {1} Rage.\n	At dræbe en fjende, der giver erfaring eller ære, giver {1} Raseri.\n	claude-haiku-5-5
 text	Heroic Strike, Bloodthirst, and Whirlwind have a {1}% chance to make your next Slam within {2} instant, strike with both melee weapons, and cost no Rage.\n	Heltemodigt Slag, Blodtørst og Hvirvelvind har en chance på {1}% for, at din næste Smadder inden for {2} bliver øjeblikkelig, rammer med begge nærkampsvåben og ikke koster Raseri.\n	claude-haiku-5-5
@@ -16557,7 +16557,7 @@ text	Critical strike chance with Shot abilities increased by {1}%.	Chancen for K
 text	Each time you place a trap, your next Shot (except Scatter Shot) ability within {1} costs no mana and does not incur a cooldown.	Hver gang du placerer en fælde, koster dit næste Skud (undtagen Spredningsskud) inden for {1} ingen mana og har ingen nedkøling.	claude-haiku-5-5
 text	Next Shot ability costs no mana and incurs no cooldown.	Næste Skud koster ingen mana og har ingen nedkøling.	claude-haiku-5-5
 text	Increases your chance to dodge by {1}% and your pet's chance to dodge by {2}%. In addition, reduces the cooldown of your Flanking Strike ability by {3}%.	Øger din chance for undvigelse med {1}% og dit kæledyrs chance for undvigelse med {2}%. Derudover reduceres nedkølingen for dit Flankeslag med {3}%.	claude-haiku-5-5
-text	Lesser Heal, Heal, Greater Heal, and Flash Heal reduce the remaining duration of Weakened Soul on targets they heal by {1} sec. In addition, targets of your Power Word: Shield will gain Rage from taking damage despite the damage being absorbed, and Righteous Fury will trigger from damage absorbed by your Power Word: Shield as if it were a heal.	Mindre Helbredelse, Helbredelse, Større Helbredelse og Lynhelbredelse reducerer den resterende varighed af Svækket Sjæl på de mål, de helbreder, med {1} sek. Derudover får mål for dit Kraftord: Skjold Raseri, når de tager skade, selv om skaden absorberes, og Retskaffen Furie udløses af skade, som dit Kraftord: Skjold absorberer, som om det var en helbredelse.	claude-haiku-5-5
+text	Lesser Heal, Heal, Greater Heal, and Flash Heal reduce the remaining duration of Weakened Soul on targets they heal by {1} sec. In addition, targets of your Power Word: Shield will gain Rage from taking damage despite the damage being absorbed, and Righteous Fury will trigger from damage absorbed by your Power Word: Shield as if it were a heal.	Let Helbredelse, Helbredelse, Kraftig Helbredelse og Lynhelbredelse reducerer den resterende varighed af Svækket Sjæl på de mål, de helbreder, med {1} sek. Derudover får mål for dit Kraftord: Skjold Raseri, når de tager skade, selv om skaden absorberes, og Retskaffen Furie udløses af skade, som dit Kraftord: Skjold absorberer, som om det var en helbredelse.	madsvcarlsen
 text	Your Ghost Wolf ability can now be used indoors, and reduces all damage you take by {1}% while active.	Din Spøgelsesulv kan nu bruges indendørs, og den reducerer al modtaget skade med {1}%, mens den er aktiv.	claude-haiku-5-5
 text	Increases the damage done by your Hurricane by {1}%, it no longer has a cooldown, and its mana cost is reduced by {2}%.	Øger skaden fra din Orkan med {1}%, den har ikke længere nedkøling, og dens manaomkostning reduceres med {2}%.	claude-haiku-5-5
 text	Striking a target with Lacerate, Swipe, or Maul has a {1}% chance to reset the cooldown on Mangle (Bear) and grant {2}  Rage. Striking a target with Mangle (Cat) or Shred has a {3}% chance to reset the cooldown on Tiger's Fury.	Når du rammer et mål med Flæng, Fejeslag eller Lemlæst, har du {1}% chance for at nulstille nedkølingen af Rådbræk (Bjørn) og få {2} Raseri. Når du rammer et mål med Rådbræk (Kat) eller Flænsning, har du {3}% chance for at nulstille nedkølingen af Tigerens Furie.	claude-haiku-5-5
@@ -16626,8 +16626,8 @@ text	Increases your block value by {1}% and modifies your Redoubt talent. Redoub
 text	Your critical hits with Shot and Strike abilities and with Mongoose Bite cause your pet's next 2 special attacks to critically hit.	Dine kritiske slag med evnerne Skud og Slag samt med Mangustbid får dit kæledyrs næste 2 specialangreb til at ramme kritisk.	claude-haiku-5-5
 text	Targets hit by your Multi-Shot are also afflicted by your Serpent Sting for {1}.	Mål, som rammes af dit Multiskud, bliver også påført din Slangebrod i {1}.	claude-haiku-5-5
 text	This unit has recently plundered the Gurubashi Arena chest and cannot claim its spoils again for a time.	Denne enhed har for nylig plyndret Gurubashi-arenaens kiste og kan ikke kræve dens bytte igen i et stykke tid.	claude-haiku-5-5
-text	When you critically heal with your Healing Wave or Lesser Healing Wave you summon an Ancestral spirit to aid you, instantly healing the lowest percentage health party member within 40 yards for {1}% of the amount healed.	Når du udfører en kritisk helbredelse med din Helbredende Bølge eller Mindre Helbredende Bølge, kalder du Forfædrenes Ånd til hjælp. Den heler straks det gruppemedlem med lavest procentvis liv inden for 40 meter for {1}% af den helbredte mængde.	claude-haiku-5-5
-text	When you critically heal with your Healing Wave or Lesser Healing Wave, you summon an Ancestral spirit to aid you, instantly healing the lowest percentage health friendly party or raid target within 40 yards.	Når du udfører en kritisk helbredelse med din Helbredende Bølge eller Mindre Helbredende Bølge, kalder du Forfædrenes Ånd til hjælp, som straks heler det venlige gruppe- eller togtmål med lavest procentvis liv inden for 40 meter.	claude-haiku-5-5
+text	When you critically heal with your Healing Wave or Lesser Healing Wave you summon an Ancestral spirit to aid you, instantly healing the lowest percentage health party member within 40 yards for {1}% of the amount healed.	Når du udfører en kritisk helbredelse med din Helbredende Bølge eller Let Helbredende Bølge, kalder du Forfædrenes Ånd til hjælp. Den heler straks det gruppemedlem med lavest procentvis liv inden for 40 meter for {1}% af den helbredte mængde.	madsvcarlsen
+text	When you critically heal with your Healing Wave or Lesser Healing Wave, you summon an Ancestral spirit to aid you, instantly healing the lowest percentage health friendly party or raid target within 40 yards.	Når du udfører en kritisk helbredelse med din Helbredende Bølge eller Let Helbredende Bølge, kalder du Forfædrenes Ånd til hjælp, som straks heler det venlige gruppe- eller togtmål med lavest procentvis liv inden for 40 meter.	madsvcarlsen
 text	Will redirect one melee or ranged attack to the Decoy Totem.	Leder ét nærkamps- eller fjernangreb over til Lokketotemet.	claude-haiku-5-5
 text	Something within you now hungers for Gnoll blood and vengeance...	Noget i dig sulter nu efter gnolblod og hævn...	madsvcarlsen
 text	Wendigo are known for filth, and this one is very greasy.	Wendigoer er kendt for snavs, og denne her er meget fedtet.	claude-haiku-5-5
@@ -16747,8 +16747,8 @@ text	Summons a void zone in the target area that deals {1} Shadow damage to enem
 text	Dealing {1} Shadow damage to enemies within the void zone every second.	Påfører fjender inde i tomrumszonen {1} Skyggeskade hvert sekund.	claude-haiku-5-5
 text	Within a Priest's Void Zone.	Inde i en præsts tomrumszone.	claude-haiku-5-5
 text	Knockbacks are more effective on you!	Tilbagestød er mere effektive mod dig!	claude-haiku-5-5
-text	Reduces the cast time of Healing Wave by {1}%, reduces the cast time of Chain Heal by {2}%, and increases the critical strike chance of Lesser Healing Wave by {3}%.	Reducerer kastetiden for Helbredende Bølge med {1}%, reducerer kastetiden for Kædehelbredelse med {2}% og øger chancen for kritisk slag med Mindre Helbredende Bølge med {3}%.	claude-haiku-5-5
-text	When you cast Chain Heal or Riptide you gain {1} charges of Tidal Waves, which reduces the cast time of your Healing Wave by {2}%, reduces the cast time of your Chain Heal by {3}%, and increases the critical effect chance of your Lesser Healing Wave by {4}%.	Når du kaster Kædehelbredelse eller Returstrøm, får du {1} ladninger af Tidevandsbølger, som reducerer kastetiden for din Helbredende Bølge med {2}%, reducerer kastetiden for din Kædehelbredelse med {3}% og øger chancen for kritisk effekt med din Mindre Helbredende Bølge med {4}%.	claude-haiku-5-5
+text	Reduces the cast time of Healing Wave by {1}%, reduces the cast time of Chain Heal by {2}%, and increases the critical strike chance of Lesser Healing Wave by {3}%.	Reducerer kastetiden for Helbredende Bølge med {1}%, reducerer kastetiden for Kædehelbredelse med {2}% og øger chancen for kritisk slag med Let Helbredende Bølge med {3}%.	madsvcarlsen
+text	When you cast Chain Heal or Riptide you gain {1} charges of Tidal Waves, which reduces the cast time of your Healing Wave by {2}%, reduces the cast time of your Chain Heal by {3}%, and increases the critical effect chance of your Lesser Healing Wave by {4}%.	Når du kaster Kædehelbredelse eller Returstrøm, får du {1} ladninger af Tidevandsbølger, som reducerer kastetiden for din Helbredende Bølge med {2}%, reducerer kastetiden for din Kædehelbredelse med {3}% og øger chancen for kritisk effekt med din Let Helbredende Bølge med {4}%.	madsvcarlsen
 text	Lightning Bolt and Chain Lightning have a {1}% chance to add an additional charge to your active Lightning Shield, up to a maximum of {2} Charges.\n\nEarth Shock now releases all Lightning Shield charges above {3}, dealing their damage to the target, and energizing you for {4}% of your maximum mana per charge released.	Lynbolt og Kædelyn har en chance på {1}% for at tilføje en ekstra ladning til dit aktive Lynskjold, op til højst {2} ladninger.\n\nJordchok frigiver nu alle ladninger af Lynskjold over {3} og påfører målet deres skade og giver dig energi svarende til {4}% af din maksimale mana pr. frigivet ladning.	claude-haiku-5-5
 text	Fire and Frost spell damage done reduced by {1}% and unable to cast Ice Block.	Skade fra ild- og frosttrolddomme, du påfører, reduceres med {1}%, og du kan ikke kaste Isblok.	claude-haiku-5-5
 text	Your Lightning Shield now has {1} charges, and your melee attacks have a {2}% chance ({3}% chance while dual-wielding) to trigger one of those charges, immediately damaging your target.	Dit Lynskjold har nu {1} ladninger, og dine nærkampsangreb har en chance på {2}% ({3}% når du bruger to våben) for at udløse en af ladningerne, der straks skader dit mål.	claude-haiku-5-5
@@ -17125,7 +17125,7 @@ text	Your Judgement of Light and Judgement of Wisdom also grant the effects of J
 text	Your Seal of Command, Seal of Righteousness, Seal of Martyrdom, and Sunlight deal {1}% less damage, but now persist for {2} seconds after you cast another Seal, or until you cast a third Seal. Your Judgements can now trigger multiple Seals if active.	Befalingens Segl, Retskaffenhedens Segl, Martyriets Segl og Sollys forårsager {1}% mindre skade, men vedbliver i {2} sek. efter, at du kaster et andet Segl, eller indtil du kaster et tredje Segl. Dine Domme kan nu udløse flere Segl, hvis de er aktive.	claude-haiku-5-5
 text	Heal for {1} when you Block. Can only heal once every few seconds.	Helbreder dig med {1} liv, når du blokerer. Kan kun helbrede én gang hvert par sekund.	claude-haiku-5-5
 text	Holy Shield no longer has charges and instead always lasts its full duration. In addition, its damage is increased by {1}% of your shield block value.	Helligt Skjold har ikke længere anvendelser, men varer altid hele sin varighed. Derudover øges dets skade med {1}% af din skjolds blokeringsværdi.	claude-haiku-5-5
-text	-{1} sec to the casting time of Flash Heal and -{2} sec to the casting time of Greater Heal.	-{1} sek. på kastetiden for Lynhelbredelse og -{2} sek. på kastetiden for Større Helbredelse.	claude-haiku-5-5
+text	-{1} sec to the casting time of Flash Heal and -{2} sec to the casting time of Greater Heal.	-{1} sek. på kastetiden for Lynhelbredelse og -{2} sek. på kastetiden for Kraftig Helbredelse.	madsvcarlsen
 text	Increases your critical strike chance with Prayer of Healing and Circle of Healing by {1}%.	Øger din chance for kritisk slag med Bøn om Helbredelse og Helbredelsens Cirkel med {1}%.	claude-haiku-5-5
 text	You may cast Flash Heal while in Shadowform.	Du kan kaste Lynhelbredelse i Skyggeham.	claude-haiku-5-5
 text	Reduces the channeled duration of your next Mind Flay spell by {1}% and increases its total damage by {2}%.	Reducerer kanaliseringsvarigheden af din næste Sindsflåning med {1}% og øger dens samlede skade med {2}%.	claude-haiku-5-5
@@ -17142,7 +17142,7 @@ text	Vanish now reduces all Magic damage you take by {1}% for its duration, but 
 text	Your finishing moves have a {1}% chance per combo point to make you take {2}% less Physical damage from the next melee attack that hits you within {3}.	Dine Afslutningsangreb har {1}% chance pr. kombopoint for, at du modtager {2}% mindre fysisk skade fra det næste nærkampsangreb, der rammer dig inden for {3}.	claude-haiku-5-5
 text	Reduces all Physical damage taken from the next melee attack to hit you by {1}%.	Reducerer al fysisk skade, du modtager fra det næste nærkampsangreb, der rammer dig, med {1}%.	claude-haiku-5-5
 text	The radius of your totems that affect friendly targets is increased to {1} yd.	Radius for dine totemer, der påvirker venlige mål, øges til {1} meter.	claude-haiku-5-5
-text	After casting your Healing Wave, Lesser Healing Wave, or Riptide spell, gives you a {1}% chance to gain Mana equal to {2}% of the base cost of the spell.	Efter du har kastet Helbredende Bølge, Mindre Helbredende Bølge eller Returstrøm, har du {1}% chance for at få mana svarende til {2}% af trolddommens grundomkostning.	claude-haiku-5-5
+text	After casting your Healing Wave, Lesser Healing Wave, or Riptide spell, gives you a {1}% chance to gain Mana equal to {2}% of the base cost of the spell.	Efter du har kastet Helbredende Bølge, Let Helbredende Bølge eller Returstrøm, har du {1}% chance for at få mana svarende til {2}% af trolddommens grundomkostning.	madsvcarlsen
 text	Your Healing Wave will now jump to additional nearby targets. Each jump reduces the effectiveness of the heal by {1}%, and the spell will jump to up to {2} additional targets.	Din Helbredende Bølge springer nu over til yderligere nærliggende mål. Hvert spring reducerer helbredelsens effektivitet med {1}%, og trolddommen springer over til op til {2} yderligere mål.	claude-haiku-5-5
 text	Your Lightning Bolt critical strikes have a {1}% chance to reset the cooldown on Lava Burst and Chain Lightning and make the next Lava Burst or Chain Lightning within {2} instant.\n	Dine kritiske slag med Lynbolt har {1}% chance for at nulstille nedkølingen på Lavaudbrud og Kædelyn og gøre det næste Lavaudbrud eller Kædelyn, der kastes inden for {2}, til en øjeblikkelig trolddom.\n	claude-haiku-5-5
 text	Lava Burst now also refreshes the duration of Flame Shock on your target back to {1}.\n	Lavaudbrud fornyer nu også varigheden af Flammechok på dit mål til {1}.\n	claude-haiku-5-5
@@ -17409,7 +17409,7 @@ text	The darkness is coming.	Mørket nærmer sig.	claude-haiku-5-5
 text	The purveyor of madness enacts his will.	Galskabens forhandler udøver sin vilje.	claude-haiku-5-5
 text	Frostbolt, Spellfrost Bolt, and Frozen Orb spell critical hit chance increased by {1}%.\nFrostbolt, Spellfrost Bolt, and Frozen Orb spell critical hit damage increased by {2}%.	Chancen for kritisk slag med trolddommene Frostbolt, Magifrostbolt og Frossen Kugle øget med {1}%.\nSkaden fra kritiske slag med trolddommene Frostbolt, Magifrostbolt og Frossen Kugle øget med {2}%.	claude-haiku-5-5
 text	Your next Chain Heal spell will be an instant cast spell.	Din næste trolddom Kædehelbredelse bliver øjeblikkelig.	claude-haiku-5-5
-text	Greater Heal casting time decreased by {1}%.\nHealing spell mana cost reduced by {2}%.\nPenance casts on allies will target up to {3} additional targets.	Kastetiden for Større Helbredelse sænket med {1}%.\nManaprisen for helbredelsestrolddomme sænket med {2}%.\nBod, der kastes på allierede, rammer op til {3} ekstra mål.	claude-haiku-5-5
+text	Greater Heal casting time decreased by {1}%.\nHealing spell mana cost reduced by {2}%.\nPenance casts on allies will target up to {3} additional targets.	Kastetiden for Kraftig Helbredelse sænket med {1}%.\nManaprisen for helbredelsestrolddomme sænket med {2}%.\nBod, der kastes på allierede, rammer op til {3} ekstra mål.	madsvcarlsen
 text	Critical hit chance increased by {1}%.	Chance for kritisk slag øget med {1}%.	claude-haiku-5-5
 text	Increases healing done by spells and effects by up to {1}. This effect is not cumulative with other ring runes.	Øger helbredelse fra trolddomme og effekter med op til {1}. Denne effekt kan ikke stables med andre runer på ringe.	claude-haiku-5-5
 text	Restores {1} mana per 5 sec. This effect is not cumulative with other ring runes.	Gendanner {1} mana hver 5. sek. Denne effekt kan ikke stables med andre runer på ringe.	claude-haiku-5-5
@@ -17620,7 +17620,7 @@ text	Taunts the target to attack you, but has no effect if the target is already
 text	Reduces the cooldown on your Divine Protection ability by {1} min and reduces the cooldown on your Avenging Wrath ability by {2} min.	Nedsætter nedkølingen på din Guddommelig Beskyttelse med {1} min. og nedkølingen på din Hævnende Vrede med {2} min.	claude-haiku-5-5
 text	When damage from an Undead enemy takes you below {1}% health, the effect from Hand of Reckoning and Righteous Fury now reduces that damage by {2}%.	Når skade fra en udød fjende bringer dig under {1}% liv, reducerer effekten fra Opgørets Hånd og Retskaffen Furie nu den skade med {2}%.	claude-haiku-5-5
 text	Reduces the cooldown on your Circle of Healing and Penance abilities by {1}%.	Nedsætter nedkølingen på dine evner Helbredelsens Cirkel og Bod med {1}%.	claude-haiku-5-5
-text	Your Penance, Flash Heal Rank 7, Binding Heal, and Greater Heal Rank 4 and Rank 5 have a {1}% chance to grant the target {2}% increased critical strike chance for {3}.	Din Bod, Lynhelbredelse rang 7, Bindende Helbredelse og Større Helbredelse rang 4 og 5 har {1}% chance for at give målet {2}% øget chance for kritisk slag i {3}.	claude-haiku-5-5
+text	Your Penance, Flash Heal Rank 7, Binding Heal, and Greater Heal Rank 4 and Rank 5 have a {1}% chance to grant the target {2}% increased critical strike chance for {3}.	Din Bod, Lynhelbredelse rang 7, Bindende Helbredelse og Kraftig Helbredelse rang 4 og 5 har {1}% chance for at give målet {2}% øget chance for kritisk slag i {3}.	madsvcarlsen
 text	Your Power Word: Shield has a {1}% chance to not deplete when the target is damaged by an Undead enemy.	Dit Kraftord: Skjold har {1}% chance for ikke at blive forbrugt, når målet tager skade fra en udød fjende.	claude-haiku-5-5
 text	Your Shadow Word: Pain ability deals {1}% more damage.	Dit Skyggeord: Smerte forvolder {1}% mere skade.	claude-haiku-5-5
 text	Reduces the cooldown on your Mind Blast ability by {1} sec.	Nedsætter nedkølingen på dit Sindsstød med {1} sek.	claude-haiku-5-5
@@ -17631,7 +17631,7 @@ text	Your Tease ability never misses, and your chance to be Dodged or Parried is
 text	Reduces the cooldown on your Evasion ability by {1} min and reduces the cooldown on your Blade Flurry ability by {2} min.	Nedsætter nedkølingen på din Unddragelse med {1} min. og nedkølingen på din Klingehvirvel med {2} min.	claude-haiku-5-5
 text	Any damage from an Undead attacker which would otherwise kill you will instead reduce you to {1}% of your maximum health (or your current health, whichever is lower). In addition, all damage taken from Undead will be reduced by {2}% for {3}.  This effect cannot occur more than once per minute.	Skade fra en udød angriber, der ellers ville dræbe dig, bringer dig i stedet ned til {1}% af dit maksimale liv (eller dit nuværende liv, alt efter hvad der er lavest). Desuden reduceres al skade fra udøde med {2}% i {3}. Denne effekt kan ikke ske mere end én gang i minuttet.	claude-haiku-5-5
 text	Your Earth Shield ability no longer loses charges.	Dit Jordskjold mister ikke længere ladninger.	claude-haiku-5-5
-text	Your Healing Wave Rank 9 and Rank 10 and Lesser Healing Wave Rank 6 spells have a {1}% chance to imbue your target with Totemic Power.	Din Helbredende Bølge rang 9 og 10 og din Mindre Helbredende Bølge rang 6 har {1}% chance for at give dit mål Totemkraft.	claude-haiku-5-5
+text	Your Healing Wave Rank 9 and Rank 10 and Lesser Healing Wave Rank 6 spells have a {1}% chance to imbue your target with Totemic Power.	Din Helbredende Bølge rang 9 og 10 og din Let Helbredende Bølge rang 6 har {1}% chance for at give dit mål Totemkraft.	madsvcarlsen
 text	The target of your Spirit of the Alpha ability takes {1}% reduced damage from Undead enemies.	Målet for din Alfaens Ånd tager {1}% mindre skade fra udøde fjender.	claude-haiku-5-5
 text	Increases periodic damage done by your Flame Shock ability by {1}%.	Øger den periodiske skade fra dit Flammechok med {1}%.	claude-haiku-5-5
 text	Reduces the cooldown on your Lava Burst ability by {1} sec.	Nedsætter nedkølingen på dit Lavaudbrud med {1} sek.	claude-haiku-5-5
@@ -17806,8 +17806,8 @@ text	Increases Attack Power by {1}%.	Øger Angrebskraft med {1}%.	claude-haiku-5
 text	Shield of Righteousness also increases your Block Value by {1}% for {2}.	Retskaffenhedens Skjold øger også din Blokeringsværdi med {1}% i {2}.	claude-haiku-5-5
 text	Shield of Righteousness deals percentage increased damage equal to your Block Chance.	Retskaffenhedens Skjold forvolder procentuelt øget skade svarende til din Blokeringschance.	claude-haiku-5-5
 text	Your Avenging Wrath no longer triggers Forbearance, lasts {1} sec longer, and increases your Block Value by {2}%.	Din Hævnende Vrede udløser ikke længere Overbærenhed, varer {1} sek. længere og øger din Blokeringsværdi med {2}%.	claude-haiku-5-5
-text	Reduces the cooldown of Power Word: Barrier by {1} sec and Surge of Light now also makes Prayer of Healing and Greater Heal instant cast.	Reducerer nedkølingen af Kraftord: Barriere med {1} sek., og Lysbølge gør nu også Bøn om Helbredelse og Større Helbredelse til øjeblikkelige trolddomme.	claude-haiku-5-5
-text	Cast time of your next Lesser Heal, Heal, Greater Heal, Flash Heal, Binding Heal, or Prayer of Healing spell reduced by {1}%.	Kastetiden på din næste Mindre Helbredelse, Helbredelse, Større Helbredelse, Lynhelbredelse, Bindende Helbredelse eller Bøn om Helbredelse er reduceret med {1}%.	claude-haiku-5-5
+text	Reduces the cooldown of Power Word: Barrier by {1} sec and Surge of Light now also makes Prayer of Healing and Greater Heal instant cast.	Reducerer nedkølingen af Kraftord: Barriere med {1} sek., og Lysbølge gør nu også Bøn om Helbredelse og Kraftig Helbredelse til øjeblikkelige trolddomme.	madsvcarlsen
+text	Cast time of your next Lesser Heal, Heal, Greater Heal, Flash Heal, Binding Heal, or Prayer of Healing spell reduced by {1}%.	Kastetiden på din næste Let Helbredelse, Helbredelse, Kraftig Helbredelse, Lynhelbredelse, Bindende Helbredelse eller Bøn om Helbredelse er reduceret med {1}%.	madsvcarlsen
 text	Increases the healing of Circle of Healing and Penance by {1}%. Additionally, the cooldown of your Spirit of the Redeemer is reduced by {2} sec and your healing is increased by {3}% while your Spirit of the Redeemer is active.	Øger helbredelsen fra Helbredelsens Cirkel og Bod med {1}%. Derudover reduceres nedkølingen på din Forløserens Ånd med {2} sek., og din helbredelse øges med {3}%, mens Forløserens Ånd er aktiv.	claude-haiku-5-5
 text	This barrel still has fish!	Der er stadig fisk i denne tønde!	claude-haiku-5-5
 text	Power Word: Shield casts instantly heal the target for {1}% of the absorb value and Serendipity empowered spells have their healing increased by {2}% per stack.	Kast af Kraftord: Skjold helbreder straks målet med {1}% af absorptionsværdien, og trolddomme forstærket af Lykketræf får øget helbredelse med {2}% pr. stak.	claude-haiku-5-5
@@ -17828,10 +17828,10 @@ text	While Static Shock is active, Lava Lash, Lava Burst, and Stormstrike have a
 text	Reduces the cooldown on your Fire Nova Totem by {1}%, increases its damage by {2}%, and reduces its mana cost by {3}%. Additionally, your Fire Nova Totem now activates instantly on cast.	Reducerer nedkølingen på dit Ildnova-totem med {1}%, øger dets skade med {2}% og reducerer dets manaomkostning med {3}%. Derudover aktiveres dit Ildnova-totem nu øjeblikkeligt ved kast.	claude-haiku-5-5
 text	Maelstrom Weapon can now stack up to {1} charges. When using a two-handed weapon, gain {2} charges at a time. Casts with over {3} charges increase that spell's damage or healing dealt by {4}% per excess charge. Casts while at {5} charges will consume all charges and cast twice.	Malstrømsvåben kan nu stakkes op til {1} ladninger. Når du bruger et tohåndsvåben, får du {2} ladninger ad gangen. Kast med over {3} ladninger øger den pågældende trolddoms skade eller helbredelse med {4}% pr. overskydende ladning. Kast med {5} ladninger bruger alle ladninger og kastes to gange.	claude-haiku-5-5
 text	Temporarily detect demonic shades.	Opdager midlertidigt dæmoniske skygger.	claude-haiku-5-5
-text	Reduces the cast time of your next Lesser Healing Wave, Healing Wave, or Chain Heal by {1}%.	Reducerer kastetiden for din næste Mindre Helbredende Bølge, Helbredende Bølge eller Kædehelbredelse med {1}%.	claude-haiku-5-5
-text	Cast time of your next Lesser Healing Wave, Healing Wave, or Chain Heal spell reduced by {1}%.	Kastetiden på din næste Mindre Helbredende Bølge, Helbredende Bølge eller Kædehelbredelse er reduceret med {1}%.	claude-haiku-5-5
+text	Reduces the cast time of your next Lesser Healing Wave, Healing Wave, or Chain Heal by {1}%.	Reducerer kastetiden for din næste Let Helbredende Bølge, Helbredende Bølge eller Kædehelbredelse med {1}%.	madsvcarlsen
+text	Cast time of your next Lesser Healing Wave, Healing Wave, or Chain Heal spell reduced by {1}%.	Kastetiden på din næste Let Helbredende Bølge, Helbredende Bølge eller Kædehelbredelse er reduceret med {1}%.	madsvcarlsen
 text	Heals from your Earth Shield have a {1}% chance to make your next cast time heal instant cast.	Helbredelser fra dit Jordskjold har {1}% chance for at gøre din næste helbredelse med kastetid til en øjeblikkelig trolddom.	claude-haiku-5-5
-text	Your Healing Wave and Lesser Healing Wave also heal your Earth Shield target for {1}% as much, if that is a different target.	Dine Helbredende Bølge og Mindre Helbredende Bølge helbreder også målet for dit Jordskjold med {1}% af helbredelsen, hvis det er et andet mål.	claude-haiku-5-5
+text	Your Healing Wave and Lesser Healing Wave also heal your Earth Shield target for {1}% as much, if that is a different target.	Dine Helbredende Bølge og Let Helbredende Bølge helbreder også målet for dit Jordskjold med {1}% af helbredelsen, hvis det er et andet mål.	madsvcarlsen
 text	Your Chain Heal jumps to {1} additional targets and its magnitude reduces {2}% less per jump.	Din Kædehelbredelse springer til {1} ekstra mål, og dens effekt falder {2}% mindre pr. spring.	claude-haiku-5-5
 text	Your Shock spells activate your Shield Mastery rune ability, and the effect of Shield Mastery can now stack up to {1} times.	Dine chokbesværgelser aktiverer din runeevne Skjoldmesterskab, og effekten af Skjoldmesterskab kan nu stakkes op til {1} gange.	claude-haiku-5-5
 text	Each time your Lightning Shield deals damage, you heal for {1}% of the damage it dealt, no more than once every {2} sec.	Hver gang dit Lynskjold forvolder skade, helbreder du dig med {1}% af den skade, det forvolder, dog højst én gang hver {2} sek.	claude-haiku-5-5

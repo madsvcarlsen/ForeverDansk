@@ -428,3 +428,4 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Wyrmkin | Ormefrænde | Sort Ormefrænde, Ormefrænde Drømmevandrer |
 | Lord | Herre | Herre Alexei Barov, Klippenæve Herre |
 | Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
+| Minor, Lesser, Greater, Superior, Major (genstande og besværgelser) | Ringe, Let, Kraftig, Overlegen, Mægtig | Let Helbredende Drik, Kraftig Manadrik; væsner beholder Mindre og Større |

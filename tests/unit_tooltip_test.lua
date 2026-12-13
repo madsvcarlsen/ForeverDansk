@@ -26,7 +26,7 @@ client.load("Windows/UnitTooltip.lua")
 assert(bars.DeadText.text == "Død" and bars.UnconsciousText.text == "Bevidstløs", bars.DeadText.text)
 assert(TargetFrame.totFrame.HealthBar.DeadText.text == "Død")
 
-local target = { unit = "target", name = region(nil), english = "Courier Hammerfall" }
+local target = client.frame({ unit = "target", name = region(nil), english = "Courier Hammerfall" })
 UnitFrame_Update(target)
 assert(target.name.text == "Kurer Hammerfald", "target frame: " .. tostring(target.name.text))
 local altEvent = client.lastEvent
@@ -38,10 +38,23 @@ assert(target.name.text == "Courier Hammerfall", "Alt shows the English name: " 
 alt = false
 altEvent(nil, "MODIFIER_STATE_CHANGED", "LALT")
 assert(target.name.text == "Kurer Hammerfald", "releasing Alt shows the Danish name")
-local plate = { unit = "nameplate1", name = region(nil), english = "Winter Wolf" }
+local plate = client.frame({ unit = "nameplate1", name = region(nil), english = "Winter Wolf" })
 CompactUnitFrame_UpdateName(plate)
 assert(plate.name.text == "Vinterulv", "nameplate: " .. tostring(plate.name.text))
-local me = { unit = "player", name = region(nil), english = "Courier Hammerfall" }
+local hidden = client.frame({ unit = "nameplate2", name = region(nil), english = "Winter Wolf", forbidden = true })
+hidden.name.GetText = function() error("forbidden") end
+CompactUnitFrame_UpdateName(hidden)
+assert(hidden.name.text == "Winter Wolf", "a forbidden nameplate is left alone")
+function IsInInstance() return true, "raid" end
+client.onEvent(nil, "PLAYER_ENTERING_WORLD")
+client.onEvent(nil, "PLAYER_REGEN_DISABLED")
+local raidPlate = client.frame({ unit = "nameplate3", name = region(nil), english = "Winter Wolf" })
+CompactUnitFrame_UpdateName(raidPlate)
+assert(raidPlate.name.text == "Winter Wolf", "names stay English in combat in a raid")
+client.onEvent(nil, "PLAYER_REGEN_ENABLED")
+CompactUnitFrame_UpdateName(raidPlate)
+assert(raidPlate.name.text == "Vinterulv", "names are Danish again after combat")
+local me = client.frame({ unit = "player", name = region(nil), english = "Courier Hammerfall" })
 UnitFrame_Update(me)
 assert(me.name.text == "Courier Hammerfall", "a player's frame name is untouched")
 

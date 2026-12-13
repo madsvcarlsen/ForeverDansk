@@ -14,7 +14,12 @@ function ns.lookup(keys)
   return map
 end
 
+-- In combat inside a raid instance the client marks frames and values as forbidden or secret; the addon stays out of the way there.
+local inCombat, inRaid = false, false
+function ns.paused() return inCombat and inRaid end
+
 function ns.translate(region, map)
+  if inCombat and inRaid then return end
   local text = region:GetText()
   if text == nil or (issecretvalue and issecretvalue(text)) then return end
   local da = map[text]
@@ -123,6 +128,7 @@ function ns.cachedLine(translate, limit)
   limit = limit or 2000
   local done, count = {}, 0
   return function(region)
+    if inCombat and inRaid then return end
     local text = region:GetText()
     if text == nil or (issecretvalue and issecretvalue(text)) then return end
     local cached = done[text]
@@ -164,6 +170,7 @@ function ns.translator(keys, value)
   local function values(text) return map[text] or (value and value(text)) end
   local done, count = {}, 0
   return function(region)
+    if inCombat and inRaid then return end
     local text = region:GetText()
     if text == nil or (issecretvalue and issecretvalue(text)) then return end
     local da = map[text] or done[text]
@@ -206,7 +213,7 @@ local function sweepRegions(translate, ...)
   end
 end
 function ns.sweep(frame, translate)
-  if isSecure(frame) then return end
+  if (inCombat and inRaid) or isSecure(frame) then return end
   sweepRegions(translate, frame:GetRegions())
   sweepChildren(translate, frame:GetChildren())
 end
@@ -228,6 +235,7 @@ end
 
 -- Holding Alt shows a tooltip's English original.
 function ns.showEnglish()
+  if inCombat and inRaid then return true end
   if ForeverDanskDB and ForeverDanskDB.altToggle == false then return false end
   return IsAltKeyDown ~= nil and IsAltKeyDown()
 end
@@ -265,7 +273,16 @@ end
 local events = CreateFrame("Frame")
 events:RegisterEvent("ADDON_LOADED")
 events:RegisterEvent("MODIFIER_STATE_CHANGED")
+events:RegisterEvent("PLAYER_REGEN_DISABLED")
+events:RegisterEvent("PLAYER_REGEN_ENABLED")
+events:RegisterEvent("PLAYER_ENTERING_WORLD")
 events:SetScript("OnEvent", function(_, event, name)
+  if event == "PLAYER_REGEN_DISABLED" then inCombat = true return end
+  if event == "PLAYER_REGEN_ENABLED" then inCombat = false return end
+  if event == "PLAYER_ENTERING_WORLD" then
+    inRaid = IsInInstance ~= nil and select(2, IsInInstance()) == "raid"
+    return
+  end
   if event == "MODIFIER_STATE_CHANGED" then
     -- shortcut: only data tooltips (spells, items, units) switch at once; a window's own tooltip switches the next time it is shown.
     if (name == "LALT" or name == "RALT") and GameTooltip:IsShown() then switchLanguage(GameTooltip) end

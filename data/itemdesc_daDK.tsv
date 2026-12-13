@@ -21,7 +21,7 @@ desc	Teaches Frostbolt (Rank 2).	Lærer dig Frostbolt (Rang 2).	claude-haiku-5-5
 desc	Teaches Frost Nova (Rank 1).	Lærer dig Frostnova (Rang 1).	claude-haiku-5-5
 desc	Teaches Fireball (Rank 3).	Lærer dig Ildkugle (Rang 3).	claude-haiku-5-5
 desc	Teaches Ice Armor (Rank 1).	Lærer dig Isrustning (Rang 1).	claude-haiku-5-5
-desc	Teaches Lesser Invisibility.	Lærer Mindre Usynlighed.	claude-haiku-5-5
+desc	Teaches Lesser Invisibility.	Lærer Let Usynlighed.	madsvcarlsen
 desc	Teaches Chains of Ice (Rank 2).	Lærer dig Isenkæder (Rang 2).	claude-haiku-5-5
 desc	Princess - First Prize	Prinsesse - Første Præmie	claude-haiku-5-5
 desc	Teaches Cure Poison (Rank 1).	Lærer dig Helbred Gift (Rang 1).	claude-haiku-5-5
@@ -43,14 +43,14 @@ desc	Teaches Shadow Word: Pain (Rank 1).	Lærer dig Skyggeord: Smerte (Rang 1).	
 desc	Teaches Renew (Rank 2).	Lærer dig Forny (Rang 2).	claude-haiku-5-5
 desc	Teaches Resurrection (Rank 1).	Lærer dig Genopstandelse (Rang 1).	claude-haiku-5-5
 desc	Teaches Holy Smite (Rank 2).	Lærer dig Hellig Straf (Rang 2).	claude-haiku-5-5
-desc	Teaches Lesser Heal (Rank 2).	Lærer dig Mindre Helbredelse (Rang 2).	claude-haiku-5-5
+desc	Teaches Lesser Heal (Rank 2).	Lærer dig Let Helbredelse (Rang 2).	madsvcarlsen
 desc	Teaches Remove Curse (Rank 1).	Lærer dig Fjern Forbandelse (Rang 1).	claude-haiku-5-5
 desc	Teaches Dispel Magic (Rank 1).	Lærer dig Fordriv Magi (Rang 1).	claude-haiku-5-5
 desc	Teaches Shadow Word: Pain (Rank 2).	Lærer dig Skyggeord: Smerte (Rang 2).	claude-haiku-5-5
 desc	Teaches Conjure Food (Rank 2).	Lærer dig Fremman Mad (Rang 2).	claude-haiku-5-5
 desc	Teaches Holy Smite (Rank 3).	Lærer dig Hellig Straf (Rang 3).	claude-haiku-5-5
 desc	Teaches Renew (Rank 5).	Lærer dig Forny (Rang 5).	claude-haiku-5-5
-desc	Teaches Lesser Heal (Rank 3).	Lærer dig Mindre Helbredelse (Rang 3).	claude-haiku-5-5
+desc	Teaches Lesser Heal (Rank 3).	Lærer dig Let Helbredelse (Rang 3).	madsvcarlsen
 desc	Teaches Renew (Rank 6).	Lærer dig Forny (Rang 6).	claude-haiku-5-5
 desc	Teaches Renew (Rank 3).	Lærer dig Forny (Rang 3).	claude-haiku-5-5
 desc	Teaches Mind Control.	Lærer Sindskontrol.	claude-haiku-5-5
@@ -178,7 +178,7 @@ desc	Teaches Arcane Intellect (Rank 3).	Lærer dig Arkanintelligens (rang 3).	cl
 desc	Teaches Holy Word: Shield (Rank 1).	Lærer dig Helligt Ord: Skjold (rang 1).	claude-haiku-5-5
 desc	Teaches Renew (Rank 4).	Lærer dig Forny (rang 4).	claude-haiku-5-5
 desc	Teaches Holy Word: Shield (Rank 2).	Lærer dig Helligt Ord: Skjold (rang 2).	claude-haiku-5-5
-desc	Teaches Greater Heal.	Lærer dig Større Helbredelse.	claude-haiku-5-5
+desc	Teaches Greater Heal.	Lærer dig Kraftig Helbredelse.	madsvcarlsen
 desc	Teaches Holy Word: Shield (Rank 5).	Lærer dig Helligt Ord: Skjold (rang 5).	claude-haiku-5-5
 desc	Teaches Holy Smite (Rank 4).	Lærer dig Hellig Straf (rang 4).	claude-haiku-5-5
 desc	Teaches Levitate.	Lærer dig Svæv.	claude-haiku-5-5
@@ -206,7 +206,7 @@ desc	It's dripping.	Det drypper.	claude-haiku-5-5
 desc	Teaches you how to make a Minor Magic Resistance Potion.	Lærer dig at fremstille en Ringe Magimodstandsdrik.	claude-haiku-5-5
 desc	Teaches you how to craft Potion of Poison Cleansing.	Lærer dig at fremstille Giftrensningsdrik.	claude-haiku-5-5
 desc	Teaches you how to make a Limited Invulnerability Potion.	Lærer dig at fremstille en Begrænset Usårlighedsdrik.	claude-haiku-5-5
-desc	Teaches you how to make an Elixir of Lesser Agility.	Lærer dig at fremstille en Mindre Adræthedseliksir.	claude-haiku-5-5
+desc	Teaches you how to make an Elixir of Lesser Agility.	Lærer dig at fremstille en Let Adræthedseliksir.	madsvcarlsen
 desc	Used by blacksmiths to remove impurities.	Bruges af smede til at fjerne urenheder.	claude-haiku-5-5
 desc	The sealed findings of Apothecary Renferrel.	De forseglede fund fra Apoteker Renferrel.	claude-haiku-5-5
 desc	A crescent moon dangling from a silver chain.	En halvmåne, der hænger i en sølvkæde.	claude-haiku-5-5
@@ -235,7 +235,7 @@ desc	Teaches you how to cook a Soothing Turtle Bisque.	Lærer dig at tilberede e
 desc	NYI - THIS ITEM WILL SPAWN A QUEST	IKKE IMPLEMENTERET - DENNE GENSTAND SKABER EN OPGAVE	claude-haiku-5-5
 desc	Teaches you how to make an Elixir of Fortitude.	Lærer dig at fremstille en Standhaftighedseliksir.	claude-haiku-5-5
 desc	Teaches you how to make a Troll's Blood Elixir.	Lærer dig at fremstille en Troldeblodseliksir.	claude-haiku-5-5
-desc	Teaches you how to make an Elixir of Detect Lesser Invisibility.	Lærer dig at fremstille en Eliksir til at Opdage Mindre Usynlighed.	claude-haiku-5-5
+desc	Teaches you how to make an Elixir of Detect Lesser Invisibility.	Lærer dig at fremstille en Eliksir til at Opdage Let Usynlighed.	madsvcarlsen
 desc	Teaches you how to make a Jade Serpentblade.	Lærer dig at fremstille en Jadeslangeklinge.	claude-haiku-5-5
 desc	Teaches you how to make a Golden Iron Destroyer.	Lærer dig at fremstille en Gylden Jernødelægger.	claude-haiku-5-5
 desc	Teaches you how to make a Frost Tiger Blade.	Lærer dig at fremstille en Frosttigerklinge.	claude-haiku-5-5
@@ -273,7 +273,7 @@ desc	Teaches Shock (Rank 5).	Lærer dig Chok (Rang 5).	claude-haiku-5-5
 desc	Teaches Lightning Shield (Rank 4).	Lærer dig Lynskjold (Rang 4).	claude-haiku-5-5
 desc	Teaches Nature Resistance.	Lærer Naturmodstand.	claude-haiku-5-5
 desc	Teaches Lightning Bolt (Rank 5).	Lærer dig Lynbolt (Rang 5).	claude-haiku-5-5
-desc	Teaches Greater Healing Wave (Rank 1).	Lærer dig Større Helbredelsesbølge (Rang 1).	claude-haiku-5-5
+desc	Teaches Greater Healing Wave (Rank 1).	Lærer dig Kraftig Helbredelsesbølge (Rang 1).	madsvcarlsen
 desc	Teaches Chain Lightning (Rank 1).	Lærer dig Kædelyn (Rang 1).	claude-haiku-5-5
 desc	Teaches Health Funnel (Rank 1).	Lærer dig Livstragt (Rang 1).	claude-haiku-5-5
 desc	Teaches Health Funnel (Rank 2).	Lærer dig Livstragt (Rang 2).	claude-haiku-5-5
@@ -286,7 +286,7 @@ desc	Teaches Immolate (Rank 4).	Lærer dig Ildbrand (Rang 4).	claude-haiku-5-5
 desc	Teaches Bane of Agony (Rank 2).	Lærer dig Pinens Bane (Rang 2).	claude-haiku-5-5
 desc	Teaches Curse of Archimonde.	Lærer Archimondes Forbandelse.	claude-haiku-5-5
 desc	Teaches Shadow Ward.	Lærer Skyggeværn.	claude-haiku-5-5
-desc	Teaches Create Lesser Healthstone.	Lærer Skab Mindre Livssten.	claude-haiku-5-5
+desc	Teaches Create Lesser Healthstone.	Lærer Skab Let Livssten.	madsvcarlsen
 desc	Teaches Corruption (Rank 1).	Lærer dig Fordærvelse (Rang 1).	claude-haiku-5-5
 desc	Teaches Curse of Weakness (Rank 3).	Lærer dig Svaghedens Forbandelse (Rang 3).	claude-haiku-5-5
 desc	Teaches Ritual of Doom.	Lærer Dommens Ritual.	claude-haiku-5-5
@@ -433,7 +433,7 @@ desc	Teaches Water Breathing.	Lærer Vandånding.	claude-haiku-5-5
 desc	Teaches Far Sight.	Lærer Fjernblik.	claude-haiku-5-5
 desc	Teaches Water Walking.	Lærer Vandgang.	claude-haiku-5-5
 desc	Teaches Thunderbolt.	Lærer Tordenbolt.	claude-haiku-5-5
-desc	Teaches Greater Healing Wave (Rank 2).	Lærer dig Større Helbredelsesbølge (Rang 2).	claude-haiku-5-5
+desc	Teaches Greater Healing Wave (Rank 2).	Lærer dig Kraftig Helbredelsesbølge (Rang 2).	madsvcarlsen
 desc	Teaches Drain Life (Rank 2).	Lærer dig Dræn Liv (Rang 2).	claude-haiku-5-5
 desc	Teaches Curse of Weakness (Rank 2).	Lærer dig Svaghedens Forbandelse (Rang 2).	claude-haiku-5-5
 desc	Teaches Create Spellstone.	Lærer Skab Trolddomssten.	claude-haiku-5-5
@@ -478,7 +478,7 @@ desc	Teaches you how to sew a Blue Linen Vest.	Lærer dig at sy en blå Hørvest
 desc	Teaches you how to sew a Red Linen Vest.	Lærer dig at sy en rød Hørvest.	claude-haiku-5-5
 desc	Teaches you how to sew a Blue Linen Robe.	Lærer dig at sy en blå Hørrobe.	claude-haiku-5-5
 desc	Teaches you how to sew Blue Overalls.	Lærer dig at sy blå Overall.	claude-haiku-5-5
-desc	Teaches you how to sew a Greater Adept's Robe.	Lærer dig at sy en Større Adeptrobe.	claude-haiku-5-5
+desc	Teaches you how to sew a Greater Adept's Robe.	Lærer dig at sy en Kraftig Adeptrobe.	madsvcarlsen
 desc	Looks like someone didn't like this guy.	Ser ud til, at nogen ikke kunne lide fyren.	claude-haiku-5-5
 desc	Teaches you how to cook Brilliant Smallfish.	Lærer dig at tilberede Strålende Småfisk.	claude-haiku-5-5
 desc	Teaches you how to cook Slitherskin Mackerel.	Lærer dig at tilberede Krybehudmakrel.	claude-haiku-5-5
@@ -901,16 +901,16 @@ desc	Teaches you how to transmute Essence of Undeath into Essence of Water.	Lær
 desc	Teaches you how to transmute Essence of Water into Essence of Undeath.	Lærer dig at transmutere Vandessens til Udødhedsessens.	claude-haiku-5-5
 desc	Teaches you how to transmute Living Essence into Essence of Earth.	Lærer dig at transmutere Levende Essens til Jordessens.	claude-haiku-5-5
 desc	Teaches you how to transmute Essence of Earth into Living Essence.	Lærer dig at transmutere Jordessens til Levende Essens.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Stoneshield Potion.	Lærer dig at fremstille en Større Stenskjoldsdrik.	claude-haiku-5-5
+desc	Teaches you how to make a Greater Stoneshield Potion.	Lærer dig at fremstille en Kraftig Stenskjoldsdrik.	madsvcarlsen
 desc	Teaches you how to make an Elixir of the Mongoose.	Lærer dig at fremstille Mangustens Eliksir.	claude-haiku-5-5
 desc	Teaches you how to make a Purification Potion.	Lærer dig at fremstille en Renselsesdrik.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Arcane Elixir.	Lærer dig at fremstille en Større Arkaneliksir.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Fire Protection Potion.	Lærer dig at fremstille en Større Ildbeskyttelsesdrik.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Frost Protection Potion.	Lærer dig at fremstille en Større Frostbeskyttelsesdrik.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Nature Protection Potion.	Lærer dig at fremstille en Større Naturbeskyttelsesdrik.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Arcane Protection Potion.	Lærer dig at fremstille en Større Arkanbeskyttelsesdrik.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Shadow Protection Potion.	Lærer dig at fremstille en Større Skyggebeskyttelsesdrik.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Holy Protection Potion.	Lærer dig at fremstille en Større Helligbeskyttelsesdrik.	claude-haiku-5-5
+desc	Teaches you how to make a Greater Arcane Elixir.	Lærer dig at fremstille en Kraftig Arkaneliksir.	madsvcarlsen
+desc	Teaches you how to make a Greater Fire Protection Potion.	Lærer dig at fremstille en Kraftig Ildbeskyttelsesdrik.	madsvcarlsen
+desc	Teaches you how to make a Greater Frost Protection Potion.	Lærer dig at fremstille en Kraftig Frostbeskyttelsesdrik.	madsvcarlsen
+desc	Teaches you how to make a Greater Nature Protection Potion.	Lærer dig at fremstille en Kraftig Naturbeskyttelsesdrik.	madsvcarlsen
+desc	Teaches you how to make a Greater Arcane Protection Potion.	Lærer dig at fremstille en Kraftig Arkanbeskyttelsesdrik.	madsvcarlsen
+desc	Teaches you how to make a Greater Shadow Protection Potion.	Lærer dig at fremstille en Kraftig Skyggebeskyttelsesdrik.	madsvcarlsen
+desc	Teaches you how to make a Greater Holy Protection Potion.	Lærer dig at fremstille en Kraftig Helligbeskyttelsesdrik.	madsvcarlsen
 desc	Teaches you how to make a Major Mana Potion.	Lærer dig at fremstille en Mægtig Manadrik.	claude-haiku-5-5
 desc	Can be used for transmutations in place of a Philosopher's Stone.	Kan bruges til transmutationer i stedet for De Vises Sten.	claude-haiku-5-5
 desc	Teaches you how to make an Alchemist's Stone.	Lærer dig at fremstille Alkemistens Sten.	claude-haiku-5-5
@@ -1342,7 +1342,7 @@ desc	The claws hum with primal energy.	Klørne summer af urtidsenergi.	claude-ha
 desc	by Jennre Loresinger... dedicated to Uther Lightbringer	af Jennre Loresinger... tilegnet Uther Lightbringer	claude-haiku-5-5
 desc	by Tolven Warsong... dedicated to Grom Hellscream	af Tolven Warsong... tilegnet Grom Hellscream	claude-haiku-5-5
 desc	Teaches you how to make a Mageblood Elixir.	Lærer dig at fremstille en Magikerblodseliksir.	claude-haiku-5-5
-desc	Teaches you how to make a Greater Dreamless Sleep Potion.	Lærer dig at fremstille en Større Drik med Drømmeløs Søvn.	claude-haiku-5-5
+desc	Teaches you how to make a Greater Dreamless Sleep Potion.	Lærer dig at fremstille en Kraftig Drik med Drømmeløs Søvn.	madsvcarlsen
 desc	Teaches you how to make a Living Action Potion.	Lærer dig at fremstille en Drik med Levende Aktion.	claude-haiku-5-5
 desc	Teaches you how to make a Major Troll's Blood Elixir.	Lærer dig at fremstille en Mægtig Troldeblodseliksir.	claude-haiku-5-5
 desc	The crate contains carefully packed antlers and hides.	Kassen indeholder omhyggeligt pakkede gevir og skind.	claude-haiku-5-5
@@ -1399,8 +1399,8 @@ desc	Teaches you how to permanently enchant a cloak to reduce how threatening th
 desc	Teaches you how to permanently enchant a cloak to increase dodge chance by 1%.	Lærer dig at fortrylle en kappe permanent, så chancen for Undvigelse øges med 1%.	claude-haiku-5-5
 desc	The totem is thick with the taint of corruption.	Totemet er gennemtrængt af fordærvelsens smitte.	claude-haiku-5-5
 desc	Teaches you how to create Minor Mana Oil.	Lærer dig at fremstille Ringe Manaolie.	claude-haiku-5-5
-desc	Teaches you how to create Lesser Wizard Oil.	Lærer dig at fremstille Mindre Troldmandsolie.	claude-haiku-5-5
-desc	Teaches you how to create Lesser Mana Oil.	Lærer dig at fremstille Mindre Manaolie.	claude-haiku-5-5
+desc	Teaches you how to create Lesser Wizard Oil.	Lærer dig at fremstille Let Troldmandsolie.	madsvcarlsen
+desc	Teaches you how to create Lesser Mana Oil.	Lærer dig at fremstille Let Manaolie.	madsvcarlsen
 desc	Teaches you how to create Wizard Oil.	Lærer dig at fremstille Troldmandsolie.	claude-haiku-5-5
 desc	Teaches you how to create Brilliant Wizard Oil.	Lærer dig at fremstille Strålende Troldmandsolie.	claude-haiku-5-5
 desc	Teaches you how to create Brilliant Mana Oil.	Lærer dig at fremstille Strålende Manaolie.	claude-haiku-5-5
@@ -1443,7 +1443,7 @@ desc	Teaches Arcane Missiles (Rank 8).	Lærer dig Arkanmissiler (rang 8).	claude
 desc	Teaches Shadow Bolt (Rank 10).	Lærer dig Skyggebolt (rang 10).	claude-haiku-5-5
 desc	Teaches Immolate (Rank 8).	Lærer dig Offerbrand (rang 8).	claude-haiku-5-5
 desc	Teaches Corruption (Rank 7).	Lærer dig Fordærvelse (rang 7).	claude-haiku-5-5
-desc	Teaches Greater Heal (Rank 5).	Lærer dig Større Helbredelse (rang 5).	claude-haiku-5-5
+desc	Teaches Greater Heal (Rank 5).	Lærer dig Kraftig Helbredelse (rang 5).	madsvcarlsen
 desc	Teaches Renew (Rank 10).	Lærer dig Forny (rang 10).	claude-haiku-5-5
 desc	Teaches Prayer of Healing (Rank 5).	Lærer dig Bøn om Helbredelse (rang 5).	claude-haiku-5-5
 desc	Teaches Blessing of Wisdom (Rank 6).	Lærer dig Visdommens Velsignelse (rang 6).	claude-haiku-5-5
@@ -1774,7 +1774,7 @@ desc	Someone somewhere may find this stuff useful, but it just looks like junk t
 desc	Dark energy permeates this tiny floating speck of energy. Who knows what sort of amazing magics this could power?	Mørk energi gennemstrømmer denne lille svævende energignist. Hvem ved, hvilke vidunderlige magier den kunne drive?	claude-haiku-5-5
 desc	Teaches you Portal of Summoning.	Lærer dig Hidkaldelsesportal.	madsvcarlsen
 desc	It appears to be a list of instructions of some kind, featuring the word "soap."	Det ser ud til at være en slags instruktionsliste, hvor ordet "sæbe" optræder.	claude-haiku-5-5
-desc	Teaches you how to make a Lesser Arcane Elixir.	Lærer dig at fremstille et Mindre Arkaneliksir.	claude-haiku-5-5
+desc	Teaches you how to make a Lesser Arcane Elixir.	Lærer dig at fremstille et Let Arkaneliksir.	madsvcarlsen
 desc	The talisman bears a countenance of sheer malice. You avoid staring at it directly.	Talismanen bærer et ansigt af ren ondskab. Du undgår at stirre direkte på den.	claude-haiku-5-5
 desc	Ephemeral and unstable.	Flygtig og ustabil.	claude-haiku-5-5
 desc	The ephemeral echo of one of Elune's powerful lost artifacts.	Det flygtige ekko af et af Elunes mægtige, tabte artefakter.	claude-haiku-5-5
@@ -2173,48 +2173,48 @@ desc	Teaches you how to craft Potion of Predatory Senses.	Lærer dig at fremstil
 desc	Teaches you how to craft Elixir of Cunning.	Lærer dig at fremstille Eliksir af List.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of the Phalanx.	Lærer dig at fremstille Eliksir af Falanksen.	claude-haiku-5-5
 desc	Teaches you how to craft Minor Cleric's Elixir.	Lærer dig at fremstille Ringe Præsteeliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Lesser Cleric's Elixir.	Lærer dig at fremstille Mindre Præsteeliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Lesser Cleric's Elixir.	Lærer dig at fremstille Let Præsteeliksir.	madsvcarlsen
 desc	Teaches you how to craft Cleric's Elixir.	Lærer dig at fremstille Klerikereliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Greater Cleric's Elixir.	Lærer dig at fremstille Større Klerikereliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Greater Cleric's Elixir.	Lærer dig at fremstille Kraftig Klerikereliksir.	madsvcarlsen
 desc	Teaches you how to craft Elixir of Fortitude.	Lærer dig at fremstille Standhaftighedseliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Elixir of Greater Fortitude.	Lærer dig at fremstille Større Standhaftighedseliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Elixir of Greater Fortitude.	Lærer dig at fremstille Kraftig Standhaftighedseliksir.	madsvcarlsen
 desc	Teaches you how to craft Elixir of Wicked Regeneration.	Lærer dig at fremstille Eliksir med Ond Regenerering.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of the Owl.	Lærer dig at fremstille Uglens Eliksir.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of Sages.	Lærer dig at fremstille De Vises Eliksir.	claude-haiku-5-5
 desc	Teaches you how to craft Minor Mageblood Elixir.	Lærer dig at fremstille Ringe Magikerblodseliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Lesser Mageblood Elixir.	Lærer dig at fremstille Mindre Magikerblodseliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Greater Mageblood Elixir.	Lærer dig at fremstille Større Magikerblodseliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Lesser Arcane Elixir.	Lærer dig at fremstille Mindre Arkaneliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Lesser Mageblood Elixir.	Lærer dig at fremstille Let Magikerblodseliksir.	madsvcarlsen
+desc	Teaches you how to craft Greater Mageblood Elixir.	Lærer dig at fremstille Kraftig Magikerblodseliksir.	madsvcarlsen
+desc	Teaches you how to craft Lesser Arcane Elixir.	Lærer dig at fremstille Let Arkaneliksir.	madsvcarlsen
 desc	Teaches you how to craft Elixir of Nature Power.	Lærer dig at fremstille Naturkraftseliksir.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of Minor Spirit.	Lærer dig at fremstille Ringe Åndseliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Elixir of Lesser Spirit.	Lærer dig at fremstille Mindre Åndseliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Elixir of Lesser Spirit.	Lærer dig at fremstille Let Åndseliksir.	madsvcarlsen
 desc	Teaches you how to craft Elixir of Spirit.	Lærer dig at fremstille Åndseliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Elixir of Greater Spirit.	Lærer dig at fremstille Større Åndseliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Elixir of Greater Spirit.	Lærer dig at fremstille Kraftig Åndseliksir.	madsvcarlsen
 desc	Teaches you how to craft Elixir of the Whale.	Lærer dig at fremstille Hvalens Eliksir.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of Strength.	Lærer dig at fremstille Styrkeeliksir.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of Ferocity.	Lærer dig at fremstille Glubskhedseliksir.	claude-haiku-5-5
 desc	Teaches you how to craft Elixir of the Grizzly.	Lærer dig at fremstille Grizzlyens Eliksir.	claude-haiku-5-5
-desc	Teaches you how to craft Elixir of Lesser Intellect.	Lærer dig at fremstille Mindre Intelligenseliksir.	claude-haiku-5-5
+desc	Teaches you how to craft Elixir of Lesser Intellect.	Lærer dig at fremstille Let Intelligenseliksir.	madsvcarlsen
 desc	Teaches you how to craft Elixir of Intellect.	Lærer dig at fremstille Intelligenseliksir.	claude-haiku-5-5
 desc	A bill of lading is attached that clearly marks the shipment as hazardous and requiring gentle transport. Notes on the contents indicate that they will soon expire if not secured properly by the recipient.	Et fragtbrev er vedlagt, der tydeligt markerer forsendelsen som farlig og kræver blid behandling. Notater om indholdet viser, at det snart går i forfald, hvis modtageren ikke sikrer det ordentligt.	claude-haiku-5-5
 desc	A twisted handful of viable kindling.	En snoet håndfuld brugbart tændbrænde.	claude-haiku-5-5
 desc	Covered in freshly broken soil. It has been digging through the earth for centuries.	Dækket af nyligt opgravet jord. Den har gravet sig gennem jorden i århundreder.	claude-haiku-5-5
 desc	Teaches you how to craft Minor Spellblasting Potion.	Lærer dig at fremstille Ringe Magisprængningsdrik.	claude-haiku-5-5
-desc	Teaches you how to craft Lesser Spellblasting Potion.	Lærer dig at fremstille Mindre Magisprængningsdrik.	claude-haiku-5-5
+desc	Teaches you how to craft Lesser Spellblasting Potion.	Lærer dig at fremstille Let Magisprængningsdrik.	madsvcarlsen
 desc	Teaches you how to craft Spellblasting Potion.	Lærer dig at fremstille Magisprængningsdrik.	claude-haiku-5-5
-desc	Teaches you how to craft Greater Spellblasting Potion.	Lærer dig at fremstille Større Magisprængningsdrik.	claude-haiku-5-5
+desc	Teaches you how to craft Greater Spellblasting Potion.	Lærer dig at fremstille Kraftig Magisprængningsdrik.	madsvcarlsen
 desc	Teaches you how to craft Superior Spellblasting Potion.	Lærer dig at fremstille Overlegen Magisprængningsdrik.	claude-haiku-5-5
 desc	Teaches you how to craft Major Spellblasting Potion.	Lærer dig at fremstille Mægtig Magisprængningsdrik.	claude-haiku-5-5
 desc	Teaches you how to craft Minor Frenzy Potion.	Lærer dig at fremstille Ringe Vanvidsdrik.	claude-haiku-5-5
-desc	Teaches you how to craft Lesser Frenzy Potion.	Lærer dig at fremstille Mindre Vanvidsdrik.	claude-haiku-5-5
+desc	Teaches you how to craft Lesser Frenzy Potion.	Lærer dig at fremstille Let Vanvidsdrik.	madsvcarlsen
 desc	Teaches you how to craft Frenzy Potion.	Lærer dig at fremstille Vanvidsdrik.	claude-haiku-5-5
-desc	Teaches you how to craft Greater Frenzy Potion.	Lærer dig at fremstille Større Vanvidsdrik.	claude-haiku-5-5
+desc	Teaches you how to craft Greater Frenzy Potion.	Lærer dig at fremstille Kraftig Vanvidsdrik.	madsvcarlsen
 desc	Teaches you how to craft Superior Frenzy Potion.	Lærer dig at fremstille Overlegen Vanvidsdrik.	claude-haiku-5-5
 desc	Teaches you how to craft Major Frenzy Potion.	Lærer dig at fremstille Mægtig Vanvidsdrik.	claude-haiku-5-5
 desc	Teaches you how to craft Minor Mender's Potion.	Lærer dig at fremstille Ringe Lægedrik.	claude-haiku-5-5
-desc	Teaches you how to craft Lesser Mender's Potion.	Lærer dig at fremstille Mindre Lægedrik.	claude-haiku-5-5
+desc	Teaches you how to craft Lesser Mender's Potion.	Lærer dig at fremstille Let Lægedrik.	madsvcarlsen
 desc	Teaches you how to craft Mender's Potion.	Lærer dig at fremstille Lægedrik.	claude-haiku-5-5
-desc	Teaches you how to craft Greater Mender's Potion.	Lærer dig at fremstille Større Lægedrik.	claude-haiku-5-5
+desc	Teaches you how to craft Greater Mender's Potion.	Lærer dig at fremstille Kraftig Lægedrik.	madsvcarlsen
 desc	Teaches you how to craft Superior Mender's Potion.	Lærer dig at fremstille Overlegen Lægedrik.	claude-haiku-5-5
 desc	Teaches you how to craft Major Mender's Potion.	Lærer dig at fremstille Mægtig Lægedrik.	claude-haiku-5-5
 desc	Teaches you how to craft Potion of Venomous Blood.	Lærer dig at fremstille Drik med Giftigt Blod.	claude-haiku-5-5
@@ -2724,7 +2724,7 @@ desc	Retractable claw, like a razor, on the middle toe.	Indtrækkelig klo, skarp
 desc	A large fragment of an even larger crystal. Residual magic can be felt trickling between your fingers.	Et stort stykke af en endnu større krystal. Man kan mærke restmagi sive mellem fingrene.	claude-haiku-5-5
 desc	While this is in your possession, you are able to safely interact with unstable mana found throughout Shen'dralas.	Så længe du har dette på dig, kan du trygt omgå den ustabile mana, der findes i hele Shen'dralas.	claude-haiku-5-5
 desc	A small glowing stone empowered with the magical essence of Skywall. It is often used as both a currency and a source of magical energy on Zephras Isle.	En lille, glødende sten, fyldt med den magiske essens fra Himmelmuren. Den bruges ofte både som valuta og som kilde til magisk energi på Zefras-øen.	madsvcarlsen
-desc	Teaches you how to make a Greater Healing Potion.	Lærer dig at fremstille en Større Helbredende Drik.	claude-haiku-5-5
+desc	Teaches you how to make a Greater Healing Potion.	Lærer dig at fremstille en Kraftig Helbredende Drik.	madsvcarlsen
 desc	Teaches you how to make a Clever Poultice.	Lærer dig at fremstille et Snedigt Mudderomslag.	claude-haiku-5-5
 desc	Teaches you how to make a Superior Healing Potion.	Lærer dig at fremstille en Fortrinlig Helbredende Drik.	claude-haiku-5-5
 desc	Teaches you how to make a Leather Tourniquet.	Lærer dig at fremstille et Læderstramningsbånd.	claude-haiku-5-5

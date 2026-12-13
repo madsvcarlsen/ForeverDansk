@@ -2,10 +2,11 @@
 local client = { loaded = {}, secret = {} }
 
 function client.region(text)
-  return { text = text, GetText = function(self) return self.text end, SetText = function(self, t) self.text = t end }
+  return { text = text, GetText = function(self) return self.text end, SetText = function(self, t) self.text = t end, IsForbidden = function() return false end }
 end
 
 function InCombatLockdown() return false end
+function client.frame(t) t.IsForbidden = function(self) return self.forbidden == true end return t end
 function CreateFrame()
   return {
     RegisterEvent = function() end,

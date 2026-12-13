@@ -136,8 +136,9 @@ end
 if hooksecurefunc and UnitFrame_Update then
   local english = setmetatable({}, { __mode = "k" })
   local function frameName(frame)
+    if frame:IsForbidden() or ns.paused() then return end
     local unit, region = frame.unit, frame.name
-    if not (unit and region) then return end
+    if not (unit and region) or region:IsForbidden() then return end
     english[frame] = nil
     local isPlayer = UnitIsPlayer(unit)
     if isPlayer == nil or (issecretvalue and issecretvalue(isPlayer)) or isPlayer then return end
@@ -156,7 +157,7 @@ if hooksecurefunc and UnitFrame_Update then
     if key ~= "LALT" and key ~= "RALT" then return end
     local showEnglish = ns.showEnglish()
     for frame, en in pairs(english) do
-      frame.name:SetText(showEnglish and en or ns.npcName(en))
+      if not frame:IsForbidden() then frame.name:SetText(showEnglish and en or ns.npcName(en)) end
     end
   end)
 end
