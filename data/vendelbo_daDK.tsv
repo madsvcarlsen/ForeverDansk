@@ -703,6 +703,7 @@ Antenne	Antenne
 Anthions	Anthions
 Anti	Anti
 Antihellig	Antihelli
+Antik	Antik
 Antikt	Antikt
 Antikveret	Antikweret
 Antikviteter	Antikwiteter
@@ -891,6 +892,7 @@ Arkanists	Arkanists
 Arkanit	Arkanit
 Arkanitbarre	Arkanitbarre
 Arkanitbøje	Arkanitbøje
+Arkanitbøsse	Arkanitbøsse
 Arkanitchampion	Arkanitchampion
 Arkanitdirk	Arkanitdirk
 Arkanitdirke	Arkanitdirke
@@ -1968,6 +1970,8 @@ Bipper	Bipper
 Birketræsmaul	Birketræsmaul
 Biskop	Biskop
 Bisque	Bisque
+Bissekølle	Bissekølle
+Bissens	Bissens
 Bistadetidsel	Bistadetijsel
 Bistadsvægprøve	Bistadswægprøwe
 Bistaskænderens	Bistaskæjerens
@@ -2124,6 +2128,7 @@ Blindvogterens	Blijwogterens
 Blink	Blink
 Blinkende	Blinki
 Blinkslagarmskinner	Blinkslagarmskinner
+Blisterpoteknogler	Blisterpoteknogler
 Blitz	Blitz
 Blitzbombe	Blitzbombe
 Blitzpulversæk	Blitzpulwersæk
@@ -3202,6 +3207,13 @@ Børsteskægmalle	Børstskægmoll
 Børstesnurremalle	Børstesnurremalle
 Børstet	Børstet
 Bøsse	Bøs
+Bøssefærdighed	Bøssefærdighej
+Bøssemager	Bøssemajer
+Bøssemestring	Bøssemestring
+Bøsser	Bøsser
+Bøssespecialisering	Bøssespecialisering
+Bøssesælger	Bøssesæljer
+Bøssetræner	Bøssetræner
 C	C
 CAA	CAA
 CACAO	CACAO
@@ -7959,6 +7971,9 @@ Gang	Gång
 Gangbro	Gångbro
 Ganger	Gånger
 Gangeren	Gångeri
+Gangergevir	Gangerjewir
+Gangerkirtel	Gangerkirtel
+Gangerøje	Gangerøje
 Gangstav	Gangstaw
 Ganns	Ganns
 Ganske	Gansk
@@ -8446,6 +8461,16 @@ Glimmerskalpanserhandsker	Glimmerskalpanserhajsker
 Glimmerskalsabatoner	Glimmerskalsabatoner
 Glimmerskalskulderstykker	Glimmerskalskulderstykker
 Glimmerskjold	Glimmerskjold
+Glimmerskjoldarmskinner	Glimmerskjoldarmskinner
+Glimmerskjoldbenskinner	Glimmerskjoldbenskinner
+Glimmerskjoldbrystplade	Glimmerskjoldbrystplade
+Glimmerskjoldbælte	Glimmerskjoldbælte
+Glimmerskjoldhovedbind	Glimmerskjoldhowedbij
+Glimmerskjoldkappe	Glimmerskjoldkappe
+Glimmerskjoldmantel	Glimmerskjoldmantel
+Glimmerskjoldpanserhandsker	Glimmerskjoldpanserhajsker
+Glimmerskjoldsabatoner	Glimmerskjoldsabatoner
+Glimmerskjoldskulderstykker	Glimmerskjoldskulderstykker
 Glimmervin	Glimmerwin
 Glimmervinsdolk	Glimmerwinsdolk
 Glimmervinsspiritus	Glimmerwinsspiritus
@@ -8689,6 +8714,7 @@ Golemnæve	Gulemnæwe
 Golemolie	Gulemolie
 Golemskårbenklæder	Golemskårbenkleer
 Golemstyrkens	Gulemstyrkens
+Golemsynsbøsse	Gulemsynsbøsse
 Golemsynsgevær	Golemsynsjewær
 Golemtilpassede	Gulemtilpasse
 Golemvagtens	Gulemwagtens
@@ -11510,6 +11536,7 @@ Jagtarmskinner	Jagtarmskinner
 Jagtbue	Jagtbue
 Jagtbukser	Jagtbukser
 Jagtbælte	Jagtbælte
+Jagtbøsse	Jagtbøsse
 Jagtgevær	Jagtjewær
 Jagthandsker	Jatjhajsker
 Jagtkappe	Jagtkappe
@@ -12394,7 +12421,9 @@ Kernehundestøvler	Tjernehujestøwler
 Kernelæder	Tjerneleer
 Kernerracer	Tjernerracer
 Kernerustningssæt	Tjernerustningssæt
+Kernescharpskyttebøsse	Tjernescharpskyttebøsse
 Kernescharpskyttegevær	Tjernescharpskyttejewær
+Kerneskarpskyttebøsse	Tjerneskarpskyttebøsse
 Kerneskarpskyttegevær	Tjerneskarpskyttejewær
 Kernespildata	Tjernespildata
 Kernesten	Tjernesten
@@ -13376,6 +13405,7 @@ Kriger	Krijer
 Krigerarmbånd	Krijerarmbåj
 Krigerbenplader	Krijerbenplader
 Krigerbrystplade	Krijerbrystplade
+Krigerbøsse	Krijerbøsse
 Krigere	Krijere
 Krigeren	Krijeri
 Krigerens	Krijeris
@@ -14475,6 +14505,7 @@ Lemlæst	Lemlæjst
 Lemlæstede	Lemlæste
 Lemlæstelse	Lemlæjstelse
 Lemlæster	Lemlæjster
+Lemlæsterens	Lemlæsterens
 Lemlæstet	Lemlæstet
 Lemlæstning	Lemlæstning
 Lemmer	Lemmer
@@ -14791,6 +14822,7 @@ Luffasvamp	Luffaswamp
 Luft	Luwft
 Luftbobler	Luftbobler
 Luftbånd	Luftbåj
+Luftbøsse	Luftbøsse
 Luftelementarkerne	Luftelementarkerne
 Luften	Luwfti
 Luftens	Luwftis
@@ -14912,6 +14944,7 @@ Lynbolt	Lynboltj
 Lynbolte	Lynbolte
 Lynbombe	Lynbombe
 Lynbølge	Lynbølje
+Lynbøsse	Lynbøsse
 Lynchok	Lynchok
 Lynet	Lynet
 Lynets	Lynes
@@ -15754,6 +15787,7 @@ Maskehandsker	Maskehajsker
 Maskekappe	Maskekappe
 Maskernes	Maskerns
 Maskestøvler	Maskestøwler
+Maskinbøsse	Maskinbøsse
 Maskine	Maskin
 Maskinen	Maskinen
 Maskingevær	Maskingewær
@@ -15947,6 +15981,7 @@ Messias	Messias
 Messing	Messing
 Messingbeslåede	Messingbeslåe
 Messingbeslået	Messingbeslawe
+Messingbolts	Messingbolts
 Messinghalsbånd	Messinghalsbåj
 Messingknoer	Messingknoer
 Messingknojler	Messingknojler
@@ -16161,6 +16196,7 @@ Miniaturplatindiske	Miniaturplatijiske
 Minikort	Minikort
 Minikortindstillinger	Minikortejstillinger
 Minimal	Minimal
+Minimaskinbøsse	Minimaskinbøsse
 Minimaskingevær	Minimaskingewær
 Minimer	Minimer
 Minimuldyr	Minimuldyjr
@@ -16226,6 +16262,7 @@ Mithrilbeslået	Mithrilbeslawe
 Mithrilblunderbøsse	Mithrilblujerbøsse
 Mithrilbrystplade	Mithrilbrystplade
 Mithrilbukser	Mithrilbukser
+Mithrilbøsse	Mithrilbøsse
 Mithrilclaymore	Mithrilclaymore
 Mithrilcylinder	Mithrilcylijer
 Mithrildonnerbøsse	Mithrildonnerbøsse
@@ -16562,6 +16599,7 @@ Mulvericks	Mulwericks
 Mumier	Muwmier
 Mumlende	Mumli
 Mundkurv	Mujkurw
+Mundladerbøsse	Mujladerbøsse
 Mundladergevær	Mujladerjewær
 Mundtentakel	Mujtentakel
 Mundtentakler	Mujtentakler
@@ -16811,6 +16849,8 @@ Månernes	Månernes
 Månerod	Måneruv
 Månerundskjold	Månerujskjold
 Månes	Månes
+Månesigtbøsse	Månesigtbøsse
+Månesigtebøsse	Månesigtebøsse
 Månesigtegevær	Månesigtejewær
 Månesigtgevær	Månesigtjewær
 Måneskin	Måneskin
@@ -16972,6 +17012,7 @@ Mørkhjertet	Mørkhjertet
 Mørkhundeblod	Mørkhujeblåw
 Mørkjern	Mørkjern
 Mørkjernbombe	Mørkjernbombe
+Mørkjernbøsse	Mørkjernbøsse
 Mørkjerngevær	Mørkjerngewær
 Mørkjernhjelm	Mørkjernhjelm
 Mørkjernmanchetter	Mørkjernmanchetter
@@ -16985,6 +17026,7 @@ Mørkjernsbenstykker	Mørkjernsbenstykker
 Mørkjernsbombe	Mørkjernsbombe
 Mørkjernsbomber	Mørkjernsbomber
 Mørkjernsbrynje	Mørkjernsbrynje
+Mørkjernsbøsse	Mørkjernsbøsse
 Mørkjernsdværgforklædning	Mørkjernsdwærgforklædning
 Mørkjernsgevær	Mørkjernsjewær
 Mørkjernsglæde	Mørkjernsglæde
@@ -18812,6 +18854,7 @@ Pergamentstykket	Pergamentstykket
 Peridotkreds	Piridotkreds
 Periodisk	Periodisk
 Periodiske	Periodiske
+Perkussionshaglbøsse	Perkussionshaglbøsse
 Perkussionshaglgevær	Perkussionshagljewær
 Perle	Perle
 Perlebenklæder	Perlebenkleer
@@ -19146,6 +19189,7 @@ Pligtrune	Pligtrune
 Plovtræsskulderstykker	Plowtræsskulderstykker
 Plucky	Plucky
 Pludselig	Pludseli
+Plukke	Pluk
 Plukket	Pluwk
 Plume	Plume
 Plunder	Plunder
@@ -19781,6 +19825,7 @@ Raseribonuseffekt	Raseribonuseffekt
 Raseridrik	Raseridrik
 Raseriet	Raserie
 Raseriets	Raseries
+Raseriflænge	Raseriflæng
 Raseriforbrug	Raseriforbrug
 Raserihammer	Raserihammer
 Raseriildshulerne	Raseriildshulerne
@@ -22063,6 +22108,7 @@ Skaft	Skaft
 Skaftet	Skaftet
 Skal	Skal
 Skala	Skala
+Skalaffyrerhaglbøsse	Skalaffyrerhaglbøsse
 Skalaffyrerhaglgevær	Skalaffyrerhagljewær
 Skalbånd	Skalbåj
 Skaldyr	Skaldyr
@@ -23095,6 +23141,7 @@ Slettemusvågefjer	Slettemuswåjefjer
 Slettepirkerens	Slettepirkerens
 Sletter	Sletter
 Sletternes	Sletternes
+Slettesnigjægerens	Slettesnigjæjerens
 Slettet	Slett
 Slettevandrerfjer	Slettewajrerfjer
 Slettevandrerklo	Slettewajrerklo
@@ -23418,6 +23465,7 @@ Snigmord	Snigmowr
 Snigmorder	Snigmowrder
 Snigmorderens	Snigmorderens
 Snigmordsnotits	Snigmordsnotits
+Snigskyttebøsse	Snigskyttebøsse
 Snigskyttegevær	Snigskyttejewær
 Snigskyttekikkert	Snigskyttekikkert
 Snigskyttens	Snigskyttens
@@ -25038,6 +25086,7 @@ Sunwell	Sunwell
 Super	Super
 Superafkølet	Suwperafkølet
 Superblomstrende	Superblomstri
+Superbøsse	Suwperbøsse
 Supergevær	Superjewær
 Superior	Superior
 Superklistret	Suwperklistret
@@ -25986,6 +26035,7 @@ Thoriumbroderskabets	Thuriumbroderskabets
 Thoriumbrystplade	Thuriumbrystplade
 Thoriumbælte	Thuriumbælte
 Thoriumbælter	Thoriumbælter
+Thoriumbøsse	Thuriumbøsse
 Thoriumcestus	Thuriumcestus
 Thoriumdims	Thoriumdims
 Thoriumgevær	Thoriumjewær
@@ -27679,6 +27729,7 @@ Uglehoved	Uglehu
 Uglekrop	Uglekrop
 Uglens	Uwglis
 Uglestatuette	Uglestatuette
+Uglesynsbøsse	Uglesynsbøsse
 Uglesynsgevær	Uglesynsjewær
 Ugletræner	Ugletræner
 Uglevinge	Uglewinge
@@ -28664,6 +28715,7 @@ Vilde	Wile
 Vildes	Wiles
 Vildfangskædebrynje	Wildfangskædebrynje
 Vildfjer	Wildfjer
+Vildflængedalen	Wildflængedalen
 Vildhammer	Wildhammer
 Vildhammerborgen	Wilhammerborjen
 Vildhammerklanen	Wilhammerklanen
@@ -31472,6 +31524,10 @@ børnebilledbog	børnebilledbog
 børnehjem	bønhjem
 børnehjemmet	bønhjemmet
 børs	børs
+bøsse	bøs
+bøssefærdighed	bøssefærdighej
+bøssemager	bøssemajer
+bøsser	bøsser
 bøvs	bøws
 c	c
 ca	ca
@@ -31996,6 +32052,7 @@ draenei	draenei
 draenethyst	draenethyst
 draenisk	draenisk
 drage	drag
+dragebøsse	drajebøsse
 drageflugtshud	drajeflugtshuv
 dragegevær	drajegewær
 dragehvalp	draghwalp
@@ -41705,6 +41762,7 @@ snigenopdagelse	snijenopdajelse
 sniger	snijer
 snigetilstand	snijetilstaj
 snigmordere	snigmorer
+snigskyttebøsse	snigskyttebøsse
 snigskyttegevær	snigskyttejewær
 snigtilstand	snigtilstaj
 snigtyv	snigtyw

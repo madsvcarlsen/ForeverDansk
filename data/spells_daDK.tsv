@@ -3869,7 +3869,7 @@ text	Increases movement speed by {1}% in Dustwallow Marsh and Swamp of Sorrows.	
 text	Increases movement speed by {1}% in Mount Hyjal.	Øger bevægelsesfarten med {1}% i Hyjal-bjerget.	madsvcarlsen
 text	Increases movement speed by {1}% in Silverpine Forest and Hillsbrad Foothills.	Øger bevægelsesfarten med {1}% i Sølvfyrskoven og Bakkebred-forbjergene.	unknown
 text	Increases movement speed by {1}% in Stranglethorn Vale and Riverglades.	Øger bevægelsesfarten med {1}% i Kvæletornsdalen og Flodlysningerne.	madsvcarlsen
-text	Increases movement speed by {1}% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.	Øger bevægelsesfarten med {1}% i Barlandet, Tusind Nåle, Ragermose-kraalen og Ragermose-bakkerne.	madsvcarlsen
+text	Increases movement speed by {1}% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.	Øger bevægelsesfarten med {1}% i Barlandet, De Tusind Nåle, Ragermose-kraalen og Ragermose-bakkerne.	madsvcarlsen
 text	Increases movement speed by {1}% in Tirisfal Glades, Silverpine Forest, and Shadowfang Keep.	Øger bevægelsesfarten med {1}% i Tirisfal-lysningerne, Sølvfyrskoven og Skyggetandsborgen.	unknown
 text	Increases movement speed while mounted by {1}% in Winterspring.	Øger bevægelsesfarten, mens du rider, med {1}% i Vinterkilden.	unknown
 text	Increases movement speed while mounted by {1}%. This effect does not stack with similar effects.	Øger bevægelsesfarten, mens du rider, med {1}%. Denne effekt kan ikke stables med lignende effekter.	unknown
@@ -4369,14 +4369,14 @@ text	Attaches a Mithril Spike to your shield that deals damage every time you bl
 text	Attaches a Thorium Spike to your shield that deals damage every time you block with it.	Fastgør en Thorium Spike til dit skjold, der gør skade, hver gang du blokerer med det.	unknown
 text	Attaches a chain to your weapon, making it impossible to disarm.	Fastgør en kæde til dit våben, så det ikke kan afvæbnes.	unknown
 text	Attaches a counterweight to a two-handed sword, mace, axe or polearm making it 3% faster.	Fastgør en modvægt til et tohåndssværd, en tohåndskølle, en tohåndsøkse eller et stagevåben, så det bliver 3% hurtigere.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its chance to hit by 3%.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets træfsikkerhed med 3%.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its damage by 1.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets skade med 1.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its damage by 10.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets skade med 10.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its damage by 2.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets skade med 2.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its damage by 3.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets skade med 3.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its damage by 5.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets skade med 5.	unknown
-text	Attaches a permanent scope to a bow or gun that increases its damage by 7.	Fastgør et permanent sigte til en bue eller et gevær, der øger dets skade med 7.	unknown
-text	Attaches a permanent scope to a bow, gun, or crossbow that increases its critical strike chance by {1}%.	Fastgør et permanent sigte til en bue, et gevær eller en armbrøst, der øger dets chance for kritisk slag med {1}%.	unknown
+text	Attaches a permanent scope to a bow or gun that increases its chance to hit by 3%.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets træfsikkerhed med 3%.	madsvcarlsen
+text	Attaches a permanent scope to a bow or gun that increases its damage by 1.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets skade med 1.	madsvcarlsen
+text	Attaches a permanent scope to a bow or gun that increases its damage by 10.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets skade med 10.	madsvcarlsen
+text	Attaches a permanent scope to a bow or gun that increases its damage by 2.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets skade med 2.	madsvcarlsen
+text	Attaches a permanent scope to a bow or gun that increases its damage by 3.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets skade med 3.	madsvcarlsen
+text	Attaches a permanent scope to a bow or gun that increases its damage by 5.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets skade med 5.	madsvcarlsen
+text	Attaches a permanent scope to a bow or gun that increases its damage by 7.	Fastgør et permanent sigte til en bue eller en bøsse, der øger dets skade med 7.	madsvcarlsen
+text	Attaches a permanent scope to a bow, gun, or crossbow that increases its critical strike chance by {1}%.	Fastgør et permanent sigte til en bue, en bøsse eller en armbrøst, der øger dets chance for kritisk slag med {1}%.	madsvcarlsen
 text	Attaches an Iron Spike to your shield that deals damage every time you block with it.	Fastgør en Iron Spike til dit skjold, der gør skade, hver gang du blokerer med det.	unknown
 text	Attaches spurs to your boots that increase your mounted movement speed slightly.	Fastgør sporer til dine støvler, der øger din bevægelsesfart på mounts en smule.	madsvcarlsen
 text	Attack all nearby enemies, dealing weapon damage plus {1} every {2} sec for {3}, and reducing your own movement speed by {4}%.	Angrib alle fjender i nærheden med våbenskade plus {1} hvert {2}. sek i {3}, og sænk din egen bevægelsesfart med {4}%.	unknown
@@ -5860,7 +5860,7 @@ text	Puncture the target, inflicting {1} Physical damage.	Gennemborer målet og 
 text	Punctures target's armor lowering it by {1}.	Gennemborer målets rustning og sænker den med {1}.	unknown
 text	Punctures target's armor lowering it by {1}. Can be applied up to {2} times.	Gennemborer målets rustning og sænker den med {1}. Kan påføres op til {2} gange.	unknown
 text	Punctures target's armor, lowering it by {1}.	Gennemborer målets rustning og sænker den med {1}.	unknown
-text	Purge satyr corruption from a weakened Mosshoof Courser or Thunderhead Skystormer.	Renser en svækket Mosshov Courser eller Thunderhead Skystormer for satyrfordærv.	unknown
+text	Purge satyr corruption from a weakened Mosshoof Courser or Thunderhead Skystormer.	Renser en svækket Mosshov Ganger eller Thunderhead Skystormer for satyrfordærv.	madsvcarlsen
 text	Purifies Essence of Undeath, transmuting it into Essence of Water.	Renser Essence of Undeath og forvandler den til Essence of Water.	unknown
 text	Purifies the friendly target, removing {1} disease {2} and {3} poison {4}.	Renser det venlige mål og fjerner {1} sygdomseffekt og {3} gifteffekt.	unknown
 text	Puts a Bat costume on targeted party member.	Giver det valgte gruppemedlem et flagermuskostume.	unknown
@@ -6782,7 +6782,7 @@ name	Cat's Agility	Kattens Adræthed	claude-haiku-5-5
 name	Mighty Intellect	Mægtig Intelligens	claude-haiku-5-5
 name	2H Sword Specialization	2H-Sværdspecialisering	claude-haiku-5-5
 name	2H Mace Specialization	2H-Køllespecialisering	claude-haiku-5-5
-name	Gun Specialization	Geværspecialisering	claude-haiku-5-5
+name	Gun Specialization	Bøssespecialisering	madsvcarlsen
 name	Bow Specialization	Buespecialisering	claude-haiku-5-5
 name	Frost Blast	Frostslag	claude-haiku-5-5
 name	Cannon Fire	Kanonild	claude-haiku-5-5
@@ -7027,7 +7027,7 @@ text	Increases your damage with One-Handed Maces by {1}.	Øger din skade med enh
 text	Increases your damage with Two-Handed Axes by {1}.	Øger din skade med tohåndsøkser med {1}.	claude-haiku-5-5
 text	Increases your damage with Two-Handed Maces by {1}.	Øger din skade med tohåndskøller med {1}.	claude-haiku-5-5
 text	{1} Nature damage inflicted to melee attackers.	Påfører nærkampsangribere {1} Naturskade.	claude-haiku-5-5
-text	Increases your damage with Guns by {1}.	Øger din skade med geværer med {1}.	claude-haiku-5-5
+text	Increases your damage with Guns by {1}.	Øger din skade med bøsser med {1}.	madsvcarlsen
 text	Increases your damage with Bows by {1}.	Øger din skade med buer med {1}.	claude-haiku-5-5
 text	Increases your stealth by {1}.	Øger dit snigen med {1}.	claude-haiku-5-5
 text	{1} Shadow damage inflicted every {2} sec.	Påfører {1} Skyggeskade hvert {2} sek.	claude-haiku-5-5
@@ -7063,7 +7063,7 @@ name	Nature Resist	Naturmodstand	claude-haiku-5-5
 name	Magic Resist	Magimodstand	claude-haiku-5-5
 name	Veil of Shadow	Skyggeslør	claude-haiku-5-5
 name	Enchanting	Fortryllelse	claude-haiku-5-5
-name	Increased Gun	Forøget Gevær	claude-haiku-5-5
+name	Increased Gun	Forøget Bøsse	madsvcarlsen
 name	Dominate Mind	Behersk Sindet	claude-haiku-5-5
 name	Flame Breath	Flammeånde	claude-haiku-5-5
 name	Boulder	Klippeblok	claude-haiku-5-5
@@ -7119,7 +7119,7 @@ text	Increases your Mana by {1}.	Øger dit mana med {1}.	claude-haiku-5-5
 text	Increase resistance to all types of spells by {1}.	Øger modstanden mod alle typer trolddomme med {1}.	claude-haiku-5-5
 text	Absorbs {1} shadow damage.	Absorberer {1} Skyggeskade.	claude-haiku-5-5
 text	Absorbs {1} holy damage.	Absorberer {1} Hellig skade.	claude-haiku-5-5
-text	Increased Guns +{1}.	Øget Gevær +{1}.	claude-haiku-5-5
+text	Increased Guns +{1}.	Øget Bøsse +{1}.	madsvcarlsen
 text	Absorbs damage.	Opsuger skade.	claude-haiku-5-5
 text	Strikes fear in an enemy, causing it to flee in terror for up to {1}. Only 1 target can be feared at a time.	Indjager frygt i en fjende, så den flygter i rædsel i op til {1}. Kun 1 mål kan være ramt af frygt ad gangen.	claude-haiku-5-5
 text	Shocks an enemy with concussive force, inflicting Nature damage and interrupting the spell being cast for {1}.	Sender et rystende stød ind i en fjende, gør Naturskade og afbryder fjendens trolddom i {1}.	claude-haiku-5-5
@@ -7942,7 +7942,7 @@ text	Increases your damage with One-Handed Axes by {1} and gives a 1% chance of 
 text	Increases your damage with One-Handed Swords by {1} and your chance to parry by 3%.	Øger din skade med enhåndssværd med {1} og din parerchance med 3%.	claude-haiku-5-5
 text	Increases your damage with One-Handed Maces by {1} and has a 1% chance of stunning the target for 5 seconds.	Øger din skade med enhåndskøller med {1} og har 1% chance for at lamme målet i 5 sek.	claude-haiku-5-5
 text	Attack speed increased by {1}%.\nMovement speed increased by {2}%.	Angrebstempoet er øget med {1}%.\nBevægelsesfarten er øget med {2}%.	claude-haiku-5-5
-text	Increases your damage with Guns by {1} and have a 2% chance of stunning the target for 3 seconds.	Øger din skade med geværer med {1} og giver 2% chance for at lamme målet i 3 sek.	claude-haiku-5-5
+text	Increases your damage with Guns by {1} and have a 2% chance of stunning the target for 3 seconds.	Øger din skade med bøsser med {1} og giver 2% chance for at lamme målet i 3 sek.	madsvcarlsen
 text	Increases your damage with Bows and by {1} and has a 2% chance of bleeding the target for 90 damage over 10 seconds.	Øger din skade med buer med {1} og giver 2% chance for at få målet til at bløde for 90 skade over 10 sek.	claude-haiku-5-5
 text	Casting speed slowed by {1}%.	Kastehastigheden er sænket med {1}%.	claude-haiku-5-5
 text	Increases your chance to Critical Hit with Nature Magic by {1}%.	Øger chancen for kritisk slag med din Naturmagi med {1}%.	claude-haiku-5-5
@@ -8197,7 +8197,7 @@ name	Choose Random Powers	Vælg Tilfældige Kræfter	claude-haiku-5-5
 name	Brain Freeze	Hjernefrost	claude-haiku-5-5
 name	Mithril Shield Spike	Mithrilskjoldspids	claude-haiku-5-5
 name	Sand Storm	Sandstorm	claude-haiku-5-5
-name	Machine Gun	Maskingevær	claude-haiku-5-5
+name	Machine Gun	Maskinbøsse	madsvcarlsen
 name	Turtle Scale Breastplate	Skildpaddeskælbrystplade	claude-haiku-5-5
 name	Wolfshead Helm	Ulvehovedhjelm	claude-haiku-5-5
 name	Reflection Field	Refleksionsfelt	claude-haiku-5-5
@@ -9155,7 +9155,7 @@ name	One-Handed Maces	Enhåndskøller	claude-haiku-5-5
 name	Polearms	Stagevåben	claude-haiku-5-5
 name	Two-Handed Swords	Tohåndssværd	claude-haiku-5-5
 name	Unarmed	Ubevæbnet	claude-haiku-5-5
-name	Guns	Geværer	claude-haiku-5-5
+name	Guns	Bøsser	madsvcarlsen
 name	Savage Assault II	Vildt Angreb II	claude-haiku-5-5
 name	Shadowskin	Skyggehud	claude-haiku-5-5
 name	Fumble	Klodsethed	claude-haiku-5-5
@@ -9281,7 +9281,7 @@ name	Minor Discolored Healing Potion	Ringe Misfarvet Helbredende Drik	claude-hai
 name	Consuming Rage	Fortærende Raseri	claude-haiku-5-5
 name	Distracting Spit	Afledende Spyt	claude-haiku-5-5
 name	Bow Mastery	Buemestring	claude-haiku-5-5
-name	Gun Mastery	Geværmestring	claude-haiku-5-5
+name	Gun Mastery	Bøssemestring	madsvcarlsen
 name	Thrown Mastery	Kastevåbenmestring	claude-haiku-5-5
 name	Healing Ward V Passive	Helbredelsesværn V Passiv	claude-haiku-5-5
 name	Wither Touch	Visnende Berøring	claude-haiku-5-5
@@ -9767,7 +9767,7 @@ name	Luffa	Luffasvamp	claude-haiku-5-5
 name	Wild Polymorph	Vild Forheksning	claude-haiku-5-5
 name	Complete Warsong Gulch Quest	Hverv i Krigssangslugten Fuldført	madsvcarlsen
 name	Wisdom of the Timbermaw	Tømmergabets Visdom	claude-haiku-5-5
-name	Minigun	Minimaskingevær	claude-haiku-5-5
+name	Minigun	Minimaskinbøsse	madsvcarlsen
 name	Beasts Deck	Bæstkortstok	claude-haiku-5-5
 name	Warlord Deck	Krigsherrekortstok	claude-haiku-5-5
 name	Elementals Deck	Elementarkortstok	claude-haiku-5-5
@@ -10916,9 +10916,9 @@ text	Increases your attack rating with Two-Handed Maces by {1}.	Øger din angreb
 text	Increases your attack rating with Two-Handed Swords by {1}.	Øger din angrebsvurdering for tohåndssværd med {1}.	claude-haiku-5-5
 text	Increases your attack rating with Staves by {1}.	Øger din angrebsvurdering for stave med {1}.	claude-haiku-5-5
 text	Increases your attack rating with Bows by {1}.	Øger din angrebsvurdering for buer med {1}.	claude-haiku-5-5
-text	Increases your attack rating with Guns by {1}.	Øger din angrebsvurdering for geværer med {1}.	claude-haiku-5-5
+text	Increases your attack rating with Guns by {1}.	Øger din angrebsvurdering for bøsser med {1}.	madsvcarlsen
 text	Increases your attack rating with Thrown weapons by {1}.	Øger din angrebsvurdering for kastevåben med {1}.	claude-haiku-5-5
-text	Increases your chance to critical with all Guns by {1}%.	Øger med {1}% din chance for kritisk slag med alle geværer.	claude-haiku-5-5
+text	Increases your chance to critical with all Guns by {1}%.	Øger med {1}% din chance for kritisk slag med alle bøsser.	madsvcarlsen
 text	Heals an ally for {1}.	Helbreder en allieret for {1}.	claude-haiku-5-5
 text	Creates a Totem of Cleansing	Skaber en totem for rensning.	claude-haiku-5-5
 text	Stuns enemies in a cone in front of the caster, rendering them unable to move or attack for {1}.	Lammer fjender i en kegle foran dig, så de ikke kan bevæge sig eller angribe i {1}.	claude-haiku-5-5
@@ -10936,7 +10936,7 @@ text	Increases your chance to get a critical with One-Handed Swords by {1}%.	Øg
 text	Inflicts normal damage plus {1} to an enemy and its nearest ally.	Forårsager normal skade plus {1} mod en fjende og dens nærmeste allierede.	claude-haiku-5-5
 text	Increases your damage with One-Handed Maces by {1} and has a 1% chance of stunning the target for 8 seconds.	Øger din skade med enhåndskøller med {1} og giver 1% chance for at lamme målet i 8 sek.	claude-haiku-5-5
 text	Causes the target to bleed for {1} damage over {2}.	Får målet til at blø for {1} skade over {2}.	claude-haiku-5-5
-text	Increases your damage with Guns by {1} and have a 2% chance of stunning the target for 5 seconds.	Øger din skade med geværer med {1} og giver 2% chance for at lamme målet i 5 sek.	claude-haiku-5-5
+text	Increases your damage with Guns by {1} and have a 2% chance of stunning the target for 5 seconds.	Øger din skade med bøsser med {1} og giver 2% chance for at lamme målet i 5 sek.	madsvcarlsen
 text	Increases your damage with Bows and by {1} and has a 2% chance of bleeding the target for 180 damage over 10 seconds.	Øger din skade med buer med {1} og giver 2% chance for at få målet til at blø for 180 skade over 10 sek.	claude-haiku-5-5
 text	Increases your attack rating with Crossbows by {1}.	Øger din angrebsvurdering for armbrøster med {1}.	claude-haiku-5-5
 text	Increases Nature spell damage by 3.	Øger skaden fra naturtrolddomme med 3.	claude-haiku-5-5
@@ -12376,9 +12376,9 @@ name	Whirring Bronze Gizmo	Snurrende Bronzedims	madsvcarlsen
 name	Flame Deflector	Flammeafbøjer	claude-haiku-5-5
 name	Heavy Blasting Powder	Tungt Sprængpulver	claude-haiku-5-5
 name	Crafted Solid Shot	Håndlavet Massiv Kugle	claude-haiku-5-5
-name	Silver-plated Shotgun	Sølvbelagt Haglgevær	claude-haiku-5-5
+name	Silver-plated Shotgun	Sølvbelagt Haglbøsse	madsvcarlsen
 name	Bronze Framework	Bronzestel	claude-haiku-5-5
-name	Moonsight Rifle	Månesigtegevær	claude-haiku-5-5
+name	Moonsight Rifle	Månesigtebøsse	madsvcarlsen
 name	Green Tinted Goggles	Grønttonede Beskyttelsesbriller	claude-haiku-5-5
 name	Ice Deflector	Isafværger	claude-haiku-5-5
 name	Iron Strut	Jernstiver	claude-haiku-5-5
@@ -12736,7 +12736,7 @@ name	Forsaken Skill: Daggers	De Forladtes Færdighed: Dolke	claude-haiku-5-5
 name	Forsaken Skill: Maces	De Forladtes Færdighed: Køller	claude-haiku-5-5
 name	Forsaken Skill: Staves	De Forladtes Færdighed: Stave	claude-haiku-5-5
 name	Forsaken Skill: Bows	De Forladtes Færdighed: Buer	claude-haiku-5-5
-name	Forsaken Skill: Guns	De Forladtes Færdighed: Geværer	claude-haiku-5-5
+name	Forsaken Skill: Guns	De Forladtes Færdighed: Bøsser	madsvcarlsen
 name	Forsaken Skill: 2H Axes	De Forladtes Færdighed: Tohåndsøkser	claude-haiku-5-5
 name	Forsaken Skill: 2H Maces	De Forladtes Færdighed: Tohåndskøller	claude-haiku-5-5
 name	Forsaken Skill: 2H Swords	De Forladtes Færdighed: Tohåndssværd	claude-haiku-5-5
@@ -13011,7 +13011,7 @@ name	Summon Tamed Tallstrider	Hidkald Tæmmet Højskrider	madsvcarlsen
 name	Capture Spirit	Indfang Ånd	claude-haiku-5-5
 name	Summon Tamed Turtle	Hidkald Tæmmet Skildpadde	madsvcarlsen
 name	Summon Tamed Zhevra	Hidkald Tæmmet Zhevra	madsvcarlsen
-name	Shoot Gun	Skyd Gevær	claude-haiku-5-5
+name	Shoot Gun	Skyd Bøsse	madsvcarlsen
 name	Shoot Crossbow	Skyd Armbrøst	claude-haiku-5-5
 name	Mebok Smart Drink	Meboks Klogskabsdrik	claude-haiku-5-5
 name	Silk Bandage	Silkebandage	claude-haiku-5-5
@@ -13271,7 +13271,7 @@ name	Anubisath Guardian AOE	Anubisath-vogter AOE	claude-haiku-5-5
 name	Running Speed	Løbefart	claude-haiku-5-5
 name	Holy Sunder	Hellig Sønderrivning	claude-haiku-5-5
 name	Tigule's Strawberry Ice Cream	Tigules Jordbæris	claude-haiku-5-5
-name	"Plucky" Resumes Human Form	"Plucky" Genoptager Menneskeham	claude-haiku-5-5
+name	"Plucky" Resumes Human Form	"Plukke" Genoptager Menneskeham	madsvcarlsen
 name	Heavy Quiver	Tung Kogger	claude-haiku-5-5
 name	Heavy Leather Ammo Pouch	Ammunitionspung af Tungt Læder	claude-haiku-5-5
 name	Dusky Leather Leggings	Mørke Læderbenklæder	claude-haiku-5-5
@@ -13284,7 +13284,7 @@ name	Green Whelp Bracers	Grønne Dragehvalparmskinner	madsvcarlsen
 name	Dusky Belt	Mørkt Bælte	claude-haiku-5-5
 name	Dusky Boots	Mørke Støvler	claude-haiku-5-5
 name	Swift Boots	Hastige Støvler	claude-haiku-5-5
-name	"Plucky" Resumes Chicken Form	"Plucky" Genoptager Hønseham	claude-haiku-5-5
+name	"Plucky" Resumes Chicken Form	"Plukke" Genoptager Hønseham	madsvcarlsen
 name	Scarlet Resurrection	Skarlagen Genoplivning	claude-haiku-5-5
 name	Scarlet Resurrected	Genoplivet af Skarlagen	claude-haiku-5-5
 name	Replenish Mana I	Genopfyld Mana I	claude-haiku-5-5
@@ -13818,7 +13818,7 @@ name	Mithril Casing	Mithrilhylster	claude-haiku-5-5
 name	Catseye Ultra Goggles	Kattøje Ultrabriller	claude-haiku-5-5
 name	Catseye Draught	Kattøjedrik	claude-haiku-5-5
 name	Dark Iron Taskmaster Death	Mørkjern-opsynsmandens Død	claude-haiku-5-5
-name	Mithril Heavy-bore Rifle	Mithrilgevær med Stort Kaliber	claude-haiku-5-5
+name	Mithril Heavy-bore Rifle	Mithrilbøsse med Stort Kaliber	madsvcarlsen
 name	Spellpower Goggles Xtreme	Trolddomskraftbriller Xtreme	claude-haiku-5-5
 name	Parachute Cloak	Faldskærmskappe	claude-haiku-5-5
 name	Deepdive Helmet	Dykkerhjelm	claude-haiku-5-5
@@ -14621,7 +14621,7 @@ text	Teaches you how to sew a Spider Belt.	Lærer dig at sy et Edderkoppebælte.
 text	Allows a tailor to make basic cloth armors up to a maximum potential skill of 75.  Requires cloth found on humanoids.	Giver en skrædder mulighed for at lave simple stofrustninger med en maksimal potentiel færdighed på 75.  Kræver stof, der findes på humanoider.	claude-haiku-5-5
 text	Allows a tailor to make fashionable cloth shirts and armors up to a maximum potential skill of 150.	Giver en skrædder mulighed for at lave moderne stofskjorter og -rustninger med en maksimal potentiel færdighed på 150.	claude-haiku-5-5
 text	Allows a tailor to make shirts and armors that are the height of style up to a maximum potential skill of 225.	Giver en skrædder mulighed for at lave skjorter og rustninger i nyeste mode med en maksimal potentiel færdighed på 225.	claude-haiku-5-5
-text	An improved scope that increases the damage done with your bow or gun.	Et forbedret sigte, der øger den skade, du gør med din bue eller dit gevær.	claude-haiku-5-5
+text	An improved scope that increases the damage done with your bow or gun.	Et forbedret sigte, der øger den skade, du gør med din bue eller din bøsse.	madsvcarlsen
 text	Allows an engineer to make basic contraptions up to a maximum potential skill of 75.  Requires stone and metal found with the mining skill.	Giver en ingeniør mulighed for at lave simple apparater med en maksimal potentiel færdighed på 75.  Kræver sten og metal, der findes med færdigheden minedrift.	claude-haiku-5-5
 text	Allows an engineer to make more powerful devices and explosives up to a maximum potential skill of 150.	Giver en ingeniør mulighed for at lave kraftigere apparater og sprængstoffer med en maksimal potentiel færdighed på 150.	claude-haiku-5-5
 text	Allows an engineer to make bombs and gizmos that are a wonder to behold up to a maximum potential skill of 225.	Giver en ingeniør mulighed for at lave bomber og gadgets, der er et vidunder at se på, med en maksimal potentiel færdighed på 225.	claude-haiku-5-5
@@ -14747,8 +14747,8 @@ text	Teaches your tamed tall strider the Strider Presence ability. Strider Prese
 text	Teaches your tamed wolf the Enraged Howl ability. Enraged Howl increases your party's strength and agility.\nRequires: \nPet Level 13+	Lærer din tæmmede ulv evnen Rasende Hyl. Rasende Hyl øger din gruppes Styrke og Adræthed.\nKræver: \nKæledyrsniveau 13+	claude-haiku-5-5
 text	Teaches your tamed wolf the Rabid Maw ability. Rabid Maw decreases an enemy's strength and agility.\nRequires: \nPet Level 36+	Lærer din tæmmede ulv evnen Hundsgalt Gab. Hundsgalt Gab sænker en fjendes Styrke og Adræthed.\nKræver: \nKæledyrsniveau 36+	claude-haiku-5-5
 text	Increases your chance to critical with all Bows by 1%.	Øger din chance for kritisk slag med alle Buer med 1%.	claude-haiku-5-5
-text	Increases your chance to critical with Guns by {1}%.	Øger din chance for kritisk slag med Geværer med {1}%.	claude-haiku-5-5
-text	Increases your chance to critical with Guns by 2%.	Øger din chance for kritisk slag med Geværer med 2%.	claude-haiku-5-5
+text	Increases your chance to critical with Guns by {1}%.	Øger din chance for kritisk slag med Bøsser med {1}%.	madsvcarlsen
+text	Increases your chance to critical with Guns by 2%.	Øger din chance for kritisk slag med Bøsser med 2%.	madsvcarlsen
 text	Renders the caster immune to magical damage, reduces the Physical damage it takes by {1}, and causes it to summon a Prismatic Exile when hit. Lasts {2}.	Gør besværgeren immun over for magisk skade, reducerer den fysiske skade, den tager, med {1}, og får den til at fremkalde en Prismatic Exile, når den bliver ramt. Varer {2}.	claude-haiku-5-5
 text	Immune to magical damage.\nPhysical damage taken is reduced by {1}.\nSummoning a Prismatic Exile when hit.	Immun over for magisk skade.\nFysisk skade, der tages, reduceres med {1}.\nFremkalder en Prismatic Exile, når den bliver ramt.	claude-haiku-5-5
 text	Unleashes destructive force	Frigør destruktiv kraft	claude-haiku-5-5
@@ -14923,7 +14923,7 @@ text	Skill at using daggers is reduced by {1}.	Færdighed i at bruge dolke er re
 text	Skill at using maces is reduced by {1}.	Færdighed i at bruge køller er reduceret med {1}.	claude-haiku-5-5
 text	Skill at using staves is reduced by {1}.	Færdighed i at bruge stave er reduceret med {1}.	claude-haiku-5-5
 text	Skill at using bows is reduced by {1}.	Færdighed i at bruge buer er reduceret med {1}.	claude-haiku-5-5
-text	Skill at using guns is reduced by {1}.	Færdighed i at bruge geværer er reduceret med {1}.	claude-haiku-5-5
+text	Skill at using guns is reduced by {1}.	Færdighed i at bruge bøsser er reduceret med {1}.	madsvcarlsen
 text	Skill at using two-handed axes is reduced by {1}.	Færdighed i at bruge tohåndsøkser er reduceret med {1}.	claude-haiku-5-5
 text	Skill at using two-handed maces is reduced by {1}.	Færdighed i at bruge tohåndskøller er reduceret med {1}.	claude-haiku-5-5
 text	Skill at using two-handed swords is reduced by {1}.	Færdighed i at bruge tohåndssværd er reduceret med {1}.	claude-haiku-5-5
@@ -15400,7 +15400,7 @@ text	That's odd....	Det er mærkeligt....	claude-haiku-5-5
 text	Whee!	Wiii!	claude-haiku-5-5
 text	Slowly falling.	Falder langsomt.	claude-haiku-5-5
 text	Knocks nearby enemies back, stunning them for {1}.	Slår fjender i nærheden tilbage og bedøver dem i {1}.	claude-haiku-5-5
-text	Pulls out, but does not fire, a rifle.	Trækker et gevær frem, men affyrer det ikke.	claude-haiku-5-5
+text	Pulls out, but does not fire, a rifle.	Trækker en bøsse frem, men affyrer det ikke.	madsvcarlsen
 text	Increases the Physical damage dealt by the caster by {1} and speeds its attack by {2}% for {3}.	Øger besværgerens fysiske skade med {1} og angrebshastigheden med {2}% i {3}.	claude-haiku-5-5
 text	Lulls an enemy to sleep for up to {1}. Any damage caused will awaken the target. Only one target can be asleep at a time.	Får en fjende til at falde i søvn i op til {1}. Al skade, der tilføjes, vækker målet. Kun ét mål kan sove ad gangen.	claude-haiku-5-5
 text	Blasts nearby enemies for Frost damage and freezes them in place for up to {1}.	Rammer fjender i nærheden med Frostskade og fryser dem fast i op til {1}.	claude-haiku-5-5
@@ -16930,7 +16930,7 @@ text	Skill with Axes and Two-Handed Axes increased by {1}. This effect is not cu
 text	Skill with Maces and Two-Handed Maces increased by {1}. This effect is not cumulative with racial bonuses or other ring runes.	Færdighed med køller og tohåndskøller øget med {1}. Denne effekt kan ikke stakkes med raceevnebonusser eller andre ringrunes.	claude-haiku-5-5
 text	Skill with Daggers increased by {1}. This effect is not cumulative with racial bonuses or other ring runes.	Færdighed med dolke øget med {1}. Denne effekt kan ikke stakkes med raceevnebonusser eller andre ringrunes.	claude-haiku-5-5
 text	Skill with Fist Weapons (Unarmed) increased by {1}. This effect is not cumulative with racial bonuses or other ring runes.	Færdighed med knytnævevåben (ubevæbnet) øget med {1}. Denne effekt kan ikke stakkes med raceevnebonusser eller andre ringrunes.	claude-haiku-5-5
-text	Skill with Bows, Guns, Crossbows, and Thrown weapons increased by {1}.  This effect is not cumulative with racial bonuses or other ring runes.	Færdighed med buer, geværer, armbrøster og kastevåben øget med {1}.  Denne effekt kan ikke stakkes med raceevnebonusser eller andre ringrunes.	claude-haiku-5-5
+text	Skill with Bows, Guns, Crossbows, and Thrown weapons increased by {1}.  This effect is not cumulative with racial bonuses or other ring runes.	Færdighed med buer, bøsser, armbrøster og kastevåben øget med {1}.  Denne effekt kan ikke stakkes med raceevnebonusser eller andre ringrunes.	madsvcarlsen
 text	Skill with Staves and Polearms increased by {1}. This effect is not cumulative with racial bonuses or other ring runes.	Færdighed med stave og stagevåben øget med {1}. Denne effekt kan ikke stakkes med raceevnebonusser eller andre ringrunes.	claude-haiku-5-5
 text	Chance to hit with melee attacks increased by {1}% and chance for enemies to dodge your melee attacks reduced by {2}% while in Bear Form, Cat Form, or Dire Bear Form. Not cumulative with other ring runes.	Træfsikkerhed ved nærkampsangreb øget med {1}% og fjendernes chance for at undvige dine nærkampsangreb reduceret med {2}%, mens du er i Bjørneham, Katteham eller Urbjørneham. Kan ikke stakkes med andre ringrunes.	claude-haiku-5-5
 text	A targeted party member is protected from all physical attacks for {1}, but during that time they cannot attack or use physical abilities.  Players may only have one Blessing on them per Paladin at any one time.  Once protected, the target cannot be made invulnerable by Divine Shield, Divine Protection or Blessing of Protection again for {2}.	Et valgt gruppemedlem er beskyttet mod alle fysiske angreb i {1}, men i den tid kan vedkommende hverken angribe eller bruge fysiske evner.  Spillere kan kun have én Velsignelse på sig pr. paladin ad gangen.  Når målet er beskyttet, kan målet ikke igen gøres usårligt af Guddommeligt Skjold, Guddommelig Beskyttelse eller Beskyttelsens Velsignelse i {2}.	claude-haiku-5-5
@@ -19150,7 +19150,7 @@ text	Returning.	Vender tilbage.	claude-haiku-5-5
 text	Fires an instant Shot that divides multiple times to strike up to {1} targets. Your initial target takes weapon damage plus {2} and each subsequent target takes 35% less damage. Hydra Shot shares its cooldown with Arcane Shot.	Affyrer et øjeblikkeligt skud, der deler sig flere gange og rammer op til {1} mål. Dit oprindelige mål tager våbenskade plus {2}, og hvert efterfølgende mål tager 35% mindre skade. Hydraskud deler sin nedkøling med Arkanskud.	claude-haiku-5-5
 text	Gain the ability to purchase and craft Class Tier 1 Legging recipes from Aisarra Nightmeadow.	Giver dig evnen til at købe og fremstille opskrifter på Benklæder af Klassetrin 1 hos Aisarra Nightmeadow.	claude-haiku-5-5
 text	Gain the ability to purchase and craft your choice of Class Tier 1 Glove, Shoulder, or Boot recipes from Aisarra Nightmeadow.	Giver dig evnen til at købe og fremstille opskrifter på Handsker, Skulderbeskyttere eller Støvler af Klassetrin 1 efter eget valg hos Aisarra Nightmeadow.	claude-haiku-5-5
-text	In The Barrens, Thousand Needles, Razorfen Kraul, or Razorfen Downs, movement speed increased by {1}%.	I Barlandet, Tusind Nåle, Ragermose-kraalen eller Ragermose-bakkerne øges bevægelsesfarten med {1}%.	claude-haiku-5-5
+text	In The Barrens, Thousand Needles, Razorfen Kraul, or Razorfen Downs, movement speed increased by {1}%.	I Barlandet, De Tusind Nåle, Ragermose-kraalen eller Ragermose-bakkerne øges bevægelsesfarten med {1}%.	madsvcarlsen
 text	Magmatus ignites the target, inflicting {1} Fire damage and additional Fire damage every {2} sec for {3}.	Magmatus antænder målet og forvolder {1} Ildskade og yderligere Ildskade hvert {2} sek. i {3}.	claude-haiku-5-5
 text	Inflicts Nature damage to nearby enemies, slowing them for up to {1}.	Forvolder Naturskade til fjender i nærheden og bremser dem i op til {1}.	claude-haiku-5-5
 text	Melee weapon attacks deal {1} Nature damage to both you and your target.	Nærkampsvåbenangreb forvolder {1} Naturskade både til dig og til dit mål.	claude-haiku-5-5
@@ -19836,7 +19836,7 @@ text	Places a Blessing on the friendly target, increasing total stats by {1}% fo
 text	Places a Blessing on the friendly target, restoring {1} mana every {2} sec for {3}. Players may only have one Blessing on them per Paladin at any one time.	Placerer en Velsignelse på et venligt mål, der gendanner {1} mana hvert {2}. sek. i {3}. En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	claude-haiku-5-5
 text	Places a Blessing on the party member, reducing the amount of all threat generated by {1}% for {2}. Players may only have one Blessing on them per Paladin at any one time.	Placerer en Velsignelse på et gruppemedlem, der sænker mængden af al skabt trussel med {1}% i {2}. En spiller kan kun have én Velsignelse fra hver Paladin ad gangen.	claude-haiku-5-5
 text	Profession	Håndværk	claude-haiku-5-5
-text	Pulls out and readies, but does not fire, a rifle.	Trækker et gevær frem og gør det klar, men affyrer det ikke.	claude-haiku-5-5
+text	Pulls out and readies, but does not fire, a rifle.	Trækker en bøsse frem og gør det klar, men affyrer det ikke.	madsvcarlsen
 text	Reduces all incoming damage by {1}. 	Reducerer al indkommende skade med {1}. 	claude-haiku-5-5
 text	Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by {1} sec.	Reducerer nedkølingen for dine evner Sigtet Skud, Multi-Skud og Striderspark med {1} sek.	claude-haiku-5-5
 text	Reduces the cooldown of your Blink spell by {1} sec.	Reducerer nedkølingen for din Glimt-besværgelse med {1} sek.	claude-haiku-5-5

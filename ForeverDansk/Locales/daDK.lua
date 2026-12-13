@@ -292,7 +292,7 @@ ns.NPC_TITLES = {
   ["Tailoring Trainer"] = "Skræddertræner",
   ["General Goods"] = "Blandede Varer", ["Trade Goods"] = "Handelsvarer", ["Food & Drink"] = "Mad & Drikke",
   ["Bartender"] = "Bartender", ["Butcher"] = "Slagter", ["Baker"] = "Bager", ["Tailor"] = "Skrædder",
-  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Geværsmed", ["Weaponsmith"] = "Våbensmed",
+  ["Bowyer"] = "Buemager", ["Fletcher"] = "Pilemager", ["Gunsmith"] = "Bøssemager", ["Weaponsmith"] = "Våbensmed",
   ["Armorer"] = "Rustningsmager", ["Armorer & Shieldcrafter"] = "Rustnings- & Skjoldmager",
   ["Weapon Merchant"] = "Våbenkøbmand", ["Armor Merchant"] = "Rustningskøbmand", ["Shield Merchant"] = "Skjoldkøbmand",
   ["Cloth Armor Merchant"] = "Stofrustningskøbmand", ["Leather Armor Merchant"] = "Læderrustningskøbmand",
@@ -419,7 +419,7 @@ L.SPEED = { en = "Speed", da = "Hastighed" }
 ns.ITEM_WORDS = {
   Cloth = "Stof", Leather = "Læder", Mail = "Brynje", Plate = "Plade", Shield = "Skjold",
   Axe = "Økse", Sword = "Sværd", Mace = "Kølle", Dagger = "Dolk", Staff = "Stav", Polearm = "Stagevåben",
-  ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Gevær", Crossbow = "Armbrøst", Wand = "Tryllestav",
+  ["Fist Weapon"] = "Knytnævevåben", Bow = "Bue", Gun = "Bøsse", Crossbow = "Armbrøst", Wand = "Tryllestav",
   Thrown = "Kastevåben", ["Fishing Pole"] = "Fiskestang", Miscellaneous = "Diverse", Idol = "Idol", Libram = "Libram",
   Totem = "Totem", Arrow = "Pil", Bullet = "Kugle", Cosmetic = "Kosmetisk", Exotic = "Eksotisk", Spear = "Spyd",
   Warglaives = "Krigsglaiver",
@@ -589,7 +589,7 @@ L.TOOLTIP_ITEM_STAT_SKILL_STAVES_INCREASE = { en = "Equip: Increased Staves +%1$
 L.TOOLTIP_ITEM_STAT_SKILL_POLEARMS_INCREASE = { en = "Equip: Increased Polearms +%1$d.", da = "Påtaget: Øget Stagevåben +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_BOWS_INCREASE = { en = "Equip: Increased Bows +%1$d.", da = "Påtaget: Øget Buer +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_CROSSBOWS_INCREASE = { en = "Equip: Increased Crossbows +%1$d.", da = "Påtaget: Øget Armbrøster +%1$d." }
-L.TOOLTIP_ITEM_STAT_SKILL_GUNS_INCREASE = { en = "Equip: Increased Guns +%1$d.", da = "Påtaget: Øget Geværer +%1$d." }
+L.TOOLTIP_ITEM_STAT_SKILL_GUNS_INCREASE = { en = "Equip: Increased Guns +%1$d.", da = "Påtaget: Øget Bøsser +%1$d.", by = "madsvcarlsen" }
 L.TOOLTIP_ITEM_STAT_SKILL_WANDS_INCREASE = { en = "Equip: Increased Wands +%1$d.", da = "Påtaget: Øget Tryllestave +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_THROWN_WEAPONS_INCREASE = { en = "Equip: Increased Thrown Weapons +%1$d.", da = "Påtaget: Øget Kastevåben +%1$d." }
 L.TOOLTIP_ITEM_STAT_SKILL_ALCHEMY_INCREASE = { en = "Equip: Increased Alchemy +%1$d.", da = "Påtaget: Øget Alkemi +%1$d." }
@@ -791,7 +791,7 @@ L.ITEM_MOD_CROSSBOWS = { en = "Increases crossbows skill by %s.", da = "Øger ar
 L.ITEM_MOD_DAGGERS = { en = "Increases daggers skill by %s.", da = "Øger dolkfærdighed med %s." }
 L.ITEM_MOD_DUAL_WIELD = { en = "Increases dual wield skill by %s.", da = "Øger tovåbenkampfærdighed med %s." }
 L.ITEM_MOD_FIST_WEAPONS = { en = "Increases fist weapons skill by %s.", da = "Øger knytnævevåbenfærdighed med %s." }
-L.ITEM_MOD_GUNS = { en = "Increases guns skill by %s.", da = "Øger geværfærdighed med %s." }
+L.ITEM_MOD_GUNS = { en = "Increases guns skill by %s.", da = "Øger bøssefærdighed med %s.", by = "madsvcarlsen" }
 L.ITEM_MOD_MACES = { en = "Increases maces skill by %s.", da = "Øger køllefærdighed med %s." }
 L.ITEM_MOD_POLEARMS = { en = "Increases polearms skill by %s.", da = "Øger stagevåbenfærdighed med %s." }
 L.ITEM_MOD_STAVES = { en = "Increases staves skill by %s.", da = "Øger stavfærdighed med %s." }
@@ -4885,7 +4885,7 @@ L.TUTORIAL_TITLE44 = { en = "Ranged Weapons", da = "Skydevåben", by = "claude-h
 L.TUTORIAL_TITLE45 = { en = "Ammunition", da = "Ammunition", by = "claude-haiku-5-5" }
 L.TUTORIAL43 = { en = "A quest giver with a gray '!' over its head has a quest that you are too low level to accept. Check back once you gain a few levels.", da = "En hvervgiver med et grå '!' over hovedet har et hverv, som du er for lavt niveau til at acceptere. Kig tilbage, når du har fået nogle niveauer.", by = "claude-haiku-5-5" }
 L.TUTORIAL44 = { en = "You have obtained a ranged weapon. To use it, first equip the weapon by opening your |cffffd200Character Info|r and your |cffffd200Backpack|r and dragging the item onto your character.|n|nThen, open up your |cffffd200Spellbook|r and drag the |cffffd200Shoot|r or |cffffd200Throw|r ability onto your action bar.|n|nOnly hunters, warriors and rogues may use ranged weapons. Mages, priests and warlocks may use wands.", da = "Du har fået et skydevåben. For at bruge det skal du først påtage dig våbnet ved at åbne din |cffffd200Karakterinfo|r og din |cffffd200Rygsæk|r og trække genstanden over på din karakter.|n|nDerefter åbner du din |cffffd200Trolddomsbog|r og trækker evnen |cffffd200Skyd|r eller |cffffd200Kast|r over på din handlingsbjælke.|n|nKun jægere, krigere og skurke må bruge skydevåben. Magikere, præster og heksemestre må bruge tryllestave.", by = "claude-haiku-5-5" }
-L.TUTORIAL45 = { en = "You cannot fire bows and guns without ammunition. To purchase ammunition, visit a gun or bow merchant in a city. To equip ammunition, |cffffd200Right Click|r it.", da = "Du kan ikke skyde med buer og geværer uden ammunition. For at købe ammunition skal du besøge en købmand med geværer eller buer i en by. For at påtage dig ammunition skal du |cffffd200højreklikke|r på den.", by = "claude-haiku-5-5" }
+L.TUTORIAL45 = { en = "You cannot fire bows and guns without ammunition. To purchase ammunition, visit a gun or bow merchant in a city. To equip ammunition, |cffffd200Right Click|r it.", da = "Du kan ikke skyde med buer og bøsser uden ammunition. For at købe ammunition skal du besøge en købmand med bøsser eller buer i en by. For at påtage dig ammunition skal du |cffffd200højreklikke|r på den.", by = "madsvcarlsen" }
 L.SHOW_IGNORE_LIST = { en = "Show Ignore List", da = "Vis ignoreringsliste", by = "claude-haiku-5-5" }
 L.SHOW_FRIENDS_LIST = { en = "Show Friends List", da = "Vis venneliste", by = "claude-haiku-5-5" }
 L.FILTER = { en = "Filter", da = "Filter", by = "claude-haiku-5-5" }
@@ -7169,7 +7169,7 @@ L.FILTER_TO_UNKNOWN_COMBATLOG_TOOLTIP = { en = "Actions performed on invisible t
 L.SWING_DAMAGE_COMBATLOG_TOOLTIP = { en = "Shows melee swings that deal full or partial damage.", da = "Viser nærkampsangreb, der giver fuld eller delvis skade.", by = "claude-haiku-5-5" }
 L.MELEE_COMBATLOG_TOOLTIP = { en = "Shows natural melee swings.", da = "Viser de almindelige nærkampsangreb.", by = "claude-haiku-5-5" }
 L.SWING_MISSED_COMBATLOG_TOOLTIP = { en = "Show melee swings that do not deal damage.", da = "Vis nærkampsangreb, der ikke giver skade.", by = "claude-haiku-5-5" }
-L.RANGED_COMBATLOG_TOOLTIP = { en = "Shows attacks from bows, guns, thrown weapons, and wands.", da = "Viser angreb fra buer, geværer, kastevåben og tryllestave.", by = "claude-haiku-5-5" }
+L.RANGED_COMBATLOG_TOOLTIP = { en = "Shows attacks from bows, guns, thrown weapons, and wands.", da = "Viser angreb fra buer, bøsser, kastevåben og tryllestave.", by = "madsvcarlsen" }
 L.RANGE_DAMAGE_COMBATLOG_TOOLTIP = { en = "Show ranged shots that deal full or partial damage.", da = "Vis skydeskud, der giver fuld eller delvis skade.", by = "claude-haiku-5-5" }
 L.RANGE_MISSED_COMBATLOG_TOOLTIP = { en = "Show ranged shots that fail to deal damage.", da = "Vis skydeskud, der ikke giver skade.", by = "claude-haiku-5-5" }
 L.AURAS_COMBATLOG_TOOLTIP = { en = "Shows message about beneficial and harmful state effects.", da = "Viser besked om gavnlige og skadelige tilstandseffekter.", by = "claude-haiku-5-5" }
@@ -25794,7 +25794,7 @@ L.ITEM_MOD_CROSSBOWS_SHORT = { en = "Crossbows Skill", da = "Armbrøstfærdighed
 L.ITEM_MOD_DAGGERS_SHORT = { en = "Daggers Skill", da = "Dolkefærdighed", by = "claude-haiku-5-5" }
 L.ITEM_MOD_DUAL_WIELD_SHORT = { en = "Dual Wield Skill", da = "Dobbeltvåbenfærdighed", by = "claude-haiku-5-5" }
 L.ITEM_MOD_FIST_WEAPONS_SHORT = { en = "Fist Weapons Skill", da = "Knytnævevåbenfærdighed", by = "claude-haiku-5-5" }
-L.ITEM_MOD_GUNS_SHORT = { en = "Guns Skill", da = "Geværfærdighed", by = "claude-haiku-5-5" }
+L.ITEM_MOD_GUNS_SHORT = { en = "Guns Skill", da = "Bøssefærdighed", by = "madsvcarlsen" }
 L.ITEM_MOD_MACES_SHORT = { en = "Maces Skill", da = "Køllefærdighed", by = "claude-haiku-5-5" }
 L.ITEM_MOD_POLEARMS_SHORT = { en = "Polearms Skill", da = "Stagevåbenfærdighed", by = "claude-haiku-5-5" }
 L.ITEM_MOD_STAVES_SHORT = { en = "Staves Skill", da = "Stavfærdighed", by = "claude-haiku-5-5" }
@@ -25933,7 +25933,7 @@ L["TWO-HANDED_AXES"] = { en = "Two-handed Axes", da = "Tohåndsøkser", by = "cl
 L.POLEARMS = { en = "Polearms", da = "Stangvåben", by = "claude-haiku-5-5" }
 L.BOWS = { en = "Bows", da = "Buer", by = "claude-haiku-5-5" }
 L.CROSSBOWS = { en = "Crossbows", da = "Armbrøste", by = "claude-haiku-5-5" }
-L.GUNS = { en = "Guns", da = "Geværer", by = "claude-haiku-5-5" }
+L.GUNS = { en = "Guns", da = "Bøsser", by = "madsvcarlsen" }
 L.WANDS = { en = "Wands", da = "Tryllestave", by = "claude-haiku-5-5" }
 L.THROWN = { en = "Thrown", da = "Kastevåben", by = "claude-haiku-5-5" }
 L.ALCHEMY = { en = "Alchemy", da = "Alkemi", by = "claude-haiku-5-5" }
@@ -25999,7 +25999,7 @@ L["TOOLTIP_ITEM_STAT_SKILL_TWO-HANDED_AXES_DECREASE"] = { en = "Equip: Decreased
 L.TOOLTIP_ITEM_STAT_SKILL_POLEARMS_DECREASE = { en = "Equip: Decreased Polearms -%1$d.", da = "Påtaget: Reduceret stagevåbenfærdighed -%1$d.", by = "claude-haiku-5-5" }
 L.TOOLTIP_ITEM_STAT_SKILL_BOWS_DECREASE = { en = "Equip: Decreased Bows -%1$d.", da = "Påtaget: Reduceret buefærdighed -%1$d.", by = "claude-haiku-5-5" }
 L.TOOLTIP_ITEM_STAT_SKILL_CROSSBOWS_DECREASE = { en = "Equip: Decreased Crossbows -%1$d.", da = "Påtaget: Reduceret armbrøstfærdighed -%1$d.", by = "claude-haiku-5-5" }
-L.TOOLTIP_ITEM_STAT_SKILL_GUNS_DECREASE = { en = "Equip: Decreased Guns -%1$d.", da = "Påtaget: Reduceret geværfærdighed -%1$d.", by = "claude-haiku-5-5" }
+L.TOOLTIP_ITEM_STAT_SKILL_GUNS_DECREASE = { en = "Equip: Decreased Guns -%1$d.", da = "Påtaget: Reduceret bøssefærdighed -%1$d.", by = "madsvcarlsen" }
 L.TOOLTIP_ITEM_STAT_SKILL_WANDS_DECREASE = { en = "Equip: Decreased Wands -%1$d.", da = "Påtaget: Reduceret tryllestavsfærdighed -%1$d.", by = "claude-haiku-5-5" }
 L.TOOLTIP_ITEM_STAT_SKILL_THROWN_WEAPONS_DECREASE = { en = "Equip: Decreased Thrown Weapons -%1$d.", da = "Påtaget: Reduceret kastevåbenfærdighed -%1$d.", by = "claude-haiku-5-5" }
 L.TOOLTIP_ITEM_STAT_SKILL_ALCHEMY_DECREASE = { en = "Equip: Decreased Alchemy -%1$d.", da = "Påtaget: Reduceret alkemi -%1$d.", by = "claude-haiku-5-5" }

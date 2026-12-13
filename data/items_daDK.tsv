@@ -1980,7 +1980,7 @@
 9/2	Pattern: Cloak of Earth and Sky	Mønster: Kappe af Jord og Himmel	claude-haiku-5-5
 9/2	Pattern: Felblood Soul Bag	Mønster: Fælblodssjæletaske	claude-haiku-5-5
 9/3	Schematic: SAF-T Ultra Precision Scope	Tegning: SAF-T Ultrapræcis Sigtekikkert	claude-haiku-5-5
-9/3	Schematic: Hyper Deluxe Sniper Rifle Mk XVII	Tegning: Hyper Deluxe Snigskyttegevær Mk XVII	claude-haiku-5-5
+9/3	Schematic: Hyper Deluxe Sniper Rifle Mk XVII	Tegning: Hyper Deluxe Snigskyttebøsse Mk XVII	madsvcarlsen
 12/0	Reliquary of Tyr	Tyrs Relikviekiste	claude-haiku-5-5
 4/0	Seal of Wrynn	Wrynns Segl	claude-haiku-5-5
 9/1	Pattern: Guardian Belt	Mønster: Vogterbælte	claude-haiku-5-5
@@ -2091,7 +2091,7 @@
 9/2	Pattern: Flarecore Wraps	Mønster: Glødkerne-håndledsbind	madsvcarlsen
 9/3	Schematic: Biznicks 247x128 Accurascope	Tegning: Biznicks 247x128 Nøjagtighedskikkert	claude-haiku-5-5
 9/3	Schematic: Force Reactive Disk	Tegning: Kraftreaktiv Skive	claude-haiku-5-5
-9/3	Schematic: Core Marksman Rifle	Tegning: Kerneskarpskyttegevær	claude-haiku-5-5
+9/3	Schematic: Core Marksman Rifle	Tegning: Kerneskarpskyttebøsse	madsvcarlsen
 12/0	Pristine Black Diamond	Uplettet Sort Diamant	claude-haiku-5-5
 4/0	Tidal Loop	Tidevandsring	claude-haiku-5-5
 4/0	Ocean's Breeze	Havets Brise	claude-haiku-5-5
@@ -2716,7 +2716,7 @@
 4/2	Wild Wristguards	Vilde Håndledsbeskyttere	claude-haiku-5-5
 4/0	Ring of Nature's Cycles	Naturens Kredsløbs Ring	claude-haiku-5-5
 4/3	Ketharas' Linked Belt	Ketharas' Lænket Bælte	claude-haiku-5-5
-15/4	Holstered Replica Ironforge Air Rifle	Hylstret Replika af Jernsmedje-Luftgevær	claude-haiku-5-5
+15/4	Holstered Replica Ironforge Air Rifle	Hylstret Replika af Jernsmedje-Luftbøsse	madsvcarlsen
 15/0	Level 23 Hunter Supplies	Niveau 23 Jægerforsyninger	claude-haiku-5-5
 15/0	Level 38 Hunter Supplies	Niveau 38 Jægerforsyninger	claude-haiku-5-5
 15/0	Level 57 Hunter Supplies	Niveau 57 Jægerforsyninger	claude-haiku-5-5
@@ -2739,7 +2739,7 @@
 4/0	Spectral Bear Tabard	Spektralbjørnetabard	claude-haiku-5-5
 15/0	Level 60 Tradeskill Supplies	Niveau 60 Håndværksforsyninger	claude-haiku-5-5
 2/7	Frostfall	Frostfald	claude-haiku-5-5
-15/4	Replica Ironforge Air Rifle	Replika af Jernsmedje-Luftgevær	claude-haiku-5-5
+15/4	Replica Ironforge Air Rifle	Replika af Jernsmedje-Luftbøsse	madsvcarlsen
 4/0	Mathystra Channeling Orb	Mathystras Kanaliseringskugle	claude-haiku-5-5
 4/0	Onu's Patience	Onus Tålmodighed	claude-haiku-5-5
 2/10	Fallen Dragon's Scepter	Den Faldne Drages Scepter	claude-haiku-5-5
@@ -2807,7 +2807,7 @@
 9/4	Plans: Deadly Bronze Poniard	Smedeplan: Dødbringende Bronzedolk	claude-haiku-5-5
 4/1	Cloak of the Faith	Troens Kappe	claude-haiku-5-5
 2/2	Daryl's Hunting Bow	Daryls Jagtbue	claude-haiku-5-5
-2/3	Daryl's Hunting Rifle	Daryls Jagtgevær	claude-haiku-5-5
+2/3	Daryl's Hunting Rifle	Daryls Jagtbøsse	madsvcarlsen
 2/1	Dwarven Tree Chopper	Dværgisk Træhugger	claude-haiku-5-5
 2/15	Thornblade	Tornklinge	claude-haiku-5-5
 4/1	Silk Mantle of Gamn	Gamns Silkemantel	claude-haiku-5-5
@@ -2817,7 +2817,7 @@
 2/10	Icicle Rod	Istappestav	claude-haiku-5-5
 4/1	Watch Master's Cloak	Vagtmesterens Kappe	claude-haiku-5-5
 4/1	Night Watch Pantaloons	Nattevagtens Bukser	claude-haiku-5-5
-2/3	Skorn's Rifle	Skorns Gevær	claude-haiku-5-5
+2/3	Skorn's Rifle	Skorns Bøsse	madsvcarlsen
 2/0	Thelsamar Axe	Thelsamar-økse	claude-haiku-5-5
 4/6	Ironplate Buckler	Jernpladerundskjold	claude-haiku-5-5
 4/1	Robe of the Keeper	Vogterens Kåbe	claude-haiku-5-5
@@ -2891,12 +2891,12 @@
 9/4	Plans: Shadow Crescent Axe	Smedeplan: Skyggemånøkse	claude-haiku-5-5
 9/4	Plans: Green Iron Shoulders	Smedeplan: Grønne Jernskulderstykker	claude-haiku-5-5
 9/4	Plans: Polished Steel Boots	Smedeplan: Polerede Stålstøvler	claude-haiku-5-5
-2/3	Flash Rifle	Lyngevær	claude-haiku-5-5
+2/3	Flash Rifle	Lynbøsse	madsvcarlsen
 4/2	Tiger Hunter Gloves	Tigerjægerhandsker	claude-haiku-5-5
 4/2	Panther Hunter Leggings	Pantherjægerbenklæder	claude-haiku-5-5
 4/2	Excelsior Boots	Excelsiorstøvler	claude-haiku-5-5
 2/2	Master Hunter's Bow	Mesterjægerens Bue	claude-haiku-5-5
-2/3	Master Hunter's Rifle	Mesterjægerens Gevær	claude-haiku-5-5
+2/3	Master Hunter's Rifle	Mesterjægerens Bøsse	madsvcarlsen
 4/0	Choker of the High Shaman	Den Høje Shamans Halsbånd	claude-haiku-5-5
 4/1	Medicine Blanket	Medicintæppe	claude-haiku-5-5
 4/1	Darktide Cape	Mørkebølgekappe	claude-haiku-5-5
@@ -2950,7 +2950,7 @@
 9/3	Schematic: Small Seaforium Charge	Tegning: Lille Seaforiumladning	claude-haiku-5-5
 9/3	Schematic: Shadow Goggles	Tegning: Skyggebriller	claude-haiku-5-5
 9/3	Schematic: Flame Deflector	Tegning: Flammeafleder	claude-haiku-5-5
-9/3	Schematic: Moonsight Rifle	Tegning: Månesigtegevær	claude-haiku-5-5
+9/3	Schematic: Moonsight Rifle	Tegning: Månesigtebøsse	madsvcarlsen
 9/3	Schematic: Discombobulator Ray	Tegning: Diskombobulatorstråle	claude-haiku-5-5
 9/3	Schematic: Portable Bronze Mortar	Tegning: Bærbar Bronzemortér	claude-haiku-5-5
 9/3	Schematic: Goblin Land Mine	Tegning: Goblin-landmine	claude-haiku-5-5
@@ -3392,7 +3392,7 @@
 15/0	Kum'isha's Junk	Kum'ishas Skrammel	claude-haiku-5-5
 9/3	Schematic: Bright-Eye Goggles	Tegning: Skarpøjede Briller	claude-haiku-5-5
 9/3	Schematic: Catseye Ultra Goggles	Tegning: Ultra Katteøjebriller	claude-haiku-5-5
-9/3	Schematic: Mithril Heavy-bore Rifle	Tegning: Storkalibret Mithrilgevær	claude-haiku-5-5
+9/3	Schematic: Mithril Heavy-bore Rifle	Tegning: Storkalibret Mithrilbøsse	madsvcarlsen
 9/3	Schematic: Parachute Cloak	Tegning: Faldskærmskappe	claude-haiku-5-5
 4/1	Brewer's Gloves	Brygmesterhandsker	claude-haiku-5-5
 4/1	Long Draping Cape	Lang Draperet Kappe	claude-haiku-5-5
@@ -3499,7 +3499,7 @@
 4/1	Ethereal Mist Cape	Æterisk Tågekappe	claude-haiku-5-5
 4/2	Clouddrift Mantle	Skyflyderens Mantel	claude-haiku-5-5
 4/1	Breezecloud Bracers	Skybrisens Armskinner	claude-haiku-5-5
-4/2	Plainstalker Tunic	Slettepirkerens Tunika	claude-haiku-5-5
+4/2	Plainstalker Tunic	Slettesnigjægerens Tunika	madsvcarlsen
 4/3	Outrider Leggings	Forpostrytterens Benklæder	claude-haiku-5-5
 4/1	Moonlit Amice	Månebelyst Amice	claude-haiku-5-5
 4/1	Quintis' Research Gloves	Quintis' Forskningshandsker	claude-haiku-5-5
@@ -3574,7 +3574,7 @@
 12/0	Crystal of Zin-Malor	Zin-Malors Krystal	claude-haiku-5-5
 4/0	Father Flame	Fader Flamme	claude-haiku-5-5
 4/0	Felstone Good Luck Charm	Felstone Lykkeamulet	claude-haiku-5-5
-2/3	Farmer Dalson's Shotgun	Bonde Dalsons Haglgevær	claude-haiku-5-5
+2/3	Farmer Dalson's Shotgun	Bonde Dalsons Haglbøsse	madsvcarlsen
 4/0	Dalson Family Wedding Ring	Dalsonfamiliens Vielsesring	claude-haiku-5-5
 9/6	Recipe: Mighty Rage Potion	Opskrift: Vældig Raseridrik	claude-haiku-5-5
 9/6	Recipe: Elixir of the Sages	Opskrift: De Vises Eliksir	claude-haiku-5-5
@@ -3642,7 +3642,7 @@
 4/2	Wildkeeper Leggings	Vildhegnerbenklæder	claude-haiku-5-5
 4/3	Guststorm Legguards	Stormstødsbenskinner	claude-haiku-5-5
 2/19	Moonstone Wand	Månestenstryllestav	claude-haiku-5-5
-2/3	Owlsight Rifle	Uglesynsgevær	claude-haiku-5-5
+2/3	Owlsight Rifle	Uglesynsbøsse	madsvcarlsen
 4/0	Jadefinger Baton	Jadefingerstav	claude-haiku-5-5
 4/6	Steelcap Shield	Stålkappeskjold	claude-haiku-5-5
 2/7	Briarsteel Shortsword	Tornestålkortsværd	claude-haiku-5-5
@@ -3676,7 +3676,7 @@
 4/3	Bracesteel Belt	Bracesteelbælte	claude-haiku-5-5
 4/0	Trader's Ring	Købmandens Ring	claude-haiku-5-5
 4/0	Kodobone Necklace	Kodoknoglehalskæde	claude-haiku-5-5
-2/3	Sidegunner Shottie	Flankeskytters Haglgevær	claude-haiku-5-5
+2/3	Sidegunner Shottie	Flankeskytters Haglbøsse	madsvcarlsen
 2/19	Kodo Brander	Kodobrænder	claude-haiku-5-5
 4/6	Studded Ring Shield	Nittet Ringskjold	claude-haiku-5-5
 4/1	Kodo Rustler Boots	Kodokvægtyvstøvler	claude-haiku-5-5
@@ -3745,17 +3745,17 @@
 4/1	Spellpower Goggles Xtreme Plus	Trolddomskraftbriller Xtreme Plus	claude-haiku-5-5
 4/1	Master Engineer's Goggles	Mesteringeniørens Briller	claude-haiku-5-5
 4/0	Voice Amplification Modulator	Stemmeforstærkningsmodulator	claude-haiku-5-5
-9/3	Schematic: Thorium Rifle	Tegning: Thoriumgevær	claude-haiku-5-5
+9/3	Schematic: Thorium Rifle	Tegning: Thoriumbøsse	madsvcarlsen
 9/3	Schematic: Lifelike Mechanical Toad	Tegning: Livagtig Mekanisk Tudse	claude-haiku-5-5
 9/3	Schematic: Spellpower Goggles Xtreme Plus	Tegning: Trolddomskraftbriller Xtreme Plus	claude-haiku-5-5
-9/3	Schematic: Dark Iron Rifle	Tegning: Mørkjernsgevær	claude-haiku-5-5
+9/3	Schematic: Dark Iron Rifle	Tegning: Mørkjernsbøsse	madsvcarlsen
 9/3	Schematic: Dark Iron Bomb	Tegning: Mørkjernsbombe	claude-haiku-5-5
 9/3	Schematic: Thorium Shells	Tegning: Thoriumpatroner	claude-haiku-5-5
 9/3	Schematic: Voice Amplification Modulator	Tegning: Stemmeforstærkningsmodulator	claude-haiku-5-5
 9/3	Schematic: Master Engineer's Goggles	Tegning: Mesteringeniørens Briller	claude-haiku-5-5
 9/3	Schematic: Arcanite Dragonling	Tegning: Arkanitdrageunge	claude-haiku-5-5
 9/3	Schematic: Arcane Bomb	Tegning: Arkanbombe	claude-haiku-5-5
-9/3	Schematic: Flawless Arcanite Rifle	Tegning: Fejlfrit Arkanitgevær	claude-haiku-5-5
+9/3	Schematic: Flawless Arcanite Rifle	Tegning: Fejlfri Arkanitbøsse	madsvcarlsen
 9/8	Formula: Enchant Bracer - Greater Intellect	Formel: Fortryl Armskinne - Større Intelligens	claude-haiku-5-5
 9/8	Formula: Enchant Boots - Greater Stamina	Formel: Fortryl Støvler - Større Udholdenhed	claude-haiku-5-5
 9/8	Formula: Enchant Cloak - Greater Resistance	Formel: Fortryl Kappe - Større Modstand	claude-haiku-5-5
@@ -4381,7 +4381,7 @@
 2/15	Keen Skinning Knife	Skarp Pelsfangstkniv	claude-haiku-5-5
 2/8	Wildgore Greatsword	Wildgores Storsværd	claude-haiku-5-5
 4/0	Scented Runewood Brooch	Duftende Runetræbroche	claude-haiku-5-5
-2/3	Walton's Second-Favorite Gun	Waltons Næstbedste Gevær	claude-haiku-5-5
+2/3	Walton's Second-Favorite Gun	Waltons Næstbedste Bøsse	madsvcarlsen
 9/3	Schematic: Centaur Banner Deployment Device	Tegning: Kentaurbanneropstiller	claude-haiku-5-5
 9/3	Schematic: Hoof-Shaped Foot Pedal	Tegning: Hovformet Fodpedal	claude-haiku-5-5
 4/1	Apprentice Wizard's Gown	Lærlingens Hexerkåbe	claude-haiku-5-5
@@ -5704,7 +5704,7 @@
 12/0	Stonetalon Sap	Stenklosaft	claude-haiku-5-5
 12/0	Fey Dragon Scale	Fe-drageskæl	claude-haiku-5-5
 12/0	Twilight Whisker	Tusmørke-knurhår	madsvcarlsen
-12/0	Courser Eye	Løberøje	claude-haiku-5-5
+12/0	Courser Eye	Gangerøje	madsvcarlsen
 2/7	Thistlewood Blade	Tidselskov-klinge	madsvcarlsen
 12/0	Lydon's Toxin	Lydons Toksin	claude-haiku-5-5
 4/3	Moss-covered Gauntlets	Mosdækkede Panserhandsker	claude-haiku-5-5
@@ -5791,7 +5791,7 @@
 12/0	Tablet of Will	Viljens Tavle	claude-haiku-5-5
 12/0	Treshala's Pendant	Treshalas Vedhæng	claude-haiku-5-5
 12/0	Kravel's Scheme	Kravels Plan	claude-haiku-5-5
-12/0	Fizzle Brassbolts' Letter	Fizzle Brassbolts' Brev	claude-haiku-5-5
+12/0	Fizzle Brassbolts' Letter	Fizzle Messingbolts Brev	madsvcarlsen
 12/0	Kenata's Head	Kenatas Hoved	claude-haiku-5-5
 12/0	Fardel's Head	Fardels Hoved	claude-haiku-5-5
 12/0	Marcel's Head	Marcels Hoved	claude-haiku-5-5
@@ -6537,7 +6537,7 @@
 4/0	Gnomish Net-o-Matic Projector	Gnomisk Net-o-Matic-projektor	claude-haiku-5-5
 12/0	Kim'Jael's Stuffed Chicken	Kim'Jaels Fyldte Kylling	claude-haiku-5-5
 4/0	Gnomish Battle Chicken	Gnomisk Kampkylling	claude-haiku-5-5
-4/0	Goblin Dragon Gun	Goblin-dragegevær	claude-haiku-5-5
+4/0	Goblin Dragon Gun	Goblin-dragebøsse	madsvcarlsen
 9/2	Pattern: Black Swashbuckler's Shirt	Mønster: Sort Bravadeskjorte	claude-haiku-5-5
 12/0	Shipment to Galvan	Forsendelse til Galvan	claude-haiku-5-5
 12/0	Amulet of Grol	Grols Amulet	claude-haiku-5-5
@@ -6821,7 +6821,7 @@
 12/0	Felnok's Package	Felnoks Pakke	claude-haiku-5-5
 2/3	Anvilmar Musket	Anvilmar-musket	claude-haiku-5-5
 2/2	Thistlewood Bow	Tidselskov-bue	madsvcarlsen
-2/3	Light Hunting Rifle	Let Jagtgevær	claude-haiku-5-5
+2/3	Light Hunting Rifle	Let Jagtbøsse	madsvcarlsen
 2/2	Primitive Bow	Primitiv Bue	claude-haiku-5-5
 12/0	Juju Flurry	Juju-hagl	claude-haiku-5-5
 12/0	Juju Power	Juju-kraft	claude-haiku-5-5
@@ -7421,7 +7421,7 @@
 12/0	Incendosaur Scale	Incendosaur-skæl	claude-haiku-5-5
 12/0	Dark Iron Residue	Mørkjernsrester	claude-haiku-5-5
 12/0	Head of Overseer Maltorius	Opsynsmand Maltorius' Hoved	claude-haiku-5-5
-12/0	Rage Scar Yeti Hide	Raseriarr-yetihud	claude-haiku-5-5
+12/0	Rage Scar Yeti Hide	Raseriflænge-yetihud	madsvcarlsen
 9/1	Pattern: Barbaric Bracers	Mønster: Barbariske Armskinner	claude-haiku-5-5
 12/0	Simone's Head	Simones Hoved	claude-haiku-5-5
 12/0	Klinfran's Head	Klinfrans Hoved	claude-haiku-5-5
@@ -7567,7 +7567,7 @@
 9/6	Recipe: Greater Dreamless Sleep	Opskrift: Større Drømmeløs Søvn	claude-haiku-5-5
 9/6	Recipe: Living Action Potion	Opskrift: Levende Handlingsdrik	claude-haiku-5-5
 9/6	Recipe: Major Troll's Blood Elixir	Opskrift: Mægtig Trollblodseliksir	claude-haiku-5-5
-15/0	Perfect Courser Antler	Perfekt Rennergevir	claude-haiku-5-5
+15/0	Perfect Courser Antler	Perfekt Gangergevir	madsvcarlsen
 12/0	Angerclaw Grizzly Hide	Arrigklo-grizzlyskind	claude-haiku-5-5
 15/0	Tooth of Morphaz	Morphaz' Tand	claude-haiku-5-5
 12/0	Bundle of Goods	Vareknippe	claude-haiku-5-5
@@ -7576,7 +7576,7 @@
 12/0	Putrid Bile Duct	Råddent Galdegang	claude-haiku-5-5
 12/0	Blood of Morphaz	Morphaz' Blod	claude-haiku-5-5
 12/0	Rotting Flesh	Rådnende Kød	claude-haiku-5-5
-12/0	Healthy Courser Gland	Sund Rennerkirtel	claude-haiku-5-5
+12/0	Healthy Courser Gland	Sund Gangerkirtel	madsvcarlsen
 12/0	Glittering Dust	Glitrende Støv	claude-haiku-5-5
 12/0	Enchanted Coral	Fortryllet Koral	claude-haiku-5-5
 9/4	Plans: Dark Iron Boots	Smedeplan: Mørkjernsstøvler	claude-haiku-5-5
@@ -9273,7 +9273,7 @@
 15/0	Shabby Knot	Slidt Knude	claude-haiku-5-5
 15/0	Carved Ivory Bone	Udskåret Elfenbensknogle	claude-haiku-5-5
 15/0	Rogue's Diary	Skurkens Dagbog	claude-haiku-5-5
-15/0	An Antique Gun	Et Antikt Gevær	claude-haiku-5-5
+15/0	An Antique Gun	En Antik Bøsse	madsvcarlsen
 15/0	Finely Crafted Bust	Fint Udført Buste	claude-haiku-5-5
 15/0	Frayed Aranasi Silk	Frynset Aranasi-silke	claude-haiku-5-5
 15/0	Pumice Chunk	Pimpstensstykke	claude-haiku-5-5
@@ -10083,7 +10083,7 @@
 4/1	Aka'rai's Tattered Vestments	Aka'rais Forslidte Ornat	claude-haiku-5-5
 2/15	Dagger of Deals	Dolk af Aftaler	claude-haiku-5-5
 9/1	Pattern: Light Leather Reagent Bag	Mønster: Reagenstaske af Let Læder	claude-haiku-5-5
-2/4	Mauler's Mutton	Raufens Fårekød	claude-haiku-5-5
+2/4	Mauler's Mutton	Lemlæsterens Fårekød	madsvcarlsen
 4/0	Ogre Bone	Ogerbein	madsvcarlsen
 4/0	Souvenir Ogre Tooth	Souvenirogertand	madsvcarlsen
 4/0	Refunded Ring	Tilbagebetalt Ring	claude-haiku-5-5
@@ -10321,7 +10321,7 @@
 12/0	Rubbing: Rune of Jin'yael	Aftryk: Rune af Jin'yael	claude-haiku-5-5
 12/0	Rubbing: Rune of Markri	Aftryk: Rune af Markri	claude-haiku-5-5
 12/0	Rubbing: Rune of Sael'hai	Aftryk: Rune af Sael'hai	claude-haiku-5-5
-12/0	Head of Magus Rimtori	Magus Rimtoris Hoved	claude-haiku-5-5
+12/0	Head of Magus Rimtori	Mager Rimtoris Hoved	madsvcarlsen
 12/0	Hyacinth Mushroom	Hyacintsvamp	claude-haiku-5-5
 12/0	Magatha's Note	Magathas Notits	claude-haiku-5-5
 12/0	Andron's Note	Androns Notits	claude-haiku-5-5
@@ -10608,7 +10608,7 @@
 12/0	Staff of Archmage Selwyn	Ærkemager Selwyns Stav	madsvcarlsen
 12/0	Memory Crystal	Hukommelseskrystal	claude-haiku-5-5
 12/0	Nullifying Ward	Annullerende Værn	claude-haiku-5-5
-12/0	Pellet Gun	Haglgevær	claude-haiku-5-5
+12/0	Pellet Gun	Haglbøsse	madsvcarlsen
 12/0	Wild Honey	Vild Honning	claude-haiku-5-5
 12/0	Mammoth Shark Steak	Mammuthajsteg	claude-haiku-5-5
 12/0	Mark of the Queen	Dronningens Mærke	claude-haiku-5-5
@@ -10981,9 +10981,9 @@
 12/0	Avala's Core	Avalas Kerne	claude-haiku-5-5
 12/0	Riptear's Heart	Riptears Hjerte	claude-haiku-5-5
 12/0	Mostly Dry Firewood	Næsten Tørt Brænde	claude-haiku-5-5
-12/0	Coalbeard's Rifle	Coalbeards Gevær	madsvcarlsen
-12/0	Sunhammer's Rifle	Sunhammers Gevær	claude-haiku-5-5
-12/0	Stoneanvil's Rifle	Stoneanvils Gevær	claude-haiku-5-5
+12/0	Coalbeard's Rifle	Coalbeards Bøsse	madsvcarlsen
+12/0	Sunhammer's Rifle	Sunhammers Bøsse	madsvcarlsen
+12/0	Stoneanvil's Rifle	Stoneanvils Bøsse	madsvcarlsen
 0/8	Blooming Heart	Blomstrende Hjerte	claude-haiku-5-5
 12/0	Depleted Crystal Heart	Udtømt Krystalhjerte	claude-haiku-5-5
 4/5	Sash of the Tipsy Sage	Den Beruste Vises Skærf	claude-haiku-5-5
@@ -11071,7 +11071,7 @@
 4/3	Copper Bracers	Kobberarmskinner	claude-haiku-5-5
 4/3	Mountaineer Chestpiece	Fjeldmandsbrystplade	madsvcarlsen
 2/8	Practice Sword	Øvelsessværd	claude-haiku-5-5
-2/3	Pellet Rifle	Haglgevær	claude-haiku-5-5
+2/3	Pellet Rifle	Haglbøsse	madsvcarlsen
 4/1	Simple Linen Pants	Simple Hørbukser	claude-haiku-5-5
 4/2	Exterminator's Vest	Udryderens Vest	claude-haiku-5-5
 4/0	Letter Opener	Brevkniv	claude-haiku-5-5
@@ -11198,7 +11198,7 @@
 4/6	Pioneer Buckler	Pionerrundskjold	claude-haiku-5-5
 4/1	Handstitched Leather Cloak	Håndsyet Læderkappe	claude-haiku-5-5
 4/2	Handstitched Leather Bracers	Håndsyede Læderarmskinner	claude-haiku-5-5
-2/3	Hunting Rifle	Jagtgevær	claude-haiku-5-5
+2/3	Hunting Rifle	Jagtbøsse	madsvcarlsen
 9/0	Tablet of Earth Shock	Jordchokkets Tavle	claude-haiku-5-5
 9/0	Grimoire of Curse of Weakness	Grimoire: Svaghedens Forbandelse	claude-haiku-5-5
 9/0	Grimoire of Corruption	Grimoire: Fordærvelse	claude-haiku-5-5
@@ -11628,7 +11628,7 @@
 0/8	Craftsman's Writ: Green Iron Boots	Håndværkerpåbud: Grønne Jernstøvler	claude-haiku-5-5
 0/8	Craftsman's Writ: Ornate Spyglass	Håndværkerpåbud: Udsmykket Kikkert	claude-haiku-5-5
 0/8	Craftsman's Writ: Explosive Sheep	Håndværkerpåbud: Eksplosivt Får	madsvcarlsen
-0/8	Craftsman's Writ: Moonsight Rifle	Håndværkerpåbud: Månesigtgevær	claude-haiku-5-5
+0/8	Craftsman's Writ: Moonsight Rifle	Håndværkerpåbud: Månesigtbøsse	madsvcarlsen
 0/8	Craftsman's Writ: Minor Recombobulator	Håndværkerpåbud: Ringe Rekombobulator	claude-haiku-5-5
 0/8	Craftsman's Writ: Practice Lock	Håndværkerpåbud: Øvelseslås	claude-haiku-5-5
 0/8	Craftsman's Writ: Shadow Goggles	Håndværkerpåbud: Skyggebriller	claude-haiku-5-5
@@ -12445,7 +12445,7 @@
 4/2	Dark Leather Gloves	Mørke Læderhandsker	claude-haiku-5-5
 4/2	Hillman's Shoulders	Bakkemandens Skulderstykker	claude-haiku-5-5
 4/1	Gloves of Meditation	Handsker af Meditation	claude-haiku-5-5
-2/3	Silver-plated Shotgun	Forsølvet Haglgevær	claude-haiku-5-5
+2/3	Silver-plated Shotgun	Forsølvet Haglbøsse	madsvcarlsen
 2/0	Marauder Axe	Plyndrerøkse	claude-haiku-5-5
 4/2	Stalking Pants	Pirskerbukser	claude-haiku-5-5
 4/0	Orb of Power	Kraftens Kugle	claude-haiku-5-5
@@ -12619,7 +12619,7 @@
 4/3	Green Iron Boots	Grønne Jernstøvler	claude-haiku-5-5
 4/2	Hillman's Leather Gloves	Hillmans Læderhandsker	claude-haiku-5-5
 4/1	Azure Silk Gloves	Azurblå Silkehandsker	claude-haiku-5-5
-2/3	Moonsight Rifle	Månesigtgevær	claude-haiku-5-5
+2/3	Moonsight Rifle	Månesigtbøsse	madsvcarlsen
 2/0	Callous Axe	Hensynsløs Økse	claude-haiku-5-5
 4/1	Dreamer's Belt	Drømmerens Bælte	claude-haiku-5-5
 4/2	Mystic Sarong	Mystisk Sarong	claude-haiku-5-5
@@ -12905,7 +12905,7 @@
 4/1	Fiery Slippers	Flammende Tøfler	claude-haiku-5-5
 4/1	Black Slippers	Sorte Tøfler	claude-haiku-5-5
 4/1	Radiant Slippers	Strålende Tøfler	claude-haiku-5-5
-2/3	Booty Bay Bruiser's Buckshot	Slagsbrorens Hagl fra Byttebugten	claude-haiku-5-5
+2/3	Booty Bay Bruiser's Buckshot	Bissens Hagl fra Byttebugten	madsvcarlsen
 4/0	Souvenir Sea Shell	Souvenirhavskal	claude-haiku-5-5
 2/7	Jade Serpentblade	Jadeslangeklinge	claude-haiku-5-5
 4/2	Guardian Armor	Værgerustning	claude-haiku-5-5
@@ -13406,7 +13406,7 @@
 4/2	Wild Leather Shoulders	Vildlæderskulderstykker	madsvcarlsen
 4/1	Stormcloth Pants	Stormstofbukser	claude-haiku-5-5
 4/1	Stormcloth Gloves	Stormstofhandsker	claude-haiku-5-5
-2/3	Mithril Heavy-bore Rifle	Tungkalibret Mithrilgevær	claude-haiku-5-5
+2/3	Mithril Heavy-bore Rifle	Tungkalibret Mithrilbøsse	madsvcarlsen
 4/1	Well Oiled Cloak	Velsmurt Kappe	claude-haiku-5-5
 4/3	Serpent Clasp Belt	Slangespændebælte	claude-haiku-5-5
 4/0	Silksand Star	Silksandstjerne	claude-haiku-5-5
@@ -13840,7 +13840,7 @@
 4/4	Thorium Belt	Thoriumbælte	claude-haiku-5-5
 4/0	Alchemist's Stone	Alkemistens Sten	claude-haiku-5-5
 0/8	Greater Darkmoon Prize	Større Mørkemåne-præmie	madsvcarlsen
-2/3	Berdun's Trusty Rifle	Berduns Pålidelige Gevær	claude-haiku-5-5
+2/3	Berdun's Trusty Rifle	Berduns Pålidelige Bøsse	madsvcarlsen
 4/3	Brigandine Vest	Brigantinevest	claude-haiku-5-5
 4/3	Brigandine Belt	Brigantinebælte	claude-haiku-5-5
 4/3	Brigandine Leggings	Brigantinebenklæder	claude-haiku-5-5
@@ -13874,7 +13874,7 @@
 4/4	Platemail Helm	Pladepanserhjelm	claude-haiku-5-5
 4/4	Platemail Leggings	Pladepanserbenklæder	claude-haiku-5-5
 4/4	Platemail Armor	Pladepanserrustning	claude-haiku-5-5
-12/0	A Note to Magus Rimtori	Et Notat til Magus Rimtori	claude-haiku-5-5
+12/0	A Note to Magus Rimtori	Et Notat til Mager Rimtori	madsvcarlsen
 0/5	Grim Guzzler Boar	Orne fra Den Dystre Sluger	madsvcarlsen
 0/8	Windblossom Berries	Vindblomstbær	claude-haiku-5-5
 0/8	Night Dragon's Breath	Nattedragens Ånde	claude-haiku-5-5
@@ -14247,7 +14247,7 @@
 4/3	Heavy Scorpid Belt	Tungt Skorpidbælte	claude-haiku-5-5
 4/2	Wicked Leather Headband	Onde Læderstirnbånd	claude-haiku-5-5
 4/2	Runic Leather Belt	Runisk Læderbælte	claude-haiku-5-5
-2/3	Burnside Rifle	Bækbred-gevær	madsvcarlsen
+2/3	Burnside Rifle	Bækbred-bøsse	madsvcarlsen
 4/0	Imperial Red Scepter	Kejserligt Rødt Scepter	claude-haiku-5-5
 4/0	Opulent Scepter	Overdådigt Scepter	claude-haiku-5-5
 4/2	Blue Suede Pants	Blå Suedebukser	claude-haiku-5-5
@@ -14524,7 +14524,7 @@
 4/8	Idol of the Dream	Drømmens Idol	claude-haiku-5-5
 4/7	Libram of Holy Alacrity	Libram af Hellig Snarhed	claude-haiku-5-5
 2/19	Brilliant Wand	Glimrende Tryllestav	claude-haiku-5-5
-4/1	Premier Magus Footwraps	Førsteklasses Magus-fodlapper	claude-haiku-5-5
+4/1	Premier Magus Footwraps	Førsteklasses Mager-fodlapper	madsvcarlsen
 4/1	Premier Magus Cuffs	Førsteklasses Magusmanchetter	claude-haiku-5-5
 4/1	Premier Magus Gloves	Førsteklasses Magushandsker	claude-haiku-5-5
 4/1	Premier Magus Belt	Førsteklasses Magusbælte	claude-haiku-5-5
@@ -14858,7 +14858,7 @@
 4/0	Heart of the Scale	Skællets Hjerte	claude-haiku-5-5
 4/1	Mooncloth Shoulders	Månestofskulderstykker	claude-haiku-5-5
 4/3	Red Dragonscale Breastplate	Rød Drageskælsbrystplade	claude-haiku-5-5
-2/3	Flawless Arcanite Rifle	Fejlfri Arkanitgevær	claude-haiku-5-5
+2/3	Flawless Arcanite Rifle	Fejlfri Arkanitbøsse	madsvcarlsen
 4/1	Mooncloth Robe	Månestofkåbe	claude-haiku-5-5
 9/0	Tome of Arcane Brilliance	Foliant: Arkanklogskab	claude-haiku-5-5
 4/3	Heavy Timbermaw Boots	Tunge Tømmergab-støvler	claude-haiku-5-5
@@ -15354,7 +15354,7 @@
 4/1	General's Satin Leggings	Generalens Satinbenklæder	claude-haiku-5-5
 4/6	Force Reactive Disk	Kraftreaktiv Skive	claude-haiku-5-5
 4/1	Flarecore Wraps	Glødkerne-håndledsbind	claude-haiku-5-5
-2/3	Core Marksman Rifle	Kerneskarpskyttegevær	claude-haiku-5-5
+2/3	Core Marksman Rifle	Kerneskarpskyttebøsse	madsvcarlsen
 12/0	Nostro's Compendium of Dragon Slaying	Nostros Kompendium af Dragedrab	claude-haiku-5-5
 12/0	Head of Onyxia	Onyxias Hoved	claude-haiku-5-5
 12/0	A Dull and Flat Elven Blade	En Sløv og Flad Elverklinge	claude-haiku-5-5
@@ -16251,7 +16251,7 @@
 4/1	Rime-encrusted Boots	Rimindkrustede Støvler	claude-haiku-5-5
 4/1	Fel Cape	Fæl Kappe	claude-haiku-5-5
 4/1	Cloak of Earth and Sky	Kappe af Jord og Himmel	claude-haiku-5-5
-2/3	Hyper Deluxe Sniper Rifle Mk XVII	Hyper Deluxe Snigskyttegevær Mk XVII	claude-haiku-5-5
+2/3	Hyper Deluxe Sniper Rifle Mk XVII	Hyper Deluxe Snigskyttebøsse Mk XVII	madsvcarlsen
 15/5	Cerulean Prideclaw	Himmelblå Stoltklo	claude-haiku-5-5
 15/5	Spectral Wolf Pack	Spektral Ulveflok	claude-haiku-5-5
 15/5	Verdant Sea Turtle	Frodig Havskildpadde	claude-haiku-5-5
@@ -16660,7 +16660,7 @@
 4/4	63 Green Warrior Breastplate	63 Grøn Krigerbrystplade	claude-haiku-5-5
 4/1	63 Green Warrior Cloak	63 Grøn Krigerkappe	claude-haiku-5-5
 4/4	63 Green Warrior Gauntlets	63 Grønne Krigerpanserhandsker	claude-haiku-5-5
-2/3	63 Green Warrior Gun	63 Grønt Krigergevær	claude-haiku-5-5
+2/3	63 Green Warrior Gun	63 Grøn Krigerbøsse	madsvcarlsen
 4/4	63 Green Warrior Helm	63 Grøn Krigerhjelm	claude-haiku-5-5
 4/4	63 Green Warrior Legplates	63 Grønne Krigerbenplader	claude-haiku-5-5
 4/0	63 Green Warrior Neck	63 Grøn Krigerhalskæde	claude-haiku-5-5
@@ -16704,7 +16704,7 @@
 4/4	90 Epic Warrior Breastplate	90 Episk Krigerbrystplade	claude-haiku-5-5
 4/1	90 Epic Warrior Cloak	90 Episk Krigerkappe	claude-haiku-5-5
 4/4	90 Epic Warrior Gauntlets	90 Episk Krigerpanserhandsker	claude-haiku-5-5
-2/3	90 Epic Warrior Gun	90 Episk Krigergevær	claude-haiku-5-5
+2/3	90 Epic Warrior Gun	90 Episk Krigerbøsse	madsvcarlsen
 4/4	90 Epic Warrior Helm	90 Episk Krigerhjelm	claude-haiku-5-5
 4/4	90 Epic Warrior Legplates	90 Episk Krigerbenplader	claude-haiku-5-5
 4/0	90 Epic Warrior Neck	90 Episk Krigerhalskæde	claude-haiku-5-5
@@ -16743,7 +16743,7 @@
 4/4	90 Green Warrior Breastplate	90 Grøn Krigerbrystplade	claude-haiku-5-5
 4/1	90 Green Warrior Cloak	90 Grøn Krigerkappe	claude-haiku-5-5
 4/4	90 Green Warrior Gauntlets	90 Grøn Krigerpanserhandsker	claude-haiku-5-5
-2/3	90 Green Warrior Gun	90 Grøn Krigergevær	claude-haiku-5-5
+2/3	90 Green Warrior Gun	90 Grøn Krigerbøsse	madsvcarlsen
 4/4	90 Green Warrior Helm	90 Grøn Krigerhjelm	claude-haiku-5-5
 4/4	90 Green Warrior Legplates	90 Grøn Krigerbenplader	claude-haiku-5-5
 4/0	90 Green Warrior Neck	90 Grøn Krigerhalskæde	claude-haiku-5-5
@@ -17199,7 +17199,7 @@ server	Darksteel Bastard Sword	Mørkstålsbastardsværd	claude-haiku-5-5
 server	Hard Crawler Carapace	Hårdt Kravlerpanser	claude-haiku-5-5
 server	Long Crawler Limb	Langt Kravlerlem	claude-haiku-5-5
 server	Scrimshaw Dagger	Scrimshaw-dolk	claude-haiku-5-5
-server	Double-barreled Shotgun	Dobbeltløbet Haglgevær	claude-haiku-5-5
+server	Double-barreled Shotgun	Dobbeltløbet Haglbøsse	madsvcarlsen
 server	Dwarven Hand Cannon	Dværgehåndkanon	claude-haiku-5-5
 server	Precisely Calibrated Boomstick	Præcist Kalibreret Bragbøsse	claude-haiku-5-5
 server	Carving Knife	Udskæringskniv	claude-haiku-5-5
@@ -17318,7 +17318,7 @@ server	Bluegill Breeches	Blågællebukser	claude-haiku-5-5
 server	Heavy Shortbow	Tung Kortbue	claude-haiku-5-5
 server	Whipwood Recurve Bow	Pisketræ-krumbue	claude-haiku-5-5
 server	Short Ash Bow	Kort Askebue	claude-haiku-5-5
-server	Hunter's Muzzle Loader	Jægerens Mundladergevær	claude-haiku-5-5
+server	Hunter's Muzzle Loader	Jægerens Mundladerbøsse	madsvcarlsen
 server	BKP "Sparrow" Smallbore	BKP "Sparrow" Småkaliber	claude-haiku-5-5
 server	Lambent Scale Boots	Lysende Skælstøvler	claude-haiku-5-5
 server	Lambent Scale Gloves	Lysende Skælhandsker	claude-haiku-5-5
@@ -17398,7 +17398,7 @@ server	Staff of the Friar	Munkens Stav	claude-haiku-5-5
 server	Martyr's Chain	Martyrens Kæde	claude-haiku-5-5
 server	Onyx Claymore	Onyxclaymore	claude-haiku-5-5
 server	Guardsman Belt	Vagtmandens Bælte	madsvcarlsen
-server	Sniper Rifle	Snigskyttegevær	claude-haiku-5-5
+server	Sniper Rifle	Snigskyttebøsse	madsvcarlsen
 server	Dog Whistle	Hundefløjte	claude-haiku-5-5
 server	Cloak of Flames	Kappe af Flammer	claude-haiku-5-5
 server	Belt of Vindication	Retfærdiggørelsens Bælte	claude-haiku-5-5
@@ -17476,7 +17476,7 @@ server	Scarecrow Trousers	Fugleskræmmerbukser	claude-haiku-5-5
 server	Jewel-encrusted Sash	Juvelbesat Skærf	claude-haiku-5-5
 server	Channeler's Staff	Kanaliseerens Stav	claude-haiku-5-5
 server	Pugilist Bracers	Bokserens Armskinner	claude-haiku-5-5
-server	Bruiser Club	Bøllekølle	claude-haiku-5-5
+server	Bruiser Club	Bissekølle	madsvcarlsen
 server	Black Husk Shield	Sort Hylsterskjold	claude-haiku-5-5
 server	Flesh Carver	Kødskærer	claude-haiku-5-5
 server	Blackvenom Blade	Sortgiftsklinge	claude-haiku-5-5
@@ -17503,7 +17503,7 @@ server	Birchwood Maul	Birketræsmaul	claude-haiku-5-5
 server	War Knife	Krigskniv	claude-haiku-5-5
 server	Medicine Staff	Medicinstav	claude-haiku-5-5
 server	Light Bow	Let Bue	claude-haiku-5-5
-server	Compact Shotgun	Kompakt Haglgevær	claude-haiku-5-5
+server	Compact Shotgun	Kompakt Haglbøsse	madsvcarlsen
 server	Grimsteel Cape	Dystert Stålkappe	claude-haiku-5-5
 server	Walking Boots	Gåstøvler	claude-haiku-5-5
 server	Bright Mantle	Skinnende Mantel	claude-haiku-5-5
@@ -18103,7 +18103,7 @@ server	Training Sword	Træningssværd	claude-haiku-5-5
 server	Hunting Bow	Jagtbue	claude-haiku-5-5
 server	Firestarter	Ildtænder	claude-haiku-5-5
 server	Dire Wand	Rædselstryllestav	claude-haiku-5-5
-server	Explosive Shotgun	Eksplosivt Haglgevær	claude-haiku-5-5
+server	Explosive Shotgun	Eksplosiv Haglbøsse	madsvcarlsen
 server	Hanzo Sword	Hanzo-sværd	claude-haiku-5-5
 server	Goblin Nutcracker	Goblinnøddeknækker	claude-haiku-5-5
 server	Ebon Scimitar	Ebenholt Krumsabel	claude-haiku-5-5
@@ -18289,7 +18289,7 @@ server	Flaming Incinerator	Flammende Forbrænder	claude-haiku-5-5
 server	Spellshock Leggings	Trolddomschokbenklæder	claude-haiku-5-5
 server	Vibroblade	Vibroklinge	claude-haiku-5-5
 server	Supercharger Battle Axe	Superladerkampøkse	claude-haiku-5-5
-server	Hi-Tech Supergun	Højteknologisk Supergevær	claude-haiku-5-5
+server	Hi-Tech Supergun	Højteknologisk Superbøsse	madsvcarlsen
 server	Oscillating Power Hammer	Oscillerende Kraftslaghammer	claude-haiku-5-5
 server	Gyromatic Icemaker	Gyromatisk Isfremstiller	claude-haiku-5-5
 server	Gizmotron Megachopper	Gizmotron Megahakker	claude-haiku-5-5
@@ -18910,7 +18910,7 @@ server	Enthralled Sphere	Betoveret Kugle	claude-haiku-5-5
 server	Blackveil Cape	Sortslørkappe	claude-haiku-5-5
 server	Fleetfoot Greaves	Lynfodets Benskinner	claude-haiku-5-5
 server	Houndmaster's Bow	Hundemesterens Bue	claude-haiku-5-5
-server	Houndmaster's Rifle	Hundemesterens Gevær	claude-haiku-5-5
+server	Houndmaster's Rifle	Hundemesterens Bøsse	madsvcarlsen
 server	Rockshard Pellets	Klippeskårshagl	claude-haiku-5-5
 server	Stoneshell Guard	Stenskalvagt	madsvcarlsen
 server	Earthslag Shoulders	Jordslagskulderstykker	claude-haiku-5-5
@@ -19313,7 +19313,7 @@ server	Frostreaver Crown	Frostrøverkrone	claude-haiku-5-5
 server	High Bergg Helm	Høj Bergg Hjelm	claude-haiku-5-5
 server	Firemane Leggings	Ildmankebenklæder	claude-haiku-5-5
 server	Windrunner Legguards	Vindløberbenskinner	claude-haiku-5-5
-server	Sparkleshell Mantle	Gnistskalmantel	claude-haiku-5-5
+server	Sparkleshell Mantle	Glimmerskjoldmantel	madsvcarlsen
 server	Skeletal Shoulders	Skeletagtige Skulderstykker	claude-haiku-5-5
 server	Drakesfire Epaulets	Ungdragens Ildepauletter	madsvcarlsen
 server	Belt of the Gladiator	Gladiatorens Bælte	claude-haiku-5-5
@@ -19327,7 +19327,7 @@ server	Brigam Girdle	Brigams Bælte	claude-haiku-5-5
 server	Mark of the Dragon Lord	Drageherrens Mærke	claude-haiku-5-5
 server	Serenity Belt	Rolighedsbælte	claude-haiku-5-5
 server	Enormous Ogre Belt	Enormt Ogerbælte	madsvcarlsen
-server	Shell Launcher Shotgun	Skalaffyrerhaglgevær	claude-haiku-5-5
+server	Shell Launcher Shotgun	Skalaffyrerhaglbøsse	madsvcarlsen
 server	Trindlehaven Staff	Trindlehaven Stav	claude-haiku-5-5
 server	Reiver Claws	Plyndrerklør	claude-haiku-5-5
 server	Relentless Scythe	Ubarmhjertig Le	claude-haiku-5-5
@@ -20284,8 +20284,8 @@ server	Feral Cloak	Vild Kappe	claude-haiku-5-5
 server	Feral Gloves	Vilde Handsker	claude-haiku-5-5
 server	Feral Harness	Vild Sele	claude-haiku-5-5
 server	Feral Leggings	Vilde Benklæder	claude-haiku-5-5
-server	Smoothbore Gun	Glatløbet Gevær	claude-haiku-5-5
-server	Percussion Shotgun	Perkussionshaglgevær	claude-haiku-5-5
+server	Smoothbore Gun	Glatløbet Bøsse	madsvcarlsen
+server	Percussion Shotgun	Perkussionshaglbøsse	madsvcarlsen
 server	Sharpshooter Harquebus	Skarpskytterhagebøsse	claude-haiku-5-5
 server	Wrangler's Belt	Hyrdens Bælte	claude-haiku-5-5
 server	Wrangler's Boots	Hyrdens Støvler	claude-haiku-5-5
@@ -20471,15 +20471,15 @@ server	Marauder's Belt	Plyndrerens Bælte	claude-haiku-5-5
 server	Marauder's Circlet	Plyndrerens Pandebånd	claude-haiku-5-5
 server	Marauder's Leggings	Plyndrerens Benklæder	claude-haiku-5-5
 server	Marauder's Shoulder Pads	Plyndrerens Skulderstykker	claude-haiku-5-5
-server	Sparkleshell Belt	Glimmerskalbælte	claude-haiku-5-5
-server	Sparkleshell Sabatons	Glimmerskalsabatoner	claude-haiku-5-5
-server	Sparkleshell Bracers	Glimmerskalarmskinner	claude-haiku-5-5
-server	Sparkleshell Breastplate	Glimmerskalbrystplade	claude-haiku-5-5
-server	Sparkleshell Cloak	Glimmerskalkappe	claude-haiku-5-5
-server	Sparkleshell Headwrap	Glimmerskalhovedbind	claude-haiku-5-5
-server	Sparkleshell Gauntlets	Glimmerskalpanserhandsker	claude-haiku-5-5
-server	Sparkleshell Legguards	Glimmerskalbenskinner	claude-haiku-5-5
-server	Sparkleshell Shoulder Pads	Glimmerskalskulderstykker	claude-haiku-5-5
+server	Sparkleshell Belt	Glimmerskjoldbælte	madsvcarlsen
+server	Sparkleshell Sabatons	Glimmerskjoldsabatoner	madsvcarlsen
+server	Sparkleshell Bracers	Glimmerskjoldarmskinner	madsvcarlsen
+server	Sparkleshell Breastplate	Glimmerskjoldbrystplade	madsvcarlsen
+server	Sparkleshell Cloak	Glimmerskjoldkappe	madsvcarlsen
+server	Sparkleshell Headwrap	Glimmerskjoldhovedbind	madsvcarlsen
+server	Sparkleshell Gauntlets	Glimmerskjoldpanserhandsker	madsvcarlsen
+server	Sparkleshell Legguards	Glimmerskjoldbenskinner	madsvcarlsen
+server	Sparkleshell Shoulder Pads	Glimmerskjoldskulderstykker	madsvcarlsen
 server	Sparkleshell Shield	Glimmerskjold	claude-haiku-5-5
 server	Steadfast Stompers	Standhaftige Stampere	claude-haiku-5-5
 server	Steadfast Bracelets	Standhaftige Armbånd	claude-haiku-5-5
@@ -21377,7 +21377,7 @@ server	Raptorclaw Greaves	Rovøgleklobenskinner	madsvcarlsen
 server	Garb of Florid Feathers	Dragt af Overdådige Fjer	claude-haiku-5-5
 server	Raptor's Gaze	Rovøglens Blik	madsvcarlsen
 server	Reliquary Mantle	Relikviemantel	claude-haiku-5-5
-server	Golemsight Long Gun	Golemsynsgevær	claude-haiku-5-5
+server	Golemsight Long Gun	Golemsynsbøsse	madsvcarlsen
 server	Ring of Power Regulation	Kraftreguleringsring	claude-haiku-5-5
 server	Runemender's Seal	Runelapperens Segl	claude-haiku-5-5
 server	Bonebinder's Signet	Knoglebinderens Signet	claude-haiku-5-5
@@ -22416,7 +22416,7 @@ server	Bael'dun Tankard	Bael'dun-krus	claude-haiku-5-5
 server	Sandcaster's Mantle	Sandkasterens Mantel	claude-haiku-5-5
 server	Warleader's Signet	Krigsførerens Segl	claude-haiku-5-5
 server	Winds of Tanaris	Vindene fra Tanaris	claude-haiku-5-5
-server	Blisterpaw Bones	Blærepoteknogler	claude-haiku-5-5
+server	Blisterpaw Bones	Blisterpoteknogler	madsvcarlsen
 server	Firebird Leggings	Ildfuglebenklæder	claude-haiku-5-5
 server	Silithid Flesh Bindings	Silithidkødbindinger	claude-haiku-5-5
 server	Silithid Hauberk	Silithidbrynje	claude-haiku-5-5

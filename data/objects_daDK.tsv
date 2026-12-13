@@ -706,7 +706,7 @@ name	Cloth	Stof	claude-haiku-5-5
 name	Cloth Armor	Stofrustning	claude-haiku-5-5
 name	Cloudweaver's Baskets	Skyvæverens Kurve	claude-haiku-5-5
 name	Cluster Launcher	Klyngeaffyrer	claude-haiku-5-5
-name	Coalbeard's Rifle	Coalbeards Gevær	madsvcarlsen
+name	Coalbeard's Rifle	Coalbeards Bøsse	madsvcarlsen
 name	Coldtooth Supplies	Coldtooth-Forsyninger	claude-haiku-5-5
 name	Collider	Kollider	claude-haiku-5-5
 name	Command Center	Kommandocenter	claude-haiku-5-5
@@ -1515,12 +1515,12 @@ name	Guarded Thunder Ale Barrel	En Bevogtet Tordenøl-tønde	claude-haiku-5-5
 name	Guild	Laug	claude-haiku-5-5
 name	Guild Creation	Laugsoprettelse	claude-haiku-5-5
 name	Guild Vault	Laugsvalv	claude-haiku-5-5
-name	Gun Long Rifle	Langt Gevær	claude-haiku-5-5
-name	Gun Rack Deployed	Udfoldet Geværstativ	claude-haiku-5-5
-name	Gun Shop Mortar	Geværbutik-mørtel	claude-haiku-5-5
-name	Gun Shop Mortar Shell	Geværbutik-mørtelgranat	claude-haiku-5-5
+name	Gun Long Rifle	Lang Bøsse	madsvcarlsen
+name	Gun Rack Deployed	Udfoldet Bøssestativ	madsvcarlsen
+name	Gun Shop Mortar	Bøssebutik-mørtel	madsvcarlsen
+name	Gun Shop Mortar Shell	Bøssebutik-mørtelgranat	madsvcarlsen
 name	GunShopFireworksBarrel	Våbenbutikkens Fyrværkeritønde	claude-haiku-5-5
-name	Gunsmith	Geværsmed	claude-haiku-5-5
+name	Gunsmith	Bøssemager	madsvcarlsen
 name	Gunther's Books	Gunthers Bøger	claude-haiku-5-5
 name	Gurda's Shredder	Gurdas Makulator	claude-haiku-5-5
 name	Guse's Beacon	Guses Signalfyr	madsvcarlsen
@@ -1977,7 +1977,7 @@ name	Locked Chest	Låst Kiste	claude-haiku-5-5
 name	Locked ball and chain	Låst kugle og kæde	claude-haiku-5-5
 name	Lodestone	Magnetsten	claude-haiku-5-5
 name	Lonely Lantern	Ensom Lygte	claude-haiku-5-5
-name	Long Rifle	Langt Gevær	claude-haiku-5-5
+name	Long Rifle	Lang Bøsse	madsvcarlsen
 name	Longberry's Reagents	Langbærs Reagenser	claude-haiku-5-5
 name	Loom	Vævestol	madsvcarlsen
 name	Loose Cog	Løst Tandhjul	claude-haiku-5-5
@@ -2022,7 +2022,7 @@ name	Magic Quarter	Det Magiske Kvarter	claude-haiku-5-5
 name	Magical Menagerie	Magisk Menageri	claude-haiku-5-5
 name	Magistrix Monica the Sun-Gazer	Magistrix Monica Solstirreren	claude-haiku-5-5
 name	Magma or Lava?	Magma eller Lava?	claude-haiku-5-5
-name	Magus Rimtori's Journal	Magus Rimtoris Dagbog	claude-haiku-5-5
+name	Magus Rimtori's Journal	Mager Rimtoris Dagbog	madsvcarlsen
 name	Maiden's Fancy - Round trips to Booty Bay	Jomfruens Lyst - Returrejser til Byttebugt	claude-haiku-5-5
 name	Maiden's Folly Charts	Kort over Jomfruens Dårskab	madsvcarlsen
 name	Maiden's Folly Log	Logbog over Jomfruens Dårskab	madsvcarlsen
@@ -2917,7 +2917,7 @@ name	Smoldering Brazier	Ulmende Brasekurv	claude-haiku-5-5
 name	Smoldering Coals	Ulmende Gløder	claude-haiku-5-5
 name	Smoldering Fire	Ulmende Bål	claude-haiku-5-5
 name	Smooth Boulder	Glat Klippeblok	claude-haiku-5-5
-name	Sniper Rifle	Snigskyttegevær	claude-haiku-5-5
+name	Sniper Rifle	Snigskyttebøsse	madsvcarlsen
 name	Snow	Sne	claude-haiku-5-5
 name	Snowdrift	Snedrev	claude-haiku-5-5
 name	Snowfall Banner	Snefaldsbanner	claude-haiku-5-5
@@ -3038,7 +3038,7 @@ name	Stone of Outer Binding Spell Focus	Ydre Bindingssten, Besværgelsesfokus	cl
 name	Stone of Remembrance	Erindringssten	claude-haiku-5-5
 name	Stone of Shy-Rotam	Shy-Rotam-sten	claude-haiku-5-5
 name	Stone of West Binding	Vestlig Bindingssten	claude-haiku-5-5
-name	Stoneanvil's Rifle	Stoneanvils Gevær	claude-haiku-5-5
+name	Stoneanvil's Rifle	Stoneanvils Bøsse	madsvcarlsen
 name	Stoneblade's	Stenklinges	claude-haiku-5-5
 name	Stonebranch Herbalist	Stenkvist Urtesamler	claude-haiku-5-5
 name	Stonebrow's Clothier	Stenbryns Klædehandler	claude-haiku-5-5
@@ -3099,7 +3099,7 @@ name	Sun Rock Retreat	Solklippe-tilflugten	claude-haiku-5-5
 name	Sun-Bleached Bonepile	Solbleget Knoglehob	claude-haiku-5-5
 name	Sundried Driftwood	Soltørret Drivtømmer	madsvcarlsen
 name	Sungrass	Solgræs	claude-haiku-5-5
-name	Sunhammer's Rifle	Sunhammers Gevær	claude-haiku-5-5
+name	Sunhammer's Rifle	Sunhammers Bøsse	madsvcarlsen
 name	Sunken Chest	Sunket Kiste	claude-haiku-5-5
 name	Sunscorched Shell	Solforbrændt Skal	madsvcarlsen
 name	Sunwell - The Fall of Quel'Thalas	Solbrønden - Faldet af Quel'Thalas	claude-haiku-5-5
@@ -3363,7 +3363,7 @@ name	Thistlefuzz Arcanery	Thistlefuzz Arkanarium	claude-haiku-5-5
 name	Thone Room Doors	Tronrummets Døre	claude-haiku-5-5
 name	Thorn Bush	Tornbusk	claude-haiku-5-5
 name	Thoroughly Scavenged Supplies	Grundigt Plyndrede Forsyninger	claude-haiku-5-5
-name	Thousand Needles	Tusind Nåle	claude-haiku-5-5
+name	Thousand Needles	De Tusind Nåle	madsvcarlsen
 name	Thrall's Fortress	Thralls Fæstning	claude-haiku-5-5
 name	Throne	Tronen	claude-haiku-5-5
 name	Throne Room Doors	Tronrummets Døre	claude-haiku-5-5
@@ -3379,7 +3379,7 @@ name	Thunderbrew Lager Keg	Tordenbryg Lagerfad	madsvcarlsen
 name	Thunderhoof's Firearms	Tordenhovs Skydevåben	claude-haiku-5-5
 name	Thunderhorn's Archery	Tordenhorns Bueskydning	claude-haiku-5-5
 name	Thunderlord Clan Tablet	Tordenherreklanens Tavle	claude-haiku-5-5
-name	Thundershot Guns 'n Ammo	Thundershot Gevær og Ammo	claude-haiku-5-5
+name	Thundershot Guns 'n Ammo	Thundershot Bøsse og Ammo	madsvcarlsen
 name	Ticket Master Tent	Billetmestertelt	claude-haiku-5-5
 name	Ticking Present	Tikkende Gave	claude-haiku-5-5
 name	Timberline Arms	Skovgrænse Våben	claude-haiku-5-5
@@ -3564,7 +3564,7 @@ name	WANTED!	EFTERLYST!	claude-haiku-5-5
 name	WANTED: Murkdeep!	EFTERLYST: Murkdeep!	madsvcarlsen
 name	Wall Torch	Vægfakkel	claude-haiku-5-5
 name	Wall of Fire	Ildmur	claude-haiku-5-5
-name	Walton's Long Gun	Waltons Langgevær	claude-haiku-5-5
+name	Walton's Long Gun	Waltons Langbøsse	madsvcarlsen
 name	Wanted	Efterlysning	claude-haiku-5-5
 name	Wanted Board	Efterlysningstavle	claude-haiku-5-5
 name	Wanted Poster	Efterlysningsplakat	claude-haiku-5-5

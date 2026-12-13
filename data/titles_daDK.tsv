@@ -144,7 +144,7 @@ title	Bow Merchant	Buekøbmand	claude-haiku-5-5
 title	Bow Trainer	Buetræner	claude-haiku-5-5
 title	Bowyer	Buemager	claude-haiku-5-5
 title	Bowyer & Fletching Goods	Buemager- & Pilemagerartikler	claude-haiku-5-5
-title	Bowyer & Gunsmith	Buemager & Geværsmed	claude-haiku-5-5
+title	Bowyer & Gunsmith	Buemager & Bøssemager	madsvcarlsen
 title	Bowyer *Temp*	Bowyer *Temp*	claude-haiku-5-5
 title	Boy with kittens	Dreng med killinger	claude-haiku-5-5
 title	Brann Bronzebeard's Pet Monkey	Brann Bronzebeards kæledyrsabe	claude-haiku-5-5
@@ -388,12 +388,12 @@ title	Guild Master	Laugsmester	claude-haiku-5-5
 title	Guild Tabard Designer	Laugstabard-designer	madsvcarlsen
 title	Guild Tabard Vendor	Laugstabardsælger	madsvcarlsen
 title	Gun Merchant	Geværkøbmand	claude-haiku-5-5
-title	Gun Trainer	Geværtræner	claude-haiku-5-5
+title	Gun Trainer	Bøssetræner	madsvcarlsen
 title	Guns Merchant	Geværkøbmand	claude-haiku-5-5
-title	Guns Vendor	Geværsælger	claude-haiku-5-5
-title	Guns and Ammo Merchant	Gevær- og Ammunitionskøbmand	claude-haiku-5-5
-title	Gunsmith	Geværsmed	claude-haiku-5-5
-title	Gunsmith & Bowyer	Geværsmed & Buemager	claude-haiku-5-5
+title	Guns Vendor	Bøssesælger	madsvcarlsen
+title	Guns and Ammo Merchant	Bøsse- og Ammunitionskøbmand	madsvcarlsen
+title	Gunsmith	Bøssemager	madsvcarlsen
+title	Gunsmith & Bowyer	Bøssemager & Buemager	madsvcarlsen
 title	HOLDER OF THE GONG	Holder af gongen	claude-haiku-5-5
 title	Hallow's End Treats	Hallow's End-godter	claude-haiku-5-5
 title	Hand of Rastakhan	Rastakhans Hånd	claude-haiku-5-5
@@ -999,7 +999,7 @@ title	Weapons Trainer	Våbentræner	claude-haiku-5-5
 title	Weaponsmith	Våbensmed	claude-haiku-5-5
 title	Weaponsmith & Armorcrafter	Våbensmed & rustningsmager	claude-haiku-5-5
 title	Weaponsmith & Armorer	Våbensmed & rustningsmager	claude-haiku-5-5
-title	Weaponsmith & Gunsmith	Våbensmed & geværsmed	claude-haiku-5-5
+title	Weaponsmith & Gunsmith	Våbensmed & bøssemager	madsvcarlsen
 title	Weaponsmith <Temp>	Våbensmed <Temp>	claude-haiku-5-5
 title	Weaponsmith Trainer	Våbensmedtræner	claude-haiku-5-5
 title	Wild Demigod	Vild halvgud	claude-haiku-5-5

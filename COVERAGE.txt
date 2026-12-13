@@ -9,19 +9,19 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                   109860   166587  65.9%
+TOTAL                                                   109861   166587  65.9%
 Client data                                              64719   100686  64.3%
-Server text                                              45141    65901  68.5%
+Server text                                              45142    65901  68.5%
 GlobalStrings in a hooked window                          8105    22389  36.2%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              26050    39409  66.1%
+Vendelbomål                                              26071    39467  66.1%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            93838
-  unknown                     36682
-  madsvcarlsen                 8558
-  claude-sonnet-5-5             151
+  claude-haiku-5-5            93127
+  unknown                     36691
+  madsvcarlsen                 9288
+  claude-sonnet-5-5             150
   claude-opus-5-5                62
 
 Client data (wago.tools, build 1.60.1.71346)
@@ -205,7 +205,7 @@ Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup
 Book.title                                                   0       87   0.0%         87  no lookup
 BroadcastText.text                                           0    11184   0.0%       1601  no lookup
-Creature.name                                            11312    12436  91.0%       9380  
+Creature.name                                            11313    12436  91.0%       9380  
 Creature.title                                             979     1037  94.4%        788  
 Gossip.gossip                                                0     3530   0.0%        908  no lookup
 Gossip.greeting                                              0      273   0.0%        137  no lookup

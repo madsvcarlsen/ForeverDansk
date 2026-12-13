@@ -342,7 +342,7 @@ desc	Teaches you how to make a Mechanical Squirrel.	Lærer dig at fremstille et 
 desc	Teaches you how to make a Small Seaforium Charge.	Lærer dig at fremstille en Lille Seaforium-ladning.	claude-haiku-5-5
 desc	Teaches you how to make Shadow Goggles.	Lærer dig at fremstille Skyggebriller.	claude-haiku-5-5
 desc	Teaches you how to make a Flame Deflector.	Lærer dig at fremstille en Flammeafleder.	claude-haiku-5-5
-desc	Teaches you how to make a Moonsight Rifle.	Lærer dig at fremstille et Månesigtegevær.	claude-haiku-5-5
+desc	Teaches you how to make a Moonsight Rifle.	Lærer dig at fremstille en Månesigtebøsse.	madsvcarlsen
 desc	Teaches you how to make a Discombobulator Ray.	Lærer dig at fremstille en Diskombobulatorstråle.	claude-haiku-5-5
 desc	Teaches you how to make a Portable Bronze Mortar.	Lærer dig at fremstille en Bærbar Bronzemørser.	claude-haiku-5-5
 desc	Teaches you how to make a Craftsman's Monocle.	Lærer dig at fremstille et Håndværkermonokel.	claude-haiku-5-5
@@ -698,7 +698,7 @@ desc	Using this stone binds someone to aid Ysera's Dragonflight.	Brug af denne s
 desc	Teaches you how to make Bright-Eye Goggles.	Lærer dig at fremstille Skarpøjede Briller.	claude-haiku-5-5
 desc	Teaches you how to make a Deadly Scope.	Lærer dig at fremstille en Dødbringende Sigtekikkert.	claude-haiku-5-5
 desc	Teaches you how to make Catseye Ultra Goggles.	Lærer dig at fremstille Kattøje-Ultrabriller.	claude-haiku-5-5
-desc	Teaches you how to make a Mithril Heavy-bore Rifle.	Lærer dig at fremstille et Storkalibret Mithrilgevær.	claude-haiku-5-5
+desc	Teaches you how to make a Mithril Heavy-bore Rifle.	Lærer dig at fremstille en Storkalibret Mithrilbøsse.	madsvcarlsen
 desc	Teaches you how to make Spellpower Goggles Xtreme.	Lærer dig at fremstille Trolddomskraftbriller Xtreme.	claude-haiku-5-5
 desc	Teaches you how to make a Parachute Cloak.	Lærer dig at fremstille en Faldskærmskappe.	claude-haiku-5-5
 desc	Teaches you how to make a Deepdive Helmet.	Lærer dig at fremstille en Dybdykkerhjelm.	claude-haiku-5-5
@@ -1050,12 +1050,12 @@ desc	The Worm is the Best Part.	Ormen er det bedste stykke.	claude-haiku-5-5
 desc	The pendant is missing its aquatic counterpart.	Vedhænget mangler sit vandige modstykke.	claude-haiku-5-5
 desc	Teaches you how to make a Thorium Grenade.	Lærer dig at fremstille en Thoriumgranat.	claude-haiku-5-5
 desc	Teaches you how to make a Thorium Widget.	Lærer dig at fremstille et Thoriumdims.	claude-haiku-5-5
-desc	Teaches you how to make a Thorium Rifle.	Lærer dig at fremstille et Thoriumgevær.	claude-haiku-5-5
+desc	Teaches you how to make a Thorium Rifle.	Lærer dig at fremstille en Thoriumbøsse.	madsvcarlsen
 desc	Teaches you how to make a Lifelike Mechanical Toad.	Lærer dig at fremstille en Livagtig mekanisk Padde.	claude-haiku-5-5
 desc	Teaches you how to make a Spellpower Goggles Xtreme Plus.	Lærer dig at fremstille en Trolddomskraftbrille Xtreme Plus.	claude-haiku-5-5
 desc	Teaches you how to make a Masterwork Target Dummy.	Lærer dig at fremstille en Mesterlig Målattrap.	claude-haiku-5-5
 desc	Teaches you how to make a Thorium Tube.	Lærer dig at fremstille et Thoriumrør.	claude-haiku-5-5
-desc	Teaches you how to make a Dark Iron Rifle.	Lærer dig at fremstille et Mørkjerngevær.	claude-haiku-5-5
+desc	Teaches you how to make a Dark Iron Rifle.	Lærer dig at fremstille en Mørkjernbøsse.	madsvcarlsen
 desc	Teaches you how to make a Dark Iron Bomb.	Lærer dig at fremstille en Mørkjernbombe.	claude-haiku-5-5
 desc	Teaches you how to make a Delicate Arcanite Converter.	Lærer dig at fremstille en Delikat Arkanitomformer.	claude-haiku-5-5
 desc	Teaches you how to make Thorium Shells.	Lærer dig at fremstille Thoriumpatroner.	claude-haiku-5-5
@@ -1063,7 +1063,7 @@ desc	Teaches you how to make a Voice Amplification Modulator.	Lærer dig at frem
 desc	Teaches you how to make Master Engineer's Goggles.	Lærer dig at fremstille Mesteringeniørens Briller.	claude-haiku-5-5
 desc	Teaches you how to make an Arcanite Dragonling.	Lærer dig at fremstille en Arkanitdrageunge.	claude-haiku-5-5
 desc	Teaches you how to make an Arcane Bomb.	Lærer dig at fremstille en Arkanbombe.	claude-haiku-5-5
-desc	Teaches you how to make a Flawless Arcanite Rifle.	Lærer dig at fremstille et Fejlfrit Arkanitgevær.	claude-haiku-5-5
+desc	Teaches you how to make a Flawless Arcanite Rifle.	Lærer dig at fremstille en Fejlfri Arkanitbøsse.	madsvcarlsen
 desc	Teaches you how to cook a Monster Omelet.	Lærer dig at tilberede en Monsteromelet.	claude-haiku-5-5
 desc	Teaches you how to cook Spiced Chili Crab.	Lærer dig at tilberede Krydret Chilikrabbe.	claude-haiku-5-5
 desc	Teaches you how to make a Heavy Silk Bandage.	Lærer dig at fremstille en Kraftig Silkebandage.	claude-haiku-5-5
@@ -1161,7 +1161,7 @@ desc	Tastes better going down than coming up!	Smager bedre på vej ned end på v
 desc	Do not consume near open flames.	Må ikke indtages i nærheden af åben ild.	claude-haiku-5-5
 desc	Teaches you how to make a Biznicks 247x128 Accurascope.	Lærer dig at fremstille en Biznicks 247x128 Præcisionskikkert.	claude-haiku-5-5
 desc	Teaches you how to make a Force Reactive Disk.	Lærer dig at fremstille en kraftreaktiv skive.	claude-haiku-5-5
-desc	Teaches you how to make a Core Marksman Rifle.	Lærer dig at fremstille Kernescharpskyttegevær.	claude-haiku-5-5
+desc	Teaches you how to make a Core Marksman Rifle.	Lærer dig at fremstille Kernescharpskyttebøsse.	madsvcarlsen
 desc	This gauntlet looks as though it once was imbued with potent magic.	Denne handske ser ud, som om den engang var gennemsyret af kraftfuld magi.	claude-haiku-5-5
 desc	The tome is magically sealed.	Denne bog er magisk forseglet.	claude-haiku-5-5
 desc	-By Uther	-Af Uther	claude-haiku-5-5
@@ -3283,7 +3283,7 @@ desc	Teaches you how to craft Fel Cape.	Lærer dig at fremstille en Fælkappe.	c
 desc	Teaches you how to craft Cloak of Earth and Sky.	Lærer dig at fremstille en kappe af jord og himmel.	claude-haiku-5-5
 desc	Teaches you how to craft Felblood Soul Bag.	Lærer dig at fremstille en fælblods sjælepose.	claude-haiku-5-5
 desc	Teaches you how to craft SAF-T Ultra Precision Scope.	Lærer dig at fremstille et SAF-T ultrapræcisionssigte.	claude-haiku-5-5
-desc	Teaches you how to craft Hyper Deluxe Sniper Rifle Mk XVII.	Lærer dig at fremstille et Hyper Deluxe snigskyttegevær Mk XVII.	claude-haiku-5-5
+desc	Teaches you how to craft Hyper Deluxe Sniper Rifle Mk XVII.	Lærer dig at fremstille et Hyper Deluxe snigskyttebøsse Mk XVII.	madsvcarlsen
 desc	All that remains of a manifestation of fiery hatred.	Alt, der er tilbage af en manifestation af brændende had.	claude-haiku-5-5
 desc	Teaches you how to craft Whimsical Waistwrap.	Lærer dig at fremstille et lunefuldt livbælte.	claude-haiku-5-5
 desc	Teaches you how to craft Gizmo Girdle.	Lærer dig at fremstille et gadgetbælte.	claude-haiku-5-5

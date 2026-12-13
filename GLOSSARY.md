@@ -51,7 +51,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Gryphon | Grif | |
 | Guild | Laug | |
 | Community | Fællesskab | "Join or Create Community" is "Find eller opret et fællesskab". |
-| Gun | Gevær | Gunsmith: Geværsmed |
+| Gun | Bøsse (en bøsse, bøssen, bøsser) | aldrig gevær; Gunsmith: Bøssemager, Shotgun: Haglbøsse, Blunderbuss: Blunderbøsse |
 | Haste | Hast | |
 | Health | Liv | Ikke "livspoint" |
 | Heavy (item names) | Tung/Tungt/Tunge | Heavy Leather: Tungt Læder; Medium Leather: Mellemtungt Læder; bandages: Kraftig |
@@ -101,7 +101,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Skills | Evner | |
 | Skyborne | Himmelbåren | High Order Skyborne: Himmelbåren af Den Høje Orden; Windshaper Skyborne: Vindformer-Himmelbåren |
 | Smite | Hellig Straf | |
-| Smith | Smed | Gunsmith: Geværsmed, Weaponsmith: Våbensmed |
+| Smith | Smed | Gunsmith: Bøssemager, Weaponsmith: Våbensmed |
 | Spell / Spells | Trolddom / trolddomme | Ikke "trylleformular" |
 | Spell Damage | Trolddomsskade | |
 | Spell Healing | Helbredelseskraft | |
@@ -372,6 +372,15 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Darkspear (stednavn) | Mørkspyds- | Mørkspydsøerne, Mørkspydsstranden; uden bindestreg |
 | Shatterspear / Wildhammer / Bloodsail | Knusspyds / Vildhammer / Blodsejl | Knusspydstroldene, Vildhammerklanen, Blodsejlspiraterne; sammensat uden bindestreg |
 | Powderfuse | Pulverlunte | Pulverluntehavnen |
+| Bruiser | Bisse | aldrig bølle eller slagsbror; Bruiser Club er Bissekølle |
+| Courser | Ganger (gangeren, gangere) | aldrig renner, kurser eller løber |
+| Shell (skildpadde) | Skjold | Sparkleshell er Glimmerskjold |
+| Scavenger (dyr) | Ådselæder | Vulture er Grib |
+| Thousand Needles | De Tusind Nåle | |
+| Magus | Mager | Lord Magus er Magerfyrste; Magus i genstandsnavne forbliver Magus |
+| Mauler | Lemlæster | X the Mauler er Lemlæsteren X; våbnet Mauler er Slagkølle |
+| Scar (yetistammer) | Flænge | Feral Scar er Vildflænge, Rage Scar er Raseriflænge; Ferocious er Glubsk |
+| Hulking (væsner) | Kluntet | genstande: Massiv |
 | Stranglethorn (Vale) | Kvæletorn(sdalen) | Kap Kvæletorn, Kvæletornsfrø |
 | Westfall | Vestfald | Vestfaldfyrtårnet, Vestfaldgryde |
 | Dustwallow (Marsh) | Støvsøle(sumpen) | Støvsølebugten |
