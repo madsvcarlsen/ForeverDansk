@@ -213,13 +213,14 @@ local function sweepRegions(translate, ...)
     if region.GetText then translate(region) end
   end
 end
-function ns.sweep(frame, translate)
-  if (inCombat and inRaid) or isSecure(frame) then return end
+-- With `shownOnly`, hidden frames (other tabs, unused pooled rows) are skipped.
+function ns.sweep(frame, translate, shownOnly)
+  if (inCombat and inRaid) or isSecure(frame) or (shownOnly and frame.IsShown and not frame:IsShown()) then return end
   sweepRegions(translate, frame:GetRegions())
-  sweepChildren(translate, frame:GetChildren())
+  sweepChildren(translate, shownOnly, frame:GetChildren())
 end
-function sweepChildren(translate, ...)
-  for i = 1, select("#", ...) do ns.sweep((select(i, ...)), translate) end
+function sweepChildren(translate, shownOnly, ...)
+  for i = 1, select("#", ...) do ns.sweep((select(i, ...)), translate, shownOnly) end
 end
 
 local pending = {}
@@ -311,10 +312,19 @@ hooksecurefunc(GameTooltip, "Show", function(tip)
   local translate = not refitting and not ns.showEnglish() and (tooltipOwners[owner] or (ns.windowTooltip and ns.windowTooltip(owner)))
   if not translate then return end
   local left, right = ns.tooltipLines("GameTooltip")
+  -- Shown again to fit the new text, only when a line changed.
+  local changed = false
   for i = 1, tip:NumLines() do
-    if left[i] then translate(left[i]) end
-    if right[i] then translate(right[i]) end
+    for side = 1, 2 do
+      local region = side == 1 and left[i] or right[i]
+      if region then
+        local before = region:GetText()
+        translate(region)
+        if region:GetText() ~= before then changed = true end
+      end
+    end
   end
+  if not changed then return end
   refitting = true
   tip:Show() -- resizes the tooltip to the new text
   refitting = false

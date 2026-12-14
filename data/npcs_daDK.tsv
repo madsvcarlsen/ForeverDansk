@@ -134,7 +134,7 @@ name	Alanndarian Nightsong	Alanndarian Natsang	claude-haiku-5-5
 name	Alarm-a-bomb 2600	Alarm-a-bomb 2600	claude-haiku-5-5
 name	Alarm-o-Bot	Alarm-o-Bot	claude-haiku-5-5
 name	Alassin	Alassin	claude-haiku-5-5
-name	Alba Fairmoon	Alba Skønmåne	claude-haiku-5-5
+name	Alba Fairmoon	Alba Klarmåne	madsvcarlsen
 name	Alcaz Chaplain	Alcaz Kapellan	claude-haiku-5-5
 name	Alcaz Jailer	Alcaz Fangevogter	claude-haiku-5-5
 name	Alchemist Arbington	Alkemist Arbington	claude-haiku-5-5
@@ -207,7 +207,7 @@ name	An'drak	An'drak	claude-haiku-5-5
 name	Ana'thek the Cruel	Ana'thek den Grusomme	claude-haiku-5-5
 name	Anachronos	Anachronos	claude-haiku-5-5
 name	Anastasia Hartwell	Anastasia Hjortekilde	claude-haiku-5-5
-name	Anastasia Miller	Anastasia Miller	claude-haiku-5-5
+name	Anastasia Miller	Anastasia Møller	madsvcarlsen
 name	Anathamaas Aetherwind	Anathamaas Æthervind	claude-haiku-5-5
 name	Anathemus	Anathemus	claude-haiku-5-5
 name	Anathera	Anathera	claude-haiku-5-5
@@ -1402,7 +1402,7 @@ name	Christoph Faral	Christoph Faral	madsvcarlsen
 name	Christoph Jeffcoat	Christoph Jeffcoat	madsvcarlsen
 name	Christoph Walker	Christoph Walker	madsvcarlsen
 name	Christopher Drakul	Christopher Drakul	madsvcarlsen
-name	Christopher Hewen	Christopher Hewen	madsvcarlsen
+name	Christopher Hewen	Christopher Heven	madsvcarlsen
 name	Chromatic Dragonspawn	Kromatisk Drageafkom	claude-haiku-5-5
 name	Chromatic Elite Guard	Kromatisk Elitevagt	madsvcarlsen
 name	Chromatic Whelp	Kromatisk Dragehvalp	madsvcarlsen
@@ -3926,7 +3926,7 @@ name	Innkeeper Greul	Kroejer Greul	claude-haiku-5-5
 name	Innkeeper Grosk	Kroejer Grosk	claude-haiku-5-5
 name	Innkeeper Gryshka	Kroejer Gryshka	claude-haiku-5-5
 name	Innkeeper Hearthstove	Kroejer Pejsovn	claude-haiku-5-5
-name	Innkeeper Heather	Kroejer Heather	claude-haiku-5-5
+name	Innkeeper Heather	Kroejer Hedda	madsvcarlsen
 name	Innkeeper Helbrek	Kroejer Helbrek	claude-haiku-5-5
 name	Innkeeper Janene	Kroejer Janene	claude-haiku-5-5
 name	Innkeeper Jayka	Kroejer Jayka	claude-haiku-5-5
@@ -4693,7 +4693,7 @@ name	Lieutenant Haggerdin	Løjtnant Haggerdin	claude-haiku-5-5
 name	Lieutenant Jackspring	Løjtnant Jackfjeder	claude-haiku-5-5
 name	Lieutenant Karter	Løjtnant Karter	claude-haiku-5-5
 name	Lieutenant Largent	Løjtnant Largent	claude-haiku-5-5
-name	Lieutenant Lewis	Løjtnant Lewis	claude-haiku-5-5
+name	Lieutenant Lewis	Løjtnant Louis	madsvcarlsen
 name	Lieutenant Lonadin	Løjtnant Lonadin	claude-haiku-5-5
 name	Lieutenant Maclan	Løjtnant Maclan	claude-haiku-5-5
 name	Lieutenant Mancuso	Løjtnant Mancuso	claude-haiku-5-5
@@ -5220,7 +5220,7 @@ name	Migi	Migi	claude-haiku-5-5
 name	Mijan	Mijan	claude-haiku-5-5
 name	Mika Darby	Mika Darby	claude-haiku-5-5
 name	Mikal Pierce	Mikal Pirs	madsvcarlsen
-name	Mike Miller	Mike Miller	claude-haiku-5-5
+name	Mike Miller	Mike Møller	madsvcarlsen
 name	Mikey	Mikey	claude-haiku-5-5
 name	Mikhail	Mikhail	claude-haiku-5-5
 name	Miles Dexter	Miles Dexter	claude-haiku-5-5
@@ -6144,7 +6144,7 @@ name	Quarry Slave	Stenbrudsslave	claude-haiku-5-5
 name	Quarrymaster Thesten	Stenbrudsmester Thesten	claude-haiku-5-5
 name	Quartermaster Hicks	Forsyningsmester Hicks	madsvcarlsen
 name	Quartermaster Hudson	Forsyningsmester Hudson	madsvcarlsen
-name	Quartermaster Lewis	Forsyningsmester Lewis	madsvcarlsen
+name	Quartermaster Lewis	Forsyningsmester Louis	madsvcarlsen
 name	Quartermaster Miranda Breechlock	Forsyningsmester Miranda Breechlock	madsvcarlsen
 name	Quartermaster Zigris	Forsyningsmester Zigris	madsvcarlsen
 name	Quel'Lithien Protector	Quel'Lithien Beskytter	claude-haiku-5-5
@@ -7991,18 +7991,18 @@ name	Theodrus Frostbeard	Theodrus Frostskæg	claude-haiku-5-5
 name	Thera Duskwhisper	Thera Skumringshvisk	claude-haiku-5-5
 name	Theradrim Guardian	Theradrim Vogter	claude-haiku-5-5
 name	Theradrim Shardling	Theradrim Splintling	claude-haiku-5-5
-name	Theramore Defender	Theramore Forsvarer	claude-haiku-5-5
-name	Theramore Deserter	Theramore Desertør	claude-haiku-5-5
-name	Theramore Elite	Theramore Elitesoldat	claude-haiku-5-5
-name	Theramore Emissary	Theramore Udsending	madsvcarlsen
-name	Theramore Guard	Theramore Vagt	madsvcarlsen
-name	Theramore Infiltrator	Theramore Infiltrator	claude-haiku-5-5
-name	Theramore Lieutenant	Theramore Løjtnant	claude-haiku-5-5
-name	Theramore Marine	Theramore Marinesoldat	claude-haiku-5-5
-name	Theramore Practicing Guard	Theramore Øvevagt	madsvcarlsen
-name	Theramore Preserver	Theramore Bevarer	claude-haiku-5-5
-name	Theramore Sentry	Theramore Skildvagt	madsvcarlsen
-name	Theramore Skirmisher	Theramore Skærmydsler	claude-haiku-5-5
+name	Theramore Defender	Teramor Forsvarer	madsvcarlsen
+name	Theramore Deserter	Teramor Desertør	madsvcarlsen
+name	Theramore Elite	Teramor Elitesoldat	madsvcarlsen
+name	Theramore Emissary	Teramor Udsending	madsvcarlsen
+name	Theramore Guard	Teramor Vagt	madsvcarlsen
+name	Theramore Infiltrator	Teramor Infiltrator	madsvcarlsen
+name	Theramore Lieutenant	Teramor Løjtnant	madsvcarlsen
+name	Theramore Marine	Teramor Marinesoldat	madsvcarlsen
+name	Theramore Practicing Guard	Teramor Øvevagt	madsvcarlsen
+name	Theramore Preserver	Teramor Bevarer	madsvcarlsen
+name	Theramore Sentry	Teramor Skildvagt	madsvcarlsen
+name	Theramore Skirmisher	Teramor Skærmydsler	madsvcarlsen
 name	Theresa	Theresa	claude-haiku-5-5
 name	Theresa Moulaine	Theresa Moulaine	claude-haiku-5-5
 name	Theresa Wolf	Theresa Wolf	claude-haiku-5-5
@@ -8736,7 +8736,7 @@ name	Wep	Wep	claude-haiku-5-5
 name	Werg Thickblade	Werg Tykklinge	claude-haiku-5-5
 name	Wesley	Wesley	claude-haiku-5-5
 name	West Frostwolf Marshal	Vestfrostulve Marskal	madsvcarlsen
-name	Westfall Woodworker	Vesterfald Træarbejder	claude-haiku-5-5
+name	Westfall Woodworker	Vesterfald Snedker	madsvcarlsen
 name	Wetlands Crocolisk	Vådlandskrokolisk	claude-haiku-5-5
 name	Wharfmaster Lozgil	Havnemester Lozgil	claude-haiku-5-5
 name	Wheatley	Wheatley	claude-haiku-5-5
@@ -8910,7 +8910,7 @@ name	Woodpaw Mystic	Skovpote Mystiker	claude-haiku-5-5
 name	Woodpaw Reaver	Skovpote Plyndrer	claude-haiku-5-5
 name	Woodpaw Trapper	Skovpote Fangstmand	madsvcarlsen
 name	Woodsman	Skovmand	claude-haiku-5-5
-name	Woodworker	Træarbejder	claude-haiku-5-5
+name	Woodworker	Snedker	madsvcarlsen
 name	Woodwyrd	Skovurd	madsvcarlsen
 name	Wooly Kodo	Ulden Kodo	claude-haiku-5-5
 name	Worb Strongstitch	Worb Stærkstik	claude-haiku-5-5
@@ -10987,12 +10987,12 @@ name	The Master's Eye	Herrens Øje	claude-haiku-5-5
 name	The Prophet Skeram	Profeten Skeram	claude-haiku-5-5
 name	The Razza	Razza	claude-haiku-5-5
 name	Theka the Martyr Shapeshift	Theka Martyren Formskifter	claude-haiku-5-5
-name	Theramore Archery Target 1	Theramore Bueskydningsmål 1	claude-haiku-5-5
-name	Theramore Archery Target 2	Theramore Bueskydningsmål 2	claude-haiku-5-5
-name	Theramore Commando	Theramore Kommandosoldat	claude-haiku-5-5
-name	Theramore Incursion Master Control Program	Theramore Indtrængen Hovedkontrolprogram	claude-haiku-5-5
-name	Theramore Mage	Theramore Magiker	claude-haiku-5-5
-name	Theramore Medic	Theramore Feltlæge	claude-haiku-5-5
+name	Theramore Archery Target 1	Teramor Bueskydningsmål 1	madsvcarlsen
+name	Theramore Archery Target 2	Teramor Bueskydningsmål 2	madsvcarlsen
+name	Theramore Commando	Teramor Kommandosoldat	madsvcarlsen
+name	Theramore Incursion Master Control Program	Teramor Indtrængen Hovedkontrolprogram	madsvcarlsen
+name	Theramore Mage	Teramor Magiker	madsvcarlsen
+name	Theramore Medic	Teramor Feltlæge	madsvcarlsen
 name	Thornton Fellwood	Thornton Fjeldskov	claude-haiku-5-5
 name	Thunder Bluff Celebrant	Tordenklint Festdeltager	claude-haiku-5-5
 name	Thunder Bluff Commendation Officer	Tordenklint Anerkendelsesofficer	claude-haiku-5-5

@@ -62,16 +62,29 @@ local translate = ns.translator(KEYS, unitWords)
 local translateTitle = ns.translator({ "CORPSE_TOOLTIP" })
 
 -- An NPC's name: a rank word in front ("Courier Hammerfall") or a role word after a place ("Ironforge Guard").
-function ns.npcName(unitName)
+local function findNpcName(unitName)
   if ns.NPC_NAMES[unitName] then return ns.NPC_NAMES[unitName] end
   local place, role = unitName:match("^(.+) (%a+)$")
   if role and ns.NPC_ROLES[role] then
-    -- The place and the role, written as a name: Jernsmedje Vagt, Theramore Udsending.
+    -- The place and the role, written as a name: Jernsmedje Vagt, Teramor Udsending.
     return (ns.PLACE_NAMES[place] or ns.FACTION_NAMES[place] or place) .. " " .. ns.NPC_ROLES[role]
   end
   for _, en in ipairs(ranks) do
     if unitName:sub(1, #en + 1) == en .. " " then return ns.NPC_RANKS[en] .. unitName:sub(#en + 1) end
   end
+end
+
+-- Nameplates and unit frames ask for the same names again and again, so each result is kept, misses too; names vary, so the cache is bounded.
+local names, nameCount = {}, 0
+function ns.npcName(unitName)
+  if unitName == nil then return end
+  local da = names[unitName]
+  if da == nil then
+    da = findNpcName(unitName) or false
+    if nameCount >= 500 then names, nameCount = {}, 0 end
+    names[unitName], nameCount = da, nameCount + 1
+  end
+  return da or nil
 end
 
 local function npcName(region)

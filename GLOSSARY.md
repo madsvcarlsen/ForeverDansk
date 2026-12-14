@@ -192,6 +192,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Scourge (de udøde) | Svøbet | Genitiv Svøbets; i sammensætninger Svøbe- uden bindestreg: Svøbefæstningen, Svøbekæmpere, Scourgestone er Svøbesten; ubestemt "a lot of Scourge" omskrives: en masse af Svøbets udøde |
 | Hallow's End | Allehelgensaften | |
 | Well Fed | Mæt | |
+| Fishing Skill | Fiskerifærdighed | |
+| Healing Power | Helbredelseskraft | |
 | Bloodlust | Blodtørst | Blood Frenzy er Blodrus |
 | Fury | Furie | Tiger's Fury er Tigerens Furie; Rage er Raseri, Wrath er Vrede |
 | Crimson | Blodrød | Crimson Tempest er Blodrød Storm; Scarlet er Skarlagen |
@@ -431,5 +433,9 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Adept | Adept (bestemt form adepten) | Skarlagen Adept, Adeptens Kappe, Kraftig Adeptkåbe |
 | ae i personnavne | æ (Ræna, Kæla, Vælastrasz, Bimle for Bimble) | kun hvor originalen har ae; ikke Michael, Rafael, stednavne og racenavne (Lordaeron, Jaedenar, Draenei) eller sammensatte ord (Lavaedderkop) |
 | oe i personnavne | ø (Røtten, Cyrøn) | kun hvor ø lyder rigtigt; ikke engelske fornavne (Chloe, Joe, Poe) og ikke hvor ø giver et dansk ord (Koen) |
+| Lewis | Louis | Forsyningsmester Louis, Louis' Seddel |
+| Theramore | Teramor (genitiv Teramors) | Teramor-øen |
+| Woodworker | Snedker | Vesterfald Snedker, Snedkerens Økse |
+| Miller (efternavn) | Møller | Mike Møller, Anastasia Møller |
 | Vault (banken) | Skatkammer | Jernsmedjes Skatkammer, Stormvinds Skatkammer; gravkamre forbliver hvælv (Barov-familiehvælvet) |
 | Minor, Lesser, Greater, Superior, Major (genstande og besværgelser) | Ringe, Let, Kraftig, Overlegen, Mægtig | Let Helbredende Drik, Kraftig Manadrik; væsner beholder Mindre og Større |

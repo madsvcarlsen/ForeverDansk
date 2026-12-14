@@ -37,6 +37,13 @@ function ns.fillTokens(source, target)
   return target
 end
 
+-- The filled table takes a tenth of a second to build, so it is built behind the loading screen.
+if CreateFrame then
+  local login = CreateFrame("Frame")
+  login:RegisterEvent("PLAYER_LOGIN")
+  login:SetScript("OnEvent", function() filled = filled or ns.fillTokens(ns.QUEST_TEXT, {}) end)
+end
+
 function ns.questText(text)
   local da = ns.QUEST_TEXT[text]
   if da then return da end

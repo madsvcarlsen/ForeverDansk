@@ -14,6 +14,12 @@ local function secret(v) return issecretvalue and issecretvalue(v) end
 
 -- Lines with tokens are looked up in a table with this character's name, class, race and gender filled in.
 local filled
+if CreateFrame then
+  local login = CreateFrame("Frame")
+  login:RegisterEvent("PLAYER_LOGIN")
+  login:SetScript("OnEvent", function() filled = filled or ns.fillTokens(SPEECH, {}) end)
+end
+
 function ns.speechText(text)
   local da = SPEECH[text]
   if da then return da end

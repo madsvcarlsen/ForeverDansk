@@ -3,8 +3,9 @@ local _, ns = ...
 -- Windows listed in WindowKeys.lua: when one opens, every font string under it whose text is a translated GlobalString is swapped. A window's text also changes while it is open (buttons and labels Blizzard writes after OnShow), so each open window is swept again every half second. The window's translator is built the first time it opens.
 ns.windowStatus = {}
 
-local INTERVAL = 0.5
-local open = {}
+local INTERVAL, MAX_GAP = 0.5, 2
+-- A window whose sweep changes nothing is swept half as often each time, up to every 2 seconds; a change brings it back to every half second.
+local open, gap, due = {}, {}, {}
 
 local function pageText(text) return (ns.PAGE_TEXT and ns.PAGE_TEXT[text]) or (ns.PLACE_NAMES and ns.PLACE_NAMES[text]) end
 
@@ -38,14 +39,19 @@ local function hookWindow(addon, name, keys)
       misses[text], missCount = true, missCount + 1
     end
   end
-  local function sweep()
+  -- Returns whether the sweep changed a text; the time it took is summed for /fdansk windows.
+  -- The sweep on OnShow also covers hidden tabs; the repeats only walk what is shown.
+  local function sweep(shownOnly)
     translateKey = translateKey or ns.translator(keys, pageText)
-    ns.sweep(frame, count)
+    local before, start = status.changed, debugprofilestop and debugprofilestop()
+    ns.sweep(frame, count, shownOnly)
+    if start then status.ms = (status.ms or 0) + debugprofilestop() - start end
+    return status.changed ~= before
   end
   local function onShow(self)
     status.shows = status.shows + 1
     status.secure = ns.isSecure(self)
-    open[frame] = sweep
+    open[frame], gap[frame], due[frame] = sweep, INTERVAL, 0
     windows[frame] = windows[frame] or function(region)
       translateKey = translateKey or ns.translator(keys, pageText)
       return translate(region)
@@ -68,12 +74,17 @@ function ns.windowTooltip(owner)
   end
 end
 
-local elapsed = 0
+local elapsed, clock = 0, 0
 CreateFrame("Frame"):SetScript("OnUpdate", function(_, dt)
   elapsed = elapsed + dt
   if elapsed < INTERVAL then return end
-  elapsed = 0
-  for _, sweep in pairs(open) do sweep() end
+  clock, elapsed = clock + elapsed, 0
+  for frame, sweep in pairs(open) do
+    if clock >= due[frame] then
+      gap[frame] = sweep(true) and INTERVAL or math.min(gap[frame] * 2, MAX_GAP)
+      due[frame] = clock + gap[frame]
+    end
+  end
 end)
 
 local function split(keys)
@@ -96,7 +107,7 @@ end
 function ns.printWindowStatus()
   for _, s in ipairs(ns.windowStatus) do
     if s.hooked and s.shows > 0 then
-      print(("  %s: %d x åbnet, %d tekster oversat%s"):format(s.name, s.shows, s.changed, s.secure and ", sikker ramme" or ""))
+      print(("  %s: %d x åbnet, %d tekster oversat, %.0f ms%s"):format(s.name, s.shows, s.changed, s.ms or 0, s.secure and ", sikker ramme" or ""))
     elseif not s.hooked then
       print(("  %s (%s): ikke fundet"):format(s.name, s.addon))
     end

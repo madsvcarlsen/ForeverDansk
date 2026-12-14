@@ -72,6 +72,12 @@ local function index()
   end
 end
 
+if CreateFrame then
+  local login = CreateFrame("Frame")
+  login:RegisterEvent("PLAYER_LOGIN")
+  login:SetScript("OnEvent", function() if ns.SPELL_TEXTS and not buckets then index() end end)
+end
+
 -- Tooltips are rebuilt often, so each text is matched once and remembered (false when it has no translation).
 local described, describedCount = {}, 0
 local function describe(text)
@@ -82,8 +88,8 @@ local function describe(text)
   local clean = text:gsub("\r\n", "\n")
   local result = false
   for _, entry in ipairs(buckets[clean:sub(1, 4)] or anywhere) do
-    local found = { clean:match(entry[1]) }
-    if found[1] then
+    local found = clean:find(entry[1]) and { clean:match(entry[1]) }
+    if found then
       result = (entry[2]:gsub("{(%d+)}", function(i) return ns.number(value(found[tonumber(i)])) end))
       break
     end

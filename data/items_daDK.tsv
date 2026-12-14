@@ -5554,7 +5554,7 @@
 12/0	Blood Shard	Blodskår	claude-haiku-5-5
 12/0	Shipment of Boots	Forsendelse af Støvler	claude-haiku-5-5
 12/0	Telescopic Lens	Teleskoplinse	claude-haiku-5-5
-12/0	Theramore Medal	Theramore-medalje	claude-haiku-5-5
+12/0	Theramore Medal	Teramor-medalje	madsvcarlsen
 12/0	Gazlowe's Ledger	Gazlowes Hovedbog	claude-haiku-5-5
 12/0	Baron Longshore's Head	Baron Longshores Hoved	claude-haiku-5-5
 12/0	Bristleback Quilboar Tusk	Børsteryg-quilboarhugtand	madsvcarlsen
@@ -7148,7 +7148,7 @@
 12/0	Taming Rod	Tæmmestav	claude-haiku-5-5
 12/0	Soft-shelled Clam Meat	Blødskallet Muslingekød	claude-haiku-5-5
 15/2	Lifelike Mechanical Toad	Livagtig Mekanisk Tudse	claude-haiku-5-5
-12/0	Lewis' Note	Lewis' Seddel	claude-haiku-5-5
+12/0	Lewis' Note	Louis' Seddel	madsvcarlsen
 12/0	SI:7 Insignia (Fredo)	SI:7-Insignie (Fredo)	claude-haiku-5-5
 12/0	SI:7 Insignia (Turyen)	SI:7-Insignie (Turyen)	claude-haiku-5-5
 12/0	SI:7 Insignia (Rutger)	SI:7-Insignie (Rutger)	claude-haiku-5-5
@@ -8405,7 +8405,7 @@
 12/0	Hippogryph Down	Hippogrifdun	claude-haiku-5-5
 9/5	Recipe: Skywall Souffle	Opskrift: Skywall-Soufflé	claude-haiku-5-5
 9/5	Recipe: Pincer Bites	Opskrift: Klobidder	claude-haiku-5-5
-12/0	Woodworker's Axe	Træarbejderens Økse	claude-haiku-5-5
+12/0	Woodworker's Axe	Snedkerens Økse	madsvcarlsen
 13/0	Overseer's Keyring	Opsynsmandens Nøglering	claude-haiku-5-5
 12/0	Skybreaker Bulwark	Himmelbryderens Bolværk	claude-haiku-5-5
 9/3	Schematic: SAF-T Tabs	Tegning: SAF-T Flapper	claude-haiku-5-5
@@ -8744,7 +8744,7 @@
 15/4	Unstable Elemental Core	Ustabilt Elementarkerne	claude-haiku-5-5
 12/0	Jorin's List	Jorins Liste	claude-haiku-5-5
 4/0	Darkspear Battle Tabard	Mørkspydskamptabard	claude-haiku-5-5
-4/0	Theramore Battle Tabard	Theramore-kamptabard	claude-haiku-5-5
+4/0	Theramore Battle Tabard	Teramor-kamptabard	madsvcarlsen
 12/0	Black Tome	Sort Tome	claude-haiku-5-5
 12/0	Zayus's Exorcism Censer	Zayus' Eksorcismerøgelseskar	claude-haiku-5-5
 2/2	Junior's Hunting Bow	Juniors Jagtbue	claude-haiku-5-5
@@ -8948,9 +8948,9 @@
 12/0	Thicket Raptor Hide	Kratrovøgleskind	madsvcarlsen
 9/3	Schematic: Unsanctified Grenade	Tegning: Uhelliget Granat	claude-haiku-5-5
 9/6	Recipe: Transmute Legionite	Opskrift: Transmuter Legionit	claude-haiku-5-5
-0/8	Theramore Basic Care Package	Theramore Basisforsyningspakke	madsvcarlsen
-0/8	Theramore Standard Care Package	Theramore Standardforsyningspakke	madsvcarlsen
-0/8	Theramore Advanced Care Package	Theramore Avanceret Forsyningspakke	madsvcarlsen
+0/8	Theramore Basic Care Package	Teramor Basisforsyningspakke	madsvcarlsen
+0/8	Theramore Standard Care Package	Teramor Standardforsyningspakke	madsvcarlsen
+0/8	Theramore Advanced Care Package	Teramor Avanceret Forsyningspakke	madsvcarlsen
 0/8	Darkspear Basic Care Package	Mørkspyds Basisforsyningspakke	claude-haiku-5-5
 0/8	Darkspear Standard Care Package	Mørkspyds Standardforsyningspakke	claude-haiku-5-5
 0/8	Darkspear Advanced Care Package	Mørkspyds Avanceret Forsyningspakke	claude-haiku-5-5
@@ -10526,7 +10526,7 @@
 15/0	Swamp Echo	Sumpekko	claude-haiku-5-5
 15/0	Graveyard Echo	Kirkegårdsekko	claude-haiku-5-5
 15/0	Arathi Echo	Arathi-ekko	claude-haiku-5-5
-15/0	Theramore Echo	Theramore-ekko	claude-haiku-5-5
+15/0	Theramore Echo	Teramor-ekko	madsvcarlsen
 15/0	Captain Aransas' Reward	Kaptajn Aransas' Belønning	claude-haiku-5-5
 0/8	Mysterious Troll Scroll	Mystisk Trollskriftrulle	claude-haiku-5-5
 0/8	Deciphered Troll Scroll	Tydet Trollskriftrulle	claude-haiku-5-5
@@ -15141,7 +15141,7 @@
 2/1	Stormcarver	Stormskærer	claude-haiku-5-5
 2/13	Bagh Nakh	Baghnakh	claude-haiku-5-5
 2/6	Legionite Glaive	Legionitglaive	claude-haiku-5-5
-4/0	Theramore Signet	Theramores Signet	claude-haiku-5-5
+4/0	Theramore Signet	Teramors Signet	madsvcarlsen
 4/0	Militant's Band	Militantens Ring	claude-haiku-5-5
 4/0	Seal of the Expedition	Ekspeditionens Segl	claude-haiku-5-5
 4/0	Insurgent's Band	Oprørerens Ring	claude-haiku-5-5
@@ -15910,9 +15910,9 @@
 15/5	Swift Empyrean Galestrider	Hastig Empyræisk Stormløber	claude-haiku-5-5
 15/5	Swift Regal Galestrider	Hastig Kongelig Stormløber	claude-haiku-5-5
 15/5	Swift Stormy Galestrider	Hastig Stormfuld Stormløber	claude-haiku-5-5
-4/4	Theramore Gauntlets	Theramore-panserhandsker	claude-haiku-5-5
-4/1	Theramore Handwraps	Theramore-håndbind	claude-haiku-5-5
-4/2	Theramore Pauldrons	Theramore-skulderstykker	claude-haiku-5-5
+4/4	Theramore Gauntlets	Teramor-panserhandsker	madsvcarlsen
+4/1	Theramore Handwraps	Teramor-håndbind	madsvcarlsen
+4/2	Theramore Pauldrons	Teramor-skulderstykker	madsvcarlsen
 4/4	Raider Gauntlets	Plyndrerpanserhandsker	claude-haiku-5-5
 4/1	Raider Handwraps	Plyndrerhåndbind	claude-haiku-5-5
 4/2	Darkspear Pauldrons	Mørkspydsskulderstykker	claude-haiku-5-5
@@ -21338,13 +21338,13 @@ server	Rebels' Rugged Reaper	Oprørernes Robuste Leer	claude-haiku-5-5
 server	Clever Expeditionary's Spellblade	Kvik Ekspeditionsdeltagerens Trolddomsklinge	claude-haiku-5-5
 server	Insurgent's Manifesto	Oprørerens Manifest	claude-haiku-5-5
 server	Guerrilla's Jagged Mace	Guerillaens Takkede Kølle	claude-haiku-5-5
-server	Theramore Gloves	Theramore-handsker	claude-haiku-5-5
-server	Theramore Handguards	Theramore-håndbeskyttere	claude-haiku-5-5
-server	Theramore Shoulderpads	Theramore-skulderstykker	claude-haiku-5-5
-server	Theramore Shoulders	Theramore-skulderstykker	claude-haiku-5-5
-server	Theramore Epaulets	Theramore-skulderklapper	claude-haiku-5-5
-server	Theramore Mantle	Theramore-kappe	claude-haiku-5-5
-server	Theramore Spaulders	Theramore-skulderstykker	claude-haiku-5-5
+server	Theramore Gloves	Teramor-handsker	madsvcarlsen
+server	Theramore Handguards	Teramor-håndbeskyttere	madsvcarlsen
+server	Theramore Shoulderpads	Teramor-skulderstykker	madsvcarlsen
+server	Theramore Shoulders	Teramor-skulderstykker	madsvcarlsen
+server	Theramore Epaulets	Teramor-skulderklapper	madsvcarlsen
+server	Theramore Mantle	Teramor-kappe	madsvcarlsen
+server	Theramore Spaulders	Teramor-skulderstykker	madsvcarlsen
 server	Darkspear Raider's Cloak	Mørkspydsplyndrerens Kappe	claude-haiku-5-5
 server	Darkspear Raider's Reaper	Mørkspydsplyndrerens Leer	claude-haiku-5-5
 server	Darkspear Insurgent's Spellblade	Mørkspydsoprørerens Trolddomsklinge	claude-haiku-5-5
@@ -21362,7 +21362,7 @@ server	Arcanoweave Cloak	Arkanvævet Kappe	claude-haiku-5-5
 server	Howler's Furs	Hylerens Pelse	claude-haiku-5-5
 server	Stalwart Cloak	Ufortrøden Kappe	claude-haiku-5-5
 server	Premier Chain Headguard	Førsteklasses Kædehjelm	claude-haiku-5-5
-server	Theramore Shoulderguards	Theramore-skulderbeskyttere	claude-haiku-5-5
+server	Theramore Shoulderguards	Teramor-skulderbeskyttere	madsvcarlsen
 server	Darkspear Shoulderguards	Mørkspydsskulderbeskyttere	claude-haiku-5-5
 server	Trogg Scepter	Trogg-scepter	claude-haiku-5-5
 server	Bone Knuckles	Knogleknojsjern	claude-haiku-5-5
@@ -21972,7 +21972,7 @@ server	Nordrassil's Ward	Nordrassils Værn	claude-haiku-5-5
 server	Gift of Cenarius	Cenarius' Gave	claude-haiku-5-5
 server	Rotheap Innards	Rådyngeindvolde	claude-haiku-5-5
 server	Kor'kron Battle Gauntlets	Kor'krons Kampanserhandsker	claude-haiku-5-5
-server	Theramore Defender's Gauntlets	Theramore-forsvarerens Panserhandsker	claude-haiku-5-5
+server	Theramore Defender's Gauntlets	Teramor-forsvarerens Panserhandsker	madsvcarlsen
 server	Marshdweller's Pants	Mosebeboerens Bukser	claude-haiku-5-5
 server	Naga Scale Spaulders	Naga-skælskulderstykker	claude-haiku-5-5
 server	Fatebound Buckler	Skæbnebundet Rundskjold	claude-haiku-5-5

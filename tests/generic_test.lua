@@ -35,9 +35,35 @@ late:SetText(TOTAL_TOYS)
 client.onUpdate(nil, 0.6)
 assert(late.text == TOTAL_TOYS, "a hidden window is not swept")
 
+-- An open window whose sweeps change nothing is swept less and less often; new text is still found.
+CollectionsJournal.OnShow(CollectionsJournal)
+local sweeps = 0
+CollectionsJournal.GetRegions = function() sweeps = sweeps + 1 return toys, name, late end
+for _ = 1, 4 do client.onUpdate(nil, 0.6) end
+assert(sweeps == 2, "idle sweeps back off: " .. sweeps)
+late:SetText(TOTAL_TOYS)
+for _ = 1, 14 do client.onUpdate(nil, 0.6) end
+assert(late.text == "Legetøj i alt", "new text is translated within the longest gap")
+CollectionsJournal.OnHide(CollectionsJournal)
+
+-- The repeats skip hidden frames (another tab); the sweep on OnShow covers them.
+local tabText = region(WARDROBE)
+local tab = frame({ tabText })
+tab.IsShown = function() return false end
+CollectionsJournal.GetChildren = function() return tab end
+CollectionsJournal.OnShow(CollectionsJournal)
+assert(tabText.text == "Udseender", "OnShow sweeps hidden tabs")
+tabText:SetText(WARDROBE)
+for _ = 1, 8 do client.onUpdate(nil, 0.6) end
+assert(tabText.text == WARDROBE, "repeats skip hidden frames")
+tab.IsShown = function() return true end
+for _ = 1, 4 do client.onUpdate(nil, 0.6) end
+assert(tabText.text == "Udseender", "a tab that is shown is swept again")
+CollectionsJournal.OnHide(CollectionsJournal)
+
 local status
 for _, s in ipairs(ns.windowStatus) do if s.name == "CollectionsJournal" then status = s end end
-assert(status and status.hooked and status.shows == 1 and status.changed == 3, "window status")
+assert(status and status.hooked and status.shows == 3 and status.changed == 7, "window status")
 assert(#ns.WINDOWS > 50, "windows are listed")
 assert(ns.windowTooltip(CollectionsJournal), "a tooltip from a hooked window is translated")
 assert(ns.windowTooltip({}) == nil)
