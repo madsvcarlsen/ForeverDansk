@@ -14,7 +14,7 @@ name	Thousand Needles	De Tusind Nåle	madsvcarlsen
 name	Duskwood	Skumringsskoven	claude-sonnet-5-5
 name	Silverpine Forest	Sølvfyrskoven	claude-sonnet-5-5
 name	Tirisfal Glades	Tirisfal-lysningerne	claude-sonnet-5-5
-name	Felwood	Fæl-skoven	claude-sonnet-5-5
+name	Felwood	Fælskoven	madsvcarlsen
 name	Moonglade	Månelysningen	claude-sonnet-5-5
 name	Winterspring	Vinterkilden	madsvcarlsen
 name	Deadwind Pass	Dødevindspasset	claude-sonnet-5-5
@@ -215,7 +215,7 @@ name	Demont's Place	Demonts Sted	claude-haiku-5-5
 name	Designer Island	Designer-øen	claude-haiku-5-5
 name	Diamondhead River	Diamanthovedfloden	madsvcarlsen
 name	Direforge Hill	Rædselssmedjehøjen	madsvcarlsen
-name	Draenil'dur Village	Draenil'dur-landsbyen	claude-haiku-5-5
+name	Draenil'dur Village	Drænil'dur-landsbyen	madsvcarlsen
 name	Dragonmaw Gates	Dragegab-portene	madsvcarlsen
 name	Dragonmaw Retreat	Dragegab-tilflugten	madsvcarlsen
 name	Dreadmaul Hold	Rædselskøllefæstningen	madsvcarlsen
@@ -632,7 +632,7 @@ name	Shadow Hold	Skyggefæstningen	madsvcarlsen
 name	Shadowbreak Ravine	Skyggebrudskløften	madsvcarlsen
 name	Shadowfang Keep	Skyggetandsborgen	madsvcarlsen
 name	Shadowgale Forest	Skyggevind-skoven	claude-haiku-5-5
-name	Shadowglen	Skyggelysningen	claude-haiku-5-5
+name	Shadowglen	Skyggedal	madsvcarlsen
 name	Shadowprey Village	Skyggebytte	madsvcarlsen
 name	Shadowsong Shrine	Skyggesangskrinet	madsvcarlsen
 name	Shadowthread Cave	Skyggetråd-hulen	claude-haiku-5-5
@@ -726,7 +726,7 @@ name	Stormpike Graveyard	Stormtindekirkegården	madsvcarlsen
 name	Stormrage Barrow Dens	Stormraserigravhøjhulerne	madsvcarlsen
 name	Stormwind Harbor	Stormvind Havn	madsvcarlsen
 name	Stormwind Mountains	Stormvind-bjergene	claude-sonnet-5-5
-name	Stormwind Stockade	Stormvind-fængslet	claude-sonnet-5-5
+name	Stormwind Stockade	Stokaderne	madsvcarlsen
 name	Stoutlager Inn	Stærkølskroen	claude-haiku-5-5
 name	Stromgarde Keep	Stromgarde Borg	madsvcarlsen
 name	Summit of Eternity	Evighedens Top	madsvcarlsen
@@ -840,7 +840,7 @@ name	The Undercroft	Den Underjordiske Krypt	claude-haiku-5-5
 name	The Uplands	De Øvre Højlande	claude-haiku-5-5
 name	The Veiled Cleft	Den Tilslørede Kløft	claude-haiku-5-5
 name	The Veiled Sea	Det Tilslørede Hav	claude-haiku-5-5
-name	The Venture Co. Mine	Den Foretagendet-mine	madsvcarlsen
+name	The Venture Co. Mine	Foretagendets Mine	madsvcarlsen
 name	The Verdant Fields	De Frodige Marker	claude-haiku-5-5
 name	The Verdant Plains	De Frodige Sletter	claude-haiku-5-5
 name	The Vile Reef	Det Ækle Rev	madsvcarlsen
@@ -913,7 +913,7 @@ name	Venture Co. Base Camp	Foretagendet-basislejren	madsvcarlsen
 name	Venture Co. Operations Center	Foretagendet-operationscentret	madsvcarlsen
 name	Verdantis River	Verdantis-floden	claude-haiku-5-5
 name	Vul'Gol Ogre Mound	Vul'Gol-ogerhøjen	madsvcarlsen
-name	Wailing Caverns	De Klagende Huler	claude-haiku-5-5
+name	Wailing Caverns	De Jamrende Grotter	madsvcarlsen
 name	Walk of Communion	Nadverens Gang	madsvcarlsen
 name	Warrior's Terrace	Krigerens Terrasse	madsvcarlsen
 name	Warsong Gulch (Winter)	Krigssangslugten (Vinter)	madsvcarlsen
@@ -1012,7 +1012,7 @@ name	The Scarab Wall	Skarabæmuren	claude-sonnet-5-5
 name	The Sea of Cinders	Askehavet	claude-sonnet-5-5
 name	The Sepulcher	Gravkammeret	claude-sonnet-5-5
 name	The Slag Pit	Slaggruben	claude-sonnet-5-5
-name	The Stockade	Palisaden	claude-sonnet-5-5
+name	The Stockade	Stokaderne	madsvcarlsen
 name	The Stockpile	Lageret	claude-sonnet-5-5
 name	The Talon Den	Klohulen	claude-sonnet-5-5
 name	The Temple Gardens	Tempelhaverne	claude-sonnet-5-5
@@ -2206,7 +2206,7 @@ name	The Vindicaar	Vindicaar	madsvcarlsen
 name	The Violet Citadel	Den Violette Citadel	claude-haiku-5-5
 name	The Violet Gate	Den Violette Port	claude-haiku-5-5
 name	The Violet Hold	Den Violette Fæstning	madsvcarlsen
-name	The Wailing Caverns	De Klagende Huler	claude-haiku-5-5
+name	The Wailing Caverns	De Jamrende Grotter	madsvcarlsen
 name	The Waking Halls	De Vågnende Sale	claude-haiku-5-5
 name	The Waking Shores	De Vågnende Kyster	claude-haiku-5-5
 name	The Warden's Court	Vogterens Gård	madsvcarlsen

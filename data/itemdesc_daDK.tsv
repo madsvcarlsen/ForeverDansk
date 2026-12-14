@@ -875,7 +875,7 @@ desc	Teaches you how to transmute Thorium and Arcane Crystals into Arcanite.	Læ
 desc	The key looks tiny enough to fit a small lock.	Nøglen ser lille nok ud til at passe i et lille låsehul.	claude-haiku-5-5
 desc	Bears the mark of Ezra Grimm.	Bærer Ezra Grimms mærke.	claude-haiku-5-5
 desc	Just 1 calorie.	Kun 1 kalorie.	claude-haiku-5-5
-desc	This is the head of the leader of the Shadow Council in Felwood.	Dette er hovedet af lederen af Skyggerådet i Fæl-skoven.	claude-haiku-5-5
+desc	This is the head of the leader of the Shadow Council in Felwood.	Dette er hovedet af lederen af Skyggerådet i Fælskoven.	madsvcarlsen
 desc	Blade of the Scarlet Highlord	Klinge af Skarlagen Højlord.	claude-haiku-5-5
 desc	Teaches you how to craft a Raptor Hide Harness.	Lærer dig at fremstille en Rovøglehudsele.	madsvcarlsen
 desc	Teaches you how to craft a Raptor Hide Belt.	Lærer dig at fremstille et Rovøglehudbælte.	madsvcarlsen
@@ -1282,9 +1282,9 @@ desc	Teaches you how to craft a Molten Belt.	Lærer dig at fremstille et Smeltet
 desc	A silver liquid flows within the impenetrable ebony shell. The item feels pure. It radiates an essence of extreme power.	En sølvfarvet væske flyder inde i den uigennemtrængelige ebenholtsskal. Genstanden føles ren. Den udstråler en essens af ekstrem kraft.	claude-haiku-5-5
 desc	Flawless. Indestructible. You cannot comprehend the craftsmanship involved with the creation of this ring.	Fejlfri. Uforgængelig. Du kan ikke begribe det håndværk, der ligger bag skabelsen af denne ring.	claude-haiku-5-5
 desc	Your fortune awaits you in Eastvale.	Din lykke venter dig i Østerdal.	claude-haiku-5-5
-desc	Your fortune awaits you inside the Deadmines.	Din lykke venter dig i De Døde Miner.	madsvcarlsen
+desc	Your fortune awaits you inside the Deadmines.	Din lykke venter dig i Dødeminerne.	madsvcarlsen
 desc	Teaches you how to make Powerful Anti-Venom.	Lærer dig at fremstille kraftigt modgift.	claude-haiku-5-5
-desc	Your fortune awaits you inside Wailing Caverns.	Din lykke venter dig i De Klagende Huler.	claude-haiku-5-5
+desc	Your fortune awaits you inside Wailing Caverns.	Din lykke venter dig i De Jamrende Grotter.	madsvcarlsen
 desc	Teaches you how to permanently enchant a weapon to increase your strength by 15.	Lærer dig permanent at fortrylle et våben, så det øger din Styrke med 15.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a weapon to increase your agility by 15.	Lærer dig permanent at fortrylle et våben, så det øger din Adræthed med 15.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a bracer to restore 4 mana every 5 seconds.	Lærer dig permanent at fortrylle en armskinne, så den gendanner 4 mana hver 5. sek.	claude-haiku-5-5
@@ -1629,7 +1629,7 @@ desc	Bring the jaw of a hound and the blood of a gnoll to the sewers. Then, begi
 desc	Opens Relic Coffer	Åbner relikkisten	claude-haiku-5-5
 desc	West of Brill, under the bridge, west side.	Vest for Brill, under broen, på vestsiden.	claude-haiku-5-5
 desc	An outrageous collection of human-supremacist musings that are sure to alarm Alliance leadership.	En uhyrlig samling af menneskesupremacistiske tanker, som helt sikkert vil skræmme Alliancens ledelse.	claude-haiku-5-5
-desc	Bring the jaw of a wolf and the blood of a wendigo to Shimmer Ridge. Stand atop the ritual stone, and call forth the demon	Bring kæben fra en ulv og blodet fra en wendigo til Skimrende grat. Stil dig på den rituelle sten, og kald dæmonen frem	claude-haiku-5-5
+desc	Bring the jaw of a wolf and the blood of a wendigo to Shimmer Ridge. Stand atop the ritual stone, and call forth the demon	Bring kæben fra en ulv og blodet fra en wendigo til Skimrende Grat. Stil dig på den rituelle sten, og kald dæmonen frem	madsvcarlsen
 desc	Elementary notes on arcane theory and spell research, compiled by Archmage Rotwick of the Royal Apothecary Society. A fine addition to any library's collection.	Elementære noter om arkanteori og besværgelsesforskning, samlet af ærkemager Rotwick fra Det Kongelige Apotekerselskab. En fin tilføjelse til enhver biblioteksamling.	madsvcarlsen
 desc	Beneath the bridge from Kharanos to Ironforge.	Under broen fra Kharanos til Jernsmedje.	claude-haiku-5-5
 desc	The previous owner immaculately cared for this weapon.	Den tidligere ejer har passet dette våben med stor omhu.	claude-haiku-5-5
@@ -1665,7 +1665,7 @@ desc	Observations and insights on the Emerald Dream. A fine addition to any libr
 desc	Poorly-organized troubleshooting tips for goblin technology. A fine addition to any library's collection.	Dårligt ordnede fejlfindingstips til goblinteknologi. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	Written in lost Titan script, but nevertheless a fine addition to any library's collection.	Skrevet i tabt titanskrift, men ikke desto mindre en fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	Written by Doctor Krastinov. A questionable addition to any library's collection.	Skrevet af doktor Krastinov. En tvivlsom tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
-desc	A relic of the mighty ogre empires of Draenor. A fine addition to any library's collection.	En relikvie fra Draenors mægtige ogerimperier. En fin tilføjelse til enhver biblioteksamling.	madsvcarlsen
+desc	A relic of the mighty ogre empires of Draenor. A fine addition to any library's collection.	En relikvie fra Drænors mægtige ogerimperier. En fin tilføjelse til enhver biblioteksamling.	madsvcarlsen
 desc	Closely guarded shamanistic secrets of the Grimtotem clan. A fine addition to any library's collection.	Nøje bevogtede shamanistiske hemmeligheder fra Grimtotem-klanen. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	You have mastered the domain of the sea.	Du har mestret havets domæne.	claude-haiku-5-5
 desc	Agon's soul is finally at peace.	Agons sjæl er endelig i fred.	claude-haiku-5-5

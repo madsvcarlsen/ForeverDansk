@@ -431,11 +431,15 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
 | Thrall (navnet) | Træll (genitiv Trælls) | Herold af Træll, Trælls Fæstning; træl som almindeligt ord forbliver Træl; Thrallmar forbliver uændret |
 | Adept | Adept (bestemt form adepten) | Skarlagen Adept, Adeptens Kappe, Kraftig Adeptkåbe |
-| ae i personnavne | æ (Ræna, Kæla, Vælastrasz, Bimle for Bimble) | kun hvor originalen har ae; ikke Michael, Rafael, stednavne og racenavne (Lordaeron, Jaedenar, Draenei) eller sammensatte ord (Lavaedderkop) |
+| ae i personnavne | æ (Ræna, Kæla, Vælastrasz, Bimle for Bimble) | kun hvor originalen har ae; ikke Michael, Rafael, stednavne og racenavne (Lordaeron, Jaedenar), undtagen Drænei og Drænor eller sammensatte ord (Lavaedderkop) |
 | oe i personnavne | ø (Røtten, Cyrøn) | kun hvor ø lyder rigtigt; ikke engelske fornavne (Chloe, Joe, Poe) og ikke hvor ø giver et dansk ord (Koen) |
 | Lewis | Louis | Forsyningsmester Louis, Louis' Seddel |
 | Theramore | Teramor (genitiv Teramors) | Teramor-øen |
 | Woodworker | Snedker | Vesterfald Snedker, Snedkerens Økse |
 | Miller (efternavn) | Møller | Mike Møller, Anastasia Møller |
+| Wailing Caverns | De Jamrende Grotter | |
+| Shadowglen | Skyggedal | |
+| The Stockade | Stokaderne | Stormwind Stockade er Stormvind-stokaderne |
+| Breeze (i navne) | Brise | Eleyna Skumringsbrise |
 | Vault (banken) | Skatkammer | Jernsmedjes Skatkammer, Stormvinds Skatkammer; gravkamre forbliver hvælv (Barov-familiehvælvet) |
 | Minor, Lesser, Greater, Superior, Major (genstande og besværgelser) | Ringe, Let, Kraftig, Overlegen, Mægtig | Let Helbredende Drik, Kraftig Manadrik; væsner beholder Mindre og Større |

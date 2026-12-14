@@ -220,13 +220,13 @@ name	Applejack Still	Æblebrændevinsdestilleri	madsvcarlsen
 name	Aquementas Spell Focus	Aquementas' Trolddomsfokus	claude-haiku-5-5
 name	Araj's Phylactery	Arajs Filakterium	claude-haiku-5-5
 name	Arakkoa Cage	Arakkoa-bur	claude-haiku-5-5
-name	Arathi Basin BlastedLandsBonePile02	Arathi Basin BlastedLandsBonePile02	claude-haiku-5-5
-name	Arathi Basin BlastedLandsBonePile03	Arathi Basin BlastedLandsBonePile03	claude-haiku-5-5
-name	Arathi Basin BlastedLandsSkull01	Arathi Basin BlastedLandsSkull01	claude-haiku-5-5
-name	Arathi Basin Bone01	Arathi Basin Bone01	claude-haiku-5-5
-name	Arathi Basin Bone02	Arathi Basin Bone02	claude-haiku-5-5
-name	Arathi Basin Doomweed01	Arathi Basin Doomweed01	claude-haiku-5-5
-name	Arathi Basin Gloomweed01	Arathi Basin Gloomweed01	claude-haiku-5-5
+name	Arathi Basin BlastedLandsBonePile02	Arathibækkenet BlastedLandsBonePile02	madsvcarlsen
+name	Arathi Basin BlastedLandsBonePile03	Arathibækkenet BlastedLandsBonePile03	madsvcarlsen
+name	Arathi Basin BlastedLandsSkull01	Arathibækkenet BlastedLandsSkull01	madsvcarlsen
+name	Arathi Basin Bone01	Arathibækkenet Bone01	madsvcarlsen
+name	Arathi Basin Bone02	Arathibækkenet Bone02	madsvcarlsen
+name	Arathi Basin Doomweed01	Arathibækkenet Doomweed01	madsvcarlsen
+name	Arathi Basin Gloomweed01	Arathibækkenet Gloomweed01	madsvcarlsen
 name	Arathi Basin Pumpkin	Arathibækkenet Græskar	madsvcarlsen
 name	Arathi Basin Pumpkin Patch	Arathibækkenet Græskarplads	madsvcarlsen
 name	Arathi Cannon Fire	Arathi-kanonild	claude-haiku-5-5
@@ -917,9 +917,9 @@ name	Doors	Døre	claude-haiku-5-5
 name	Dor'Danil Pillar	Dor'Danil-søjle	claude-haiku-5-5
 name	Dorgar Stoenbrow	Dorgar Stoenbrow	claude-haiku-5-5
 name	Draconic for Dummies	Drakonisk for Dummies	claude-haiku-5-5
-name	Draenei Explosives	Draenei-sprængstoffer	claude-haiku-5-5
-name	Draenei Tower Cap Pt	Draenei-tårn Erobringspkt.	madsvcarlsen
-name	Draenethyst Crystals	Draenethystkrystaller	claude-haiku-5-5
+name	Draenei Explosives	Drænei-sprængstoffer	madsvcarlsen
+name	Draenei Tower Cap Pt	Drænei-tårn Erobringspkt.	madsvcarlsen
+name	Draenethyst Crystals	Drænethystkrystaller	madsvcarlsen
 name	Dragon Egg Aura	Drageæg-aura	claude-haiku-5-5
 name	Dragonhawk Egg	Dragehøgæg	claude-haiku-5-5
 name	Dragonmaw Armaments	Dragegab-bevæbning	claude-haiku-5-5
@@ -984,7 +984,7 @@ name	Earth Song Splash	Jordsangsplask	claude-haiku-5-5
 name	Earthbinder's Rune	Jordbinderens Rune	claude-haiku-5-5
 name	Earthen Ring Banner	Den Jordiske Ring-banner	madsvcarlsen
 name	Earthroot	Muldrod	madsvcarlsen
-name	East Garrison Door	Østgarnison-dør	claude-haiku-5-5
+name	East Garrison Door	Østlige Garnisons dør	madsvcarlsen
 name	Eastern Crystal Pylon	Østlig Krystalpylon	claude-haiku-5-5
 name	Eastvale Logging Camp	Østerdal-tømmerlejren	claude-haiku-5-5
 name	Ebenezer Rustlocke's Corpse	Ebenezer Rustlockes Lig	claude-haiku-5-5
@@ -1003,7 +1003,7 @@ name	Elder Rise	Ældrehøjden	madsvcarlsen
 name	Elder Rise Drums	Ældrehøjdens Tromler	madsvcarlsen
 name	Elders' Square	De Ældres Plads	madsvcarlsen
 name	Elders' Square Postbox	De Ældres Plads-postkasse	madsvcarlsen
-name	Elders' Square Service Entrance	De Ældres Plads-serviceindgang	madsvcarlsen
+name	Elders' Square Service Entrance	De Ældres Plads-tjenesteindgang	madsvcarlsen
 name	Elemental Convergence	Elementar Konvergens	claude-haiku-5-5
 name	Elevator	Elevator	claude-haiku-5-5
 name	Elevator to Mulgore	Elevator til Mulgore	claude-haiku-5-5
@@ -1137,7 +1137,7 @@ name	Felix's Chest	Felix' Kiste	claude-haiku-5-5
 name	Fellari Swiftarrow	Fellari Hurtigpil	claude-haiku-5-5
 name	Felsteel Chest	Fælstålskiste	claude-haiku-5-5
 name	Felvine Shard	Fælrankesplinter	madsvcarlsen
-name	Felwood	Fæl-skoven	claude-haiku-5-5
+name	Felwood	Fælskoven	madsvcarlsen
 name	Fence	Hegn	claude-haiku-5-5
 name	Fengus's Chest	Fengus' Kiste	claude-haiku-5-5
 name	Feralas	Feralas	claude-haiku-5-5
@@ -1956,7 +1956,7 @@ name	Light of Elune	Elunes Lys	claude-haiku-5-5
 name	Light of Elune (LARGE)	Elunes Lys (Stor)	claude-haiku-5-5
 name	Light of Elune (SMALL)	Elunes Lys (Lille)	claude-haiku-5-5
 name	Light of Retribution	Gengældelsens Lys	claude-haiku-5-5
-name	Lighthouse Beam	Fyrstråle	claude-haiku-5-5
+name	Lighthouse Beam	Fyrtårnsstråle	madsvcarlsen
 name	Lights	Lys	claude-haiku-5-5
 name	Lights x3	Lys x3	claude-haiku-5-5
 name	Lights x3, Broken	Ødelagte Lys x3	claude-haiku-5-5
@@ -2139,13 +2139,13 @@ name	Mok'Morokk's Grog	Mok'Morokks Grog	claude-haiku-5-5
 name	Mok'Morokk's Snuff	Mok'Morokks Snus	claude-haiku-5-5
 name	Mok'Morokk's Strongbox	Mok'Morokks Pengekiste	claude-haiku-5-5
 name	Mole Machine Console	Muldvarpemaskinens Konsol	claude-haiku-5-5
-name	Molten Core Circle BARON	Smeltede Kerne-Cirkel BARON	claude-haiku-5-5
-name	Molten Core Circle GARR	Smeltede Kerne-Cirkel GARR	claude-haiku-5-5
-name	Molten Core Circle GEHENNAS	Smeltede Kerne-Cirkel GEHENNAS	claude-haiku-5-5
-name	Molten Core Circle GOLEMAGG	Smeltede Kerne-Cirkel GOLEMAGG	claude-haiku-5-5
-name	Molten Core Circle MAGMADAR	Smeltede Kerne-Cirkel MAGMADAR	claude-haiku-5-5
-name	Molten Core Circle SHAZZRAH	Smeltede Kerne-Cirkel SHAZZRAH	claude-haiku-5-5
-name	Molten Core Circle SULFURON	Smeltede Kerne-Cirkel SULFURON	claude-haiku-5-5
+name	Molten Core Circle BARON	Den Smeltede Kernes Cirkel BARON	madsvcarlsen
+name	Molten Core Circle GARR	Den Smeltede Kernes Cirkel GARR	madsvcarlsen
+name	Molten Core Circle GEHENNAS	Den Smeltede Kernes Cirkel GEHENNAS	madsvcarlsen
+name	Molten Core Circle GOLEMAGG	Den Smeltede Kernes Cirkel GOLEMAGG	madsvcarlsen
+name	Molten Core Circle MAGMADAR	Den Smeltede Kernes Cirkel MAGMADAR	madsvcarlsen
+name	Molten Core Circle SHAZZRAH	Den Smeltede Kernes Cirkel SHAZZRAH	madsvcarlsen
+name	Molten Core Circle SULFURON	Den Smeltede Kernes Cirkel SULFURON	madsvcarlsen
 name	Molten Foundry	Smeltende Støberi	madsvcarlsen
 name	Molten metal	Smeltet metal	claude-haiku-5-5
 name	Monastery	Kloster	claude-haiku-5-5
@@ -2218,7 +2218,7 @@ name	Mysterious Letter	Mystisk Brev	claude-haiku-5-5
 name	Mysterious Monument	Mystisk Monument	claude-haiku-5-5
 name	Mysterious Red Crystal	Mystisk Rød Krystal	claude-haiku-5-5
 name	Mysterious Tree Stump	Mystisk Træstub	claude-haiku-5-5
-name	Mysterious Wailing Caverns Chest	Mystisk Kiste i De Klagende Huler	claude-haiku-5-5
+name	Mysterious Wailing Caverns Chest	Mystisk Kiste i De Jamrende Grotter	madsvcarlsen
 name	Mysteris of the Light Aura	Lysets Mysterieaura	claude-haiku-5-5
 name	Mystery Meat	Mystisk Kød	madsvcarlsen
 name	Mystical Portal	Mystisk Portal	claude-haiku-5-5
@@ -2436,7 +2436,7 @@ name	Plunger	Stempel	claude-haiku-5-5
 name	Pocket Litter	Lommerod	claude-haiku-5-5
 name	Poison	Gift	claude-haiku-5-5
 name	Pole	Stang	claude-haiku-5-5
-name	Pools of Arlithrien Moonwell	Bassiner i Arlithrien-månebrønden	claude-haiku-5-5
+name	Pools of Arlithrien Moonwell	Arlithriens Pøle-månebrønd	madsvcarlsen
 name	Poor Copper Vein	Fattig Kobberåre	claude-haiku-5-5
 name	Portal	Portal	claude-haiku-5-5
 name	Portal To Grom'gol	Portal til Grom'gol	claude-haiku-5-5
@@ -2789,8 +2789,8 @@ name	Shadowfang Keep	Skyggetandsborgen	madsvcarlsen
 name	Shadowforge Brazier	Skyggesmedje-ildkurv	claude-haiku-5-5
 name	Shadowforge Cache	Skyggesmedje-skjul	claude-haiku-5-5
 name	Shadowforge Gate	Skyggesmedje-port	claude-haiku-5-5
-name	Shadowglen	Skyggelysningen	claude-haiku-5-5
-name	Shadowglen Moonwell	Skyggelysningens Månebrønd	claude-haiku-5-5
+name	Shadowglen	Skyggedal	madsvcarlsen
+name	Shadowglen Moonwell	Skyggedals Månebrønd	madsvcarlsen
 name	Shadowmoon Tuber	Skyggemånerod	claude-haiku-5-5
 name	Shadowprey Village	Skyggebytte	claude-haiku-5-5
 name	Shadowswift Brotherhood	Shadowswift-broderskab	claude-haiku-5-5
@@ -3125,15 +3125,15 @@ name	Symbol of Lost Honor	Symbol af Tabt Ære	madsvcarlsen
 name	Syndicate Documents	Syndikatdokumenter	claude-haiku-5-5
 name	Syndicate Footlocker	Syndikatkiste	claude-haiku-5-5
 name	T'chali's Grave	T'chalis Grav	claude-haiku-5-5
-name	TEMP Blackrock Depths Arena	TEMP Blackrock Depths Arena	claude-haiku-5-5
+name	TEMP Blackrock Depths Arena	TEMP Sortklippe-dybene Arena	madsvcarlsen
 name	TEMP Forsaken Stink Bomb	TEMP Forsaken Stink Bomb	claude-haiku-5-5
 name	TEMP Haunted Locus	TEMP Haunted Locus	claude-haiku-5-5
 name	TEMP Machine Shop	TEMP Machine Shop	claude-haiku-5-5
-name	TEMP Pagle's Pointe	TEMP Pagle's Pointe	claude-haiku-5-5
+name	TEMP Pagle's Pointe	TEMP Pagles Odde	madsvcarlsen
 name	TEMP Pirate Ship Bilge	TEMP Pirate Ship Bilge	claude-haiku-5-5
 name	TEMP Sacred Fire of Life	TEMP Sacred Fire of Life	claude-haiku-5-5
-name	TEMP Shrine of Remulos	TEMP Shrine of Remulos	claude-haiku-5-5
-name	TEMP Witherbark Village	TEMP Witherbark Village	claude-haiku-5-5
+name	TEMP Shrine of Remulos	TEMP Remulos' Skrin	madsvcarlsen
+name	TEMP Witherbark Village	TEMP Vissenbark-landsbyen	madsvcarlsen
 name	Tabards	Tabarder	claude-haiku-5-5
 name	Tabetha's Farm	Tabethas Gård	claude-haiku-5-5
 name	Table	Bord	claude-haiku-5-5
@@ -3276,7 +3276,7 @@ name	The Guardians of Tirisfal	Vogterne af Tirisfal	claude-haiku-5-5
 name	The Happy Bobber	Den Glade Flyder	claude-haiku-5-5
 name	The High Seat	Det Høje Sæde	claude-haiku-5-5
 name	The Holy Spring	Den Hellige Kilde	claude-haiku-5-5
-name	The Invasion of Draenor	Invasionen af Draenor	claude-haiku-5-5
+name	The Invasion of Draenor	Invasionen af Drænor	madsvcarlsen
 name	The Jewel of the Horizon	Horisontens Juvel	claude-haiku-5-5
 name	The Jewel of the Southsea	Søndersøens Juvel	claude-haiku-5-5
 name	The Kaldorei and the Well of Eternity	Kaldorei og Evighedens Brønd	claude-haiku-5-5
@@ -3348,7 +3348,7 @@ name	The White Stag and the Moon	Den Hvide Hjort og Månen	claude-haiku-5-5
 name	The Wickerman	Vidjemanden	claude-haiku-5-5
 name	The Wine Cask	Vinfadet	claude-haiku-5-5
 name	The Wonder Works	Vidunderværkstedet	claude-haiku-5-5
-name	The World Tree and the Emerald Dream	Verdenstræet og den Smaragdgrønne Drøm	claude-haiku-5-5
+name	The World Tree and the Emerald Dream	Verdenstræet og Den Smaragdgrønne Drøm	madsvcarlsen
 name	Theatric Lightning	Teatralsk Lyn	claude-haiku-5-5
 name	Thelsamar	Thelsamar	claude-haiku-5-5
 name	Theramore Guard Badge	Teramor Vagtmærke	madsvcarlsen

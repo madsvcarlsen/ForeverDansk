@@ -13,7 +13,7 @@ ns.DIALECTS.vendelbo = {
   du = "do", det = "de", har = "har", fik = "fæk", kom = "kam", bliver = "blywe", ["færdig"] = "faere", jeg = "a",
   meget = "møj", hun = "hon", nu = "no", til = "te", og = "å", at = "å", ikke = "entj", eller = "helle", der = "dæ",
   alle = "oll", efter = "etter", selv = "siel", sammen = "sammel", kunne = "ku", skulle = "skul", alligevel = "ilywal",
-  med = "mæ", ["på"] = "åpå", af = "å", fra = "frå", ved = "we", ud = "uk", ind = "ej", op = "åp", ned = "nir", over = "øwer",
+  med = "mæ", ["på"] = "åpå", af = "å", fra = "frå", ved = "we", ud = "uw", ind = "ej", op = "åp", ned = "nir", over = "øwer",
   ["også"] = "åsse", ["når"] = "nær", mens = "mæn", hvad = "hons", hvordan = "hwant", igen = "ijen", endnu = "ino",
   aldrig = "oller", mere = "mier", noget = "nue", nogen = "non", sig = "sæ", mig = "mæ", dig = "dæ",
   tager = "tæer", kommer = "komer", ["går"] = "goer", ["får"] = "fåer", siger = "sier", ser = "sitjer", kan = "ka", ["må"] = "ma",
@@ -37,7 +37,7 @@ ns.DIALECTS.vendelbo = {
   hverv = "hwerw", hvile = "hwile", hvilket = "hwete", hvisk = "hwisk", intet = "entj", jer = "jær", jo = "jow",
   kaste = "kæst", kaster = "kæster", kender = "tjejer", klasse = "klas", komme = "kom", kommet = "komen",
   kraftig = "krafti", kraftigt = "krafti", krav = "kraw", ["krævede"] = "kræwe", kul = "kuwl", ["kæmp"] = "tjæmp",
-  ["kæmpe"] = "tjæmp", ["kø"] = "tjy", ["køb"] = "tjyb", ["købt"] = "tjøbt", ledig = "ledi", ledige = "ledi",
+  ["kæmpe"] = "tjæmp", ["kø"] = "tjy", ["kød"] = "tjøj", ["kødet"] = "tjøt", ["køb"] = "tjyb", ["købt"] = "tjøbt", ledig = "ledi", ledige = "ledi",
   luk = "lok", lukker = "loker", lys = "lyjs", ["lægger"] = "legge", ["længe"] = "læng", ["længere"] = "længer",
   ["læs"] = "læjs", ["læst"] = "læjst", mad = "ma", maksimalt = "maksimaltj", man = "mæ", mange = "mang", men = "mæn",
   mindst = "mijst", muligt = "muli", ["mægtig"] = "mægti", ny = "nyj", nye = "nyj", ["nær"] = "ner",
@@ -61,7 +61,7 @@ ns.DIALECTS.vendelbo = {
 }
 -- Word endings: "vand" ends compounds (Kildevand), and -ig, -igt, -lig, -ligt end in -i, -li (muligt → muli); sigt and krig keep their ending.
 -- -hed ends in -hej (Udholdenhed > Uwholdenhej). Present participles end in -i (R27: stående → stoi, levende → lævi); words where -ende is not a participle (fjende, sende, hende) keep it.
-ns.DIALECTS.vendelbo_endings = { { "vand$", "wåj" }, { "([sS]igt)$", "%1" }, { "([kK]rig)$", "%1" }, { "igt$", "i" }, { "ige$", "i" }, { "ig$", "i" },
+ns.DIALECTS.vendelbo_endings = { { "vand$", "wåj" }, { "kød$", "tjøj" }, { "kødet$", "tjøt" }, { "([sS]igt)$", "%1" }, { "([kK]rig)$", "%1" }, { "igt$", "i" }, { "ige$", "i" }, { "ig$", "i" },
   { "^[eE]nde$", "%0" }, { "^[hH]ende$", "%0" }, { "^[rR]ende$", "%0" }, { "^[kK]ende$", "%0" }, { "^[gG]enkende$", "%0" }, { "^[gG]odkende$", "%0" }, { "^[hH]jemsende$", "%0" }, { "^[iI]ndsende$", "%0" }, { "^[aA]nvende$", "%0" }, { "^[fF]oretagende$", "%0" }, { "^[gG]algeende$", "%0" }, { "[fF]jende$", "%0" }, { "[sS]vende$", "%0" },
   { "levende$", "lævi" }, { "ående$", "oi" }, { "ende$", "i" }, { "hed$", "hej" }, { "heder$", "hejer" },
 }

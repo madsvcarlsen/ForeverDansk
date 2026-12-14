@@ -3136,7 +3136,7 @@ name	Summon Tranquil Mechanical Yeti	Hidkald Rolig Mekanisk Yeti	unknown
 name	Summon Tree Frog	Hidkald Løvfrø	unknown
 name	Summon Twilight Qiraji Battle Tank	Hidkald Tusmørke-Qirajikampvogn	unknown
 name	Summon Uber Diablo	Hidkald Uber Diablo	unknown
-name	Summon Undercity Cockroach	Hidkald Undercity-Kakerlak	unknown
+name	Summon Undercity Cockroach	Hidkald Underbykakerlak	madsvcarlsen
 name	Summon Warhorse	Tilkald Krigshest	unknown
 name	Summon Weevil K. Neevil	Hidkald Weevil K. Neevil	unknown
 name	Summon Whiskers	Hidkald Whiskers	unknown
@@ -4344,14 +4344,14 @@ text	Allows opening of standard locks.  The skeleton key is consumed in the proc
 text	Allows the Imbiber to breathe water for {1}.	Lader drikkeren ånde under vand i {1}.	unknown
 text	Allows the imbiber to speak with the corpse of an individual with unfinished business in the mortal world. Also may cure indigestion.	Lader drikkeren tale med liget af en person med uafsluttede sager i de dødeliges verden. Kan også kurere fordøjelsesbesvær.	unknown
 text	Allows the shaman to see elemental spirits.	Lader shamanen se elementarånder.	unknown
-text	Allows the user to temporarily see demonic shades within Felwood.	Lader brugeren midlertidigt se dæmoniske skygger i Fæl-skoven.	unknown
+text	Allows the user to temporarily see demonic shades within Felwood.	Lader brugeren midlertidigt se dæmoniske skygger i Fælskoven.	madsvcarlsen
 text	Allows user to view the Alliance stronghold through Ryson's Eye in the Sky when used in conjunction with a Globe of Scrying.	Lader brugeren se Alliancens fæstning gennem Ryson's Eye in the Sky, når det bruges sammen med en Globe of Scrying.	unknown
 text	Allows user to view the Horde stronghold through Ryson's Eye in the Sky when used in conjunction with a Globe of Scrying.	Lader brugeren se Hordens fæstning gennem Ryson's Eye in the Sky, når det bruges sammen med en Globe of Scrying.	unknown
 text	Allows wielder to see ghosts of the recently deceased.	Lader bæreren se spøgelser af de nyligt afdøde.	unknown
 text	Allows you to comprehend the common language of the opposite faction for {1}.	Lader dig forstå den modsatte fraktions fællessprog i {1}.	unknown
 text	Allows you to look far into the distance in the pursuit of apples.	Lader dig se langt ud i det fjerne i jagten på æbler.	unknown
 text	Allows you to look far into the distance.	Lader dig se langt ud i det fjerne.	unknown
-text	Alters the fabric of time, suspending beneficial world effects from dragonslaying, Dire Maul, Zul'Gurub, and Felwood.	Ændrer tidens stof og sætter gavnlige verdenseffekter fra drageslagning, Rædselskølle, Zul'Gurub og Fæl-skoven på pause.	unknown
+text	Alters the fabric of time, suspending beneficial world effects from dragonslaying, Dire Maul, Zul'Gurub, and Felwood.	Ændrer tidens stof og sætter gavnlige verdenseffekter fra drageslagning, Rædselskølle, Zul'Gurub og Fælskoven på pause.	madsvcarlsen
 text	An extremely potent alcoholic beverage.	En ekstremt potent alkoholisk drik.	unknown
 text	Apply near a Moonkin Stone to bring forth the stone's defender, Lunaclaw.	Anvend nær en Moonkin Stone for at fremkalde stenens forsvarer, Måneklo.	unknown
 text	Apply the Blood of the Lightbringer to consecrate your weapon.	Anvend Blood of the Lightbringer for at indvie dit våben.	unknown
@@ -4405,7 +4405,7 @@ text	Attunes your staff to frost.	Stemmer din stav ind på frost.	unknown
 text	Augment Uthek's Staff with a Draenethyst Crystal.	Forstærk Uthek's Staff med en Drænethyst Crystal.	madsvcarlsen
 text	Awaken a spirit of the plains 	Væk en ånd fra sletterne 	unknown
 text	Awaken the sleeping druid.	Væk den sovende druide.	unknown
-text	Balance the Powers of the Moon, Emerald Dream, and Wild to learn a new ability.	Afbalancér Månens, Emerald Dreams og det Vildes Kræfter for at lære en ny evne.	unknown
+text	Balance the Powers of the Moon, Emerald Dream, and Wild to learn a new ability.	Afbalancér Månens, Den Smaragdgrønne Drøms og det Vildes Kræfter for at lære en ny evne.	madsvcarlsen
 text	Banishes a Burning Exile	Forviser en Burning Exile	unknown
 text	Banishes a Cresting Exile	Forviser en Cresting Exile	unknown
 text	Banishes a Thundering Exile	Forviser en Thundering Exile	unknown
@@ -4661,7 +4661,7 @@ text	Combines the Top and Bottom Half of Advanced Armorsmithing: Volume II.	Komb
 text	Combines the Top and Bottom Half of Advanced Armorsmithing: Volume III.	Kombinerer øverste og nederste halvdel af Advanced Armorsmithing: Volume III.	unknown
 text	Combines with Gri'lek's Blood, Renataki's Tooth, Wushoolay's Mane, and Hazza'rah's Dream Thread to form a powerful charm.	Kombineres med Gri'lek's Blood, Renataki's Tooth, Wushoolay's Mane og Hazza'rah's Dream Thread til en mægtig amulet.	unknown
 text	Compel a nearby Dark Rider to reveal itself.	Tving en Dark Rider i nærheden til at vise sig.	unknown
-text	Complete the aquatic time trial at the Shrine of Remulos.	Gennemfør tidskørslen i vand ved Remulos' skrin.	unknown
+text	Complete the aquatic time trial at the Shrine of Remulos.	Gennemfør tidskørslen i vand ved Remulos' Skrin.	madsvcarlsen
 text	Concuss the target, slowing movement speed by {1}% for {2}.	Giv målet hjernerystelse, og sænk dets bevægelsesfart med {1}% i {2}.	unknown
 text	Conjures a Lily Root that restores health and mana when eaten.	Fremmaner en Lily Root, der gendanner liv og mana, når den spises.	unknown
 text	Conjures food to eat.	Fremmaner mad at spise.	unknown
@@ -4941,7 +4941,7 @@ text	Fill me at a Festive Keg.	Fyld mig ved en Festive Keg.	unknown
 text	Fill the Amethyst Phial at the Oracle Glade moonwell.	Fylder Amethyst Flakon ved månebrønden i Oracle Glade.	madsvcarlsen
 text	Fill the Etched Phial at the Ashenvale moonwell.	Fylder Etched Flakon ved månebrønden i Askdal.	madsvcarlsen
 text	Fill the Jade Phial at the Starbreeze moonwell.	Fylder Jade Flakon ved månebrønden i Stjernebrise.	madsvcarlsen
-text	Fill the Tourmaline Phial at the Pools of Arlithrien moonwell.	Fylder Tourmaline Flakon ved månebrønden i Arlithriens pøle.	madsvcarlsen
+text	Fill the Tourmaline Phial at the Pools of Arlithrien moonwell.	Fylder Tourmaline Flakon ved månebrønden i Arlithriens Pøle.	madsvcarlsen
 text	Fill the Untapped Dowsing Widget at the Sandsorrow Watch water hole.	Fylder Untapped Dowsing Widget ved vandhullet ved Sandsorgvagt.	unknown
 text	Fill with lava from the top of Fire Plume RIdge in Un'Goro and two Thorium Bars to create an Unfinished Skeleton Key.	Fyldes med lava fra toppen af Ildfjer-kammen i Un'Goro og to Thorium Bars for at lave en Unfinished Skeleton Key.	unknown
 text	Fill with moonwell water to prepare the bowl to cleanse food placed in it.	Fyldes med månebrøndsvand for at gøre skålen klar til at rense mad, der lægges i den.	unknown
@@ -5763,7 +5763,7 @@ text	Place at the Foulweald Totem Mound.	Placeres ved Ondskov Totem Mound.	unkno
 text	Place at the Stone of Shy-Rotam.	Placeres ved Stone of Shy-Rotam.	unknown
 text	Place bait to attract the sea monster.	Lægger madding ud for at lokke havuhyret til.	unknown
 text	Place beside Suspicious Collection Equipment.	Placeres ved siden af Suspicious Collection Equipment.	unknown
-text	Place between the Dead Goliaths in the Valley of Bones.	Placeres mellem Dead Goliaths i Knoglernes dal.	unknown
+text	Place between the Dead Goliaths in the Valley of Bones.	Placeres mellem Dead Goliaths i Knoglernes Dal.	madsvcarlsen
 text	Place critter as bait.	Placerer smådyret som madding.	unknown
 text	Place in the Darrowshire Town Square.	Placeres på Darrow-herred Town Square.	unknown
 text	Place in the Maraudine War Horn, and blow.	Lægges i Maraudine War Horn, og der blæses i det.	unknown
@@ -5881,7 +5881,7 @@ text	Raise Suzerain for {1}, reducing spell damage taken by {2}%.  If struck by 
 text	Raise a Scarlet Banner at a campsite. Requires a Campfire nearby.	Rejser et Skarlagen Banner ved en lejrplads. Kræver et Campfire i nærheden.	unknown
 text	Raise a toast to your friend!	Udbringer en skål for din ven!	unknown
 text	Raise the severed head of Roogug, Horrifying and Silencing all Swine within {1} yds for {2}.	Løfter Rugåks afhuggede hoved, så alle Svin inden for {1} meter sættes i rædsel og bringes til tavshed i {2}.	madsvcarlsen
-text	Raises the banner of Ironforge.	Hejser Ironforges banner.	unknown
+text	Raises the banner of Ironforge.	Hejser Jernsmedjes banner.	madsvcarlsen
 text	Rally your nearby party or raid members, granting them {1}% increased spell critical strike chance, {2}% increased melee and ranged critical strike chance, and {3} increased attack power. Lasts {4}. Exclusive with similar world effects and unaffected by Chronoboons.	Samler dine gruppe- eller togtmedlemmer i nærheden og giver dem {1}% øget chance for kritisk slag med trolddomme, {2}% øget chance for kritisk slag i nærkamp og med skydevåben og {3} øget angrebskraft. Varer {4}. Kan ikke kombineres med lignende verdenseffekter og påvirkes ikke af Chronoboons.	unknown
 text	Randomly channels between {1} and {2} health into between {3} and {4} mana every {5} sec for {6}.	Kanaliserer tilfældigt mellem {1} og {2} liv til mellem {3} og {4} mana hvert {5}. sek i {6}.	unknown
 text	Re-lights the Doomsday Candle during the Ritual of Greater Summoning.  Requires 1 Soul Shard.	Tænder Doomsday Candle igen under Ritual of Greater Summoning.  Kræver 1 Soul Shard.	unknown
@@ -6035,7 +6035,7 @@ text	Right click to recite the words on the scroll.	Højreklik for at fremsige o
 text	Right click to test its sturdiness.	Højreklik for at teste, hvor solid den er.	unknown
 text	Right-click to dig for Gordunni Cobalt.	Højreklik for at grave efter Gordunni Cobalt.	unknown
 text	Right-click to fill Tharian's Vial at a source of Untainted Water on Mount Hyjal.	Højreklik for at fylde Tharian's Vial ved en kilde med Untainted Water på Hyjal-bjerget.	madsvcarlsen
-text	Right-click to fill the Crystal Phial at the Shadowglen moonwell.	Højreklik for at fylde Crystal Flakon ved månebrønden i Skyggelysningen.	madsvcarlsen
+text	Right-click to fill the Crystal Phial at the Shadowglen moonwell.	Højreklik for at fylde Crystal Flakon ved månebrønden i Skyggedal.	madsvcarlsen
 text	Ring to call Shay back to you.	Ringer for at kalde Shay tilbage til dig.	unknown
 text	Rips the dimensional walls asunder and transports you to Everlook in Winterspring.   There are technical problems that sometimes occur, but that's what Goblin Engineering is all about!	River de dimensionelle vægge itu og transporterer dig til Evigvagt i Vinterkilden.   Der opstår af og til tekniske problemer, men det er netop det, Goblin Engineering handler om!	unknown
 text	Rips the dimensional walls asunder and transports you to Kaylaena's Workshop on Mount Hyjal. Technical problems have a high chance to occur with this mad combination of goblin and gnomish engineering.	River de dimensionelle vægge itu og transporterer dig til Kaylæna's Workshop på Hyjal-bjerget. Der er stor chance for tekniske problemer med denne vanvittige blanding af goblin- og gnomingeniørkunst.	madsvcarlsen
@@ -15337,7 +15337,7 @@ text	Summons a Flame Buffet Totem at the caster's feet. Totem lasts for {1}. and
 text	Teaches you how to cook up a Crispy Bat Wing.	Lærer dig at tilberede en Sprød Flagermusvinge.	claude-haiku-5-5
 text	Increases resistance to all schools of magic by {1}.	Øger modstanden mod alle magiskoler med {1}.	claude-haiku-5-5
 text	Hurls magic at nearby enemies, inflicting Arcane damage.	Slynger magi mod fjender i nærheden og påfører Arkanskade.	claude-haiku-5-5
-text	A captured Felwood ooze merges with a primal ooze of Un'Goro Crater.	Et fanget slam fra Fæl-skoven smelter sammen med et urslam fra Un'Goro-krateret.	madsvcarlsen
+text	A captured Felwood ooze merges with a primal ooze of Un'Goro Crater.	Et fanget slam fra Fælskoven smelter sammen med et urslam fra Un'Goro-krateret.	madsvcarlsen
 text	Encages an enemy, stunning it for {1}.	Indespærrer en fjende og bedøver den i {1}.	claude-haiku-5-5
 text	Nature damage inflicted every {1} sec.\nIncreased Physical damage taken.	Gør Naturskade hvert {1}. sek.\nØget erlidt fysisk skade.	claude-haiku-5-5
 text	{1} Shadow damage inflicted every {2} sec.\nHealth regeneration rate reduced by {3}%.	Gør {1} Skyggeskade hvert {2}. sek.\nLivregenerering sænket med {3}%.	claude-haiku-5-5
@@ -18471,7 +18471,7 @@ text	{1} Physical damage inflicted every {2} sec. until healed over 90% health.	
 text	Inflicts {1} physical damage to an enemy, reducing its movement speed by {2}% for {3}.	Forvolder {1} fysisk skade på en fjende og nedsætter dens bevægelsesfart med {2}% i {3}.	claude-haiku-5-5
 text	Deal {1} Shadow damage and increases the target's critical damage received by {2}% per stack, up to {3} times.	Forvolder {1} Skyggeskade og øger modtagen kritisk skade med {2}% pr. stak, op til {3} gange.	claude-haiku-5-5
 text	Critical strike damage received increased by {1}%.	Modtaget skade fra kritiske slag øget med {1}%.	claude-haiku-5-5
-text	Teleport the target to the New Avalon Town Hall and deal {1}% of their maximum health as shadow damage.	Teleporterer målet til Ny Avalons rådhus og forvolder {1}% af dets maksimale Liv som Skyggeskade.	claude-haiku-5-5
+text	Teleport the target to the New Avalon Town Hall and deal {1}% of their maximum health as shadow damage.	Teleporterer målet til Ny Avalons Rådhus og forvolder {1}% af dets maksimale Liv som Skyggeskade.	madsvcarlsen
 text	Bribe the target, ensuring your personal safety.	Bestikker målet og sikrer din egen sikkerhed.	claude-haiku-5-5
 text	Striking a higher level enemy applies a stack of Coup, increasing their damage taken from your next Execute by {1}% or Envenom by {2}% per stack. At {3} stacks, Execute may be cast regardless of the target's health.	Når du rammer en fjende af højere niveau, påføres en stak Kup, der øger den skade, de tager fra dit næste Henret med {1}% eller fra dit næste Forgift med {2}% pr. stak. Ved {3} stakke kan Henret bruges uanset målets Liv.	claude-haiku-5-5
 text	Agility increased by {1} for {2}.	Adræthed øget med {1} i {2}.	claude-haiku-5-5
@@ -18811,7 +18811,7 @@ text	Gain {1}% increased movement speed every {2} sec spent moving, up to a maxi
 text	Steals life from target enemy equal to {1}% of your maximum Health.	Stjæler liv fra det fjendtlige mål svarende til {1}% af dit maksimale liv.	claude-haiku-5-5
 text	Regenerate {1}% of your maximum Health over {2}. Any movement, action, or damage taken will cancel the effect.	Regenererer {1}% af dit maksimale liv over {2}. Enhver bevægelse, handling eller skade du tager, annullerer effekten.	claude-haiku-5-5
 text	Regenerating {1}% of maximum Health over {2}.	Regenererer {1}% af maksimalt liv over {2}.	claude-haiku-5-5
-text	Burn the stick at the brazier in Outcast Hideaway.	Brænd stokken i kulbækkenet i Udstødtes skjulested.	claude-haiku-5-5
+text	Burn the stick at the brazier in Outcast Hideaway.	Brænd stokken i kulbækkenet i Udstødtes Skjulested.	madsvcarlsen
 text	Knocks back nearby enemies.	Skubber nærliggende fjender tilbage.	claude-haiku-5-5
 text	Windsmacked!	Vindpisket!	claude-haiku-5-5
 text	You light nearby centaur tents on fire.	Du sætter ild til nærliggende kentaurtelte.	claude-haiku-5-5
@@ -19849,7 +19849,7 @@ text	SO FAST!	SÅ HURTIG!	claude-haiku-5-5
 text	Sends player to Auberdine	Sender spilleren til Auberdine.	claude-haiku-5-5
 text	Sends player to Balthule Shadowstrike	Sender spilleren til Balthule Skyggehugg.	claude-haiku-5-5
 text	Sends player to Booty Bay	Sender spilleren til Byttebugten.	claude-haiku-5-5
-text	Sends player to Felwood	Sender spilleren til Fæl-skoven.	claude-haiku-5-5
+text	Sends player to Felwood	Sender spilleren til Fælskoven.	madsvcarlsen
 text	Sends player to Grom'Gol	Sender spilleren til Grom'Gol.	claude-haiku-5-5
 text	Sends player to Menethil Harbor	Sender spilleren til Menethil Havn.	madsvcarlsen
 text	Sends player to Orgrimmar	Sender spilleren til Orgrimmar.	claude-haiku-5-5

@@ -557,7 +557,7 @@ name	Baltus Fowler	Baltus Fuglefænger	claude-haiku-5-5
 name	Ban'aethal Refugee	Ban'aethal Flygtning	claude-haiku-5-5
 name	Banal Spirit	Banal Ånd	claude-haiku-5-5
 name	Banalash	Banalash	claude-haiku-5-5
-name	Bandarion Keep Paladin	Bandarion Paladin	claude-haiku-5-5
+name	Bandarion Keep Paladin	Bandarion Borg Paladin	madsvcarlsen
 name	Bandit Henchman	Bandit Håndlanger	claude-haiku-5-5
 name	Bandit Highwayman	Bandit Landevejsrøver	claude-haiku-5-5
 name	Bannerwing Survivor	Fanevinge Overlevende	claude-haiku-5-5
@@ -749,7 +749,7 @@ name	Blackmaw Behemoth	Sortgab Udyr	claude-haiku-5-5
 name	Blackmaw Berserker	Sortgab Berserker	claude-haiku-5-5
 name	Blackmaw Champion	Sortgab Kæmper	claude-haiku-5-5
 name	Blackmaw Defender	Sortgab Forsvarer	claude-haiku-5-5
-name	Blackmaw Den Watcher	Sortgab Hulevagt	claude-haiku-5-5
+name	Blackmaw Den Watcher	Sortgab-hulevagt	madsvcarlsen
 name	Blackmaw Devotee	Sortgab Tilbeder	claude-haiku-5-5
 name	Blackmaw Druid	Sortgab Druide	claude-haiku-5-5
 name	Blackmaw Headhunter	Sortgab Hovedjæger	claude-haiku-5-5
@@ -898,7 +898,7 @@ name	Bloodstarved Frenzy	Blodsulten Vanvid	claude-haiku-5-5
 name	Bloodtalon Matriarch	Blodklo Matriark	claude-haiku-5-5
 name	Bloodtalon Scythemaw	Blodklo Ljåkæbe	claude-haiku-5-5
 name	Bloodtalon Taillasher	Blodklo Halepisker	claude-haiku-5-5
-name	Bloodvenom Post Brave	Blodgift Kriger	claude-haiku-5-5
+name	Bloodvenom Post Brave	Blodgift-forpostkriger	madsvcarlsen
 name	Bloodwing Bat	Blodvinge Flagermus	claude-haiku-5-5
 name	Blue Mechanostrider	Blå Mekanovandrer	claude-haiku-5-5
 name	Blue Skeletal Horse	Blå Skeletthest	claude-haiku-5-5
@@ -1198,7 +1198,7 @@ name	Calor	Calor	claude-haiku-5-5
 name	Calvin Montague	Calvin Montague	claude-haiku-5-5
 name	Camerick Jongleur	Camerick Jongleur	claude-haiku-5-5
 name	Cameron	Cameron	claude-haiku-5-5
-name	Camp Mojache Brave	Camp Mojache Kriger	claude-haiku-5-5
+name	Camp Mojache Brave	Mojache-lejrkriger	madsvcarlsen
 name	Camp Tent	Lejrtelt	claude-haiku-5-5
 name	Campfire Marker	Lejrbålsmarkør	claude-haiku-5-5
 name	Canaga Earthcaller	Canaga Jordkalder	claude-haiku-5-5
@@ -1832,8 +1832,8 @@ name	Darnassian Protector	Darnassus Beskytter	claude-haiku-5-5
 name	Darnassus Sentinel	Darnassus Vagt	claude-haiku-5-5
 name	Darnath Bladesinger	Darnath Klingesanger	claude-haiku-5-5
 name	Darren Malvew	Darren Malvew	claude-haiku-5-5
-name	Darrowshire Poltergeist	Darrowshire Poltergeist	claude-haiku-5-5
-name	Darrowshire Spirit	Darrowshire Ånd	claude-haiku-5-5
+name	Darrowshire Poltergeist	Darrow-herred Poltergeist	madsvcarlsen
+name	Darrowshire Spirit	Darrow-herred Ånd	madsvcarlsen
 name	Darsok Swiftdagger	Darsok Hurtigdolk	claude-haiku-5-5
 name	Dart	Pil	claude-haiku-5-5
 name	Dart Frog	Pilfrø	claude-haiku-5-5
@@ -1862,8 +1862,8 @@ name	Deadwind Brute	Dødevind Slagsbror	claude-haiku-5-5
 name	Deadwind Warlock	Dødevind Hekser	claude-haiku-5-5
 name	Deadwood Avenger	Dødtræ Hævner	claude-haiku-5-5
 name	Deadwood Death Mystic	Dødtræ Dødsmystiker	claude-haiku-5-5
-name	Deadwood Den Guardian	Dødtræ Hulebeskytter	claude-haiku-5-5
-name	Deadwood Den Watcher	Dødtræ Hulevogter	claude-haiku-5-5
+name	Deadwood Den Guardian	Dødtræ-hulebeskytter	madsvcarlsen
+name	Deadwood Den Watcher	Dødtræ-hulevogter	madsvcarlsen
 name	Deadwood Fel-Tender	Dødtræ-fælpasser	claude-haiku-5-5
 name	Deadwood Gardener	Dødtræ Gartner	claude-haiku-5-5
 name	Deadwood Pathfinder	Dødtræ Vejfinder	claude-haiku-5-5
@@ -2191,7 +2191,7 @@ name	Dorn Plainstalker	Dorn Slettesnigjæger	madsvcarlsen
 name	Dorothy Egan	Dorothy Egan	claude-haiku-5-5
 name	Doyo'da	Doyo'da	claude-haiku-5-5
 name	Drac Roughcut	Drac Grovskær	claude-haiku-5-5
-name	Draenei Exile	Draenei Eksil	claude-haiku-5-5
+name	Draenei Exile	Drænei Eksil	madsvcarlsen
 name	Drag Master Miglen	Væddeløbsmester Miglen	claude-haiku-5-5
 name	Dragon Spawn	Drageafkom	claude-haiku-5-5
 name	Dragonmaw Battlemaster	Dragegab Kampmester	claude-haiku-5-5
@@ -2444,7 +2444,7 @@ name	Electrostatic Discharge Shielding	Elektrostatisk Udladningsskærm	claude-ha
 name	Elegael Thornpaw	Elegæl Tornepote	madsvcarlsen
 name	Elemental Protection Totem	Elementarbeskyttelsestotem	claude-haiku-5-5
 name	Elemental Slave	Elementarslave	claude-haiku-5-5
-name	Eleyna Duskbreeze	Eleyna Skumringsvind	claude-haiku-5-5
+name	Eleyna Duskbreeze	Eleyna Skumringsbrise	madsvcarlsen
 name	Elfarran	Elfarran	claude-haiku-5-5
 name	Elfin Rabbit	Elverkanin	madsvcarlsen
 name	Elisa Steelhand	Elisa Stålhånd	claude-haiku-5-5
@@ -4388,7 +4388,7 @@ name	Kirin Tor Mage	Kirin Tor Magiker	claude-haiku-5-5
 name	Kirin Tor Necromancer	Kirin Tor Nekromant	claude-haiku-5-5
 name	Kirin Tor Wizard	Kirin Tor Troldmand	claude-haiku-5-5
 name	Kirith the Damned	Kirith den Fordømte	claude-haiku-5-5
-name	Kirk Maxwell	Kirk Maxwell	claude-haiku-5-5
+name	Kirk Maxwell	Kirk Maxvel	madsvcarlsen
 name	Kiro	Kiro	claude-haiku-5-5
 name	Kirtonos the Herald	Herolden Kirtonos	madsvcarlsen
 name	Kitha	Kitha	claude-haiku-5-5
@@ -4793,7 +4793,7 @@ name	Lord Incendius	Herre Incendius	madsvcarlsen
 name	Lord Jorach Ravenholdt	Herre Jorach Ravnholdt	madsvcarlsen
 name	Lord Kragaru	Herre Kragaru	madsvcarlsen
 name	Lord Malathrom	Herre Malathrom	madsvcarlsen
-name	Lord Maxwell Tyrosus	Herre Maxwell Tyrosus	madsvcarlsen
+name	Lord Maxwell Tyrosus	Herre Maxvel Tyrosus	madsvcarlsen
 name	Lord Mayor Morrison	Overborgmester Morrison	claude-haiku-5-5
 name	Lord Pythas	Herre Pythas	madsvcarlsen
 name	Lord Roccor	Herre Roccor	madsvcarlsen
@@ -5726,7 +5726,7 @@ name	Nightsaber Stalker	Nattesabelsnigjæger	madsvcarlsen
 name	Nightscreech	Natskrig	claude-haiku-5-5
 name	Nightshade	Natskygge	claude-haiku-5-5
 name	Nightveiled Rotheap	Nattesløret Råddynge	claude-haiku-5-5
-name	Nijel's Point Guard	Nijelpyntvagt	madsvcarlsen
+name	Nijel's Point Guard	Nijels Spids Vagt	madsvcarlsen
 name	Niko	Niko	claude-haiku-5-5
 name	Nikova Raskol	Nikova Raskol	claude-haiku-5-5
 name	Nilith Lokrav	Nilith Lokrav	claude-haiku-5-5
@@ -6285,7 +6285,7 @@ name	Rayla	Rayla	claude-haiku-5-5
 name	Raylann	Raylann	claude-haiku-5-5
 name	Razal'blade	Razal'blade	claude-haiku-5-5
 name	Raze	Raze	claude-haiku-5-5
-name	Razor Hill Grunt	Razorhøj Krigskarl	madsvcarlsen
+name	Razor Hill Grunt	Ragerhøj Krigskarl	madsvcarlsen
 name	Razorbeak Gryphon	Klingenæbgriffon	claude-haiku-5-5
 name	Razorbeak Skylord	Klingenæbhimmelherre	claude-haiku-5-5
 name	Razorclaw the Butcher	Slagteren Razorclaw	madsvcarlsen
@@ -7064,7 +7064,7 @@ name	Shadowgale Shrieker	Skyggevind Skriger	claude-haiku-5-5
 name	Shadowgale Shriekling	Skyggevind Skrigling	claude-haiku-5-5
 name	Shadowgale Squirrel	Skyggevind Egern	claude-haiku-5-5
 name	Shadowgale Ursera	Skyggevind Ursera	claude-haiku-5-5
-name	Shadowglen Sentinel	Skyggelysningen Skildvagt	claude-haiku-5-5
+name	Shadowglen Sentinel	Skyggedal Skildvagt	madsvcarlsen
 name	Shadowhide Assassin	Skyggehud Snigmorder	claude-haiku-5-5
 name	Shadowhide Brute	Skyggehud Bølle	claude-haiku-5-5
 name	Shadowhide Bully	Skyggehud Mobber	claude-haiku-5-5
@@ -7544,8 +7544,8 @@ name	Steven Lohan	Steffen Lohan	madsvcarlsen
 name	Stinglasher	Stikpisker	madsvcarlsen
 name	Stitched Horror	Syet Rædsel	claude-haiku-5-5
 name	Stitches	Stikninger	madsvcarlsen
-name	Stockade Archer	Palisaden Bueskytte	claude-haiku-5-5
-name	Stockade Guard	Palisaden Vagt	madsvcarlsen
+name	Stockade Archer	Stokaderne Bueskytte	madsvcarlsen
+name	Stockade Guard	Stokaderne Vagt	madsvcarlsen
 name	Stoley	Stoley	claude-haiku-5-5
 name	Stolid Snapjaw	Flegmatisk Snapkæbe	claude-haiku-5-5
 name	Stomper Kreeg	Stamper Kreeg	claude-haiku-5-5
@@ -7873,7 +7873,7 @@ name	Tarnished Drudge	Anløben Slider	claude-haiku-5-5
 name	Tarnished Zealot	Anløben Fanatiker	claude-haiku-5-5
 name	Taronn Redfeather	Taronn Rødfjer	claude-haiku-5-5
 name	Tarrel Rockweaver	Tarrel Stenvæver	claude-haiku-5-5
-name	Tarren Mill Deathguard	Tarren Mølle Dødsvagt	madsvcarlsen
+name	Tarren Mill Deathguard	Tarren-mølle Dødsvagt	madsvcarlsen
 name	Tarshaw Jaggedscar	Tarshaw Takketarr	claude-haiku-5-5
 name	Taskmaster Scrange	Slavedriver Scrange	madsvcarlsen
 name	Taskmaster Snivvle	Slavedriver Snivvle	madsvcarlsen
@@ -7983,7 +7983,7 @@ name	Thelgrum Stonehammer	Thelgrum Stenhammer	claude-haiku-5-5
 name	Thelman Slatefist	Thelman Skifernæve	claude-haiku-5-5
 name	Thelsamar Mountaineer	Thelsamar Fjeldmand	madsvcarlsen
 name	Thenan	Thenan	claude-haiku-5-5
-name	Thendal Grove Ranger	Thendal Skovrænger	claude-haiku-5-5
+name	Thendal Grove Ranger	Thendal-lunden Skovrænger	madsvcarlsen
 name	Theocritus	Theocritus	claude-haiku-5-5
 name	Theodore Griffs	Theodor Griffs	claude-haiku-5-5
 name	Theodore Mont Claire	Theodor Mont Claire	claude-haiku-5-5
@@ -9188,7 +9188,7 @@ name	Aquatic Form (Night Elf Druid)	Vandham (Natelver-druide)	madsvcarlsen
 name	Aquatic Form (Tauren Druid)	Vandham (Tauren-druide)	claude-haiku-5-5
 name	Arados the Damned	Arados den Fordømte	claude-haiku-5-5
 name	Arantir's Shadow	Arantirs Skygge	claude-haiku-5-5
-name	Arathi Basin Battlemaster	Kampmester i Arathi-bækkenet	claude-haiku-5-5
+name	Arathi Basin Battlemaster	Kampmester i Arathibækkenet	madsvcarlsen
 name	Arathi Blacksmith	Arathi Smed	claude-haiku-5-5
 name	Arathi Farmer	Arathi Landmand	claude-haiku-5-5
 name	Arathi Horse	Arathi Hest	claude-haiku-5-5
@@ -9566,7 +9566,7 @@ name	Doomwarder Lord	Undergangsvogter Herre	claude-haiku-5-5
 name	Doran Steelwing	Doran Stålvinge	claude-haiku-5-5
 name	Draconic Magelord	Drakonisk Magiherre	claude-haiku-5-5
 name	Draconic Mageweaver	Drakonisk Magivæver	claude-haiku-5-5
-name	Draenei Refugee	Draenei Flygtning	claude-haiku-5-5
+name	Draenei Refugee	Drænei Flygtning	madsvcarlsen
 name	Drakk Stonehand	Drakk Stenhånd	claude-haiku-5-5
 name	Drazzit Dripvalve	Drazzit Dryppeventil	claude-haiku-5-5
 name	Dread Creeper	Rædselskryber	madsvcarlsen
@@ -9754,8 +9754,8 @@ name	Flamewaker Guardian	Ildvandrer Vogter	claude-haiku-5-5
 name	Flamewaker Healer	Ildvandrer Healer	claude-haiku-5-5
 name	Flamewaker Priest	Ildvandrer Præst	claude-haiku-5-5
 name	Flamewaker Protector	Ildvandrer Beskytter	claude-haiku-5-5
-name	Flawless Draenethyst Fragment	Fejlfri Draenethystfragment	claude-haiku-5-5
-name	Flawless Draenethyst Sphere	Fejlfri Draenethystkugle	claude-haiku-5-5
+name	Flawless Draenethyst Fragment	Fejlfri Drænethystfragment	madsvcarlsen
+name	Flawless Draenethyst Sphere	Fejlfri Drænethystkugle	madsvcarlsen
 name	Flesh Hunter	Kødjæger	claude-haiku-5-5
 name	Flesh Ripper	Kødflåer	madsvcarlsen
 name	Flesh Tentacle	Kødtentakel	claude-haiku-5-5
@@ -9848,7 +9848,7 @@ name	Goblin Buzzcutter	Goblinklipper	claude-haiku-5-5
 name	Goblin Female Winter Reveler	Goblinkvinde Vinterfester	claude-haiku-5-5
 name	Goblin Male Winter Reveler	Goblinmand Vinterfester	claude-haiku-5-5
 name	Goblin Mercenary	Goblinlejesoldat	claude-haiku-5-5
-name	Goldshire Guard	Goldshire Vagt	madsvcarlsen
+name	Goldshire Guard	Guldherred Vagt	madsvcarlsen
 name	Golemagg the Incinerator	Forbrænderen Golemagg	madsvcarlsen
 name	Golhine the Hooded	Golhine den Hættebårne	claude-haiku-5-5
 name	Good Miser	God Gnier	claude-haiku-5-5
@@ -10222,7 +10222,7 @@ name	Mark of Detonation (SW)	Detonationsmærke (SW)	claude-haiku-5-5
 name	Marosh the Devious	Marosh den Snedige	claude-haiku-5-5
 name	Marsh Murkdweller	Sumpmørkeboer	claude-haiku-5-5
 name	Marshal Bluewall	Marskal Blåmur	claude-haiku-5-5
-name	Marshal Maxwell	Marskal Maxwell	claude-haiku-5-5
+name	Marshal Maxwell	Marskal Maxvel	madsvcarlsen
 name	Marshal Reginald Windsor	Marskal Reginald Windsor	claude-haiku-5-5
 name	Marta Finespindle	Marta Finspinder	claude-haiku-5-5
 name	Masha Swiftcut	Masha Hurtigskær	claude-haiku-5-5
@@ -10352,7 +10352,7 @@ name	Nethergarde Worker	Nethergarde Arbejder	claude-haiku-5-5
 name	Nezzliok the Dire	Nezzliok den Grusomme	claude-haiku-5-5
 name	Night Elf Female Winter Reveler	Natelverkvinde Vinterfestdeltager	madsvcarlsen
 name	Night Elf Male Winter Reveler	Natelvermand Vinterfestdeltager	madsvcarlsen
-name	Nighthaven Defender	Nighthaven Forsvarer	claude-haiku-5-5
+name	Nighthaven Defender	Nathavn Forsvarer	madsvcarlsen
 name	Nightmare	Mareridt	claude-haiku-5-5
 name	Nightmare Illusion	Marerittillusion	claude-haiku-5-5
 name	Nightmare Phantasm	Marerittefantasm	claude-haiku-5-5

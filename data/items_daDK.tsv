@@ -407,7 +407,7 @@
 0/5	Dark Dwarven Lager	Mørk Dværgelager	unknown
 0/5	Darkmoon Dog	Mørkemånepølse	unknown
 0/5	Darkmoon Special Reserve	Mørkemåne-Specialreserve	unknown
-0/5	Darkshore Grouper	Darkshore-Havaborre	unknown
+0/5	Darkshore Grouper	Mørkekysthavaborre	madsvcarlsen
 0/5	Darnassian Bleu	Darnassisk Blåskimmelost	unknown
 0/5	Darnassus Kimchi Pie	Darnassus-Kimchitærte	unknown
 0/5	Deep Fried Candybar	Friturestegt Chokoladebar	unknown
@@ -483,7 +483,7 @@
 0/5	Hyjal Berries	Hyjal-Bær	unknown
 0/5	Hyjal Nectar	Hyjal-Nektar	unknown
 0/5	Ice Cold Milk	Iskold Mælk	unknown
-0/5	Jug of Badlands Bourbon	Dunk Badlands-Bourbon	unknown
+0/5	Jug of Badlands Bourbon	Dunk Slemmelandebourbon	madsvcarlsen
 0/5	Jungle Stew	Junglegryde	unknown
 0/5	Junglevine Wine	Junglerankevin	unknown
 0/5	Kaldorei Spider Kabob	Kaldorei-Edderkoppekebab	unknown
@@ -571,7 +571,7 @@
 0/5	Sickly Looking Fish	Sygeligt Udseende Fisk	unknown
 0/5	Sip of Lemonale	Slurk Citronøl	unknown
 0/5	Skin of Dwarven Stout	Skind med Dværgestout	unknown
-0/5	Skywall Souffle	Skywall-Soufflé	unknown
+0/5	Skywall Souffle	Himmelmursoufflé	madsvcarlsen
 0/5	Slimy Smoothie	Slimet Smoothie	unknown
 0/5	Slitherskin Mackerel	Glidehudsmakrel	unknown
 0/5	Slushberry Brandy	Sjapbærbrændevin	unknown
@@ -839,8 +839,8 @@
 0/6	Wild Leather Armor Kit	Vildlæderrustningssæt	unknown
 0/7	Alterac Heavy Runecloth Bandage	Kraftig Runestofforbinding fra Alterac	unknown
 0/7	Arathi Basin Mageweave Bandage	Arathibækkenet Magivævet Bandage	madsvcarlsen
-0/7	Arathi Basin Runecloth Bandage	Arathi Basin-Runestofforbinding	unknown
-0/7	Arathi Basin Silk Bandage	Arathi Basin-Silkeforbinding	unknown
+0/7	Arathi Basin Runecloth Bandage	Arathibækken-runestofforbinding	madsvcarlsen
+0/7	Arathi Basin Silk Bandage	Arathibækken-silkeforbinding	madsvcarlsen
 0/7	Crystal Infused Bandage	Krystalindgydt Forbinding	unknown
 0/7	Darkspear Islands Mageweave Bandage	Mørkspydsøernes Magivævet Bandage	madsvcarlsen
 0/7	Darkspear Islands Runecloth Bandage	Mørkspydsøernes Runestofforbinding	madsvcarlsen
@@ -1959,9 +1959,9 @@
 9/8	Formula: Totem of Urgency	Formel: Hastværkets Totem	claude-haiku-5-5
 9/8	Formula: Idol of Swiftness	Formel: Ilens Idol	claude-haiku-5-5
 9/8	Formula: Idol of the Ursine Twins	Formel: Bjørnetvillingernes Idol	claude-haiku-5-5
-9/1	Pattern: Elderwild Waistcord	Mønster: Ældrevild Kordel	madsvcarlsen
+9/1	Pattern: Elderwild Waistcord	Mønster: Hyldevildkordel	madsvcarlsen
 9/1	Pattern: Outlaw's Collar	Mønster: Fredløsens Halsbånd	claude-haiku-5-5
-9/1	Pattern: Elderwild Pants	Mønster: Ældrevilde Bukser	madsvcarlsen
+9/1	Pattern: Elderwild Pants	Mønster: Hyldevildbukser	madsvcarlsen
 9/1	Pattern: Eternity Pauldrons	Mønster: Evighedens Skulderstykker	claude-haiku-5-5
 9/1	Pattern: Tranquil Wristguards	Mønster: Rolige Håndledsbeskyttere	claude-haiku-5-5
 9/1	Pattern: Mourning Handguards	Mønster: Sørgende Håndbeskyttere	claude-haiku-5-5
@@ -3388,7 +3388,7 @@
 4/1	Gnomish Goggles	Gnomiske Briller	claude-haiku-5-5
 4/1	Rancher's Trousers	Ranchers Bukser	claude-haiku-5-5
 4/1	Goblin Rocket Helmet	Goblinrakethjelm	claude-haiku-5-5
-12/0	Imperfect Draenethyst Fragment	Ufuldkomment Draenethystfragment	claude-haiku-5-5
+12/0	Imperfect Draenethyst Fragment	Ufuldkomment Drænethystfragment	madsvcarlsen
 15/0	Kum'isha's Junk	Kum'ishas Skrammel	claude-haiku-5-5
 9/3	Schematic: Bright-Eye Goggles	Tegning: Skarpøjede Briller	claude-haiku-5-5
 9/3	Schematic: Catseye Ultra Goggles	Tegning: Ultra Katteøjebriller	claude-haiku-5-5
@@ -5880,7 +5880,7 @@
 9/6	Recipe: Shadow Oil	Opskrift: Skyggeolie	claude-haiku-5-5
 12/0	Crudely Dried Meat	Primitivt Tørret Kød	claude-haiku-5-5
 4/2	Wolfskin Bracers	Ulveskindsarmskinner	claude-haiku-5-5
-12/0	Draenethyst Crystal	Draenethystkrystal	claude-haiku-5-5
+12/0	Draenethyst Crystal	Drænethystkrystal	madsvcarlsen
 12/0	Khan Jehn's Head	Khan Jehns Hoved	claude-haiku-5-5
 12/0	Khan Shaka's Head	Khan Shakas Hoved	claude-haiku-5-5
 0/8	War Horn Mouthpiece	Krigshornsmundstykke	claude-haiku-5-5
@@ -5917,7 +5917,7 @@
 0/8	Unlit Poor Torch	Ikke Tændt Dårlig Fakkel	claude-haiku-5-5
 12/0	Monstrous Crawler Leg	Monstrøst Kravlerben	claude-haiku-5-5
 4/1	Bear Shawl	Bjørnesjal	claude-haiku-5-5
-12/0	Draenethyst Shard	Draenethystskår	claude-haiku-5-5
+12/0	Draenethyst Shard	Drænethystskår	madsvcarlsen
 12/0	Khan Hratha's Head	Khan Hrathas Hoved	claude-haiku-5-5
 12/0	Bundle of Atal'ai Artifacts	Bundt Atal'ai-artefakter	claude-haiku-5-5
 13/0	PVP - Horde Tower Plans	PVP - Hordens Tårnsmedeplan	madsvcarlsen
@@ -6758,11 +6758,11 @@
 9/5	Recipe: Lean Wolf Steak	Opskrift: Mager Ulvebøf	claude-haiku-5-5
 9/5	Recipe: Roast Raptor	Opskrift: Stegt Rovøgle	madsvcarlsen
 9/5	Recipe: Hot Wolf Ribs	Opskrift: Stærke Ulveribben	claude-haiku-5-5
-12/0	Felwood Slime Sample	Fæl-skovens Slamprøve	claude-haiku-5-5
+12/0	Felwood Slime Sample	Fælskovens Slamprøve	madsvcarlsen
 9/5	Recipe: Jungle Stew	Opskrift: Junglegryde	claude-haiku-5-5
 9/5	Recipe: Carrion Surprise	Opskrift: Aasoverraskelse	claude-haiku-5-5
 9/5	Recipe: Mystery Stew	Opskrift: Mysteriegryde	claude-haiku-5-5
-12/0	Corrupted Felwood Sample	Fordærvet Fæl-skovsprøve	claude-haiku-5-5
+12/0	Corrupted Felwood Sample	Fordærvet Fælskovsprøve	madsvcarlsen
 12/0	Un'Goro Slime Sample	Un'Goro-Slamprøve	claude-haiku-5-5
 12/0	Pure Un'Goro Sample	Ren Un'Goro-Prøve	claude-haiku-5-5
 12/0	Fine Crab Chunks	Fine Krabbestykker	claude-haiku-5-5
@@ -6793,7 +6793,7 @@
 12/0	Bijou's Belongings	Bijous Ejendele	claude-haiku-5-5
 12/0	Empty Cleansing Bowl	Tom Renselsesskål	claude-haiku-5-5
 12/0	Filled Cleansing Bowl	Fyldt Renselsesskål	claude-haiku-5-5
-12/0	Cliffspring River Sample	Klippespring-flodprøve	madsvcarlsen
+12/0	Cliffspring River Sample	Klippespringflodprøve	madsvcarlsen
 12/0	Empty Sampling Tube	Tom Prøverør	claude-haiku-5-5
 12/0	Doomrigger's Clasp	Doomriggers Spænde	claude-haiku-5-5
 12/0	Talisman of Corruption	Fordærvelsens Talisman	claude-haiku-5-5
@@ -6904,7 +6904,7 @@
 12/0	Second Relic Fragment	Andet Relikfragment	claude-haiku-5-5
 12/0	Third Relic Fragment	Tredje Relikfragment	claude-haiku-5-5
 12/0	Fourth Relic Fragment	Fjerde Relikfragment	claude-haiku-5-5
-12/0	Annals of Darrowshire	Darrowshires Annaler	claude-haiku-5-5
+12/0	Annals of Darrowshire	Darrow-herreds Annaler	madsvcarlsen
 12/0	Purified Moonwell Water	Renset Vand fra Månebrønden	claude-haiku-5-5
 12/0	Corrupt Moonwell Water	Fordærvet Vand fra Månebrønden	claude-haiku-5-5
 0/8	Empty Canteen	Tom Feltflaske	claude-haiku-5-5
@@ -7125,8 +7125,8 @@
 12/0	Curative Animal Salve	Helbredende Dyresalve	claude-haiku-5-5
 12/0	Empty Dreadmist Peak Sampler	Tom Frygttågetinden-prøveflaske	claude-haiku-5-5
 12/0	Filled Dreadmist Peak Sampler	Fyldt Frygttågetinden-prøveflaske	claude-haiku-5-5
-12/0	Empty Cliffspring Falls Sampler	Tom Klippespring-fossene-prøveflaske	madsvcarlsen
-12/0	Filled Cliffspring Falls Sampler	Fyldt Klippespring-fossene-prøveflaske	madsvcarlsen
+12/0	Empty Cliffspring Falls Sampler	Tom Klippespringfossprøveflaske	madsvcarlsen
+12/0	Filled Cliffspring Falls Sampler	Fyldt Klippespringfossprøveflaske	madsvcarlsen
 12/0	Quel'Thalas Registry	Quel'Thalas-registret	claude-haiku-5-5
 12/0	Crate of Ghost Magnets	Kasse med Spøgelsesmagneter	claude-haiku-5-5
 12/0	Ghost-o-plasm	Spøgelse-o-plasma	claude-haiku-5-5
@@ -8326,7 +8326,7 @@
 12/0	Al'Aketh Windstone Charm	Al'Aketh-Vindstensamulet	claude-haiku-5-5
 0/8	Windstone	Vindsten	claude-haiku-5-5
 12/0	Uthek's Staff	Utheks Stav	claude-haiku-5-5
-12/0	Uthek's Draenethyst Staff	Utheks Draenethyststav	claude-haiku-5-5
+12/0	Uthek's Draenethyst Staff	Utheks Drænethyststav	madsvcarlsen
 12/0	Shriekling Matriarch's Head	Skriglingematriarkens Hoved	claude-haiku-5-5
 12/0	Untainted Giblets	Ukorrumpet Indmad	claude-haiku-5-5
 4/3	Thendal Ranger's Shoes	Thendal-Skovvagtens Sko	claude-haiku-5-5
@@ -8403,7 +8403,7 @@
 2/19	Dowsing Rod	Vandsøgerstav	claude-haiku-5-5
 12/0	Deadwood Tribal Beads	Dødtræ-stammeperler	claude-haiku-5-5
 12/0	Hippogryph Down	Hippogrifdun	claude-haiku-5-5
-9/5	Recipe: Skywall Souffle	Opskrift: Skywall-Soufflé	claude-haiku-5-5
+9/5	Recipe: Skywall Souffle	Opskrift: Himmelmursoufflé	madsvcarlsen
 9/5	Recipe: Pincer Bites	Opskrift: Klobidder	claude-haiku-5-5
 12/0	Woodworker's Axe	Snedkerens Økse	madsvcarlsen
 13/0	Overseer's Keyring	Opsynsmandens Nøglering	claude-haiku-5-5
@@ -9464,7 +9464,7 @@
 9/1	Pattern: Spiritcaller Mantle	Mønster: Åndekalderens Mantel	claude-haiku-5-5
 9/1	Pattern: Spiritcaller Boots	Mønster: Åndekalderens Støvler	claude-haiku-5-5
 4/5	Tabard of Eternal Exploration	Tabard af Evig Udforskning	claude-haiku-5-5
-12/0	Flawless Draenethyst Sphere	Fejlfri Draenethystkugle	claude-haiku-5-5
+12/0	Flawless Draenethyst Sphere	Fejlfri Drænethystkugle	madsvcarlsen
 12/0	Abyssal Signet	Afgrundssignet	claude-haiku-5-5
 0/8	Rod of Necromancy	Nekromantistav	claude-haiku-5-5
 0/8	Fungal Spore Cluster	Svampesporeklynge	claude-haiku-5-5
@@ -10335,7 +10335,7 @@
 12/0	Cliffwatcher Longhorn Report	Cliffwatcher Longhorns Rapport	claude-haiku-5-5
 2/10	Tyrande's Staff	Tyrandes Stav	claude-haiku-5-5
 12/0	Northshire Gift Voucher	Nørreherred-gavekort	claude-haiku-5-5
-12/0	Shadowglen Gift Voucher	Skyggelysningen-gavekort	claude-haiku-5-5
+12/0	Shadowglen Gift Voucher	Skyggedal-gavekort	madsvcarlsen
 12/0	Valley of Trials Gift Voucher	Prøvernes Dal-gavekort	claude-haiku-5-5
 12/0	Camp Narache Gift Voucher	Narache-lejren-gavekort	claude-haiku-5-5
 12/0	Deathknell Gift Voucher	Dødsklokke-gavekort	claude-haiku-5-5
@@ -16233,9 +16233,9 @@
 4/9	Totem of Urgency	Hastværkets Totem	claude-haiku-5-5
 4/8	Idol of Swiftness	Ilens Idol	claude-haiku-5-5
 4/8	Idol of the Ursine Twins	Bjørnetvillingernes Idol	claude-haiku-5-5
-4/2	Elderwild Waistcord	Ældrevild Kordel	madsvcarlsen
+4/2	Elderwild Waistcord	Hyldevildkordel	madsvcarlsen
 4/2	Outlaw's Collar	Fredløsens Halsbånd	claude-haiku-5-5
-4/2	Elderwild Pants	Ældrevilde Bukser	madsvcarlsen
+4/2	Elderwild Pants	Hyldevildbukser	madsvcarlsen
 4/3	Eternity Pauldrons	Evighedens Skulderstykker	claude-haiku-5-5
 4/3	Tranquil Wristguards	Rolige Håndledsbeskyttere	claude-haiku-5-5
 4/3	Mourning Handguards	Sørgende Håndbeskyttere	claude-haiku-5-5
@@ -16794,7 +16794,7 @@
 4/0	Engraved Gold Ring	Graveret Guldring	claude-haiku-5-5
 12/0	Essence of the Firelord DEPRECATED	Ildherrens Essens DEPRECATED	claude-haiku-5-5
 4/6	Farholde Bastion	Farholde-Bastion	claude-haiku-5-5
-4/0	Farholde Keep Tabard	Farholde-borgens Tabard	madsvcarlsen
+4/0	Farholde Keep Tabard	Farholde Borgs Tabard	madsvcarlsen
 12/0	Farholde Scouting Report	Farholde-Spejderrapport	claude-haiku-5-5
 12/0	Field Testing Kit	Feltestsæt	claude-haiku-5-5
 12/0	Fine Gold Thread	Fin Guldtråd	claude-haiku-5-5
@@ -19477,7 +19477,7 @@ server	Warblade of Caer Darrow	Krigsklinge fra Caer Darrow	claude-haiku-5-5
 server	Gravestone War Axe	Gravstenskrigsøkse	claude-haiku-5-5
 server	Darrowspike	Darrow-Pig	claude-haiku-5-5
 server	Crown of Caer Darrow	Krone fra Caer Darrow	claude-haiku-5-5
-server	Darrowshire Strongguard	Darrow-Herred Stærkvagt	madsvcarlsen
+server	Darrowshire Strongguard	Darrow-herred Stærkvagt	madsvcarlsen
 server	Barov Peasant Caller	Barov Bondekalder	claude-haiku-5-5
 server	Frightalon	Frightalon	claude-haiku-5-5
 server	Mystic's Belt	Mystikerens Bælte	claude-haiku-5-5
