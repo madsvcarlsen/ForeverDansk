@@ -5,7 +5,7 @@ A World of Warcraft: Forever addon that shows the game in Danish: menus, windows
 - Hold Alt over a tooltip to see the English original.
 - `/fdansk dialekt østvendelbo` and `/reload` switch to East Vendelbo (østvendelbomål), the dialect of eastern Vendsyssel; `/fdansk dialekt rigsdansk` switches back to rigsdansk.
 
-## Translated so far
+## Translated so far (Based on known strings, some may be missing)
 
 <!-- coverage -->
 | | Translated | Total | % |
