@@ -63,6 +63,7 @@ Decisions the sources and the user made:
 - vand is wåj (Grønborg vòj), also as the ending of compounds (Kildewåj).
 - kød is tjøj, also in compounds (Krawlertjøj, Tjøjprøwe); kødet is tjøt (N p. 30). tjøj is the user's East Vendelbo form.
 - ud is uw (Grønborg uv, Nielsen uw); the user rejected Thise's uk.
+- abe is aw (awen, awer, awekat), from the user's memory; the sources keep b after a long vowel elsewhere (tab, tjyb).
 - -ig, -igt, -lig, -ligt end in -i, -li (muligt → muli); sigt and krig keep their ending.
 - "mens du spiser" is "mæn do eer" (æde, printed by Jensen); the present tense of spise is not printed anywhere.
 - det is de; dæ is der. vil is wel; wil is the past tense.

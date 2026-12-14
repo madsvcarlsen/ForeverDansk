@@ -37,7 +37,7 @@ ns.DIALECTS.vendelbo = {
   hverv = "hwerw", hvile = "hwile", hvilket = "hwete", hvisk = "hwisk", intet = "entj", jer = "jær", jo = "jow",
   kaste = "kæst", kaster = "kæster", kender = "tjejer", klasse = "klas", komme = "kom", kommet = "komen",
   kraftig = "krafti", kraftigt = "krafti", krav = "kraw", ["krævede"] = "kræwe", kul = "kuwl", ["kæmp"] = "tjæmp",
-  ["kæmpe"] = "tjæmp", ["kø"] = "tjy", ["kød"] = "tjøj", ["kødet"] = "tjøt", ["køb"] = "tjyb", ["købt"] = "tjøbt", ledig = "ledi", ledige = "ledi",
+  ["kæmpe"] = "tjæmp", ["kø"] = "tjy", ["kød"] = "tjøj", abe = "aw", aben = "awen", aber = "awer", ["kødet"] = "tjøt", ["køb"] = "tjyb", ["købt"] = "tjøbt", ledig = "ledi", ledige = "ledi",
   luk = "lok", lukker = "loker", lys = "lyjs", ["lægger"] = "legge", ["længe"] = "læng", ["længere"] = "længer",
   ["læs"] = "læjs", ["læst"] = "læjst", mad = "ma", maksimalt = "maksimaltj", man = "mæ", mange = "mang", men = "mæn",
   mindst = "mijst", muligt = "muli", ["mægtig"] = "mægti", ny = "nyj", nye = "nyj", ["nær"] = "ner",
