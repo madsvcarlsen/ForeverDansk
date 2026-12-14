@@ -50,6 +50,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Growl | Knur | |
 | Gryphon | Grif | |
 | Guild | Laug | |
+| Guild Master | Laugsmester | |
 | Community | Fællesskab | "Join or Create Community" is "Find eller opret et fællesskab". |
 | Gun | Bøsse (en bøsse, bøssen, bøsser) | aldrig gevær; Gunsmith: Bøssemager, Shotgun: Haglbøsse, Blunderbuss: Blunderbøsse |
 | Haste | Hast | |

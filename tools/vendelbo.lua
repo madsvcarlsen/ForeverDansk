@@ -85,9 +85,22 @@ local function add(text)
 end
 for _, entry in pairs(ns.L) do add(entry.da) end
 for _, tbl in ipairs({ ns.SPELL_NAMES, ns.PAGE_TEXT, ns.ITEM_NAMES, ns.ITEM_WORDS, ns.UNIT_WORDS, ns.NPC_TITLES, ns.CLASSES, ns.TREE_NAMES,
-  ns.PLACE_NAMES, ns.FACTION_NAMES, ns.NPC_RANKS, ns.NPC_ROLES, ns.SPELL_SUBTEXTS, ns.ITEM_DESCRIPTIONS, ns.SPEECH }) do
+  ns.PLACE_NAMES, ns.FACTION_NAMES, ns.NPC_RANKS, ns.NPC_ROLES, ns.SPELL_SUBTEXTS, ns.ITEM_DESCRIPTIONS, ns.SPEECH, ns.NPC_NAMES }) do
   for _, da in pairs(tbl) do add(da) end
 end
+
+-- Names of people stay as written: a capitalized word of an NPC name that its English name also has (Thomas, Backus), and the
+-- names made Danish (data/vendelbo_names.txt: Møller, Kærn). A word that also occurs in lower case is an ordinary word.
+local lowerFound, names = {}, {}
+for w in pairs(found) do if w:find("^%l") then lowerFound[w] = true end end
+for en, da in pairs(ns.NPC_NAMES) do
+  local english = {}
+  for w in en:gmatch("[%a\128-\255]+") do english[w] = true end
+  for w in da:gmatch("[%a\128-\255]+") do
+    if english[w] and #w > 2 and not w:find("^%l") and not lowerFound[lower(w)] then names[w] = true end
+  end
+end
+for line in io.lines("data/vendelbo_names.txt") do names[line] = true end
 for _, entry in ipairs(ns.SPELL_TEXTS) do add(entry[2]) end
 
 -- "redo" proposes again for saved rows that are still the standard word.
@@ -101,6 +114,7 @@ for _, w in ipairs(new) do
   if saved[w] == nil then rows[#rows + 1] = w end
   saved[w] = form(w)
 end
+for w in pairs(names) do if saved[w] then saved[w] = w end end
 table.sort(rows)
 local out = assert(io.open(TSV, "w"))
 for _, w in ipairs(rows) do out:write(w, "\t", saved[w], "\n") end

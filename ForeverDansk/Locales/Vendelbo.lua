@@ -61,7 +61,7 @@ ns.DIALECTS.vendelbo = {
 }
 -- Word endings: "vand" ends compounds (Kildevand), and -ig, -igt, -lig, -ligt end in -i, -li (muligt → muli); sigt and krig keep their ending.
 -- -hed ends in -hej (Udholdenhed > Uwholdenhej). Present participles end in -i (R27: stående → stoi, levende → lævi); words where -ende is not a participle (fjende, sende, hende) keep it.
-ns.DIALECTS.vendelbo_endings = { { "vand$", "wåj" }, { "kød$", "tjøj" }, { "kødet$", "tjøt" }, { "([sS]igt)$", "%1" }, { "([kK]rig)$", "%1" }, { "igt$", "i" }, { "ige$", "i" }, { "ig$", "i" },
+ns.DIALECTS.vendelbo_endings = { { "vand$", "wåj" }, { "kød$", "tjøj" }, { "mester$", "mejster" }, { "kødet$", "tjøt" }, { "([sS]igt)$", "%1" }, { "([kK]rig)$", "%1" }, { "igt$", "i" }, { "ige$", "i" }, { "ig$", "i" },
   { "^[eE]nde$", "%0" }, { "^[hH]ende$", "%0" }, { "^[rR]ende$", "%0" }, { "^[kK]ende$", "%0" }, { "^[gG]enkende$", "%0" }, { "^[gG]odkende$", "%0" }, { "^[hH]jemsende$", "%0" }, { "^[iI]ndsende$", "%0" }, { "^[aA]nvende$", "%0" }, { "^[fF]oretagende$", "%0" }, { "^[gG]algeende$", "%0" }, { "[fF]jende$", "%0" }, { "[sS]vende$", "%0" },
   { "levende$", "lævi" }, { "ående$", "oi" }, { "ende$", "i" }, { "hed$", "hej" }, { "heder$", "hejer" },
 }

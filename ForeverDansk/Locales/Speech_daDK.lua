@@ -4306,7 +4306,7 @@ ns.SPEECH = {
   ["Gubber, I don't know how to fish."] = "Gubber, jeg ved ikke, hvordan man fisker.",
   ["Gubber, I don't know how to fish.\n"] = "Gubber, jeg ved ikke, hvordan man fisker.\n",
   ["Guess there's nothing more to be done. Blast!"] = "Der er vist intet mere at gøre. Pokkers!",
-  ["Guild Master"] = "Laugmester",
+  ["Guild Master"] = "Laugsmester",
   ["Gul'dan is my answer."] = "Gul'dan er mit svar.",
   ["Gul'dan. Not a name many have heard on Azeroth.$b$bUnfortunately, not the correct answer."] = "Gul'dan. Et navn, mange ikke har hørt på Azeroth.$b$bDesværre ikke det rigtige svar.",
   ["Guse is joining the battle! Time to take out the Stormpike filth!"] = "Guse slutter sig til slaget! Tid til at fjerne Stormtinde-skidtet!",
@@ -11143,4 +11143,7 @@ ns.SPEECH = {
   ["|cffffff00Northpass Tower has been taken by the Horde!|r"] = "|cffffff00Nørrepas Tårn er blevet erobret af Horden!|r",
   ["|cffffff00The Plaguewood Tower has been taken by the Alliance!|r"] = "|cffffff00Pestskovtårnet er blevet erobret af Alliancen!|r",
   ["|cffffff00The Plaguewood Tower has been taken by the Horde!|r"] = "|cffffff00Pestskovtårnet er blevet erobret af Horden!|r",
+  ["The barbershop"] = "Barberen",
+  ["The Barbershop"] = "Barberen",
+  ["Barbershop"] = "Barberen",
 }

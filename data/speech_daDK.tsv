@@ -4302,7 +4302,7 @@ say	Gubber, I don't have a fishing pole.	Gubber, jeg har ingen fiskestang.	claud
 say	Gubber, I don't know how to fish.	Gubber, jeg ved ikke, hvordan man fisker.	claude-haiku-5-5
 say	Gubber, I don't know how to fish.\n	Gubber, jeg ved ikke, hvordan man fisker.\n	claude-haiku-5-5
 say	Guess there's nothing more to be done. Blast!	Der er vist intet mere at gøre. Pokkers!	claude-haiku-5-5
-say	Guild Master	Laugmester	claude-haiku-5-5
+say	Guild Master	Laugsmester	madsvcarlsen
 say	Gul'dan is my answer.	Gul'dan er mit svar.	claude-haiku-5-5
 say	Gul'dan. Not a name many have heard on Azeroth.$B$BUnfortunately, not the correct answer.	Gul'dan. Et navn, mange ikke har hørt på Azeroth.$B$BDesværre ikke det rigtige svar.	claude-haiku-5-5
 say	Guse is joining the battle! Time to take out the Stormpike filth!	Guse slutter sig til slaget! Tid til at fjerne Stormtinde-skidtet!	claude-haiku-5-5
@@ -11140,3 +11140,6 @@ say	|cffffff00Northpass Tower has been taken by the Alliance!|r	|cffffff00Nørre
 say	|cffffff00Northpass Tower has been taken by the Horde!|r	|cffffff00Nørrepas Tårn er blevet erobret af Horden!|r	claude-haiku-5-5
 say	|cffffff00The Plaguewood Tower has been taken by the Alliance!|r	|cffffff00Pestskovtårnet er blevet erobret af Alliancen!|r	claude-haiku-5-5
 say	|cffffff00The Plaguewood Tower has been taken by the Horde!|r	|cffffff00Pestskovtårnet er blevet erobret af Horden!|r	claude-haiku-5-5
+say	The barbershop	Barberen	madsvcarlsen
+say	The Barbershop	Barberen	madsvcarlsen
+say	Barbershop	Barberen	madsvcarlsen
