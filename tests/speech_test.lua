@@ -25,7 +25,10 @@ assert(hide == false and message:find("^Borgere og allierede i Stormvind"), tost
 assert(author == "Major Mattingly den Testede", tostring(author))
 assert(language == "Common", "the other chat arguments pass through")
 
--- An untranslated line is counted once per chat line, however many chat windows run the filter.
+-- Without debug mode nothing is recorded; with it, an untranslated line is counted once per chat line, however many chat windows run the filter.
+yell(nil, "CHAT_MSG_MONSTER_YELL", "Untranslated test line.", "Nobody", "Common", "", "", "", 0, 0, "", 0, 1)
+assert(not (ForeverDanskDB.missingSpeech and ForeverDanskDB.missingSpeech["Untranslated test line."]), "recorded without debug mode")
+ns.debug = true
 for _ = 1, 3 do yell(nil, "CHAT_MSG_MONSTER_YELL", "Untranslated test line.", "Nobody", "Common", "", "", "", 0, 0, "", 0, 2) end
 yell(nil, "CHAT_MSG_MONSTER_YELL", "Untranslated test line.", "Nobody", "Common", "", "", "", 0, 0, "", 0, 3)
 local miss = ForeverDanskDB.missingSpeech["Untranslated test line."]

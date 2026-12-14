@@ -430,6 +430,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Wyrmkin | Ormefrænde | Sort Ormefrænde, Ormefrænde Drømmevandrer |
 | -kin (væsner) | -frænde | Grellkin er Grellfrænde, Elder Dragonkin er Ældre Dragefrænde, Doomkin er Domsfrænde (Doom er Doms-, som i Domsgardist) |
 | Lord | Herre | Herre Alexei Barov, Klippenæve Herre |
+| Warchief | Hærkonge | Hordens leder: Hærkonge Træll, Hærkongen, Hærkongens |
+| Warlord | Krigsherre | som i "Afghanistans krigsherrer"; Krigsherre Kromzar |
 | Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
 | Thrall (navnet) | Træll (genitiv Trælls) | Herold af Træll, Trælls Fæstning; træl som almindeligt ord forbliver Træl; Thrallmar forbliver uændret |
 | Adept | Adept (bestemt form adepten) | Skarlagen Adept, Adeptens Kappe, Kraftig Adeptkåbe |
@@ -440,6 +442,11 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Woodworker | Snedker | Vesterfald Snedker, Snedkerens Økse |
 | Miller (efternavn) | Møller | Mike Møller, Anastasia Møller |
 | Wailing Caverns | De Jamrende Grotter | |
+| Sir (titel) | Hr. | Sir Danuvin er Hr. Danuvin |
+| Lady (titel) | Frue | Lady Katrana Prestor er Frue Katrana Prestor |
+| Ghoul | Ghul (flertal ghuler) | |
+| Banshee | Klagekvinde | |
+| Troll (racen) | Trold (flertal trolde), i sammensætninger Trolde- | Troldehelt, Troldeblod; troldsk |
 | Shadowglen | Skyggedal | |
 | The Stockade | Stokaderne | Stormwind Stockade er Stormvind-stokaderne |
 | Breeze (i navne) | Brise | Eleyna Skumringsbrise |

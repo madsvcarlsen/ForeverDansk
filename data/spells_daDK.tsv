@@ -3718,7 +3718,7 @@ text	Chance on harmful spell cast to afflict the target with a draining ritual, 
 text	Chance on harmful spell cast to blast a target for {1} Fire damage.	Chance ved skadelig trolddom for at ramme et mål med {1} Ildskade.	unknown
 text	Chance on harmful spell cast to deal {1} Shadow damage to the target and drain {2} Mana. Deals {3} times as much damage to Undead.\n	Chance ved skadelig trolddom for at gøre {1} Skyggeskade på målet og dræne {2} Mana. Gør {3} gange så meget skade på Udøde.\n	unknown
 text	Chance on harmful spell cast to reduce target's attack power by {1} for {2}.\n	Chance ved skadelig trolddom for at sænke målets angrebskraft med {1} i {2}.\n	unknown
-text	Chance on harmful spell cast to summon a Zombie Troll of Zum'rah for {1}.	Chance ved skadelig trolddom for at hidkalde en Zombie Troll of Zum'rah i {1}.	unknown
+text	Chance on harmful spell cast to summon a Zombie Troll of Zum'rah for {1}.	Chance ved skadelig trolddom for at hidkalde en Zombie Trold of Zum'rah i {1}.	madsvcarlsen
 text	Chance on harmful spellcast to deal {1} Nature or Arcane damage. Deals {2} times as much damage to Elves.	Chance ved skadelig trolddom for at gøre {1} Natur- eller Arkanskade. Gør {2} gange så meget skade på Elvere.	unknown
 text	Chance on harmful spellcast to increase your spell damage and healing by up to {1} for {2}. This spell damage increase is doubled against Dragonkin.	Chance ved skadelig trolddom for at øge din trolddomsskade og helbredelse med op til {1} i {2}. Forøgelsen af trolddomsskade fordobles mod Drageæt.	unknown
 text	Chance on hit to Increase your Strength by {1} and movement speed by {2}% for {3}.	Chance ved træf for at øge din Styrke med {1} og din bevægelsesfart med {2}% i {3}.	unknown
@@ -5772,7 +5772,7 @@ text	Place in the Uldaman map room.	Placeres i kortrummet i Uldaman.	unknown
 text	Place in the doorway at one of Andorhal's ruined towers as a magical marker for future troop movement.	Placeres i døråbningen til et af Andorhals ruinerede tårne som magisk markør for fremtidige troppebevægelser.	unknown
 text	Place near Miblon Snarltooth.	Placeres nær Miblon Snarltooth.	unknown
 text	Place near the Dead Tree northwest of Ratchet, to lure Ishamuhale.	Placeres nær Dead Tree nordvest for Spærhjul for at lokke Ishamuhale til.	unknown
-text	Place near the Troll Door.	Placeres nær Troll Door.	unknown
+text	Place near the Troll Door.	Placeres nær Trold Door.	madsvcarlsen
 text	Place near the Venture Co. Airport	Placeres nær Foretagendets Lufthavn	madsvcarlsen
 text	Place near the well at the center of Aerie Peak. Show those filthy dwarven dogs your resolve! Then run away...	Placeres nær brønden midt i Redetinden. Vis de beskidte dværgehunde din beslutsomhed! Løb så væk...	unknown
 text	Place on a SOFT DIRT MOUND.	Placeres på en SOFT DIRT MOUND.	unknown
@@ -6458,7 +6458,7 @@ text	Transforms the target into a Leper Gnome, reducing its melee and spell dama
 text	Transforms you into a Bone Golem for {1}.	Forvandler dig til en Knoglegolem i {1}.	unknown
 text	Transforms you into a Drakonid for {1}.	Forvandler dig til en Drakonid i {1}.	unknown
 text	Transforms you into a Furbolg for {1}.	Forvandler dig til en Furbolg i {1}.	unknown
-text	Transforms you into a Ghoul for {1}.	Forvandler dig til en Ghoul i {1}.	unknown
+text	Transforms you into a Ghoul for {1}.	Forvandler dig til en Ghul i {1}.	madsvcarlsen
 text	Transforms you into a Human for {1}.	Forvandler dig til et Menneske i {1}.	unknown
 text	Transforms you into a Naga for {1}.	Forvandler dig til en Naga i {1}.	unknown
 text	Transforms you into a Skeleton for {1}.	Forvandler dig til et Skelet i {1}.	unknown
@@ -7642,7 +7642,7 @@ name	Wisdom Aura	Visdomsaura	claude-haiku-5-5
 name	Mind-numbing Poison	Sindsbedøvende Gift	claude-haiku-5-5
 name	Nature Power	Naturkraft	claude-haiku-5-5
 name	Frost Focus	Frostfokus	claude-haiku-5-5
-name	Banshee Curse	Banshee-forbandelse	claude-haiku-5-5
+name	Banshee Curse	Klagekvinde-forbandelse	madsvcarlsen
 name	Net	Net	claude-haiku-5-5
 name	Dropped Weapon	Afvæbnet	claude-haiku-5-5
 name	Rage	Raseri	claude-haiku-5-5
@@ -8251,7 +8251,7 @@ name	Corrosive Acid Breath	Ætsende Syreånde	claude-haiku-5-5
 name	Piercing Shadow	Gennemborende Skygge	claude-haiku-5-5
 name	Putrid Bile	Råddent Galde	claude-haiku-5-5
 name	Shahram	Shahram	claude-haiku-5-5
-name	Warchief's Blessing	Krigshøvdingens Velsignelse	claude-haiku-5-5
+name	Warchief's Blessing	Hærkongens Velsignelse	madsvcarlsen
 name	Thorium Shield Spike	Thoriumskjoldpig	claude-haiku-5-5
 name	Greater Arcane Elixir	Kraftig Arkaneliksir	madsvcarlsen
 name	The Green Tower	Det Grønne Tårn	madsvcarlsen
@@ -9546,7 +9546,7 @@ name	Intimidating Roar	Skræmmende Brøl	claude-haiku-5-5
 name	Drowning Death	Drukningsdød	claude-haiku-5-5
 name	Destroy Spear	Ødelæg Spyd	claude-haiku-5-5
 name	Gargoyle Strike	Gargoyleslag	claude-haiku-5-5
-name	Banshee Wail	Banshees Klagesang	claude-haiku-5-5
+name	Banshee Wail	Klagekvinder Klagesang	madsvcarlsen
 name	Demon Forged Breastplate	Dæmonsmedet Brystplade	claude-haiku-5-5
 name	Radiant Gloves	Strålende Handsker	claude-haiku-5-5
 name	Smokey	Smokey	claude-haiku-5-5
@@ -9804,7 +9804,7 @@ name	Primal Blessing	Urvelsignelse	claude-haiku-5-5
 name	Jeklik's Crushing Blow	Jekliks Knusende Slag	claude-haiku-5-5
 name	Gurubashi Mojo Madness	Gurubashi-mojovanvid	claude-haiku-5-5
 name	Level Up	Niveauopstigning	claude-haiku-5-5
-name	Major Troll's Blood Elixir	Mægtig Trollblodseliksir	claude-haiku-5-5
+name	Major Troll's Blood Elixir	Mægtig Troldeblodseliksir	madsvcarlsen
 name	Destroy Bijou	Ødelæg Bijou	claude-haiku-5-5
 name	Brain Damage	Hjerneskade	claude-haiku-5-5
 name	Sheen of Zanza	Zanzas Glans	claude-haiku-5-5
@@ -10346,7 +10346,7 @@ name	Totem of Conductive Currents	Totem af Ledende Strømme	claude-haiku-5-5
 name	Libram of Wrath	Libram af Vrede	claude-haiku-5-5
 name	Umbral Slash	Skyggehug	claude-haiku-5-5
 name	Nether Strike	Nether-stød	claude-haiku-5-5
-name	Magnificent Trollshine	Prægtig Trollglans	claude-haiku-5-5
+name	Magnificent Trollshine	Prægtig Troldeglans	madsvcarlsen
 name	Horn of the Dawn	Daggryets Horn	claude-haiku-5-5
 name	Songflower Lullaby	Sangblomstvuggevise	claude-haiku-5-5
 name	Blessing of Neptulon	Neptulons Velsignelse	claude-haiku-5-5
@@ -12798,7 +12798,7 @@ name	Blow Maraudine Horn	Blæs i Maraudine-hornet	claude-haiku-5-5
 name	Zombie Form	Zombieham	claude-haiku-5-5
 name	Soul Drain	Sjæledræn	claude-haiku-5-5
 name	Gnomish	Gnomisk	claude-haiku-5-5
-name	Troll	Trollisk	claude-haiku-5-5
+name	Troll	Troldsk	madsvcarlsen
 name	Stuck	Fast	claude-haiku-5-5
 name	Guard Call	Vagtkald	madsvcarlsen
 name	Find Brother	Find Broder	claude-haiku-5-5
@@ -14591,7 +14591,7 @@ text	Gives nearby allies {1}% chance to poison an enemy on hit. Lasts {2}.	Giver
 text	{1}% chance to poison an enemy on hit.	{1}% chance for at forgifte en fjende ved træf.	claude-haiku-5-5
 text	Diseases an enemy for {1}., draining {2} mana every {3} sec. and transferring it to the caster.	Smitter en fjende med sygdom i {1}, dræner {2} mana hvert {3}. sek. og overfører den til besværgeren.	claude-haiku-5-5
 text	Inflicts Physical damage to an enemy, stunning it for {1}.	Påfører en fjende fysisk skade og bedøver den i {1}.	claude-haiku-5-5
-text	Teaches you how to make a Mighty Troll's Blood Elixir.	Lærer dig at lave et Mægtigt Trolleblodelixir.	claude-haiku-5-5
+text	Teaches you how to make a Mighty Troll's Blood Elixir.	Lærer dig at lave et Mægtigt Troldeblodelixir.	madsvcarlsen
 text	Allows an alchemist to brew amazing potions up to a maximum potential skill of 225.	Giver en alkymist mulighed for at brygge fantastiske drikke med en maksimal potentiel færdighed på 225.	claude-haiku-5-5
 text	Inflicts {1} Shadow damage over {2}. to nearby enemies.	Påfører {1} Skyggeskade over {2} til fjender i nærheden.	claude-haiku-5-5
 text	Kills the caster to summon a copy of itself.	Dræber besværgeren for at fremkalde en kopi af sig selv.	claude-haiku-5-5
@@ -14772,7 +14772,7 @@ text	Does {1} nature damage to the target over {2}.	Gør {1} Naturskade på mål
 text	Shows the location of all nearby giants on the minimap for {1}.	Viser placeringen af alle kæmper i nærheden på minikortet i {1}.	claude-haiku-5-5
 text	Shows the location of all nearby elementals on the minimap for {1}.	Viser placeringen af alle elementarer i nærheden på minikortet i {1}.	claude-haiku-5-5
 text	Inflicts {1} Shadow damage to an enemy after {2} sec.	Påfører en fjende {1} Skyggeskade efter {2}. sek.	claude-haiku-5-5
-text	Changes the caster's image into a that of a ghoul.	Forvandler besværgerens skikkelse til en ghouls.	claude-haiku-5-5
+text	Changes the caster's image into a that of a ghoul.	Forvandler besværgerens skikkelse til en ghuler.	madsvcarlsen
 text	{1} Fire damage inflicted over {2}.\nMovement speed reduced by {3}%.	{1} Ildskade påført over {2}.\nBevægelsesfarten sænket med {3}%.	claude-haiku-5-5
 text	This skill allows the Rogue to apply disguises.	Denne evne gør det muligt for Skurken at anlægge forklædninger.	claude-haiku-5-5
 text	Inflicts {1} Fire damage every {2} sec. to an enemy, increasing the time between its attacks by {3}% and its movement by {4}% for {5}.	Påfører en fjende {1} Ildskade hvert {2}. sek., øger tiden mellem dens angreb med {3}% og sænker dens bevægelsesfart med {4}% i {5}.	claude-haiku-5-5
@@ -16067,7 +16067,7 @@ text	Reduces the cooldown of your Rapid Fire ability by {1} minutes.	Reducerer n
 text	Changes to Cannon Master Willey's Christmas outfit.	Forvandler sig til Kanonmester Willeys julekostume.	claude-haiku-5-5
 text	Changes to Prince Tortheldrin's Christmas outfit.	Forvandler sig til Prins Tortheldrins julekostume.	claude-haiku-5-5
 text	Changes to Emperor Dagran Thaurissan's Christmas outfit.	Forvandler sig til Kejser Dagran Thaurissans julekostume.	claude-haiku-5-5
-text	Changes to Warchief Rend Blackhand's Christmas outfit.	Forvandler sig til Krigshøvding Rend Blackhands julekostume.	claude-haiku-5-5
+text	Changes to Warchief Rend Blackhand's Christmas outfit.	Forvandler sig til Hærkonge Rend Sorthånds julekostume.	madsvcarlsen
 text	Changes to War Master Voone's Christmas outfit.	Forvandler sig til Krigsmester Voones julekostume.	claude-haiku-5-5
 text	You've kissed someone under a sprig of mistletoe!	Du har kysset nogen under en mistelgren!	claude-haiku-5-5
 text	Changes to Goraluk Anvilcrack's Christmas outfit.	Forvandler sig til Goraluk Anvilcracks julekostume.	claude-haiku-5-5

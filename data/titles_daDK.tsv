@@ -96,7 +96,7 @@ title	Ban'aethal Refugee	Ban'aethal-flygtning	claude-haiku-5-5
 title	Bandit Chief	Banditchef	claude-haiku-5-5
 title	Bandit Leader	Banditleder	claude-haiku-5-5
 title	Banker	Bankmand	claude-haiku-5-5
-title	Banshee Queen	Banshee-dronning	claude-haiku-5-5
+title	Banshee Queen	Klagekvinde-dronning	madsvcarlsen
 title	Barber	Barber	claude-haiku-5-5
 title	Barmaid	Skænkepige	claude-haiku-5-5
 title	Bartender	Bartender	claude-haiku-5-5
@@ -127,7 +127,7 @@ title	Bloodaxe Legion	Blodøkse Legion	madsvcarlsen
 title	Bloodmaster of Bolder'ok	Blodmester af Bolder'ok	claude-haiku-5-5
 title	Bloodscalp Chief	Blodskalp-høvding	madsvcarlsen
 title	Bloodscalp Clan Witchdoctor	Blodskalp Klan-heksedoktor	madsvcarlsen
-title	Bloodscalp Troll Ambassador	Blodskalp Troll-ambassadør	madsvcarlsen
+title	Bloodscalp Troll Ambassador	Blodskalp Trold-ambassadør	madsvcarlsen
 title	Blue Moon Odds and Ends	Blue Moon småting og skrammel	claude-haiku-5-5
 title	Blue Team Captain	Blue Team-kaptajn	claude-haiku-5-5
 title	Boar Pet Trainer	Vildsvinekæledyrstræner	claude-haiku-5-5
@@ -174,7 +174,7 @@ title	Cenarion Circle	Cenarion-kredsen	claude-haiku-5-5
 title	Cenarion Druid	Cenarion-druide	claude-haiku-5-5
 title	Cenarion Lore Keeper	Cenarion-lærdomsvogter	claude-haiku-5-5
 title	Champion of Razelikh	Kæmper for Razelikh	claude-haiku-5-5
-title	Champion of the Banshee Queen	Kæmper for Banshee-dronningen	claude-haiku-5-5
+title	Champion of the Banshee Queen	Kæmper for Klagekvinde-dronningen	madsvcarlsen
 title	Champion of the Horde	Kæmper for Horden	claude-haiku-5-5
 title	Cheesy Test Tailor	Cheesy Test Tailor	claude-haiku-5-5
 title	Chef	Kok	claude-haiku-5-5
@@ -260,7 +260,7 @@ title	Druid of the Claw	Druide af Klo	madsvcarlsen
 title	Druid of the Fang	Druide af Hugtand	claude-haiku-5-5
 title	Druid of the Talon	Druide af Rovfugleklo	madsvcarlsen
 title	Drunk	Fuld	claude-haiku-5-5
-title	Dwarf-Sized Ghoul	Dværgstor ghoul	claude-haiku-5-5
+title	Dwarf-Sized Ghoul	Dværgstor ghul	madsvcarlsen
 title	Dwarven Mortar Team	Dværgemorterhold	madsvcarlsen
 title	Dwarven Weaponsmith	Dværgevåbensmed	madsvcarlsen
 title	Earthen Ring	Den Jordiske Ring	madsvcarlsen
@@ -702,7 +702,7 @@ title	Rebel Soldier	Oprørssoldat	claude-haiku-5-5
 title	Recipe Vendor	Opskriftssælger	claude-haiku-5-5
 title	Reclaimers Inc.	Reclaimers Inc.	claude-haiku-5-5
 title	Red Team Captain	Rødholdskaptajn	claude-haiku-5-5
-title	Rend Blackhand's Mount	Rend Blackhands mount	claude-haiku-5-5
+title	Rend Blackhand's Mount	Rend Sorthånds mount	madsvcarlsen
 title	Repairs	Reparationer	claude-haiku-5-5
 title	Reuse Me	Genbrug Mig	madsvcarlsen
 title	Rivern's Guardian	Riverns vogter	claude-haiku-5-5
@@ -976,7 +976,7 @@ title	War Effort Recruiter	Krigsindsatsrekrutterer	claude-haiku-5-5
 title	War Harness Maker	Krigsselemager	claude-haiku-5-5
 title	War Harness Vendor	Krigsselesælger	claude-haiku-5-5
 title	Warband Leader	Krigsbandeleder	claude-haiku-5-5
-title	Warchief	Krigshøvding	claude-haiku-5-5
+title	Warchief	Hærkonge	madsvcarlsen
 title	Wargryphon Master	Krigsgrifmester	claude-haiku-5-5
 title	Warlock Trainer	Heksemestertræner	claude-haiku-5-5
 title	Warlock Trainer *Temp*	Heksemestertræner *Temp*	claude-haiku-5-5

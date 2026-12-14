@@ -1802,7 +1802,7 @@ ns.PLACE_NAMES = {
   ["The Back Room"] = "Bagrummet",
   ["The Bank of Silvermoon"] = "Banken i Sølvmåne",
   ["The Banquet Hall"] = "Festsalen",
-  ["The Banshee's Wail"] = "Banshee-hylen",
+  ["The Banshee's Wail"] = "Klagekvinde-hylen",
   ["The Barracks"] = "Kasernen",
   ["The Bazaar"] = "Basaren",
   ["The Black Bellows"] = "Det Sorte Blæsebælg",
@@ -2208,4 +2208,5 @@ ns.PLACE_NAMES = {
   ["Zaetar's Grave"] = "Zætars Grav",
   ["Zandalari Flagship"] = "Zandalari-flagskibet",
   ["Zanj'ir Keep"] = "Zanj'ir Borg",
+  ["Whisperwind Grove"] = "Hviskevindslunden",
 }

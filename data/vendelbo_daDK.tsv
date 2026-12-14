@@ -7078,6 +7078,7 @@ Emilgund	Emilgund
 Emils	Imils
 Emily	Imily
 Emma	Emma
+Emmi	Emmi
 Emne	Emne
 Emogg	Emogg
 Emoggs	Imoggs
@@ -7255,6 +7256,7 @@ Eris	Iris
 Erkemagikerens	Erkemajikerens
 Erlan	Erlan
 Erland	Erland
+Erlgadin	Erlgadin
 Erma	Erma
 Erobr	Erobr
 Erobrede	Erobre
@@ -10669,7 +10671,9 @@ Ghoul	Ghoul
 Ghoulfisk	Ghoulfisk
 Ghouls	Ghouls
 Ghul	Ghuwl
+Ghuler	Ghuwler
 Ghulfingre	Ghulfingre
+Ghulfisk	Ghulfisk
 Ghulham	Ghulham
 Ghulhugtand	Ghulhugtaj
 Ghulrib	Ghulrib
@@ -13538,6 +13542,7 @@ Hviskevedhæng	Hwiskewedhæng
 Hviskevind	Hwiskewij
 Hviskevindens	Hwiskewejis
 Hviskevindshovedpynt	Hwiskewijshowedpyntj
+Hviskevindslunden	Hwiskewijslujen
 Hviskevindue	Hwiskewejue
 Hviskevinge	Hwiskewinge
 Hviskninger	Hwiskninger
@@ -13796,6 +13801,9 @@ Hærgerens	Hærjerens
 Hærgerpost	Hærjerpost
 Hærget	Hærge
 Hærgning	Hærgning
+Hærkonge	Hærkong
+Hærkongen	Hærkongen
+Hærkongens	Hærkongens
 Hætte	Hæt
 Hættebårne	Hættebårne
 Hætteglas	Hætglas
@@ -15091,6 +15099,7 @@ Jeklik	Jeklik
 Jekliks	Jekliks
 Jelinek	Jelinek
 Jemma	Jemma
+Jemnok	Jemnok
 Jenna	Jenna
 Jennabink	Jennabink
 Jennail	Jennail
@@ -15902,6 +15911,7 @@ Kannibal	Kannibal
 Kannibalen	Kannibalen
 Kannibalens	Kannibalens
 Kannibalghoul	Kannibalghoul
+Kannibalghul	Kannibalghul
 Kannibaliserer	Kannibaliserer
 Kannibalisme	Kannibalisme
 Kannibalisér	Kannibalisér
@@ -16429,6 +16439,9 @@ Klage	Klaje
 Klageenke	Klajeenke
 Klagehammer	Klajehammer
 Klagehulerne	Klajehulerne
+Klagekvinde	Klajekwej
+Klagekvindefinger	Klajekwijefinger
+Klagekvinder	Klajekwijer
 Klagen	Klajen
 Klagende	Klaji
 Klagesang	Klajesang
@@ -17623,6 +17636,7 @@ Krigsherre	Krigsherr
 Krigsherrekortstakken	Krigsherrekortstakken
 Krigsherrekortstok	Krigsherrekortstok
 Krigsherrekortsæt	Krigsherrekortsæt
+Krigsherren	Krigsherren
 Krigsherrens	Krigsherris
 Krigsherrer	Krigsherrer
 Krigsherres	Krigsherres
@@ -18411,6 +18425,7 @@ Kødflanke	Tjøjflanke
 Kødflående	Tjødfloi
 Kødflåer	Tjødflåer
 Kødflåerghoul	Tjødflåerghoul
+Kødflåerghul	Tjødflåerghul
 Kødformningens	Tjøjformningens
 Kødfuld	Tjøjfuvld
 Kødgennemborer	Tjøjjennemborer
@@ -22228,6 +22243,7 @@ Mæva	Mæva
 Mæyeen	Mæyeen
 Mød	Mø
 Møddinghoul	Møddinghoul
+Møddinghul	Møddinghul
 Møde	Mø
 Møder	Møer
 Mødte	Mø
@@ -24718,6 +24734,7 @@ Pestflagermus	Pejstflajermus
 Pestflagermuspelshandsker	Pestflajermuspelshajsker
 Pestgab	Pejstgab
 Pestghoul	Pejstghoul
+Pestghul	Pejstghul
 Pesthjerte	Pejsthjerte
 Pesthjertering	Pejsthjertering
 Pesthugtand	Pejsthugtaj
@@ -30621,6 +30638,7 @@ Softwareopdatering	Softwareåpdatering
 Soggy	Soggy
 Sognar	Sognar
 Soil	Soil
+Sol	Sol
 Solakar	Solakar
 Solariet	Sulariet
 Solarsal	Solarsal
@@ -34655,6 +34673,7 @@ Tornvæverens	Towrnwæwerens
 Tornvævet	Towrnwæwet
 Tornyster	Towrnyster
 Tornæderghoul	Towrnæderghoul
+Tornæderghul	Towrnæderghul
 Toron	Toron
 Torq	Torq
 Torren	Torren
@@ -34947,17 +34966,32 @@ Trolddomsvæverens	Trolddomswæwerens
 Trolddomsæder	Trolddomseer
 Trolddræbersalen	Trolddræbersalen
 Trolde	Trålde
+Troldeamulet	Troldeamulet
 Troldebane	Troldebane
+Troldebanebenklæder	Troldebanebenkleer
 Troldebanes	Troldebanes
 Troldebeskytter	Troldebeskytter
 Troldeblodeliksir	Troldeblodeliksir
+Troldeblodelixir	Troldeblodelixir
 Troldeblodseliksir	Tråldeblåwseliksir
+Troldedomsild	Troldedomsild
 Troldeglans	Tråldeglans
+Troldehoved	Troldehu
 Troldehugtand	Troldehugtaj
+Troldehærdemiddel	Troldehærdemiddel
+Troldejæger	Troldejæjer
 Troldekrigsbælte	Troldekrigsbælte
+Troldekvindelig	Troldekwijeli
+Troldelegende	Troldeleji
+Troldemandlig	Troldemajli
 Troldemaske	Troldemaske
+Troldemojo	Troldemojo
 Trolden	Trolden
+Troldenes	Troldenes
+Troldens	Troldens
 Troldeskindstaske	Tråldeskejstaske
+Troldeskriftrulle	Troldeskriftrulle
+Troldesved	Troldeswe
 Troldeunge	Troldeunge
 Troldkvinde	Troldkwej
 Troldmand	Trålmaj
@@ -34982,6 +35016,7 @@ Troldmandsvævet	Troldmajswæwet
 Troldmandsvævkåbe	Troldmajswæwkåbe
 Troldmandsvævturban	Troldmajswæwturban
 Troldmænd	Trålmæj
+Trolds	Trolds
 Troldsk	Tråldsk
 Troll	Troll
 Trollamulet	Trollamulet
@@ -39951,6 +39986,7 @@ bHvisk	bHvisk
 bHvor	bHvor
 bHvordan	bHvordan
 bHvorfor	bHvorfor
+bHærkongen	bHærkongen
 bHøjelverne	bHøjelverne
 bI	bI
 bIldherren	bIldherren
@@ -39972,6 +40008,7 @@ bKlaven	bKlaven
 bKom	bKom
 bKort	bKort
 bKreeg	bKreeg
+bKrigsherren	bKrigsherren
 bKrigshøvdingen	bKrigshøvdingen
 bKrigsindsatsen	bKrigsindsatsen
 bKroppen	bKroppen
@@ -45639,6 +45676,8 @@ ghoul	ghoul
 ghoulrådne	ghoulrådne
 ghouls	ghouls
 ghul	ghuwl
+ghuler	ghuwler
+ghulrådne	ghulrådne
 gide	jid
 gider	jider
 gift	jift
@@ -47378,6 +47417,9 @@ hærger	hærjer
 hærgere	hærjere
 hærges	hærjes
 hærget	hærjet
+hærkonge	hærkong
+hærkongen	hærkongen
+hærkongens	hærkongens
 hærs	hærs
 hæs	hæs
 hæslige	hæsli
@@ -48696,6 +48738,7 @@ kjole	kjul
 kjolen	kjulen
 kl	kl
 klage	klaje
+klagekvinde	klajekwej
 klageprocessen	klajeprocessi
 klager	klajer
 klakkede	klak

@@ -1,8 +1,8 @@
 local _, ns = ...
 
 -- What NPCs say: the line and the speaker's name in the chat window, the line in the chat bubble over the NPC, and the
--- greeting in the gossip window. Lines without a translation are counted in ForeverDanskDB.missingSpeech, so the lines
--- players actually hear can be translated first.
+-- greeting in the gossip window. With "/fdansk debug" on, lines without a translation are counted in
+-- ForeverDanskDB.missingSpeech, so the lines players actually hear can be translated first.
 local SPEECH = ns.SPEECH or {}
 local MISSING_LIMIT = 1000
 local EVENTS = {
@@ -29,7 +29,7 @@ end
 
 local function record(text, author)
   local db = ForeverDanskDB
-  if not db then return end
+  if not db or not ns.debug then return end
   db.missingSpeech = db.missingSpeech or {}
   local entry = db.missingSpeech[text]
   if entry then

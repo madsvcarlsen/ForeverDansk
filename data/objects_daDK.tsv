@@ -231,7 +231,7 @@ name	Arathi Basin Pumpkin	Arathibækkenet Græskar	madsvcarlsen
 name	Arathi Basin Pumpkin Patch	Arathibækkenet Græskarplads	madsvcarlsen
 name	Arathi Cannon Fire	Arathi-kanonild	claude-haiku-5-5
 name	Arathi Highlands	Arathi-højlandet	claude-haiku-5-5
-name	Arathor and the Troll Wars	Arathor og Trollekrigene	claude-haiku-5-5
+name	Arathor and the Troll Wars	Arathor og Troldekrigene	madsvcarlsen
 name	Arcane Aura	Arkan Aura	claude-haiku-5-5
 name	Arcane Focusing Crystal	Arkan Fokuseringskrystal	claude-haiku-5-5
 name	Arcane Forge	Arkan Smedje	claude-haiku-5-5
@@ -1503,7 +1503,7 @@ name	Grom's Forsaken Tribute	Groms Forladte Hyldest	claude-haiku-5-5
 name	Grom's Monument	Groms Monument	claude-haiku-5-5
 name	Grom's Orc Tribute	Groms Orkhyldest	claude-haiku-5-5
 name	Grom's Tauren Tribute	Groms Taurenhyldest	claude-haiku-5-5
-name	Grom's Troll Tribute	Groms Trollhyldest	claude-haiku-5-5
+name	Grom's Troll Tribute	Groms Troldehyldest	madsvcarlsen
 name	Gromsblood	Gromsblod	claude-haiku-5-5
 name	Grove of the Ancients	De Uraldes Lund	madsvcarlsen
 name	Grown Mushroom	Opvokset Svamp	claude-haiku-5-5
@@ -2864,7 +2864,7 @@ name	Simon Game Aura Yellow Large	Simon-spilaura Gul Stor	claude-haiku-5-5
 name	Simply Enchanting	Simpel Fortryllelse	claude-haiku-5-5
 name	Sin'dorei Tome of Summoning	Sin'dorei-Foliant om Hidkaldelse	madsvcarlsen
 name	Singed Letter	Svedet Brev	madsvcarlsen
-name	Sir Howard Armstrong	Sir Howard Armstrong	claude-haiku-5-5
+name	Sir Howard Armstrong	Hr. Howard Armstrong	madsvcarlsen
 name	Sisters Sorcerous	Trolddomssøstrene	claude-haiku-5-5
 name	Sitting Skeleton 04	Siddende Skelet 04	claude-haiku-5-5
 name	Sixth Mosh'aru Tablet	Sjette Mosh'aru-tavle	claude-haiku-5-5
@@ -3442,19 +3442,19 @@ name	Trelane's Lockbox	Trelanes Låsekasse	claude-haiku-5-5
 name	Tremayne Family Blacksmithing Techniques	Tremayne-familiens Smedeteknikker	claude-haiku-5-5
 name	Trias' Cheese	Trias' Ost	claude-haiku-5-5
 name	Tribal Fire	Stammeild	claude-haiku-5-5
-name	Troll Bonfire	Trollebål	claude-haiku-5-5
-name	Troll Cage	Trollebur	claude-haiku-5-5
-name	Troll Chest	Trollekiste	claude-haiku-5-5
-name	Troll Drum Sound Object	Trolletrommelydobjekt	claude-haiku-5-5
-name	Troll Hero Air Portal	Trollehelt Luftportal	claude-haiku-5-5
-name	Troll Hero Fire Portal	Trollehelt Ildportal	claude-haiku-5-5
-name	Troll Hero Lightning	Trollehelt Lyn	claude-haiku-5-5
-name	Troll Hero Portal Sound	Trollehelt Portallyd	claude-haiku-5-5
-name	Troll Hero Portrait	Trollehelt Portræt	claude-haiku-5-5
-name	Troll Mask	Trollemaske	claude-haiku-5-5
-name	Troll Remains	Trollelevninger	claude-haiku-5-5
-name	Troll Skeleton	Trollskelet	claude-haiku-5-5
-name	Troll Skull Pile	Trollekraniebunke	claude-haiku-5-5
+name	Troll Bonfire	Troldebål	madsvcarlsen
+name	Troll Cage	Troldebur	madsvcarlsen
+name	Troll Chest	Troldekiste	madsvcarlsen
+name	Troll Drum Sound Object	Troldetrommelydobjekt	madsvcarlsen
+name	Troll Hero Air Portal	Troldehelt Luftportal	madsvcarlsen
+name	Troll Hero Fire Portal	Troldehelt Ildportal	madsvcarlsen
+name	Troll Hero Lightning	Troldehelt Lyn	madsvcarlsen
+name	Troll Hero Portal Sound	Troldehelt Portallyd	madsvcarlsen
+name	Troll Hero Portrait	Troldehelt Portræt	madsvcarlsen
+name	Troll Mask	Troldemaske	madsvcarlsen
+name	Troll Remains	Troldelevninger	madsvcarlsen
+name	Troll Skeleton	Troldeskelet	madsvcarlsen
+name	Troll Skull Pile	Troldekraniebunke	madsvcarlsen
 name	Trollbane Conquests	Troldebanes Erobringer	madsvcarlsen
 name	Trollbane's Tomb	Troldebanes Gravkammer	madsvcarlsen
 name	Truesilver Deposit	Sandsølvaflejring	claude-haiku-5-5

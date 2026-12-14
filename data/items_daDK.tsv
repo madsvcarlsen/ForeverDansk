@@ -3048,7 +3048,7 @@
 4/2	Beastmaster's Girdle	Bæstmesterens Bælte	claude-haiku-5-5
 2/19	Branding Rod	Brandmærkestav	claude-haiku-5-5
 4/6	Ward of the Vale	Dalens Skjold	claude-haiku-5-5
-4/1	Banshee Armor	Banshee-rustning	claude-haiku-5-5
+4/1	Banshee Armor	Klagekvinde-rustning	madsvcarlsen
 2/0	Defender Axe	Forsvarerøkse	claude-haiku-5-5
 9/4	Plans: Iridescent Hammer	Smedeplan: Irisserende Hammer	claude-haiku-5-5
 9/4	Plans: Silvered Bronze Breastplate	Smedeplan: Forsølvet Bronzebrystplade	claude-haiku-5-5
@@ -3918,7 +3918,7 @@
 12/0	Skullsplitter Coin	Kraniekløver-mønt	madsvcarlsen
 12/0	Bloodscalp Coin	Blodskalp-mønt	madsvcarlsen
 15/0	Brownell's Blue Striped Racer	Brownells Blåstribede Racer	claude-haiku-5-5
-15/0	Pale Ghoulfish	Blegt Ghoulfisk	claude-haiku-5-5
+15/0	Pale Ghoulfish	Blegt Ghulfisk	madsvcarlsen
 15/0	Keefer's Angelfish	Kifers Engelfisk	madsvcarlsen
 15/0	Dezian Queenfish	Dezian Dronningfisk	claude-haiku-5-5
 12/0	Punctured Voodoo Doll	Punkteret Voodoodukke	claude-haiku-5-5
@@ -4908,10 +4908,10 @@
 12/0	Furlbrow's Deed	Rynkebryns Skøde	madsvcarlsen
 12/0	Krazek's Fixed Pot	Krazeks Reparerede Gryde	claude-haiku-5-5
 12/0	Grelin Whitebeard's Journal	Grelin Whitebeards Dagbog	claude-haiku-5-5
-12/0	The First Troll Legend	Den Første Trolllegende	claude-haiku-5-5
-12/0	The Second Troll Legend	Den Anden Trolllegende	claude-haiku-5-5
-12/0	The Third Troll Legend	Den Tredje Trolllegende	claude-haiku-5-5
-12/0	The Fourth Troll Legend	Den Fjerde Trolllegende	claude-haiku-5-5
+12/0	The First Troll Legend	Den Første Troldelegende	madsvcarlsen
+12/0	The Second Troll Legend	Den Anden Troldelegende	madsvcarlsen
+12/0	The Third Troll Legend	Den Tredje Troldelegende	madsvcarlsen
+12/0	The Fourth Troll Legend	Den Fjerde Troldelegende	madsvcarlsen
 2/0	Anvilmar Hand Axe	Anvilmar-håndøkse	claude-haiku-5-5
 2/4	Anvilmar Hammer	Anvilmar-hammer	claude-haiku-5-5
 4/0	Thug Shirt	Rabautskjorte	claude-haiku-5-5
@@ -5253,7 +5253,7 @@
 12/0	Bloodstone Pendant	Blodstensvedhæng	claude-haiku-5-5
 12/0	Rune of Opening	Åbningsrune	claude-haiku-5-5
 9/6	Recipe: Elixir of Lesser Fortitude	Opskrift: Let Standhaftighedseliksir	madsvcarlsen
-9/6	Recipe: Troll's Blood Elixir	Opskrift: Trolleblodseliksir	claude-haiku-5-5
+9/6	Recipe: Troll's Blood Elixir	Opskrift: Troldeblodseliksir	madsvcarlsen
 4/1	Adept's Cloak	Adeptens Kappe	claude-haiku-5-5
 4/1	Sturdy Cloth Trousers	Solide Stofbukser	claude-haiku-5-5
 12/0	Shadowmaw Claw	Skyggegab-klo	madsvcarlsen
@@ -6240,7 +6240,7 @@
 12/0	Spool of Light Chartreuse Silk Thread	Spole med Lyst Chartreuse Silketråd	claude-haiku-5-5
 12/0	Gahz'ridian Ornament	Gahz'ridian-ornament	claude-haiku-5-5
 0/8	Executioner's Key	Bødlens Nøgle	claude-haiku-5-5
-12/0	Warchief's Orders	Krigshøvdingens Ordrer	claude-haiku-5-5
+12/0	Warchief's Orders	Hærkongens Ordrer	madsvcarlsen
 12/0	Wastewander Water Pouch	Ødevandrerens Vandpung	claude-haiku-5-5
 15/0	Gadgetzan Water Co. Care Package	Gadgetzan Water Co.-forsyningspakke	madsvcarlsen
 15/2	Cat Carrier (Bombay)	Kattetransportkurv (Bombay)	claude-haiku-5-5
@@ -6305,7 +6305,7 @@
 12/0	Imbel Essence	Imbel-essens	claude-haiku-5-5
 12/0	Samha Essence	Samha-essens	claude-haiku-5-5
 12/0	Byltan Essence	Byltan-essens	claude-haiku-5-5
-15/0	Troll Tribal Necklace	Troll-stammehalskæde	claude-haiku-5-5
+15/0	Troll Tribal Necklace	Trold-stammehalskæde	madsvcarlsen
 12/0	Troyas' Stave	Troyas' Stav	claude-haiku-5-5
 12/0	Woodpaw Battle Plans	Skovpote-slagplaner	claude-haiku-5-5
 12/0	Cuergo's Key	Cuergos Nøgle	claude-haiku-5-5
@@ -6364,7 +6364,7 @@
 12/0	Nekrum's Medallion	Nekrums Medaljon	claude-haiku-5-5
 12/0	Hexx's Key	Hexx' Nøgle	claude-haiku-5-5
 12/0	A Carefully-packed Crate	En Omhyggeligt Pakket Kasse	claude-haiku-5-5
-12/0	Troll Temper	Trollhærdemiddel	madsvcarlsen
+12/0	Troll Temper	Troldehærdemiddel	madsvcarlsen
 12/0	Edana's Dark Heart	Edanas Mørke Hjerte	claude-haiku-5-5
 15/0	Internal Warrior Equipment Kit L25	Intern Krigerudrustningssæt L25	claude-haiku-5-5
 12/0	Horn of Hatetalon	Hatetalons Horn	claude-haiku-5-5
@@ -6845,7 +6845,7 @@
 12/0	Shardtooth Meat	Splintertandkød	claude-haiku-5-5
 12/0	Chillwind Meat	Kuldevind-kød	madsvcarlsen
 12/0	Temporal Displacer	Tidsforskyder	claude-haiku-5-5
-12/0	Head of Rend Blackhand	Rend Blackhands Hoved	claude-haiku-5-5
+12/0	Head of Rend Blackhand	Rend Sorthånds Hoved	madsvcarlsen
 12/0	Andorhal Watch	Andorhal-ur	claude-haiku-5-5
 12/0	Cleansed Infernal Orb	Renset Infernalkugle	claude-haiku-5-5
 12/0	Infus Emerald	Infus-smaragd	claude-haiku-5-5
@@ -7206,7 +7206,7 @@
 12/0	Thazz'ril's Pick	Thazz'rils Hakke	claude-haiku-5-5
 12/0	Samuel's Remains	Samuels Levninger	claude-haiku-5-5
 12/0	Resonite Crystal	Resonitkrystal	claude-haiku-5-5
-12/0	Troll Charm	Trollamulet	claude-haiku-5-5
+12/0	Troll Charm	Troldeamulet	madsvcarlsen
 12/0	Enchanted Resonite Crystal	Fortryllet Resonitkrystal	claude-haiku-5-5
 12/0	Shredder Operating Manual - Chapter 1	Betjeningsvejledning til Shredder - Kapitel 1	claude-haiku-5-5
 12/0	Shredder Operating Manual - Chapter 2	Betjeningsvejledning til Shredder - Kapitel 2	claude-haiku-5-5
@@ -7566,7 +7566,7 @@
 9/6	Recipe: Mageblood Elixir	Opskrift: Magiblodeliksir	claude-haiku-5-5
 9/6	Recipe: Greater Dreamless Sleep	Opskrift: Kraftig Drømmeløs Søvn	madsvcarlsen
 9/6	Recipe: Living Action Potion	Opskrift: Levende Handlingsdrik	claude-haiku-5-5
-9/6	Recipe: Major Troll's Blood Elixir	Opskrift: Mægtig Trollblodseliksir	claude-haiku-5-5
+9/6	Recipe: Major Troll's Blood Elixir	Opskrift: Mægtig Troldeblodseliksir	madsvcarlsen
 15/0	Perfect Courser Antler	Perfekt Gangergevir	madsvcarlsen
 12/0	Angerclaw Grizzly Hide	Arrigklo-grizzlyskind	claude-haiku-5-5
 15/0	Tooth of Morphaz	Morfaz' Tand	madsvcarlsen
@@ -8052,7 +8052,7 @@
 13/0	Agamand Relic Coffer Key	Agamand-relikkistenøgle	claude-haiku-5-5
 13/0	Shipwreck Cache Key	Skibsvragsdepotnøgle	claude-haiku-5-5
 15/0	Pristine Trogg Heart	Makelløst Trogg-hjerte	claude-haiku-5-5
-15/0	Severed Troll Head	Afhugget Trollhoved	claude-haiku-5-5
+15/0	Severed Troll Head	Afhugget Troldehoved	madsvcarlsen
 15/0	Severed Wendigo Paw	Afhugget Wendigopote	claude-haiku-5-5
 15/0	Severed Owl Head	Afhugget Uglehoved	claude-haiku-5-5
 15/0	Severed Tiger Head	Afhugget Tigerhoved	claude-haiku-5-5
@@ -8989,7 +8989,7 @@
 15/0	Broken Tooth	Ødelagt Tand	claude-haiku-5-5
 15/0	Buzzard Talon	Bussardklo	claude-haiku-5-5
 15/0	Snapped Spider Limb	Knækket Edderkoppelem	claude-haiku-5-5
-15/0	Troll Sweat	Trollesved	claude-haiku-5-5
+15/0	Troll Sweat	Troldesved	madsvcarlsen
 15/0	Broken Electro-lantern	Ødelagt Elektrolanterne	claude-haiku-5-5
 15/0	Bristly Whisker	Børstet Værhår	claude-haiku-5-5
 15/0	Retractable Claw	Indtrækkelig Klo	claude-haiku-5-5
@@ -10528,8 +10528,8 @@
 15/0	Arathi Echo	Arathi-ekko	claude-haiku-5-5
 15/0	Theramore Echo	Teramor-ekko	madsvcarlsen
 15/0	Captain Aransas' Reward	Kaptajn Aransas' Belønning	claude-haiku-5-5
-0/8	Mysterious Troll Scroll	Mystisk Trollskriftrulle	claude-haiku-5-5
-0/8	Deciphered Troll Scroll	Tydet Trollskriftrulle	claude-haiku-5-5
+0/8	Mysterious Troll Scroll	Mystisk Troldeskriftrulle	madsvcarlsen
+0/8	Deciphered Troll Scroll	Tydet Troldeskriftrulle	madsvcarlsen
 12/0	Talisman of Kazdor	Kazdors Talisman	claude-haiku-5-5
 12/0	Modified Talisman	Modificeret Talisman	claude-haiku-5-5
 12/0	Kajind's Blade	Kajinds Klinge	claude-haiku-5-5
@@ -11462,7 +11462,7 @@
 12/0	Empty Powder Keg	Tomt Pulverfad	claude-haiku-5-5
 12/0	Trogg's Lucky Rock	Troggs Heldige Sten	claude-haiku-5-5
 12/0	Leopard's Head	Leopardens Hoved	claude-haiku-5-5
-12/0	Troll's Pendant	Trollens Vedhæng	claude-haiku-5-5
+12/0	Troll's Pendant	Troldens Vedhæng	madsvcarlsen
 12/0	Whispering Horror Residue	Rest af Hviskende Rædsel	madsvcarlsen
 12/0	Dull Storm Orb	Sløv Stormkugle	claude-haiku-5-5
 4/1	Warped Cloak	Forvredet Kappe	claude-haiku-5-5
@@ -17611,7 +17611,7 @@ server	Gutwrencher	Gutwrencher	claude-haiku-5-5
 server	Circlet of the Order	Pandebånd af Ordenen	claude-haiku-5-5
 server	Pale Skinner	Bleg Flåer	claude-haiku-5-5
 server	Scythe Axe	Leøkse	claude-haiku-5-5
-server	Warchief's Girdle	Krigshøvdingens Bælte	claude-haiku-5-5
+server	Warchief's Girdle	Hærkongens Bælte	madsvcarlsen
 server	Webwing Cloak	Spindevingekappe	madsvcarlsen
 server	Wyvern Tailspike	Wyvernhalepigg	claude-haiku-5-5
 server	Ruffled Chaplet	Rufset Krans	claude-haiku-5-5
@@ -18046,7 +18046,7 @@ server	Dog Training Gloves	Hundetræningshandsker	claude-haiku-5-5
 server	Windweaver Staff	Vindvæverstav	claude-haiku-5-5
 server	Ruthless Shiv	Ubarmhjertig Dolk	claude-haiku-5-5
 server	Archon Chestpiece	Arkonens Brystplade	claude-haiku-5-5
-server	Warchief Kilt	Krigshøvdingens Kilt	claude-haiku-5-5
+server	Warchief Kilt	Hærkongens Kilt	madsvcarlsen
 server	Steelclaw Reaver	Stålkloplyndrer	claude-haiku-5-5
 server	Headsplitter	Hovedkløver	claude-haiku-5-5
 server	Resplendent Guardian	Strålende Vogter	claude-haiku-5-5
@@ -19193,7 +19193,7 @@ server	Magician's Mantle	Magikerens Kappe	claude-haiku-5-5
 server	Drakewing Bands	Dragevingebånd	claude-haiku-5-5
 server	Staff of Hale Magefire	Hale Magefires Stav	claude-haiku-5-5
 server	Maiden's Circle	Jomfruens Kreds	claude-haiku-5-5
-server	Lady Alizabeth's Pendant	Lady Alizabeths Vedhæng	claude-haiku-5-5
+server	Lady Alizabeth's Pendant	Frue Alizabeths Vedhæng	madsvcarlsen
 server	Lord Alexander's Battle Axe	Herre Alexanders Slagøkse	madsvcarlsen
 server	Torch of Austen	Austens Fakkel	claude-haiku-5-5
 server	Amy's Blanket	Amys Tæppe	claude-haiku-5-5
@@ -19296,7 +19296,7 @@ server	Wolffear Harness	Ulvefrygtseletøj	claude-haiku-5-5
 server	Sandals of the Insurgent	Oprørerens Sandaler	claude-haiku-5-5
 server	Winged Helm	Vinget Hjelm	claude-haiku-5-5
 server	Feathermoon Headdress	Fjermånehovedbeklædning	claude-haiku-5-5
-server	Troll's Bane Leggings	Trollebanebenklæder	claude-haiku-5-5
+server	Troll's Bane Leggings	Troldebanebenklæder	madsvcarlsen
 server	Sheepshear Mantle	Fåreklippermantel	claude-haiku-5-5
 server	Spaulders of the Unseen	De Usynliges Skulderstykker	claude-haiku-5-5
 server	Ogron's Sash	Ogrons Skærf	claude-haiku-5-5
@@ -19433,7 +19433,7 @@ server	Handcrafted Mastersmith Leggings	Håndlavede Mestersmedbenklæder	claude-
 server	Handcrafted Mastersmith Girdle	Håndlavede Mestersmedbælte	claude-haiku-5-5
 server	Runeblade of Baron Rivendare	Baron Rivendares Runeklinge	claude-haiku-5-5
 server	Eye of Arachnida	Arachnidas Øje	claude-haiku-5-5
-server	Wail of the Banshee	Banshees Klagen	claude-haiku-5-5
+server	Wail of the Banshee	Klagekvinder Klagen	madsvcarlsen
 server	Ramstein's Lightning Bolts	Ramsteins Lynbolte	claude-haiku-5-5
 server	Skull of Burning Shadows	Brændende Skyggers Kranie	claude-haiku-5-5
 server	Darkbind Fingers	Mørkebindingsfingre	claude-haiku-5-5
@@ -19445,11 +19445,11 @@ server	Fangdrip Runners	Hugtanddrypløbesko	claude-haiku-5-5
 server	Crypt Stalker Leggings	Kryptsnigjægerbenklæder	madsvcarlsen
 server	Darkspinner Claws	Mørkespinderklør	claude-haiku-5-5
 server	Acid-etched Pauldrons	Syreætsede Skulderstykker	claude-haiku-5-5
-server	Banshee Finger	Bansheefinger	claude-haiku-5-5
+server	Banshee Finger	Klagekvindefinger	madsvcarlsen
 server	Coldtouch Phantom Wraps	Koldberørt Fantomsvøb	claude-haiku-5-5
 server	Chillhide Bracers	Kuldehud-Armskinner	claude-haiku-5-5
 server	Windshrieker Pauldrons	Vindskriger-Skulderstykker	claude-haiku-5-5
-server	Banshee's Touch	Banshees Berøring	claude-haiku-5-5
+server	Banshee's Touch	Klagekvinder Berøring	madsvcarlsen
 server	Spectral Essence	Spektral Essens	claude-haiku-5-5
 server	Headmaster's Charge	Rektorens Ladning	claude-haiku-5-5
 server	Bonecreeper Stylus	Knoglekravlerstilus	claude-haiku-5-5
@@ -22195,7 +22195,7 @@ server	Dragonblood Greatsword	Drageblods Storsværd	claude-haiku-5-5
 server	Heart of Smoldar	Smoldars Hjerte	claude-haiku-5-5
 server	Blackheart's Vest	Sortehjertes Vest	claude-haiku-5-5
 server	Unbreakable Golem Grips	Uknækkelige Golemgreb	claude-haiku-5-5
-server	Shen'dorei Wisp	Shen'dorei Lygtemand	claude-haiku-5-5
+server	Shen'dorei Wisp	Shen'dorei Irrlys	claude-haiku-5-5
 server	Narassin's Tome	Narassins Foliant	claude-haiku-5-5
 server	Azsharan Key	Azsharansk Nøgle	claude-haiku-5-5
 server	Tears of Anguish	Angstens Tårer	claude-haiku-5-5

@@ -1223,7 +1223,7 @@ desc	Your finished Divination Scryer and Blessed Arcanite Barding are inside the
 desc	Keep away from Thorium Brotherhood.	Hold dig væk fra Thoriumbroderskabet.	claude-haiku-5-5
 desc	Teaches you how to craft Barbaric Bracers.	Lærer dig at fremstille barbariske armskinner.	claude-haiku-5-5
 desc	This is one big pillow.	Dette er én stor pude.	claude-haiku-5-5
-desc	A letter of command from Rend Blackhand.	Et befalingsbrev fra Rend Blackhand.	claude-haiku-5-5
+desc	A letter of command from Rend Blackhand.	Et befalingsbrev fra Rend Sorthånd.	madsvcarlsen
 desc	The head of Nefarian: Brood of Deathwing.	Nefarians hoved: Dødsvinges afkom.	madsvcarlsen
 desc	Limited Edition	Begrænset udgave	claude-haiku-5-5
 desc	Teaches you how to make a Snake Burst Firework.	Lærer dig at fremstille et Slangeudbrudsfyrværkeri.	claude-haiku-5-5
@@ -1913,7 +1913,7 @@ desc	Cuthbert has imparted Rowan's final blessing upon this instrument. Hopefull
 desc	It smells awful.	Det lugter forfærdeligt.	claude-haiku-5-5
 desc	You feel sick to your stomach when your bare flesh makes contact with this runestone.	Du får det kvalmt i maven, når din nøgne hud rører ved denne runesten.	claude-haiku-5-5
 desc	Weak magic emanates from the scroll. It seems to be pointing you towards something... or someone.	Der udgår svag magi fra rullen. Den synes at pege dig hen mod noget... eller nogen.	claude-haiku-5-5
-desc	Proof of demise of the Warchief of Blackrock Mountain	Bevis for døden af Sortklippe-bjergets krigshøvding	claude-haiku-5-5
+desc	Proof of demise of the Warchief of Blackrock Mountain	Bevis for døden af Sortklippe-bjergets hærkonge	madsvcarlsen
 desc	Teaches you how to make Fiery Plate Gaunlets.	Lærer dig at fremstille flammende pladepanserhandsker.	claude-haiku-5-5
 desc	An unusual mixture that smells foul and emanates a strange power.	En usædvanlig blanding, der lugter ussel og udstråler en mærkelig kraft.	claude-haiku-5-5
 desc	This thing is hot. Like, HOT hot.	Den her ting er hed. Og jeg mener HED hed.	claude-haiku-5-5
@@ -2966,7 +2966,7 @@ desc	This molten heart could fuel a Master Forge.	Dette smeltede hjerte kunne dr
 desc	A small spark of the Titans' power, enough to power an Arcane Forge.	En lille gnist af titanernes kraft, nok til at drive en arkansmedje.	claude-haiku-5-5
 desc	An unstable mote of chaos, just what's needed for an Anarchist's Workbench.	Et ustabilt kaoskorn, netop det en anarkistens værkbænk har brug for.	claude-haiku-5-5
 desc	Harnessed undead spirits used to power Vectus's Sewing Machine.	Tæmmede udøde ånder, der driver Vectus' symaskine.	claude-haiku-5-5
-desc	The bottled screams of a chorus of banshees, sufficient to power the Baroness's mysterious Loom.	Skrigene fra et kor af Banshees, hældt på flasker, nok til at drive Baronessens mystiske væv.	claude-haiku-5-5
+desc	The bottled screams of a chorus of banshees, sufficient to power the Baroness's mysterious Loom.	Skrigene fra et kor af Klagekvinder, hældt på flasker, nok til at drive Baronessens mystiske væv.	madsvcarlsen
 desc	Teaches you how to place a Fishing Rack at a campsite.	Lærer dig at placere et fiskestativ i en lejr.	claude-haiku-5-5
 desc	It's more of a pamphlet than a proper book.	Det er nærmere et hæfte end en rigtig bog.	claude-haiku-5-5
 desc	A refreshing preparation of seasonal fish ready to be used in recipes.	En forfriskende tilberedning af sæsonfisk, klar til brug i opskrifter.	claude-haiku-5-5
