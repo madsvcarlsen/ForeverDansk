@@ -1861,7 +1861,7 @@ name	Stormstout Brewery	Stormstærk-bryggeriet	madsvcarlsen
 name	Stormstout Brewhall	Stormstærk-brygsalen	madsvcarlsen
 name	Stormstout Inn	Stormstærk-kroen	madsvcarlsen
 name	Stormwind Keep	Stormvind Borg	madsvcarlsen
-name	Stormwind Vault	Stormvind-hvælvingen	claude-haiku-5-5
+name	Stormwind Vault	Stormvinds Skatkammer	madsvcarlsen
 name	Strahnbrad	Strahnbrad	claude-haiku-5-5
 name	Stratholme	Stratholme	claude-haiku-5-5
 name	Summoners' Tomb	Hidkaldernes Grav	madsvcarlsen
@@ -2299,7 +2299,7 @@ name	Valormok	Valormok	claude-haiku-5-5
 name	Vault of Aggramar	Aggramars Hvælving	claude-haiku-5-5
 name	Vault of Chains	Kædernes Hvælving	claude-haiku-5-5
 name	Vault of Ice	Isens Hvælving	claude-haiku-5-5
-name	Vault of Ironforge	Jernsmedje-hvælvingen	claude-haiku-5-5
+name	Vault of Ironforge	Jernsmedjes Skatkammer	madsvcarlsen
 name	Vault of Law	Lovens Hvælving	claude-haiku-5-5
 name	Vault of Memory	Erindringens Hvælving	claude-haiku-5-5
 name	Vault of Mirrors	Spejlenes Hvælving	claude-haiku-5-5
@@ -2361,7 +2361,7 @@ name	Xavian	Xavian	claude-haiku-5-5
 name	Xibala Caverns	Xibala-hulerne	claude-haiku-5-5
 name	Xylem's Tower	Xylems Tårn	madsvcarlsen
 name	Ymiron's Seat	Ymirons Sæde	claude-haiku-5-5
-name	Zaetar's Grave	Zaetars Grav	claude-haiku-5-5
+name	Zaetar's Grave	Zætars Grav	madsvcarlsen
 name	Zandalari Flagship	Zandalari-flagskibet	claude-haiku-5-5
 name	Zanj'ir Keep	Zanj'ir Borg	madsvcarlsen
 name	Zul'Farrak	Zul'Farrak	claude-haiku-5-5

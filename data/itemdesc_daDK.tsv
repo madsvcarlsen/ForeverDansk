@@ -124,7 +124,7 @@ desc	A big quiver	En stor kogger.	claude-haiku-5-5
 desc	Moon over the Vale	Månen over Dalen.	claude-haiku-5-5
 desc	Gri'lek the Wanderer	Gri'lek Vandreren.	madsvcarlsen
 desc	Fall of Gurubashi	Gurubashis fald.	madsvcarlsen
-desc	The Emperor's Tomb	Imperatorens grav.	madsvcarlsen
+desc	The Emperor's Tomb	Kejserens Grav.	madsvcarlsen
 desc	Sarah Ladimore's ring.	Sara Ladimores ring.	claude-haiku-5-5
 desc	Engraved with the words 'For years of service: -EVC.'	Indgraveret med ordene 'For års tjeneste: -EVC.'	claude-haiku-5-5
 desc	A crate of miscellaneous supplies addressed to Private Thorsen.	En kasse med diverse forsyninger adresseret til Menig Thorsen.	claude-haiku-5-5
@@ -349,7 +349,7 @@ desc	Teaches you how to make a Craftsman's Monocle.	Lærer dig at fremstille et 
 desc	Teaches you how to make a Goblin Land Mine.	Lærer dig at fremstille en Goblinlandmine.	claude-haiku-5-5
 desc	Teaches you how to make a Large Seaforium Charge.	Lærer dig at fremstille en Stor Seaforium-ladning.	claude-haiku-5-5
 desc	My dear Sara...	Min kære Sara...	claude-haiku-5-5
-desc	The legendary blade of Ignaeus Trollbane.	Ignaeus Trollbanes legendariske klinge.	claude-haiku-5-5
+desc	The legendary blade of Ignaeus Trollbane.	Ignaeus Troldebanes legendariske klinge.	madsvcarlsen
 desc	To My Honorable King	Til min ærede konge	claude-haiku-5-5
 desc	Teaches you how to craft Minor Discolored Healing Potion.	Lærer dig at fremstille en Ringe Misfarvet Helbredende Drik.	claude-haiku-5-5
 desc	Teaches you how to cook a Barbecued Buzzard Wing.	Lærer dig at tilberede en Grillet Gribvinge.	madsvcarlsen
@@ -762,7 +762,7 @@ desc	Teaches you how to permanently enchant a bracer to give +7 Defense.	Lærer 
 desc	Teaches you how to permanently enchant a shield to grant 8 frost resistance.	Lærer dig at fortrylle et skjold permanent, så det giver 8 i Frostmodstand.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a bracer to give +7 Stamina.	Lærer dig at fortrylle armskinner permanent, så de giver +7 i Udholdenhed.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant gloves to give a minor bonus to riding speed.	Lærer dig at fortrylle handsker permanent, så de giver en mindre bonus til ridefart.	claude-haiku-5-5
-desc	The fiery essence of Bael'Gar wrapped tightly inside black dragonflight molt.	Bael'Gars brændende essens er stramt viklet ind i sort drageham.	madsvcarlsen
+desc	The fiery essence of Bael'Gar wrapped tightly inside black dragonflight molt.	Bæl'Gars brændende essens er stramt viklet ind i sort drageham.	madsvcarlsen
 desc	The dark, pale skin feels like clay.	Den mørke, blege hud føles som ler.	claude-haiku-5-5
 desc	Unbreakable bindings.	Ubrydelige bånd.	claude-haiku-5-5
 desc	Bears the Seal of Stormwind	Bærer Stormvinds segl.	claude-haiku-5-5
@@ -771,7 +771,7 @@ desc	-Golem Lord Argelmach	-Golemlord Argelmach	claude-haiku-5-5
 desc	This device helps identify corrupted elements of nature.	Denne indretning hjælper med at identificere fordærvede naturelementer.	claude-haiku-5-5
 desc	This druidic brew is used to cleanse corrupted plants.	Denne druidiske brygning bruges til at rense fordærvede planter.	claude-haiku-5-5
 desc	Use on Grol, Sevine, and Allistarj to break Razelikh's Ward.	Brug på Grol, Sevine og Allistarj for at bryde Razelikhs barriere.	claude-haiku-5-5
-desc	Used to collect the fiery essence of Bael'Gar.	Bruges til at indsamle den brændende essens fra Bael'Gar.	claude-haiku-5-5
+desc	Used to collect the fiery essence of Bael'Gar.	Bruges til at indsamle den brændende essens fra Bæl'Gar.	madsvcarlsen
 desc	Teaches you how to make a Dark Iron Pulverizer.	Lærer dig at fremstille en Mørkjernspulveriser.	claude-haiku-5-5
 desc	Teaches you how to make a Dark Iron Sunderer.	Lærer dig at fremstille en Mørkjernsrevner.	claude-haiku-5-5
 desc	Teaches you how to make Dark Iron Plate.	Lærer dig at fremstille Mørkjernsplade.	claude-haiku-5-5
@@ -977,11 +977,11 @@ desc	Teaches you how to sew a Mooncloth Circlet.	Lærer dig at sy et Månestofdi
 desc	Teaches you how to sew a Bottomless Bag.	Lærer dig at sy en Bundløs Taske.	claude-haiku-5-5
 desc	Teaches you how to sew Gloves of Spell Mastery.	Lærer dig at sy Trolddomsmestringshandsker.	claude-haiku-5-5
 desc	Teaches you how to sew Truefaith Vestments.	Lærer dig at sy Ægte Trosornat.	claude-haiku-5-5
-desc	Teaches you how to sew a Robe of the Archmage.	Lærer dig at sy Ærkemagerens Kjortel.	madsvcarlsen
+desc	Teaches you how to sew a Robe of the Archmage.	Lærer dig at sy Ærkemagerens Kåbe.	madsvcarlsen
 desc	Teaches you how to sew a Robe of the Void.	Lærer dig at sy Tomrummets Kjortel.	claude-haiku-5-5
 desc	Teaches you how to purify Felcloth and turn it into Mooncloth.	Lærer dig at rense Fælstof og forvandle det til Månestof.	claude-haiku-5-5
 desc	This small rune marks the bearer as a lieutenant in the Burning Blade.	Denne lille rune markerer bæreren som løjtnant i Brændende Klinge.	claude-haiku-5-5
-desc	Engraved: To my dear boy, Taelan. With Love, Father.	Indgraveret: Til min kære dreng, Taelan. Med kærlighed, Far.	claude-haiku-5-5
+desc	Engraved: To my dear boy, Taelan. With Love, Father.	Indgraveret: Til min kære dreng, Tælan. Med kærlighed, Far.	madsvcarlsen
 desc	Order of the Silver Hand	Sølvhåndens Orden	claude-haiku-5-5
 desc	Teaches you how to sew a Bright Yellow Shirt.	Lærer dig at sy en Skarpgul Skjorte.	claude-haiku-5-5
 desc	Teaches you how to sew an Enchanter's Cowl.	Lærer dig at sy Fortryllerens Hætte.	claude-haiku-5-5
@@ -1172,7 +1172,7 @@ desc	-By Drek'Thar	-Af Drek'Thar	claude-haiku-5-5
 desc	Fact or Carefully Planned Out Farce Perpetrated By My Brother -By Illidan	Fakta eller en omhyggeligt planlagt farce begået af min bror -Af Illidan	claude-haiku-5-5
 desc	Someone really loves to fish.	Nogen elsker virkelig at fiske.	claude-haiku-5-5
 desc	Several pages are blank.	Flere sider er tomme.	claude-haiku-5-5
-desc	Teaches you how to sew a Belt of the Archmage.	Lærer dig at sy et Ærkemagikerbælte.	claude-haiku-5-5
+desc	Teaches you how to sew a Belt of the Archmage.	Lærer dig at sy Ærkemagerens Bælte.	madsvcarlsen
 desc	Teaches you how to sew Felcloth Gloves.	Lærer dig at sy Fælstofhandsker.	claude-haiku-5-5
 desc	Teaches you how to sew Inferno Gloves.	Lærer dig at sy Infernohandsker.	claude-haiku-5-5
 desc	Teaches you how to sew Mooncloth Gloves.	Lærer dig at sy Månestofhandsker.	claude-haiku-5-5
@@ -1193,7 +1193,7 @@ desc	Teaches you how to make a Sulfuron Hammer.	Lærer dig at fremstille en Sulf
 desc	Bound in Dark Iron Wiring	Bundet med Mørkjern-tråd	claude-haiku-5-5
 desc	Teaches Arcane Brilliance (Rank 1).	Lærer Arkan Brillans (rang 1).	claude-haiku-5-5
 desc	Be strong Randis, and aspire to be the hero you were meant to be.  -- Lady Jaina Proudmoore	Vær stærk, Randis, og stræb efter at blive den helt, du var bestemt til at være. -- Dame Jaina Stolthede	claude-haiku-5-5
-desc	Heed the spirits, young Grunth.  It is there that true heroes hear their calling.  -- Cairne Bloodhoof	Lyt til åndene, unge Grunth. Det er dér, sande helte hører deres kald. -- Cairne Blodhov	claude-haiku-5-5
+desc	Heed the spirits, young Grunth.  It is there that true heroes hear their calling.  -- Cairne Bloodhoof	Lyt til åndene, unge Grunth. Det er dér, sande helte hører deres kald. -- Kærn Blodhov	madsvcarlsen
 desc	You can see movement when you peer into the Eye.	Du kan se bevægelse, når du kigger ind i Øjet.	claude-haiku-5-5
 desc	Teaches you how to make a Red Firework.	Lærer dig at fremstille et rødt fyrværkeri.	claude-haiku-5-5
 desc	Teaches you how to make a Green Firework.	Lærer dig at fremstille et grønt fyrværkeri.	claude-haiku-5-5
@@ -1282,7 +1282,7 @@ desc	Teaches you how to craft a Molten Belt.	Lærer dig at fremstille et Smeltet
 desc	A silver liquid flows within the impenetrable ebony shell. The item feels pure. It radiates an essence of extreme power.	En sølvfarvet væske flyder inde i den uigennemtrængelige ebenholtsskal. Genstanden føles ren. Den udstråler en essens af ekstrem kraft.	claude-haiku-5-5
 desc	Flawless. Indestructible. You cannot comprehend the craftsmanship involved with the creation of this ring.	Fejlfri. Uforgængelig. Du kan ikke begribe det håndværk, der ligger bag skabelsen af denne ring.	claude-haiku-5-5
 desc	Your fortune awaits you in Eastvale.	Din lykke venter dig i Østerdal.	claude-haiku-5-5
-desc	Your fortune awaits you inside the Deadmines.	Din lykke venter dig i Dødeminerne.	claude-haiku-5-5
+desc	Your fortune awaits you inside the Deadmines.	Din lykke venter dig i De Døde Miner.	madsvcarlsen
 desc	Teaches you how to make Powerful Anti-Venom.	Lærer dig at fremstille kraftigt modgift.	claude-haiku-5-5
 desc	Your fortune awaits you inside Wailing Caverns.	Din lykke venter dig i De Klagende Huler.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a weapon to increase your strength by 15.	Lærer dig permanent at fortrylle et våben, så det øger din Styrke med 15.	claude-haiku-5-5
@@ -1599,7 +1599,7 @@ desc	A message written in thieves' cant	En besked skrevet i tyvesprog.	claude-ha
 desc	Teaches you a new Engraving ability.	Lærer dig en ny evne i gravering.	claude-haiku-5-5
 desc	West of ridgepoint tower. Near the stump behind the prowler den.	Vest for Kamspids-tårnet. Nær stubben bag Snigerens hule.	madsvcarlsen
 desc	Somewhat self-indulgent, but nevertheless a fine addition to any library's collection.	Lidt selvglad, men alligevel en fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
-desc	Research notes from the Tower of Azora. A fine addition to any library's collection.	Forskningsnoter fra Azora-tårnet. En fin tilføjelse til ethvert biblioteks samling.	madsvcarlsen
+desc	Research notes from the Tower of Azora. A fine addition to any library's collection.	Forskningsnoter fra Azora Tårn. En fin tilføjelse til ethvert biblioteks samling.	madsvcarlsen
 desc	A torn piece of what seems to be a map...	Et revet stykke af, hvad der ser ud til at være et kort...	claude-haiku-5-5
 desc	A grim trophy. May interest the right collector...	Et grumt trofæ. Kan interessere den rette samler...	claude-haiku-5-5
 desc	Bring the jaw of a wolf and the blood of a gnoll to the belly of the lamb. Then, begin the incantation.	Bring kæben fra en ulv og blodet fra en gnol til lammets bug. Begynd derefter besværgelsen.	madsvcarlsen
@@ -1630,7 +1630,7 @@ desc	Opens Relic Coffer	Åbner relikkisten	claude-haiku-5-5
 desc	West of Brill, under the bridge, west side.	Vest for Brill, under broen, på vestsiden.	claude-haiku-5-5
 desc	An outrageous collection of human-supremacist musings that are sure to alarm Alliance leadership.	En uhyrlig samling af menneskesupremacistiske tanker, som helt sikkert vil skræmme Alliancens ledelse.	claude-haiku-5-5
 desc	Bring the jaw of a wolf and the blood of a wendigo to Shimmer Ridge. Stand atop the ritual stone, and call forth the demon	Bring kæben fra en ulv og blodet fra en wendigo til Skimrende grat. Stil dig på den rituelle sten, og kald dæmonen frem	claude-haiku-5-5
-desc	Elementary notes on arcane theory and spell research, compiled by Archmage Rotwick of the Royal Apothecary Society. A fine addition to any library's collection.	Elementære noter om arkanteori og besværgelsesforskning, samlet af erkemagiker Rotwick fra Det Kongelige Apotekerselskab. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
+desc	Elementary notes on arcane theory and spell research, compiled by Archmage Rotwick of the Royal Apothecary Society. A fine addition to any library's collection.	Elementære noter om arkanteori og besværgelsesforskning, samlet af ærkemager Rotwick fra Det Kongelige Apotekerselskab. En fin tilføjelse til enhver biblioteksamling.	madsvcarlsen
 desc	Beneath the bridge from Kharanos to Ironforge.	Under broen fra Kharanos til Jernsmedje.	claude-haiku-5-5
 desc	The previous owner immaculately cared for this weapon.	Den tidligere ejer har passet dette våben med stor omhu.	claude-haiku-5-5
 desc	Defeat 6 creatures affected by your Moonfire, then use to learn a new ability.	Besejr 6 skabninger ramt af din Månebrand, og brug derefter idolen til at lære en ny evne.	claude-haiku-5-5
@@ -1661,7 +1661,7 @@ desc	Enables taming of Young Pridewings in Stonetalon Mountains.	Gør det muligt
 desc	Arcane research of the ancient quel'dorei. A fine addition to any library's collection.	Arkan forskning fra de gamle quel'dorei. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	Arcane research of the Kirin Tor. A fine addition to any library's collection.	Arkan forskning fra Kirin Tor. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	Spells for manipulation and deception. A fine addition to any library's collection.	Besværgelser til manipulation og bedrag. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
-desc	Observations and insights on the Emerald Dream. A fine addition to any library's collection.	Observationer og indsigter om Smaragddrømmen. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
+desc	Observations and insights on the Emerald Dream. A fine addition to any library's collection.	Observationer og indsigter om Den Smaragdgrønne Drøm. En fin tilføjelse til enhver biblioteksamling.	madsvcarlsen
 desc	Poorly-organized troubleshooting tips for goblin technology. A fine addition to any library's collection.	Dårligt ordnede fejlfindingstips til goblinteknologi. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	Written in lost Titan script, but nevertheless a fine addition to any library's collection.	Skrevet i tabt titanskrift, men ikke desto mindre en fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
 desc	Written by Doctor Krastinov. A questionable addition to any library's collection.	Skrevet af doktor Krastinov. En tvivlsom tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
@@ -1670,7 +1670,7 @@ desc	Closely guarded shamanistic secrets of the Grimtotem clan. A fine addition 
 desc	You have mastered the domain of the sea.	Du har mestret havets domæne.	claude-haiku-5-5
 desc	Agon's soul is finally at peace.	Agons sjæl er endelig i fred.	claude-haiku-5-5
 desc	The mark of a true guardian.	Mærket af en sand vogter.	claude-haiku-5-5
-desc	The writings of a notable Kirin Tor archmage. A fine addition to any library's collection.	Skrifterne fra en berømt erkemagiker i Kirin Tor. En fin tilføjelse til enhver biblioteksamling.	claude-haiku-5-5
+desc	The writings of a notable Kirin Tor archmage. A fine addition to any library's collection.	Skrifterne fra en berømt ærkemager i Kirin Tor. En fin tilføjelse til enhver biblioteksamling.	madsvcarlsen
 desc	Teaches you how to craft Shredder Autosalvage Unit.	Lærer dig at fremstille Makulator-autobjærgningsenheden.	claude-haiku-5-5
 desc	It emits a soft and haunting tone.	Den udsender en blød og hjemsøgende tone.	claude-haiku-5-5
 desc	Seems to have been damaged in combat.	Ser ud til at være blevet beskadiget i kamp.	claude-haiku-5-5
@@ -1819,7 +1819,7 @@ desc	A guide to the role of elementary magic in polite Highborne society.  A fin
 desc	Sturdy architectural techniques capable of withstanding all but the most cataclysmic disasters.  A fine addition to any library's collection.	Solide byggeteknikker, der kan modstå alle undtagen de mest katastrofale ulykker. Et fint tilskud til ethvert biblioteks samling.	claude-haiku-5-5
 desc	Notes on the mind-altering properties of various toxins and venoms.  A fine addition to any library's collection.	Noter om de sindsforvirrende egenskaber ved forskellige toksiner og giftstoffer. Et fint tilskud til ethvert biblioteks samling.	claude-haiku-5-5
 desc	A murky concoction. Strange ill-gotten influence taints the otherwise recognizable magic.	En mørk blanding. En mærkelig, ulovlig indflydelse forurener den ellers genkendelige magi.	claude-haiku-5-5
-desc	Dwarven techniques for applying magic to metallurgy, strip-mining and heavy industry.  An informative, if bleak, addition to any library's collection.	Dværgiske teknikker til at anvende magi i metallurgi, dagbrud og tung industri. En oplysende, om end dyster, tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
+desc	Dwarven techniques for applying magic to metallurgy, strip-mining and heavy industry.  An informative, if bleak, addition to any library's collection.	Dværgeteknikker til at anvende magi i metallurgi, dagbrud og tung industri. En oplysende, om end dyster, tilføjelse til ethvert biblioteks samling.	madsvcarlsen
 desc	A pre-war collection of spells and arcane theories that have largely fallen out of modern use.  A fine addition to any library's collection.	En førkrigssamling af besværgelser og arkane teorier, som for længst er gået ud af brug. Et fint tilskud til ethvert biblioteks samling.	claude-haiku-5-5
 desc	It just says 'I.O.U' with a smiley face next to it.	Der står blot "Gældsbrev" med et smilende ansigt ved siden af.	claude-haiku-5-5
 desc	The head has split open.	Hovedet er revnet op.	claude-haiku-5-5
@@ -1936,7 +1936,7 @@ desc	Teaches you how to make a Warcrest of the Great Chief.	Lærer dig at fremst
 desc	Teaches you how to make a Sageblade of the Archmagus.	Lærer dig at fremstille en vismandsklinge fra Ærkemageren.	claude-haiku-5-5
 desc	An icon of your great service to the Blood Loa.	Et ikon for din store tjeneste for Blodloaen.	claude-haiku-5-5
 desc	Contains 100 Silver Massacre Coins	Indeholder 100 sølvmassakremønter	claude-haiku-5-5
-desc	Teaches you how to sew an Embroidered Belt of the Archmage.	Lærer dig at sy et broderet bælte fra Ærkemageren.	madsvcarlsen
+desc	Teaches you how to sew an Embroidered Belt of the Archmage.	Lærer dig at sy Ærkemagerens Broderede Bælte.	madsvcarlsen
 desc	Teaches you how to conjure a Sigil of Flowing Waters. 	Lærer dig at fremkalde et segl af de flydende vande.	claude-haiku-5-5
 desc	Teaches you how to create Conductive Shield Coating.	Lærer dig at skabe en ledende skjoldbelægning.	claude-haiku-5-5
 desc	Teaches you how to permanently enchant a shield to add up to 30 damage to spells and up to 55 healing to healing spells.	Lærer dig at fortrylle et skjold permanent, så det giver op til 30 i skade på besværgelser og op til 55 i heling på helbredende besværgelser.	claude-haiku-5-5
@@ -2893,7 +2893,7 @@ desc	A token of loyalty from the paladins of Bandarion Keep. -Danitha Morr	Et te
 desc	Fragmented remnants of the construct, refracting light like a kaleidoscope.	Splintrede rester af konstruktet, der bryder lyset som et kalejdoskop.	claude-haiku-5-5
 desc	Open for business!	Åben for forretning!	claude-haiku-5-5
 desc	Contains information and instructions as to how to acquire your very own Orcish Tradeskill Sign toy.	Indeholder oplysninger og anvisninger på, hvordan du får dit eget orkiske Håndværksskilt-legetøj.	claude-haiku-5-5
-desc	Contains information and instructions as to how to acquire your very own Dwarven Tradeskill Sign toy.	Indeholder oplysninger og anvisninger på, hvordan du får dit eget dværgiske Håndværksskilt-legetøj.	claude-haiku-5-5
+desc	Contains information and instructions as to how to acquire your very own Dwarven Tradeskill Sign toy.	Indeholder oplysninger og anvisninger på, hvordan du får dit eget Dværgehåndværksskilt-legetøj.	madsvcarlsen
 desc	Braided grass in the shape of a heart.	Flettet græs formet som et hjerte.	claude-haiku-5-5
 desc	Peering inside may lead to unpleasant discoveries.	At kigge indeni kan føre til ubehagelige opdagelser.	claude-haiku-5-5
 desc	Like new.	Som ny.	claude-haiku-5-5
@@ -3347,7 +3347,7 @@ desc	Sometimes... I wish someone would come along and just give me a big, long h
 desc	Arthas, my love, please come back to me.	Arthas, min elskede, kom venligst tilbage til mig.	claude-haiku-5-5
 desc	Listen, little wishing fountain. You'll give me all your power if you know what's good for you.	Hør efter, lille ønskebrønd. Du giver mig al din magt, hvis du ved, hvad der er godt for dig.	claude-haiku-5-5
 desc	I hope my sisters and I can grow up and get married together. This coin appears to be very old.	Jeg håber, at mine søstre og jeg kan vokse op og blive gift sammen. Denne mønt ser ud til at være meget gammel.	claude-haiku-5-5
-desc	It is my wish that my dear Taelan will grow strong enough to defend the people he cares for.	Jeg ønsker, at min kære Taelan bliver stærk nok til at forsvare de mennesker, han holder af.	claude-haiku-5-5
+desc	It is my wish that my dear Taelan will grow strong enough to defend the people he cares for.	Jeg ønsker, at min kære Tælan bliver stærk nok til at forsvare de mennesker, han holder af.	madsvcarlsen
 desc	I wish to know how you survived my wrath, little fountain.	Jeg vil gerne vide, hvordan du overlevede min vrede, lille fontæne.	claude-haiku-5-5
 desc	Explain my dreams, little fountain. Why must I always be viewing my kin from above and moving them like pawns?	Forklar mine drømme, lille fontæne. Hvorfor skal jeg altid se ned på mine egne fra oven og flytte rundt på dem som brikker?	claude-haiku-5-5
 desc	It seems my moonlighting days as a postal worker are coming to an end.	Det ser ud til, at mine dage som postbud på sidejob er ved at være forbi.	claude-haiku-5-5

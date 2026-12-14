@@ -189,7 +189,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Great Vault | Det Store Skatkammer | |
 | Delve | Dyb (pl. dyb) | intetkøn: "et dyb", "dybet", "dybene" |
 | Soul Shard | Sjæleskår (pl. sjæleskår) | |
-| Scourge (de udøde) | Svøbet | Genitiv Svøbets; i sammensætninger Svøbe-: Svøbets Kraft, Svøbefæstningen, Svøbeslag, Scourgestone er Svøbesten |
+| Scourge (de udøde) | Svøbet | Genitiv Svøbets; i sammensætninger Svøbe- uden bindestreg: Svøbefæstningen, Svøbekæmpere, Scourgestone er Svøbesten; ubestemt "a lot of Scourge" omskrives: en masse af Svøbets udøde |
 | Hallow's End | Allehelgensaften | |
 | Well Fed | Mæt | |
 | Bloodlust | Blodtørst | Blood Frenzy er Blodrus |
@@ -247,7 +247,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Wetlands | Vådlandene | Wetlands Crocolisk er Vådlandskrokolisk |
 | Mongrel | Køter | Riverpaw Mongrel er Flodpote Køter |
 | Leech (edderkop) | Blodsugende | Leech Stalker er Blodsugende Lurer; Mana Leech forbliver Manaigle |
-| Gnoll | Gnol (flertal gnoller) | Mudsnout Gnoll er Mudsnude Gnol |
+| Gnoll | Gnol (flertal gnoler, gnolerne; ét l som aerosoler, moraler) | Mudsnout Gnoll er Mudsnude Gnol |
 | Maddened | Vanvittig | Maddened Stag er Vanvittig Hjort; Frenzied og Enraged forbliver Rasende |
 | Reclaimer | Generobrer | Frostwolf Reclaimer er Frostulve Generobrer |
 | Elf | Elver (aldrig alf eller alv) | Blood Elf er Blodelver, High Elf er Højelver, Night Elf er Natelver; flertal elvere |
@@ -429,4 +429,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
 | Thrall (navnet) | Træll (genitiv Trælls) | Herold af Træll, Trælls Fæstning; træl som almindeligt ord forbliver Træl; Thrallmar forbliver uændret |
 | Adept | Adept (bestemt form adepten) | Skarlagen Adept, Adeptens Kappe, Kraftig Adeptkåbe |
+| ae i personnavne | æ (Ræna, Kæla, Vælastrasz, Bimle for Bimble) | kun hvor originalen har ae; ikke Michael, Rafael, stednavne og racenavne (Lordaeron, Jaedenar, Draenei) eller sammensatte ord (Lavaedderkop) |
+| oe i personnavne | ø (Røtten, Cyrøn) | kun hvor ø lyder rigtigt; ikke engelske fornavne (Chloe, Joe, Poe) og ikke hvor ø giver et dansk ord (Koen) |
+| Vault (banken) | Skatkammer | Jernsmedjes Skatkammer, Stormvinds Skatkammer; gravkamre forbliver hvælv (Barov-familiehvælvet) |
 | Minor, Lesser, Greater, Superior, Major (genstande og besværgelser) | Ringe, Let, Kraftig, Overlegen, Mægtig | Let Helbredende Drik, Kraftig Manadrik; væsner beholder Mindre og Større |

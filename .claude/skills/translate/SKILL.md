@@ -32,7 +32,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 - Noun + noun is one word (Arkaneksplosion, Ildkugle, Arkanskade, Togtboss). Adjective + noun is two words (Levende Bombe).
 - Genitive of a name: Xs, and X' after s, x or z. Use `%G` in a Danish format for a name the client fills in.
 - Units in values: yards become meter, sec becomes sek, hours become timer.
-- Names of people stay English.
+- Names of people follow the Danish translations of Ringenes Herre and Harry Potter: a name made of ordinary words is translated (Sparkfingers is Gnistfingre, Shadowspear is Skyggespyd), and an invented name gets a Danish-looking spelling where the sound stays the same (Raena is Ræna, Pomeroy is Pomeroj, Lawry is Lavri). Common first names that Danish uses too stay as written (Michael, Christopher).
 - Place names follow the Danish translation of Ringenes Herre: a name made of ordinary words is translated (Rivendell is Kløvedal, Misty Mountains is Tågebjergene), and an invented name stays (Mordor, Orgrimmar, Teldrassil).
   - A name without "The" has no ending: Ironforge is Jernsmedje, as Rivendell is Kløvedal.
   - "The X" takes the definite ending on the noun: The Cauldron is Kedlen, The Dragonmurk is Dragemørket.

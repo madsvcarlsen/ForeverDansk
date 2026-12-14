@@ -239,7 +239,7 @@ stat	Total facepalms	Hånd for panden i alt	unknown
 stat	Total waves	Vink i alt	unknown
 stat	Total times LOL'd	Antal gange grinet højt i alt	unknown
 stat	Total times playing world's smallest violin	Antal gange spillet på verdens mindste violin i alt	unknown
-stat	Archmage Arugal kills (Shadowfang Keep)	Drab af Archmage Arugal (Skyggetandsborgen)	unknown
+stat	Archmage Arugal kills (Shadowfang Keep)	Drab af Ærkemager Arugal (Skyggetandsborgen)	madsvcarlsen
 stat	Scarlet Commander Mograine kills (Scarlet Monastery)	Drab af Skarlagen Commander Mograine (Skarlagen-klosteret)	unknown
 stat	Chief Ukorz Sandscalp kills (Zul'Farrak)	Drab af Chief Ukorz Sandscalp (Zul'Farrak)	unknown
 stat	Emperor Dagran Thaurissan kills (Blackrock Depths)	Drab af Emperor Dagran Thaurissan (Sortklippe-dybene)	unknown
@@ -310,7 +310,7 @@ stat	Aku'mai kills (Blackfathom Deeps)	Drab af Aku'mai (Sortfavndybene)	unknown
 stat	Charlga Razorflank kills (Razorfen Kraul)	Drab af Charlga Razorflank (Ragermose-kraalen)	unknown
 stat	Mekgineer Thermaplugg kills (Gnomeregan)	Drab af Mekgineer Thermaplugg (Gnomregan)	unknown
 stat	Amnennar the Coldbringer kills (Razorfen Downs)	Drab af Amnennar the Coldbringer (Ragermose-bakkerne)	unknown
-stat	Archaedas kills (Uldaman)	Drab af Archaedas (Uldaman)	unknown
+stat	Archaedas kills (Uldaman)	Drab af Archædas (Uldaman)	madsvcarlsen
 stat	Princess Theradras kills (Maraudon)	Drab af Princess Theradras (Maraudon)	unknown
 stat	Shade of Eranikus kills (Sunken Temple)	Drab af Shade of Eranikus (Det Sunkne Tempel)	unknown
 stat	Overlord Wyrmthalak kills (Lower Blackrock Spire)	Drab af Overlord Wyrmthalak (Lower Sortklippe-spiret)	unknown
@@ -321,8 +321,8 @@ stat	Mutanus the Devourer kills (Wailing Caverns)	Drab af Mutanus the Devourer (
 stat	Bazil Thredd kills (Stormwind Stockade)	Drab af Bazil Thredd (Stormvind-fængslet)	unknown
 stat	Darkmaster Gandling kills (Scholomance)	Drab af Darkmaster Gandling (Scholomance)	unknown
 stat	Edwin VanCleef Kills (Deadmines)	Drab af Edvin VanCleef (Dødeminerne)	unknown
-stat	Rath'mael Kills (Ruins of Lordaeron)	Drab af Rath'mael (Lordaeron-ruinerne)	unknown
-stat	Shade of the Archmage Kills (City of Dalaran)	Drab af Shade of the Archmage (Byen Dalaran)	unknown
+stat	Rath'mael Kills (Ruins of Lordaeron)	Drab af Rath'mæl (Lordaeron-ruinerne)	madsvcarlsen
+stat	Shade of the Archmage Kills (City of Dalaran)	Drab af Ærkemagerens Skygge (Byen Dalaran)	madsvcarlsen
 stat	Durgen Dirgehammer Kills (Hall of Thanes)	Drab af Durgen Dirgehammer (Hall of Thanes)	unknown
 stat	Nanaya Kills (Shaper's Terrace)	Drab af Nanaya (Shaper's Terrace)	unknown
 stat	Blazeroar Kills (Alcaz Prison)	Drab af Blazeroar (Alcaz-fængslet)	unknown
@@ -406,13 +406,13 @@ faction	PvP Rank Points	PvP-rangpoint	unknown
 factiondesc	This booming coastal city is run by Baron Revilgaz of the Blackwater Raiders.  Mortal enemies of the Bloodsail Buccaneers and part of the Steamwheedle Cartel.	(Booty Bay) Denne blomstrende kystby styres af Baron Revilgaz fra Sortvand Raiders.  Dødsfjender af Blodsejlspiraterne og en del af Damplokkartellet.	madsvcarlsen
 factiondesc	This Alliance capital is the pride of the Dun Morogh dwarves.  Home to King Magni.	(Ironforge) Denne hovedstad i Alliancen er Dun Morogh-dværgenes stolthed.  Hjem for Kong Magni.	unknown
 factiondesc	The former denizens of Gnomeregan, now living in exile in Ironforge and in league with the Alliance.	(Gnomeregan Exiles) De tidligere indbyggere i Gnomregan, som nu lever i landflygtighed i Jernsmedje og står i forbund med Alliancen.	unknown
-factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	(Thorium Brotherhood) Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Sortklippebjergene hemmeligheder.	madsvcarlsen
+factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	(Thorium Brotherhood) Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Sortklippe-bjergets hemmeligheder.	madsvcarlsen
 factiondesc	Led by Sylvanas Windrunner, the Forsaken have joined a tenuous alliance with the Horde and established this capital in the vast depths under the Ruins of Lordaeron.	(Undercity) Under ledelse af Sylvanas Windrunner har De Forladte indgået en skrøbelig alliance med Horden og grundlagt denne hovedstad i de store dybder under Lordaeron-ruinerne.	unknown
 factiondesc	The Alliance capital is populated by Night Elves and is located in the island of Teldrassil.  Ruled by the Priestess of the Moon, Tyrande Whisperwind.	Denne hovedstad i Alliancen er befolket af Natelvere og ligger på øen Teldrassil.  Styres af Månens Præstinde, Tyrande Whisperwind.	unknown
 factiondesc	A primarily human criminal organization that operates mostly out of the Alterac Mountains and Hillsbrad Foothills.	(Syndicate) En kriminel organisation, der hovedsageligt består af mennesker og mest opererer fra Alterac-bjergene og Bakkebred-forbjergene.	madsvcarlsen
 factiondesc	One of the last bastions of human power, this Alliance capital is ruled by the child king, Anduin Wrynn.	(Stormwind) Denne hovedstad i Alliancen er en af de sidste bastioner for menneskenes magt og styres af barnekongen, Anduin Wrynn.	unknown
 factiondesc	Founded by Thrall, this Horde capital city is home to many of the proud orc clans of Durotar.	Denne hovedstad i Horden blev grundlagt af Træll og er hjem for mange af de stolte orkklaner fra Durotar.	madsvcarlsen
-factiondesc	Cairne Bloodhoof leads his people, the Proud Tauren, from this mighty Horde capital.	(Thunder Bluff) Cairne Blodhov leder sit folk, de stolte tauren, fra denne mægtige hovedstad i Horden.	unknown
+factiondesc	Cairne Bloodhoof leads his people, the Proud Tauren, from this mighty Horde capital.	(Thunder Bluff) Kærn Blodhov leder sit folk, de stolte tauren, fra denne mægtige hovedstad i Horden.	madsvcarlsen
 factiondesc	These bloodthirsty corsairs are the bane of many a merchant in the high seas.  Sworn enemies of Booty Bay.	(Bloodsail Buccaneers) Disse blodtørstige korsarer er mangen en købmands plage på det åbne hav.  Svorne fjender af Byttebugten.	unknown
 factiondesc	These centaur have made their home in the southern region of Desolace.  Mortal enemies of the Magram Centaur.	(Gelkis Clan Centaur) Disse kentaurer har slået sig ned i den sydlige del af Ødetrøst.  Dødsfjender af Magramkentaurerne.	madsvcarlsen
 factiondesc	These centaur have made their home in the eastern region of Desolace.  Mortal enemies of the Gelkis Centaur.	(Magram Clan Centaur) Disse kentaurer har slået sig ned i den østlige del af Ødetrøst.  Dødsfjender af Gelkiskentaurerne.	madsvcarlsen
@@ -422,7 +422,7 @@ factiondesc	Capital of the Steamwheedle Cartel and home to goblinhood's finest e
 factiondesc	Part of the Steamwheedle Cartel, this goblin city provides a neutral haven for those that wish to trade goods and services in the Barrens.	(Ratchet) Denne goblinby er en del af Damplokkartellet og er et neutralt fristed for dem, der vil handle med varer og tjenester i Barlandet.	madsvcarlsen
 factiondesc	Though not a part of the Alliance, the dwarves of Aerie Peak have opened their doors to it and hold the Horde as enemies.	(Wildhammer Clan) Selvom dværgene fra Redetinden ikke er en del af Alliancen, har de åbnet deres døre for den og betragter Horden som fjender.	unknown
 factiondesc	The League of Arathor seeks to reclaim lost land of Arathi Basin for their benefactors in Stormwind.	(The League of Arathor) Arathorforbundet søger at generobre det tabte land i Arathibækkenet for sine velyndere i Stormvind.	madsvcarlsen
-factiondesc	The Defilers seek to claim Arathi Basin's valuable resources for the Horde.	(The Defilers) Vanhelligerne søger at erobre Arathi Basins værdifulde ressourcer for Horden.	unknown
+factiondesc	The Defilers seek to claim Arathi Basin's valuable resources for the Horde.	(The Defilers) Vanhelligerne søger at erobre Arathibækkenets værdifulde ressourcer for Horden.	madsvcarlsen
 factiondesc	An organization focused on protecting Azeroth from the threat of the Scourge.  Strongholds of the Argent Dawn can be found in the Eastern and Western Plaguelands.	(Argent Dawn) En organisation, der har viet sig til at beskytte Azeroth mod truslen fra Svøbet.  Sølvdaggryets fæstninger findes i Eastern og Vestlige Pestlande.	unknown
 factiondesc	This tribe of exiled trolls has joined forces with Thrall and the Horde.  They now call Durotar their home, which they share with their orc allies.	(Darkspear Trolls) Denne stamme af landsforviste trolde har sluttet sig til Træll og Horden.  De kalder nu Durotar deres hjem, som de deler med deres allierede orker.	madsvcarlsen
 factiondesc	As one of the last uncorrupted furbolg tribes, the Timbermaw seek to preserve their spiritual ways and end the suffering of their brethren.	(Timbermaw Hold) Som en af de sidste ufordærvede furbolgstammer søger Tømmergab at bevare deres åndelige skikke og gøre en ende på deres frænders lidelser.	unknown

@@ -4402,7 +4402,7 @@ text	Attune yourself to Blackwing Lair!	Stem dig ind på Sortvingeredet!	unknown
 text	Attunes your staff to arcane.	Stemmer din stav ind på arkan magi.	unknown
 text	Attunes your staff to fire.	Stemmer din stav ind på ild.	unknown
 text	Attunes your staff to frost.	Stemmer din stav ind på frost.	unknown
-text	Augment Uthek's Staff with a Draenethyst Crystal.	Forstærk Uthek's Staff med en Draenethyst Crystal.	unknown
+text	Augment Uthek's Staff with a Draenethyst Crystal.	Forstærk Uthek's Staff med en Drænethyst Crystal.	madsvcarlsen
 text	Awaken a spirit of the plains 	Væk en ånd fra sletterne 	unknown
 text	Awaken the sleeping druid.	Væk den sovende druide.	unknown
 text	Balance the Powers of the Moon, Emerald Dream, and Wild to learn a new ability.	Afbalancér Månens, Emerald Dreams og det Vildes Kræfter for at lære en ny evne.	unknown
@@ -6038,7 +6038,7 @@ text	Right-click to fill Tharian's Vial at a source of Untainted Water on Mount 
 text	Right-click to fill the Crystal Phial at the Shadowglen moonwell.	Højreklik for at fylde Crystal Flakon ved månebrønden i Skyggelysningen.	madsvcarlsen
 text	Ring to call Shay back to you.	Ringer for at kalde Shay tilbage til dig.	unknown
 text	Rips the dimensional walls asunder and transports you to Everlook in Winterspring.   There are technical problems that sometimes occur, but that's what Goblin Engineering is all about!	River de dimensionelle vægge itu og transporterer dig til Evigvagt i Vinterkilden.   Der opstår af og til tekniske problemer, men det er netop det, Goblin Engineering handler om!	unknown
-text	Rips the dimensional walls asunder and transports you to Kaylaena's Workshop on Mount Hyjal. Technical problems have a high chance to occur with this mad combination of goblin and gnomish engineering.	River de dimensionelle vægge itu og transporterer dig til Kaylaena's Workshop på Hyjal-bjerget. Der er stor chance for tekniske problemer med denne vanvittige blanding af goblin- og gnomingeniørkunst.	madsvcarlsen
+text	Rips the dimensional walls asunder and transports you to Kaylaena's Workshop on Mount Hyjal. Technical problems have a high chance to occur with this mad combination of goblin and gnomish engineering.	River de dimensionelle vægge itu og transporterer dig til Kaylæna's Workshop på Hyjal-bjerget. Der er stor chance for tekniske problemer med denne vanvittige blanding af goblin- og gnomingeniørkunst.	madsvcarlsen
 text	Safely transport yourself to Gadgetzan in Tanaris!    Emphasis on Safe!   Yup, nothing bad could ever happen while using this device!	Transporterer dig sikkert til Gadgetzan i Tanaris!    Med vægt på Sikkert!   Jep, intet slemt kan nogensinde ske, når du bruger denne anordning!	unknown
 text	Salvage the wreckage of a shredder for spare parts.	Bjærger reservedele fra vraget af en shredder.	unknown
 text	Scoop up snow from South Gate Pass into the ceramic jar.	Øser sne fra Sydportpasset op i keramikkrukken.	unknown
@@ -6100,7 +6100,7 @@ text	Slice the target's ankle, slowing movement speed by {1}% for {2}.	Skærer i
 text	Slice the target, dealing {1} Nature damage. Deals {2} times as much damage to Aquatic enemies.	Skærer i målet og gør {1} Naturskade. Gør {2} gange så meget skade på Vandlevende fjender.	unknown
 text	Slices the enemy for {1} Nature damage.	Skærer i fjenden for {1} Naturskade.	unknown
 text	Slightly increases your stealth detection for {1}.	Øger din evne til at opdage snigende en smule i {1}.	unknown
-text	Sling the Explosive Runeshard at a target location to signal Maerion to attack.	Slynger Explosive Runeshard mod et sted for at give Maerion signal til at angribe.	unknown
+text	Sling the Explosive Runeshard at a target location to signal Maerion to attack.	Slynger Explosive Runeshard mod et sted for at give Mærion signal til at angribe.	madsvcarlsen
 text	Slows enemy's movement by {1}% and causes them to bleed for {2} damage over {3}.	Sænker fjendens bevægelse med {1}% og får den til at bløde for {2} skade over {3}.	unknown
 text	Slows nearby enemies by {1}% for {2}, increased to {3}% in Desert areas.	Gør fjender i nærheden {1}% langsommere i {2}, øget til {3}% i Ørkenområder.	unknown
 text	Slows target enemy's casting speed and increases the time between melee and ranged attacks by {1}% for {2}.	Sænker den valgte fjendes kastehastighed og øger tiden mellem nærkamps- og skydevåbenangreb med {1}% i {2}.	unknown
@@ -6151,7 +6151,7 @@ text	Stuns target for {1}. Naga are Stunned for {2} and refund {3}% of the coold
 text	Subdues the will of an undead target within Naxxramas, causing them to become charmed for {1}.	Undertvinger viljen hos et udødt mål i Naxxramas, så det bliver fortryllet i {1}.	unknown
 text	Suffuse yourself with magical energy, allowing the detection and acquisition of Motes of Unstable Magic from certain spellcasters and powerful enemies.	Fylder dig med magisk energi, så du kan opdage og opsamle Motes of Unstable Magic fra visse trolddomskastere og mægtige fjender.	unknown
 text	Summon Loren Ravenlock to assist you in battle against Umbrinoth.	Hidkalder Loren Ravenlock, der hjælper dig i kampen mod Umbrinoth.	unknown
-text	Summon Myzrael from the Shards of Myzrael.	Hidkalder Myzrael fra Shards of Myzrael.	unknown
+text	Summon Myzrael from the Shards of Myzrael.	Hidkalder Myzræl fra Shards of Myzræl.	madsvcarlsen
 text	Summon Pepe to join you on your adventures!	Hidkalder Pepe, der følger dig på dine eventyr!	unknown
 text	Summon Soboz	Hidkalder Soboz	unknown
 text	Summon Vek'zol.	Hidkalder Vek'zol.	unknown
@@ -6549,7 +6549,7 @@ text	Use on the Gnome Camera Terminal.	Bruges på Gnome Camera Terminal.	unknown
 text	Use on the Secret Safe.	Bruges på Secret Safe.	unknown
 text	Use on the Secure Safe in the Lower Vault	Bruges på Secure Safe i Lower Vault	unknown
 text	Use on the fallen body of Rageclaw.	Bruges på Rageclaws faldne krop.	unknown
-text	Use on the remains of Bael'Gar to capture his fiery essence.	Bruges på Bael'Gars rester for at indfange hans brændende essens.	unknown
+text	Use on the remains of Bael'Gar to capture his fiery essence.	Bruges på Bæl'Gars rester for at indfange hans brændende essens.	madsvcarlsen
 text	Use on unique fish to prepare them in a special way.	Bruges på unikke fisk for at tilberede dem på en særlig måde.	unknown
 text	Use the Concoction of Cleansing on animals that have been experimented on with fel ash.	Brug Concoction of Cleansing på dyr, der er blevet udsat for forsøg med fælaske.	unknown
 text	Use the ancient flames created from the branches of Nordassil to heat the blade. 	Brug de ældgamle flammer, der er skabt af Nordassils grene, til at opvarme klingen. 	unknown
@@ -7106,7 +7106,7 @@ name	Hallowed Dive	Helligt Dyk	claude-haiku-5-5
 name	Revelation	Åbenbaring	claude-haiku-5-5
 name	Rock Garden	Stenhave	claude-haiku-5-5
 name	Orcish Tradeskill Signpost	Orcisk Håndværksskilt	claude-haiku-5-5
-name	Dwarven Tradeskill Signpost	Dværgisk Håndværksskilt	claude-haiku-5-5
+name	Dwarven Tradeskill Signpost	Dværgehåndværksskilt	madsvcarlsen
 name	Learn Taxi Nodes	Learn Taxi Nodes	claude-haiku-5-5
 text	Increases your armor by {1}.	Øger din rustning med {1}.	claude-haiku-5-5
 text	Increases melee, ranged and spell damage dealt to Undead by {1}%.	Øger skade mod Udøde fra nærkamp, afstand og trolddomme med {1}%.	claude-haiku-5-5
@@ -7280,7 +7280,7 @@ name	Poison Shock	Giftchok	claude-haiku-5-5
 name	Random Aggro	Tilfældig Aggro	claude-haiku-5-5
 name	Mana Surge	Manabølge	claude-haiku-5-5
 name	Gift of Life	Livets Gave	claude-haiku-5-5
-name	Summon Shade of Taerar	Hidkald Taerars Skygge	madsvcarlsen
+name	Summon Shade of Taerar	Hidkald Tærars Skygge	madsvcarlsen
 name	Ground Rupture	Jordbristning	claude-haiku-5-5
 name	Summon Eye Tentacles	Hidkald Øjententakler	madsvcarlsen
 name	Power Surge	Kraftbølge	claude-haiku-5-5
@@ -9014,7 +9014,7 @@ text	Absorbs {1} arcane damage.	Absorberer {1} arkanskade.	claude-haiku-5-5
 text	Casting speed increased by {1}%.	Kastehastighed øget med {1}%.	claude-haiku-5-5
 text	Corrupts nearby enemies, inflicting Shadow damage every {1} sec. for {2}.	Fordærver fjender i nærheden og påfører skyggeskade hver {1} sek. i {2}.	claude-haiku-5-5
 text	Increases the Physical damage dealt by the caster by {1} and speeds its attacks by {2}% for {3}.	Øger den fysiske skade, besværgeren påfører, med {1} og øger besværgerens angrebstempo med {2}% i {3}.	claude-haiku-5-5
-text	Taelan's Suffering	Taelan's Suffering	claude-haiku-5-5
+text	Taelan's Suffering	Tælan's Suffering	madsvcarlsen
 text	Smashes the ground, inflicting {1} damage to nearby enemies.	Slår i jorden og påfører fjender i nærheden {1} skade.	claude-haiku-5-5
 text	Stomps the ground, stunning nearby enemies for {1}.	Stamper i jorden og lammer fjender i nærheden i {1}.	claude-haiku-5-5
 text	Maximum health reduced by {1}%.	Maksimalt liv reduceres med {1}%.	claude-haiku-5-5
@@ -9134,7 +9134,7 @@ text	Increases Fire damage taken by {1}%.	Øger modtaget ildskade med {1}%.	clau
 text	Horrified.\nDamage may break this effect.	Forfærdet.\nSkade kan bryde denne effekt.	claude-haiku-5-5
 text	Your familiar increases your Intellect by {1}.	Din følgesvend øger din intelligens med {1}.	claude-haiku-5-5
 text	Removes {1} poison effect.	Fjerner {1} gifteffekt.	claude-haiku-5-5
-text	Sling the Explosive Runeshard at a target location, signalling Maerion to attack.	Slynger det eksplosive runeskår hen mod et målsted og signalerer Maerion til at angribe.	claude-haiku-5-5
+text	Sling the Explosive Runeshard at a target location, signalling Maerion to attack.	Slynger det eksplosive runeskår hen mod et målsted og signalerer Mærion til at angribe.	madsvcarlsen
 text	Inflict {1} Fire damage.	Påfører {1} Ildskade.	claude-haiku-5-5
 text	Increases Defense by {1}.	Øger Forsvar med {1}.	claude-haiku-5-5
 text	Reduces the chance for your melee attacks to be Dodged or Parried by {1}%.	Sænker chancen for, at dine nærkampsangreb bliver Undveget eller Pareret, med {1}%.	claude-haiku-5-5
@@ -12403,7 +12403,7 @@ name	Raptor Hide Belt	Rovøgleskindsbælte	madsvcarlsen
 name	Banish Burning Exile	Forvis Brændende Eksil	claude-haiku-5-5
 name	Banish Cresting Exile	Forvis Skumkrønet Eksil	claude-haiku-5-5
 name	Banish Thundering Exile	Forvis Tordnende Eksil	claude-haiku-5-5
-name	Summon Myzrael	Hidkald Myzrael	madsvcarlsen
+name	Summon Myzrael	Hidkald Myzræl	madsvcarlsen
 name	Detect Elven Gems	Opdag Elverædelsten	madsvcarlsen
 name	Throw Rock II	Kast Sten II	claude-haiku-5-5
 name	Web II	Spindelvæv II	madsvcarlsen
@@ -12428,13 +12428,13 @@ name	Summon Cresting Exile	Hidkald Skumkrønet Eksil	madsvcarlsen
 name	Summon Burning Exile	Hidkald Brændende Eksil	madsvcarlsen
 name	Summon Thundering Exile	Hidkald Tordnende Eksil	madsvcarlsen
 name	Summon Rumbling Exile	Hidkald Rumlende Eksil	madsvcarlsen
-name	Ward of Myzrael	Myzraels Værn	claude-haiku-5-5
+name	Ward of Myzrael	Myzræls Værn	madsvcarlsen
 name	Prismatic Form: Fire	Prismatisk Ham: Ild	claude-haiku-5-5
 name	Prismatic Form: Earth	Prismatisk Ham: Jord	claude-haiku-5-5
 name	Prismatic Form: Water	Prismatisk Ham: Vand	claude-haiku-5-5
 name	Prismatic Form: Thunder	Prismatisk Ham: Torden	claude-haiku-5-5
 name	Summon Prismatic Exiles	Hidkald Prismatiske Eksiler	madsvcarlsen
-name	Myzrael Earthquake	Myzraels Jordskælv	claude-haiku-5-5
+name	Myzrael Earthquake	Myzræls Jordskælv	madsvcarlsen
 name	Stoneshield	Stenskjold	claude-haiku-5-5
 name	Lesser Stoneshield Potion	Let Stenskjoldsdrik	madsvcarlsen
 name	Summon Dagun	Hidkald Dagun	madsvcarlsen
@@ -13478,7 +13478,7 @@ name	Stoned	Forstenet	claude-haiku-5-5
 name	Awaken Vault Warder	Væk Hvælvingsvogter	claude-haiku-5-5
 name	Awaken Earthen Dwarf	Væk Jorddværg	claude-haiku-5-5
 name	Reconstruct	Rekonstruér	claude-haiku-5-5
-name	Archaedas Dies	Archaedas Dør	claude-haiku-5-5
+name	Archaedas Dies	Archædas Dør	madsvcarlsen
 name	Juggler Vein Rupture	Halsåreriv	claude-haiku-5-5
 name	Lung Puncture	Lungepunktering	claude-haiku-5-5
 name	Slush	Sjap	claude-haiku-5-5
@@ -13922,7 +13922,7 @@ name	Withering Poison Proc	Visnende Gift Proc	claude-haiku-5-5
 name	Enchant Gloves - Strength	Fortryl Handsker - Styrke	claude-haiku-5-5
 name	Minor Speed	Ringe Fart	claude-haiku-5-5
 name	Enchant Boots - Minor Speed	Fortryl Støvler - Ringe Fart	claude-haiku-5-5
-name	Summon Spawn of Bael'Gar	Hidkald Bael'Gars Yngel	madsvcarlsen
+name	Summon Spawn of Bael'Gar	Hidkald Bæl'Gars Yngel	madsvcarlsen
 name	Fiery Weapon	Flammende Våben	claude-haiku-5-5
 name	Enchant Weapon - Fiery Weapon	Fortryl Våben - Flammende Våben	claude-haiku-5-5
 name	Fire Storm	Ildstorm	claude-haiku-5-5
@@ -13949,7 +13949,7 @@ name	Enchant Gloves - Riding Skill	Fortryl Handsker - Ridefærdighed	claude-haik
 name	Enchant Gloves - Minor Haste	Fortryl Handsker - Ringe Hast	claude-haiku-5-5
 name	Create Krom'zar's Banner	Skab Krom'zars Banner	claude-haiku-5-5
 name	Summon Aquementas	Hidkald Aquementas	madsvcarlsen
-name	Bael'Gar's Fiery Essence	Bael'Gars Flammende Essens	claude-haiku-5-5
+name	Bael'Gar's Fiery Essence	Bæl'Gars Flammende Essens	madsvcarlsen
 name	Miblon's Bait	Miblons Agn	claude-haiku-5-5
 name	Attack Power 24	Angrebskraft 24	claude-haiku-5-5
 name	Increase Spell Dam 23	Øg Trolddomsskade 23	claude-haiku-5-5
@@ -14837,7 +14837,7 @@ text	Allows a hunter to teach {1} tamed turtle the Thick Skin ability. Thick Ski
 text	Increases your damage with Wands by 2.	Øger din skade med Tryllestave med 2.	claude-haiku-5-5
 text	Increased Intellect and decreased Stamina.	Øget Intelligens og reduceret Udholdenhed.	claude-haiku-5-5
 text	Will invoke bittersweet memories of Anaia's past beau hunk.	Fremkalder bittersøde minder om Anaias tidligere kæreste, en pragtfuld mand.	claude-haiku-5-5
-text	Summons Myzrael from the Shards of Myzrael.	Hidkalder Myzrael fra Myzraels skår.	madsvcarlsen
+text	Summons Myzrael from the Shards of Myzrael.	Hidkalder Myzræl fra Myzræls skår.	madsvcarlsen
 text	Teaches your tamed pet to be tougher. This increases the base health of your pet by 50.	Lærer dit tæmmede kæledyr at blive sejere. Det øger kæledyrets grundliv med 50.	claude-haiku-5-5
 text	Teaches your tamed pet to be tougher. This increases the base health of your pet by 100.	Lærer dit tæmmede kæledyr at blive sejere. Øger kæledyrets grundliv med 100.	claude-haiku-5-5
 text	Teaches your tamed pet to be tougher. This increases the base health of your pet by 150.	Lærer dit tæmmede kæledyr at blive sejere. Øger kæledyrets grundliv med 150.	claude-haiku-5-5
@@ -15104,7 +15104,7 @@ text	All stats are decreased by {1}.	Alle attributter er sænket med {1}.	claude
 text	Greater invisibility.	Større usynlighed.	claude-haiku-5-5
 text	Raising mining to an art form.  Gives a potential mining skill of 300.	Hæver minedrift til en kunstform.  Giver en mulig minefærdighed på 300.	claude-haiku-5-5
 text	Sacrifices the caster's life in order to reduce the Stamina of nearby enemies by {1} for {2}.	Ofrer besværgerens liv for at sænke udholdenheden hos fjender i nærheden med {1} i {2}.	claude-haiku-5-5
-text	Repairs the Archaedas construct for {1} damage over {2}.	Reparerer {1} skade på Archaedas-konstruktionen over {2}.	claude-haiku-5-5
+text	Repairs the Archaedas construct for {1} damage over {2}.	Reparerer {1} skade på Archædas-konstruktionen over {2}.	madsvcarlsen
 text	{1} damage repaired over {2}.	{1} skade repareret over {2}.	claude-haiku-5-5
 text	Slows attacks by {1}%.	Sænker angrebstempoet med {1}%.	claude-haiku-5-5
 text	Attack Speed Debuff	Svækkelse af angrebstempo	claude-haiku-5-5
@@ -15125,7 +15125,7 @@ text	Allows a leatherworker to make special dragonscale armors that are unavaila
 text	Allows a leatherworker to make special elemental armors that are unavailable to a normal leatherworker.	Lader en læderarbejder fremstille særlige elementarrustninger, som en almindelig læderarbejder ikke kan lave.	claude-haiku-5-5
 text	Allows a leatherworker to make special tribal armors that are unavailable to a normal leatherworker.  	Lader en læderarbejder fremstille særlige stammerustninger, som en almindelig læderarbejder ikke kan lave.	claude-haiku-5-5
 text	Allows a leatherworker to make artisan quality leather armors, up to a maximum potential skill of 300.	Lader en læderarbejder fremstille læderrustninger af fagmandskvalitet, op til en mulig færdighed på 300.	claude-haiku-5-5
-text	Right Click to summon and dismiss your faeling.	Højreklik for at hidkalde og hjemsende din Faeling.	madsvcarlsen
+text	Right Click to summon and dismiss your faeling.	Højreklik for at hidkalde og hjemsende din Fæling.	madsvcarlsen
 text	Pacifies an enemy, rendering it unable to attack for {1}.	Gør en fjende fredelig, så den ikke kan angribe i {1}.	claude-haiku-5-5
 text	Unable to attack.	Kan ikke angribe.	claude-haiku-5-5
 text	Speeds the attack of nearby mechanical allies by {1}% and increases the Physical damage they deal by {2} for {3}.	Øger angrebstempoet for mekaniske allierede i nærheden med {1}% og øger den fysiske skade, de gør, med {2} i {3}.	claude-haiku-5-5
@@ -19858,7 +19858,7 @@ text	Sends player to Undercity	Sender spilleren til Underbyen.	claude-haiku-5-5
 text	Shows the location of all nearby beasts on the minimap for {1}.	Viser alle dyr i nærheden på minikortet i {1}.	claude-haiku-5-5
 text	Shows the location of all nearby dragonkin on the minimap for {1}.	Viser alt drageæt i nærheden på minikortet i {1}.	claude-haiku-5-5
 text	Shows the location of all nearby humanoids on the minimap for {1}.	Viser menneskelignende væsner i nærheden på minikortet i {1}.	claude-haiku-5-5
-text	Spell visual for Zaetar's Spirit spawning event.	Trolddomsvisuel for Zaetars Ånds fremkomst.	claude-haiku-5-5
+text	Spell visual for Zaetar's Spirit spawning event.	Trolddomsvisuel for Zætars Ånds fremkomst.	madsvcarlsen
 text	Spits a bolt of acid that inflicts {1} Shadow damage to all players within {2} of where the acid lands. 	Spytter et syreskud, der gør {1} Skyggeskade til alle spillere inden for {2} fra det sted, hvor syren lander.	claude-haiku-5-5
 text	Sticky webs bind the target's feet, slowing their movement speed by {1}% as long as they remain within the webbing.	Klistrede spindelvæv binder målets fødder og sænker bevægelsesfarten med {1}%, så længe de bliver i spindelvævet.	madsvcarlsen
 text	Summons a stalagmite at an enemy's location, inflicting {1} to {2} Frost damage to that enemy and all enemies within 5 yds.	Fremkalder en stalagmit på en fjendes plads og gør {1} til {2} Frostskade på den fjende og alle fjender inden for 5 meter.	claude-haiku-5-5

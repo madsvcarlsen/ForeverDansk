@@ -925,6 +925,7 @@ Archimtiros	Archimtiros
 Architect	Architect
 Archivist	Archivist
 Archmage	Archmage
+Archædas	Archædas
 Arclight	Arclight
 Ardenweald	Ardenweald
 Ardenwealds	Ardenwealds
@@ -1293,6 +1294,8 @@ Attentatklinge	Attentatklinge
 Attributter	Attributter
 Attumens	Attumæn
 Atuns	Atuns
+Atæric	Atæric
+Atærics	Atærics
 Auberdine	Auberdine
 Auchenai	Auchenai
 Audio	Audio
@@ -3187,6 +3190,7 @@ Brune	Bruwne
 Brunkage	Brunkag
 Brunt	Brunt
 Brusende	Brusi
+Brusetand	Bruwsetaj
 Bruskformere	Bruskformere
 Brusslehudbenklæder	Brusslehudbenkleer
 Brut	Bruwt
@@ -3278,6 +3282,7 @@ Brændstof	Bræjstof
 Brændstofregulatortegninger	Bræjstofregulatortegninger
 Brændt	Bræjt
 Brændte	Bræjt
+Brænna	Brænna
 Bræt	Bræt
 Brød	Brøj
 Brødkøbmand	Brøjtjybmaj
@@ -3446,6 +3451,8 @@ Båndstangskanalisering	Båjstangskanalisering
 Båthorn	Båthovn
 Bægerrelikvie	Bæjerrelikwie
 Bækbred	Bækbr
+Bæl	Bæl
+Bælogs	Bælogs
 Bælte	Bæltj
 Bæltebeskytter	Bæltebeskytter
 Bæltekæde	Bæltekæde
@@ -3456,6 +3463,7 @@ Bæltesegl	Bæltesegl
 Bær	Bær
 Bærbar	Bærbar
 Bærbare	Bærbar
+Bærbrus	Bærbrus
 Bærer	Bærer
 Bæreren	Bæreri
 Bæres	Bæres
@@ -4066,6 +4074,7 @@ Cypher	Cypher
 Cyphers	Cyphers
 Cyriks	Cyriks
 Cyrus	Cyrus
+Cælestrasz	Cælestrasz
 D	D
 DAG	DA
 DAGE	DAW
@@ -5013,6 +5022,7 @@ Drægtig	Drægti
 Dræn	Dræn
 Drænende	Dræni
 Dræner	Dræner
+Drænethyst	Drænethyst
 Dræning	Dræning
 Drøm	Drym
 Drømme	Drøm
@@ -5208,26 +5218,40 @@ Dvalesand	Dwalesaj
 Dvælende	Dwæli
 Dværg	Dwærg
 Dværge	Dwærje
+Dværgearvestykke	Dwærjearwestykke
 Dværgebunker	Dwærjbunker
+Dværgedrageskjold	Dwærjedrajeskjold
+Dværgefiskestang	Dwærjefiskestang
+Dværgeflammestav	Dwærjeflammestaw
 Dværgefoliant	Dwærjefoliantj
+Dværgeforsvarer	Dwærjeforswarer
+Dværgehjemmebryg	Dwærjehjemmebryg
 Dværgehonningmjød	Dwærjhonningmjød
 Dværgehåndkanon	Dwærjehåjkanon
+Dværgehåndværksskilt	Dwærjehåjwærksskiltj
 Dværgehåndøkse	Dwærjehåjøkse
 Dværgekaptajnens	Dwærjekaptajnens
 Dværgekranie	Dwærjekranie
 Dværgekvarter	Dwærjkwarter
 Dværgekvarteret	Dwærjekwarteret
 Dværgelager	Dwærjlajer
+Dværgelæderbukser	Dwærjelæderbukser
 Dværgemagistav	Dwærjemajistaw
 Dværgemaske	Dwærjemaske
 Dværgemild	Dwærjmild
+Dværgemorterhold	Dwærjemorterhold
 Dværgen	Dwæri
 Dværgene	Dwæren
 Dværgenes	Dwærens
 Dværgeplade	Dwærjeplade
+Dværgestofbenklæder	Dwærjestofbenkleer
+Dværgestormløb	Dwærjestormløb
 Dværgestout	Dwærjstout
+Dværgeteknikker	Dwærjeteknikker
+Dværgetræhugger	Dwærjetræhugger
 Dværgetønder	Dwærjetøjer
 Dværgevagtens	Dwærjewagtens
+Dværgevåbensmed	Dwærjewåbensme
 Dværgisk	Dwærjisk
 Dværgiske	Dwærjiske
 Dværgrygrad	Dwærgrygra
@@ -5444,6 +5468,7 @@ Dæmper	Dæmper
 Dæmpning	Dæmpning
 Dæmring	Dæmring
 Dæmringens	Dæmringens
+Dæwyns	Dæwyns
 Dér	Dæ
 Dø	Dø
 Død	Døj
@@ -6775,6 +6800,7 @@ Fengus	Fengus
 Fenris	Fenris
 Fenrus	Fenrus
 Fenthwick	Fenthwick
+Fentvig	Fentwi
 Fenwicks	Fenwicks
 Fepil	Fepil
 Feralas	Feralas
@@ -6988,6 +7014,7 @@ Fizzlegear	Fizzlejear
 Fizzles	Fizzles
 Fizzule	Fizzule
 Fizzules	Fizzules
+Fjederspindel	Fjiderspijel
 Fjeld	Fjeld
 Fjeldkojotehugtand	Fjeldkojotehugtaj
 Fjeldmand	Fjeldmaj
@@ -8678,6 +8705,7 @@ Fælvitalitet	Fælwitalitet
 Fælvævede	Fælwæwe
 Fælvæverens	Fælwæwerens
 Fælvævet	Fælwæwet
+Fælyssa	Fælyssa
 Fændrikkappe	Fæjrikkappe
 Fængsel	Fængsel
 Fængselscellenøgle	Fængselscellenøgle
@@ -8698,6 +8726,7 @@ Færdighedspoint	Færdighedspointj
 Færdighedsstigninger	Faerdighejsstigninger
 Færdighedstjek	Faerdighejstjek
 Færge	Færje
+Færleias	Færleias
 Færre	Fær
 Fæste	Fæjst
 Fæstner	Fæjstner
@@ -13823,6 +13852,7 @@ Kavalerens	Kawalerens
 Kavaleriet	Kawaleriet
 Kaylaena	Kaylaena
 Kaylari	Kaylari
+Kaylæna	Kaylæna
 Kaysers	Kaysers
 Kazdors	Kazdors
 Kazons	Kazons
@@ -13941,6 +13971,7 @@ Khonsu	Khonsu
 Khoos	Khoos
 Kibler	Tjibler
 Kierthan	Tjierthan
+Kifers	Tjifers
 Kig	Tji
 Kigger	Tjigger
 Kikkert	Tjikkert
@@ -14214,6 +14245,7 @@ Klokkeringning	Klokkeringning
 Klokkeslag	Klokkeslag
 Klokketriller	Klokketriller
 Klokketræ	Klokketræj
+Klokmort	Klokmort
 Klon	Klon
 Klonøgle	Klunøgle
 Klorens	Klurens
@@ -15683,7 +15715,9 @@ Kærlighedsbrev	Tjærlighedsbrew
 Kærlighedsdrik	Tjærlighedsdrik
 Kærlighedstegn	Tjærlighedstegn
 Kærligt	Tjærli
+Kærn	Tjærn
 Kærnemælksfryd	Tjærnemælksfry
+Kærns	Tjærns
 Kærtegn	Tjærtegn
 Køb	Tjyb
 Købbar	Tjybbar
@@ -15752,6 +15786,7 @@ Køllen	Tjøllen
 Køller	Tjøller
 Køllespecialisering	Tjøllespecialisering
 Køllespecialiseringsrune	Tjøllespecialiseringsrune
+Kølletå	Tjølletå
 Køllætræner	Tjøllætræner
 Kølnvand	Tjølnwåj
 Kølvand	Tjylwåj
@@ -17802,6 +17837,8 @@ Mekanovandrer	Mikanowajrer
 Mekatitan	Mikatitan
 Mekbyggerens	Mekbyggerens
 Mekgineer	Mekgineer
+Mekkamoment	Mekkamoment
+Mekkamoments	Mekkamoments
 Mekkatorque	Mekkatorque
 Mekkatorques	Mekkatorques
 Mel	Mel
@@ -18713,6 +18750,8 @@ Mytologi	Mytoloji
 Myzas	Myzas
 Myzrael	Myzrael
 Myzraels	Myzraels
+Myzræl	Myzræl
+Myzræls	Myzræls
 MÅ	MA
 MÅLLÅS	MÅLLÅS
 MÅLRETNINGEN	MÅLRETNINGEN
@@ -18911,6 +18950,7 @@ Mængde	Mængde
 Mængdeknuser	Mængdeknuser
 Mængden	Mængdi
 Mængdeprygler	Mængdeprygler
+Mærion	Mærion
 Mærk	Mærk
 Mærkaten	Mærkaten
 Mærke	Mærk
@@ -20215,6 +20255,7 @@ Onyxias	Onyxias
 Onyxindlejrede	Unyxijlejre
 Onyxring	Unyxring
 Onyxriverplade	Unyxriwerplade
+Onæya	Unæya
 Oona	Oona
 Oooh	Oooh
 Ooze	Ooze
@@ -21236,6 +21277,7 @@ Piratkostume	Piratkostume
 Piratskibet	Piratskibet
 Piratørering	Piratørering
 Pirrelig	Pirreli
+Pirs	Pirs
 Pirskerbukser	Pirskerbukser
 Pirskerbøf	Pirskerbøf
 Pirskerens	Pirskerens
@@ -23368,6 +23410,8 @@ Rækker	Rækker
 Rækkestørrelse	Rækkstørrelse
 Rækkevidde	Rækkewidde
 Rækkevidden	Rækkewiddi
+Ræne	Ræn
+Rænes	Rænes
 Rævefangstnet	Ræwefangstnet
 Rævehalebeskyttelse	Ræwehalebeskyttelse
 Rævepelstot	Ræwepelstot
@@ -28107,11 +28151,15 @@ Svæver	Swæwer
 Svævetilstand	Swæwetilstaj
 Svøb	Swøb
 Svøbe	Swyb
+Svøbeangreb	Swybeangreb
 Svøbebanner	Swybebanner
 Svøbebanneret	Swybebanneret
 Svøbedata	Swybedata
 Svøbede	Swyb
 Svøbefæstningen	Swøbefæstningi
+Svøbeindtrængeren	Swybeijtrængeren
+Svøbelejre	Swybelejre
+Svøbeproblem	Swybeproblem
 Svøbes	Swybes
 Svøbeskyggeskalpel	Swybeskyggeskalpel
 Svøbeslag	Swøbeslag
@@ -28297,6 +28345,7 @@ Sælg	Sæl
 Sælger	Sæljer
 Sælgere	Sæljere
 Sælgerfod	Sæljerfo
+Sælienne	Sælienne
 Sæmandens	Sæmajens
 Sænk	Sænk
 Sænkede	Sænk
@@ -29539,6 +29588,7 @@ Tooltips	Tooltips
 Tooth	Tooth
 Top	Top
 Topasring	Tupasring
+Topkvalitet	Topkwalitet
 Toppen	Toppi
 Toppens	Toppens
 Toppunktet	Toppunktet
@@ -29897,6 +29947,7 @@ Trolddomsværnskulderstykker	Trolddomswærnskulderstykker
 Trolddomsvæverens	Trolddomswæwerens
 Trolddræbersalen	Trolddræbersalen
 Trolde	Trålde
+Troldebanes	Troldebanes
 Troldebeskytter	Troldebeskytter
 Troldeblodeliksir	Troldeblodeliksir
 Troldeblodseliksir	Tråldeblåwseliksir
@@ -30296,6 +30347,7 @@ Tyvens	Tywens
 Tyveri	Tyweri
 Tyveriets	Tyweriets
 Tyveværktøj	Tywewærktøj
+Tyæha	Tyæha
 TØR	TØR
 Tåbeligt	Tåbeli
 Tåbens	Tåbens
@@ -30353,6 +30405,8 @@ Tårnskjold	Tårnskjold
 Tårnsmedeplan	Tårnsmedeplan
 Tårnstøvler	Tårnstøwler
 Tårntronen	Tårntruni
+Tælan	Tælan
+Tælans	Tælans
 Tæller	Tæller
 Tæm	Tæm
 Tæmmede	Tæmme
@@ -30374,6 +30428,7 @@ Tænk	Tænk
 Tænkehætte	Tænkehætte
 Tænker	Tænker
 Tæppe	Tæp
+Tærars	Tærars
 Tæret	Tæret
 Tæringens	Tæringens
 Tærret	Tærret
@@ -31878,6 +31933,9 @@ Video	Video
 Videokvalitet	Wideokwalitet
 Videre	Videre
 Videresendt	Wideresæntj
+Vidjemanden	Widjemajen
+Vidjemandens	Widjemajens
+Vidjemandsfestivalen	Widjemajsfestiwalen
 Vidn	Widn
 Vidunderet	Widujeret
 Vidunderlige	Widujerli
@@ -32189,6 +32247,7 @@ Vindvævet	Wijwæwet
 Vindånden	Wejåji
 Vindånderne	Wijåjerne
 Vindåndsstav	Wijåjsstaw
+Vindæls	Wijæls
 Vine	Vine
 Vines	Vines
 Vinflaske	Winflaske
@@ -32582,6 +32641,9 @@ Vækkelsens	Wækkelsens
 Vækkende	Wækki
 Vækker	Wækker
 Vækst	Wækst
+Vælan	Wælan
+Vælans	Wælans
+Vælastrasz	Wælastrasz
 Vælde	Wæld
 Vældens	Wældens
 Vældesten	Wældesten
@@ -33050,6 +33112,7 @@ Zamah	Zamah
 Zamahs	Zamahs
 Zamek	Zamek
 Zamja	Zamja
+Zamæl	Zamæl
 Zan	Zan
 Zandalar	Zandalar
 Zandalarerne	Zajalarerne
@@ -33152,6 +33215,7 @@ Zoths	Zoths
 Zotl	Zotl
 Zouchin	Zouchin
 Zraedus	Zraedus
+Zrædus	Zrædus
 Zua	Zua
 Zug	Zug
 Zukk	Zukk
@@ -33168,6 +33232,9 @@ Zverenhoff	Zwirenhoff
 Zweihander	Zweihajer
 Zygand	Zygaj
 Zzzzz	Zzzzz
+Zældarrs	Zældarrs
+Zætar	Zætar
+Zætars	Zætars
 a	a
 aAdvarsel	aAdwarsel
 aAngrib	aAngrib
@@ -34441,6 +34508,7 @@ bTræd	bTræd
 bTusind	bTusind
 bTusinder	bTusinder
 bTusindvis	bTusindvis
+bTvillingekolosserne	bTvillingekolosserne
 bTvivl	bTvivl
 bTvivler	bTvivler
 bTyrande	bTyrande
@@ -36873,6 +36941,7 @@ dværgen	dwæri
 dværgene	dwæren
 dværgenes	dwærens
 dværgeracen	dwærjeracen
+dværgerne	dwærjan
 dværgeskurk	dwærjeskurk
 dværgesmed	dwærjesme
 dværgestout	dwærjestout
@@ -40126,6 +40195,8 @@ gnolaktivitet	gnulaktiwitet
 gnolblod	gnolblåw
 gnolelsker	gnulelsker
 gnolemanke	gnulemanke
+gnoler	gnuler
+gnolerne	gnulerne
 gnoll	gnoll
 gnollblod	gnollblåw
 gnollemanke	gnollemanke
@@ -46129,9 +46200,11 @@ mægtige	mægti
 mægtigere	mægtijere
 mægtigste	mægtijst
 mægtigt	mægti
+mæl	mæl
 mælk	mælk
 mælkeagtige	mælkeagti
 mælkes	mælkes
+mæls	mæls
 mæn	mæn
 mænd	mæj
 mændene	mæjene
