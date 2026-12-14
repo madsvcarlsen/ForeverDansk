@@ -13,4 +13,14 @@ assert(table.concat(ran) == "abc", "runs at once when already loaded")
 local forbidden = { IsForbidden = function() return true end, IsProtected = function() error("forbidden") end }
 assert(ns.isSecure(forbidden), "a forbidden frame counts as secure")
 ns.sweep(forbidden, function() error("swept a forbidden frame") end)
+-- "/fdansk dialekt østvendelbo" chooses the dialect saved as "vendelbo".
+ns.DIALECTS = ns.DIALECTS or { vendelbo = {} }
+local printed = print
+print = function() end
+ForeverDanskDB = {}
+SlashCmdList.FOREVERDANSK("dialekt østvendelbo")
+assert(ForeverDanskDB.dialect == "vendelbo", tostring(ForeverDanskDB.dialect))
+SlashCmdList.FOREVERDANSK("dialekt rigsdansk")
+assert(ForeverDanskDB.dialect == nil)
+print = printed
 print("ok core")

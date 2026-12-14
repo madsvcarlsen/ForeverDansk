@@ -41,7 +41,9 @@ assert(ns.speechText("Well met, Mads the Warrior.") == "Vær hilset, Mads, du Kr
 -- Gossip greeting: the shown frame and the hidden frame the window measures with both get the Danish on SetText.
 GossipGreetingTextMixin = { Setup = function(self, text) self.GreetingText:SetText(text) end }
 local measure = { GreetingText = client.region("") }
-GossipFrame = { Update = function() end, GetChildren = function() return measure end }
+GossipFrame = { Update = function() end, GetChildren = function() return measure end, SetGossipTitle = function(self, t) self:SetTitle(t) end,
+  SetTitle = function(self, t) self.title = t end }
+GossipOptionButtonMixin = { Setup = function(self, info) self:SetText(info.name) end }
 client.loadAddOn("Blizzard_UIPanels_Game")
 local shown = { GreetingText = client.region("") }
 GossipGreetingTextMixin.Setup(shown, "Well met, Mads the Warrior.")
@@ -49,4 +51,14 @@ assert(shown.GreetingText:GetText() == "Vær hilset, Mads, du Kriger.", shown.Gr
 GossipFrame:Update()
 measure.GreetingText:SetText("Well met, Mads the Warrior.")
 assert(measure.GreetingText:GetText() == "Vær hilset, Mads, du Kriger.", measure.GreetingText:GetText())
+-- Gossip options are translated and resized; the window title is the NPC's Danish name.
+local button = client.region("")
+button.Resize = function(self) self.resized = true end
+GossipOptionButtonMixin.Setup(button, { name = "Gryphon Master" })
+assert(button.text == "Grifmester" and button.resized, button.text)
+GossipOptionButtonMixin.Setup(button, { name = "Something nobody translated" })
+assert(button.text == "Something nobody translated")
+
+GossipFrame:SetGossipTitle("Ironforge Guard")
+assert(GossipFrame.title == "Jernsmedje Vagt", GossipFrame.title)
 print("ok speech")

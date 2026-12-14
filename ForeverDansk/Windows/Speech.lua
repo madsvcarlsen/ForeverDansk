@@ -107,7 +107,26 @@ local function hookGreeting(frame)
   greeting(region)
 end
 
+-- Gossip options ("Bank of Ironforge", "Gryphon Master"). The scroll box measures each button after Setup, so the button is resized to the Danish text here.
+local function option(button)
+  if ns.showEnglish() then return end
+  local text = button:GetText()
+  if not text or secret(text) then return end
+  local da = ns.speechText(text)
+  if da then
+    button:SetText(da)
+    button:Resize()
+  end
+end
+
 ns.onAddOnLoaded("Blizzard_UIPanels_Game", function()
+  if GossipOptionButtonMixin then hooksecurefunc(GossipOptionButtonMixin, "Setup", option) end
+  if GossipFrame and GossipFrame.SetGossipTitle then
+    hooksecurefunc(GossipFrame, "SetGossipTitle", function(self, title)
+      local da = not ns.showEnglish() and title and not secret(title) and ns.npcName and ns.npcName(title)
+      if da then self:SetTitle(da) end
+    end)
+  end
   if GossipGreetingTextMixin then hooksecurefunc(GossipGreetingTextMixin, "Setup", hookGreeting) end
   -- shortcut: the window measures with a hidden greeting frame that is hooked after the first Update, so the first gossip window of a session is sized for the English text.
   if GossipFrame and GossipFrame.Update then

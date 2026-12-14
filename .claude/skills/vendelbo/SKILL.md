@@ -5,9 +5,9 @@ description: Rules and workflow for the Vendelbomål dialect in ForeverDansk. Us
 
 # Vendelbo
 
-Vendelbomål is the dialect of Vendsyssel in North Jutland. ForeverDansk offers it as a setting on top of standard Danish: `/fdansk dialekt vendelbo`, then `/reload`; `/fdansk dialekt rigsdansk` switches back. The lookup order is Vendelbo, then standard Danish, then English.
+ForeverDansk offers East Vendelbo (østvendelbomål), the dialect of eastern Vendsyssel in North Jutland, as a setting on top of standard Danish: `/fdansk dialekt østvendelbo` (or `vendelbo`), then `/reload`; `/fdansk dialekt rigsdansk` switches back. The lookup order is Vendelbo, then standard Danish, then English.
 
-The user understands Vendelbomål from their grandparents but does not speak it. The user is the ear; sources are the evidence. Every form needs one of the two.
+The user grew up with East Vendelbo and understands it but does not speak it. Where sources differ by area, the East Vendelbo form wins, and the user's memory of East Vendelbo (tjøj, awekat) outranks a source from elsewhere in Vendsyssel. The internal key stays `vendelbo` so saved settings keep working. The user is the ear; sources are the evidence. Every form needs one of the two.
 
 ## Workflow
 

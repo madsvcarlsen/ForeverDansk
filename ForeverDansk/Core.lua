@@ -351,7 +351,8 @@ hooksecurefunc(GameTooltip, "Show", function(tip) if ns.debug then ns.debugToolt
 
 SLASH_FOREVERDANSK1 = "/fdansk"
 SlashCmdList.FOREVERDANSK = function(arg)
-  local dialect = arg and arg:match("^dialekt%s*(%a*)$")
+  local dialect = arg and arg:match("^dialekt%s*([%a\128-\255]*)$")
+  if dialect == "østvendelbo" then dialect = "vendelbo" end
   if dialect then
     ForeverDanskDB = ForeverDanskDB or {}
     if ns.DIALECTS and ns.DIALECTS[dialect] then
@@ -359,10 +360,10 @@ SlashCmdList.FOREVERDANSK = function(arg)
     elseif dialect == "rigsdansk" or dialect == "standard" then
       ForeverDanskDB.dialect = nil
     else
-      print("ForeverDansk: /fdansk dialekt vendelbo eller /fdansk dialekt rigsdansk")
+      print("ForeverDansk: /fdansk dialekt østvendelbo eller /fdansk dialekt rigsdansk")
       return
     end
-    print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect or "rigsdansk") .. ". Skriv /reload for at skifte.")
+    print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect and "østvendelbo" or "rigsdansk") .. ". Skriv /reload for at skifte.")
     return
   end
   if arg == "indstillinger" then

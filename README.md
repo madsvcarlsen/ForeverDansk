@@ -3,7 +3,7 @@
 A World of Warcraft: Forever addon that shows the game in Danish: menus, windows, tooltips, spells, items and system messages. Install it from CurseForge or copy the `ForeverDansk` folder into `Interface/AddOns`.
 
 - Hold Alt over a tooltip to see the English original.
-- `/fdansk dialekt vendelbo` and `/reload` switch to the Vendsyssel dialect; `/fdansk dialekt rigsdansk` switches back to rigsdansk.
+- `/fdansk dialekt østvendelbo` and `/reload` switch to East Vendelbo (østvendelbomål), the dialect of eastern Vendsyssel; `/fdansk dialekt rigsdansk` switches back to rigsdansk.
 
 ## Translated so far
 
@@ -14,7 +14,7 @@ A World of Warcraft: Forever addon that shows the game in Danish: menus, windows
 | Client data | 64,722 | 100,686 | 64.3% |
 | Server text | 55,717 | 65,901 | 84.5% |
 | GlobalStrings in a hooked window | 8,084 | 22,389 | 36.1% |
-| Vendelbomål (Danish words that differ from rigsdansk) | 31,779 | 50,298 | 63.2% |
+| Østvendelbomål (Danish words that differ from rigsdansk) | 31,779 | 50,298 | 63.2% |
 <!-- /coverage -->
 
 Unique English strings in the game's client data and in the text the server sends. [COVERAGE.txt](COVERAGE.txt) has the count per table and column, made with `make report`.

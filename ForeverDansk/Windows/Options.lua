@@ -42,9 +42,9 @@ local dialect = Settings.RegisterProxySetting(category, "FOREVERDANSK_DIALECT", 
 Settings.CreateDropdown(category, dialect, function()
   local container = Settings.CreateControlTextContainer()
   container:Add("rigsdansk", "Rigsdansk")
-  container:Add("vendelbo", "Vendelbomål")
+  container:Add("vendelbo", "Østvendelbomål")
   return container:GetData()
-end, "Skift mellem rigsdansk og Vendelbomål.")
+end, "Skift mellem rigsdansk og østvendelbomål.")
 
 -- Turning the addon off uses the game's own addon list, so nothing stays half translated.
 if CreateSettingsButtonInitializer and C_AddOns and C_AddOns.DisableAddOn then
