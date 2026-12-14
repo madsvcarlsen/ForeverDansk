@@ -6,10 +6,10 @@ desc	Only the bottom half of this journal page remains.	Kun den nederste halvdel
 desc	Although most of the text is long faded, some words can still be read.	Størstedelen af teksten er for længst bleget væk, men nogle ord kan stadig læses.	claude-haiku-5-5
 desc	Although the pages are covered in mud, some words can be read.	Selv om siderne er dækket af mudder, kan nogle ord stadig læses.	claude-haiku-5-5
 desc	Through thick blood a few words still remain legible.	Gennem det tykke blod er nogle få ord stadig læselige.	claude-haiku-5-5
-desc	Your official "I went to the Jasperlode Mine and all I got was this lousy shirt" T-shirt	Din officielle „Jeg var i Jaspisåre-minen, og alt, jeg fik, var denne elendige skjorte“-T-shirt	claude-haiku-5-5
+desc	Your official "I went to the Jasperlode Mine and all I got was this lousy shirt" T-shirt	Din officielle „Jeg var i Jaspisåreminen, og alt, jeg fik, var denne elendige skjorte“-T-shirt	madsvcarlsen
 desc	There is a note attached.	Der er en seddel fastgjort.	claude-haiku-5-5
 desc	Your official "I went to the Darkhollow Mine and all I got was this lousy shirt" T-shirt	Din officielle „Jeg var i Darkhollow-minen, og alt, jeg fik, var denne elendige skjorte“-T-shirt	claude-haiku-5-5
-desc	Your official "I went to the Fargodeep Mine and all I got was this lousy shirt" T-shirt	Din officielle „Jeg var i Fargodeep-minen, og alt, jeg fik, var denne elendige skjorte“-T-shirt	claude-haiku-5-5
+desc	Your official "I went to the Fargodeep Mine and all I got was this lousy shirt" T-shirt	Din officielle „Jeg var i Fargodeepminen, og alt, jeg fik, var denne elendige skjorte“-T-shirt	madsvcarlsen
 desc	Teaches Frost Ward (Rank 5).	Lærer dig Frostværn (Rang 5).	claude-haiku-5-5
 desc	Teaches Fire Blast (Rank 1).	Lærer dig Ildstød (Rang 1).	claude-haiku-5-5
 desc	Teaches Fireball (Rank 2).	Lærer dig Ildkugle (Rang 2).	claude-haiku-5-5
@@ -507,7 +507,7 @@ desc	Teaches you how to craft a Deviate Scale Cloak.	Lærer dig at fremstille en
 desc	Teaches you how to craft Deviate Scale Gloves.	Lærer dig at fremstille Handsker af Deviantskæl.	claude-haiku-5-5
 desc	Teaches you how to craft a Deviate Scale Belt.	Lærer dig at fremstille et Bælte af Deviantskæl.	claude-haiku-5-5
 desc	Teaches Taunt (Rank 1).	Lærer dig Provokation (Rang 1).	claude-haiku-5-5
-desc	Alterac Old-and-Yellow	Alterac Gammel-og-gul	claude-haiku-5-5
+desc	Alterac Old-and-Yellow	Alterak Gammel-og-gul	madsvcarlsen
 desc	Teaches you how to craft Savory Deviate Delight.	Lærer dig at fremstille en pikant Deviant-delikatesse.	claude-haiku-5-5
 desc	Teaches you how to make an Elixir of Giant Growth.	Lærer dig at fremstille en Eliksir af Kæmpevækst.	claude-haiku-5-5
 desc	Teaches you how to make a Flash Bomb.	Lærer dig at fremstille en Blitzbombe.	claude-haiku-5-5
@@ -1269,8 +1269,8 @@ desc	An answer in blue is always true.	Et svar i blåt er altid sandt.	claude-ha
 desc	You will find something wonderful tomorrow.	I morgen finder du noget vidunderligt.	claude-haiku-5-5
 desc	Many a false step is made by standing still.	Mange et falsk skridt tages ved at stå stille.	claude-haiku-5-5
 desc	Guaranteed to contain an item of value!	Garanteret at indeholde en værdifuld genstand!	claude-haiku-5-5
-desc	May only be used in Alterac Valley.	Må kun bruges i Alterac-dalen.	claude-haiku-5-5
-desc	From the mountain springs of Alterac!	Fra bjergkilderne i Alterac!	claude-haiku-5-5
+desc	May only be used in Alterac Valley.	Må kun bruges i Alterakdalen.	madsvcarlsen
+desc	From the mountain springs of Alterac!	Fra bjergkilderne i Alterak!	madsvcarlsen
 desc	Teaches you how to craft the Might of the Timbermaw.	Lærer dig at fremstille Tømmergabs Vælde.	claude-haiku-5-5
 desc	Teaches you how to craft Timbermaw Brawlers.	Lærer dig at fremstille Tømmergab-kampvanter.	claude-haiku-5-5
 desc	Teaches you how to craft Dawn Treaders.	Lærer dig at fremstille Daggrytrædere.	claude-haiku-5-5
@@ -1381,7 +1381,7 @@ desc	Teaches you how to make a Darkrune Breastplate.	Lærer dig at fremstille en
 desc	Teaches you how to make a Darkrune Helm.	Lærer dig at fremstille en Mørkerunehjelm.	claude-haiku-5-5
 desc	Medal awarded for fighting in Warsong Gulch	Medalje tildelt for kamp i Krigssangslugten.	madsvcarlsen
 desc	Medal awarded for fighting in Arathi Basin	Medalje tildelt for kamp i Arathibækkenet.	madsvcarlsen
-desc	Medal awarded for fighting in Alterac Valley	Medalje tildelt for kamp i Alterac-dalen.	claude-haiku-5-5
+desc	Medal awarded for fighting in Alterac Valley	Medalje tildelt for kamp i Alterakdalen.	madsvcarlsen
 desc	Teaches you how to craft a Black Whelp Tunic.	Lærer dig at fremstille en Sort Dragehvalpetunika.	madsvcarlsen
 desc	Fights the funk of the Forsaken with the power of pine!	Bekæmper de Udødes stank med fyrretræets kraft!	claude-haiku-5-5
 desc	Suitable for ruining the contents of a keg...	Velegnet til at ødelægge indholdet af en tønde...	claude-haiku-5-5
@@ -1597,7 +1597,7 @@ desc	A tome detailing the art of converting deathstones into a monstrous spider 
 desc	This book is covered in mud, but has runes inscribed on its pages, and a short note in a some sort of slang.	Denne bog er dækket af mudder, men der er runer skrevet på siderne og en kort note på en slags tyvesprog.	claude-haiku-5-5
 desc	A message written in thieves' cant	En besked skrevet i tyvesprog.	claude-haiku-5-5
 desc	Teaches you a new Engraving ability.	Lærer dig en ny evne i gravering.	claude-haiku-5-5
-desc	West of ridgepoint tower. Near the stump behind the prowler den.	Vest for Kamspids-tårnet. Nær stubben bag Snigerens hule.	madsvcarlsen
+desc	West of ridgepoint tower. Near the stump behind the prowler den.	Vest for Kamspids-tårnet. Nær stubben bag Strejferens hule.	madsvcarlsen
 desc	Somewhat self-indulgent, but nevertheless a fine addition to any library's collection.	Lidt selvglad, men alligevel en fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
 desc	Research notes from the Tower of Azora. A fine addition to any library's collection.	Forskningsnoter fra Azora Tårn. En fin tilføjelse til ethvert biblioteks samling.	madsvcarlsen
 desc	A torn piece of what seems to be a map...	Et revet stykke af, hvad der ser ud til at være et kort...	claude-haiku-5-5
@@ -1679,7 +1679,7 @@ desc	The engraving reads: While __ both __ kneel __ the __ in __ cemetery.	Grave
 desc	The engraving reads: __ wearing __ rings __ before __ statue __ the __	Graveringen lyder: __ bærende __ ringe __ foran __ statuen __ de __	claude-haiku-5-5
 desc	A traditional totem... twisted and gnarled by dark magic, nearly unrecognizable to those that commune with the elements.	Et traditionelt totem... vredet og knudret af mørk magi, næsten ugenkendeligt for dem, der står i forbindelse med elementerne.	claude-haiku-5-5
 desc	0-4-5-1	0-4-5-1	claude-haiku-5-5
-desc	Follow the river north; past the Alterac Mountains. What you seek lies beneath the falling rapids.	Følg floden mod nord, forbi Alterac-bjergene. Det, du søger, ligger under de faldende stryg.	claude-haiku-5-5
+desc	Follow the river north; past the Alterac Mountains. What you seek lies beneath the falling rapids.	Følg floden mod nord, forbi Alterakbjergene. Det, du søger, ligger under de faldende stryg.	madsvcarlsen
 desc	Good intel ain't cheap.	Gode efterretninger er ikke billige.	claude-haiku-5-5
 desc	Throw some overboard to lure out a big one!	Kast nogle over bord for at lokke en stor fisk frem!	claude-haiku-5-5
 desc	Heal 10 different beasts, then use this idol to learn a new ability.	Helbred 10 forskellige bæster, og brug derefter denne idol til at lære en ny evne.	claude-haiku-5-5
@@ -1766,7 +1766,7 @@ desc	A strange text defending demons, yet nevertheless a fine addition to any li
 desc	Tales frightening enough to scare even the most hardy of warriors. A fine addition to any library's collection.	Historier skræmmende nok til at forskrække selv de tøffeste krigere. En fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
 desc	The strange passages are faint but somewhat readable despite water damage. A fine addition to any library's collection.	De mærkelige passager er falmede, men stadig nogenlunde læselige trods vandskader. En fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
 desc	Contains useful tips for keeping pet imps out of your reagents. A fine addition to any library's collection.	Indeholder nyttige råd om at holde dine smådjævle-kæledyr væk fra dine reagenser. En fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
-desc	A shipment of lumber from Stranglethorn Vale that can be of use to your faction in Arathi Highlands.	En forsendelse tømmer fra Kvæletornsdalen, der kan være til nytte for din fraktion i Arathi-højlandet.	claude-haiku-5-5
+desc	A shipment of lumber from Stranglethorn Vale that can be of use to your faction in Arathi Highlands.	En forsendelse tømmer fra Kvæletornsdalen, der kan være til nytte for din fraktion i Arathihøjlandet.	madsvcarlsen
 desc	Good ol' raisins and peanuts...and more!	Gode gamle rosiner og jordnødder... og meget mere!	claude-haiku-5-5
 desc	This seems to match the description of the voidcore that Wirdal needs, but it appears to be completely inert. There must be a way to recharge this...	Det ser ud til at svare til beskrivelsen af den Tomrumskerne, som Wirdal har brug for, men den virker helt død. Der må være en måde at lade den op igen på...	claude-haiku-5-5
 desc	This object seems to draw in all surrounding light and warmth. It is very cold to the touch.	Dette objekt ser ud til at suge alt lys og al varme omkring sig. Det er iskoldt at røre ved.	claude-haiku-5-5
@@ -1789,7 +1789,7 @@ desc	A lost gift from Elune to the Wildkin.	En tabt gave fra Elune til Wildkin.	
 desc	Recovered from a shell beneath the Dreaming Sea.	Bjærget fra en skal under Drømmehavet.	claude-haiku-5-5
 desc	Delirious rantings of the Harpy Queen.	Harpy-dronningens vanvittige vrøvl.	claude-haiku-5-5
 desc	Battle plans of a Keeper of the Grove gone mad.	Slagplaner fra en Lundvogter, der er blevet gal.	claude-haiku-5-5
-desc	Field Report from the Twilight Grove	Feltrapport fra Tusmørke-lunden.	claude-haiku-5-5
+desc	Field Report from the Twilight Grove	Feltrapport fra Tusmørkelunden.	madsvcarlsen
 desc	Field Report from Bough Shadow.	Feltrapport fra Grenskyggen.	claude-haiku-5-5
 desc	Field Report from Dream Bough.	Feltrapport fra Drømmegrenen.	claude-haiku-5-5
 desc	Field Report from Seradane.	Feltrapport fra Seradane.	claude-haiku-5-5
@@ -1806,7 +1806,7 @@ desc	Intelligence report from Shaol'watha	Efterretningsrapport fra Shaol'watha.	
 desc	Intelligence report from Skulk Rock	Efterretningsrapport fra Snigeklippen.	claude-haiku-5-5
 desc	Intelligence report from Oneiros	Efterretningsrapport fra Oneiros.	claude-haiku-5-5
 desc	Intelligence report from the Twin Colossals	Efterretningsrapport fra Tvillingekolosserne.	claude-haiku-5-5
-desc	Intelligence report from the Ruins of Ravenwind	Efterretningsrapport fra Ravnevind-ruinerne.	claude-haiku-5-5
+desc	Intelligence report from the Ruins of Ravenwind	Efterretningsrapport fra Ravnevindruinerne.	madsvcarlsen
 desc	This message will self-destruct when you accept it. The Field Captain will disavow all knowledge of your actions.	Denne besked vil selvdestruere, når du accepterer den. Feltkaptajnen vil nægte at have kendskab til dine handlinger.	claude-haiku-5-5
 desc	Allows you to share this mission with party members.	Giver dig mulighed for at dele denne mission med gruppemedlemmer.	claude-haiku-5-5
 desc	Grave dust from the resting place of one murdered by those most loved...	Gravstøv fra hvilestedet for en, der blev myrdet af dem, man elskede mest...	claude-haiku-5-5
@@ -1913,7 +1913,7 @@ desc	Cuthbert has imparted Rowan's final blessing upon this instrument. Hopefull
 desc	It smells awful.	Det lugter forfærdeligt.	claude-haiku-5-5
 desc	You feel sick to your stomach when your bare flesh makes contact with this runestone.	Du får det kvalmt i maven, når din nøgne hud rører ved denne runesten.	claude-haiku-5-5
 desc	Weak magic emanates from the scroll. It seems to be pointing you towards something... or someone.	Der udgår svag magi fra rullen. Den synes at pege dig hen mod noget... eller nogen.	claude-haiku-5-5
-desc	Proof of demise of the Warchief of Blackrock Mountain	Bevis for døden af Sortklippe-bjergets hærkonge	madsvcarlsen
+desc	Proof of demise of the Warchief of Blackrock Mountain	Bevis for døden af Sortklippebjergets hærkonge	madsvcarlsen
 desc	Teaches you how to make Fiery Plate Gaunlets.	Lærer dig at fremstille flammende pladepanserhandsker.	claude-haiku-5-5
 desc	An unusual mixture that smells foul and emanates a strange power.	En usædvanlig blanding, der lugter ussel og udstråler en mærkelig kraft.	claude-haiku-5-5
 desc	This thing is hot. Like, HOT hot.	Den her ting er hed. Og jeg mener HED hed.	claude-haiku-5-5
@@ -2723,7 +2723,7 @@ desc	Only the procurer could tell whether it was pulled from a harpy or a hippog
 desc	Retractable claw, like a razor, on the middle toe.	Indtrækkelig klo, skarp som et barberblad, på mellemtåen.	claude-haiku-5-5
 desc	A large fragment of an even larger crystal. Residual magic can be felt trickling between your fingers.	Et stort stykke af en endnu større krystal. Man kan mærke restmagi sive mellem fingrene.	claude-haiku-5-5
 desc	While this is in your possession, you are able to safely interact with unstable mana found throughout Shen'dralas.	Så længe du har dette på dig, kan du trygt omgå den ustabile mana, der findes i hele Shen'dralas.	claude-haiku-5-5
-desc	A small glowing stone empowered with the magical essence of Skywall. It is often used as both a currency and a source of magical energy on Zephras Isle.	En lille, glødende sten, fyldt med den magiske essens fra Himmelmuren. Den bruges ofte både som valuta og som kilde til magisk energi på Zefras-øen.	madsvcarlsen
+desc	A small glowing stone empowered with the magical essence of Skywall. It is often used as both a currency and a source of magical energy on Zephras Isle.	En lille, glødende sten, fyldt med den magiske essens fra Himmelmuren. Den bruges ofte både som valuta og som kilde til magisk energi på Zefrasøen.	madsvcarlsen
 desc	Teaches you how to make a Greater Healing Potion.	Lærer dig at fremstille en Kraftig Helbredende Drik.	madsvcarlsen
 desc	Teaches you how to make a Clever Poultice.	Lærer dig at fremstille et Snedigt Mudderomslag.	claude-haiku-5-5
 desc	Teaches you how to make a Superior Healing Potion.	Lærer dig at fremstille en Fortrinlig Helbredende Drik.	claude-haiku-5-5
@@ -2740,7 +2740,7 @@ desc	It has the glow of life, but no warmth.	Den har livets glød, men ingen var
 desc	Contains the very spark of creativity.	Rummer selve gnisten af kreativitet.	claude-haiku-5-5
 desc	Packed to the brim with totems used by the centaur as currency. Delivering this to one of the rivaling clans is sure to earn their favor.	Proppet til randen med totemer, som kentaurerne bruger som valuta. At levere dem til en af de rivaliserende klaner er helt sikkert nok til at vinde deres gunst.	claude-haiku-5-5
 desc	Letters and packages for delivery to Everlook.	Breve og pakker til levering i Evigvagt.	madsvcarlsen
-desc	Letters and packages for delivery to Mount Hyjal.	Breve og pakker til levering til Hyjal-bjerget.	claude-haiku-5-5
+desc	Letters and packages for delivery to Mount Hyjal.	Breve og pakker til levering til Hyjalbjerget.	madsvcarlsen
 desc	A single vial of this mystical water can bring about a torrent of rainfall.	Et enkelt hætteglas af dette mystiske vand kan fremkalde et voldsomt skybrud.	claude-haiku-5-5
 desc	The journal is filled with atmospheric weather and rocket staging information.	Dagbogen er fyldt med noter om atmosfærisk vejr og raketters trinadskillelse.	claude-haiku-5-5
 desc	Covered in the guts of countless swamp fish.	Dækket af indvolde fra utallige sumpfisk.	claude-haiku-5-5
@@ -2839,7 +2839,7 @@ desc	Teaches you how to make EZ-Thro Magnetic Displacer.	Lærer dig at fremstill
 desc	Teaches you how to make SAF-T Teleport.	Lærer dig at fremstille SAF-T Teleport.	claude-haiku-5-5
 desc	Deep dents and scratches mar the dull surface of the intricate Kaldorei patterns. Faded but legible script on the inside of the band reads 'With love always, KG'.	Dybe buler og ridser skæmmer den matte overflade på de indviklede kaldorei-mønstre. Indvendigt på ringen står en falmet, men læselig indskrift: 'Med kærlighed altid, KG'.	claude-haiku-5-5
 desc	This cool and stringy moss feels slightly damp and seems to stick to your fingers.	Denne kølige og trævlede mos føles lidt fugtig og synes at klæbe til fingrene.	claude-haiku-5-5
-desc	These feathers are soft and just slightly oily. Perfect for insulation against the cool, damp climates of Shadowgale Forest.	Disse fjer er bløde og en smule fedtede. Perfekte til isolering mod det kølige, fugtige klima i Skyggevind-skoven.	claude-haiku-5-5
+desc	These feathers are soft and just slightly oily. Perfect for insulation against the cool, damp climates of Shadowgale Forest.	Disse fjer er bløde og en smule fedtede. Perfekte til isolering mod det kølige, fugtige klima i Skyggevindskoven.	madsvcarlsen
 desc	Drenched in the blood of those who were once promised a brighter future.	Gennemblødt af blodet fra dem, der engang fik lovet en lysere fremtid.	claude-haiku-5-5
 desc	At least now his traitorous tongue is silenced.	I det mindste er hans forræderske tunge nu tavs.	claude-haiku-5-5
 desc	This crumpled missive is written in elegant handwriting.	Dette krøllede brev er skrevet med elegant håndskrift.	claude-haiku-5-5
@@ -3050,7 +3050,7 @@ desc	Teaches you how to craft Sabatons of Glory.	Lærer dig at fremstille Sabato
 desc	Redeem with Aisarra Nightmeadow for an armorcrafting recipe of your choice from her current selection.	Indløs hos Aisarra Natteeng for en opskrift på rustningssmedning efter eget valg fra hendes nuværende udvalg.	claude-haiku-5-5
 desc	Awarded to the winners of the Stranglethorn Fishing Extravaganza. Exchange for a prize of your choosing from Jang.	Tildeles vinderne af Kvæletorn-fiskekonkurrencen. Byt den hos Jang til en præmie efter eget valg.	claude-haiku-5-5
 desc	The Questioner had a variety of keys on his person, but this one is particularly ornate.	Spørgeren bar på en mængde nøgler, men denne her er særligt udsmykket.	claude-haiku-5-5
-desc	Acquired from disenchanting items from Hyjal Summit or Barrow Deeps. Its power can be harnessed in the creation of powerful crafted items.	Fås ved affortrylning af genstande fra Hyjal-toppen eller Gravhøjdybene. Dens kraft kan bruges til at fremstille kraftfulde genstande.	claude-haiku-5-5
+desc	Acquired from disenchanting items from Hyjal Summit or Barrow Deeps. Its power can be harnessed in the creation of powerful crafted items.	Fås ved affortrylning af genstande fra Hyjaltoppen eller Gravhøjdybene. Dens kraft kan bruges til at fremstille kraftfulde genstande.	madsvcarlsen
 desc	A strange collection of maps, pictures, and official-looking documents. This might be worth a bit of gold at a merchant... or it might be worth a lot more to the right person.	En underlig samling kort, billeder og officielt udseende dokumenter. Det kan give lidt guld hos en købmand... eller langt mere hos den rette person.	claude-haiku-5-5
 desc	A few nonsensical letters and numbers are scribbled onto the parchment.	Nogle meningsløse bogstaver og tal er kradset ned på pergamentet.	claude-haiku-5-5
 desc	Runecloth waterlogged with the Well of Eternity	Runestof gennemvædet af Evighedens brønd.	claude-haiku-5-5

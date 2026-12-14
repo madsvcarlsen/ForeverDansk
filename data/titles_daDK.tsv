@@ -21,10 +21,10 @@ title	Alchemy Trainer	Alkemitræner	claude-haiku-5-5
 title	Ale and Wine	Øl og vin	claude-haiku-5-5
 title	Alliance Ambassador	Alliance-ambassadør	claude-haiku-5-5
 title	Alliance Cloth Quartermaster	Alliance-stofforsyningsmester	madsvcarlsen
-title	Alliance Outrunner	Alliance-løber	claude-haiku-5-5
+title	Alliance Outrunner	Alliance-forløber	madsvcarlsen
 title	Alliance Peacekeeper	Alliance-fredsbevarer	claude-haiku-5-5
 title	Altar Boy	Alterdreng	claude-haiku-5-5
-title	Alterac Valley Battlemaster	Kampmester i Alterac-dalen	madsvcarlsen
+title	Alterac Valley Battlemaster	Kampmester i Alterakdalen	madsvcarlsen
 title	Amateur Chef	Amatørkok	claude-haiku-5-5
 title	Amateur Daredevil	Amatørvovehals	claude-haiku-5-5
 title	Ammunition Vendor	Ammunitionssælger	claude-haiku-5-5
@@ -110,7 +110,7 @@ title	Bird Pet Trainer	Fuglekæledyrstræner	claude-haiku-5-5
 title	Bird Trainer	Fugletræner	claude-haiku-5-5
 title	Blackhand Legion	Sorthånd Legion	madsvcarlsen
 title	Blackhand Legion Armorsmith	Sorthånd Legion-rustningssmed	madsvcarlsen
-title	Blackrock Clan Outrunner	Sortklippeklan-løber	madsvcarlsen
+title	Blackrock Clan Outrunner	Sortklippeklan-forløber	madsvcarlsen
 title	Blackrock Leatherworker	Sortklippe-lædermager	madsvcarlsen
 title	Blacksmith	Smed	madsvcarlsen
 title	Blacksmith Trainer	Smedetræner	claude-haiku-5-5
@@ -268,7 +268,7 @@ title	Elder Crone	Gamle heks	madsvcarlsen
 title	Elder Far Seer	Gamle fjernseer	madsvcarlsen
 title	Elder Farseer	Gamle fjernseer	madsvcarlsen
 title	Elder Windshaper	Gamle vindformer	madsvcarlsen
-title	Elder of Zephras Isle	Ældste på Zefras-øen	madsvcarlsen
+title	Elder of Zephras Isle	Ældste på Zefrasøen	madsvcarlsen
 title	Elder of the High Order	Ældste af Den Høje Orden	madsvcarlsen
 title	Elemental Leatherworking Trainer	Elementarlædertræner	claude-haiku-5-5
 title	Emerald Circle	Emerald Circle	claude-haiku-5-5
@@ -410,7 +410,7 @@ title	Herbalist	Urtekyndig	claude-haiku-5-5
 title	Herbalist <Needs Model>	Herbalist <Needs Model>	claude-haiku-5-5
 title	High Chieftain	Højhøvding	claude-haiku-5-5
 title	High Commander of Stormwind Defense	Højkommandør for Stormvind-forsvaret	claude-haiku-5-5
-title	High Elder of Zephras Isle	Høj Ældste af Zefras-øen	madsvcarlsen
+title	High Elder of Zephras Isle	Høj Ældste af Zefrasøen	madsvcarlsen
 title	High Order	Den Høje Orden	madsvcarlsen
 title	High Order Cloth Quartermaster	High Order-stofforsyningsmester	madsvcarlsen
 title	High Order Magister	High Order-magister	claude-haiku-5-5
@@ -679,7 +679,7 @@ title	Ram Breeder	Vædderavler	claude-haiku-5-5
 title	Ram Riding Instructor	Vædderridelærer	claude-haiku-5-5
 title	Ram Riding Trainer	Vædderridetræner	claude-haiku-5-5
 title	Ranged Skills Trainer	Skydevåbenfærdighedstræner	madsvcarlsen
-title	Rangers of Thendal Grove	Skovløbere fra Thendal-lunden	madsvcarlsen
+title	Rangers of Thendal Grove	Skovløbere fra Thendallunden	madsvcarlsen
 title	Raptor Handler	Rovøglehåndterer	madsvcarlsen
 title	Raptor Pet Trainer	Rovøglekæledyrstræner	madsvcarlsen
 title	Raptor Riding Trainer	Rovøgleridetræner	madsvcarlsen

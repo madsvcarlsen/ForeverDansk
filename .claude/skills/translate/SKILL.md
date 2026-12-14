@@ -37,7 +37,7 @@ A translation agent is a translator: it reads each row, understands it in contex
   - A name without "The" has no ending: Ironforge is Jernsmedje, as Rivendell is Kløvedal.
   - "The X" takes the definite ending on the noun: The Cauldron is Kedlen, The Dragonmurk is Dragemørket.
   - An adjective with a noun keeps its article: Den Svidende Kløft, De Golde Sletter.
-  - A proper name plus an ordinary noun is one word with a hyphen: Elwynn-skoven, Arathi-højlandet, Stormvind-havnen. A name of a person in the genitive has no hyphen: Featherbeards Hytte.
+  - A place name built from a name plus an ordinary noun is one word: Elwynnskoven, Arathihøjlandet, Orgrimmarportene. A clan, faction or city name before a noun that is not a place is decided case by case (Sortklippe-orkerne, Defias Broderskabet). A name of a person in the genitive has no hyphen: Featherbeards Hytte.
   - A name that the game uses in a text with other words (a quest, a spell) follows the same table.
 
 ## Where text comes from

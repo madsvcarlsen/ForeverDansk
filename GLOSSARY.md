@@ -432,6 +432,20 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Lord | Herre | Herre Alexei Barov, Klippenæve Herre |
 | Warchief | Hærkonge | Hordens leder: Hærkonge Træll, Hærkongen, Hærkongens |
 | Warlord | Krigsherre | som i "Afghanistans krigsherrer"; Krigsherre Kromzar |
+| Alterac | Alterak | Alterakdalen, Alterakbjergene |
+| Prowler | Strejfer | Slettestrejfer, Savannestrejfer; Prowlers (sko) er Strejfesko; Stalker er Snigjæger |
+| Highway (i stednavne) | Hovedvej | Søkam Hovedvej, Mørkjern Hovedvej |
+| Vejnavne | ubestemt form | Guldvej, Søkam Hovedvej, Skrækvingesti; pas beholder bestemt form (Sortklippepasset) |
+| Outrunner | Forløber | Forløberens Bue, Sortklippe Forløber |
+| Renegade | Frafalden | Sortklippe Frafalden, Den Frafaldnes Støvler, De Frafaldne |
+| Windrunner (slægtsnavn) | Vindløber | Sylvanas Vindløber, Vindløbers |
+| Rabid | Gal | som i hundegalskab: Gal Skovulv, Gale Tidselbjørne, Galt Raseri |
+| Badlands | Ødemarken | Ødemarkens, Ødemarksbourbon |
+| Wasteland | Ødeland | Ødelandsområder; Wastewander er Ødevandrer |
+| Bank (flodbred) | Bred | Den Formørkede Bred, Den Tyste Bred |
+| Post (i stednavne) | -posten | Blodgiftposten, Splintertræposten, Gunstans Post |
+| Outpost (i stednavne) | -skansen | Sølvvingeskansen, Zoram'garskansen, Nordportens Skanse |
+| Hag (titel) | Kælling, foran navnet | Kællingen Myranda, Kællingen Grezla |
 | Grunt | Krigskarl (flertal krigskarle, krigskarlene) | Orgrimmar Krigskarl, Krigskarls Bælte; ikke Soldat, Fodsoldat eller Grunzer |
 | Thrall (navnet) | Træll (genitiv Trælls) | Herold af Træll, Trælls Fæstning; træl som almindeligt ord forbliver Træl; Thrallmar forbliver uændret |
 | Adept | Adept (bestemt form adepten) | Skarlagen Adept, Adeptens Kappe, Kraftig Adeptkåbe |

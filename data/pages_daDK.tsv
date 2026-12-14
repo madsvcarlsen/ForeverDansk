@@ -142,13 +142,13 @@ statcat	Secondary Skills	Sekundære Færdigheder	unknown
 statcat	Gear	Udstyr	unknown
 statcat	Dungeons & Raids	Dungeons & Togter	madsvcarlsen
 statcat	Boss Kills	Bossdrab	unknown
-stat	Alterac Valley victories	Sejre i Alterac-dalen	unknown
+stat	Alterac Valley victories	Sejre i Alterakdalen	madsvcarlsen
 stat	Arathi Basin victories	Sejre i Arathibækkenet	madsvcarlsen
 stat	Warsong Gulch battles	Kampe i Krigssangslugten	unknown
-stat	Alterac Valley battles	Kampe i Alterac-dalen	unknown
+stat	Alterac Valley battles	Kampe i Alterakdalen	madsvcarlsen
 stat	Arathi Basin battles	Kampe i Arathibækkenet	madsvcarlsen
 stat	Deaths in Warsong Gulch	Dødsfald i Krigssangslugten	unknown
-stat	Deaths in Alterac Valley	Dødsfald i Alterac-dalen	unknown
+stat	Deaths in Alterac Valley	Dødsfald i Alterakdalen	madsvcarlsen
 stat	Deaths from Drek'Thar	Dødsfald forårsaget af Drek'Thar	unknown
 stat	Deaths in Arathi Basin	Dødsfald i Arathibækkenet	madsvcarlsen
 stat	Total deaths	Dødsfald i alt	unknown
@@ -198,8 +198,8 @@ stat	Most factions at Exalted	Flest fraktioner på Ophøjet	unknown
 stat	Most factions at Revered or higher	Flest fraktioner på Højagtet eller højere	unknown
 stat	World Honorable Kills	Ærefulde Drab i verden	unknown
 stat	Battleground Honorable Kills	Ærefulde Drab på slagmarker	unknown
-stat	Alterac Valley towers defended	Forsvarede tårne i Alterac-dalen	unknown
-stat	Alterac Valley towers captured	Erobrede tårne i Alterac-dalen	unknown
+stat	Alterac Valley towers defended	Forsvarede tårne i Alterakdalen	madsvcarlsen
+stat	Alterac Valley towers captured	Erobrede tårne i Alterakdalen	madsvcarlsen
 stat	Warsong Gulch flags captured	Erobrede flag i Krigssangslugten	unknown
 stat	Largest hit received	Største slag modtaget	unknown
 stat	Total damage received	Samlet skade modtaget	unknown
@@ -240,13 +240,13 @@ stat	Total waves	Vink i alt	unknown
 stat	Total times LOL'd	Antal gange grinet højt i alt	unknown
 stat	Total times playing world's smallest violin	Antal gange spillet på verdens mindste violin i alt	unknown
 stat	Archmage Arugal kills (Shadowfang Keep)	Drab af Ærkemager Arugal (Skyggetandsborgen)	madsvcarlsen
-stat	Scarlet Commander Mograine kills (Scarlet Monastery)	Drab af Skarlagen Commander Mograine (Skarlagen-klosteret)	unknown
+stat	Scarlet Commander Mograine kills (Scarlet Monastery)	Drab af Skarlagen Commander Mograine (Skarlagenklosteret)	madsvcarlsen
 stat	Chief Ukorz Sandscalp kills (Zul'Farrak)	Drab af Chief Ukorz Sandscalp (Zul'Farrak)	unknown
-stat	Emperor Dagran Thaurissan kills (Blackrock Depths)	Drab af Emperor Dagran Thaurissan (Sortklippe-dybene)	unknown
-stat	General Drakkisath kills (Upper Blackrock Spire)	Drab af General Drakkisath (Upper Sortklippe-spiret)	unknown
+stat	Emperor Dagran Thaurissan kills (Blackrock Depths)	Drab af Emperor Dagran Thaurissan (Sortklippedybene)	madsvcarlsen
+stat	General Drakkisath kills (Upper Blackrock Spire)	Drab af General Drakkisath (Upper Sortklippespiret)	madsvcarlsen
 stat	Baron Rivendare kills (Stratholme)	Drab af Baron Rivendare (Stratholme)	unknown
 stat	Onyxia kills (Onyxia's Lair)	Drab af Onyxia (Onyxias Rede)	madsvcarlsen
-stat	Alterac Valley Honorable Kills	Ærefulde Drab i Alterac-dalen	unknown
+stat	Alterac Valley Honorable Kills	Ærefulde Drab i Alterakdalen	madsvcarlsen
 stat	Arathi Basin Honorable Kills	Ærefulde Drab i Arathibækkenet	madsvcarlsen
 stat	Warsong Gulch Honorable Kills	Ærefulde Drab i Krigssangslugten	unknown
 stat	Bandage used most	Mest brugte bandage	unknown
@@ -272,7 +272,7 @@ stat	Total Killing Blows	Dødsstød i alt	unknown
 stat	World Killing Blows	Dødsstød i verden	unknown
 stat	Continent with the most Killing Blows	Kontinent med flest Dødsstød	unknown
 stat	Battleground Killing Blows	Dødsstød på slagmarker	unknown
-stat	Alterac Valley Killing Blows	Dødsstød i Alterac-dalen	unknown
+stat	Alterac Valley Killing Blows	Dødsstød i Alterakdalen	madsvcarlsen
 stat	Arathi Basin Killing Blows	Dødsstød i Arathibækkenet	madsvcarlsen
 stat	Warsong Gulch Killing Blows	Dødsstød i Krigssangslugten	unknown
 stat	Total deaths from other players	Dødsfald forårsaget af andre spillere i alt	unknown
@@ -307,26 +307,26 @@ stat	Battleground played the most	Mest spillede slagmark	unknown
 stat	Battleground won the most	Oftest vundne slagmark	unknown
 stat	Smelting Recipes learned	Lærte smelteopskrifter	unknown
 stat	Aku'mai kills (Blackfathom Deeps)	Drab af Aku'mai (Sortfavndybene)	unknown
-stat	Charlga Razorflank kills (Razorfen Kraul)	Drab af Charlga Razorflank (Ragermose-kraalen)	unknown
+stat	Charlga Razorflank kills (Razorfen Kraul)	Drab af Charlga Razorflank (Ragermosekraalen)	madsvcarlsen
 stat	Mekgineer Thermaplugg kills (Gnomeregan)	Drab af Mekgineer Thermaplugg (Gnomregan)	unknown
-stat	Amnennar the Coldbringer kills (Razorfen Downs)	Drab af Amnennar the Coldbringer (Ragermose-bakkerne)	unknown
+stat	Amnennar the Coldbringer kills (Razorfen Downs)	Drab af Amnennar the Coldbringer (Ragermosebakkerne)	madsvcarlsen
 stat	Archaedas kills (Uldaman)	Drab af Archædas (Uldaman)	madsvcarlsen
 stat	Princess Theradras kills (Maraudon)	Drab af Princess Theradras (Maraudon)	unknown
 stat	Shade of Eranikus kills (Sunken Temple)	Drab af Shade of Eranikus (Det Sunkne Tempel)	unknown
-stat	Overlord Wyrmthalak kills (Lower Blackrock Spire)	Drab af Overlord Wyrmthalak (Lower Sortklippe-spiret)	unknown
+stat	Overlord Wyrmthalak kills (Lower Blackrock Spire)	Drab af Overlord Wyrmthalak (Lower Sortklippespiret)	madsvcarlsen
 stat	King Gordok kills (Dire Maul)	Drab af King Gordok (Rædselskølle)	unknown
-stat	High Inquisitor Whitemane kills (Scarlet Monastery)	Drab af High Inquisitor Whitemane (Skarlagen-klosteret)	unknown
+stat	High Inquisitor Whitemane kills (Scarlet Monastery)	Drab af High Inquisitor Whitemane (Skarlagenklosteret)	madsvcarlsen
 stat	Bazzalan kills (Ragefire Chasm)	Drab af Bazzalan (Raseriildskløften)	unknown
 stat	Mutanus the Devourer kills (Wailing Caverns)	Drab af Mutanus the Devourer (De Jamrende Grotter)	madsvcarlsen
 stat	Bazil Thredd kills (Stormwind Stockade)	Drab af Bazil Thredd (Stokaderne)	madsvcarlsen
 stat	Darkmaster Gandling kills (Scholomance)	Drab af Darkmaster Gandling (Scholomance)	unknown
 stat	Edwin VanCleef Kills (Deadmines)	Drab af Edvin VanCleef (Dødeminerne)	unknown
-stat	Rath'mael Kills (Ruins of Lordaeron)	Drab af Rath'mæl (Lordaeron-ruinerne)	madsvcarlsen
+stat	Rath'mael Kills (Ruins of Lordaeron)	Drab af Rath'mæl (Lordaeronruinerne)	madsvcarlsen
 stat	Shade of the Archmage Kills (City of Dalaran)	Drab af Ærkemagerens Skygge (Byen Dalaran)	madsvcarlsen
 stat	Durgen Dirgehammer Kills (Hall of Thanes)	Drab af Durgen Dirgehammer (Hall of Thanes)	unknown
 stat	Nanaya Kills (Shaper's Terrace)	Drab af Nanaya (Shaper's Terrace)	unknown
-stat	Blazeroar Kills (Alcaz Prison)	Drab af Blazeroar (Alcaz-fængslet)	unknown
-stat	The Wild King kills (Hyjal Summit)	Drab af The Wild King (Hyjal-toppen)	unknown
+stat	Blazeroar Kills (Alcaz Prison)	Drab af Blazeroar (Alcazfængslet)	madsvcarlsen
+stat	The Wild King kills (Hyjal Summit)	Drab af The Wild King (Hyjaltoppen)	madsvcarlsen
 stat	Sonya Darkhallow Kills (Barrow Deeps)	Drab af Sonya Darkhallow (Barrow Deeps)	unknown
 stat	Lyn the Ignored Kills (City of Dalaran)	Drab af Lyn the Ignored (Byen Dalaran)	unknown
 stat	Cinder Kills (Shaper's Terrace)	Drab af Cinder (Shaper's Terrace)	unknown
@@ -406,17 +406,17 @@ faction	PvP Rank Points	PvP-rangpoint	unknown
 factiondesc	This booming coastal city is run by Baron Revilgaz of the Blackwater Raiders.  Mortal enemies of the Bloodsail Buccaneers and part of the Steamwheedle Cartel.	(Booty Bay) Denne blomstrende kystby styres af Baron Revilgaz fra Sortvand Raiders.  Dødsfjender af Blodsejlspiraterne og en del af Damplokkartellet.	madsvcarlsen
 factiondesc	This Alliance capital is the pride of the Dun Morogh dwarves.  Home to King Magni.	(Ironforge) Denne hovedstad i Alliancen er Dun Morogh-dværgenes stolthed.  Hjem for Kong Magni.	unknown
 factiondesc	The former denizens of Gnomeregan, now living in exile in Ironforge and in league with the Alliance.	(Gnomeregan Exiles) De tidligere indbyggere i Gnomregan, som nu lever i landflygtighed i Jernsmedje og står i forbund med Alliancen.	unknown
-factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	(Thorium Brotherhood) Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Sortklippe-bjergets hemmeligheder.	madsvcarlsen
-factiondesc	Led by Sylvanas Windrunner, the Forsaken have joined a tenuous alliance with the Horde and established this capital in the vast depths under the Ruins of Lordaeron.	(Undercity) Under ledelse af Sylvanas Windrunner har De Forladte indgået en skrøbelig alliance med Horden og grundlagt denne hovedstad i de store dybder under Lordaeron-ruinerne.	unknown
+factiondesc	The dwarves of the Thorium Brotherhood epitomize excellence in craftsmanship and are bent on unlocking the secrets of Blackrock Mountain.	(Thorium Brotherhood) Dværgene i Thoriumbroderskabet er indbegrebet af mesterligt håndværk og er fast besluttede på at afdække Sortklippebjergets hemmeligheder.	madsvcarlsen
+factiondesc	Led by Sylvanas Windrunner, the Forsaken have joined a tenuous alliance with the Horde and established this capital in the vast depths under the Ruins of Lordaeron.	(Undercity) Under ledelse af Sylvanas Vindløber har De Forladte indgået en skrøbelig alliance med Horden og grundlagt denne hovedstad i de store dybder under Lordaeronruinerne.	madsvcarlsen
 factiondesc	The Alliance capital is populated by Night Elves and is located in the island of Teldrassil.  Ruled by the Priestess of the Moon, Tyrande Whisperwind.	Denne hovedstad i Alliancen er befolket af Natelvere og ligger på øen Teldrassil.  Styres af Månens Præstinde, Tyrande Hviskevind.	madsvcarlsen
-factiondesc	A primarily human criminal organization that operates mostly out of the Alterac Mountains and Hillsbrad Foothills.	(Syndicate) En kriminel organisation, der hovedsageligt består af mennesker og mest opererer fra Alterac-bjergene og Bakkebred-forbjergene.	madsvcarlsen
+factiondesc	A primarily human criminal organization that operates mostly out of the Alterac Mountains and Hillsbrad Foothills.	(Syndicate) En kriminel organisation, der hovedsageligt består af mennesker og mest opererer fra Alterakbjergene og Bakkebredforbjergene.	madsvcarlsen
 factiondesc	One of the last bastions of human power, this Alliance capital is ruled by the child king, Anduin Wrynn.	(Stormwind) Denne hovedstad i Alliancen er en af de sidste bastioner for menneskenes magt og styres af barnekongen, Anduin Wrynn.	unknown
 factiondesc	Founded by Thrall, this Horde capital city is home to many of the proud orc clans of Durotar.	Denne hovedstad i Horden blev grundlagt af Træll og er hjem for mange af de stolte orkklaner fra Durotar.	madsvcarlsen
 factiondesc	Cairne Bloodhoof leads his people, the Proud Tauren, from this mighty Horde capital.	(Thunder Bluff) Kærn Blodhov leder sit folk, de stolte tauren, fra denne mægtige hovedstad i Horden.	madsvcarlsen
 factiondesc	These bloodthirsty corsairs are the bane of many a merchant in the high seas.  Sworn enemies of Booty Bay.	(Bloodsail Buccaneers) Disse blodtørstige korsarer er mangen en købmands plage på det åbne hav.  Svorne fjender af Byttebugten.	unknown
 factiondesc	These centaur have made their home in the southern region of Desolace.  Mortal enemies of the Magram Centaur.	(Gelkis Clan Centaur) Disse kentaurer har slået sig ned i den sydlige del af Ødetrøst.  Dødsfjender af Magramkentaurerne.	madsvcarlsen
 factiondesc	These centaur have made their home in the eastern region of Desolace.  Mortal enemies of the Gelkis Centaur.	(Magram Clan Centaur) Disse kentaurer har slået sig ned i den østlige del af Ødetrøst.  Dødsfjender af Gelkiskentaurerne.	madsvcarlsen
-factiondesc	These trolls have come to Yojamba Isle in an effort to recruit help against the resurrected Blood God and his Atal'ai Priests in Zul'Gurub.	(Zandalar Tribe) Disse trolde er kommet til Yojamba-øen for at hverve hjælp mod den genopstandne Blodgud og hans Atal'ai-præster i Zul'Gurub.	unknown
+factiondesc	These trolls have come to Yojamba Isle in an effort to recruit help against the resurrected Blood God and his Atal'ai Priests in Zul'Gurub.	(Zandalar Tribe) Disse trolde er kommet til Yojambaøen for at hverve hjælp mod den genopstandne Blodgud og hans Atal'ai-præster i Zul'Gurub.	madsvcarlsen
 factiondesc	This guild of thieves and assassins welcomes only those of extraordinary prowess into its fold.  Sworn rivals of the Syndicate.	Dette laug af tyve og snigmordere byder kun dem med enestående evner velkommen i sine rækker.  Syndikatets svorne rivaler.	unknown
 factiondesc	Capital of the Steamwheedle Cartel and home to goblinhood's finest engineers, alchemists and merchants.	Hovedstad for Damplokkartellet og hjem for goblinfolkets bedste ingeniører, alkymister og købmænd.	unknown
 factiondesc	Part of the Steamwheedle Cartel, this goblin city provides a neutral haven for those that wish to trade goods and services in the Barrens.	(Ratchet) Denne goblinby er en del af Damplokkartellet og er et neutralt fristed for dem, der vil handle med varer og tjenester i Barlandet.	madsvcarlsen
@@ -430,13 +430,13 @@ factiondesc	This trading post is run by the goblins of the Steamwheedle Cartel a
 factiondesc	This small group of reclusive night elves raises and trains wintersabers in the Winterspring area.	(Wintersaber Trainers) Denne lille gruppe tilbagetrukne natelvere opdrætter og træner vintersabler i Vinterkildeområdet.	unknown
 factiondesc	The druids of Cenarion Circle are guardians of nature and make their home in tranquil Moonglade.	(Cenarion Circle) Druiderne i Cenarius' Cirkel er naturens vogtere og har deres hjem i det fredfyldte Månelysningen.	unknown
 factiondesc	The ravasaurs of Un'Goro Crater are incredibly deadly, but a few individuals have learned how to tame them.	(Ravasaur Trainers) Ravasaurerne i Un'Goro-krateret er utroligt dødbringende, men nogle få har lært at tæmme dem.	unknown
-factiondesc	The Frostwolf Clan seeks to drive out the dwarves of the Stormpike Expedition from Alterac Valley.	(Frostwolf Clan) Frostulveklanen søger at drive Stormtindeekspeditionens dværge ud af Alterac-dalen.	unknown
-factiondesc	The Stormpike Dwarves have set up residence in Alterac Valley, where they're locked in battle with the Frostwolf Orcs.	(Stormpike Guard) Stormtindedværgene har slået sig ned i Alterac-dalen, hvor de er fastlåst i kamp med Frostulveorkerne.	unknown
+factiondesc	The Frostwolf Clan seeks to drive out the dwarves of the Stormpike Expedition from Alterac Valley.	(Frostwolf Clan) Frostulveklanen søger at drive Stormtindeekspeditionens dværge ud af Alterakdalen.	madsvcarlsen
+factiondesc	The Stormpike Dwarves have set up residence in Alterac Valley, where they're locked in battle with the Frostwolf Orcs.	(Stormpike Guard) Stormtindedværgene har slået sig ned i Alterakdalen, hvor de er fastlåst i kamp med Frostulveorkerne.	madsvcarlsen
 factiondesc	These elementals have made their home on the islands east of Azshara.  Sworn enemies of the armies of Ragnaros.	(Hydraxian Waterlords) Disse elementarer har slået sig ned på øerne øst for Azshara.  Svorne fjender af Ragnaros' hære.	unknown
 factiondesc	A remnant of the once powerful elves living in Dire Maul, yet still wise and knowledgeable about great secrets.	En rest af de engang så mægtige elvere, der lever i Rædselskølle, men som stadig er vise og kender til store hemmeligheder.	unknown
 factiondesc	Fierce orcs of the Warsong Clan, locked in battle against the Silverwing Sentinels in Warsong Gulch.	(Warsong Outriders) Grumme orker fra Krigssangklanen, fastlåst i kamp mod Sølvvinge-skildvagterne i Krigssangslugten.	unknown
 factiondesc	Staunch defenders of Ashenvale, locked in battle against the Warsong Outriders in Warsong Gulch.	(Silverwing Sentinels) Standhaftige forsvarere af Askdal, fastlåst i kamp mod Krigssangforriderne i Krigssangslugten.	madsvcarlsen
-factiondesc	A traveling fair that showcases the weird and the extraordinary.  Often spotted in Elwynn Forest and Mulgore.	(Darkmoon Faire) Et omrejsende marked, der fremviser det sære og det usædvanlige.  Ses ofte i Elwynn-skoven og Mulgore.	unknown
+factiondesc	A traveling fair that showcases the weird and the extraordinary.  Often spotted in Elwynn Forest and Mulgore.	(Darkmoon Faire) Et omrejsende marked, der fremviser det sære og det usædvanlige.  Ses ofte i Elwynnskoven og Mulgore.	madsvcarlsen
 factiondesc	The descendants of the Bronze Dragonflight are the guardians of time and care little for the mortal races.	(Brood of Nozdormu) Bronze Dragonflights efterkommere er tidens vogtere og bekymrer sig ikke meget om de dødelige racer.	unknown
 factiondesc	Originally commissioned to facilitate trade across the Eastern Kingdoms, the ACA now maintains supply routes to Alliance forces worldwide.	(Azeroth Commerce Authority) Azeroths Handelsmyndighed blev oprindeligt oprettet for at fremme handel i Østlige Kongeriger og opretholder nu forsyningsruter til Alliancens styrker over hele verden.	unknown
 factiondesc	The Horde's robust supply network fuels its rapid expansion across Kalimdor and beyond.	(Durotar Supply and Logistics) Hordens robuste forsyningsnet driver dens hurtige udbredelse på Kalimdor og videre ud i verden.	unknown
@@ -444,9 +444,9 @@ factiondesc	A hastily-organized group of Druids, working with both the Alliance 
 factiondesc	The Cenarion Scouts are young nature enthusiasts dedicated to exploring and protecting the wilds of Azeroth.	(Cenarion Scouts) Cenarion-spejderne er unge naturentusiaster, der har viet sig til at udforske og beskytte Azeroths vildmark.	unknown
 factiondesc	An elite cadre of the most powerful wizards in the world and the ruling conclave of magi that leads the magical nation of Dalaran.	En elitekreds af verdens mægtigste troldmænd og det styrende magikerkonklave, der leder den magiske nation Dalaran.	unknown
 factiondesc	The Barkskin are among the few furbolg tribes untouched by corruption, and dedicate themselves to safeguarding their spiritual heritage to bring harmony back to Hyjal.	(Barkskin Burrow) Barkhud er blandt de få furbolgstammer, som fordærvelsen ikke har rørt, og de har viet sig til at værne om deres åndelige arv for at bringe harmonien tilbage til Hyjal.	unknown
-factiondesc	The secretive druids of the Shadowgale Forest. They operate independently, apart from any other faction on Zephras Isle.	(Nightclaw Druids) De hemmelighedsfulde druider fra Skyggevind-skoven. De arbejder selvstændigt, adskilt fra alle andre fraktioner på Zefras-øen.	madsvcarlsen
-factiondesc	Charged with the protection and preservation of Mount Hyjal, this splinter faction of the Cenarion Circle welcomes any who are willing to push back the forces of evil.	(Guardians of Hyjal) Denne udbrydergruppe fra Cenarius' Cirkel har til opgave at beskytte og bevare Hyjal-bjerget og byder alle velkommen, der vil drive ondskabens styrker tilbage.	madsvcarlsen
-factiondesc	The Windshapers are shamanistic spiritual leaders of the Skyborne people on Zephras Isle. They honor the elements and seek to gain a better understanding of the nature of the elemental plane to protect the shen'dorei way of life within Skywall.	(Windshapers) Vindformerne er de shamanistiske, åndelige ledere af det himmelbårne folk på Zefras-øen. De ærer elementerne og søger en bedre forståelse af elementarplanets natur for at beskytte shen'doreiernes levevis i Himmelmuren.	madsvcarlsen
+factiondesc	The secretive druids of the Shadowgale Forest. They operate independently, apart from any other faction on Zephras Isle.	(Nightclaw Druids) De hemmelighedsfulde druider fra Skyggevindskoven. De arbejder selvstændigt, adskilt fra alle andre fraktioner på Zefrasøen.	madsvcarlsen
+factiondesc	Charged with the protection and preservation of Mount Hyjal, this splinter faction of the Cenarion Circle welcomes any who are willing to push back the forces of evil.	(Guardians of Hyjal) Denne udbrydergruppe fra Cenarius' Cirkel har til opgave at beskytte og bevare Hyjalbjerget og byder alle velkommen, der vil drive ondskabens styrker tilbage.	madsvcarlsen
+factiondesc	The Windshapers are shamanistic spiritual leaders of the Skyborne people on Zephras Isle. They honor the elements and seek to gain a better understanding of the nature of the elemental plane to protect the shen'dorei way of life within Skywall.	(Windshapers) Vindformerne er de shamanistiske, åndelige ledere af det himmelbårne folk på Zefrasøen. De ærer elementerne og søger en bedre forståelse af elementarplanets natur for at beskytte shen'doreiernes levevis i Himmelmuren.	madsvcarlsen
 factiondesc	The High Order are the Skyborne descendants of the Highborne magisters of Eldre'Thalas. Having spent the past 10,000 years in the realm of Skywall, members of the High Order seek to reclaim the ancient arcane knowledge of their forebears.	(High Order) Den Høje Orden er de himmelbårne efterkommere af de højbårne magistre fra Eldre'Thalas. Efter at have tilbragt de sidste 10.000 år i riget Himmelmuren søger medlemmerne af Den Høje Orden at genvinde deres forfædres gamle arkane viden.	unknown
 factiondesc	Exiled for betraying their false prophets, these former members of the Twilight's Hammer seek to forge their own path.	Disse tidligere medlemmer af Tusmørkehammeren blev forvist for at forråde deres falske profeter og søger nu at bane deres egen vej.	unknown
 factiondesc	The Earthen Ring is a loose collective of Horde-aligned shamans and druids who seek to maintain and nurture the balance of nature on Azeroth.	(Earthen Ring) Den Jordiske Ring er en løs sammenslutning af shamaner og druider på Hordens side, der søger at bevare og pleje naturens balance på Azeroth.	madsvcarlsen

@@ -319,8 +319,10 @@ hooksecurefunc(GameTooltip, "Show", function(tip)
       local region = side == 1 and left[i] or right[i]
       if region then
         local before = region:GetText()
-        translate(region)
-        if region:GetText() ~= before then changed = true end
+        if not (issecretvalue and issecretvalue(before)) then
+          translate(region)
+          if region:GetText() ~= before then changed = true end
+        end
       end
     end
   end

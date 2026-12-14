@@ -1,6 +1,6 @@
 name	Eastern Kingdoms	Østlige Kongeriger	claude-sonnet-5-5
 name	The Barrens	Barlandet	madsvcarlsen
-name	Badlands	Slemmelande	madsvcarlsen
+name	Badlands	Ødemarken	madsvcarlsen
 name	Blasted Lands	De Hærgede Lande	claude-sonnet-5-5
 name	Western Plaguelands	Vestlige Pestlande	claude-sonnet-5-5
 name	Eastern Plaguelands	Østlige Pestlande	claude-sonnet-5-5
@@ -13,41 +13,41 @@ name	Darkshore	Mørkekysten	claude-sonnet-5-5
 name	Thousand Needles	De Tusind Nåle	madsvcarlsen
 name	Duskwood	Skumringsskoven	claude-sonnet-5-5
 name	Silverpine Forest	Sølvfyrskoven	claude-sonnet-5-5
-name	Tirisfal Glades	Tirisfal-lysningerne	claude-sonnet-5-5
+name	Tirisfal Glades	Tirisfallysningerne	madsvcarlsen
 name	Felwood	Fælskoven	madsvcarlsen
 name	Moonglade	Månelysningen	claude-sonnet-5-5
 name	Winterspring	Vinterkilden	madsvcarlsen
 name	Deadwind Pass	Dødevindspasset	claude-sonnet-5-5
-name	Alterac Mountains	Alterac-bjergene	claude-sonnet-5-5
+name	Alterac Mountains	Alterakbjergene	madsvcarlsen
 name	Redridge Mountains	Rødkamsbjergene	claude-sonnet-5-5
 name	Stonetalon Mountains	Stenklobjergene	claude-sonnet-5-5
-name	Arathi Highlands	Arathi-højlandet	claude-sonnet-5-5
-name	Hillsbrad Foothills	Bakkebred-forbjergene	madsvcarlsen
-name	Elwynn Forest	Elwynn-skoven	claude-sonnet-5-5
+name	Arathi Highlands	Arathihøjlandet	madsvcarlsen
+name	Hillsbrad Foothills	Bakkebredforbjergene	madsvcarlsen
+name	Elwynn Forest	Elwynnskoven	madsvcarlsen
 name	Stranglethorn Vale	Kvæletornsdalen	madsvcarlsen
 name	Dustwallow Marsh	Støvsølesumpen	madsvcarlsen
 name	Un'Goro Crater	Un'Goro-krateret	claude-sonnet-5-5
-name	Mount Hyjal	Hyjal-bjerget	claude-sonnet-5-5
-name	Alterac Valley	Alterac-dalen	claude-sonnet-5-5
+name	Mount Hyjal	Hyjalbjerget	madsvcarlsen
+name	Alterac Valley	Alterakdalen	madsvcarlsen
 name	Arathi Basin	Arathibækkenet	madsvcarlsen
 name	Warsong Gulch	Krigssangslugten	madsvcarlsen
 name	Darkspear Islands	Mørkspydsøerne	madsvcarlsen
-name	Zephras Isle	Zefras-øen	madsvcarlsen
+name	Zephras Isle	Zefrasøen	madsvcarlsen
 name	Riverglades	Flodlysningerne	claude-sonnet-5-5
 name	Abandoned Tower	Forladt Tårn	madsvcarlsen
 name	Abyssal Dais	Afgrundspodiet	claude-haiku-5-5
 name	Abyssal Sands	Afgrundssandene	claude-haiku-5-5
 name	Addle's Stead	Addles Gård	claude-haiku-5-5
 name	Aerie Peak	Redetinden	claude-haiku-5-5
-name	Agamand Family Crypt	Agamand-familiekrypten	claude-haiku-5-5
-name	Agamand Mills	Agamand-møllerne	claude-haiku-5-5
+name	Agamand Family Crypt	Agamandfamiliekrypten	madsvcarlsen
+name	Agamand Mills	Agamandmøllerne	madsvcarlsen
 name	Agmond's End	Agmonds Ende	claude-haiku-5-5
 name	Ahn'Qiraj Temple	Ahn'Qiraj-tempelet	claude-haiku-5-5
-name	Alcaz Island	Alcaz-øen	claude-haiku-5-5
-name	Alcaz Prison	Alcaz-fængslet	claude-haiku-5-5
-name	Alexston Farmstead	Alexston-gården	claude-haiku-5-5
-name	Algaz Gate	Algaz-porten	claude-haiku-5-5
-name	Algaz Station	Algaz-stationen	claude-haiku-5-5
+name	Alcaz Island	Alcazøen	madsvcarlsen
+name	Alcaz Prison	Alcazfængslet	madsvcarlsen
+name	Alexston Farmstead	Alexstongården	madsvcarlsen
+name	Algaz Gate	Algazporten	madsvcarlsen
+name	Algaz Station	Algazstationen	madsvcarlsen
 name	Alliance PVP Barracks	Alliance-PVP-kasernen	claude-haiku-5-5
 name	Altar of Hir'eek	Hir'eeks Alter	claude-haiku-5-5
 name	Altar of Storms	Stormenes Alter	claude-haiku-5-5
@@ -62,19 +62,19 @@ name	Apocryphan's Rest	Apocryphans Hvile	claude-haiku-5-5
 name	Arcane Sanctum	Den Arkane Helligdom	claude-haiku-5-5
 name	Ariden's Camp	Aridens Lejr	claude-haiku-5-5
 name	Ashwood's Fall	Ashwoods Fald	madsvcarlsen
-name	Azshara Crater	Azshara-krateret	claude-haiku-5-5
-name	Azurelode Mine	Azuråre-minen	claude-haiku-5-5
+name	Azshara Crater	Azsharakrateret	madsvcarlsen
+name	Azurelode Mine	Azuråreminen	madsvcarlsen
 name	Bael'dun Digsite	Bael'dun-udgravningsstedet	claude-haiku-5-5
 name	Bael'dun Keep	Bael'dun Borg	madsvcarlsen
 name	Bal'lal Ruins	Bal'lal-ruinerne	claude-haiku-5-5
 name	Balia'mah Ruins	Balia'mah-ruinerne	claude-haiku-5-5
-name	Balnir Farmstead	Balnir-gården	claude-haiku-5-5
+name	Balnir Farmstead	Balnirgården	madsvcarlsen
 name	Ban'Thallow Barrow Den	Ban'Thallow-gravhulen	claude-haiku-5-5
 name	Ban'ethil Barrow Den	Ban'ethil-gravhulen	claude-haiku-5-5
 name	Ban'ethil Hollow	Ban'ethil-fordybningen	claude-haiku-5-5
 name	Bandarion Keep	Bandarion Borg	madsvcarlsen
 name	Bandit Hideout	Banditskjulestedet	claude-haiku-5-5
-name	Baradin Bay	Baradin-bugten	claude-haiku-5-5
+name	Baradin Bay	Baradinbugten	madsvcarlsen
 name	Bathran's Haunt	Bathrans Tilholdssted	claude-haiku-5-5
 name	Battle Ring	Kampringen	claude-haiku-5-5
 name	Battle for Gilneas	Slaget om Gilneas	claude-haiku-5-5
@@ -91,13 +91,13 @@ name	Blackfathom Deeps	Sortfavndybene	madsvcarlsen
 name	Blackmaw Grove	Sortgablunden	madsvcarlsen
 name	Blackmaw Hold	Sortgabfæstningen	madsvcarlsen
 name	Blackmaw Stillwater	Sortgabstillevandet	madsvcarlsen
-name	Blackrock Depths	Sortklippe-dybene	madsvcarlsen
-name	Blackrock Mountain	Sortklippe-bjerget	madsvcarlsen
-name	Blackrock Pass	Sortklippe-passet	madsvcarlsen
-name	Blackrock Spire	Sortklippe-spiret	madsvcarlsen
+name	Blackrock Depths	Sortklippedybene	madsvcarlsen
+name	Blackrock Mountain	Sortklippebjerget	madsvcarlsen
+name	Blackrock Pass	Sortklippepasset	madsvcarlsen
+name	Blackrock Spire	Sortklippespiret	madsvcarlsen
 name	Blackrock Stronghold	Sortklippe Fæstning	madsvcarlsen
 name	Blacksmith	Smedjen	claude-haiku-5-5
-name	Blackthorn Ridge	Slåen-kammen	claude-haiku-5-5
+name	Blackthorn Ridge	Slåenkammen	madsvcarlsen
 name	Blackwater Cove	Sortevandsvigen	claude-haiku-5-5
 name	Blackwater Shipwrecks	Sortevandsskibsvragene	claude-haiku-5-5
 name	Blackwing Lair	Sortvingeredet	claude-haiku-5-5
@@ -110,7 +110,7 @@ name	Bloodhoof Village	Blodhovlandsby	madsvcarlsen
 name	Bloodsail Compound	Blodsejlslejren	madsvcarlsen
 name	Bloodtooth Camp	Blodtandlejren	madsvcarlsen
 name	Bloodvenom Falls	Blodgiftfossene	claude-haiku-5-5
-name	Bloodvenom Post	Blodgift-forposten	claude-haiku-5-5
+name	Bloodvenom Post	Blodgiftposten	madsvcarlsen
 name	Bloodvenom River	Blodgiftfloden	claude-haiku-5-5
 name	Bluefen	Blåmosen	claude-haiku-5-5
 name	Bluegill Marsh	Blågællemosen	claude-haiku-5-5
@@ -129,32 +129,32 @@ name	Brackwell Pumpkin Patch	Brakbrønds Græskarmark	madsvcarlsen
 name	Brambleblade Ravine	Brombærbladkløften	claude-haiku-5-5
 name	Bramblescar	Brombærarret	claude-haiku-5-5
 name	Brave Wind Mesa	Modigvindplateauet	madsvcarlsen
-name	Brewnall Village	Brewnall-landsbyen	claude-haiku-5-5
+name	Brewnall Village	Brewnalllandsbyen	madsvcarlsen
 name	Brightwater Lake	Lysvandssøen	claude-haiku-5-5
 name	Brightwood Grove	Lysskovlunden	claude-haiku-5-5
-name	Brill Town Hall	Brill-rådhuset	claude-haiku-5-5
+name	Brill Town Hall	Brillrådhuset	madsvcarlsen
 name	Bristle Hills	Børstehøjene	claude-haiku-5-5
-name	Bristleback Retreat	Børsteryg-tilflugten	madsvcarlsen
+name	Bristleback Retreat	Børsterygtilflugten	madsvcarlsen
 name	Broken Pillar	Knækket Søjle	claude-haiku-5-5
 name	Broken Spear Village	Brudtspydlandsbyen	claude-haiku-5-5
 name	Bronzebeard Encampment	Bronzeskæglejren	madsvcarlsen
 name	Browman Mill	Browmans Mølle	claude-haiku-5-5
-name	Bucklebree Farm	Bucklebree-gården	claude-haiku-5-5
-name	Burning Blade Coven	Brændende Klinge-heksekredsen	madsvcarlsen
+name	Bucklebree Farm	Bucklebreegården	madsvcarlsen
+name	Burning Blade Coven	Brændende Klingeheksekredsen	madsvcarlsen
 name	Burning of Andorhal	Afbrændingen af Andorhal	claude-haiku-5-5
 name	Camp	Lejr	claude-haiku-5-5
-name	Camp Aparaje	Aparaje-lejren	claude-haiku-5-5
-name	Camp Boff	Boff-lejren	claude-haiku-5-5
-name	Camp Cagg	Cagg-lejren	claude-haiku-5-5
+name	Camp Aparaje	Aparajelejren	madsvcarlsen
+name	Camp Boff	Bofflejren	madsvcarlsen
+name	Camp Cagg	Cagglejren	madsvcarlsen
 name	Camp E'thok	E'thok-lejren	claude-haiku-5-5
 name	Camp Gev'rek	Gev'rek-lejren	claude-haiku-5-5
-name	Camp Kosh	Kosh-lejren	claude-haiku-5-5
-name	Camp Mojache	Mojache-lejren	claude-haiku-5-5
-name	Camp Narache	Narache-lejren	claude-haiku-5-5
-name	Camp Taurajo	Taurajo-lejren	claude-haiku-5-5
-name	Camp Wurg	Wurg-lejren	claude-haiku-5-5
+name	Camp Kosh	Koshlejren	madsvcarlsen
+name	Camp Mojache	Mojachelejren	madsvcarlsen
+name	Camp Narache	Narachelejren	madsvcarlsen
+name	Camp Taurajo	Taurajolejren	madsvcarlsen
+name	Camp Wurg	Wurglejren	madsvcarlsen
 name	Caverns of Time	Tidens Huler	claude-haiku-5-5
-name	Cenarion Enclave	Cenarion-enklaven	claude-haiku-5-5
+name	Cenarion Enclave	Cenarionenklaven	madsvcarlsen
 name	Cenarion Hold	Cenarion Fæstning	madsvcarlsen
 name	Champions' Hall	Mestrenes Sal	claude-haiku-5-5
 name	Chill Breeze Valley	Kølebrisedalen	madsvcarlsen
@@ -177,34 +177,34 @@ name	Corrahn's Dagger	Corrahns Dolk	claude-haiku-5-5
 name	Cradle of Tranquility	Rolighedens Vugge	claude-haiku-5-5
 name	Crafting	Håndværk	claude-haiku-5-5
 name	Craftsmen's Terrace	Håndværkernes Terrasse	claude-haiku-5-5
-name	Cragpool Lake	Fjeldpøl-søen	madsvcarlsen
+name	Cragpool Lake	Fjeldpølsøen	madsvcarlsen
 name	Crown Guard Tower	Kronevagttårnet	madsvcarlsen
-name	Crusader Outpost	Korsfarerudposten	claude-haiku-5-5
+name	Crusader Outpost	Korsfarerskansen	madsvcarlsen
 name	Crushridge Hold	Knusekamfæstningen	madsvcarlsen
 name	Crystal Lake	Krystalsøen	claude-haiku-5-5
 name	Crystalline Highlands	Krystallinske Højland	claude-haiku-5-5
-name	Crystalvein Mine	Krystalåre-minen	claude-haiku-5-5
+name	Crystalvein Mine	Krystalåreminen	madsvcarlsen
 name	Dabyrie's Farmstead	Dabyries Gård	claude-haiku-5-5
 name	Dalaran City	Byen Dalaran	claude-haiku-5-5
-name	Dalaran Skycuter	Dalaran-himmelskæreren	claude-haiku-5-5
+name	Dalaran Skycuter	Dalaranhimmelskæreren	madsvcarlsen
 name	Dalson's Tears	Dalsens Tårer	madsvcarlsen
 name	Dandred's Fold	Dandreds Indhegning	madsvcarlsen
 name	Darkcloud Pinnacle	Mørkeskytinden	claude-haiku-5-5
 name	Darkmist Cavern	Mørketågehulen	claude-haiku-5-5
 name	Darkspear Strand	Mørkspydsstranden	madsvcarlsen
 name	Darkwhisper Gorge	Mørkehviskekløften	claude-haiku-5-5
-name	Darrow Hill	Darrow-højen	claude-haiku-5-5
-name	Darrowmere Lake	Darrowmere-søen	claude-haiku-5-5
+name	Darrow Hill	Darrowhøjen	madsvcarlsen
+name	Darrowmere Lake	Darrowmeresøen	madsvcarlsen
 name	Dawning Wood Catacombs	Morgenskovens Katakomber	claude-haiku-5-5
 name	Dead Man's Hole	Den Døde Mands Hul	claude-haiku-5-5
 name	Deadeye Shore	Dødeøjekysten	claude-haiku-5-5
 name	Deadman's Crossing	Dødmandskrydset	madsvcarlsen
 name	Deadmines	Dødeminerne	claude-haiku-5-5
 name	Deadwind Ravine	Dødevindskløften	claude-haiku-5-5
-name	Deadwood Village	Dødtræ-landsbyen	claude-haiku-5-5
+name	Deadwood Village	Dødtrælandsbyen	madsvcarlsen
 name	Deep Archives	Dybe Arkiver	claude-haiku-5-5
-name	Deep Elem Mine	Dybe Elem-minen	claude-haiku-5-5
-name	Deeprun Tram	Dybbane-sporvognen	claude-haiku-5-5
+name	Deep Elem Mine	Dybe Elemminen	madsvcarlsen
+name	Deeprun Tram	Dybbanesporvognen	madsvcarlsen
 name	Deepwater Tavern	Dybvandkroen	madsvcarlsen
 name	Defiled Peak	Den Besmittede Tinde	claude-haiku-5-5
 name	Defiler's Den	Besmitterens Hule	claude-haiku-5-5
@@ -212,24 +212,24 @@ name	Demon Fall Barrow	Dæmonfaldgravhøjen	madsvcarlsen
 name	Demon Fall Canyon	Dæmonfaldkanyonen	madsvcarlsen
 name	Demon Fall Ridge	Dæmonfaldkammen	madsvcarlsen
 name	Demont's Place	Demonts Sted	claude-haiku-5-5
-name	Designer Island	Designer-øen	claude-haiku-5-5
+name	Designer Island	Designerøen	madsvcarlsen
 name	Diamondhead River	Diamanthovedfloden	madsvcarlsen
 name	Direforge Hill	Rædselssmedjehøjen	madsvcarlsen
 name	Draenil'dur Village	Drænil'dur-landsbyen	madsvcarlsen
-name	Dragonmaw Gates	Dragegab-portene	madsvcarlsen
-name	Dragonmaw Retreat	Dragegab-tilflugten	madsvcarlsen
+name	Dragonmaw Gates	Dragegabportene	madsvcarlsen
+name	Dragonmaw Retreat	Dragegabtilflugten	madsvcarlsen
 name	Dreadmaul Hold	Rædselskøllefæstningen	madsvcarlsen
-name	Dreadmaul Post	Rædselskølleforposten	madsvcarlsen
+name	Dreadmaul Post	Rædselskølleposten	madsvcarlsen
 name	Dreadmaul Rock	Rædselskølleklippen	madsvcarlsen
 name	Dreadmist Den	Frygttågehulen	claude-haiku-5-5
 name	Dreadmist Peak	Frygttågetinden	claude-haiku-5-5
 name	Dreadmurk Shore	Rædselsmørkekysten	madsvcarlsen
-name	Dreadwatch Outpost	Frygtvagt-forposten	claude-haiku-5-5
+name	Dreadwatch Outpost	Frygtvagtskansen	madsvcarlsen
 name	Dream Bough	Drømmegrenen	claude-haiku-5-5
 name	Dreambound Pinnacle	Den Drømmebundne Tinde	claude-haiku-5-5
 name	Drygulch Ravine	Tørgrøftekløften	claude-haiku-5-5
 name	Drywhisker Gorge	Tørbartkløften	claude-haiku-5-5
-name	Dun Baldar Pass	Dun Baldar-passet	claude-haiku-5-5
+name	Dun Baldar Pass	Dun Baldarpasset	madsvcarlsen
 name	Dunemaul Compound	Dynekøllelejren	madsvcarlsen
 name	Durnholde Keep	Durnholde Borg	madsvcarlsen
 name	Dustbelch Grotto	Støvrøbsgrotten	claude-haiku-5-5
@@ -240,20 +240,20 @@ name	Dustwind Gulch	Støvvindsslugten	madsvcarlsen
 name	East Pillar	Østsøjlen	claude-haiku-5-5
 name	East Pylon Watchtower	Østpylonens Vagttårn	madsvcarlsen
 name	Eastern Kingdoms Preserved	Bevarede Østlige Kongeriger	claude-haiku-5-5
-name	Eastern Plaguelands (Scarlet Raid Phase)	Østlige Pestlande (Skarlagen-togtfasen)	madsvcarlsen
+name	Eastern Plaguelands (Scarlet Raid Phase)	Østlige Pestlande (Skarlagentogtfasen)	madsvcarlsen
 name	Eastern Strand	Øststranden	claude-haiku-5-5
-name	Eastmoon Ruins	Østermåne-ruinerne	madsvcarlsen
-name	Eastvale Logging Camp	Østerdal-tømmerlejren	madsvcarlsen
+name	Eastmoon Ruins	Østermåneruinerne	madsvcarlsen
+name	Eastvale Logging Camp	Østerdaltømmerlejren	madsvcarlsen
 name	Eastwall Gate	Østermurporten	madsvcarlsen
 name	Eastwall Tower	Østermurtårnet	madsvcarlsen
 name	Eastwind Shore	Østervindkysten	madsvcarlsen
 name	Echo Isles	Ekkoøerne	claude-haiku-5-5
-name	Echo Ridge Mine	Ekkokam-minen	claude-haiku-5-5
+name	Echo Ridge Mine	Ekkokamminen	madsvcarlsen
 name	Edge of Madness	Vanviddets Rand	claude-haiku-5-5
 name	Elbrim's Farm	Elbrims Gård	madsvcarlsen
 name	Elder Rise	Ældrehøjden	madsvcarlsen
 name	Elderwild	Hyldevild	claude-haiku-5-5
-name	Elwynn Forest (Blue Whelpling Inn Prototype)	Elwynn-skoven (Blue Whelpling Inn Prototype)	claude-haiku-5-5
+name	Elwynn Forest (Blue Whelpling Inn Prototype)	Elwynnskoven (Blue Whelpling Inn Prototype)	madsvcarlsen
 name	Emberstone Mine	Glødstenminen	claude-haiku-5-5
 name	Emberstone Village	Glødstenlandsbyen	claude-haiku-5-5
 name	Emberstrife's Den	Emberstrifes Hule	claude-haiku-5-5
@@ -265,35 +265,35 @@ name	Evenshade's Overlook	Evenshades Udsigtspunkt	claude-haiku-5-5
 name	Excavation Site - Bael Modan	Udgravningsstedet – Bael Modan	claude-haiku-5-5
 name	Excavation Site: Wetlands	Udgravningsstedet: Vådlandene	madsvcarlsen
 name	Fairweather Stables	Godvejrsstalden	madsvcarlsen
-name	Falaath Village	Falaath-landsbyen	claude-haiku-5-5
+name	Falaath Village	Falaathlandsbyen	madsvcarlsen
 name	Faldir's Cove	Faldirs Vig	claude-haiku-5-5
-name	Falfarren River	Falfarren-floden	claude-haiku-5-5
+name	Falfarren River	Falfarrenfloden	madsvcarlsen
 name	Fallen Sky Lake	Himmelfaldsøen	madsvcarlsen
 name	Fallow Sanctuary	Den Golde Helligdom	madsvcarlsen
 name	Faol's Rest	Faols Hvile	claude-haiku-5-5
-name	Far Watch Post	Fjernvagt-forposten	claude-haiku-5-5
-name	Fargodeep Mine	Fargodeep-minen	claude-haiku-5-5
+name	Far Watch Post	Fjernvagtposten	madsvcarlsen
+name	Fargodeep Mine	Fargodeepminen	madsvcarlsen
 name	Farholde Keep	Farholde Borg	madsvcarlsen
 name	Farm	Gården	claude-haiku-5-5
 name	Featherbeard's Hovel	Featherbeards Hytte	claude-haiku-5-5
 name	Feathermoon Stronghold	Fjermånefæstningen	madsvcarlsen
-name	Fel Grove	Fæl-lunden	claude-haiku-5-5
-name	Fel Rock	Fæl-klippen	claude-haiku-5-5
+name	Fel Grove	Fællunden	madsvcarlsen
+name	Fel Rock	Fælklippen	madsvcarlsen
 name	Felblood Scar	Fælblodarret	madsvcarlsen
 name	Felfire Hill	Fælildhøjen	madsvcarlsen
-name	Felpaw Village	Fælpote-landsbyen	claude-haiku-5-5
+name	Felpaw Village	Fælpotelandsbyen	madsvcarlsen
 name	Felstone Field	Fælstenmarken	madsvcarlsen
-name	Fenris Isle	Fenris-øen	claude-haiku-5-5
+name	Fenris Isle	Fenrisøen	madsvcarlsen
 name	Fenris Keep	Fenris Borg	madsvcarlsen
 name	Feral Scar Vale	Vildflængedalen	madsvcarlsen
 name	Festering Grotto	Den Væssende Grotte	claude-haiku-5-5
 name	Field of Giants	Kæmpernes Mark	claude-haiku-5-5
 name	Field of Strife	Stridens Mark	claude-haiku-5-5
-name	Fire Plume Ridge	Ildfjer-kammen	claude-haiku-5-5
-name	Fire Scar Shrine	Ildarr-helligdommen	claude-haiku-5-5
-name	Fire Stone Mesa	Ildsten-mesaen	claude-haiku-5-5
-name	Firewatch Ridge	Ildvagt-kammen	claude-haiku-5-5
-name	Flame Crest	Flamme-kammen	claude-haiku-5-5
+name	Fire Plume Ridge	Ildfjerkammen	madsvcarlsen
+name	Fire Scar Shrine	Ildarrhelligdommen	madsvcarlsen
+name	Fire Stone Mesa	Ildstenmesaen	madsvcarlsen
+name	Firewatch Ridge	Ildvagtkammen	madsvcarlsen
+name	Flame Crest	Flammekammen	madsvcarlsen
 name	Flooded Shrine	Den Oversvømmede Helligdom	claude-haiku-5-5
 name	Foothold Citadel	Fodfæstecitadellet	madsvcarlsen
 name	Forest Song	Skovsangen	claude-haiku-5-5
@@ -303,8 +303,8 @@ name	Forlorn Pit	Den Trøstesløse Grube	claude-haiku-5-5
 name	Forlorn Ridge	Den Trøstesløse Kam	claude-haiku-5-5
 name	Forlorn Rowe	Den Trøstesløse Række	madsvcarlsen
 name	Fray Island	Stridens Ø	claude-haiku-5-5
-name	Frayfeather Highlands	Fransefjer-højlandet	claude-haiku-5-5
-name	Freewind Post	Frivind-forposten	claude-haiku-5-5
+name	Frayfeather Highlands	Fransefjerhøjlandet	madsvcarlsen
+name	Freewind Post	Frivindposten	madsvcarlsen
 name	Frost Dagger Pass	Frostdolkpasset	madsvcarlsen
 name	Frostfire Hot Springs	Frostildvarmekilderne	madsvcarlsen
 name	Frostmane Hold	Frostmankehulen	madsvcarlsen
@@ -318,65 +318,65 @@ name	Fungal Rock	Svampeklippen	claude-haiku-5-5
 name	Furlbrow's Pumpkin Farm	Rynkebryns Græskargård	madsvcarlsen
 name	GM Island	GM-øen	claude-haiku-5-5
 name	Gahrron's Withering	Gahrrons Visnen	claude-haiku-5-5
-name	Galak Camp	Galak-lejren	claude-haiku-5-5
-name	Galak Hold	Galak-hulen	claude-haiku-5-5
-name	Galardell Valley	Galardell-dalen	claude-haiku-5-5
+name	Galak Camp	Galaklejren	madsvcarlsen
+name	Galak Hold	Galakhulen	madsvcarlsen
+name	Galardell Valley	Galardelldalen	madsvcarlsen
 name	Gallows' Corner	Galgehjørnet	claude-haiku-5-5
-name	Gallows' End Tavern	Galgeende-kroen	claude-haiku-5-5
+name	Gallows' End Tavern	Galgeendekroen	madsvcarlsen
 name	Garren's Haunt	Garrens Tilholdssted	claude-haiku-5-5
 name	Garrison Armory	Garnisonens Våbenkammer	claude-haiku-5-5
 name	Gates of Ahn'Qiraj	Ahn'Qiraj-portene	claude-haiku-5-5
-name	Gates of Ironforge	Jernsmedje-portene	claude-sonnet-5-5
+name	Gates of Ironforge	Jernsmedjeportene	madsvcarlsen
 name	Gavin's Naze	Gavins Næs	claude-haiku-5-5
-name	Gelkis Village	Gelkis-landsbyen	claude-haiku-5-5
+name	Gelkis Village	Gelkislandsbyen	madsvcarlsen
 name	General's Terrace	Generalens Terrasse	claude-haiku-5-5
-name	Ghost Walker Post	Spøgelsesvandrer-forposten	madsvcarlsen
+name	Ghost Walker Post	Spøgelsesvandrerposten	madsvcarlsen
 name	Gillijim's Isle	Gillijims Ø	claude-haiku-5-5
-name	Gilnean Coast	Gilnean-kysten	claude-haiku-5-5
+name	Gilnean Coast	Gilneankysten	madsvcarlsen
 name	Gilnean Stronghold	Gilnean Fæstning	madsvcarlsen
-name	Gnarlpine Hold	Knortefyr-hulen	claude-haiku-5-5
+name	Gnarlpine Hold	Knortefyrhulen	madsvcarlsen
 name	Go'Shek Farm	Go'Shek-gården	claude-haiku-5-5
 name	Gol'Bolar Quarry	Gol'Bolar-stenbruddet	claude-haiku-5-5
-name	Golakka Hot Springs	Golakka-varmekilderne	claude-haiku-5-5
-name	Gold Coast Quarry	Guldkyst-stenbruddet	claude-haiku-5-5
+name	Golakka Hot Springs	Golakkavarmekilderne	madsvcarlsen
+name	Gold Coast Quarry	Guldkyststenbruddet	madsvcarlsen
 name	Gold Mine	Guldminen	madsvcarlsen
-name	Gold Road	Guldvejen	claude-haiku-5-5
-name	Gordunni Outpost	Gordunni-udposten	claude-haiku-5-5
+name	Gold Road	Guldvej	madsvcarlsen
+name	Gordunni Outpost	Gordunniskansen	madsvcarlsen
 name	Greatwood Vale	Storskovdalen	claude-haiku-5-5
-name	Greenpaw Village	Grønpote-landsbyen	claude-haiku-5-5
+name	Greenpaw Village	Grønpotelandsbyen	madsvcarlsen
 name	Grimesilt Dig Site	Smudsslamudgravningsstedet	madsvcarlsen
 name	Grimtotem Compound	Dystertotemlejren	madsvcarlsen
-name	Grimtotem Post	Dystertotemforposten	madsvcarlsen
+name	Grimtotem Post	Dystertotemposten	madsvcarlsen
 name	Grizzlepaw Ridge	Bjørnepotekammen	madsvcarlsen
 name	Grol'dom Farm	Grol'dom-gården	claude-haiku-5-5
 name	Grom'gol Base Camp	Grom'gol-basislejren	claude-haiku-5-5
 name	Grosh'gok Compound	Grosh'gok-lejren	claude-haiku-5-5
 name	Grove of the Ancients	De Uraldes Lund	madsvcarlsen
 name	Growless Cave	Goldehulen	madsvcarlsen
-name	Gunstan's Post	Gunstans Forpost	claude-haiku-5-5
+name	Gunstan's Post	Gunstans Post	madsvcarlsen
 name	Gunther's Retreat	Gunthers Tilflugt	claude-haiku-5-5
-name	Gurubashi Arena	Gurubashi-arenaen	claude-haiku-5-5
-name	Gustberry Lowlands	Vindbær-lavlandet	claude-haiku-5-5
-name	Hakkari Grounds	Hakkari-grundene	claude-haiku-5-5
-name	Haldarr Encampment	Haldarr-lejren	claude-haiku-5-5
-name	Half-Pint Tavern	Halvpint-kroen	claude-haiku-5-5
+name	Gurubashi Arena	Gurubashiarenaen	madsvcarlsen
+name	Gustberry Lowlands	Vindbærlavlandet	madsvcarlsen
+name	Hakkari Grounds	Hakkarigrundene	madsvcarlsen
+name	Haldarr Encampment	Haldarrlejren	madsvcarlsen
+name	Half-Pint Tavern	Halvpintkroen	madsvcarlsen
 name	Hall of Legends	Legendernes Sal	claude-haiku-5-5
-name	Hammertoe's Digsite	Hammertoes Udgravningssted	claude-haiku-5-5
-name	Hayward Fishery	Hayward-fiskeriet	claude-haiku-5-5
+name	Hammertoe's Digsite	Hammertås Udgravningssted	madsvcarlsen
+name	Hayward Fishery	Haywardfiskeriet	madsvcarlsen
 name	Helm's Bed Lake	Helms Lejesø	claude-haiku-5-5
 name	Heroes' Vigil	Heltenes Vagt	claude-haiku-5-5
 name	Hetaera's Clutch	Hetaeras Kuld	claude-haiku-5-5
 name	Hidden Path	Den Skjulte Sti	claude-haiku-5-5
 name	High Wilderness	De Øvre Vildmarker	claude-haiku-5-5
 name	Highperch	Højsædet	claude-haiku-5-5
-name	Hillsbrad Fields	Bakkebred-markerne	madsvcarlsen
+name	Hillsbrad Fields	Bakkebredmarkerne	madsvcarlsen
 name	Honor's Stand	Æresstedet	claude-haiku-5-5
-name	Horde Landing	Horde-landingspladsen	claude-haiku-5-5
+name	Horde Landing	Hordelandingspladsen	madsvcarlsen
 name	Horde PVP Barracks	Horde-PVP-kasernen	claude-haiku-5-5
 name	Hunter Rise	Jægerhøjden	claude-haiku-5-5
-name	Hyjal Crater	Hyjal-krateret	claude-haiku-5-5
-name	Hyjal Summit	Hyjal-toppen	claude-haiku-5-5
-name	Ice Thistle Hills	Isdistel-højene	claude-haiku-5-5
+name	Hyjal Crater	Hyjalkrateret	madsvcarlsen
+name	Hyjal Summit	Hyjaltoppen	madsvcarlsen
+name	Ice Thistle Hills	Isdistelhøjene	madsvcarlsen
 name	Iceblood Garrison	Isblodgarnisonen	madsvcarlsen
 name	Iceblood Graveyard	Isblodkirkegården	madsvcarlsen
 name	Iceflow Lake	Isstrømsøen	madsvcarlsen
@@ -384,63 +384,63 @@ name	Icewing Bunker	Isvingebunkeren	madsvcarlsen
 name	Icewing Cavern	Isvinghulen	madsvcarlsen
 name	Icewing Pass	Isvingepasset	madsvcarlsen
 name	Idlewind Lake	Vindstillesøen	madsvcarlsen
-name	Iris Lake	Iris-søen	claude-haiku-5-5
+name	Iris Lake	Irissøen	madsvcarlsen
 name	Ironband's Compound	Ironbands Lejr	claude-haiku-5-5
 name	Ironband's Excavation Site	Ironbands Udgravningssted	claude-haiku-5-5
 name	Ironbeard's Tomb	Ironbeards Grav	claude-haiku-5-5
 name	Ironclad Cove	Pansrede Bugt	madsvcarlsen
 name	Ironclad Prison	Pansret Fængsel	madsvcarlsen
 name	Irondeep Mine	Jerndybminen	madsvcarlsen
-name	Ironforge Submarine Facility	Jernsmedje-ubådsanlægget	claude-sonnet-5-5
-name	Ironstone Camp	Jernsten-lejren	claude-haiku-5-5
-name	Ironstone Plateau	Jernsten-plateauet	claude-haiku-5-5
-name	Irontree Cavern	Jerntræ-hulen	claude-haiku-5-5
-name	Irontree Woods	Jerntræ-skoven	claude-haiku-5-5
+name	Ironforge Submarine Facility	Jernsmedjeubådsanlægget	madsvcarlsen
+name	Ironstone Camp	Jernstenlejren	madsvcarlsen
+name	Ironstone Plateau	Jernstenplateauet	madsvcarlsen
+name	Irontree Cavern	Jerntræhulen	madsvcarlsen
+name	Irontree Woods	Jerntræskoven	madsvcarlsen
 name	Island of Doctor Lapidis	Doktor Lapidis' Ø	claude-haiku-5-5
 name	Isle of Dread	Frygtens Ø	claude-haiku-5-5
 name	Itharius's Cave	Itharius' Hule	claude-haiku-5-5
-name	Jadefire Glen	Jadeild-dalen	claude-haiku-5-5
-name	Jadefire Run	Jadeild-kløften	claude-haiku-5-5
-name	Jademir Lake	Jademir-søen	claude-haiku-5-5
+name	Jadefire Glen	Jadeilddalen	madsvcarlsen
+name	Jadefire Run	Jadeildkløften	madsvcarlsen
+name	Jademir Lake	Jademirsøen	madsvcarlsen
 name	Jagged Reef	Det Takkede Rev	claude-haiku-5-5
-name	Jaggedswine Farm	Takkesvin-gården	claude-haiku-5-5
-name	Jaguero Isle	Jaguero-øen	claude-haiku-5-5
+name	Jaggedswine Farm	Takkesvingården	madsvcarlsen
+name	Jaguero Isle	Jagueroøen	madsvcarlsen
 name	Janeiro's Point	Janeiros Odde	claude-haiku-5-5
-name	Jangolode Mine	Jangoåre-minen	madsvcarlsen
-name	Jasperlode Mine	Jaspisåre-minen	claude-haiku-5-5
+name	Jangolode Mine	Jangoåreminen	madsvcarlsen
+name	Jasperlode Mine	Jaspisåreminen	madsvcarlsen
 name	Jerod's Landing	Jerods Landingsplads	claude-haiku-5-5
 name	Kal'ai Ruins	Kal'ai-ruinerne	claude-haiku-5-5
-name	Karazhan Crypts	Karazhan-krypterne	claude-haiku-5-5
+name	Karazhan Crypts	Karazhankrypterne	madsvcarlsen
 name	Kargathia Keep	Kargathia Borg	madsvcarlsen
 name	King's Alley	Kongens Gyde	claude-haiku-5-5
-name	Kodo Graveyard	Kodo-kirkegården	claude-haiku-5-5
-name	Kodo Rock	Kodo-klippen	claude-haiku-5-5
-name	Kolkar Crag	Kolkar-fjeldet	madsvcarlsen
-name	Kolkar Village	Kolkar-landsbyen	claude-haiku-5-5
+name	Kodo Graveyard	Kodokirkegården	madsvcarlsen
+name	Kodo Rock	Kodoklippen	madsvcarlsen
+name	Kolkar Crag	Kolkarfjeldet	madsvcarlsen
+name	Kolkar Village	Kolkarlandsbyen	madsvcarlsen
 name	Kormek's Hut	Kormeks Hytte	claude-haiku-5-5
 name	Krol'dok Stronghold	Krol'dok Fæstning	madsvcarlsen
 name	Kurzen's Compound	Kurzens Lejr	claude-haiku-5-5
 name	Lake Al'Ameth	Al'Ameth-søen	claude-haiku-5-5
 name	Lake Elune'ara	Elune'ara-søen	claude-haiku-5-5
 name	Lake Everstill	Evigrosøen	claude-haiku-5-5
-name	Lake Falathim	Falathim-søen	claude-haiku-5-5
+name	Lake Falathim	Falathimsøen	madsvcarlsen
 name	Lake Kel'Theril	Kel'Theril-søen	claude-haiku-5-5
-name	Lake Mennar	Mennar-søen	claude-haiku-5-5
-name	Lake Mereldar	Mereldar-søen	claude-haiku-5-5
-name	Lake Nazferiti	Nazferiti-søen	claude-haiku-5-5
-name	Lakeridge Highway	Søkam-landevejen	claude-haiku-5-5
-name	Lakkari Tar Pits	Lakkari-tjærepytterne	claude-haiku-5-5
-name	Land's End Beach	Landets Ende-stranden	claude-haiku-5-5
+name	Lake Mennar	Mennarsøen	madsvcarlsen
+name	Lake Mereldar	Mereldarsøen	madsvcarlsen
+name	Lake Nazferiti	Nazferitisøen	madsvcarlsen
+name	Lakeridge Highway	Søkam Hovedvej	madsvcarlsen
+name	Lakkari Tar Pits	Lakkaritjærepytterne	madsvcarlsen
+name	Land's End Beach	Landets Endestranden	madsvcarlsen
 name	Lariss Pavilion	Lariss' Pavillon	claude-haiku-5-5
-name	Legashi Encampment	Legashi-lejren	claude-haiku-5-5
+name	Legashi Encampment	Legashilejren	madsvcarlsen
 name	Legashi Stronghold	Legashi Fæstning	madsvcarlsen
-name	Lethlor Ravine	Lethlor-kløften	claude-haiku-5-5
+name	Lethlor Ravine	Lethlorkløften	madsvcarlsen
 name	Light's Hope Chapel	Lysets Håbskapel	claude-haiku-5-5
 name	Lighthouse	Fyrtårnet	claude-haiku-5-5
-name	Lordaeron Graveyard	Lordaeron-kirkegården	claude-haiku-5-5
-name	Lordamere Internment Camp	Lordamere-interneringslejren	claude-haiku-5-5
-name	Lordamere Lake	Lordamere-søen	claude-haiku-5-5
-name	Lordamere Overlook	Lordamere-udsigten	claude-haiku-5-5
+name	Lordaeron Graveyard	Lordaeronkirkegården	madsvcarlsen
+name	Lordamere Internment Camp	Lordamereinterneringslejren	madsvcarlsen
+name	Lordamere Lake	Lordameresøen	madsvcarlsen
+name	Lordamere Overlook	Lordamereudsigten	madsvcarlsen
 name	Lost Dig Site	Det Tabte Udgravningssted	claude-haiku-5-5
 name	Lost Marsh	Den Tabte Mose	claude-haiku-5-5
 name	Lost Point	Den Tabte Vagtpost	claude-haiku-5-5
@@ -448,41 +448,41 @@ name	Lost Rigger Cove	Den Tabte Takkelbugt	madsvcarlsen
 name	Lost Tar Pits	De Tabte Tjærepytter	claude-haiku-5-5
 name	Lower Wilds	De Nedre Vildmarker	claude-haiku-5-5
 name	Lumber Mill	Savværket	claude-haiku-5-5
-name	Lushwater Oasis	Frodigvand-oasen	claude-haiku-5-5
-name	Maestra's Post	Maestras Forpost	madsvcarlsen
-name	Magram Front	Magram-fronten	claude-haiku-5-5
-name	Magram Village	Magram-landsbyen	claude-haiku-5-5
+name	Lushwater Oasis	Frodigvandoasen	madsvcarlsen
+name	Maestra's Post	Maestras Post	madsvcarlsen
+name	Magram Front	Magramfronten	madsvcarlsen
+name	Magram Village	Magramlandsbyen	madsvcarlsen
 name	Malden's Orchard	Maldens Frugthave	claude-haiku-5-5
 name	Malorne's Retreat	Malornes Tilflugt	claude-haiku-5-5
-name	Mannoroc Coven	Mannoroc-heksekredsen	claude-haiku-5-5
+name	Mannoroc Coven	Mannorocheksekredsen	madsvcarlsen
 name	Manor Mistmantle	Tågekappes Herregård	madsvcarlsen
 name	Mantle Rock	Kappeklippen	madsvcarlsen
 name	Mardenholde Keep	Mardenholde Borg	madsvcarlsen
 name	Market Street	Markedsgade	claude-haiku-5-5
 name	Marshal's Refuge	Marskalkens Tilflugt	claude-haiku-5-5
 name	Meadowsbrook	Engbæk	claude-haiku-5-5
-name	Menethil Bay	Menethil-bugten	claude-haiku-5-5
+name	Menethil Bay	Menethilbugten	madsvcarlsen
 name	Menethil Harbor	Menethil Havn	madsvcarlsen
 name	Menethil Keep	Menethil Borg	madsvcarlsen
 name	Mine	Minen	madsvcarlsen
 name	Mines	Minerne	claude-haiku-5-5
 name	Mirage Flats	Luftspejlingssletterne	claude-haiku-5-5
-name	Mirage Raceway	Luftspejlings-racerbanen	claude-haiku-5-5
-name	Mirkfallon Lake	Mirkfallon-søen	claude-haiku-5-5
+name	Mirage Raceway	Luftspejlingsracerbanen	madsvcarlsen
+name	Mirkfallon Lake	Mirkfallonsøen	madsvcarlsen
 name	Mirror Lake	Spejlsøen	claude-haiku-5-5
 name	Mirror Lake Orchard	Spejlsøens Frugthave	claude-haiku-5-5
 name	Mist's Edge	Tågens Rand	claude-haiku-5-5
 name	Mistvale Valley	Tågedalen	claude-haiku-5-5
-name	Misty Pine Refuge	Tågefyrretræ-tilflugten	claude-haiku-5-5
-name	Misty Reed Post	Tågesiv-posten	madsvcarlsen
-name	Misty Reed Strand	Tågesiv-stranden	madsvcarlsen
+name	Misty Pine Refuge	Tågefyrretrætilflugten	madsvcarlsen
+name	Misty Reed Post	Tågesivposten	madsvcarlsen
+name	Misty Reed Strand	Tågesivstranden	madsvcarlsen
 name	Misty Shore	Den Tågede Kyst	claude-haiku-5-5
 name	Misty Valley	Den Tågede Dal	claude-haiku-5-5
-name	Mizjah Ruins	Mizjah-ruinerne	claude-haiku-5-5
+name	Mizjah Ruins	Mizjahruinerne	madsvcarlsen
 name	Mo'grosh Stronghold	Mo'grosh Fæstning	madsvcarlsen
-name	Moggle Point	Moggle-spidsen	claude-haiku-5-5
+name	Moggle Point	Mogglespidsen	madsvcarlsen
 name	Molten Core	Den Smeltede Kerne	claude-haiku-5-5
-name	Moon Horror Den	Månegys-hulen	claude-haiku-5-5
+name	Moon Horror Den	Månegyshulen	madsvcarlsen
 name	Moonbrook	Månebæk	claude-haiku-5-5
 name	Moonwell	Månebrønden	claude-haiku-5-5
 name	Mor'shan Base Camp	Mor'shan-basislejren	claude-haiku-5-5
@@ -491,78 +491,78 @@ name	Morgan's Vigil	Morgans Vagt	claude-haiku-5-5
 name	Mosh'Ogg Ogre Mound	Mosh'Ogg-ogerhøjen	madsvcarlsen
 name	Mosshide Fen	Moshudmosen	madsvcarlsen
 name	Mourning's Rest	Sorgens Hvile	claude-haiku-5-5
-name	Mystral Lake	Mystral-søen	claude-haiku-5-5
+name	Mystral Lake	Mystralsøen	madsvcarlsen
 name	Naze of Shirvallah	Shirvallahs Næs	claude-haiku-5-5
 name	Nek'mani Wellspring	Nek'mani-kilden	claude-haiku-5-5
 name	Nesingwary's Expedition	Nesingwarys Ekspedition	claude-haiku-5-5
-name	Nethander Stead	Nethander-gården	claude-haiku-5-5
+name	Nethander Stead	Nethandergården	madsvcarlsen
 name	Nethergarde Keep	Nethergarde Borg	madsvcarlsen
 name	New Avalon	Ny Avalon	claude-haiku-5-5
 name	Night Run	Natløbet	claude-haiku-5-5
 name	Night Web's Hollow	Natvævens Hule	claude-haiku-5-5
-name	Nightclaw Cavern	Natklo-hulen	madsvcarlsen
+name	Nightclaw Cavern	Natklohulen	madsvcarlsen
 name	Nighthaven	Nathavn	madsvcarlsen
 name	Nightmare Grove	Mareridtslunden	claude-haiku-5-5
 name	Nightmare Vale	Mareridtsdalen	claude-haiku-5-5
 name	Nightsong Woods	Nattesangsskoven	claude-haiku-5-5
 name	Nijel's Point	Nijels Spids	claude-haiku-5-5
 name	Noonshade Ruins	Middagsskyggeruinerne	madsvcarlsen
-name	North Gate Outpost	Nordportens Udpost	claude-haiku-5-5
+name	North Gate Outpost	Nordportens Skanse	madsvcarlsen
 name	North Gate Pass	Nordportens Pas	claude-haiku-5-5
 name	North Point Tower	Nordspidsens Tårn	madsvcarlsen
-name	North Tide's Hollow	Nordre Tides-hul	claude-haiku-5-5
-name	North Tide's Run	Nordre Tides-løb	claude-haiku-5-5
+name	North Tide's Hollow	Nordre Tideshul	madsvcarlsen
+name	North Tide's Run	Nordre Tidesløb	madsvcarlsen
 name	Northern Headlands	Nordlige Næs	claude-haiku-5-5
-name	Northfold Manor	Nørrefold-herregården	madsvcarlsen
+name	Northfold Manor	Nørrefoldherregården	madsvcarlsen
 name	Northpass Tower	Nørrepas Tårn	madsvcarlsen
-name	Northridge Lumber Camp	Nørreås-tømmerlejren	madsvcarlsen
-name	Northshire Abbey	Nørreherred-klosteret	madsvcarlsen
-name	Northshire River	Nørreherred-floden	madsvcarlsen
-name	Northshire Valley	Nørreherred-dalen	madsvcarlsen
-name	Northshire Valley - Camelot	Nørreherred-dalen - Camelot	madsvcarlsen
-name	Northshire Vineyards	Nørreherred-vingårdene	madsvcarlsen
+name	Northridge Lumber Camp	Nørreåstømmerlejren	madsvcarlsen
+name	Northshire Abbey	Nørreherredklosteret	madsvcarlsen
+name	Northshire River	Nørreherredfloden	madsvcarlsen
+name	Northshire Valley	Nørreherreddalen	madsvcarlsen
+name	Northshire Valley - Camelot	Nørreherreddalen - Camelot	madsvcarlsen
+name	Northshire Vineyards	Nørreherredvingårdene	madsvcarlsen
 name	Northwatch Hold	Nørrevagt Fæstning	madsvcarlsen
 name	O'Breen's Camp	O'Breens Lejr	madsvcarlsen
-name	Old Dalaran Ruins	Gamle Dalaran-ruinerne	claude-haiku-5-5
-name	Old Hillsbrad Foothills	Gamle Bakkebred-forbjergene	madsvcarlsen
+name	Old Dalaran Ruins	Gamle Dalaranruinerne	madsvcarlsen
+name	Old Hillsbrad Foothills	Gamle Bakkebredforbjergene	madsvcarlsen
 name	Olsen's Farthing	Olsens Fjerding	madsvcarlsen
 name	Onyxia's Lair	Onyxias Rede	madsvcarlsen
 name	Ortell's Hideout	Ortells Skjulested	madsvcarlsen
 name	Outcast Hideaway	Udstødtes Skjulested	madsvcarlsen
 name	Overlook Standing Stones	Udsigtsstenene	madsvcarlsen
-name	Owl Wing Thicket	Uglevinge-krattet	claude-haiku-5-5
+name	Owl Wing Thicket	Uglevingekrattet	madsvcarlsen
 name	Pagle's Pointe	Pagles Odde	madsvcarlsen
 name	Palemane Rock	Blegmankeklippen	madsvcarlsen
 name	Pestilent Scar	Pestilensarret	claude-haiku-5-5
 name	Pillar of Assimilation	Assimilations Søjle	madsvcarlsen
-name	Plaguemist Ravine	Pesttåge-kløften	claude-haiku-5-5
+name	Plaguemist Ravine	Pesttågekløften	madsvcarlsen
 name	Plaguewood	Pestskoven	claude-haiku-5-5
 name	Poacher's Den	Krybskyttehulen	claude-haiku-5-5
 name	Pool of Tears	Tårers Pøl	madsvcarlsen
 name	Pools of Arlithrien	Arlithriens Pøle	madsvcarlsen
 name	Powderfuse Port	Pulverluntehavnen	madsvcarlsen
 name	Prison	Fængslet	claude-haiku-5-5
-name	Programmer Isle	Programmør-øen	claude-haiku-5-5
-name	Purgation Isle	Rensnings-øen	claude-haiku-5-5
+name	Programmer Isle	Programmørøen	madsvcarlsen
+name	Purgation Isle	Rensningsøen	madsvcarlsen
 name	Pyrewood Village	Bållund Landsby	madsvcarlsen
 name	Quel'Danil Lodge	Quel'Danil-hytten	claude-haiku-5-5
 name	Quel'Lithien Lodge	Quel'Lithien-hytten	claude-haiku-5-5
 name	Rage Scar Hold	Raseriflænge Fæstning	madsvcarlsen
 name	Ragefire Chasm	Raseriildskløften	madsvcarlsen
-name	Ranazjar Isle	Ranazjar-øen	claude-haiku-5-5
-name	Raptor Grounds	Rovøgle-områderne	madsvcarlsen
-name	Raptor Ridge	Rovøgle-grat	madsvcarlsen
+name	Ranazjar Isle	Ranazjarøen	madsvcarlsen
+name	Raptor Grounds	Rovøgleområderne	madsvcarlsen
+name	Raptor Ridge	Rovøglegrat	madsvcarlsen
 name	Ravaged Caravan	Hærget Karavane	madsvcarlsen
-name	Ravaged Twilight Camp	Hærget Tusmørke-lejr	madsvcarlsen
+name	Ravaged Twilight Camp	Hærget Tusmørkelejr	madsvcarlsen
 name	Raven Hill	Ravnehøj	claude-haiku-5-5
-name	Raven Hill Cemetery	Ravnehøj-kirkegården	claude-haiku-5-5
+name	Raven Hill Cemetery	Ravnehøjkirkegården	madsvcarlsen
 name	Ravencrest Monument	Ravnekams Monument	madsvcarlsen
 name	Ravenholdt Manor	Ravnholdts Herregård	madsvcarlsen
 name	Raynewood Retreat	Raynelund Tilflugt	madsvcarlsen
 name	Razor Hill	Ragerhøj	madsvcarlsen
 name	Razor Hill Barracks	Ragerhøjkasernen	madsvcarlsen
-name	Razorfen Downs	Ragermose-bakkerne	madsvcarlsen
-name	Razorfen Kraul	Ragermose-kraalen	madsvcarlsen
+name	Razorfen Downs	Ragermosebakkerne	madsvcarlsen
+name	Razorfen Kraul	Ragermosekraalen	madsvcarlsen
 name	Razormane Grounds	Ragermankeområderne	madsvcarlsen
 name	Razorwind Canyon	Ragervindkløften	madsvcarlsen
 name	Rebel Camp	Oprørslejren	claude-haiku-5-5
@@ -574,51 +574,51 @@ name	Remtravel's Excavation	Remtravels Udgravning	madsvcarlsen
 name	Render's Camp	Renders Lejr	madsvcarlsen
 name	Render's Rock	Renders Klippe	madsvcarlsen
 name	Render's Valley	Renders Dal	madsvcarlsen
-name	Rethban Caverns	Rethban-hulerne	claude-haiku-5-5
-name	Rethress Sanctum	Rethress-helligdommen	claude-haiku-5-5
-name	Revantusk Village	Revantusk-landsbyen	claude-haiku-5-5
+name	Rethban Caverns	Rethbanhulerne	madsvcarlsen
+name	Rethress Sanctum	Rethresshelligdommen	madsvcarlsen
+name	Revantusk Village	Revantusklandsbyen	madsvcarlsen
 name	Ridgepoint Tower	Kamspids Tårn	madsvcarlsen
 name	Rise of Spirits	Åndernes Højde	madsvcarlsen
 name	Rise of the Defiler	Forurenerens Højde	madsvcarlsen
 name	Rock of Durotan	Durotans Klippe	madsvcarlsen
-name	Rocktusk Farm	Stenhugtand-gården	claude-haiku-5-5
-name	Roguefeather Den	Vildfjer-hulen	claude-haiku-5-5
-name	Rohashi Spires	Rohashi-tårnene	claude-haiku-5-5
+name	Rocktusk Farm	Stenhugtandgården	madsvcarlsen
+name	Roguefeather Den	Vildfjerhulen	madsvcarlsen
+name	Rohashi Spires	Rohashitårnene	madsvcarlsen
 name	Roland's Doom	Rolands Undergang	madsvcarlsen
 name	Ruby Spring	Rubinkilden	claude-haiku-5-5
 name	Ruins	Ruiner	claude-haiku-5-5
-name	Ruins of Aboraz	Aboraz-ruinerne	claude-haiku-5-5
+name	Ruins of Aboraz	Aborazruinerne	madsvcarlsen
 name	Ruins of Ahn'Qiraj	Ahn'Qiraj-ruinerne	claude-haiku-5-5
-name	Ruins of Alterac	Alterac-ruinerne	claude-haiku-5-5
-name	Ruins of Andorhal	Andorhal-ruinerne	claude-haiku-5-5
+name	Ruins of Alterac	Alterakruinerne	madsvcarlsen
+name	Ruins of Andorhal	Andorhalruinerne	madsvcarlsen
 name	Ruins of Ban'aethal	Ban'aethal-ruinerne	claude-haiku-5-5
-name	Ruins of Constellas	Constellas-ruinerne	claude-haiku-5-5
-name	Ruins of Eldarath	Eldarath-ruinerne	claude-haiku-5-5
-name	Ruins of Gilneas	Gilneas-ruinerne	claude-haiku-5-5
-name	Ruins of Isildien	Isildien-ruinerne	claude-haiku-5-5
-name	Ruins of Jubuwal	Jubuwal-ruinerne	claude-haiku-5-5
-name	Ruins of Lordaeron	Lordaeron-ruinerne	claude-haiku-5-5
-name	Ruins of Mathystra	Mathystra-ruinerne	claude-haiku-5-5
-name	Ruins of Ravenwind	Ravnevind-ruinerne	claude-haiku-5-5
-name	Ruins of Solarsal	Solarsal-ruinerne	claude-haiku-5-5
-name	Ruins of Thaurissan	Thaurissan-ruinerne	claude-haiku-5-5
+name	Ruins of Constellas	Constellasruinerne	madsvcarlsen
+name	Ruins of Eldarath	Eldarathruinerne	madsvcarlsen
+name	Ruins of Gilneas	Gilneasruinerne	madsvcarlsen
+name	Ruins of Isildien	Isildienruinerne	madsvcarlsen
+name	Ruins of Jubuwal	Jubuwalruinerne	madsvcarlsen
+name	Ruins of Lordaeron	Lordaeronruinerne	madsvcarlsen
+name	Ruins of Mathystra	Mathystraruinerne	madsvcarlsen
+name	Ruins of Ravenwind	Ravnevindruinerne	madsvcarlsen
+name	Ruins of Solarsal	Solarsalruinerne	madsvcarlsen
+name	Ruins of Thaurissan	Thaurissanruinerne	madsvcarlsen
 name	Ruins of Zul'Kunda	Zul'Kunda-ruinerne	claude-haiku-5-5
 name	Ruins of Zul'Mamwe	Zul'Mamwe-ruinerne	claude-haiku-5-5
 name	Rut'theran Village	Rut'theran-landsbyen	claude-haiku-5-5
 name	Rutsak's Guard	Rutsaks Vagt	madsvcarlsen
 name	Saldean's Farm	Saldeans Gård	madsvcarlsen
-name	Saltspray Glen	Saltstænk-dalen	claude-haiku-5-5
+name	Saltspray Glen	Saltstænkdalen	madsvcarlsen
 name	Sanctum of Storms	Stormenes Helligdom	madsvcarlsen
 name	Sandsorrow Watch	Sandsorgvagt	madsvcarlsen
 name	Sar'theris Strand	Sar'theris-stranden	claude-haiku-5-5
-name	Sardor Isle	Sardor-øen	claude-haiku-5-5
+name	Sardor Isle	Sardorøen	madsvcarlsen
 name	Scalding Ridge	Skoldende Grat	madsvcarlsen
 name	Scalebeard's Cave	Scalebeards Hule	madsvcarlsen
-name	Scarab Terrace	Skarabæ-terrassen	claude-haiku-5-5
-name	Scarlet Base Camp	Skarlagen-basislejren	claude-haiku-5-5
-name	Scarlet Enclave	Skarlagen-enklaven	claude-haiku-5-5
-name	Scarlet Monastery	Skarlagen-klosteret	claude-haiku-5-5
-name	Scarlet Watch Post	Skarlagen-vagtposten	claude-haiku-5-5
+name	Scarab Terrace	Skarabæterrassen	madsvcarlsen
+name	Scarlet Base Camp	Skarlagenbasislejren	madsvcarlsen
+name	Scarlet Enclave	Skarlagenenklaven	madsvcarlsen
+name	Scarlet Monastery	Skarlagenklosteret	madsvcarlsen
+name	Scarlet Watch Post	Skarlagenvagtposten	madsvcarlsen
 name	School of Necromancy	Nekromantiets Skole	madsvcarlsen
 name	Scourgehold	Svøbefæstningen	madsvcarlsen
 name	Scrabblescrew's Camp	Scrabblescrews Lejr	madsvcarlsen
@@ -631,42 +631,42 @@ name	Shadow Grave	Skyggegraven	claude-haiku-5-5
 name	Shadow Hold	Skyggefæstningen	madsvcarlsen
 name	Shadowbreak Ravine	Skyggebrudskløften	madsvcarlsen
 name	Shadowfang Keep	Skyggetandsborgen	madsvcarlsen
-name	Shadowgale Forest	Skyggevind-skoven	claude-haiku-5-5
+name	Shadowgale Forest	Skyggevindskoven	madsvcarlsen
 name	Shadowglen	Skyggedal	madsvcarlsen
 name	Shadowprey Village	Skyggebytte	madsvcarlsen
 name	Shadowsong Shrine	Skyggesangskrinet	madsvcarlsen
-name	Shadowthread Cave	Skyggetråd-hulen	claude-haiku-5-5
+name	Shadowthread Cave	Skyggetrådhulen	madsvcarlsen
 name	Shadowvale	Skyggedalen	claude-haiku-5-5
-name	Shady Rest Inn	Skyggefuld Hvile-kroen	claude-haiku-5-5
+name	Shady Rest Inn	Skyggefuld Hvilekroen	madsvcarlsen
 name	Shalzaru's Lair	Shalzarus Rede	madsvcarlsen
 name	Shaper's Plateau	Formerens Plateau	madsvcarlsen
 name	Shark-Infested Waters	Hajfyldte Farvande	madsvcarlsen
-name	Shatter Scar Vale	Splinterarr-dalen	claude-haiku-5-5
+name	Shatter Scar Vale	Splinterarrdalen	madsvcarlsen
 name	Shell Beach	Skalstranden	claude-haiku-5-5
 name	Shen'dar Highlands	Shen'dar-højlandet	claude-haiku-5-5
 name	Shen'dar Village	Shen'dar-landsbyen	claude-haiku-5-5
 name	Shimmer Ridge	Skimrende Grat	madsvcarlsen
 name	Shindigger's Camp	Shindiggers Lejr	madsvcarlsen
 name	Shipwreck Cove	Skibsvragsvigen	claude-haiku-5-5
-name	Shriekling Den	Skrigling-hulen	claude-haiku-5-5
+name	Shriekling Den	Skriglinghulen	madsvcarlsen
 name	Shrine of Akir	Akirs Skrin	madsvcarlsen
 name	Shrine of Aviana	Avianas Skrin	madsvcarlsen
 name	Shrine of Remulos	Remulos' Skrin	madsvcarlsen
 name	Shrine of the Deceiver	Bedragerens Skrin	madsvcarlsen
 name	Shrine of the Dormant Flame	Den Sovende Flammes Skrin	madsvcarlsen
 name	Shrine of the Fallen Warrior	Den Faldne Krigers Skrin	madsvcarlsen
-name	Silver Stream Mine	Sølvstrøm-minen	claude-haiku-5-5
+name	Silver Stream Mine	Sølvstrømminen	madsvcarlsen
 name	Silverwind Refuge	Sølvvindens Tilflugt	madsvcarlsen
-name	Silverwing Grove	Sølvvinge-lunden	madsvcarlsen
+name	Silverwing Grove	Sølvvingelunden	madsvcarlsen
 name	Silverwing Hold	Sølvvinge Fæstning	madsvcarlsen
-name	Silverwing Outpost	Sølvvinge-udposten	madsvcarlsen
-name	Sishir Canyon	Sishir-kløften	claude-haiku-5-5
+name	Silverwing Outpost	Sølvvingeskansen	madsvcarlsen
+name	Sishir Canyon	Sishirkløften	madsvcarlsen
 name	Site of the Guardian	Vogterens Sted	madsvcarlsen
 name	Skulk Rock	Snigeklippen	madsvcarlsen
-name	Skull Rock	Kranie-klippen	madsvcarlsen
+name	Skull Rock	Kranieklippen	madsvcarlsen
 name	Skyline Ridge	Horisontryggen	madsvcarlsen
 name	Skywall	Himmelmuren	claude-haiku-5-5
-name	Skywatcher Plateau	Himmelvogter-plateauet	claude-haiku-5-5
+name	Skywatcher Plateau	Himmelvogterplateauet	madsvcarlsen
 name	Slaughter Hollow	Slagtehullet	madsvcarlsen
 name	Sleeping Gorge	Den Sovende Kløft	claude-haiku-5-5
 name	Slither Rock	Glideklippen	claude-haiku-5-5
@@ -674,30 +674,30 @@ name	Snowfall Graveyard	Snefaldskirkegården	madsvcarlsen
 name	Sofera's Naze	Soferas Næs	madsvcarlsen
 name	Solliden Farmstead	Sollidens Gård	madsvcarlsen
 name	Sorrow Hill	Sorgehøj	claude-haiku-5-5
-name	South Gate Outpost	Sydportudposten	claude-haiku-5-5
+name	South Gate Outpost	Sydportskansen	madsvcarlsen
 name	South Gate Pass	Sydportpasset	claude-haiku-5-5
 name	South Seas	Sydhavene	claude-haiku-5-5
-name	South Tide's Run	Søndre Tides-løb	claude-haiku-5-5
-name	Southbreak Shore	Sønderbrud-kysten	madsvcarlsen
+name	South Tide's Run	Søndre Tidesløb	madsvcarlsen
+name	Southbreak Shore	Sønderbrudkysten	madsvcarlsen
 name	Southern Barrens	De Sydlige Barlande	madsvcarlsen
 name	Southern Gold Road	Sydlige Guldvej	claude-haiku-5-5
 name	Southern Savage Coast	Sydlige Vilde Kyst	claude-haiku-5-5
 name	Southern Watch	Sydvagten	claude-haiku-5-5
-name	Southfury River	Sønderfurie-floden	madsvcarlsen
-name	Southmoon Ruins	Søndermåne-ruinerne	madsvcarlsen
+name	Southfury River	Sønderfuriefloden	madsvcarlsen
+name	Southmoon Ruins	Søndermåneruinerne	madsvcarlsen
 name	Southpoint Tower	Sønderpynt Tårn	madsvcarlsen
-name	Southridge Beach	Sønderås-stranden	madsvcarlsen
-name	Southwind Village	Søndervind-landsbyen	madsvcarlsen
+name	Southridge Beach	Sønderåsstranden	madsvcarlsen
+name	Southwind Village	Søndervindlandsbyen	madsvcarlsen
 name	Spirit Den	Åndehulen	claude-haiku-5-5
 name	Spirit Rise	Åndernes Højde	madsvcarlsen
 name	Spirit Rock	Åndeklippen	claude-haiku-5-5
-name	Splinterspear Junction	Splinterspyd-skillevejen	madsvcarlsen
-name	Splintertree Post	Splintertræforpost	madsvcarlsen
-name	Splithoof Crag	Kløvhov-fjeldet	madsvcarlsen
+name	Splinterspear Junction	Splinterspydskillevejen	madsvcarlsen
+name	Splintertree Post	Splintertræposten	madsvcarlsen
+name	Splithoof Crag	Kløvhovfjeldet	madsvcarlsen
 name	Splithoof Hold	Kløvhov Fæstning	madsvcarlsen
 name	Stables	Stalden	claude-haiku-5-5
 name	Stagalbog Cave	Stagalmosehulen	madsvcarlsen
-name	Staghelm Point	Hjortehjelm-odden	madsvcarlsen
+name	Staghelm Point	Hjortehjelmodden	madsvcarlsen
 name	Stalker's Thicket	Snigerens Krat	madsvcarlsen
 name	Starbreeze Village	Stjernebrise	madsvcarlsen
 name	Starfall Barrow Den	Stjernefaldgravhøjhulen	madsvcarlsen
@@ -707,14 +707,14 @@ name	Steelgrill's Depot	Steelgrills Depot	madsvcarlsen
 name	Stendel's Pond	Stendels Dam	madsvcarlsen
 name	Stillwater Pond	Stillevanddammen	madsvcarlsen
 name	Stomping Grounds	Stampeområdet	claude-haiku-5-5
-name	Stone Cairn Lake	Stenrøs-søen	claude-haiku-5-5
+name	Stone Cairn Lake	Stenrøssøen	madsvcarlsen
 name	Stonebull Lake	Stenokssøen	madsvcarlsen
 name	Stonehearth Bunker	Stenarnebunkeren	madsvcarlsen
 name	Stonehearth Graveyard	Stenarnekirkegården	madsvcarlsen
-name	Stonehearth Outpost	Stenarneudposten	madsvcarlsen
+name	Stonehearth Outpost	Stenarneskansen	madsvcarlsen
 name	Stonemaul Ruins	Stenkølleruinerne	madsvcarlsen
-name	Stonesplinter Valley	Stensplinter-dalen	claude-haiku-5-5
-name	Stonetalon Peak	Stenklo-toppen	claude-haiku-5-5
+name	Stonesplinter Valley	Stensplinterdalen	madsvcarlsen
+name	Stonetalon Peak	Stenklotoppen	madsvcarlsen
 name	Stonewatch	Stenvagt	claude-haiku-5-5
 name	Stonewatch Falls	Stenvagtvandfaldene	madsvcarlsen
 name	Stonewatch Keep	Stenvagtborgen	madsvcarlsen
@@ -725,37 +725,37 @@ name	Storm Cliffs	Stormklipperne	claude-haiku-5-5
 name	Stormpike Graveyard	Stormtindekirkegården	madsvcarlsen
 name	Stormrage Barrow Dens	Stormraserigravhøjhulerne	madsvcarlsen
 name	Stormwind Harbor	Stormvind Havn	madsvcarlsen
-name	Stormwind Mountains	Stormvind-bjergene	claude-sonnet-5-5
+name	Stormwind Mountains	Stormvindbjergene	madsvcarlsen
 name	Stormwind Stockade	Stokaderne	madsvcarlsen
 name	Stoutlager Inn	Stærkølskroen	claude-haiku-5-5
 name	Stromgarde Keep	Stromgarde Borg	madsvcarlsen
 name	Summit of Eternity	Evighedens Top	madsvcarlsen
-name	Sun Rock Retreat	Solklippe-tilflugten	claude-haiku-5-5
+name	Sun Rock Retreat	Solklippetilflugten	madsvcarlsen
 name	Sundown Marsh	Solnedgangsmosen	claude-haiku-5-5
 name	Sunken Hollow	Sunket Hul	claude-haiku-5-5
 name	Sunken Temple	Det Sunkne Tempel	claude-haiku-5-5
 name	Sunnyglade	Solskinslysningen	claude-haiku-5-5
 name	Swamplight Manor	Sumplysherregården	madsvcarlsen
-name	Tahonda Ruins	Tahonda-ruinerne	claude-haiku-5-5
+name	Tahonda Ruins	Tahondaruinerne	madsvcarlsen
 name	Tainted Foothills	Forurenede Forbjerge	claude-haiku-5-5
 name	Talonbranch Glade	Klogrenlysningen	madsvcarlsen
-name	Talrendis Point	Talrendis-odden	claude-haiku-5-5
+name	Talrendis Point	Talrendisodden	madsvcarlsen
 name	Tanner Camp	Garverlejren	madsvcarlsen
-name	Tarren Mill	Tarren-mølle	claude-haiku-5-5
+name	Tarren Mill	Tarrenmølle	madsvcarlsen
 name	Tempest's Reach	Stormens Rækkevidde	madsvcarlsen
 name	Temple of Ahn'Qiraj	Ahn'Qiraj-templet	claude-haiku-5-5
-name	Temple of Arkkoran	Arkkoran-templet	claude-haiku-5-5
-name	Temple of Bethekk	Bethekk-templet	claude-haiku-5-5
+name	Temple of Arkkoran	Arkkorantemplet	madsvcarlsen
+name	Temple of Bethekk	Bethekktemplet	madsvcarlsen
 name	Temple of Zin-Malor	Zin-Malor-templet	claude-haiku-5-5
 name	Terrace of Repose	Hvilens Terrasse	madsvcarlsen
 name	Terral's Watch	Terrals Vagt	madsvcarlsen
 name	Terror Run	Skrækløbet	claude-haiku-5-5
-name	Terror Wing Path	Skrækvingestien	claude-haiku-5-5
+name	Terror Wing Path	Skrækvingesti	madsvcarlsen
 name	Terrordale	Skrækdal	madsvcarlsen
 name	Terrorweb Tunnel	Terrornettunnelen	madsvcarlsen
-name	Thalassian Base Camp	Thalassian-basislejren	claude-haiku-5-5
-name	Thalassian Vanguard Camp	Thalassian-forlejren	claude-haiku-5-5
-name	Thandol Span	Thandol-broen	claude-haiku-5-5
+name	Thalassian Base Camp	Thalassianbasislejren	madsvcarlsen
+name	Thalassian Vanguard Camp	Thalassianforlejren	madsvcarlsen
+name	Thandol Span	Thandolbroen	madsvcarlsen
 name	The Altar of Zul	Zuls Alter	madsvcarlsen
 name	The Barrow Deeps	Gravhøjdybene	claude-haiku-5-5
 name	The Black Morass	Den Sorte Morads	claude-haiku-5-5
@@ -769,7 +769,7 @@ name	The Creeping Ruin	Den Krybende Ruin	claude-haiku-5-5
 name	The Crimson Veil	Det Blodrøde Slør	claude-haiku-5-5
 name	The Damsel's Luck	Jomfrus Held	claude-haiku-5-5
 name	The Dark Portal	Den Mørke Portal	claude-haiku-5-5
-name	The Darkened Bank	Det Formørkede Ufer	claude-haiku-5-5
+name	The Darkened Bank	Den Formørkede Bred	madsvcarlsen
 name	The Dawning Isles	De Gryende Øer	claude-haiku-5-5
 name	The Dead Acre	Den Døde Ager	claude-haiku-5-5
 name	The Dead Field	Den Døde Mark	claude-haiku-5-5
@@ -794,13 +794,13 @@ name	The Hall of Thanes	Thanernes Sal	claude-haiku-5-5
 name	The Harborage	Tilflugten	madsvcarlsen
 name	The Hidden Grove	Den Skjulte Lund	claude-haiku-5-5
 name	The Howling Vale	Den Hylende Dal	claude-haiku-5-5
-name	The Hushed Bank	Det Dæmpede Ufer	claude-haiku-5-5
+name	The Hushed Bank	Den Tyste Bred	madsvcarlsen
 name	The Jansen Stead	Jansens Gård	madsvcarlsen
 name	The Long Wash	Den Lange Strand	claude-haiku-5-5
 name	The Lost Fleet	Den Tabte Flåde	claude-haiku-5-5
-name	The Maclure Vineyards	Maclure-vingårdene	claude-haiku-5-5
+name	The Maclure Vineyards	Maclurevingårdene	madsvcarlsen
 name	The Maker's Terrace	Skaberens Terrasse	madsvcarlsen
-name	The Marris Stead	Marris-gården	claude-haiku-5-5
+name	The Marris Stead	Marrisgården	madsvcarlsen
 name	The Marshlands	Sumplandene	claude-haiku-5-5
 name	The Master's Cellar	Mesterens Kælder	madsvcarlsen
 name	The Master's Glaive	Mesterens Glaive	madsvcarlsen
@@ -815,7 +815,7 @@ name	The Rotting Orchard	Den Rådnende Frugthave	claude-haiku-5-5
 name	The Ruined Reaches	De Ruinerede Egne	claude-haiku-5-5
 name	The Ruins of Kel'Theril	Kel'Theril-ruinerne	madsvcarlsen
 name	The Ruins of Ordil'Aran	Ordil'Aran-ruinerne	claude-haiku-5-5
-name	The Ruins of Stardust	Stjernestøv-ruinerne	madsvcarlsen
+name	The Ruins of Stardust	Stjernestøvruinerne	madsvcarlsen
 name	The Rumble Cage	Det Rumlende Bur	claude-haiku-5-5
 name	The Savage Coast	Den Vilde Kyst	claude-haiku-5-5
 name	The Scarlet Basilica	Den Skarlagenrøde Basilika	claude-haiku-5-5
@@ -849,31 +849,31 @@ name	The Weeping Cave	Den Grædende Hule	claude-haiku-5-5
 name	The Writhing Deep	Den Vrikkende Dybde	madsvcarlsen
 name	The Writhing Haunt	Det Vrikkende Tilholdssted	claude-haiku-5-5
 name	The Yorgen Farmstead	Yorgens Gård	madsvcarlsen
-name	The Zoram Strand	Zoram-stranden	madsvcarlsen
-name	Thelgen Rock	Thelgen-klippen	claude-haiku-5-5
-name	Thendal Cave	Thendal-hulen	claude-haiku-5-5
-name	Thendal Grove	Thendal-lunden	claude-haiku-5-5
-name	Thendal Standing Stones	Thendal-rejsestenene	madsvcarlsen
-name	Thendal Village	Thendal-landsby	madsvcarlsen
-name	Theramore Isle	Teramor-øen	madsvcarlsen
+name	The Zoram Strand	Zoramstranden	madsvcarlsen
+name	Thelgen Rock	Thelgenklippen	madsvcarlsen
+name	Thendal Cave	Thendalhulen	madsvcarlsen
+name	Thendal Grove	Thendallunden	madsvcarlsen
+name	Thendal Standing Stones	Thendalrejsestenene	madsvcarlsen
+name	Thendal Village	Thendallandsby	madsvcarlsen
+name	Theramore Isle	Teramorøen	madsvcarlsen
 name	Thieves Camp	Tyvelejren	claude-haiku-5-5
-name	Thistlefur Village	Tidselpels-landsbyen	claude-haiku-5-5
-name	Thistleshrub Valley	Tidselbusk-dalen	claude-haiku-5-5
-name	Thondroril River	Thondroril-floden	claude-haiku-5-5
+name	Thistlefur Village	Tidselpelslandsbyen	madsvcarlsen
+name	Thistleshrub Valley	Tidselbuskdalen	madsvcarlsen
+name	Thondroril River	Thondrorilfloden	madsvcarlsen
 name	Thoradin's Wall	Thoradins Mur	madsvcarlsen
-name	Thorium Point	Thorium-odden	claude-haiku-5-5
+name	Thorium Point	Thoriumodden	madsvcarlsen
 name	Thorn Hill	Tornehøj	claude-haiku-5-5
 name	Three Corners	Tre Hjørner	claude-haiku-5-5
 name	Thunder Axe Fortress	Tordenøksfæstningen	madsvcarlsen
 name	Thunder Falls	Tordenfaldene	claude-haiku-5-5
 name	Thunder Ridge	Tordenryggen	claude-haiku-5-5
-name	Thunderbrew Distillery	Tordenbryg-destilleriet	madsvcarlsen
+name	Thunderbrew Distillery	Tordenbrygdestilleriet	madsvcarlsen
 name	Thunderhorn Water Well	Tordenhornvandbrønden	madsvcarlsen
 name	Tidefury Cove	Tidevredevigen	madsvcarlsen
 name	Timbermaw Hold	Tømmergab Fæstning	madsvcarlsen
-name	Timbermaw Post	Tømmergab-posten	claude-haiku-5-5
+name	Timbermaw Post	Tømmergabposten	madsvcarlsen
 name	Tiragarde Keep	Tiragarde Borg	madsvcarlsen
-name	Tkashi Ruins	Tkashi-ruinerne	claude-haiku-5-5
+name	Tkashi Ruins	Tkashiruinerne	madsvcarlsen
 name	Tor'kren Farm	Tor'krens Gård	madsvcarlsen
 name	Tower Point	Tårnodden	madsvcarlsen
 name	Tower of Althalaxx	Althalaxx Tårn	madsvcarlsen
@@ -881,21 +881,21 @@ name	Tower of Azora	Azora Tårn	madsvcarlsen
 name	Tower of Eldara	Eldara Tårn	madsvcarlsen
 name	Tower of Ilgalar	Ilgalar Tårn	madsvcarlsen
 name	Tradesmen's Terrace	Håndværkernes Terrasse	madsvcarlsen
-name	Tranquil Gardens Cemetery	Stille Haver-kirkegården	claude-haiku-5-5
+name	Tranquil Gardens Cemetery	Stille Haverkirkegården	madsvcarlsen
 name	Trollbane Hall	Trolddræbersalen	madsvcarlsen
 name	Turner's Logging Camp	Drejers Tømmerlejr	madsvcarlsen
-name	Twilight Base Camp	Tusmørke-basislejren	madsvcarlsen
-name	Twilight Grove	Tusmørke-lunden	madsvcarlsen
-name	Twilight Hollow	Tusmørke-hulen	madsvcarlsen
-name	Twilight Outpost	Tusmørke-udposten	madsvcarlsen
-name	Twilight Post	Tusmørke-posten	madsvcarlsen
-name	Twilight Shore	Tusmørke-kysten	madsvcarlsen
-name	Twilight Vale	Tusmørke-dalen	madsvcarlsen
+name	Twilight Base Camp	Tusmørkebasislejren	madsvcarlsen
+name	Twilight Grove	Tusmørkelunden	madsvcarlsen
+name	Twilight Hollow	Tusmørkehulen	madsvcarlsen
+name	Twilight Outpost	Tusmørkeskansen	madsvcarlsen
+name	Twilight Post	Tusmørkeposten	madsvcarlsen
+name	Twilight Shore	Tusmørkekysten	madsvcarlsen
+name	Twilight Vale	Tusmørkedalen	madsvcarlsen
 name	Twilight's Run	Twilights Løb	madsvcarlsen
 name	Twilight's Shroud	Tusmørkets Slør	claude-haiku-5-5
 name	Tyr's Hand	Tyrs Hånd	claude-haiku-5-5
 name	Uther's Tomb	Uthers Grav	madsvcarlsen
-name	Valanaar Skydocks	Valanaar-luftdokkerne	claude-haiku-5-5
+name	Valanaar Skydocks	Valanaarluftdokkerne	madsvcarlsen
 name	Valgan's Field	Valgans Mark	madsvcarlsen
 name	Valley of Bones	Knoglernes Dal	madsvcarlsen
 name	Valley of Fangs	Hugtændernes Dal	madsvcarlsen
@@ -907,11 +907,11 @@ name	Valley of the Bloodfuries	Blodfuriernes Dal	madsvcarlsen
 name	Valley of the Watchers	Vagternes Dal	madsvcarlsen
 name	Valor's Rest	Tapperhedens Hvil	madsvcarlsen
 name	Valorwind Lake	Tapperhedsvindsøen	madsvcarlsen
-name	Vanndir Encampment	Vanndir-lejren	claude-haiku-5-5
+name	Vanndir Encampment	Vanndirlejren	madsvcarlsen
 name	Venomweb Vale	Giftvævsdalen	claude-haiku-5-5
-name	Venture Co. Base Camp	Foretagendet-basislejren	madsvcarlsen
-name	Venture Co. Operations Center	Foretagendet-operationscentret	madsvcarlsen
-name	Verdantis River	Verdantis-floden	claude-haiku-5-5
+name	Venture Co. Base Camp	Foretagendetbasislejren	madsvcarlsen
+name	Venture Co. Operations Center	Foretagendetoperationscentret	madsvcarlsen
+name	Verdantis River	Verdantisfloden	madsvcarlsen
 name	Vul'Gol Ogre Mound	Vul'Gol-ogerhøjen	madsvcarlsen
 name	Wailing Caverns	De Jamrende Grotter	madsvcarlsen
 name	Walk of Communion	Nadverens Gang	madsvcarlsen
@@ -924,7 +924,7 @@ name	Watcher's Overlook	Vagtens Udsigt	madsvcarlsen
 name	Watchers' Terrace	Vagternes Terrasse	madsvcarlsen
 name	Waterspring Field	Vandkildemarken	madsvcarlsen
 name	Waterworks	Vandværket	claude-haiku-5-5
-name	Wavestrider Beach	Bølgevandrer-stranden	claude-haiku-5-5
+name	Wavestrider Beach	Bølgevandrerstranden	madsvcarlsen
 name	Weazel's Crater	Weazels Krater	madsvcarlsen
 name	Webwinder Path	Væverpasset	claude-haiku-5-5
 name	Wellspring Lake	Kildebrøndsøen	madsvcarlsen
@@ -932,7 +932,7 @@ name	Wellspring River	Kildebrøndfloden	madsvcarlsen
 name	West Pillar	Vestsøjlen	claude-haiku-5-5
 name	West Point Tower	Vesteroddentårnet	madsvcarlsen
 name	West Pylon Watchtower	Vestpylonens Vagttårn	madsvcarlsen
-name	Westbrook Garrison	Vesterbæk-garnisonen	madsvcarlsen
+name	Westbrook Garrison	Vesterbækgarnisonen	madsvcarlsen
 name	Western Strand	Veststranden	claude-haiku-5-5
 name	Westfall Lighthouse	Vesterfaldfyrtårnet	madsvcarlsen
 name	Wheeler's Grange	Wheelers Gård	madsvcarlsen
@@ -940,38 +940,38 @@ name	Whelgar's Excavation Site	Whelgars Udgravningssted	madsvcarlsen
 name	Whispering Forest	Den Hviskende Skov	claude-haiku-5-5
 name	Whispering Gardens	De Hviskende Haver	claude-haiku-5-5
 name	Whispering Shore	Den Hviskende Kyst	claude-haiku-5-5
-name	Whitereach Post	Hvidtinds-posten	claude-haiku-5-5
+name	Whitereach Post	Hvidtindsposten	madsvcarlsen
 name	Wild Shore	Den Vilde Kyst	claude-haiku-5-5
 name	Wildbend River	Vildsvingfloden	madsvcarlsen
 name	Wildhammer Keep	Vildhammerborgen	madsvcarlsen
 name	Wildmane Water Well	Vildmankevandbrønden	madsvcarlsen
-name	Wildpaw Cavern	Vildpote-hulen	claude-haiku-5-5
-name	Wildpaw Ridge	Vildpote-ryggen	claude-haiku-5-5
+name	Wildpaw Cavern	Vildpotehulen	madsvcarlsen
+name	Wildpaw Ridge	Vildpoteryggen	madsvcarlsen
 name	Wildwind Lake	Vildvindsøen	madsvcarlsen
-name	Windbreak Canyon	Vindskærm-canyonen	claude-haiku-5-5
+name	Windbreak Canyon	Vindskærmcanyonen	madsvcarlsen
 name	Windfield Orchard	Vindmarksfrugthaven	madsvcarlsen
-name	Windfury Ridge	Vindfurie-ryggen	claude-haiku-5-5
-name	Windshear Crag	Vindskær-fjeldet	madsvcarlsen
-name	Windshear Mine	Vindskær-minen	claude-haiku-5-5
-name	Windsong Lake	Vindsang-søen	claude-haiku-5-5
-name	Windsong Standing Stones	Vindsang-stenene	claude-haiku-5-5
+name	Windfury Ridge	Vindfurieryggen	madsvcarlsen
+name	Windshear Crag	Vindskærfjeldet	madsvcarlsen
+name	Windshear Mine	Vindskærminen	madsvcarlsen
+name	Windsong Lake	Vindsangsøen	madsvcarlsen
+name	Windsong Standing Stones	Vindsangstenene	madsvcarlsen
 name	Windstead	Vindgård	claude-haiku-5-5
 name	Winterax Hold	Vinterøksfæstningen	madsvcarlsen
-name	Winterfall Village	Vinterfald-landsbyen	claude-haiku-5-5
+name	Winterfall Village	Vinterfaldlandsbyen	madsvcarlsen
 name	Winterhoof Water Well	Vinterhovvandbrønden	madsvcarlsen
 name	Witch Hill	Heksehøjen	claude-haiku-5-5
-name	Witherbark Caverns	Vissenbark-hulerne	madsvcarlsen
-name	Witherbark Village	Vissenbark-landsbyen	madsvcarlsen
-name	Woodpaw Den	Skovpote-hulen	claude-haiku-5-5
-name	Woodpaw Hills	Skovpote-højene	claude-haiku-5-5
+name	Witherbark Caverns	Vissenbarkhulerne	madsvcarlsen
+name	Witherbark Village	Vissenbarklandsbyen	madsvcarlsen
+name	Woodpaw Den	Skovpotehulen	madsvcarlsen
+name	Woodpaw Hills	Skovpotehøjene	madsvcarlsen
 name	Wyrmbog	Ormemosen	claude-haiku-5-5
-name	Yojamba Isle	Yojamba-øen	claude-haiku-5-5
+name	Yojamba Isle	Yojambaøen	madsvcarlsen
 name	Zalashji's Den	Zalashjis Hule	madsvcarlsen
-name	Zane's Eye Crater	Zanes-øjekrateret	claude-haiku-5-5
+name	Zane's Eye Crater	Zanesøjekrateret	madsvcarlsen
 name	Zanza's Rise	Zanzas Bakke	madsvcarlsen
 name	Ziata'jai Ruins	Ziata'jai-ruinerne	claude-haiku-5-5
-name	Zoram'gar Outpost	Zoram'gar-udposten	claude-haiku-5-5
-name	Zuuldaia Ruins	Zuuldaia-ruinerne	claude-haiku-5-5
+name	Zoram'gar Outpost	Zoram'garskansen	madsvcarlsen
+name	Zuuldaia Ruins	Zuuldaiaruinerne	madsvcarlsen
 name	The Cauldron	Kedlen	claude-sonnet-5-5
 name	The Cemetary	Kirkegården	claude-sonnet-5-5
 name	The Cleft	Kløften	claude-sonnet-5-5
@@ -990,12 +990,12 @@ name	The Eventide	Aftenstunden	claude-sonnet-5-5
 name	The Farstrider Lodge	Fjernvandrerlogen	madsvcarlsen
 name	The Foothill Caverns	Forbjergshulerne	claude-sonnet-5-5
 name	The Fungal Vale	Svampedalen	claude-sonnet-5-5
-name	The Greymane Wall	Gråmanke-muren	madsvcarlsen
+name	The Greymane Wall	Gråmankemuren	madsvcarlsen
 name	The Hatchery	Klækkeriet	claude-sonnet-5-5
 name	The Headland	Næsset	claude-sonnet-5-5
 name	The Highlands Causeway	Højlandsdæmningen	claude-sonnet-5-5
-name	The Infectis Scar	Infectis-arret	claude-sonnet-5-5
-name	The Ivar Patch	Ivar-pletten	claude-sonnet-5-5
+name	The Infectis Scar	Infectisarret	madsvcarlsen
+name	The Ivar Patch	Ivarpletten	madsvcarlsen
 name	The Loch	Søen	claude-sonnet-5-5
 name	The Merchant Coast	Købmandskysten	claude-sonnet-5-5
 name	The Mor'shan Rampart	Mor'shan-volden	claude-sonnet-5-5
@@ -1005,7 +1005,7 @@ name	The Overlook Cliffs	Udsigtsklipperne	claude-sonnet-5-5
 name	The Pillar of Ash	Askesøjlen	claude-sonnet-5-5
 name	The Quagmire	Moradset	claude-sonnet-5-5
 name	The Reservoir	Reservoiret	claude-sonnet-5-5
-name	The Rustmaul Dig Site	Rustkølle-udgravningsstedet	madsvcarlsen
+name	The Rustmaul Dig Site	Rustkølleudgravningsstedet	madsvcarlsen
 name	The Sanctum	Helligdommen	claude-sonnet-5-5
 name	The Scarab Dais	Skarabæforhøjningen	claude-sonnet-5-5
 name	The Scarab Wall	Skarabæmuren	claude-sonnet-5-5
@@ -1017,25 +1017,25 @@ name	The Stockpile	Lageret	claude-sonnet-5-5
 name	The Talon Den	Klohulen	claude-sonnet-5-5
 name	The Temple Gardens	Tempelhaverne	claude-sonnet-5-5
 name	The Temple of Atal'Hakkar	Atal'Hakkar-templet	madsvcarlsen
-name	The Tidus Stair	Tidus-trappen	claude-sonnet-5-5
+name	The Tidus Stair	Tidustrappen	madsvcarlsen
 name	The Tower of Arathor	Arathor Tårn	madsvcarlsen
-name	The Tundrid Hills	Tundrid-højene	claude-sonnet-5-5
+name	The Tundrid Hills	Tundridhøjene	madsvcarlsen
 name	The Twin Colossals	Tvillingekolosserne	claude-sonnet-5-5
 name	The Unsinkable	Den Usænkelige	claude-sonnet-5-5
-name	The Whipple Estate	Whipple-godset	claude-sonnet-5-5
+name	The Whipple Estate	Whipplegodset	madsvcarlsen
 name	The World Tree	Verdenstræet	claude-sonnet-5-5
 name	Stormwind City	Stormvind	claude-sonnet-5-5
 name	Ironforge	Jernsmedje	claude-sonnet-5-5
 name	Thunder Bluff	Tordenklint	claude-sonnet-5-5
 name	Undercity	Underbyen	claude-sonnet-5-5
 name	***On Map Dungeon***	***On Map Dungeon***	claude-haiku-5-5
-name	1.60.0 - Zephras Isle - High Order Lodge	1.60.0 - Zefras-øen - Den Høje Ordens Loge	madsvcarlsen
-name	1.60.0 - Zephras Isle - Windshaper Lodge	1.60.0 - Zefras-øen - Vindformer-logen	madsvcarlsen
+name	1.60.0 - Zephras Isle - High Order Lodge	1.60.0 - Zefrasøen - Den Høje Ordens Loge	madsvcarlsen
+name	1.60.0 - Zephras Isle - Windshaper Lodge	1.60.0 - Zefrasøen - Vindformerlogen	madsvcarlsen
 name	11.0 Dungeon - Old City	11.0 Dungeon - Den Gamle By	madsvcarlsen
 name	11.1.7 Story Quest	11.1.7 Historiehverv	claude-haiku-5-5
-name	7.0 Naga Dungeon - Sea Giant Tunnel	7.0 Naga-dungeon - Havjættetunnelen	madsvcarlsen
+name	7.0 Naga Dungeon - Sea Giant Tunnel	7.0 Nagadungeon - Havjættetunnelen	madsvcarlsen
 name	7th Legion Submarine	7. Legions ubåd	claude-haiku-5-5
-name	99.0 Hackathon - Sean's Stormwind Instance - (STM)	99.0 Hackathon - Seans Stormvind-instans - (STM)	claude-haiku-5-5
+name	99.0 Hackathon - Sean's Stormwind Instance - (STM)	99.0 Hackathon - Seans Stormvindinstans - (STM)	madsvcarlsen
 name	<unused> Monastery	<unused> Monastery	claude-haiku-5-5
 name	<unused>StormwindPrison	<unused>StormwindPrison	claude-haiku-5-5
 name	A Hero's Welcome	En Helts Velkomst	claude-haiku-5-5
@@ -1050,13 +1050,13 @@ name	Ahn Qiraj	Ahn Qiraj	claude-haiku-5-5
 name	Ahn'Qiraj	Ahn'Qiraj	claude-haiku-5-5
 name	Aku'mai's Lair	Aku'mais Hule	claude-haiku-5-5
 name	Alchemy Lab	Alkemilaboratoriet	claude-haiku-5-5
-name	Aldor Rise	Aldor-bakken	claude-haiku-5-5
+name	Aldor Rise	Aldorbakken	madsvcarlsen
 name	Aldrassil	Aldrassil	claude-haiku-5-5
-name	Alliance Rec Center	Alliance-fritidscenteret	claude-haiku-5-5
-name	Alliance Submarine	Alliance-ubåden	claude-haiku-5-5
-name	Alliance Town Hall	Alliance-rådhuset	claude-haiku-5-5
-name	Alliance Transport	Alliance-transporten	claude-haiku-5-5
-name	Alonsus Chapel	Alonsus-kapellet	claude-haiku-5-5
+name	Alliance Rec Center	Alliancefritidscenteret	madsvcarlsen
+name	Alliance Submarine	Allianceubåden	madsvcarlsen
+name	Alliance Town Hall	Alliancerådhuset	madsvcarlsen
+name	Alliance Transport	Alliancetransporten	madsvcarlsen
+name	Alonsus Chapel	Alonsuskapellet	madsvcarlsen
 name	Altar of Gonk	Gonks Alter	madsvcarlsen
 name	Altars of Agony	Pinens Alterer	madsvcarlsen
 name	Amber Research Sanctum	Ravforskningens Helligdom	claude-haiku-5-5
@@ -1071,11 +1071,11 @@ name	Antonidas' Antiquities	Antonidas' Antikviteter	claude-haiku-5-5
 name	Anvilmar	Anvilmar	claude-haiku-5-5
 name	Anvilmar's Rest	Anvilmars Hvile	claude-haiku-5-5
 name	Apex Point	Toppunktet	claude-haiku-5-5
-name	Apexis Excavation	Apexis-udgravningen	claude-haiku-5-5
+name	Apexis Excavation	Apexisudgravningen	madsvcarlsen
 name	Apostate's Reach	Frafaldnes Vidder	claude-haiku-5-5
 name	Apothecary	Apoteket	claude-haiku-5-5
 name	Apothecary's Alcove	Apotekerens Alkove	claude-haiku-5-5
-name	Applebloom Tavern	Æbleblomst-kroen	claude-haiku-5-5
+name	Applebloom Tavern	Æbleblomstkroen	madsvcarlsen
 name	Archival Exhibit	Arkivudstillingen	claude-haiku-5-5
 name	Arcing Depths	De Buede Dybder	claude-haiku-5-5
 name	Ashenvale	Askdal	madsvcarlsen
@@ -1088,7 +1088,7 @@ name	Athenaeum	Athenæum	claude-haiku-5-5
 name	Atrium of Piety	Fromhedens Atrium	claude-haiku-5-5
 name	Atrium of the Heart	Hjertets Atrium	claude-haiku-5-5
 name	Auberdine	Auberdine	claude-haiku-5-5
-name	Auchenai Crypts	Auchenai-krypterne	claude-haiku-5-5
+name	Auchenai Crypts	Auchenaikrypterne	madsvcarlsen
 name	Auchindoun	Auchindoun	claude-haiku-5-5
 name	Auction House	Auktionshuset	claude-haiku-5-5
 name	Aviary	Volieren	claude-haiku-5-5
@@ -1105,7 +1105,7 @@ name	Bank	Bank	madsvcarlsen
 name	Baradin Hold	Baradin Fæstning	madsvcarlsen
 name	Barkskin Burrow	Barkhudhulen	madsvcarlsen
 name	Barn	Laden	claude-haiku-5-5
-name	Barov Family Vault	Barov-familiehvælvet	claude-haiku-5-5
+name	Barov Family Vault	Barovfamiliehvælvet	madsvcarlsen
 name	Barracks	Kasernen	claude-haiku-5-5
 name	Barrel & Crate	Tønde & Kasse	claude-haiku-5-5
 name	Barrow of Carnage	Blodbadets Gravhøj	claude-haiku-5-5
@@ -1121,13 +1121,13 @@ name	Beauty's Lair	Skønhedens Hule	claude-haiku-5-5
 name	Belac's Cells	Belacs Celler	claude-haiku-5-5
 name	Beneath the Pit	Under Gruben	claude-haiku-5-5
 name	Black Rook Hold	Den Sorte Rågefæstning	madsvcarlsen
-name	Blackmaw Den	Sortgab-hulen	claude-haiku-5-5
-name	Blackrock Caverns	Sortklippe-hulerne	claude-haiku-5-5
-name	Blackrock Depository	Sortklippe-depotet	claude-haiku-5-5
-name	Blackrock Foundry	Sortklippe-støberiet	claude-haiku-5-5
-name	Blackrock Stadium	Sortklippe-stadionet	claude-haiku-5-5
+name	Blackmaw Den	Sortgabhulen	madsvcarlsen
+name	Blackrock Caverns	Sortklippehulerne	madsvcarlsen
+name	Blackrock Depository	Sortklippedepotet	madsvcarlsen
+name	Blackrock Foundry	Sortklippestøberiet	madsvcarlsen
+name	Blackrock Stadium	Sortklippestadionet	madsvcarlsen
 name	Blackthorn Ridge UNUSED	Blackthorn Ridge UNUSED	claude-haiku-5-5
-name	Blackwing Descent	Sortvinge-nedstigningen	claude-haiku-5-5
+name	Blackwing Descent	Sortvingenedstigningen	madsvcarlsen
 name	Blades & Axes	Klinger & Økser	claude-haiku-5-5
 name	Blazing Cavern	Den Flammende Hule	claude-haiku-5-5
 name	Bloodvenom Post 	Blodgiftsposten	claude-haiku-5-5
@@ -1135,7 +1135,7 @@ name	Bolder'ok	Bolder'ok	claude-haiku-5-5
 name	Bonebreaker Hall	Knoklebrækkernes Sal	claude-haiku-5-5
 name	Booty Bay	Byttebugten	claude-haiku-5-5
 name	Boulder'gor	Boulder'gor	claude-haiku-5-5
-name	Boulderfist Outpost	Stennæve-forposten	claude-haiku-5-5
+name	Boulderfist Outpost	Stennæveskansen	madsvcarlsen
 name	Bramblescar UNUSED	Bramblescar UNUSED	claude-haiku-5-5
 name	Breath of Pa'ku	Pa'kus Åndedræt	claude-haiku-5-5
 name	Bret Test 4-18a	Bret Test 4-18a	claude-haiku-5-5
@@ -1168,7 +1168,7 @@ name	Cave of Meditation	Meditationshulen	claude-haiku-5-5
 name	Cave of the Crane	Tranens Hule	claude-haiku-5-5
 name	Cavern of Mists	Tågehulen	claude-haiku-5-5
 name	Celestial Enclave	Den Himmelske Enklave	claude-haiku-5-5
-name	Cenarion Enclave UNUSED	Cenarion-enklaven UNUSED	claude-haiku-5-5
+name	Cenarion Enclave UNUSED	Cenarionenklaven UNUSED	madsvcarlsen
 name	Central Processing	Centralbehandling	claude-haiku-5-5
 name	Chamber of Ancient Relics	Kammeret for Ældgamle Relikvier	claude-haiku-5-5
 name	Chamber of Atonement	Kammeret for Forsoning	claude-haiku-5-5
@@ -1197,14 +1197,14 @@ name	Chancel of the Dark Pact	Koret for den Mørke Pagt	claude-haiku-5-5
 name	Chapel Gardens	Kapelhaverne	claude-haiku-5-5
 name	Cheap Grillz Inc.	Billige Grillz Inc.	claude-haiku-5-5
 name	Chunk Test	Chunk Test	claude-haiku-5-5
-name	Cinderbrew Meadery Dungeon	Glutbryg-mjødbryggeriets Dungeon	madsvcarlsen
+name	Cinderbrew Meadery Dungeon	Glutbrygmjødbryggeriets Dungeon	madsvcarlsen
 name	Circle of Spirits	Åndernes Kreds	claude-haiku-5-5
 name	City of Ironforge	Byen Jernsmedje	claude-haiku-5-5
 name	Cleft of Shadow	Skyggens Kløft	claude-haiku-5-5
-name	Cloudstrike Dojo	Skyslag-dojoen	claude-haiku-5-5
+name	Cloudstrike Dojo	Skyslagdojoen	madsvcarlsen
 name	Clutch of Corruption	Korruptionens Kuld	claude-haiku-5-5
-name	Cogwrench Alley	Tandhjulsnøgle-gyden	claude-haiku-5-5
-name	Coldlight Cavern	Koldlys-hulen	claude-haiku-5-5
+name	Cogwrench Alley	Tandhjulsnøglegyden	madsvcarlsen
+name	Coldlight Cavern	Koldlyshulen	madsvcarlsen
 name	Collin's Test	Collin's Test	claude-haiku-5-5
 name	Command Center	Kommandocenter	claude-haiku-5-5
 name	Concealed Passage	Den Skjulte Passage	claude-haiku-5-5
@@ -1216,11 +1216,11 @@ name	Craftsmen's Terrace UNUSED	Håndværkernes Terrasse UNUSED	madsvcarlsen
 name	Crag of the Everliving	De Evigt Levendes Fjeld	madsvcarlsen
 name	Crashing Storm Hall	Den Brusende Storms Sal	claude-haiku-5-5
 name	Crescent Hall	Halvmånens Sal	claude-haiku-5-5
-name	Crosswind Ferry Registrar's Office	Sidevind-færgeregistratorens Kontor	madsvcarlsen
+name	Crosswind Ferry Registrar's Office	Sidevindfærgeregistratorens Kontor	madsvcarlsen
 name	Crown of Gorgoa	Gorgoas Krone	claude-haiku-5-5
 name	Crusader's Armory	Korsfarerens Våbenkammer	claude-haiku-5-5
 name	Crusader's Chapel	Korsfarerens Kapel	claude-haiku-5-5
-name	Crusader's Outpost	Korsfarerudposten	claude-haiku-5-5
+name	Crusader's Outpost	Korsfarerskansen	madsvcarlsen
 name	Crusaders' Square	Korsfarernes Plads	claude-haiku-5-5
 name	Crypt	Krypten	claude-haiku-5-5
 name	Crypt of Remembrance	Erindringens Krypt	claude-haiku-5-5
@@ -1230,38 +1230,38 @@ name	Crystalline Depths	Krystallinske Dybder	claude-haiku-5-5
 name	Crystalline Quarry	Krystallinske Stenbrud	claude-haiku-5-5
 name	Curiosities & Moore	Kuriositeter & Moore	claude-haiku-5-5
 name	Cut-Throat Alley	Halsafskærergyden	claude-haiku-5-5
-name	Cwik Career College	Cwik-karriereskolen	claude-haiku-5-5
+name	Cwik Career College	Cwikkarriereskolen	madsvcarlsen
 name	Cyclone Summit	Cyklontoppen	claude-haiku-5-5
 name	DELETE ME	DELETE ME	claude-haiku-5-5
 name	Dae'gun	Dae'gun	claude-haiku-5-5
 name	Dais of Conquerors	Erobrernes Podie	claude-haiku-5-5
 name	Dalaran	Dalaran	claude-haiku-5-5
-name	Dalaran Merchant's Bank	Dalaran-købmandsbanken	claude-haiku-5-5
-name	Dalaran Orphanage	Dalaran-børnehjemmet	claude-haiku-5-5
+name	Dalaran Merchant's Bank	Dalarankøbmandsbanken	madsvcarlsen
+name	Dalaran Orphanage	Dalaranbørnehjemmet	madsvcarlsen
 name	Dalaran Visitor Center	Dalaran Besøgscenter	madsvcarlsen
 name	Dalaran Visitor's Center	Dalaran Besøgscenter	madsvcarlsen
 name	Dam Service Tunnel	Dæmningens Servicetunnel	claude-haiku-5-5
-name	Dampwick Tavern	Fugtvæge-kroen	claude-haiku-5-5
-name	Dark Iron Highway	Mørkjern-landevejen	claude-haiku-5-5
-name	Dark Iron Ingress	Mørkjern-indgangen	claude-haiku-5-5
-name	Darkmoon Island Cave	Mørkemåne-øens Hule	madsvcarlsen
+name	Dampwick Tavern	Fugtvægekroen	madsvcarlsen
+name	Dark Iron Highway	Mørkjern Hovedvej	madsvcarlsen
+name	Dark Iron Ingress	Mørkjernindgangen	madsvcarlsen
+name	Darkmoon Island Cave	Mørkemåneøens Hule	madsvcarlsen
 name	Darkshire	Mørkeherred	madsvcarlsen
 name	Darkshire Town Hall	Mørkeherredrådhuset	madsvcarlsen
 name	Darnassus	Darnassus	claude-haiku-5-5
 name	Darnassus UNUSED	Darnassus UNUSED	claude-haiku-5-5
-name	Darrowmere Lake UNUSED	Darrowmere-søen UNUSED	claude-haiku-5-5
-name	Darrowshire	Darrow-herred	madsvcarlsen
-name	Deadsnare Caverns	Dødsfælde-hulerne	claude-haiku-5-5
-name	Deadwood Den	Dødtræ-hulen	claude-haiku-5-5
+name	Darrowmere Lake UNUSED	Darrowmeresøen UNUSED	madsvcarlsen
+name	Darrowshire	Darrowherred	madsvcarlsen
+name	Deadsnare Caverns	Dødsfældehulerne	madsvcarlsen
+name	Deadwood Den	Dødtræhulen	madsvcarlsen
 name	Deathbringer's Rise	Dødbringerens Højde	madsvcarlsen
 name	Deathknell	Dødsklokke	claude-haiku-5-5
 name	Deep Blue Observatory	Dybhavsobservatoriet	claude-haiku-5-5
 name	Default	Default	claude-haiku-5-5
-name	Defias Hideout	Defias-skjulestedet	claude-haiku-5-5
+name	Defias Hideout	Defiasskjulestedet	madsvcarlsen
 name	Delete ME	Delete ME	claude-haiku-5-5
 name	Den of Iniquity	Ugudelighedens Hule	claude-haiku-5-5
 name	Den of Mortal Delights	Jordiske Fornøjelsers Hule	claude-haiku-5-5
-name	Den of Sseratus	Sseratus-hulen	claude-haiku-5-5
+name	Den of Sseratus	Sseratushulen	madsvcarlsen
 name	Den of the Caller	Tilkalderens Hule	claude-haiku-5-5
 name	Den of the Devourer	Fortærerens Hule	claude-haiku-5-5
 name	Den of the Unholy	De Uhelliges Hule	claude-haiku-5-5
@@ -1283,21 +1283,21 @@ name	Donna's Kitty Shack	Donnas Kattehytte	claude-haiku-5-5
 name	Dormitory	Sovesalen	claude-haiku-5-5
 name	Draco'dar	Draco'dar	claude-haiku-5-5
 name	Dragonflayer Pens	Drageflåerfoldene	claude-haiku-5-5
-name	Dragonmaw Garrison	Dragegab-garnisonen	madsvcarlsen
-name	Dragonspire Hall	Dragespir-salen	claude-haiku-5-5
+name	Dragonmaw Garrison	Dragegabgarnisonen	madsvcarlsen
+name	Dragonspire Hall	Dragespirsalen	madsvcarlsen
 name	Drak'Tharon Keep	Drak'Tharon Borg	madsvcarlsen
 name	Drak'Tharon Overlook	Drak'Tharon-udsigten	claude-haiku-5-5
 name	Drakil'jin Ruins	Drakil'jin-ruinerne	claude-haiku-5-5
-name	Draknid Lair	Draknid-lejet	claude-haiku-5-5
+name	Draknid Lair	Draknidlejet	madsvcarlsen
 name	Dread Grotto	Frygtgrotten	claude-haiku-5-5
 name	Dread Hall	Frygtsalen	claude-haiku-5-5
 name	Dread Terrace	Frygtterrassen	claude-haiku-5-5
 name	Dreamer's Rock	Drømmerens Klippe	claude-haiku-5-5
 name	Drenched Cavern	Den Gennemblødte Hule	claude-haiku-5-5
-name	Drywhisker Mine	Tørskæg-minen	claude-haiku-5-5
+name	Drywhisker Mine	Tørskægminen	madsvcarlsen
 name	Dun Algaz	Dun Algaz	claude-haiku-5-5
 name	Dun Baldar	Dun Baldar	claude-haiku-5-5
-name	Dun Baldar Tunnel	Dun Baldar-tunnelen	claude-haiku-5-5
+name	Dun Baldar Tunnel	Dun Baldartunnelen	madsvcarlsen
 name	Dun Garok	Dun Garok	claude-haiku-5-5
 name	Dun Mandarr	Dun Mandarr	claude-haiku-5-5
 name	Dun Modr	Dun Modr	claude-haiku-5-5
@@ -1308,20 +1308,20 @@ name	Dwarven Bunker	Dværgebunker	claude-haiku-5-5
 name	Dwarven District	Dværgekvarteret	madsvcarlsen
 name	Eagle's Eye	Ørnens Øje	claude-haiku-5-5
 name	Earth Song Falls	Jordsangsfaldene	claude-haiku-5-5
-name	Earthguard Approach	Jordvagt-tilgangen	madsvcarlsen
+name	Earthguard Approach	Jordvagttilgangen	madsvcarlsen
 name	East Garrison	Østlige Garnison	claude-haiku-5-5
 name	East Pavilion	Østlige Pavillon	claude-haiku-5-5
 name	Eastern Transept	Østlige Tværskib	claude-haiku-5-5
-name	Echomok Cavern	Echomok-hulen	claude-haiku-5-5
+name	Echomok Cavern	Echomokhulen	madsvcarlsen
 name	Eclipse with Shears	Formørkelse med Saks	claude-haiku-5-5
 name	Ekka's Hideaway	Ekkas Skjulested	claude-haiku-5-5
 name	Elder RiseUNUSED	Elder RiseUNUSED	claude-haiku-5-5
 name	Elders' Square	De Ældres Plads	madsvcarlsen
 name	Eldre' Thalas	Eldre' Thalas	claude-haiku-5-5
-name	Eldreth Row	Eldreth-rækken	claude-haiku-5-5
+name	Eldreth Row	Eldrethrækken	madsvcarlsen
 name	Elisande's Reach	Elisandes Vidder	claude-haiku-5-5
 name	Elisande's Secret Quarters	Elisandes Hemmelige Kvarterer	claude-haiku-5-5
-name	Elk's Horn Inn	Elgens Horn-kroen	claude-haiku-5-5
+name	Elk's Horn Inn	Elgens Hornkroen	madsvcarlsen
 name	Elsewhen	Et Andet Tidspunkt	claude-haiku-5-5
 name	Ember Spear Tower	Glødespydtårnet	madsvcarlsen
 name	Emerald Antechamber	Smaragdgrønt Forkammer	claude-haiku-5-5
@@ -1332,26 +1332,26 @@ name	Engine of Nalak'sha	Nalak'shas Maskine	claude-haiku-5-5
 name	Engineering Labs	Ingeniørlaboratorier	claude-haiku-5-5
 name	Engineering Labs 	Ingeniørlaboratorier	claude-haiku-5-5
 name	Engineering Works	Ingeniørværker	claude-haiku-5-5
-name	Erickson Hall	Erickson-herregården	claude-haiku-5-5
+name	Erickson Hall	Ericksonherregården	madsvcarlsen
 name	Ethel Rethor	Ethel Rethor	claude-haiku-5-5
 name	Etheric Vault	Eterisk Hvælving	claude-haiku-5-5
-name	Evenlight Cavern	Aftenlys-hulen	claude-haiku-5-5
+name	Evenlight Cavern	Aftenlyshulen	madsvcarlsen
 name	Everlook	Evigvagt	madsvcarlsen
 name	Excavation Center	Udgravningscenter	claude-haiku-5-5
 name	Excavation Lift	Udgravningselevator	claude-haiku-5-5
 name	Falanaar	Falanaar	claude-haiku-5-5
-name	Falanaar Tunnels	Falanaar-tunnelerne	claude-haiku-5-5
-name	Falconwing Square	Falkevinge-pladsen	claude-haiku-5-5
+name	Falanaar Tunnels	Falanaartunnelerne	madsvcarlsen
+name	Falconwing Square	Falkevingepladsen	madsvcarlsen
 name	Fall of Return	Hjemkomstens Fald	claude-haiku-5-5
 name	Fallen Passage	Den Faldne Passage	claude-haiku-5-5
-name	Farholde Blacksmith	Farholde-smedjen	claude-haiku-5-5
-name	Farholde Iron Mine	Farholde-jernminen	claude-haiku-5-5
-name	Farstrider Lodge	Fjernvandrer-hytten	claude-haiku-5-5
+name	Farholde Blacksmith	Farholdesmedjen	madsvcarlsen
+name	Farholde Iron Mine	Farholdejernminen	madsvcarlsen
+name	Farstrider Lodge	Fjernvandrerhytten	madsvcarlsen
 name	Farstriders' Square	Fjernvandrernes Plads	madsvcarlsen
 name	Feast of Arrogance	Arrogancens Gæstebud	claude-haiku-5-5
-name	Featherfur Roost	Fjerpels-redet	claude-haiku-5-5
+name	Featherfur Roost	Fjerpelsredet	madsvcarlsen
 name	Feralas	Feralas	claude-haiku-5-5
-name	Festival Lane	Festivalstien	claude-haiku-5-5
+name	Festival Lane	Festivalsti	madsvcarlsen
 name	First to your Aid	Først til Hjælp	claude-haiku-5-5
 name	Fishing Shack	Fiskerhytte	claude-haiku-5-5
 name	Fleshrender's Workshop	Kødriverens Værksted	claude-haiku-5-5
@@ -1365,14 +1365,14 @@ name	Forgewright's Tomb	Forgewrights Grav	claude-haiku-5-5
 name	Forgotten Approach	Glemt Tilgang	claude-haiku-5-5
 name	Forgotten Library	Glemt Bibliotek	claude-haiku-5-5
 name	Forlorn Cloister	Trøstesløs Klostergang	claude-haiku-5-5
-name	Foulspore Cavern	Ækelspore-hulen	claude-haiku-5-5
+name	Foulspore Cavern	Ækelsporehulen	madsvcarlsen
 name	Foundry Terminus	Støberiets Endestation	claude-haiku-5-5
 name	Fountain of the Everseeing	Den Altseendes Kilde	claude-haiku-5-5
 name	Friends & Anemone's	Venner & Anemones	claude-haiku-5-5
-name	Frostbrine Cave	Frostsalt-hulen	claude-haiku-5-5
-name	Frostclaw Den	Frostklo-hulen	claude-haiku-5-5
-name	Frostwall Tavern	Frostmur-kroen	claude-haiku-5-5
-name	Frostwing Halls	Frostvinge-salene	claude-haiku-5-5
+name	Frostbrine Cave	Frostsalthulen	madsvcarlsen
+name	Frostclaw Den	Frostklohulen	madsvcarlsen
+name	Frostwall Tavern	Frostmurkroen	madsvcarlsen
+name	Frostwing Halls	Frostvingesalene	madsvcarlsen
 name	Frostwolf Tunnel	Frostulvetunnelen	madsvcarlsen
 name	Fungi Forest	Svampeskoven	claude-haiku-5-5
 name	Furnace of Hate	Hadets Ovn	claude-haiku-5-5
@@ -1382,7 +1382,7 @@ name	Gallywix's Garage	Gallywix' Garage	claude-haiku-5-5
 name	Galson's Lode	Galsons Åre	claude-haiku-5-5
 name	Gamesman's Hall	Spillernes Sal	claude-haiku-5-5
 name	Gardens of Repose	Hvilens Haver	claude-haiku-5-5
-name	Gates of Orgrimmar	Orgrimmar-portene	claude-haiku-5-5
+name	Gates of Orgrimmar	Orgrimmarportene	madsvcarlsen
 name	Gauntlet of Flame	Flammens Spidsrute	claude-haiku-5-5
 name	Gem Boutique	Ædelstensbutik	claude-haiku-5-5
 name	General Goods	Almindelige Varer	madsvcarlsen
@@ -1414,7 +1414,7 @@ name	Gravid Repose	Drægtig Hvile	claude-haiku-5-5
 name	Greaseworks	Fedtværk	claude-haiku-5-5
 name	Great Hall	Storsalen	madsvcarlsen
 name	Grim Batol	Grim Batol	claude-haiku-5-5
-name	Grimrail Depot	Grimskinne-depotet	claude-haiku-5-5
+name	Grimrail Depot	Grimskinnedepotet	madsvcarlsen
 name	Grizzlemaw	Gråsgab	madsvcarlsen
 name	Grol'dom Farm UNUSED	Grol'dom Farm UNUSED	claude-haiku-5-5
 name	Grommash Hold	Grommash Fæstning	madsvcarlsen
@@ -1480,11 +1480,11 @@ name	Heart of Darkness	Mørkets Hjerte	madsvcarlsen
 name	Heart of Destruction	Ødelæggelsens Hjerte	madsvcarlsen
 name	Heart of Eternity	Evighedens Hjerte	madsvcarlsen
 name	Hearthglen	Ildstedsdal	madsvcarlsen
-name	Hellfire Citadel	Helvedesflamme-citadellet	claude-haiku-5-5
+name	Hellfire Citadel	Helvedesflammecitadellet	madsvcarlsen
 name	Helmaw	Helgab	madsvcarlsen
 name	Herb Garden	Urtehaven	claude-haiku-5-5
 name	Hermit's Abode	Eremittens Bolig	madsvcarlsen
-name	Hero's Rest Inn	Heltens Hvile-kroen	madsvcarlsen
+name	Hero's Rest Inn	Heltens Hvilekroen	madsvcarlsen
 name	Hessethiash's Hollow	Hessethiashs Hul	madsvcarlsen
 name	High Order Lodge	Den Høje Ordens Hytte	claude-haiku-5-5
 name	High Roller Suites	Storspillersuiterne	claude-haiku-5-5
@@ -1499,25 +1499,25 @@ name	Honor's Ascent	Æresstigningen	claude-haiku-5-5
 name	Honor's Stand UNUSED	Honor's Stand UNUSED	claude-haiku-5-5
 name	Honor's Tomb	Æresgraven	claude-haiku-5-5
 name	Hops, Line, & Sinker Brewing	Humle, Snøre & Blysænker Bryggeri	claude-haiku-5-5
-name	Horde Rec Center	Horde-fritidscenteret	claude-haiku-5-5
+name	Horde Rec Center	Hordefritidscenteret	madsvcarlsen
 name	HordeKeep_5.1_Beach	HordeKeep_5.1_Beach	claude-haiku-5-5
-name	Hordemar City	Hordemar-byen	claude-haiku-5-5
+name	Hordemar City	Hordemarbyen	madsvcarlsen
 name	Hornspike Nest	Hornspidsredet	madsvcarlsen
 name	Houndkeeper's Alley	Hundevogterens Gyde	madsvcarlsen
 name	Hour of Twilight	Tusmørkets Time	madsvcarlsen
 name	House of Goldskimmer	Guldglimts Hus	madsvcarlsen
 name	House of Pa'ku	Pa'kus Hus	madsvcarlsen
-name	Hozen Cave	Hozen-hulen	claude-haiku-5-5
+name	Hozen Cave	Hozenhulen	madsvcarlsen
 name	Huntsman's Cloister	Jægerens Kloster	madsvcarlsen
-name	Hyjal Caverns	Hyjal-hulerne	claude-haiku-5-5
+name	Hyjal Caverns	Hyjalhulerne	madsvcarlsen
 name	Icecrown Citadel	Iskronecitadellet	madsvcarlsen
-name	Illidari Training Grounds	Illidari-træningsområderne	claude-haiku-5-5
+name	Illidari Training Grounds	Illidaritræningsområderne	madsvcarlsen
 name	Imperator's Rise	Imperatorens Højde	madsvcarlsen
 name	Inn	Kroen	madsvcarlsen
 name	Inner Sanctum	Den Indre Helligdom	claude-haiku-5-5
 name	Inner Veil	Det Indre Slør	claude-haiku-5-5
 name	Iron Assembly	Jernforsamlingen	claude-haiku-5-5
-name	Isolon Basin	Isolon-bækkenet	madsvcarlsen
+name	Isolon Basin	Isolonbækkenet	madsvcarlsen
 name	Jaedenar	Jaedenar	claude-haiku-5-5
 name	Jeff NE Quadrant Changed	Jeff NE Quadrant Changed	claude-haiku-5-5
 name	Jeff NW Quadrant	Jeff NW Quadrant	claude-haiku-5-5
@@ -1525,14 +1525,14 @@ name	Jeff SE Quadrant	Jeff SE Quadrant	claude-haiku-5-5
 name	Jeff SW Quadrant	Jeff SW Quadrant	claude-haiku-5-5
 name	Jintha'Alor	Jintha'Alor	claude-haiku-5-5
 name	Kalimdor	Kalimdor	claude-haiku-5-5
-name	Karabor Sewers	Karabor-kloakkerne	claude-haiku-5-5
+name	Karabor Sewers	Karaborkloakkerne	madsvcarlsen
 name	Karazhan	Karazhan	claude-haiku-5-5
 name	Kargath	Kargath	claude-haiku-5-5
 name	Keelen's Trustworthy Tailoring	Keelens Pålidelige Skrædderi	madsvcarlsen
 name	Keeper's Bastion	Vogterens Bastion	madsvcarlsen
 name	Kel'Thuzad Chamber	Kel'Thuzad-kammeret	claude-haiku-5-5
 name	Kel'Thuzad's Chamber	Kel'Thuzads Kammer	madsvcarlsen
-name	Kezan Runner	Kezan-kureren	claude-haiku-5-5
+name	Kezan Runner	Kezankureren	madsvcarlsen
 name	Khadgar's Tower	Khadgars Tårn	madsvcarlsen
 name	Khadin's Cave	Khadins Hule	madsvcarlsen
 name	Kharanos	Kharanos	claude-haiku-5-5
@@ -1542,13 +1542,13 @@ name	Killclaw's Lair	Killclaws Rede	madsvcarlsen
 name	King's Hoard	Kongens Skatkammer	madsvcarlsen
 name	King's Rest	Kongens Hvile	madsvcarlsen
 name	King's Square	Kongens Torv	madsvcarlsen
-name	Kul Tiran Flagship	Kul Tiran-flagskibet	claude-haiku-5-5
+name	Kul Tiran Flagship	Kul Tiranflagskibet	madsvcarlsen
 name	Kul Tiras	Kul Tiras	claude-haiku-5-5
 name	Lair of the Chosen	De Udvalgtes Rede	madsvcarlsen
 name	Lair of the Seer	Synskens Rede	madsvcarlsen
 name	Lakeshire	Søherred	madsvcarlsen
-name	Lakeshire Inn	Søherred-kroen	madsvcarlsen
-name	Lakeshire Town Hall	Søherred-rådhuset	madsvcarlsen
+name	Lakeshire Inn	Søherredkroen	madsvcarlsen
+name	Lakeshire Town Hall	Søherredrådhuset	madsvcarlsen
 name	Langrom's Leather	Langroms Læder	madsvcarlsen
 name	Last Choice Bank	Banken Det Sidste Valg	claude-haiku-5-5
 name	Launch Bay	Opsendelsesrummet	claude-haiku-5-5
@@ -1565,12 +1565,12 @@ name	Lightning Ascent	Lynets Stigning	claude-haiku-5-5
 name	Lil' Guys Orphanage	De Bette Fyres Børnehjem	madsvcarlsen
 name	Lingering Clouds Peak	Vedvarende Skyers Tinde	madsvcarlsen
 name	Lion's Oath	Løvens Ed	claude-haiku-5-5
-name	Lion's Pride Inn	Løvens Stolthed-kroen	claude-haiku-5-5
+name	Lion's Pride Inn	Løvens Stolthedkroen	madsvcarlsen
 name	Lion's Rest	Løvens Hvile	madsvcarlsen
 name	Literal Flea Market	Det Bogstavelige Loppemarked	claude-haiku-5-5
 name	Livery Stables 	Lejestalde	claude-haiku-5-5
 name	Loading Room	Lastrummet	claude-haiku-5-5
-name	Loch Modan	Modan-søen	madsvcarlsen
+name	Loch Modan	Modansøen	madsvcarlsen
 name	Longshore	Langkyst	madsvcarlsen
 name	Lost At Sea	Tabt på Havet	madsvcarlsen
 name	Low Rollers	Småspillerne	claude-haiku-5-5
@@ -1584,9 +1584,9 @@ name	Mage Quarter	Magikerkvarteret	claude-haiku-5-5
 name	Mage Tower	Magikertårnet	madsvcarlsen
 name	Magic Quarter	Det Magiske Kvarter	madsvcarlsen
 name	Magical Menagerie	Magisk Menageri	claude-haiku-5-5
-name	Magmadar Cavern	Magmadar-hulen	claude-haiku-5-5
+name	Magmadar Cavern	Magmadarhulen	madsvcarlsen
 name	Magmaw's Fissure	Magmaws Revne	madsvcarlsen
-name	Magus Commerce Exchange	Magus-handelsbørsen	claude-haiku-5-5
+name	Magus Commerce Exchange	Magushandelsbørsen	madsvcarlsen
 name	Main Gate	Hovedporten	madsvcarlsen
 name	Main Hall	Hovedsalen	claude-haiku-5-5
 name	Maker's Overlook 	Skaberens Udsigtspunkt	madsvcarlsen
@@ -1614,7 +1614,7 @@ name	Mazthoril	Mazthoril	claude-haiku-5-5
 name	Memories of Conquest	Erobringens Erindringer	claude-haiku-5-5
 name	Mess Hall	Spisesalen	claude-haiku-5-5
 name	Microshop	Mikrobutikken	claude-haiku-5-5
-name	Midwall Lift	Midmur-elevatoren	claude-haiku-5-5
+name	Midwall Lift	Midmurelevatoren	madsvcarlsen
 name	Mistcaller's Cave	Tågekalderens Hule	madsvcarlsen
 name	Miwana's Longhouse	Miwanas Langhus	madsvcarlsen
 name	Mogu'shan Palace	Mogu'shan-paladset	claude-haiku-5-5
@@ -1626,7 +1626,7 @@ name	Moonshrine Sanctum	Månehelligdommens Helligdom	claude-haiku-5-5
 name	Morlos'Aran	Morlos'Aran	claude-haiku-5-5
 name	Moss-Grown Passage	Mosgroet Passage	claude-haiku-5-5
 name	Mulgore	Mulgore	claude-haiku-5-5
-name	Mulgore Skycuter	Mulgore-himmelskæreren	claude-haiku-5-5
+name	Mulgore Skycuter	Mulgorehimmelskæreren	madsvcarlsen
 name	Murder Row	Mordgyden	claude-haiku-5-5
 name	Mysterious Titan Chamber	Mystisk Titankammer	claude-haiku-5-5
 name	Myza's Oasis	Myzas Oase	madsvcarlsen
@@ -1638,20 +1638,20 @@ name	Naz'watha	Naz'watha	claude-haiku-5-5
 name	Nefarian's Lair	Nefarians Rede	madsvcarlsen
 name	Neptulon's Rise	Neptulons Højde	madsvcarlsen
 name	Nerub-ar Gatehouse	Nerub-ar-portvagthuset	claude-haiku-5-5
-name	Nether Disruptor	Nether-forstyrrer	claude-haiku-5-5
-name	Nethergarde Mines	Nethergarde-minerne	claude-haiku-5-5
-name	Netherspace	Nether-rummet	claude-haiku-5-5
+name	Nether Disruptor	Netherforstyrrer	madsvcarlsen
+name	Nethergarde Mines	Nethergardeminerne	madsvcarlsen
+name	Netherspace	Netherrummet	madsvcarlsen
 name	Nexus of Actualization	Virkeliggørelsens Nexus	claude-haiku-5-5
-name	Nidvar Stair	Nidvar-trappen	claude-haiku-5-5
+name	Nidvar Stair	Nidvartrappen	madsvcarlsen
 name	Nightflow Conduit	Natstrømsledningen	claude-haiku-5-5
 name	Nighthaven Inn	Nathavnkroen	claude-haiku-5-5
 name	Nimbus Rise	Nimbushøjden	claude-haiku-5-5
 name	Nine	Ni	claude-haiku-5-5
 name	Nip and Tusk	Snip og Snap	claude-haiku-5-5
-name	Njorn Stair	Njorn-trappen	claude-haiku-5-5
+name	Njorn Stair	Njorntrappen	madsvcarlsen
 name	North Common Hall	Nordre Fællessal	claude-haiku-5-5
 name	Northdale	Nørredal	madsvcarlsen
-name	Northshear Abbey	Nørreskær-klosteret	madsvcarlsen
+name	Northshear Abbey	Nørreskærklosteret	madsvcarlsen
 name	Not Used Deadmines	Not Used Dødeminerne	madsvcarlsen
 name	Ny'alotha, the Waking City	Ny'alotha, den Vågnende By	claude-haiku-5-5
 name	Observance Hall	Observanssalen	claude-haiku-5-5
@@ -1673,8 +1673,8 @@ name	Orise's Vigil	Orises Vagt	claude-haiku-5-5
 name	Outland	Outland	claude-haiku-5-5
 name	Overgrown Oubliette	Tilgroet Glemselshul	claude-haiku-5-5
 name	Palace Antechamber	Palæets Forkammer	claude-haiku-5-5
-name	Pandaren Mine	Pandaren-minen	claude-haiku-5-5
-name	Parhelion Plaza	Parhelion-pladsen	claude-haiku-5-5
+name	Pandaren Mine	Pandarenminen	madsvcarlsen
+name	Parhelion Plaza	Parhelionpladsen	madsvcarlsen
 name	Path of Illumination	Oplysningens Sti	claude-haiku-5-5
 name	Path of Renewal	Fornyelsens Sti	claude-haiku-5-5
 name	Pauper's Walk	Fattigmandens Promenade	claude-haiku-5-5
@@ -1701,8 +1701,8 @@ name	Ragefire Core	Raseriildskernen	madsvcarlsen
 name	Ragnaros' Lair	Ragnaros' Rede	madsvcarlsen
 name	Rampart of Skulls	Kraniernes Vold	claude-haiku-5-5
 name	Raptor Grounds UNUSED	Rovøgle Grounds UNUSED	madsvcarlsen
-name	Raptor Pens	Rovøgle-indhegningerne	madsvcarlsen
-name	Rastari Barracks	Rastari-kasernen	claude-haiku-5-5
+name	Raptor Pens	Rovøgleindhegningerne	madsvcarlsen
+name	Rastari Barracks	Rastarikasernen	madsvcarlsen
 name	Ratchet	Spærhjul	madsvcarlsen
 name	Ravaged Crypt	Hærget Krypt	madsvcarlsen
 name	Raven's Watch	Ravnevagten	claude-haiku-5-5
@@ -1732,7 +1732,7 @@ name	Ruff Waters	Urolige Vande	madsvcarlsen
 name	Ruin's Descent	Ruinens Nedstigning	claude-haiku-5-5
 name	Ruined Approach	Den Ødelagte Tilgang	claude-haiku-5-5
 name	Ruined Court	Den Ødelagte Gård	claude-haiku-5-5
-name	Ruins of Uldum	Uldum-ruinerne	claude-haiku-5-5
+name	Ruins of Uldum	Uldumruinerne	madsvcarlsen
 name	Runeweaver Lounge	Runevæversalonen	madsvcarlsen
 name	Runeweaver Square	Runevæverpladsen	madsvcarlsen
 name	Runeworkers of Shattrath	Runearbejderne i Shattrath	claude-haiku-5-5
@@ -1750,9 +1750,9 @@ name	Sanitation Thrift	Sanitetsgenbruget	claude-haiku-5-5
 name	Sapphiron's Lair	Saffirons Rede	madsvcarlsen
 name	Sargeron	Sargeron	claude-haiku-5-5
 name	Satyrnaar	Satyrnaar	claude-haiku-5-5
-name	Saurok Creation Pit	Saurok-skabelsesgruben	claude-haiku-5-5
+name	Saurok Creation Pit	Saurokskabelsesgruben	madsvcarlsen
 name	Scar of the Worldbreaker	Verdensbryderens Arr	claude-haiku-5-5
-name	Scarlet Halls	Skarlagen-salene	madsvcarlsen
+name	Scarlet Halls	Skarlagensalene	madsvcarlsen
 name	Scarlet Raven Tavern	Skarlagenravnkroen	madsvcarlsen
 name	Scholomance	Scholomance	claude-haiku-5-5
 name	Scott Test	Scott Test	claude-haiku-5-5
@@ -1774,14 +1774,14 @@ name	Sentinel Tower	Vagttårnet	madsvcarlsen
 name	Seradane	Seradane	claude-haiku-5-5
 name	Servants' Quarters	Tjenernes Kvarterer	claude-haiku-5-5
 name	Service Entrance	Tjenesteindgang	claude-haiku-5-5
-name	Sethekk Halls	Sethekk-salene	claude-haiku-5-5
+name	Sethekk Halls	Sethekksalene	madsvcarlsen
 name	Sewer	Kloak	claude-haiku-5-5
 name	Sewer Access Point	Kloakadgang	claude-haiku-5-5
 name	Sewers	Kloakker	claude-haiku-5-5
 name	Sha'tari Rest and Recovery	Sha'taris Hvile og Genoprettelse	claude-haiku-5-5
 name	Shadow Labyrinth	Skyggelabyrint	claude-haiku-5-5
 name	Shadow Wing Lair	Skyggevingens Rede	claude-haiku-5-5
-name	Shadowforge City	Skyggesmedje-byen	madsvcarlsen
+name	Shadowforge City	Skyggesmedjebyen	madsvcarlsen
 name	Shadowmoon Mine	Skyggemåneminen	madsvcarlsen
 name	Shadowshard Cavern	Skyggeskårhulen	madsvcarlsen
 name	Shadowsteel Foundry	Skyggestålstøberiet	madsvcarlsen
@@ -1791,7 +1791,7 @@ name	Shal'dorei Terrace	Shal'dorei-terrassen	claude-haiku-5-5
 name	Shaol'watha	Shaol'watha	claude-haiku-5-5
 name	Shaper's Terrace 	Formerens Terrasse	claude-haiku-5-5
 name	Shattered Locus	Splintret Sted	claude-haiku-5-5
-name	Shattrath City	Shattrath-byen	claude-haiku-5-5
+name	Shattrath City	Shattrathbyen	madsvcarlsen
 name	Shen'dralas	Shen'dralas	claude-haiku-5-5
 name	Shields of Silver	Sølvskjoldene	claude-haiku-5-5
 name	Shimmering Cavern	Den Skimrende Hule	claude-haiku-5-5
@@ -1806,7 +1806,7 @@ name	Shrine of the Eclipse	Formørkelsens Skrin	claude-haiku-5-5
 name	Shrine of the Five Khans	De Fem Khaners Skrin	claude-haiku-5-5
 name	Shrine of the Ox	Oksens Skrin	claude-haiku-5-5
 name	Shrine of the Soulflayer	Sjælflåerens Skrin	claude-haiku-5-5
-name	Siege of Boralus Bridge	Belejringen af Boralus-broen	claude-haiku-5-5
+name	Siege of Boralus Bridge	Belejringen af Boralusbroen	madsvcarlsen
 name	Siege of Orgrimmar	Belejringen af Orgrimmar	claude-haiku-5-5
 name	Sightless Hold	Den Blinde Fæstning	madsvcarlsen
 name	Silithus	Silithus	claude-haiku-5-5
@@ -1817,7 +1817,7 @@ name	Silvermoon Jewelery	Sølvmånejuveleren	madsvcarlsen
 name	Silvermoon Registry	Sølvmåneregistret	madsvcarlsen
 name	Sisters Sorcerous	Trolddomssøstrene	claude-haiku-5-5
 name	Skittering Cavern	Den Krybende Hule	claude-haiku-5-5
-name	Skitterweb Tunnels	Skittervæv-tunnelerne	madsvcarlsen
+name	Skitterweb Tunnels	Skittervævtunnelerne	madsvcarlsen
 name	Sky Hoard	Himmelskatten	claude-haiku-5-5
 name	Skyfox Den	Himmelrævehulen	madsvcarlsen
 name	Slagmill Press	Slaggemøllepressen	madsvcarlsen
@@ -1830,7 +1830,7 @@ name	South Common Hall	Sydlige Fællessal	claude-haiku-5-5
 name	South Pavilion	Sydpavillonen	claude-haiku-5-5
 name	South Seas UNUSED	South Seas UNUSED	claude-haiku-5-5
 name	Southshore	Sønderstrand	madsvcarlsen
-name	Southshore Town Hall	Sønderstrand-rådhuset	madsvcarlsen
+name	Southshore Town Hall	Sønderstrandrådhuset	madsvcarlsen
 name	Sparring Hall	Sparringssalen	madsvcarlsen
 name	Spine of the Cursed	Den Forbandedes Ryg	claude-haiku-5-5
 name	Spiral of Thorns	Tornenes Spiral	claude-haiku-5-5
@@ -1846,20 +1846,20 @@ name	Staging Balcony	Scenebalkon	claude-haiku-5-5
 name	Stairway to Honor	Trappen til Ære	claude-haiku-5-5
 name	Stasis Block: Maximus	Stasisblokken: Maximus	madsvcarlsen
 name	Stasis Block: Trion	Stasisblokken: Trion	madsvcarlsen
-name	Stoktron Brewery Copy	Stoktron-bryggeriet Kopi	claude-haiku-5-5
+name	Stoktron Brewery Copy	Stoktronbryggeriet Kopi	madsvcarlsen
 name	Stonard	Stonard	claude-haiku-5-5
 name	Stone Sentinel's Overlook	Stenvagtens Udsigt	claude-haiku-5-5
-name	Stonewall Lift	Stenmur-liften	claude-haiku-5-5
-name	Stoneward Prison	Stenvogter-fængslet	claude-haiku-5-5
+name	Stonewall Lift	Stenmurliften	madsvcarlsen
+name	Stoneward Prison	Stenvogterfængslet	madsvcarlsen
 name	Storehouse	Lagerhus	claude-haiku-5-5
 name	Storm Rookery	Stormredet	claude-haiku-5-5
 name	Storm's End	Stormens Ende	claude-haiku-5-5
 name	Storm's Roost	Stormens Rede	claude-haiku-5-5
 name	Stormr's Test Map	Stormr's Test Map	claude-haiku-5-5
-name	Stormrider Barracks	Stormrytter-kasernen	claude-haiku-5-5
-name	Stormstout Brewery	Stormstærk-bryggeriet	madsvcarlsen
-name	Stormstout Brewhall	Stormstærk-brygsalen	madsvcarlsen
-name	Stormstout Inn	Stormstærk-kroen	madsvcarlsen
+name	Stormrider Barracks	Stormrytterkasernen	madsvcarlsen
+name	Stormstout Brewery	Stormstærkbryggeriet	madsvcarlsen
+name	Stormstout Brewhall	Stormstærkbrygsalen	madsvcarlsen
+name	Stormstout Inn	Stormstærkkroen	madsvcarlsen
 name	Stormwind Keep	Stormvind Borg	madsvcarlsen
 name	Stormwind Vault	Stormvinds Skatkammer	madsvcarlsen
 name	Strahnbrad	Strahnbrad	claude-haiku-5-5
@@ -1867,19 +1867,19 @@ name	Stratholme	Stratholme	claude-haiku-5-5
 name	Summoners' Tomb	Hidkaldernes Grav	madsvcarlsen
 name	Sunfury Spire	Solfuriespiret	madsvcarlsen
 name	Sunreaver's Sanctuary	Sunreavers Helligdom	madsvcarlsen
-name	Suramar Underbelly	Suramar-undergrunden	claude-haiku-5-5
-name	Swamplight Cave	Sumpflys-hulen	claude-haiku-5-5
+name	Suramar Underbelly	Suramarundergrunden	madsvcarlsen
+name	Swamplight Cave	Sumpflyshulen	madsvcarlsen
 name	Swampy Cave	Sumpet Hule	claude-haiku-5-5
 name	Sweethearts Resort & Catering	Kæresternes Feriested & Catering	claude-haiku-5-5
 name	Sylvan Conservatory	Skovdrivhuset	madsvcarlsen
 name	TESTAzshara	TESTAzshara	claude-haiku-5-5
 name	Tailoring Emporium	Skrædderiets Varehus	claude-haiku-5-5
-name	Takulu Bridge	Takulu-broen	claude-haiku-5-5
+name	Takulu Bridge	Takulubroen	madsvcarlsen
 name	Talismanic Textiles	Talismaniske Tekstiler	claude-haiku-5-5
 name	Talonbranch Glade 	Klogrenlysningen	madsvcarlsen
 name	Tanaris	Tanaris	claude-haiku-5-5
 name	Taste of Zandalar	Smagen af Zandalar	claude-haiku-5-5
-name	Tazavesh Customs Enforcement	Tazavesh-toldhåndhævelsen	claude-haiku-5-5
+name	Tazavesh Customs Enforcement	Tazaveshtoldhåndhævelsen	madsvcarlsen
 name	Tazz'Alaor	Tazz'Alaor	claude-haiku-5-5
 name	Tazz'Alor	Tazz'Alor	claude-haiku-5-5
 name	Tel'Andu Barrow Den	Tel'Andu-gravhulen	claude-haiku-5-5
@@ -1888,7 +1888,7 @@ name	Tempered Tomes	Hærdede Bind	claude-haiku-5-5
 name	Tempest Bridge	Stormbroen	claude-haiku-5-5
 name	Temple Hall	Tempelsalen	claude-haiku-5-5
 name	Temple Summit	Tempeltoppen	claude-haiku-5-5
-name	Temple of Akunda	Akunda-tempelet	claude-haiku-5-5
+name	Temple of Akunda	Akundatempelet	madsvcarlsen
 name	Temple of Elune UNUSED	Temple of Elune UNUSED	claude-haiku-5-5
 name	Temple of Fal'adora	Fal'adora-tempelet	claude-haiku-5-5
 name	Temple of Five Dawns	Fem Daggryns Tempel	claude-haiku-5-5
@@ -1900,7 +1900,7 @@ name	Terrace of Clear Thought	Klar Tankes Terrasse	claude-haiku-5-5
 name	Terrace of Light	Lysets Terrasse	claude-haiku-5-5
 name	Terrace of Majesty	Majestætets Terrasse	claude-haiku-5-5
 name	Terrace of Reanimation	Genoplivningens Terrasse	claude-haiku-5-5
-name	Terrace of Torcali	Torcali-terrassen	claude-haiku-5-5
+name	Terrace of Torcali	Torcaliterrassen	madsvcarlsen
 name	Terrace of the Moon	Månens Terrasse	claude-haiku-5-5
 name	Terrace of the Sun	Solens Terrasse	claude-haiku-5-5
 name	Terrace of the Twin Dragons	Tvillingedragernes Terrasse	claude-haiku-5-5
@@ -1912,7 +1912,7 @@ name	Thaelin's Hideout	Thaelins Skjulested	madsvcarlsen
 name	Thalanaar	Thalanaar	claude-haiku-5-5
 name	That's A Moray	Det er en Muræne	claude-haiku-5-5
 name	The Agronomical Apothecary	Det Agronomiske Apotek	claude-haiku-5-5
-name	The Anima Font	Anima-kilden	claude-haiku-5-5
+name	The Anima Font	Animakilden	madsvcarlsen
 name	The Antechamber	Forkammeret	claude-haiku-5-5
 name	The Apothecarium	Apotekariet	claude-haiku-5-5
 name	The Arachnid Quarter	Det Spindelagtige Kvarter	claude-haiku-5-5
@@ -1927,7 +1927,7 @@ name	The Atrium of Fortune	Lykkeatriet	claude-haiku-5-5
 name	The Back Room	Bagrummet	claude-haiku-5-5
 name	The Bank of Silvermoon	Banken i Sølvmåne	madsvcarlsen
 name	The Banquet Hall	Festsalen	claude-haiku-5-5
-name	The Banshee's Wail	Klagekvinde-hylen	madsvcarlsen
+name	The Banshee's Wail	Klagekvindehylen	madsvcarlsen
 name	The Barracks	Kasernen	claude-haiku-5-5
 name	The Bazaar	Basaren	claude-haiku-5-5
 name	The Black Bellows	Det Sorte Blæsebælg	claude-haiku-5-5
@@ -1954,7 +1954,7 @@ name	The Chained Precipice	Den Lænkede Skrænt	claude-haiku-5-5
 name	The Charred Arbor	Det Forkullede Lysthus	claude-haiku-5-5
 name	The Clash of Thunder	Tordenens Sammenstød	claude-haiku-5-5
 name	The Clean Zone	Den Rene Zone	claude-haiku-5-5
-name	The Clockwerk Run	Urværk-løbet	madsvcarlsen
+name	The Clockwerk Run	Urværkløbet	madsvcarlsen
 name	The Clutchwarren	Kuldhulen	claude-haiku-5-5
 name	The Coliseum	Colosseet	claude-haiku-5-5
 name	The Collapse	Sammenstyrtningen	claude-haiku-5-5
@@ -1973,7 +1973,7 @@ name	The Crown of Shadows	Skyggernes Krone	claude-haiku-5-5
 name	The Crucible	Digelen	claude-haiku-5-5
 name	The Curious Octopus	Den Nysgerrige Blæksprutte	claude-haiku-5-5
 name	The Dais of Pride	Stolthedens Podium	claude-haiku-5-5
-name	The Dalaran Charter	Dalaran-chartret	claude-haiku-5-5
+name	The Dalaran Charter	Dalaranchartret	madsvcarlsen
 name	The Dark Defiance	Den Mørke Trods	claude-haiku-5-5
 name	The Dawnbreaker	Daggrybryderen	claude-haiku-5-5
 name	The Demon Ward	Det Dæmoniske Kvarter	claude-haiku-5-5
@@ -1994,7 +1994,7 @@ name	The Everbloom	Evigblomsten	claude-haiku-5-5
 name	The Eye's Overlook	Øjets Udsigtspunkt	claude-haiku-5-5
 name	The Fallen Course	Den Faldne Bane	claude-haiku-5-5
 name	The Fearstalker's Lodge	Fearstalkers Hytte	claude-haiku-5-5
-name	The Fel Breach	Fæl-bruddet	claude-haiku-5-5
+name	The Fel Breach	Fælbruddet	madsvcarlsen
 name	The Firehawk	Ildfalken	claude-haiku-5-5
 name	The Font of Fury	Furiens Kilde	claude-haiku-5-5
 name	The Font of Night	Nattens Kilde	claude-haiku-5-5
@@ -2107,7 +2107,7 @@ name	The Outer Ring	Den Ydre Ring	claude-haiku-5-5
 name	The Overlook Inn	Udsigtskroen	claude-haiku-5-5
 name	The P.O.S.T.	The P.O.S.T.	claude-haiku-5-5
 name	The Park	Parken	claude-haiku-5-5
-name	The Phoenix Hall	Føniks-salen	claude-haiku-5-5
+name	The Phoenix Hall	Fønikssalen	madsvcarlsen
 name	The Phylactery	Fylakteriet	claude-haiku-5-5
 name	The Pit of Criminals	Forbrydernes Grube	claude-haiku-5-5
 name	The Pit of Refuse	Affaldsgruben	claude-haiku-5-5
@@ -2138,7 +2138,7 @@ name	The Royal Exchange	Den Kongelige Børs	claude-haiku-5-5
 name	The Royal Livery	Den Kongelige Livré	claude-haiku-5-5
 name	The Rusty Blade	Den Rustne Klinge	claude-haiku-5-5
 name	The Salty Sailor	Den Salte Sømand	claude-haiku-5-5
-name	The Salty Sailor Tavern	Den Salte Sømand-kroen	claude-haiku-5-5
+name	The Salty Sailor Tavern	Den Salte Sømandkroen	madsvcarlsen
 name	The Sanctuary of Souls	Sjælenes Helligdom	madsvcarlsen
 name	The Scarlet Bastion	Den Skarlagenrøde Bastion	claude-haiku-5-5
 name	The Scorched Hall	Den Forkullede Sal	claude-haiku-5-5
@@ -2198,8 +2198,8 @@ name	The Undergrove	Underlunden	claude-haiku-5-5
 name	The Upside-down Sinners	De Omvendte Syndere	claude-haiku-5-5
 name	The Vault of Lights	Lysenes Hvælving	madsvcarlsen
 name	The Verne	Verne	madsvcarlsen
-name	The Verne - Bridge	Verne-broen	claude-haiku-5-5
-name	The Verne - Entryway	Verne-indgangen	claude-haiku-5-5
+name	The Verne - Bridge	Vernebroen	madsvcarlsen
+name	The Verne - Entryway	Verneindgangen	madsvcarlsen
 name	The Vice	Klemmen	madsvcarlsen
 name	The Viewing Room	Udsigtsrummet	claude-haiku-5-5
 name	The Vindicaar	Vindicaar	madsvcarlsen
@@ -2221,7 +2221,7 @@ name	The Wonder Works	Vidunderværkstedet	madsvcarlsen
 name	The Workshop	Værkstedet	claude-haiku-5-5
 name	The Wormlands	Ormelandene	claude-haiku-5-5
 name	Thelsamar	Thelsamar	claude-haiku-5-5
-name	Thornden Kaul	Tjørnehule-kraalen	madsvcarlsen
+name	Thornden Kaul	Tjørnehulekraalen	madsvcarlsen
 name	Throne of Neptulon	Neptulons Trone	madsvcarlsen
 name	Throne of Thunder	Tordenens Trone	madsvcarlsen
 name	Throne of Tides	Tidevandets Trone	madsvcarlsen
@@ -2265,9 +2265,9 @@ name	Tucker's Toys	Tuckers Legetøj	claude-haiku-5-5
 name	Twilight Forge	Tusmørkesmedjen	claude-haiku-5-5
 name	Tyler's Test Map (Desolace)	Tyler's Test Map (Desolace)	claude-haiku-5-5
 name	Tyler's Test Subzone (Desolace)	Tyler's Test Subzone (Desolace)	claude-haiku-5-5
-name	Tyr's Hand Abbey	Tyrs Hånd-klosteret	claude-haiku-5-5
+name	Tyr's Hand Abbey	Tyrs Håndklosteret	madsvcarlsen
 name	Tyr's Terrace	Tyrs Terrasse	claude-haiku-5-5
-name	UNUSED Alterac Valley	UNUSED Alterac Valley	claude-haiku-5-5
+name	UNUSED Alterac Valley	UNUSED Alterak Valley	madsvcarlsen
 name	UNUSED Stonewrought Pass	UNUSED Stonewrought Pass	claude-haiku-5-5
 name	UNUSED Stratholme	UNUSED Stratholme	claude-haiku-5-5
 name	UNUSEDAlcaz Island	UNUSEDAlcaz Island	claude-haiku-5-5
@@ -2275,7 +2275,7 @@ name	UNUSEDShadowfang Keep 003	UNUSEDShadowfang Keep 003	claude-haiku-5-5
 name	UNUSEDThe Marris Stead	UNUSEDThe Marris Stead	claude-haiku-5-5
 name	Uldaman	Uldaman	claude-haiku-5-5
 name	Uldum	Uldum	claude-haiku-5-5
-name	Undermine Sanitation	Undermine-renseanlægget	claude-haiku-5-5
+name	Undermine Sanitation	Underminerenseanlægget	madsvcarlsen
 name	Undermine Visitor Center	Undermine Besøgscenter	madsvcarlsen
 name	Unknown Crypt	Ukendt Krypt	claude-haiku-5-5
 name	Unravelers' Theraputician	Udredernes Terapeut	claude-haiku-5-5
@@ -2305,23 +2305,23 @@ name	Vault of Memory	Erindringens Hvælving	claude-haiku-5-5
 name	Vault of Mirrors	Spejlenes Hvælving	claude-haiku-5-5
 name	Vault of Y'Shaarj	Y'Shaarjs Hvælving	claude-haiku-5-5
 name	Vault of the Betrayer	Forræderens Hvælving	claude-haiku-5-5
-name	Vault of the Ravenian	Ravenian-hvælvingen	claude-haiku-5-5
+name	Vault of the Ravenian	Ravenianhvælvingen	madsvcarlsen
 name	Vault of the Shadowflame	Skyggeflammens Hvælving	claude-haiku-5-5
 name	VaultDungeon	VaultDungeon	claude-haiku-5-5
-name	Veil Sethekk	Sethekk-sløret	claude-haiku-5-5
+name	Veil Sethekk	Sethekksløret	madsvcarlsen
 name	Velaani's Arcane Goods	Velaanis Arkane Varer	claude-haiku-5-5
 name	Vengeance Lift	Hævnens Elevator	claude-haiku-5-5
-name	Venture Co. Payroll Office	Foretagendet-lønkontoret	madsvcarlsen
+name	Venture Co. Payroll Office	Foretagendetlønkontoret	madsvcarlsen
 name	Venture Storage	Foretagendets lager	madsvcarlsen
 name	Verdant Terrace	Den Frodige Terrasse	madsvcarlsen
 name	Violet Plates and Framing	Violette Plader og Indramning	claude-haiku-5-5
-name	Vision of Boralus Bridge	Visionen om Boralus-broen	claude-haiku-5-5
+name	Vision of Boralus Bridge	Visionen om Boralusbroen	madsvcarlsen
 name	Vor'danaar Prison	Vor'danaar-fængslet	claude-haiku-5-5
-name	Vyletongue Seat	Ondtunge-sædet	madsvcarlsen
+name	Vyletongue Seat	Ondtungesædet	madsvcarlsen
 name	W. Sprocket Ave	V. Tandhjul-alléen	madsvcarlsen
 name	Wailing Halls	Klagende Sale	claude-haiku-5-5
 name	Walk of Elders	Ældrenes Gang	madsvcarlsen
-name	Wanecrypt Hill Inn	Svindekrypt-højkroen	madsvcarlsen
+name	Wanecrypt Hill Inn	Svindekrypthøjkroen	madsvcarlsen
 name	War Mill	Krigsfabrikken	claude-haiku-5-5
 name	War Quarter	Krigskvarteret	claude-haiku-5-5
 name	War Room	Krigsrummet	claude-haiku-5-5
@@ -2331,7 +2331,7 @@ name	Warsong Flag Room	Krigssangflagrummet	madsvcarlsen
 name	Warspear Barracks	Krigsspydkasernen	madsvcarlsen
 name	Warspear Hold	Krigsspydfæstningen	madsvcarlsen
 name	Watcher's Sanctum	Vagtens Helligdom	claude-haiku-5-5
-name	Waycrest Manor	Vejkrest-herregården	madsvcarlsen
+name	Waycrest Manor	Vejkrestherregården	madsvcarlsen
 name	Wayfarer's Rest	Vandrerens Hvile	claude-haiku-5-5
 name	Wayshrine of the Fallen	De Faldnes Vejskrin	claude-haiku-5-5
 name	Well of the Forgotten	De Glemtes Brønd	claude-haiku-5-5
@@ -2343,26 +2343,26 @@ name	Westwind Lift	Vestervindens Elevator	madsvcarlsen
 name	Weyrnrest	Weyrnrest	claude-haiku-5-5
 name	Wheelhouse	Styrehuset	claude-haiku-5-5
 name	Whisperwind's Citadel	Hviskevindens Citadel	claude-haiku-5-5
-name	Wilds' Edge Inn	Vildmarkens Rand-kroen	claude-haiku-5-5
+name	Wilds' Edge Inn	Vildmarkens Randkroen	madsvcarlsen
 name	Wind's Redemption	Vindens Frelse	claude-haiku-5-5
 name	Winding Chasm	Snoet Kløft	claude-haiku-5-5
-name	Windshaper Lodge	Vindformer-logen	claude-haiku-5-5
-name	Windshorn Depths	Vindskåret-dybene	madsvcarlsen
+name	Windshaper Lodge	Vindformerlogen	madsvcarlsen
+name	Windshorn Depths	Vindskåretdybene	madsvcarlsen
 name	Winter's Terrace	Vinterens Terrasse	claude-haiku-5-5
 name	Winterchill Mine	Vinterkuldeminen	madsvcarlsen
 name	Witch's Sanctum	Heksens Helligdom	claude-haiku-5-5
 name	Wizard's Sanctum	Troldmandens Helligdom	claude-haiku-5-5
 name	Workshop Entrance	Værkstedsindgangen	claude-haiku-5-5
-name	World's End Tavern	Verdens Ende-kroen	claude-haiku-5-5
+name	World's End Tavern	Verdens Endekroen	madsvcarlsen
 name	Wyrmbreaker's Rookery	Wyrmbreakers Rede	claude-haiku-5-5
 name	Wyrmrest Temple	Dragehviletemplet	madsvcarlsen
 name	X-2 Pincer	X-2 Klotang	madsvcarlsen
 name	Xavian	Xavian	claude-haiku-5-5
-name	Xibala Caverns	Xibala-hulerne	claude-haiku-5-5
+name	Xibala Caverns	Xibalahulerne	madsvcarlsen
 name	Xylem's Tower	Xylems Tårn	madsvcarlsen
 name	Ymiron's Seat	Ymirons Sæde	claude-haiku-5-5
 name	Zaetar's Grave	Zætars Grav	madsvcarlsen
-name	Zandalari Flagship	Zandalari-flagskibet	claude-haiku-5-5
+name	Zandalari Flagship	Zandalariflagskibet	madsvcarlsen
 name	Zanj'ir Keep	Zanj'ir Borg	madsvcarlsen
 name	Zul'Farrak	Zul'Farrak	claude-haiku-5-5
 name	Zul'Gurub	Zul'Gurub	claude-haiku-5-5
@@ -2377,7 +2377,7 @@ name	[PH] Garden Terrace	[PH] Garden Terrace	claude-haiku-5-5
 name	[PH] Quarters of Sylvanas	[PH] Quarters of Sylvanas	claude-haiku-5-5
 name	[PH] Quarters of Vereesa	[PH] Quarters of Vereesa	claude-haiku-5-5
 name	[PH] Ranger's Overlook	[PH] Ranger's Overlook	claude-haiku-5-5
-name	[PH] Windrunner Skyway	[PH] Windrunner Skyway	claude-haiku-5-5
+name	[PH] Windrunner Skyway	[PH] Vindløber Skyway	madsvcarlsen
 name	[PL] Dragon Rider Inn	[PL] Dragon Rider Inn	claude-haiku-5-5
 name	[PL] Dragon Rider Inn 2	[PL] Dragon Rider Inn 2	claude-haiku-5-5
 name	foo	foo	claude-haiku-5-5
@@ -2386,3 +2386,13 @@ name	rebellious	rebellious	claude-haiku-5-5
 name	silver	silver	claude-haiku-5-5
 name	tanarisruins	tanarisruins	claude-haiku-5-5
 name	Whisperwind Grove	Hviskevindslunden	madsvcarlsen
+name	Stranglethorn	Kvæletorn	madsvcarlsen
+name	Redridge	Rødkam	madsvcarlsen
+name	Stormwind	Stormvind	madsvcarlsen
+name	Crossroads	Vejkrydset	madsvcarlsen
+name	Theramore	Teramor	madsvcarlsen
+name	Feathermoon	Fjermåne	madsvcarlsen
+name	Fishing Village	Fiskerlejet	madsvcarlsen
+name	Plaguewood Tower	Pestskovtårnet	madsvcarlsen
+name	Southshore Ferry	Sønderstrand Færge	madsvcarlsen
+name	Tidegear Coast	Tidevandsgrejkysten	madsvcarlsen

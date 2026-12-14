@@ -9660,11 +9660,11 @@ L.DUNGEON_FLOOR_ULDAMAN1 = { en = "Hall of the Keepers", da = "Vogternes sal", b
 L.DUNGEON_FLOOR_ULDAMAN2 = { en = "Khaz'Goroth's Seat", da = "Khaz'Goroth's Seat", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROCKSPIRE4 = { en = "Hall of Blackhand", da = "Sorthånds Sal", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROCKSPIRE1 = { en = "Tazz'Alor", da = "Tazz'Alor", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE2 = { en = "Skitterweb Tunnels", da = "Skittervæv-tunnelerne", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BLACKROCKSPIRE3 = { en = "Hordemar City", da = "Hordemar-byen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE2 = { en = "Skitterweb Tunnels", da = "Skittervævtunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKSPIRE3 = { en = "Hordemar City", da = "Hordemarbyen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROCKSPIRE5 = { en = "Halycon's Lair", da = "Halycons rede", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKROCKSPIRE6 = { en = "Chamber of Battle", da = "Kammeret for Kamp", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_RAZORFENDOWNS1 = { en = "Razorfen Downs", da = "Ragermose-bakkerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_RAZORFENDOWNS1 = { en = "Razorfen Downs", da = "Ragermosebakkerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SCHOLOMANCE1 = { en = "The Reliquary", da = "Relikvieskrinet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCHOLOMANCE2 = { en = "Chamber of Summoning", da = "Kaldekammeret", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCHOLOMANCE3 = { en = "The Upper Study", da = "Øvre studerværelse", by = "claude-haiku-5-5" }
@@ -9706,18 +9706,18 @@ L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT2 = { en = "Throne of the Apocalypse", da = 
 L.DUNGEON_FLOOR_THEBASTIONOFTWILIGHT3 = { en = "The Twilight Caverns", da = "Tusmørkehulerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_MARAUDON1 = { en = "Caverns of Maraudon", da = "Maraudons huler", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MARAUDON2 = { en = "Zaetar's Grave", da = "Zætars grav", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BLACKWINGLAIR1 = { en = "Dragonmaw Garrison", da = "Dragegab-garnisonen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKWINGLAIR1 = { en = "Dragonmaw Garrison", da = "Dragegabgarnisonen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKWINGLAIR2 = { en = "Halls of Strife", da = "Stridens Saler", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKWINGLAIR3 = { en = "Crimson Laboratories", da = "Crimson Laboratories", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKWINGLAIR4 = { en = "Nefarian's Lair", da = "Nefarians rede", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_RAZORFENKRAUL1 = { en = "Razorfen Kraul", da = "Ragermose-kraalen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_RAZORFENKRAUL1 = { en = "Razorfen Kraul", da = "Ragermosekraalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKFATHOMDEEPS1 = { en = "The Pool of Ask'Ar", da = "The Pool of Ask'Ar", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKFATHOMDEEPS2 = { en = "Moonshrine Sanctum", da = "Månehelligdommens Helligdom", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKFATHOMDEEPS3 = { en = "The Forgotten Pool", da = "Den Glemte Pøl", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STRATHOLME2 = { en = "The Gauntlet", da = "Prøvelsen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STRATHOLME1 = { en = "Crusader's Square", da = "Korsfarerpladsen", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_BLACKROCKDEPTHS1 = { en = "Detention Block", da = "Tilbageholdelsesblokken", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BLACKROCKDEPTHS2 = { en = "Shadowforge City", da = "Skyggesmedje-byen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKROCKDEPTHS2 = { en = "Shadowforge City", da = "Skyggesmedjebyen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THEDEADMINES1 = { en = "The Deadmines", da = "De Døde Miner", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THEDEADMINES2 = { en = "Ironclad Cove", da = "Pansrede Bugt", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BARADINHOLD1 = { en = "Baradin Hold", da = "Baradin Fæstning", by = "madsvcarlsen" }
@@ -10263,7 +10263,7 @@ L.DUNGEON_FLOOR_AUCHENAICRYPTS1 = { en = "Halls of the Hereafter", da = "Efterli
 L.DUNGEON_FLOOR_AUCHENAICRYPTS2 = { en = "Bridge of Souls", da = "Sjælenes Bro", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_COILFANGRESERVOIR1 = { en = "Serpentshrine Cavern", da = "Serpentshrine Cavern", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_COTHILLSBRADFOOTHILLS1 = { en = "Old Hillsbrad", da = "Old Bakkebred", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_COTMOUNTHYJAL1 = { en = "Battle for Mount Hyjal", da = "Battle for Hyjal-bjerget", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_COTMOUNTHYJAL1 = { en = "Battle for Mount Hyjal", da = "Battle for Hyjalbjerget", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_COTTHEBLACKMORASS1 = { en = "The Black Morass", da = "Den Sorte Morads", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_GRUULSLAIR1 = { en = "Gruul's Lair", da = "Gruuls Rede", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_HELLFIRERAMPARTS1 = { en = "Hellfire Ramparts", da = "Hellfire Ramparts", by = "claude-haiku-5-5" }
@@ -10283,12 +10283,12 @@ L.DUNGEON_FLOOR_KARAZHAN13 = { en = "The Celestial Watch", da = "Himmelvagten", 
 L.DUNGEON_FLOOR_KARAZHAN14 = { en = "Gamesman's Hall", da = "Spilmesterens sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHAN15 = { en = "Medivh's Chambers", da = "Medivh's Chambers", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KARAZHAN16 = { en = "The Power Station", da = "Kraftværket", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_KARAZHAN17 = { en = "Netherspace", da = "Nether-rummet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_KARAZHAN17 = { en = "Netherspace", da = "Netherrummet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_MAGISTERSTERRACE1 = { en = "Grand Magister's Asylum", da = "Storemagisterens asyl", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MAGISTERSTERRACE2 = { en = "Observation Grounds", da = "Observationsområdet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MAGTHERIDONSLAIR1 = { en = "Magtheridon's Lair", da = "Magtheridon's Lair", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MANATOMBS1 = { en = "Mana Tombs", da = "Managravene", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SETHEKKHALLS1 = { en = "Veil Sethekk", da = "Sethekk-sløret", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SETHEKKHALLS1 = { en = "Veil Sethekk", da = "Sethekksløret", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SETHEKKHALLS2 = { en = "Halls of Mourning", da = "Sorgens haller", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWLABYRINTH1 = { en = "Shadow Labyrinth", da = "Skyggelabyrint", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SUNWELLPLATEAU0 = { en = "Sunwell Plateau", da = "Sunwell Plateau", by = "claude-haiku-5-5" }
@@ -10448,8 +10448,8 @@ L.PVP_CURRENCY_CAP_RATEDBG = { en = "You may only receive a certain number of %s
 L.FROM_ARENA = { en = "Arena Battles:", da = "Arenakampe:", by = "claude-haiku-5-5" }
 L.FROM_RATEDBG = { en = "Rated Battlegrounds:", da = "Rangerede slagmarker:", by = "claude-haiku-5-5" }
 L.ERR_BATTLEGROUND_PLAYERS_FROM_DIFFERENT_REALMS = { en = "You cannot queue for a battleground while players from different gameplay styles are in your party.", da = "Du kan ikke stille op i kø til et slagfelt, mens spillere med forskellige spilstile er i din gruppe.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLE0 = { en = "Illidari Training Grounds", da = "Illidari-træningsområderne", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BLACKTEMPLE1 = { en = "Karabor Sewers", da = "Karabor-kloakkerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE0 = { en = "Illidari Training Grounds", da = "Illidaritræningsområderne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLE1 = { en = "Karabor Sewers", da = "Karaborkloakkerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKTEMPLE2 = { en = "Sanctuary of Shadows", da = "Skyggernes Fristed", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKTEMPLE3 = { en = "Halls of Anguish", da = "Pinens Saler", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKTEMPLE4 = { en = "Gorefiend's Vigil", da = "Gorefiends Vagt", by = "madsvcarlsen" }
@@ -11243,11 +11243,11 @@ L.DUNGEON_FLOOR_SCARLETCATHEDRAL2 = { en = "Crusader's Chapel", da = "Korsfarerk
 L.DUNGEON_FLOOR_SCARLETHALLS1 = { en = "Training Grounds", da = "Træningspladserne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SCARLETHALLS2 = { en = "Athenaeum", da = "Athenæum", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SHADOWPANHIDEOUT0 = { en = "Shado-Pan Monastery", da = "Shado-Pan Monastery", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SHADOWPANHIDEOUT1 = { en = "Cloudstrike Dojo", da = "Skyslag-dojoen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SHADOWPANHIDEOUT1 = { en = "Cloudstrike Dojo", da = "Skyslagdojoen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SHADOWPANHIDEOUT2 = { en = "Snowdrift Dojo", da = "Snedrevs Dojo", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SHADOWPANHIDEOUT3 = { en = "Sealed Chambers", da = "Forseglede Kamre", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STORMSTOUTBREWERY1 = { en = "Grain Cellar", da = "Kornkælderen", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_STORMSTOUTBREWERY2 = { en = "Stormstout Brewhall", da = "Stormstærk-brygsalen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_STORMSTOUTBREWERY2 = { en = "Stormstout Brewhall", da = "Stormstærkbrygsalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_STORMSTOUTBREWERY3 = { en = "The Great Wheel", da = "Det store hjul", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_STORMSTOUTBREWERY4 = { en = "The Tasting Room", da = "Smagsrummet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TERRACEOFENDLESSSPRING0 = { en = "Terrace of Endless Spring", da = "Terrace of Endless Spring", by = "claude-haiku-5-5" }
@@ -11349,21 +11349,21 @@ L.ERR_ITEM_UPGRADE_ITEM_TOO_LOW_LEVEL = { en = "Item must be level 458 or higher
 L.ERR_ITEM_UPGRADE_NO_PATH = { en = "Item cannot be upgraded", da = "Genstanden kan ikke opgraderes", by = "claude-haiku-5-5" }
 L.ERR_ITEM_UPGRADE_NO_MORE_UPGRADES = { en = "This item is fully upgraded", da = "Genstanden er fuldt opgraderet", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AZUREMYSTISLE2 = { en = "Tides' Hollow", da = "Tides' Hollow", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BURNINGSTEPPES14 = { en = "Blackrock Spire", da = "Sortklippe-spiret", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BURNINGSTEPPES15 = { en = "Blackrock Caverns", da = "Sortklippe-hulerne", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BURNINGSTEPPES16 = { en = "Blackrock Depths", da = "Sortklippe-dybene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BURNINGSTEPPES14 = { en = "Blackrock Spire", da = "Sortklippespiret", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BURNINGSTEPPES15 = { en = "Blackrock Caverns", da = "Sortklippehulerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BURNINGSTEPPES16 = { en = "Blackrock Depths", da = "Sortklippedybene", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_COLDRIDGEVALLEY9 = { en = "Frostmane Hovel", da = "Frostmanke Hovel", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUNMOROGH6 = { en = "Coldridge Pass", da = "Kuldekampasset", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_NEWTINKERTOWN8 = { en = "Frostmane Hold", da = "Frostmankehulen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUNMOROGH10 = { en = "Gnomeregan", da = "Gnomregan", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUNMOROGH11 = { en = "Gol'Bolar Quarry", da = "Gol'Bolar-stenbruddet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUNMOROGH7 = { en = "The Grizzled Den", da = "Den Gråhårede Hule", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_DUROTAR8 = { en = "Burning Blade Coven", da = "Brændende Klinge-heksekredsen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR8 = { en = "Burning Blade Coven", da = "Brændende Klingeheksekredsen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUROTAR19 = { en = "Dustwind Cave", da = "Støvvindshulen", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_DUROTAR12 = { en = "Skull Rock", da = "Kranie-klippen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DUROTAR12 = { en = "Skull Rock", da = "Kranieklippen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUROTAR10 = { en = "Tiragarde Keep", da = "Tiragarde Borg", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DUROTAR11 = { en = "Great Hall", da = "Storsal", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_ELWYNN1 = { en = "Fargodeep Mine", da = "Fargodeep-minen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ELWYNN1 = { en = "Fargodeep Mine", da = "Fargodeepminen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ELWYNN2 = { en = "Lower Mines", da = "Nedre miner", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_GHOSTLANDS1 = { en = "Amani Catacombs", da = "Amani Catacombs", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_GILNEAS_TERRAIN11 = { en = "Emberstone Mine", da = "Glødstenminen", by = "madsvcarlsen" }
@@ -11374,10 +11374,10 @@ L.DUNGEON_FLOOR_KEZAN6 = { en = "Kaja'Mine Silver", da = "Kaja'Mine Sølv", by =
 L.DUNGEON_FLOOR_KEZAN7 = { en = "Kaja'Mine Copper", da = "Kaja'Mine Kobber", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_MULGORE6 = { en = "Palemane Rock", da = "Blegmankeklippen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_MULGORE7 = { en = "The Venture Co. Mine", da = "Den Vovemod Co.-mine", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_NORTHSHIRE3 = { en = "Echo Ridge Mine", da = "Ekkokam-minen", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_SEARINGGORGE14 = { en = "Blackrock Spire", da = "Sortklippe-spiret", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_SEARINGGORGE15 = { en = "Blackrock Caverns", da = "Sortklippe-hulerne", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_SEARINGGORGE16 = { en = "Blackrock Depths", da = "Sortklippe-dybene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_NORTHSHIRE3 = { en = "Echo Ridge Mine", da = "Ekkokamminen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SEARINGGORGE14 = { en = "Blackrock Spire", da = "Sortklippespiret", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SEARINGGORGE15 = { en = "Blackrock Caverns", da = "Sortklippehulerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SEARINGGORGE16 = { en = "Blackrock Depths", da = "Sortklippedybene", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SILITHUS13 = { en = "Twilights Run", da = "Twilights Run", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TANARIS17 = { en = "Timeless Tunnel", da = "Den tidløse tunnel", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TANARIS18 = { en = "Caverns of Time", da = "Tidens Huler", by = "madsvcarlsen" }
@@ -11385,8 +11385,8 @@ L.DUNGEON_FLOOR_TANARIS16 = { en = "The Gaping Chasm", da = "Den gabende kløft"
 L.DUNGEON_FLOOR_TANARIS15 = { en = "The Noxious Lair", da = "Den Giftige Rede", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_TELDRASSIL4 = { en = "Upper Den", da = "Øvre hule", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_TELDRASSIL5 = { en = "Lower Den", da = "Nedre hule", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TELDRASSIL3 = { en = "Fel Rock", da = "Fæl-klippen", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_SHADOWGLEN2 = { en = "Shadowthread Cave", da = "Skyggetråd-hulen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_TELDRASSIL3 = { en = "Fel Rock", da = "Fælklippen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SHADOWGLEN2 = { en = "Shadowthread Cave", da = "Skyggetrådhulen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_THELOSTISLES3 = { en = "Mine Tunnels", da = "Minetunnelerne", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THELOSTISLES4 = { en = "Mine Shaft", da = "Minesjakten", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THELOSTISLES1 = { en = "Kaja'Mite Cavern", da = "Kaja'Mite Cavern", by = "claude-haiku-5-5" }
@@ -11394,8 +11394,8 @@ L.DUNGEON_FLOOR_THELOSTISLES2 = { en = "Volcanoth's Lair", da = "Volcanoth's Lai
 L.DUNGEON_FLOOR_DEATHKNELLSTART12 = { en = "Night Web's Hollow", da = "Natvævens Hule", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_TIRISFAL13 = { en = "Scarlet Monastery Entrance", da = "Skarlagen Monastery-indgang", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_UNGOROCRATER14 = { en = "The Slithering Scar", da = "Det Slingrende Ar", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_WESTFALL4 = { en = "Gold Coast Quarry", da = "Guldkyst-stenbruddet", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_WESTFALL5 = { en = "Jangolode Mine", da = "Jangoåre-minen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_WESTFALL4 = { en = "Gold Coast Quarry", da = "Guldkyststenbruddet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_WESTFALL5 = { en = "Jangolode Mine", da = "Jangoåreminen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BREWMASTERSCENARIO011 = { en = "A Brewing Storm", da = "A Brewing Storm", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KUNLAISUMMITSCENARIO1 = { en = "Peak of Serenity", da = "Roens tinde", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEJADEFORESTSCENARIO1 = { en = "Burgled Brew", da = "Burgled Brew", by = "claude-haiku-5-5" }
@@ -11658,7 +11658,7 @@ L.DUNGEON_FLOOR_ECHOISLESSTART9 = { en = "Spitescale Cavern", da = "Spitescale C
 L.DUNGEON_FLOOR_WESTFALL17 = { en = "The Deadmines Entrance", da = "Dødeminerne-indgang", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BARRENS20 = { en = "Wailing Cavern Entrance", da = "Wailing Cavern-indgang", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DESOLACE21 = { en = "The Wicked Grotto", da = "Den Onde Grotte", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_DESOLACE22 = { en = "Foulspore Cavern", da = "Ækelspore-hulen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DESOLACE22 = { en = "Foulspore Cavern", da = "Ækelsporehulen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BADLANDS18 = { en = "Uldaman Entrance", da = "Uldaman-indgang", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEJADEFOREST6 = { en = "Upper Quarry", da = "Øvre stenbrud", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_THEJADEFOREST7 = { en = "Lower Quarry", da = "Nedre stenbrud", by = "claude-haiku-5-5" }
@@ -11673,7 +11673,7 @@ L.PET_BATTLE_TRAP_ERR_7 = { en = "Can't trap an NPC's pets", da = "Kan ikke fang
 L.PET_BATTLE_TRAP_ERR_8 = { en = "Can't trap twice in same battle", da = "Kan ikke fange to gange i samme kamp", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_AZUREMYSTISLE3 = { en = "Stillpine Hold", da = "Stillpine Hold", by = "claude-haiku-5-5" }
 L.PET_BATTLE_CURRENT_XP_FORMAT_PERCENT = { en = "XP: %d%%", da = "XP: %d%%", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_TELDRASSIL2 = { en = "Shadowthread Cave", da = "Skyggetråd-hulen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_TELDRASSIL2 = { en = "Shadowthread Cave", da = "Skyggetrådhulen", by = "madsvcarlsen" }
 L.BATTLE_PET_MESSAGE_CHARGING = { en = "Charging", da = "Oplader", by = "claude-haiku-5-5" }
 L.BATTLE_PET_MESSAGE_RECOVERING = { en = "Recovering", da = "Kommer til kræfter", by = "claude-haiku-5-5" }
 L.BATTLE_PET_CANNOT_BATTLE = { en = "This creature cannot battle.", da = "Dette væsen kan ikke kæmpe.", by = "claude-haiku-5-5" }
@@ -11738,7 +11738,7 @@ L.LOOKING_FOR_DUNGEON_PVEFRAME = { en = "Dungeon Finder", da = "Dungeonfinderen"
 L.RAID_FINDER_PVEFRAME = { en = "Raid Finder", da = "Togtfinder", by = "claude-haiku-5-5" }
 L.SCENARIOS_PVEFRAME = { en = "Scenarios", da = "Scenarier", by = "claude-haiku-5-5" }
 L.BATTLE_PET_OBJECT_MINE = { en = "Mine", da = "Mine", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_ELWYNN9 = { en = "Jasperlode Mine", da = "Jaspisåre-minen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ELWYNN9 = { en = "Jasperlode Mine", da = "Jaspisåreminen", by = "madsvcarlsen" }
 L.PET_BATTLE_INFO = { en = "Pet Battle Info", da = "Kæledyrskampsinfo", by = "claude-haiku-5-5" }
 L.CHAT_PET_BATTLE_INFO_GET = { en = "|Hchannel:PET_BATTLE_INFO|h[Pet Battle]|h:\\32", da = "|Hchannel:PET_BATTLE_INFO|h[Kæledyrskamp]|h:\\32", by = "claude-haiku-5-5" }
 L.ERR_EX_LEVLTOO_LOW_TO_REDEEM_SOR = { en = "*TEMP TEXT* Your expansion level is too low to redeem this SoR loadout", da = "*MIDLERTIDIG TEKST* Dit udvidelsesniveau er for lavt til at indløse denne SoR-udrustning", by = "claude-haiku-5-5" }
@@ -11840,8 +11840,8 @@ L.SPELL_FAILED_CUSTOM_ERROR_181 = { en = "Requires Snake Oil", da = "Kræver Sna
 L.DUNGEON_FLOOR_KUNLAISUMMIT20 = { en = "Ruins of Korune", da = "Korunes ruiner", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_KUNLAISUMMIT21 = { en = "Crypt of Korune", da = "Korunes krypt", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_182 = { en = "You can't do that while a Scenario is in progress.", da = "Du kan ikke gøre det, mens et scenarie er i gang.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO0 = { en = "Illidari Training Grounds", da = "Illidari-træningsområderne", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO1 = { en = "Karabor Sewers", da = "Karabor-kloakkerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO0 = { en = "Illidari Training Grounds", da = "Illidaritræningsområderne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO1 = { en = "Karabor Sewers", da = "Karaborkloakkerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO2 = { en = "Sanctuary of Shadows", da = "Skyggernes Fristed", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO3 = { en = "Halls of Anguish", da = "Pinens Saler", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_BLACKTEMPLESCENARIO4 = { en = "Gorefiend's Vigil", da = "Gorefiends Vagt", by = "madsvcarlsen" }
@@ -11855,7 +11855,7 @@ L.ENABLE_MOUSE_SPEED = { en = "Enable Mouse Sensitivity", da = "Aktiver museføs
 L.OPTION_TOOLTIP_MOUSE_SPEED = { en = "Enables setting a custom mouse sensitivity to override the setting from the operating system.", da = "Gør det muligt at angive en brugerdefineret musefølsomhed, der overstyrer indstillingen fra operativsystemet.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DALARANCITY1 = { en = "Dalaran City", da = "Byen Dalaran", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DALARANCITY2 = { en = "The Underbelly", da = "Undermaven", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_DEEPRUNTRAM1 = { en = "Deeprun Tram", da = "Dybbane-sporvognen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DEEPRUNTRAM1 = { en = "Deeprun Tram", da = "Dybbanesporvognen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DEEPRUNTRAM2 = { en = "Bizmo's Brawlpub", da = "Bizmo's Brawlpub", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VOLJINSCENARIO0 = { en = "The Hidden Pass", da = "Det skjulte pas", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_VOLJINSCENARIO1 = { en = "The Ancient Passage", da = "Den gamle passage", by = "claude-haiku-5-5" }
@@ -12133,7 +12133,7 @@ L.PVP_NO_QUEUE_DISCONNECTED_GROUP = { en = "You cannot join the queue because on
 L.DUNGEON_FLOOR_ORGRIMMARRAID0 = { en = "Scarred Vale", da = "Scarred Vale", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID1 = { en = "Pools of Power", da = "Kraftens damme", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID2 = { en = "Vault of Y'Shaarj", da = "Y'Shaarjs Hvælving", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_ORGRIMMARRAID3 = { en = "Gates of Orgrimmar", da = "Orgrimmar-portene", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_ORGRIMMARRAID3 = { en = "Gates of Orgrimmar", da = "Orgrimmarportene", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID4 = { en = "The Valley of Strength", da = "Styrkedalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID5 = { en = "The Cleft of Shadow", da = "Skyggespalten", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_ORGRIMMARRAID6 = { en = "The Descent", da = "Nedstigningen", by = "claude-haiku-5-5" }
@@ -13002,7 +13002,7 @@ L.DUNGEON_FLOOR_SHADOWMOONDUNGEON2 = { en = "Altar of Shadow", da = "Altar of Sh
 L.DUNGEON_FLOOR_SHADOWMOONDUNGEON3 = { en = "Edge of Reality", da = "Edge of Reality", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SPIRESOFARAKDUNGEON1 = { en = "Lower Quarter", da = "Nedre kvarter", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_SPIRESOFARAKDUNGEON2 = { en = "Grand Spire", da = "Grand Spire", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE1 = { en = "Dragonspire Hall", da = "Dragespir-salen", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE1 = { en = "Dragonspire Hall", da = "Dragespirsalen", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE2 = { en = "The Rookery", da = "Ravnekolonien", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_UPPERBLACKROCKSPIRE3 = { en = "Hall of Blackhand", da = "Sorthånds Sal", by = "madsvcarlsen" }
 L.REWARD_ABILITY = { en = "You will learn the following:", da = "Du vil lære følgende:", by = "claude-haiku-5-5" }
@@ -13629,7 +13629,7 @@ L.SPLASH_NEW_6_2_FEATURE1_TITLE = { en = "Tanaan Jungle", da = "Tanaan Jungle", 
 L.SPLASH_NEW_6_2_FEATURE1_DESC = { en = "The final campaign to defeat the Iron Horde begins here.", da = "Den sidste kampagne mod Iron Horde begynder her.", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_6_2_FEATURE2_TITLE = { en = "Garrison Naval Missions", da = "Garnisonens flådemissioner", by = "claude-haiku-5-5" }
 L.SPLASH_NEW_6_2_FEATURE2_DESC = { en = "Construct your Shipyard, build ships, and send them on naval missions.", da = "Opbyg dit værft, byg skibe og send dem på flådemissioner.", by = "claude-haiku-5-5" }
-L.SPLASH_NEW_6_2_RIGHT_TITLE = { en = "Hellfire Citadel", da = "Helvedesflamme-citadellet", by = "madsvcarlsen" }
+L.SPLASH_NEW_6_2_RIGHT_TITLE = { en = "Hellfire Citadel", da = "Helvedesflammecitadellet", by = "madsvcarlsen" }
 L.SPLASH_NEW_6_2_RIGHT_DESC = { en = "Assault the Iron Horde's seat of power and stop the impending invasion of Azeroth.", da = "Angrib Iron Horde-magtens sæde, og stop den forestående invasion af Azeroth.", by = "claude-haiku-5-5" }
 L.POWER_TYPE_FEL_AMMO = { en = "Felfire Munitions", da = "Fælild-ammunition", by = "claude-haiku-5-5" }
 L.GARRISON_SHIP_RENAME_LABEL = { en = "Enter desired name:", da = "Indtast ønsket navn:", by = "claude-haiku-5-5" }
@@ -15761,9 +15761,9 @@ L.YOU_RECEIVED_LABEL = { en = "You received", da = "Du modtog", by = "claude-hai
 L.INSPECT_HONORABLE_KILLS = { en = "|cffffd200Honorable Kills:|r %d", da = "|cffffd200Ærefulde Drab:|r %d", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_318 = { en = "You have learned all that you can about your artifact.", da = "Du har lært alt, du kan om dit artefakt.", by = "claude-haiku-5-5" }
 L.UPGRADE_ACCOUNT_SHORT = { en = "Upgrade", da = "Opgrader", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR33 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR33 = { en = "Falanaar Tunnels", da = "Falanaartunnelerne", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_SURAMAR1 = { en = "Temple of Fal'adora", da = "Fal'adora-tempelet", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_SURAMAR2 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR2 = { en = "Falanaar Tunnels", da = "Falanaartunnelerne", by = "madsvcarlsen" }
 L.ENTER_WORLD_UNLOCK_TRIAL_CHARACTER = { en = "Unlock", da = "Lås op", by = "claude-haiku-5-5" }
 L.CONVERT_LEFTOVER_MINUTES = { en = "You have %d leftover minutes that you can convert into additional days of playtime.", da = "Du har %d resterende minutter, som du kan konvertere til ekstra spilledage.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_WRONG_ARTIFACT_EQUIPPED = { en = "That item is not a valid target.", da = "Den genstand er ikke et gyldigt mål.", by = "claude-haiku-5-5" }
@@ -15875,7 +15875,7 @@ L.JOIN_QUEUE = { en = "Request to Join", da = "Anmod om at slutte dig til", by =
 L.ACCEPT_GLUE = { en = "Accept", da = "Accepter", by = "claude-haiku-5-5" }
 L.CHARACTER_BOOST_YOU_MUST_REACTIVATE = { en = "You must reactivate your account to use this feature.", da = "Du skal genaktivere din konto for at bruge denne funktion.", by = "claude-haiku-5-5" }
 L.CHARACTER_BOOST_YOU_MUST_UPGRADE = { en = "You must upgrade your account to use this feature.", da = "Du skal opgradere din konto for at bruge denne funktion.", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON14 = { en = "Netherspace", da = "Nether-rummet", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON14 = { en = "Netherspace", da = "Netherrummet", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON13 = { en = "Gamesman's Hall", da = "Spilmesterens sal", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON12 = { en = "Upper Library", da = "Øvre bibliotek", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_LEGIONKARAZHANDUNGEON11 = { en = "Library Floor", da = "Bibliotekets etage", by = "claude-haiku-5-5" }
@@ -16143,7 +16143,7 @@ L.HOLIDAY_TRANSMOG_THEME_16 = { en = "Theme: Freestyle!", da = "Tema: Freestyle!
 L.WARDROBE_ALTERNATE_ITEMS = { en = "Other items that unlock this slot:", da = "Andre genstande, der låser op for denne plads:", by = "claude-haiku-5-5" }
 L.BROKENSHORE_BUILDING_COMMANDCENTER = { en = "Command Center", da = "Kommandocenter", by = "claude-haiku-5-5" }
 L.BROKENSHORE_BUILDING_MAGETOWER = { en = "Mage Tower", da = "Magiertårn", by = "claude-haiku-5-5" }
-L.BROKENSHORE_BUILDING_NETHERDISRUPTOR = { en = "Nether Disruptor", da = "Nether-forstyrrer", by = "claude-haiku-5-5" }
+L.BROKENSHORE_BUILDING_NETHERDISRUPTOR = { en = "Nether Disruptor", da = "Netherforstyrrer", by = "madsvcarlsen" }
 L.MAXIMILLIAN_ARTIFACTACQUISITION = { en = "Excaliberto!", da = "Excaliberto!", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_336 = { en = "You do not know how to tame Feathermanes.", da = "Du ved ikke, hvordan du tæmmer Feathermanes.", by = "claude-haiku-5-5" }
 L.NATURAL_ABBREVIATION_FORMAT_SEPARATOR = { en = "%lld.%lld %s", da = "%lld.%lld %s", by = "claude-haiku-5-5" }
@@ -16152,8 +16152,8 @@ L.CONTRIBUTION_TOOLTIP_PLAYER_CURRENCY_AMOUNT = { en = "You have %1$s/%2$s %3$s.
 L.NO_TRADE_FROM_BONUS_ROLL = { en = "Items won from bonus roll may not be traded.", da = "Genstande vundet ved bonusslag kan ikke byttes.", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_VAS_PREVIOUS_ENTRIES = { en = "Previous...", da = "Forrige...", by = "claude-haiku-5-5" }
 L.BLIZZARD_STORE_VAS_NEXT_ENTRIES = { en = "Next...", da = "Næste...", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_SURAMAR41 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
-L.DUNGEON_FLOOR_SURAMAR42 = { en = "Falanaar Tunnels", da = "Falanaar-tunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR41 = { en = "Falanaar Tunnels", da = "Falanaartunnelerne", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_SURAMAR42 = { en = "Falanaar Tunnels", da = "Falanaartunnelerne", by = "madsvcarlsen" }
 L.TOKEN_TRIAL_RESTRICTIONS = { en = "To redeem this WoW Token, log out to the character select screen.", da = "For at indløse denne WoW Token skal du logge ud til figurvalgsskærmen.", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DEMONHUNTERORDERHALLTERRAIN0 = { en = "Mardum, the Shattered Abyss", da = "Mardum, the Shattered Abyss", by = "claude-haiku-5-5" }
 L.BRAWL_BUTTON_NAME = { en = "Brawl: %s", da = "Brawl: %s", by = "claude-haiku-5-5" }
@@ -16282,7 +16282,7 @@ L.ERROR_SLASH_COMMENTATOR_ASSIGNPLAYER = { en = "Usage: /assignplayer <player na
 L.ERROR_SLASH_COMMENTATOR_ASSIGNPLAYER_EXAMPLE = { en = "Example: /assignplayer Hans Brawling Buddies", da = "Eksempel: /assignplayer Hans Brawling Buddies", by = "claude-haiku-5-5" }
 L.SLASH_COMMENTATOR_ASSIGNPLAYER_SUCCESS = { en = "Player |cffffffff%s|r is now on team |cffffffff%s|r (player and team names are case-sensitive).", da = "Spilleren |cffffffff%s|r er nu på holdet |cffffffff%s|r (spiller- og holdnavne skelner mellem store og små bogstaver).", by = "claude-haiku-5-5" }
 L.ACCOUNT_SUSPENSION_EXPIRATION = { en = "The suspension expires in %d |4day:days;, %d |4hour:hours;, %d |4minute:minutes;.", da = "Udelukkelsen udløber om %d |4dag:dage;, %d |4time:timer;, %d |4minut:minutter;.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_340 = { en = "Must be standing near the injured Chromie in Mount Hyjal.", da = "Du skal stå i nærheden af den såret Chromie på Hyjal-bjerget.", by = "madsvcarlsen" }
+L.SPELL_FAILED_CUSTOM_ERROR_340 = { en = "Must be standing near the injured Chromie in Mount Hyjal.", da = "Du skal stå i nærheden af den såret Chromie på Hyjalbjerget.", by = "madsvcarlsen" }
 L.CHALLENGE_MODE_DEATH_COUNT_TITLE = { en = "%d Deaths", da = "%d dødsfald", by = "claude-haiku-5-5" }
 L.CHALLENGE_MODE_DEATH_COUNT_DESCRIPTION = { en = "Time Lost: |cffffffff%s|r", da = "Tabt tid: |cffffffff%s|r", by = "claude-haiku-5-5" }
 L.TALENT_GRANTED_BY_ITEM = { en = "Learned from %s.", da = "Lært fra %s.", by = "claude-haiku-5-5" }
@@ -16293,7 +16293,7 @@ L.ACHIEVEMENT_COMPARISON_COMPLETED_EU = { en = "|A:achievementcompare-GreenCheck
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO0 = { en = "Dragonblight", da = "Dragonblight", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO1 = { en = "Obsidian Dragonshrine", da = "Obsidian Dragonshrine", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO2 = { en = "Andorhal", da = "Andorhal", by = "claude-haiku-5-5" }
-L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO3 = { en = "Mount Hyjal", da = "Hyjal-bjerget", by = "madsvcarlsen" }
+L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO3 = { en = "Mount Hyjal", da = "Hyjalbjerget", by = "madsvcarlsen" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO4 = { en = "The Well of Eternity", da = "The Well of Eternity", by = "claude-haiku-5-5" }
 L.DUNGEON_FLOOR_DRAGONBLIGHTCHROMIESCENARIO5 = { en = "Stratholme", da = "Stratholme", by = "claude-haiku-5-5" }
 L.ORDER_HALL_RESEARCH_CONFIRMATION_NO_COST = { en = "Choosing %s will take %s.", da = "Valg af %s tager %s.", by = "claude-haiku-5-5" }
@@ -16516,20 +16516,20 @@ L.POSTMASTER_LETTER_HALFHILL = { en = "Halfhill, Valley of the Four Winds", da =
 L.POSTMASTER_LETTER_AZUREWINGREPOSE = { en = "Azurewing Repose, Azsuna", da = "Azurewing Repose, Azsuna", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_WINTERSPRING = { en = "Everlook, Winterspring", da = "Evigvagt, Vinterkilden", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_ASHENVALE = { en = "Astranaar, Ashenvale", da = "Astranaar, Askdal", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_HYJAL = { en = "Nordrassil, Mount Hyjal", da = "Nordrassil, Hyjal-bjerget", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_HYJAL = { en = "Nordrassil, Mount Hyjal", da = "Nordrassil, Hyjalbjerget", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_ULDUM = { en = "Ramkahen, Uldum", da = "Ramkahen, Uldum", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_FELWOOD = { en = "Whisperwind Grove, Felwood", da = "Hviskevindslunden, Fælskoven", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_DARKSHORE = { en = "Lor'danel, Darkshore", da = "Lor'danel, Mørkekysten", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_MOONGLADE = { en = "Nighthaven, Moonglade", da = "Nathavn, Månelysningen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_GHOSTLANDS = { en = "Tranquillien, Ghostlands", da = "Tranquillien, Ghostlands", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_HINTERLANDS = { en = "Aerie Peak, Hinterlands", da = "Redetinden, Hinterlands", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS = { en = "Tarren Mill, Hillsbrad Foothills", da = "Tarren-mølle, Bakkebred-forbjergene", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS = { en = "Tarren Mill, Hillsbrad Foothills", da = "Tarrenmølle, Bakkebredforbjergene", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_WETLANDS = { en = "Menethil Harbor, Wetlands", da = "Menethil Havn, Vådlandene", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_ELWYNNFOREST = { en = "Goldshire, Elwynn Forest", da = "Guldherred, Elwynn-skoven", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_ELWYNNFOREST = { en = "Goldshire, Elwynn Forest", da = "Guldherred, Elwynnskoven", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_SWAMPOFSORROWS = { en = "Stonard, Swamp of Sorrows", da = "Stonard, Sorgernes Sump", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_STRANGLETHORNVALE = { en = "Booty Bay, Stranglethorn Vale", da = "Byttebugten, Kvæletornsdalen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_WESTFALL = { en = "Sentinel Hill, Westfall", da = "Vagthøj, Vesterfald", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_TIRISFALGLADES = { en = "Brill, Tirisfal Glades", da = "Brill, Tirisfal-lysningerne", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_TIRISFALGLADES = { en = "Brill, Tirisfal Glades", da = "Brill, Tirisfallysningerne", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_KAMAGUA = { en = "Kamagua, Howling Fjord", da = "Kamagua, Howling Fjord", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_CONQUESTHOLD = { en = "Conquest Hold, Grizzly Hills", da = "Conquest Hold, Grizzly Hills", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ARGENTSTAND = { en = "The Argent Stand, Zul'Drak", da = "The Argent Stand, Zul'Drak", by = "claude-haiku-5-5" }
@@ -16597,7 +16597,7 @@ L.POSTMASTER_LETTER_FERALAS_MYTHIC = { en = "Feathermoon Stronghold", da = "Fjæ
 L.POSTMASTER_LETTER_FELWOOD_MYTHIC = { en = "Whisperwind Grove", da = "Hviskevindslunden", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ELWYNNFOREST_MYTHIC = { en = "Goldshire", da = "Guldherred", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_DUNMOROGH_MYTHIC = { en = "Kharanos", da = "Kharanos", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS_MYTHIC = { en = "Tarren Mill", da = "Tarren-mølle", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS_MYTHIC = { en = "Tarren Mill", da = "Tarrenmølle", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_HALFHILL_MYTHIC = { en = "Halfhill", da = "Halfhill", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_GREYWATCH_MYTHIC = { en = "Greywatch", da = "Greywatch", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_GHOSTLANDS_MYTHIC = { en = "Tranquillien", da = "Tranquillien", by = "claude-haiku-5-5" }
@@ -16660,7 +16660,7 @@ L.ERR_PETBATTLE_OPPONENT_NOT_AVAILABLE = { en = "Your pet battle opponent is no 
 L.CHARACTER_TYPE_FRAME_TRIAL_BOOST_CHARACTER_TOOLTIP_INVALID_ALLIED_RACE = { en = "|nClass Trial is not available for locked Allied Races.", da = "|nKlasseprøve er ikke tilgængelig for låste allierede racer.", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_BARRENS_SUBTITLE = { en = "Northern Barrens", da = "De Nordlige Barlande", by = "madsvcarlsen" }
 L.QUEST_KING_ANDUIN_WRYNN = { en = "King|nAnduin Wrynn", da = "Konge|nAnduin Wrynn", by = "claude-haiku-5-5" }
-L.QUEST_WARCHIEF_SYLVANAS_WINDRUNNER = { en = "Warchief|nSylvanas Windrunner", da = "Hærkonge|nSylvanas Windrunner", by = "madsvcarlsen" }
+L.QUEST_WARCHIEF_SYLVANAS_WINDRUNNER = { en = "Warchief|nSylvanas Windrunner", da = "Hærkonge|nSylvanas Vindløber", by = "madsvcarlsen" }
 L.ABILITY_INFO_NIGHTBORNE1 = { en = "- Damage and snare nearby enemies.", da = "- Skader og snærer nærliggende fjender.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_NIGHTBORNE2 = { en = "- Increased magical damage.", da = "- Øget magisk skade.", by = "claude-haiku-5-5" }
 L.ABILITY_INFO_NIGHTBORNE3 = { en = "- Resistant to Arcane damage.", da = "- Modstandsdygtig over for arkan skade.", by = "claude-haiku-5-5" }
@@ -23991,7 +23991,7 @@ L.RPE_EXPERIENCE_LOCATION = { en = "Location: %s", da = "Placering: %s", by = "c
 L.RPE_EXPERIENCE_SELECT = { en = "Select", da = "Vælg", by = "claude-haiku-5-5" }
 L.RPE_EXPERIENCE_SKIP_INFO = { en = "You can start the Catch Up Experience at any point from the adventurer's guide", da = "Du kan starte indhentningsoplevelsen når som helst fra eventyrerens guide", by = "claude-haiku-5-5" }
 L.RPE_EXPERIENCE_PLAY_HEADER = { en = "Start the Catch Up Experience", da = "Start indhentningsoplevelsen", by = "claude-haiku-5-5" }
-L.RPE_EXPERIENCE_PLAY_TOOLTIP = { en = "Journey through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear.", da = "Rejs gennem Arathi-højlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr.", by = "madsvcarlsen" }
+L.RPE_EXPERIENCE_PLAY_TOOLTIP = { en = "Journey through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear.", da = "Rejs gennem Arathihøjlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr.", by = "madsvcarlsen" }
 L.CATALOG_SHOP_PRODUCT_OWNED = { en = "Owned", da = "Ejet", by = "claude-haiku-5-5" }
 L.CATALOG_SHOP_TYPE_SERVICE = { en = "Service", da = "Tjeneste", by = "claude-haiku-5-5" }
 L.MOVE_PAD_LOCKED = { en = "Lock Window", da = "Lås Vindue", by = "claude-haiku-5-5" }
@@ -24005,7 +24005,7 @@ L.CATALOG_SHOP_WOW_FLAVOR_CLASSIC = { en = "%s Classic", da = "%s Classic", by =
 L.HOUSING_DECOR_STORAGE_ITEM_DESTROY = { en = "Destroy", da = "Ødelæg", by = "claude-haiku-5-5" }
 L.RPE_TITLE = { en = "Catch Up Experience", da = "Indhentningsoplevelse", by = "claude-haiku-5-5" }
 L.RPE_START_EXPERIENCE = { en = "Start", da = "Start", by = "claude-haiku-5-5" }
-L.RPE_TUTORIAL_TEXT = { en = "Need some help getting caught up in Azeroth?|n|nJourney through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear for your character.|n|nYou can leave the catch up experience at any point.", da = "Har du brug for hjælp til at komme ajour i Azeroth?|n|nRejs gennem Arathi-højlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr til din karakter.|n|nDu kan forlade indhentningsoplevelsen når som helst.", by = "madsvcarlsen" }
+L.RPE_TUTORIAL_TEXT = { en = "Need some help getting caught up in Azeroth?|n|nJourney through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear for your character.|n|nYou can leave the catch up experience at any point.", da = "Har du brug for hjælp til at komme ajour i Azeroth?|n|nRejs gennem Arathihøjlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr til din karakter.|n|nDu kan forlade indhentningsoplevelsen når som helst.", by = "madsvcarlsen" }
 L.EJ_TUTORIALS = { en = "Tutorials", da = "Vejledninger", by = "claude-haiku-5-5" }
 L.HOUSING_DECOR_STORAGE_ITEM_CANNOT_DESTROY = { en = "This Decor cannot be destroyed and does not count towards your House Chest limit", da = "Denne dekoration kan ikke ødelægges og tæller ikke med i grænsen for husets kiste", by = "claude-haiku-5-5" }
 L.HOUSING_DECOR_STORAGE_ITEM_CONFIRM_DESTROY = { en = "Are you sure you want to destroy %s?|n|nThis cannot be undone.|n|nType \"%s\" to confirm.", da = "Er du sikker på, at du vil ødelægge %s?|n|nDette kan ikke fortrydes.|n|nSkriv \"%s\" for at bekræfte.", by = "claude-haiku-5-5" }

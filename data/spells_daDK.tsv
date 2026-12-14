@@ -3866,11 +3866,11 @@ text	Increases mount speed by {1}%.	Øger ridefarten med {1}%.	unknown
 text	Increases movement speed by {1}% and restores {2} health every {3}.	Øger bevægelsesfarten med {1}% og gendanner {2} liv hvert {3}.	unknown
 text	Increases movement speed by {1}% in Duskwood.	Øger bevægelsesfarten med {1}% i Skumringsskoven.	unknown
 text	Increases movement speed by {1}% in Dustwallow Marsh and Swamp of Sorrows.	Øger bevægelsesfarten med {1}% i Støvsølesumpen og Sorgernes Sump.	madsvcarlsen
-text	Increases movement speed by {1}% in Mount Hyjal.	Øger bevægelsesfarten med {1}% i Hyjal-bjerget.	madsvcarlsen
-text	Increases movement speed by {1}% in Silverpine Forest and Hillsbrad Foothills.	Øger bevægelsesfarten med {1}% i Sølvfyrskoven og Bakkebred-forbjergene.	unknown
+text	Increases movement speed by {1}% in Mount Hyjal.	Øger bevægelsesfarten med {1}% i Hyjalbjerget.	madsvcarlsen
+text	Increases movement speed by {1}% in Silverpine Forest and Hillsbrad Foothills.	Øger bevægelsesfarten med {1}% i Sølvfyrskoven og Bakkebredforbjergene.	madsvcarlsen
 text	Increases movement speed by {1}% in Stranglethorn Vale and Riverglades.	Øger bevægelsesfarten med {1}% i Kvæletornsdalen og Flodlysningerne.	madsvcarlsen
-text	Increases movement speed by {1}% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.	Øger bevægelsesfarten med {1}% i Barlandet, De Tusind Nåle, Ragermose-kraalen og Ragermose-bakkerne.	madsvcarlsen
-text	Increases movement speed by {1}% in Tirisfal Glades, Silverpine Forest, and Shadowfang Keep.	Øger bevægelsesfarten med {1}% i Tirisfal-lysningerne, Sølvfyrskoven og Skyggetandsborgen.	unknown
+text	Increases movement speed by {1}% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.	Øger bevægelsesfarten med {1}% i Barlandet, De Tusind Nåle, Ragermosekraalen og Ragermosebakkerne.	madsvcarlsen
+text	Increases movement speed by {1}% in Tirisfal Glades, Silverpine Forest, and Shadowfang Keep.	Øger bevægelsesfarten med {1}% i Tirisfallysningerne, Sølvfyrskoven og Skyggetandsborgen.	madsvcarlsen
 text	Increases movement speed while mounted by {1}% in Winterspring.	Øger bevægelsesfarten, mens du rider, med {1}% i Vinterkilden.	unknown
 text	Increases movement speed while mounted by {1}%. This effect does not stack with similar effects.	Øger bevægelsesfarten, mens du rider, med {1}%. Denne effekt kan ikke stables med lignende effekter.	unknown
 text	Increases ranged attack speed by {1}%.	Øger angrebstempoet med skydevåben med {1}%.	unknown
@@ -3979,7 +3979,7 @@ text	Minor increase to running and swimming speed. Does not stack with similar e
 text	Misses with Rumination have a {1}% chance to strike again.	Når Rumination ikke rammer, er der {1}% chance for, at den slår igen.	unknown
 text	Movement can generate Static Electricity.	Bevægelse kan skabe Statisk Elektricitet.	unknown
 text	Movement speed Increased by {1}%.	Bevægelsesfart Øget med {1}%.	unknown
-text	Movement speed increased by {1}% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines.	Bevægelsesfart øget med {1}% i Elwynn-skoven, Vesterfald, Rødkamsbjergene og Dødeminerne.	madsvcarlsen
+text	Movement speed increased by {1}% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines.	Bevægelsesfart øget med {1}% i Elwynnskoven, Vesterfald, Rødkamsbjergene og Dødeminerne.	madsvcarlsen
 text	Movement speed increased by {1}% in Forest and Grassland areas.	Bevægelsesfart øget med {1}% i Skov- og Græslandsområder.	unknown
 text	Movement speed increased by {1}% in Snowy areas.	Bevægelsesfart øget med {1}% i Snedækkede områder.	unknown
 text	Nearby Gahz'ridian appears on the minimap.	Gahz'ridian i nærheden vises på minikortet.	unknown
@@ -4048,7 +4048,7 @@ text	Restores {1} Health per 5 sec in Swamp areas.	Gendanner {1} Liv pr. 5 sek i
 text	Restores {1} Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every {2} sec.	Gendanner {1} Liv, når du dræber en Drageæt, der giver erfaring. Denne effekt kan ikke ske mere end én gang hvert {2}. sek.	unknown
 text	Restores {1} Mana per 5 sec in Forest and Grassland areas.	Gendanner {1} Mana pr. 5 sek i Skov- og Græslandsområder.	unknown
 text	Restores {1} Mana per 5 sec in Haunted areas.\n\n	Gendanner {1} Mana pr. 5 sek i Hjemsøgte områder.\n\n	unknown
-text	Restores {1} Mana per 5 sec in Wasteland areas.	Gendanner {1} Mana pr. 5 sek i Ødemarksområder.	unknown
+text	Restores {1} Mana per 5 sec in Wasteland areas.	Gendanner {1} Mana pr. 5 sek i Ødelandsområder.	madsvcarlsen
 text	Restores {1} Mana per 5 sec. Restores an additional {2} Mana per 5 sec in Forest and Grassland areas.	Gendanner {1} Mana pr. 5 sek. Gendanner yderligere {2} Mana pr. 5 sek i Skov- og Græslandsområder.	unknown
 text	Restores {1} Mana when you kill a Dragonkin that gives experience. This effect cannot occur more than once every {2} sec.	Gendanner {1} Mana, når du dræber en Drageæt, der giver erfaring. Denne effekt kan ikke ske mere end én gang hvert {2}. sek.	unknown
 text	Restores {1} health and mana when you kill a target that gives experience or honor. This effect cannot occur more than once every 10 seconds.	Gendanner {1} liv og mana, når du dræber et mål, der giver erfaring eller ære. Denne effekt kan ikke ske mere end én gang hvert 10. sekund.	unknown
@@ -4154,7 +4154,7 @@ text	Your Lacerate ticks energize you for {1} rage.	Hvert tik af din Flæng give
 text	Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a {1}% reduced chance.	Din Lynbolt kan nu også udløse talentet Malstrømsvåben, men med {1}% lavere chance.	unknown
 text	Your Regrowth spell energizes you for {1} mana when it heals a target.	Din Genvækst giver dig {1} mana, når den helbreder et mål.	unknown
 text	Your Stormstrike spell causes you to gain {1} attack power for {2}. (More effective with a two-handed weapon).	Dit Stormslag giver dig {1} angrebskraft i {2}. (Mere effektivt med et tohåndsvåben).	unknown
-text	Your Well Fed buffs metabolize {1}% slower. This effect is increased by an additional {2}% in Wasteland areas.	Dine Velnæret-effekter forbrændes {1}% langsommere. Denne effekt øges med yderligere {2}% i Ødemarksområder.	unknown
+text	Your Well Fed buffs metabolize {1}% slower. This effect is increased by an additional {2}% in Wasteland areas.	Dine Velnæret-effekter forbrændes {1}% langsommere. Denne effekt øges med yderligere {2}% i Ødelandsområder.	madsvcarlsen
 text	Your attacks have a chance to Wax, dealing {1} Arcane damage or Wane, granting {2} Strength for {3}.	Dine angreb har en chance for at Tiltage og gøre {1} Arkanskade eller Aftage og give {2} Styrke i {3}.	unknown
 text	Your casts of $?s2060[Greater Heal]?s5185[Healing Touch]?s331[Healing Wave]?s635[Holy Light][Greater Heal, Healing Touch, Healing Wave, or Holy Light] in combat grant up to {1} increased healing and up to {2} increased damage for {3}.	Dine kast af $?s2060[Kraftig Helbredelse]?s5185[Helbredende Berøring]?s331[Helbredende Bølge]?s635[Helligt Lys][Kraftig Helbredelse, Helbredende Berøring, Helbredende Bølge eller Helligt Lys] i kamp giver op til {1} øget helbredelse og op til {2} øget skade i {3}.	madsvcarlsen
 text	Your damaging Judgements deal {1} additional damage.	Dine skadende Domme gør {1} ekstra skade.	unknown
@@ -4180,7 +4180,7 @@ text	{1}% chance on successful spellcast to allow {2}% of your Mana regeneration
 text	{1}% chance on successful spellcast to increase your Spirit by {2} for {3}.	{1}% chance ved vellykket trolddomskast for at øge din Ånd med {2} i {3}.	unknown
 text	{1}% chance to deal {2} Fire damage to all nearby enemies when you are struck by a melee attack.	{1}% chance for at gøre {2} Ildskade på alle fjender i nærheden, når du rammes af et nærkampsangreb.	unknown
 text	{1}% chance when struck in combat to gain {2} mana per 5 sec for {3}.	{1}% chance for at få {2} mana pr. 5 sek i {3}, når du rammes i kamp.	unknown
-text	{1}% chance when struck in melee to gain a holy shield, absorbing {2} damage for {3}. This chance is doubled in Wasteland and Haunted areas.	{1}% chance for at få et helligt skjold, der opsuger {2} skade i {3}, når du rammes i nærkamp. Chancen fordobles i Ødemarks- og Hjemsøgte områder.	unknown
+text	{1}% chance when struck in melee to gain a holy shield, absorbing {2} damage for {3}. This chance is doubled in Wasteland and Haunted areas.	{1}% chance for at få et helligt skjold, der opsuger {2} skade i {3}, når du rammes i nærkamp. Chancen fordobles i Ødelands- og Hjemsøgte områder.	madsvcarlsen
 text	A Small Seaforium charge which is enough to blast open some doors.	En lille Seaforium-ladning, der er nok til at sprænge visse døre op.	unknown
 text	A burst of energy fills the caster, increasing {1} damage by {2} and armor by {3} for {4}.	En energibølge fylder besværgeren og øger dennes skade med {2} og rustning med {3} i {4}.	unknown
 text	A crystal shield surrounds the friendly target, doing {1} damage to anyone who hits {2}.  Lasts {3}.	Et krystalskjold omgiver det venlige mål og gør {1} skade på enhver, der rammer det.  Varer {3}.	unknown
@@ -4211,7 +4211,7 @@ text	Absorbs {1} nature damage and cures the user of up to {2} poisons.  Lasts {
 text	Absorbs {1} nature damage.  Lasts {2}.	Opsuger {1} naturskade.  Varer {2}.	unknown
 text	Absorbs {1} physical damage.  Lasts {2}.	Opsuger {1} fysisk skade.  Varer {2}.	unknown
 text	Activate a Goaz Warder.	Aktivér en Goaz Warder.	unknown
-text	Activate within Blackwing Lair or Blackrock Mountain to disguise yourself as a Blackwing Technician. 	Aktivér i Sortvingeredet eller Sortklippe-bjerget for at forklæde dig som en Blackwing Technician. 	madsvcarlsen
+text	Activate within Blackwing Lair or Blackrock Mountain to disguise yourself as a Blackwing Technician. 	Aktivér i Sortvingeredet eller Sortklippebjerget for at forklæde dig som en Blackwing Technician. 	madsvcarlsen
 text	Activates Trelane's tower defenses.	Aktiverer Trelanes tårnforsvar.	unknown
 text	Activates your Arcanite Dragonling to fight for you for {1}.	Aktiverer din Arcanite Dragonling, så den kæmper for dig i {1}.	unknown
 text	Activates your Mechanical Dragonling to fight for you for {1}.	Aktiverer din Mechanical Dragonling, så den kæmper for dig i {1}.	unknown
@@ -4819,7 +4819,7 @@ text	Descend into madness, increasing spell damage by {1}% as well as increasing
 text	Detaches the twin blades, forming two separate warglaives.	Skiller tvillingeklingerne ad, så de danner to separate krigsglaiver.	unknown
 text	Detonates NG-5 Charge (Blue) after it's been set.	Detonerer NG-5 Charge (Blue), når den er sat.	unknown
 text	Detonates NG-5 Charge (Red) after it's been set.	Detonerer NG-5 Charge (Red), når den er sat.	unknown
-text	Dig up a grave. Usable at Raven Hill Cemetery and Scarlet Monastery Graveyard.	Graver en grav op. Kan bruges på Ravnehøj-kirkegården og Skarlagen-klosteret Graveyard.	unknown
+text	Dig up a grave. Usable at Raven Hill Cemetery and Scarlet Monastery Graveyard.	Graver en grav op. Kan bruges på Ravnehøjkirkegården og Skarlagenklosteret Graveyard.	madsvcarlsen
 text	Dig up treasure at the marked location	Graver skatten op på det markerede sted	unknown
 text	Dig up treasure.	Graver skatten op.	unknown
 text	Digs up silithid eggs.	Graver silithidæg op.	unknown
@@ -4834,7 +4834,7 @@ text	Diseases target for {1} Nature damage every {2} sec for {3}. Deals {4} time
 text	Disguise yourself as a Dalaran Wizard.	Forklæder dig som en Dalaran Wizard.	unknown
 text	Disguise yourself as a Dark Iron Dwarf.	Forklæder dig som en Mørkjern Dwarf.	unknown
 text	Disguise yourself as a Defias Footpad.	Forklæder dig som en Defias Footpad.	unknown
-text	Disguise yourself as a Defias operative from Alcaz Island for {1}.	Forklæder dig som en Defias-agent fra Alcaz-øen i {1}.	unknown
+text	Disguise yourself as a Defias operative from Alcaz Island for {1}.	Forklæder dig som en Defias-agent fra Alcazøen i {1}.	madsvcarlsen
 text	Disguise yourself as a South Seas Pirate.	Forklæder dig som en Sydhavene Pirate.	unknown
 text	Disguise yourself as a Stonesplinter Trogg.	Forklæder dig som en Stensplinter Trogg.	unknown
 text	Disguise yourself as a Syndicate Highwayman.	Forklæder dig som en Syndikatet Highwayman.	unknown
@@ -4857,7 +4857,7 @@ text	Dispels all Immobilizing, Slowing and Stun effects.	Fordriver alle Fasthold
 text	Display a sign you have collected for a profession you have learned for {1}.	Viser et skilt, du har samlet for et håndværk, du har lært, i {1}.	unknown
 text	Does {1} fire damage to any enemies within a {2} yard radius around the caster every 3 seconds for {3}	Gør {1} ildskade på alle fjender inden for en radius af {2} meter omkring besværgeren hvert 3. sekund i {3}	unknown
 text	Don a bush, for whatever reason you may have.	Ifører dig en busk, uanset hvilken grund du måtte have.	unknown
-text	Don the insignia of the Scarlet Crusade.  While wearing {1} pieces of the crafted Scarlet Military set or the Tabard of the Scarlet Enclave, your disguise will fool many crusaders in New Avalon.	Ifører dig Skarlagenkorstogets insignier.  Når du bærer {1} dele af det fremstillede Skarlagen Military-sæt eller Tabard of the Skarlagen-enklaven, narrer din forklædning mange korsfarere i Ny Avalon.	unknown
+text	Don the insignia of the Scarlet Crusade.  While wearing {1} pieces of the crafted Scarlet Military set or the Tabard of the Scarlet Enclave, your disguise will fool many crusaders in New Avalon.	Ifører dig Skarlagenkorstogets insignier.  Når du bærer {1} dele af det fremstillede Skarlagen Military-sæt eller Tabard of the Skarlagenenklaven, narrer din forklædning mange korsfarere i Ny Avalon.	madsvcarlsen
 text	Don't eat me.	Spis mig ikke.	unknown
 text	Douses the flames off the braziers found within Jaedenar and dispels their protective magic.	Slukker flammerne i fyrfadene i Jaedenar og fordriver deres beskyttende magi.	unknown
 text	Dowses a rune of the Firelords.	Slukker en af Ildherrernes runer.	unknown
@@ -4871,7 +4871,7 @@ text	Drink Me.	Drik mig.	unknown
 text	Drink in the Tanaris Graveyard.	Drikkes på Tanaris Graveyard.	unknown
 text	Drink me.  I'm delicious!	Drik mig.  Jeg er lækker!	unknown
 text	Drink me. I'm delicious!	Drik mig. Jeg er lækker!	unknown
-text	Drink the Dreamjuice to enter a state of waking sleep, allowing you to see hidden enemies. Only usable in Thorium Point.	Dreamjuice drikkes for at komme i en tilstand af vågen søvn, så du kan se skjulte fjender. Kan kun bruges i Thorium-odden.	unknown
+text	Drink the Dreamjuice to enter a state of waking sleep, allowing you to see hidden enemies. Only usable in Thorium Point.	Dreamjuice drikkes for at komme i en tilstand af vågen søvn, så du kan se skjulte fjender. Kan kun bruges i Thoriumodden.	madsvcarlsen
 text	Drink to gain {1} Agility and Intellect. Lasts for {2}.	Drikkes for at få {1} Adræthed og Intelligens. Varer {2}.	unknown
 text	Drink to gain {1} Maximum Health and {2} Armor. Lasts for {3}.	Drikkes for at få {1} Maksimalt Liv og {2} Rustning. Varer {3}.	unknown
 text	Drink to improve your spatial awareness which allows you to see hidden Mining and Herbalism gathering nodes for {1}.\n\nThis effect persists through death.	Drikkes for at skærpe din rumsans, så du kan se skjulte forekomster til Minedrift og Urtebrug i {1}.\n\nEffekten består efter død.	unknown
@@ -4902,7 +4902,7 @@ text	Emits a short blast of sound that can only be heard by animals, beasts, and
 text	Empowers Kel'Thuzad and his lieutenants with necromantic energy, granting them increased health and damage. Empowered foes will yield additional rewards upon defeat.\n\nThis effect stacks and lasts for an entire week.	Styrker Kel'Thuzad og hans løjtnanter med nekromantisk energi, så de får mere liv og skade. Styrkede fjender giver ekstra belønninger, når de besejres.\n\nEffekten stables og varer en hel uge.	unknown
 text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell does not affect temporary pets or Subjugated Demons.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker ikke midlertidige kæledyr eller Undertvungne Dæmoner.	unknown
 text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell will only affect an Imp, Succubus, Incubus, Voidwalker, or Felhunter.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker kun en Smådjævel, Sukkubus, Inkubus, Tomrumsvandrer eller Fæljæger.	unknown
-text	Empty the contents of the leather-bound flask into the shallows of the pool of water inside Deadwood Den.	Tømmer indholdet af den læderindbundne flaske i det lave vand i bassinet inde i Dødtræ-hulen.	unknown
+text	Empty the contents of the leather-bound flask into the shallows of the pool of water inside Deadwood Den.	Tømmer indholdet af den læderindbundne flaske i det lave vand i bassinet inde i Dødtræhulen.	madsvcarlsen
 text	Empty to create a Charm Pouch.	Tømmes for at lave en Charm Pouch.	unknown
 text	Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.	Fortryller et stykke brystrustning, så det har 2% chance pr. træffer for at give dig et skjold, der opsuger 10 skade. Kan ikke ske mere end én gang hvert 5. sek.	unknown
 text	Enchant a piece of chest armor so it has a 25% chance per hit of giving you 50 points of damage absorption. Cannot occur more often than once every 5 sec.	Fortryller et stykke brystrustning, så det har 25% chance pr. træffer for at give dig et skjold, der opsuger 50 skade. Kan ikke ske mere end én gang hvert 5. sek.	unknown
@@ -4943,10 +4943,10 @@ text	Fill the Etched Phial at the Ashenvale moonwell.	Fylder Etched Flakon ved m
 text	Fill the Jade Phial at the Starbreeze moonwell.	Fylder Jade Flakon ved månebrønden i Stjernebrise.	madsvcarlsen
 text	Fill the Tourmaline Phial at the Pools of Arlithrien moonwell.	Fylder Tourmaline Flakon ved månebrønden i Arlithriens Pøle.	madsvcarlsen
 text	Fill the Untapped Dowsing Widget at the Sandsorrow Watch water hole.	Fylder Untapped Dowsing Widget ved vandhullet ved Sandsorgvagt.	unknown
-text	Fill with lava from the top of Fire Plume RIdge in Un'Goro and two Thorium Bars to create an Unfinished Skeleton Key.	Fyldes med lava fra toppen af Ildfjer-kammen i Un'Goro og to Thorium Bars for at lave en Unfinished Skeleton Key.	unknown
+text	Fill with lava from the top of Fire Plume RIdge in Un'Goro and two Thorium Bars to create an Unfinished Skeleton Key.	Fyldes med lava fra toppen af Ildfjerkammen i Un'Goro og to Thorium Bars for at lave en Unfinished Skeleton Key.	madsvcarlsen
 text	Fill with moonwell water to prepare the bowl to cleanse food placed in it.	Fyldes med månebrøndsvand for at gøre skålen klar til at rense mad, der lægges i den.	unknown
 text	Fill with water from the Auberdine moonwell.	Fyldes med vand fra månebrønden i Auberdine.	unknown
-text	Fill with water from the snowmelt pond in front of Deadwood Den.	Fyldes med vand fra smeltevandsdammen foran Dødtræ-hulen.	unknown
+text	Fill with water from the snowmelt pond in front of Deadwood Den.	Fyldes med vand fra smeltevandsdammen foran Dødtræhulen.	madsvcarlsen
 text	Fills an Empty Cursed Ooze Jar with a sample of Cursed Ooze. WARNING! Will likely destroy the creature's body.	Fylder en Empty Cursed Ooze Jar med en prøve af Cursed Ooze. ADVARSEL! Ødelægger sandsynligvis væsnets krop.	unknown
 text	Fills an Empty Pure Sample Jar with a sample of pure ooze. WARNING! Will likely destroy the creature's body.	Fylder en Empty Pure Sample Jar med en prøve af rent slam. ADVARSEL! Ødelægger sandsynligvis væsnets krop.	unknown
 text	Fills an Empty Tainted Ooze Jar with a sample of Tainted Ooze. WARNING! Will likely destroy the creature's body.	Fylder en Empty Tainted Ooze Jar med en prøve af Tainted Ooze. ADVARSEL! Ødelægger sandsynligvis væsnets krop.	unknown
@@ -5039,7 +5039,7 @@ text	Helps gather termites from a termite mound in Eastern Plaguelands.	Hjælper
 text	Hexes yourself to be a bit harder to detect in Sunken Temple.	Behekser dig selv, så du er lidt sværere at opdage i Det Sunkne Tempel.	unknown
 text	Hold forth the Torch of Eternal Flame.	Holder Torch of Eternal Flame frem.	unknown
 text	Hold the scabbard and beckon the Veteran of the Third War to your side at a place from his memory.	Holder skeden og vinker Veteran of the Third War til din side et sted fra hans minder.	unknown
-text	Hold up the Enchanted Torch and attempt to dispel the darkness near Karazhan Crypts.	Løfter Enchanted Torch og forsøger at fordrive mørket nær Karazhan-krypterne.	unknown
+text	Hold up the Enchanted Torch and attempt to dispel the darkness near Karazhan Crypts.	Løfter Enchanted Torch og forsøger at fordrive mørket nær Karazhankrypterne.	madsvcarlsen
 text	Honor the archivists.	Ærer arkivarerne.	unknown
 text	Hurl spikes at the target, dealing {1} Physical damage and jumping to {2} additional nearby enemy. Each jump reduces the damage by {3}%.	Slynger pigge mod målet, der gør {1} Fysisk skade og springer til {2} ekstra fjende i nærheden. Hvert spring sænker skaden med {3}%.	unknown
 text	Hurls a fiery ball that causes {1} Fire damage and an additional {2} damage over {3}.	Slynger en brændende kugle, der gør {1} Ildskade og yderligere {2} skade over {3}.	unknown
@@ -5246,10 +5246,10 @@ text	Increases your Nature Damage by up to {1}.  Effect lasts for {2}.	Øger din
 text	Increases your Nature Resistance by {1}.  Effect lasts for {2}.	Øger din Naturmodstand med {1}.  Effekten varer {2}.	unknown
 text	Increases your Skinning skill by {1}. Cannot raise Skinning skill over {2}. You will learn Skinning if it is not already trained and you do not already know two other professions.\n	Øger din Pelsfangstfærdighed med {1}. Kan ikke hæve Pelsfangstfærdighed over {2}. Du lærer Pelsfangst, hvis du ikke allerede har lært det og ikke allerede kan to andre håndværk.\n	unknown
 text	Increases your Spell Hit chance by {1}% for {2}.	Øger din Træfsikkerhed med trolddomme med {1}% i {2}.	unknown
-text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Critical Strike Chance.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjal-bjerget, Hyjal-toppen og Barrow Deeps får du også {2}% chance for Kritisk Slag.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
-text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Haste.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjal-bjerget, Hyjal-toppen og Barrow Deeps får du også {2}% Hast.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
-text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Hit Chance.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjal-bjerget, Hyjal-toppen og Barrow Deeps får du også {2}% Træfsikkerhed.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
-text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% reduced chance to be dodged or parried.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjal-bjerget, Hyjal-toppen og Barrow Deeps får du også {2}% mindre chance for at blive undveget eller pareret.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
+text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Critical Strike Chance.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjalbjerget, Hyjaltoppen og Barrow Deeps får du også {2}% chance for Kritisk Slag.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
+text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Haste.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjalbjerget, Hyjaltoppen og Barrow Deeps får du også {2}% Hast.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
+text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Hit Chance.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjalbjerget, Hyjaltoppen og Barrow Deeps får du også {2}% Træfsikkerhed.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
+text	Increases your Stamina by {1}. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% reduced chance to be dodged or parried.\n\nLasts for {3}. You can only have the effect of one flask at a time. This effect persists through death.	Øger din Udholdenhed med {1}. I Hyjalbjerget, Hyjaltoppen og Barrow Deeps får du også {2}% mindre chance for at blive undveget eller pareret.\n\nVarer {3}. Du kan kun have effekten af én flaske ad gangen. Effekten består efter døden.	madsvcarlsen
 text	Increases your Strength by {1} for {2}.	Øger din Styrke med {1} i {2}.	unknown
 text	Increases your Strength by {1}.  Effect lasts for {2}.	Øger din Styrke med {1}.  Effekten varer {2}.	unknown
 text	Increases your armor by 1000 and defense skill by 20 for {1}. Every time you take melee or ranged damage, this bonus is reduced by 100 armor and 2 defense.	Øger din rustning med 1000 og forsvarsfærdighed med 20 i {1}. Hver gang du tager skade fra nærkamp eller skydevåben, sænkes denne bonus med 100 rustning og 2 forsvar.	unknown
@@ -5743,8 +5743,8 @@ text	Physical damage caused by the target is reduced by {1} for {2}.	Fysisk skad
 text	Pick a piece of candy from the bag.	Tager et stykke slik fra posen.	unknown
 text	Pierce yourself with the fang, increasing movement speed, attack speed, and cast speed by {1}% for {2}.	Stikker dig selv med hugtanden, så bevægelsesfart, angrebstempo og kastehastighed øges med {1}% i {2}.	unknown
 text	Place 7 Magic Knucklebones in the Charm Pouch to create a Knucklebone Pouch.	Lægger 7 Magic Knucklebones i Charm Pouch for at lave en Knucklebone Pouch.	unknown
-text	Place a Battle Standard with {1} health that increases the damage of all party members that stay within {2} yards of the Battle Standard by {3}%.  Lasts {4}. May only be used in Alterac Valley.	Opstiller et Battle Standard med {1} liv, der øger skaden for alle gruppemedlemmer, der bliver inden for {2} meter af Battle Standard, med {3}%.  Varer {4}. Kan kun bruges i Alterac-dalen.	unknown
-text	Place a Battle Standard with {1} health that increases the maximum damage of all party members that stay within {2} yards of the Battle Standard by {3}%.  Lasts {4}. May only be used in Alterac Valley.	Opstiller et Battle Standard med {1} liv, der øger den maksimale skade for alle gruppemedlemmer, der bliver inden for {2} meter af Battle Standard, med {3}%.  Varer {4}. Kan kun bruges i Alterac-dalen.	unknown
+text	Place a Battle Standard with {1} health that increases the damage of all party members that stay within {2} yards of the Battle Standard by {3}%.  Lasts {4}. May only be used in Alterac Valley.	Opstiller et Battle Standard med {1} liv, der øger skaden for alle gruppemedlemmer, der bliver inden for {2} meter af Battle Standard, med {3}%.  Varer {4}. Kan kun bruges i Alterakdalen.	madsvcarlsen
+text	Place a Battle Standard with {1} health that increases the maximum damage of all party members that stay within {2} yards of the Battle Standard by {3}%.  Lasts {4}. May only be used in Alterac Valley.	Opstiller et Battle Standard med {1} liv, der øger den maksimale skade for alle gruppemedlemmer, der bliver inden for {2} meter af Battle Standard, med {3}%.  Varer {4}. Kan kun bruges i Alterakdalen.	madsvcarlsen
 text	Place a Battle Standard with {1} health that increases the maximum health of all party members that stay within {2} yards of the Battle Standard by {3}%.  Lasts {4}. The Battle Standard may only be used in PvP Battlegrounds.	Opstiller et Battle Standard med {1} liv, der øger det maksimale liv for alle gruppemedlemmer, der bliver inden for {2} meter af Battle Standard, med {3}%.  Varer {4}. Battle Standard kan kun bruges på PvP-slagmarker.	unknown
 text	Place a Compact Critter Carrier for {1} that allows Hunters in your group to access their stabled pets.	Opstiller en Compact Critter Carrier i {1}, som giver Jægere i din gruppe adgang til deres opstaldede kæledyr.	unknown
 text	Place a Traveler's Sign that lasts for 1 min. A message can be written on the sign, causing it to last for 1 hour and making it visible to other players.	Opstiller et Traveler's Sign, der varer 1 min. Der kan skrives en besked på skiltet, så det varer 1 time og bliver synligt for andre spillere.	unknown
@@ -5765,7 +5765,7 @@ text	Place bait to attract the sea monster.	Lægger madding ud for at lokke havu
 text	Place beside Suspicious Collection Equipment.	Placeres ved siden af Suspicious Collection Equipment.	unknown
 text	Place between the Dead Goliaths in the Valley of Bones.	Placeres mellem Dead Goliaths i Knoglernes Dal.	madsvcarlsen
 text	Place critter as bait.	Placerer smådyret som madding.	unknown
-text	Place in the Darrowshire Town Square.	Placeres på Darrow-herred Town Square.	unknown
+text	Place in the Darrowshire Town Square.	Placeres på Darrowherred Town Square.	madsvcarlsen
 text	Place in the Maraudine War Horn, and blow.	Lægges i Maraudine War Horn, og der blæses i det.	unknown
 text	Place in the Talon Den.	Placeres i Talon Den.	unknown
 text	Place in the Uldaman map room.	Placeres i kortrummet i Uldaman.	unknown
@@ -5956,7 +5956,7 @@ text	Restores {1} Health, increased by {2}% for each {3}% of your Health missing
 text	Restores {1} Mana every {2} sec for {3}. This effect is doubled in Mountainous areas.	Gendanner {1} Mana hvert {2}. sek i {3}. Effekten fordobles i Bjergområder.	unknown
 text	Restores {1} Mana over {2}.	Gendanner {1} Mana over {2}.	unknown
 text	Restores {1} Mana.	Gendanner {1} Mana.	unknown
-text	Restores {1} Mana. This effect is doubled in Wasteland and Haunted areas.	Gendanner {1} Mana. Effekten fordobles i Ødemarks- og Hjemsøgte områder.	unknown
+text	Restores {1} Mana. This effect is doubled in Wasteland and Haunted areas.	Gendanner {1} Mana. Effekten fordobles i Ødelands- og Hjemsøgte områder.	madsvcarlsen
 text	Restores {1} charges to a SAF-T or EZ-Thro brand device in your possession that does not involve explosions. It would be completely Unsafe with explosives.	Gendanner {1} anvendelser på en SAF-T- eller EZ-Thro-enhed i din besiddelse, der ikke involverer eksplosioner. Det ville være fuldstændig Usikkert med sprængstoffer.	unknown
 text	Restores {1} health and mana over {2}.	Gendanner {1} liv og mana over {2}.	unknown
 text	Restores {1} health and mana.	Gendanner {1} liv og mana.	unknown
@@ -6034,11 +6034,11 @@ text	Right click on the Staff of Command when you are near Shadowsilk Poachers t
 text	Right click to recite the words on the scroll.	Højreklik for at fremsige ordene på skriftrullen.	unknown
 text	Right click to test its sturdiness.	Højreklik for at teste, hvor solid den er.	unknown
 text	Right-click to dig for Gordunni Cobalt.	Højreklik for at grave efter Gordunni Cobalt.	unknown
-text	Right-click to fill Tharian's Vial at a source of Untainted Water on Mount Hyjal.	Højreklik for at fylde Tharian's Vial ved en kilde med Untainted Water på Hyjal-bjerget.	madsvcarlsen
+text	Right-click to fill Tharian's Vial at a source of Untainted Water on Mount Hyjal.	Højreklik for at fylde Tharian's Vial ved en kilde med Untainted Water på Hyjalbjerget.	madsvcarlsen
 text	Right-click to fill the Crystal Phial at the Shadowglen moonwell.	Højreklik for at fylde Crystal Flakon ved månebrønden i Skyggedal.	madsvcarlsen
 text	Ring to call Shay back to you.	Ringer for at kalde Shay tilbage til dig.	unknown
 text	Rips the dimensional walls asunder and transports you to Everlook in Winterspring.   There are technical problems that sometimes occur, but that's what Goblin Engineering is all about!	River de dimensionelle vægge itu og transporterer dig til Evigvagt i Vinterkilden.   Der opstår af og til tekniske problemer, men det er netop det, Goblin Engineering handler om!	unknown
-text	Rips the dimensional walls asunder and transports you to Kaylaena's Workshop on Mount Hyjal. Technical problems have a high chance to occur with this mad combination of goblin and gnomish engineering.	River de dimensionelle vægge itu og transporterer dig til Kaylæna's Workshop på Hyjal-bjerget. Der er stor chance for tekniske problemer med denne vanvittige blanding af goblin- og gnomingeniørkunst.	madsvcarlsen
+text	Rips the dimensional walls asunder and transports you to Kaylaena's Workshop on Mount Hyjal. Technical problems have a high chance to occur with this mad combination of goblin and gnomish engineering.	River de dimensionelle vægge itu og transporterer dig til Kaylæna's Workshop på Hyjalbjerget. Der er stor chance for tekniske problemer med denne vanvittige blanding af goblin- og gnomingeniørkunst.	madsvcarlsen
 text	Safely transport yourself to Gadgetzan in Tanaris!    Emphasis on Safe!   Yup, nothing bad could ever happen while using this device!	Transporterer dig sikkert til Gadgetzan i Tanaris!    Med vægt på Sikkert!   Jep, intet slemt kan nogensinde ske, når du bruger denne anordning!	unknown
 text	Salvage the wreckage of a shredder for spare parts.	Bjærger reservedele fra vraget af en shredder.	unknown
 text	Scoop up snow from South Gate Pass into the ceramic jar.	Øser sne fra Sydportpasset op i keramikkrukken.	unknown
@@ -6166,7 +6166,7 @@ text	Summon a screecher spirit from the corpse of a vale screecher.	Hidkalder en
 text	Summon a songflower that grants all your party or raid members {1}% increased chance for a melee, ranged, or spell critical and {2} increased attributes for {3}. Exclusive with similar world effects. Unaffected by Chronoboons.	Hidkalder en sangblomst, der giver alle dine gruppe- eller togtmedlemmer {1}% større chance for kritisk slag i nærkamp, med skydevåben eller med trolddomme og {2} ekstra til attributter i {3}. Kan ikke kombineres med lignende verdenseffekter. Påvirkes ikke af Chronoboons.	unknown
 text	Summon a torrential downpour of enchanted water to extinguish Woodwyrd.	Hidkalder et voldsomt skybrud af fortryllet vand, der slukker Skovurd.	madsvcarlsen
 text	Summon and control your steam tonk.	Hidkalder og styrer din damptonk.	unknown
-text	Summon the Spirit of Agamaggan. May only be used at the top of the Spiral of Thorns in Razorfen Downs, after defeating all nearby enemies.	Hidkalder Spirit of Agamaggan. Kan kun bruges på toppen af Tornenes Spiral i Ragermose-bakkerne, efter at alle fjender i nærheden er besejret.	unknown
+text	Summon the Spirit of Agamaggan. May only be used at the top of the Spiral of Thorns in Razorfen Downs, after defeating all nearby enemies.	Hidkalder Spirit of Agamaggan. Kan kun bruges på toppen af Tornenes Spiral i Ragermosebakkerne, efter at alle fjender i nærheden er besejret.	madsvcarlsen
 text	Summon the remains of Jarien and Sothos.	Hidkalder resterne af Jarien og Sothos.	unknown
 text	Summon the spirit of Isalien.	Hidkalder Isaliens ånd.	unknown
 text	Summon the spirit of Kormok.	Hidkalder Kormoks ånd.	unknown
@@ -6204,7 +6204,7 @@ text	Summons an enchanted lute that allows you and others sitting nearby to gain
 text	Summons an enchanted lute that allows you and others sitting nearby to gain $?{1}<10[28]?{2}<20[71]?{3}<30[114]?{4}<40[163]?{5}<50[211]?{6}<60[260][{7} ] Armor$?{8}<10[]?{9}<30[ and ][, ]$?{10}>59[{11}]?{12}>49[12]?{13}>39[9]?{14}>29[7]?{15}>19[4]?{16}>9[2][] increase to all stats$?{17}>59[, and {18}]?{19}>49[, and 16]?{20}>39[, and 12]?{21}>29[, and 6][], mutually exclusive with Mark of the Wild.\n\nRequires a Campfire nearby. All camping features share a cooldown of {22}.	Hidkalder en fortryllet lut, der lader dig og andre, der sidder i nærheden, få $?{1}<10[28]?{2}<20[71]?{3}<30[114]?{4}<40[163]?{5}<50[211]?{6}<60[260][{7} ] Rustning$?{8}<10[]?{9}<30[ og ][, ]$?{10}>59[{11}]?{12}>49[12]?{13}>39[9]?{14}>29[7]?{15}>19[4]?{16}>9[2][] til alle attributter$?{17}>59[ og {18}]?{19}>49[ og 16]?{20}>39[ og 12]?{21}>29[ og 6][]. Kan ikke kombineres med Vildmarkens Mærke.\n\nKræver et Lejrbål i nærheden. Alle lejrfunktioner deler en nedkøling på {22}.	unknown
 text	Summons an enchanted lute that allows you and others sitting nearby to gain $?{1}<10[28]?{2}<20[71]?{3}<30[114]?{4}<40[163]?{5}<50[211]?{6}<60[260][{7} ] Armor$?{8}<10[]?{9}<30[ and ][, ]$?{10}>59[{11}]?{12}>49[12]?{13}>39[9]?{14}>29[7]?{15}>19[4]?{16}>9[2][]$?{17}>59[, and {18}]?{19}>49[, and 16]?{20}>39[, and 12]?{21}>29[, and 6][] increase to all resistances, mutually exclusive with Mark of the Wild.\n\nRequires a Campfire nearby. All camping features share a cooldown of {22}.	Hidkalder en fortryllet lut, der lader dig og andre, der sidder i nærheden, få $?{1}<10[28]?{2}<20[71]?{3}<30[114]?{4}<40[163]?{5}<50[211]?{6}<60[260][{7} ] Rustning$?{8}<10[]?{9}<30[ og ][, ]$?{10}>59[{11}]?{12}>49[12]?{13}>39[9]?{14}>29[7]?{15}>19[4]?{16}>9[2][]$?{17}>59[ og {18}]?{19}>49[ og 16]?{20}>39[ og 12]?{21}>29[ og 6][] til al modstand. Kan ikke kombineres med Vildmarkens Mærke.\n\nKræver et Lejrbål i nærheden. Alle lejrfunktioner deler en nedkøling på {22}.	unknown
 text	Summons an enchanted lute that allows you and others sitting nearby to gain $?{1}<10[28]?{2}<20[71]?{3}<30[114]?{4}<40[163]?{5}<50[211]?{6}<60[260][{7} ] Armor$?{8}<10[]?{9}<30[ and ][, ]$?{10}>59[{11}]?{12}>49[12]?{13}>39[9]?{14}>29[7]?{15}>19[4]?{16}>9[2][]$?{17}>59[, and {18}]?{19}>49[, and 16]?{20}>39[, and 12]?{21}>29[, and 6][], mutually exclusive with Mark of the Wild.\n\nRequires a Campfire nearby. All camping features share a cooldown of {22}.	Hidkalder en fortryllet lut, der lader dig og andre, der sidder i nærheden, få $?{1}<10[28]?{2}<20[71]?{3}<30[114]?{4}<40[163]?{5}<50[211]?{6}<60[260][{7} ] Rustning$?{8}<10[]?{9}<30[ og ][, ]$?{10}>59[{11}]?{12}>49[12]?{13}>39[9]?{14}>29[7]?{15}>19[4]?{16}>9[2][]$?{17}>59[ og {18}]?{19}>49[ og 16]?{20}>39[ og 12]?{21}>29[ og 6][]. Kan ikke kombineres med Vildmarkens Mærke.\n\nKræver et Lejrbål i nærheden. Alle lejrfunktioner deler en nedkøling på {22}.	unknown
-text	Summons ancient spirits in the Irontree Woods.	Hidkalder ældgamle ånder i Jerntræ-skoven.	unknown
+text	Summons ancient spirits in the Irontree Woods.	Hidkalder ældgamle ånder i Jerntræskoven.	madsvcarlsen
 text	Summons the infernal spirit of Shahram.	Tilkalder Shahrams infernalske ånd.	unknown
 text	Summons your Venomhide Hatchling. May only be used in Un'Goro Crater, Tanaris, or Silithus.	Hidkalder din Gifthudsklækling. Kan kun bruges i Un'Goro-krateret, Tanaris eller Silithus.	madsvcarlsen
 text	Summons your own portable Windwell for {1}.	Hidkalder din egen bærbare Windwell i {1}.	unknown
@@ -6399,7 +6399,7 @@ text	These dangerous looking boots significantly increase your run speed for {1}
 text	This container needs to be filled with water from Stonewatch Falls in Redridge Mountains.	Denne beholder skal fyldes med vand fra Stenvagtvandfaldene i Rødkamsbjergene.	madsvcarlsen
 text	This container needs to be filled with water from the brackish lake near the southern Wetlands waterfall.	Denne beholder skal fyldes med vand fra den brakke sø ved vandfaldet i det sydlige Vådlandene.	unknown
 text	This container needs to be filled with water from the watering hole near Brine's hut in the Barrens.	Denne beholder skal fyldes med vand fra vandhullet ved Brines hytte i Barlandet.	madsvcarlsen
-text	This container needs to be filled with water from the well in Tarren Mill.	Denne beholder skal fyldes med vand fra brønden i Tarren-mølle.	unknown
+text	This container needs to be filled with water from the well in Tarren Mill.	Denne beholder skal fyldes med vand fra brønden i Tarrenmølle.	madsvcarlsen
 text	This container should be filled from the body of water around Astranaar.	Denne beholder bør fyldes fra vandet omkring Astranaar.	unknown
 text	This container should be filled with water from the Ruins of Stardust well.	Denne beholder bør fyldes med vand fra brønden ved Ruiner of Stardust.	unknown
 text	This container should be filled with water from the corrupt moon well in Jaedenar.	Denne beholder bør fyldes med vand fra den fordærvede månebrønd i Jaedenar.	unknown
@@ -6530,8 +6530,8 @@ text	Use at the Jintha'Alor Altar to create the Mallet of Zul'Farrak.	Bruges ved
 text	Use at the Shadra'Alor Altar to summon the spider god.	Bruges ved Shadra'Alor Altar for at hidkalde edderkoppeguden.	unknown
 text	Use at the base of the Mirror Lake waterfall.	Bruges ved foden af vandfaldet ved Spejlsøen.	unknown
 text	Use at the base of the Xavian waterfall.	Bruges ved foden af vandfaldet i Xavian.	unknown
-text	Use in Razorfen Kraul near buried tubers to summon a Snufflenose Gopher.	Bruges i Ragermose-kraalen nær nedgravede knolde for at hidkalde en Snøftenæse Jordegern.	madsvcarlsen
-text	Use in the Tomb of the Seven in Blackrock Depths.	Bruges i Tomb of the Seven i Sortklippe-dybene.	unknown
+text	Use in Razorfen Kraul near buried tubers to summon a Snufflenose Gopher.	Bruges i Ragermosekraalen nær nedgravede knolde for at hidkalde en Snøftenæse Jordegern.	madsvcarlsen
+text	Use in the Tomb of the Seven in Blackrock Depths.	Bruges i Tomb of the Seven i Sortklippedybene.	madsvcarlsen
 text	Use on Blade of Silverlaine to create a powerful weapon.	Bruges på Blade of Silverlaine for at skabe et mægtigt våben.	unknown
 text	Use on Grark when the time is right!	Bruges på Grark, når tiden er inde!	unknown
 text	Use on Hypnotic Blade to create a powerful weapon.	Bruges på Hypnotic Blade for at skabe et mægtigt våben.	unknown
@@ -6558,20 +6558,20 @@ text	Use the branch to call an Ancient of War to assist you in fighting Silithid
 text	Use the crystal to temporarily stun the Master of Vessels.	Brug krystallen til midlertidigt at lamme Master of Vessels.	unknown
 text	Use the device at a designated triangulation point to aid Fizzlefuse in his teleporter's calibration.	Brug apparatet ved et udpeget trianguleringspunkt for at hjælpe Fizzlefuse med kalibreringen af hans teleporter.	unknown
 text	Use the manual to call your Argent Squire for a training lesson in combat with the Silithid. Silithids killed in the squire's presence will increase your reputation with the Argent Dawn.	Brug manualen til at kalde din Argent Squire til en træningslektion i kamp mod Silithiderne. Silithider, der dræbes i væbnerens nærvær, øger dit omdømme hos Sølvdaggryet.	unknown
-text	Use this banner at the Arena in Blackrock Depths to challenge Theldren.	Brug dette banner i Arenaen i Sortklippe-dybene for at udfordre Theldren.	unknown
+text	Use this banner at the Arena in Blackrock Depths to challenge Theldren.	Brug dette banner i Arenaen i Sortklippedybene for at udfordre Theldren.	madsvcarlsen
 text	Use to disguise yourself as a member of the Black Dragonflight.	Bruges til at forklæde dig som medlem af Black Dragonflight.	unknown
 text	Use to disguise yourself as a member of the Scarlet Crusade.	Bruges til at forklæde dig som medlem af Skarlagenkorstoget.	unknown
 text	Use to fill the Egg of Hakkar.	Bruges til at fylde Egg of Hakkar.	unknown
 text	Use to free Spectral and Ghostly Citizens.	Bruges til at befri Spectral og Ghostly Citizens.	unknown
-text	Use to lull the vermin infesting the Deeprun Tram into a state of raptured bliss.	Bruges til at lulle utøjet i Dybbane-sporvognen ind i en tilstand af henrykt lykke.	unknown
+text	Use to lull the vermin infesting the Deeprun Tram into a state of raptured bliss.	Bruges til at lulle utøjet i Dybbanesporvognen ind i en tilstand af henrykt lykke.	madsvcarlsen
 text	Use to muzzle a Frostwolf. Return the muzzled animal to the Frostwolf Stable Master.	Bruges til at give en frostulv mundkurv på. Bring dyret med mundkurv tilbage til Frostulvestaldmesteren.	unknown
 text	Use to sketch a location on the Shapers Terrace map.	Bruges til at skitsere et sted på kortet over Shapers Terrace.	unknown
-text	Use to train an Alterac Ram. Return the tamed animal to the Stormpike Stable Master.	Bruges til at træne en Alterac Ram. Bring det tæmmede dyr tilbage til Stormtindestaldmesteren.	unknown
+text	Use to train an Alterac Ram. Return the tamed animal to the Stormpike Stable Master.	Bruges til at træne en Alterak Ram. Bring det tæmmede dyr tilbage til Stormtindestaldmesteren.	madsvcarlsen
 text	Use when near a Bloodaxe Worg Pup. Don't worry, it is G.E.T.A. approved.	Bruges nær en Blodøkse Varg Pup. Bare rolig, den er godkendt af G.E.T.A.	unknown
 text	Use within the Sanctum of the Fallen God.	Bruges i Den Faldne Guds Helligdom.	unknown
 text	Used on plagued water elementals in Eastern Plaguelands.	Bruges på pestramte vandelementarer i Østlige Pestlande.	unknown
-text	Used to capture a rabid thistle bear.	Bruges til at fange en rabiat tidselbjørn.	unknown
-text	Used to create rubbings of the runes in the Ruins of Eldarath.	Bruges til at tage aftryk af runerne i Eldarath-ruinerne.	unknown
+text	Used to capture a rabid thistle bear.	Bruges til at fange en gal tidselbjørn.	madsvcarlsen
+text	Used to create rubbings of the runes in the Ruins of Eldarath.	Bruges til at tage aftryk af runerne i Eldarathruinerne.	madsvcarlsen
 text	Used to open Tazan's satchel.	Bruges til at åbne Tazans taske.	unknown
 text	Venom Shot the target for {1} Nature damage.	Rammer målet med Giftskud for {1} Naturskade.	unknown
 text	Visit the Waterlords.	Besøger Vandherrerne.	unknown
@@ -6999,8 +6999,8 @@ name	Increased Bow	Øget Bue	claude-haiku-5-5
 name	Lesser Arcane Amalgamation	Ringe Arkanblanding	claude-haiku-5-5
 name	Lightning Strike	Lynslag	claude-haiku-5-5
 name	Upgrade Zigguraut	Opgrader Ziggurat	claude-haiku-5-5
-name	Alliance Alterac Valley	Alliancen: Alterac-dalen	claude-haiku-5-5
-name	Horde Alterac Valley	Horden: Alterac-dalen	claude-haiku-5-5
+name	Alliance Alterac Valley	Alliancen: Alterakdalen	madsvcarlsen
+name	Horde Alterac Valley	Horden: Alterakdalen	madsvcarlsen
 name	Poison Bolt Volley	Giftboltsalve	claude-haiku-5-5
 name	Create Heart Candy	Lav Sukkerhjerte	claude-haiku-5-5
 name	Totemic Power	Totemkraft	claude-haiku-5-5
@@ -7588,7 +7588,7 @@ text	The imp swings the shredder's blades in a circular motion, dealing damage a
 text	Sharp elements impede and damage neaby enemies.	Skarpe elementer hæmmer og skader fjender i nærheden.	claude-haiku-5-5
 text	Healing done by spells and effects increased by up to {1}.	Helbredelse gjort af trolddomme og effekter øges med op til {1}.	claude-haiku-5-5
 text	Blasts nearby enemies with thunder increasing the time between their attacks by {1}% for {2} and doing {3} damage to them.  Will affect up to {4} targets.	Rammer fjender i nærheden med torden, øger tiden mellem deres angreb med {1}% i {2} og gør {3} skade til dem. Påvirker op til {4} mål.	claude-haiku-5-5
-text	Pass through the druidic wards to enter Mount Hyjal.	Gå igennem de druidiske værn for at komme ind i Hyjal-bjerget.	claude-haiku-5-5
+text	Pass through the druidic wards to enter Mount Hyjal.	Gå igennem de druidiske værn for at komme ind i Hyjalbjerget.	madsvcarlsen
 text	Increases your casting speed by {1}%.	Øger dit kasttempo med {1}%.	claude-haiku-5-5
 text	Running away in fear.	Flygter i frygt.	claude-haiku-5-5
 text	Haste increased by {1}%.	Hast øget med {1}%.	claude-haiku-5-5
@@ -8119,7 +8119,7 @@ name	Vital Wound	Livsvigtigt Sår	claude-haiku-5-5
 name	Quickness	Hurtighed	claude-haiku-5-5
 name	Tendon Slice	Senesnit	claude-haiku-5-5
 name	Axe Finesse	Øksefinesse	claude-haiku-5-5
-name	Rabid Maw	Rabiat Gab	claude-haiku-5-5
+name	Rabid Maw	Galt Gab	madsvcarlsen
 name	Mace Finesse	Køllefinesse	claude-haiku-5-5
 name	2H Axe Finesse	2H-Øksefinesse	claude-haiku-5-5
 name	2H Mace Finesse	2H-Køllefinesse	claude-haiku-5-5
@@ -8794,7 +8794,7 @@ name	Tools of the Nathrezim	Nathrezimernes Værktøj	claude-haiku-5-5
 name	Spire of Sacrifice	Ofrets Tårn	claude-haiku-5-5
 name	Fealty	Troskab	claude-haiku-5-5
 name	Rose's Thorn	Rosens Torn	claude-haiku-5-5
-name	Portal Effect: Scarlet Enclave	Portaleffekt: Skarlagen-enklaven	claude-haiku-5-5
+name	Portal Effect: Scarlet Enclave	Portaleffekt: Skarlagenenklaven	madsvcarlsen
 name	Holy Radiance	Hellig Glans	claude-haiku-5-5
 name	Fire Torrent	Ildstrøm	claude-haiku-5-5
 name	Poultry Precision Scope	Præcisionssigte til Fjerkræ	claude-haiku-5-5
@@ -9772,7 +9772,7 @@ name	Beasts Deck	Bæstkortstok	claude-haiku-5-5
 name	Warlord Deck	Krigsherrekortstok	claude-haiku-5-5
 name	Elementals Deck	Elementarkortstok	claude-haiku-5-5
 name	Portals Deck	Portalkortstok	claude-haiku-5-5
-name	Alterac Spring Water	Alterac-kildevand	claude-haiku-5-5
+name	Alterac Spring Water	Alterak-kildevand	madsvcarlsen
 name	Untamed Fury	Utæmmet Furie	claude-haiku-5-5
 name	Blessing of the Black Book	Den Sorte Bogs Velsignelse	claude-haiku-5-5
 name	Arcane Infused	Gennemsyret af Arkan	claude-haiku-5-5
@@ -10350,7 +10350,7 @@ name	Magnificent Trollshine	Prægtig Troldeglans	madsvcarlsen
 name	Horn of the Dawn	Daggryets Horn	claude-haiku-5-5
 name	Songflower Lullaby	Sangblomstvuggevise	claude-haiku-5-5
 name	Blessing of Neptulon	Neptulons Velsignelse	claude-haiku-5-5
-name	Might of Blackrock	Sortklippe-bjergets Vælde	madsvcarlsen
+name	Might of Blackrock	Sortklippebjergets Vælde	madsvcarlsen
 name	Dark Fortune of Damage	Skadens Mørke Skæbne	claude-haiku-5-5
 name	Dreams of Zandalar	Zandalars Drømme	claude-haiku-5-5
 name	Explosive Sand Trap	Eksplosiv Sandfælde	claude-haiku-5-5
@@ -10388,8 +10388,8 @@ name	Libram of Sanctity	Libram af Hellighed	claude-haiku-5-5
 name	Noxious Burst	Giftigt Udbrud	claude-haiku-5-5
 name	Timeworn Pyromancy	Tidsslidt Pyromanti	claude-haiku-5-5
 name	Blinding Admiration	Blændende Beundring	claude-haiku-5-5
-name	Enter Hyjal	Gå ind i Hyjal-bjerget	claude-haiku-5-5
-name	Exit Hyjal	Forlad Hyjal-bjerget	claude-haiku-5-5
+name	Enter Hyjal	Gå ind i Hyjalbjerget	madsvcarlsen
+name	Exit Hyjal	Forlad Hyjalbjerget	madsvcarlsen
 name	Draught of the Sands	Sandenes Drik	claude-haiku-5-5
 name	Summon Timbermaw Ally	Hidkald Tømmergab-allieret	madsvcarlsen
 name	Enchant Bracer - Agility	Fortryl Armskinne - Adræthed	claude-haiku-5-5
@@ -10582,7 +10582,7 @@ name	Powerful Poultice	Kraftfuldt Omslag	claude-haiku-5-5
 name	Woolen Tourniquet	Uldtourniquet	claude-haiku-5-5
 name	Leather Tourniquet	Lædertourniquet	claude-haiku-5-5
 name	Surgical Tourniquet	Kirurgisk Tourniquet	claude-haiku-5-5
-name	Portal to Rohaashi Spires	Portal til Rohashi-tårnene	claude-haiku-5-5
+name	Portal to Rohaashi Spires	Portal til Rohashitårnene	madsvcarlsen
 name	Walk on Air	Gå på Luft	claude-haiku-5-5
 name	Launch Glaive	Affyr Glaive	claude-haiku-5-5
 name	Character Title Unlock	Oplåsning af Karaktertitel	claude-haiku-5-5
@@ -10627,7 +10627,7 @@ name	SAF-T Clever Dynamite	SAF-T Snedigt Dynamit	claude-haiku-5-5
 name	EZ-Thro Thorium Grenade	EZ-Thro-Thoriumgranat	claude-haiku-5-5
 name	EZ-Thro Dark Bomb	EZ-Thro-Mørkebombe	claude-haiku-5-5
 name	EZ-Thro Mana Bomb	EZ-Thro-Manabombe	claude-haiku-5-5
-name	Mount Hyjal Transporter	Transportør til Hyjal-bjerget	claude-haiku-5-5
+name	Mount Hyjal Transporter	Transportør til Hyjalbjerget	madsvcarlsen
 name	Savage Slam	Vildt Rundslag	claude-haiku-5-5
 name	Dust Storm	Støvstorm	claude-haiku-5-5
 name	Fel Ash	Fælaske	claude-haiku-5-5
@@ -11772,7 +11772,7 @@ name	Death Touch	Dødsberøring	claude-haiku-5-5
 name	Swiftness	Ilen	claude-haiku-5-5
 name	Teleport Westfall	Teleport Vesterfald	madsvcarlsen
 name	Teleport Duskwood	Teleport Skumringsskoven	claude-haiku-5-5
-name	Teleport Elwynn	Teleport Elwynn-skoven	claude-haiku-5-5
+name	Teleport Elwynn	Teleport Elwynnskoven	madsvcarlsen
 name	Turtle's Shell	Skildpaddens Skal	claude-haiku-5-5
 name	Low Health	Lavt Liv	claude-haiku-5-5
 name	Block	Blokering	claude-haiku-5-5
@@ -11784,7 +11784,7 @@ name	Shadowskin II	Skyggehud II	claude-haiku-5-5
 name	Shadowskin III	Skyggehud III	claude-haiku-5-5
 name	Teleport Monastery	Teleport Klosteret	claude-haiku-5-5
 name	Teleport Moonbrook	Teleport Månebæk	claude-haiku-5-5
-name	Teleport Northshire Abbey	Teleport Nørreherred-klosteret	madsvcarlsen
+name	Teleport Northshire Abbey	Teleport Nørreherredklosteret	madsvcarlsen
 name	Teleport Barracks	Teleport Kasernen	claude-haiku-5-5
 name	Teleport Lighthouse	Teleport Fyrtårnet	claude-haiku-5-5
 name	Teleport Cemetary	Teleport Kirkegården	claude-haiku-5-5
@@ -12457,8 +12457,8 @@ name	Quick Frost Ward	Hurtigt Frostværn	claude-haiku-5-5
 name	Inducing Vision	Fremkald Vision	claude-haiku-5-5
 name	Pillar Delving	Udgrav Søjle	claude-haiku-5-5
 name	Create Cleansing Totem	Skab Renselsestotem	claude-haiku-5-5
-name	Hammertoe's Sacrifice	Hammertoes Offer	claude-haiku-5-5
-name	Summon Hammertoe's Spirit	Hidkald Hammertoes Ånd	madsvcarlsen
+name	Hammertoe's Sacrifice	Hammertås Offer	madsvcarlsen
+name	Summon Hammertoe's Spirit	Hidkald Hammertås Ånd	madsvcarlsen
 name	Unseen	Usynlig	claude-haiku-5-5
 name	Lotwil's Summoning	Lotwils Hidkaldelse	madsvcarlsen
 name	Lotwil's Summon Complete	Lotwils Hidkaldelse fuldført	madsvcarlsen
@@ -14448,7 +14448,7 @@ text	Bleeding for {1} damage every {2} seconds	Bløder for {1} skade hvert {2}. 
 text	Gives a chance to block enemy melee and ranged attacks.	Giver en chance for at blokere fjendens nærkampsangreb og angreb på afstand.	claude-haiku-5-5
 text	Protects the target with an earthen shield, giving a chance of ignoring spell interruption when damaged and causing attacks to heal the shielded target.  This effect can only occur once every few seconds.  Limited charges. Earth Shield can only be placed on one target at a time and only one Elemental Shield can be active on a target at a time.	Beskytter målet med et jordskjold, der giver en chance for at undgå trolddomsafbrydelse, når målet tager skade, og får angreb til at helbrede det beskyttede mål.  Denne effekt kan kun udløses én gang hvert par sekunder.  Begrænsede ladninger. Jordskjold kan kun placeres på ét mål ad gangen, og kun ét Elementarskjold kan være aktivt på et mål ad gangen.	claude-haiku-5-5
 text	Teleport to the Monastery!!!	Teleportér til klosteret!!!	claude-haiku-5-5
-text	Teleport to Northshire Abbey!!!	Teleportér til Nørreherred-klosteret!!!	madsvcarlsen
+text	Teleport to Northshire Abbey!!!	Teleportér til Nørreherredklosteret!!!	madsvcarlsen
 text	Teleport to the Barracks!!!	Teleportér til Kasernen!!!	claude-haiku-5-5
 text	Teleport to the Lighthouse!!!	Teleportér til Fyrtårnet!!!	claude-haiku-5-5
 text	Teleport to Darkshire!!!	Teleportér til Mørkeherred!!!	madsvcarlsen
@@ -15292,7 +15292,7 @@ text	Increases the caster's attack speed by {1}% and increases the Physical dama
 text	Attack speed increased by {1}%.\nPhysical damage dealt is increased by {2}.	Angrebstempoet øges med {1}%.\nFysisk skade, du gør, øges med {2}.	claude-haiku-5-5
 text	Transforms you into a real ancient!	Forvandler dig til et ægte Urvæsen!	claude-haiku-5-5
 text	Forces an enemy to dismount.	Tvinger en fjende til at stige af sin mount.	claude-haiku-5-5
-text	Allows the miner to smelt chunks of dark iron ore into a dark iron bar.  Smelting Dark Iron can only be done at the Black Forge in Blackrock Depths.	Lader minearbejderen smelte klumper af mørkjernmalm til en mørkjernbarre.  Mørkjern kan kun smeltes i Den Sorte Smedje i Sortklippe-dybene.	madsvcarlsen
+text	Allows the miner to smelt chunks of dark iron ore into a dark iron bar.  Smelting Dark Iron can only be done at the Black Forge in Blackrock Depths.	Lader minearbejderen smelte klumper af mørkjernmalm til en mørkjernbarre.  Mørkjern kan kun smeltes i Den Sorte Smedje i Sortklippedybene.	madsvcarlsen
 text	Stuns an enemy for {1}. Must be stealthed. Awards {2} combo {3}.	Bedøver en fjende i {1}. Du skal være i Snigen. Giver {2} kombo{3}.	claude-haiku-5-5
 text	Inflicts Physical damage to an enemy every {1} sec. Additional combo points increase the periodic damage inflicted and the total duration.	Påfører en fjende fysisk skade hvert {1}. sek. Ekstra kombopoint øger den periodiske skade og den samlede varighed.	claude-haiku-5-5
 text	Summons a Scorching Totem at the caster's feet. Totem lasts {1}. and attacks a nearby enemy every 2 sec.	Fremkalder et Svidende Totem ved besværgerens fødder. Totemet varer {1}. og angriber en fjende i nærheden hvert 2. sek.	madsvcarlsen
@@ -16625,7 +16625,7 @@ text	The dream is collapsing.	Drømmen styrter sammen.	claude-haiku-5-5
 text	Increases your block value by {1}% and modifies your Redoubt talent. Redoubt now also has a {2}% chance to trigger from any melee or ranged attack against you, and always triggers when you deal a melee critical strike. In addition, your Reckoning talent gains a {3}% chance per talent point to trigger from any melee or ranged attack against you.	Øger din blokeringsværdi med {1}% og ændrer dit talent Skanse. Skanse har nu også {2}% chance for at blive udløst af ethvert nærkamps- eller fjernangreb mod dig og udløses altid, når du udfører et kritisk slag i nærkamp. Desuden får dit talent Opgør {3}% chance pr. talentpoint for at blive udløst af ethvert nærkamps- eller fjernangreb mod dig.	claude-haiku-5-5
 text	Your critical hits with Shot and Strike abilities and with Mongoose Bite cause your pet's next 2 special attacks to critically hit.	Dine kritiske slag med evnerne Skud og Slag samt med Mangustbid får dit kæledyrs næste 2 specialangreb til at ramme kritisk.	claude-haiku-5-5
 text	Targets hit by your Multi-Shot are also afflicted by your Serpent Sting for {1}.	Mål, som rammes af dit Multiskud, bliver også påført din Slangebrod i {1}.	claude-haiku-5-5
-text	This unit has recently plundered the Gurubashi Arena chest and cannot claim its spoils again for a time.	Denne enhed har for nylig plyndret Gurubashi-arenaens kiste og kan ikke kræve dens bytte igen i et stykke tid.	claude-haiku-5-5
+text	This unit has recently plundered the Gurubashi Arena chest and cannot claim its spoils again for a time.	Denne enhed har for nylig plyndret Gurubashiarenaens kiste og kan ikke kræve dens bytte igen i et stykke tid.	madsvcarlsen
 text	When you critically heal with your Healing Wave or Lesser Healing Wave you summon an Ancestral spirit to aid you, instantly healing the lowest percentage health party member within 40 yards for {1}% of the amount healed.	Når du udfører en kritisk helbredelse med din Helbredende Bølge eller Let Helbredende Bølge, kalder du Forfædrenes Ånd til hjælp. Den heler straks det gruppemedlem med lavest procentvis liv inden for 40 meter for {1}% af den helbredte mængde.	madsvcarlsen
 text	When you critically heal with your Healing Wave or Lesser Healing Wave, you summon an Ancestral spirit to aid you, instantly healing the lowest percentage health friendly party or raid target within 40 yards.	Når du udfører en kritisk helbredelse med din Helbredende Bølge eller Let Helbredende Bølge, kalder du Forfædrenes Ånd til hjælp, som straks heler det venlige gruppe- eller togtmål med lavest procentvis liv inden for 40 meter.	madsvcarlsen
 text	Will redirect one melee or ranged attack to the Decoy Totem.	Leder ét nærkamps- eller fjernangreb over til Lokketotemet.	claude-haiku-5-5
@@ -16663,7 +16663,7 @@ text	Your melee critical hits Enrage you (activating abilities which require bei
 text	Enraged. Mortal Strike, Bloodthirst, and Shield Slam damage increased by {1}%.	Rasende. Skade fra Dødeligt Slag, Blodtørst og Skjoldslag øget med {1}%.	claude-haiku-5-5
 text	Increases the all damage taken by an enemy by {1} for {2}.	Øger al skade, en fjende tager, med {1} i {2}.	claude-haiku-5-5
 text	All damage taken is increased by {1}.	Al skade, der tages, øges med {1}.	claude-haiku-5-5
-text	Disguised as a member of the Scarlet Monastery.	Forklædt som medlem af Skarlagen-klosteret.	claude-haiku-5-5
+text	Disguised as a member of the Scarlet Monastery.	Forklædt som medlem af Skarlagenklosteret.	madsvcarlsen
 text	Your Conflagrate ability also grants {1}% spellcasting haste for {2} and no longer consumes Immolate.	Din evne Storbrand giver også {1}% øget kastehastighed i {2} og forbruger ikke længere Offerbrand.	claude-haiku-5-5
 text	{1} Shadow damage every {2} sec.  If dispelled, will cause {3} damage to the dispeller and silence them for {4}.	{1} Skyggeskade hvert {2}. sek.  Hvis den fordrives, gør den {3} skade på fordriveren og bringer denne til tavshed i {4}.	claude-haiku-5-5
 text	Summons a Felguard under the command of the Warlock.\n\nThe Felguard benefits from all talents and effects that trigger from or benefit any of your other Demon minions.	Hidkalder en Fælvagt, der står under Heksemesterens befaling.\n\nFælvagten drager fordel af alle talenter og effekter, der udløses af eller gavner dine andre dæmoniske tjenere.	madsvcarlsen
@@ -16910,7 +16910,7 @@ text	You may use Execute once regardless of target's health and you will have {1
 text	Your next Chain Lightning, Chain Heal,  or Lava Burst spell will be an instant cast spell.	Din næste Kædelyn, Kædehelbredelse eller Lavaudbrud bliver en øjeblikkelig trolddom.	claude-haiku-5-5
 text	Damaging a target with Bloodthirst, Mortal Strike, or Shield Slam has a 100% chance the first time and a {1}% chance each subsequent time to Enrage you (activating abilities which requiring being Enraged), and cause you to deal {2}% increased Physical damage for {3}.	Når du skader et mål med Blodtørst, Dødeligt Slag eller Skjoldslag, har du 100% chance første gang og {1}% chance hver gang derefter for at komme i Raserianfald (aktiverer evner, der kræver Raserianfald), og din fysiske skade øges med {2}% i {3}.	claude-haiku-5-5
 text	Reduces the mana cost of your Volley by {1}%, reduces its cooldown by {2}%, increases its damage by {3}%, and it no longer suffers pushback from damaging attacks. Volley also deals {4}% of your ranged Attack Power as additional damage each time it deals damage.	Reducerer manaomkostningen for din Salve med {1}%, reducerer dens nedkøling med {2}%, øger dens skade med {3}%, og den forsinkes ikke længere af skadelige angreb. Salve gør desuden {4}% af din skydekraft som ekstra skade hver gang den gør skade.	claude-haiku-5-5
-text	You gain {1}% movement speed for {2} after using Raptor Strike.\n\nYour pet's damaging abilities send the target into a Rabid Frenzy, increasing their melee attack power by {3} but reducing armor by {4} for {5}.  Rabid enemies will not flee and will ignore Fear and Horror effects.	Du får {1}% bevægelsesfart i {2} efter brug af Rovøgleslag.\n\nDit kæledyrs skadegivende evner sætter målet i Rabiat Vanvid, der øger dets nærkampsangrebskraft med {3} men reducerer rustningen med {4} i {5}. Rabiate fjender flygter ikke og ignorerer effekter af frygt og rædsel.	madsvcarlsen
+text	You gain {1}% movement speed for {2} after using Raptor Strike.\n\nYour pet's damaging abilities send the target into a Rabid Frenzy, increasing their melee attack power by {3} but reducing armor by {4} for {5}.  Rabid enemies will not flee and will ignore Fear and Horror effects.	Du får {1}% bevægelsesfart i {2} efter brug af Rovøgleslag.\n\nDit kæledyrs skadegivende evner sætter målet i Galt Raseri, der øger dets nærkampsangrebskraft med {3} men reducerer rustningen med {4} i {5}. Gale fjender flygter ikke og ignorerer effekter af frygt og rædsel.	madsvcarlsen
 text	Reduces the cooldown of your Chain Lightning by {1}%, causes your Earthbind Totem to root targets for {2} when cast, and increases the periodic damage done by your Flame Shock by {3}%.	Reducerer nedkølingen for din Kædelyn med {1}%, får din Jordbindingstotem til at snære mål i {2}, når den sættes op, og øger den periodiske skade fra din Flammechok med {3}%.	claude-haiku-5-5
 text	Summons two Spirit Wolves under the command of the Shaman, lasting {1}.	Hidkalder to Åndeulve under shamanens kommando, der varer {1}.	madsvcarlsen
 text	Your Spirit Wolves howl, forcing all enemies to attack them for {1}.	Dine Åndeulve hyler og tvinger alle fjender til at angribe dem i {1}.	claude-haiku-5-5
@@ -17227,9 +17227,9 @@ text	Burning nearby enemies for {1} damage every {2} seconds.	Forbrænder nærli
 text	A burst of scorching heat, dealing damage divided up evenly among all affected targets.	Et udbrud af brændende hede, der fordeler sin skade jævnt mellem alle ramte mål.	claude-haiku-5-5
 text	A loyal subject to the Duke.	En loyal undersåt af hertugen.	claude-haiku-5-5
 text	Suffering {1}  Fire damage every {2} seconds.	Lider {1} Ildskade hvert {2} sek.	claude-haiku-5-5
-text	The increased temperatures in Blackrock Mountain have caused your blood to run Hot!	De forhøjede temperaturer i Sortklippe-bjerget har fået dit blod til at koge!	madsvcarlsen
+text	The increased temperatures in Blackrock Mountain have caused your blood to run Hot!	De forhøjede temperaturer i Sortklippebjerget har fået dit blod til at koge!	madsvcarlsen
 text	Your blood is running hot and honor gains from PvP Kills are increased by {1}%.	Dit blod koger, og Æresgevinsten fra PvP-drab er øget med {1}%.	claude-haiku-5-5
-text	Blackrock is erupting! You are setting aside your petty squabbles to focus on defeating the forces of the firelord. You currently gain no honor from PvP combat.	Sortklippe-bjerget bryder ud! Du lægger dine små stridigheder til side for at koncentrere dig om at besejre Ildherrens styrker. Du får i øjeblikket ingen ære fra PvP-kamp.	madsvcarlsen
+text	Blackrock is erupting! You are setting aside your petty squabbles to focus on defeating the forces of the firelord. You currently gain no honor from PvP combat.	Sortklippebjerget bryder ud! Du lægger dine små stridigheder til side for at koncentrere dig om at besejre Ildherrens styrker. Du får i øjeblikket ingen ære fra PvP-kamp.	madsvcarlsen
 text	Increases Nature Resistance by {1}.	Øger naturmodstand med {1}.	claude-haiku-5-5
 text	Increases Nature Damage by up to {1}.	Øger naturskade med op til {1}.	claude-haiku-5-5
 text	Inflicts {1} Fire damage to nearby enemies every {2} sec.	Forårsager {1} Ildskade til nærliggende fjender hvert {2} sek.	claude-haiku-5-5
@@ -17572,7 +17572,7 @@ text	The Lich King himself has taken notice. No hope remains here. Chance to dod
 text	Unable to benefit from the Lock and Load buff.	Kan ikke drage nytte af styrkelsen Klar og Ladt.	claude-haiku-5-5
 text	Target takes {1}% increased damage from the caster's next Ice Lance.	Målet tager {1}% mere skade fra kasterens næste Islanse.	claude-haiku-5-5
 text	Gives your Frost damage spells a {1}% chance to apply the Winter's Chill effect, which increases the chance a Frost spell will critically hit the target by {2}% for {3}.  Stacks up to {4} times.	Giver dine Frost-trolddomme en chance på {1}% for at påføre effekten Vinterens Kulde, som øger chancen for, at en Frost-trolddom rammer målet kritisk med {2}% i {3}.  Kan stakke op til {4} gange.	claude-haiku-5-5
-text	Send the target into a rabid frenzy, increasing melee attack power by {1} but reducing armor by {2} for {3}.  Rabid enemies will not flee and will ignore Fear and Horror effects.	Sæt målet i et rasende vanvid, der øger angrebskraften i nærkamp med {1} men sænker rustningen med {2} i {3}.  Rasende fjender flygter ikke og ignorerer effekterne Frygt og Rædsel.	claude-haiku-5-5
+text	Send the target into a rabid frenzy, increasing melee attack power by {1} but reducing armor by {2} for {3}.  Rabid enemies will not flee and will ignore Fear and Horror effects.	Sæt målet i et galt raseri, der øger angrebskraften i nærkamp med {1} men sænker rustningen med {2} i {3}.  Rasende fjender flygter ikke og ignorerer effekterne Frygt og Rædsel.	madsvcarlsen
 text	Your Lifebloom now has a {1}% chance to heal the target for one application of its dispel amount each time the target takes damage. This effect can only occur once every few seconds.	Din Livsblomst har nu en chance på {1}% for at helbrede målet med én påføring af dens fordrivelsesværdi, hver gang målet tager skade. Effekten kan kun ske én gang hvert par sekund.	claude-haiku-5-5
 text	Each time your Rejuvenation rank 10 or rank 11 heals a target, you have a {1}% chance to restore {2} mana, {3} energy, or {4} rage to your target.	Hver gang din Foryngelse rang 10 eller rang 11 helbreder et mål, har du en chance på {1}% for at gendanne {2} mana, {3} energi eller {4} raseri til målet.	claude-haiku-5-5
 text	Your Rejuvenation and Regrowth refresh their duration to full each time their target is damaged by an Undead enemy.	Din Foryngelse og Genvækst genopfrisker deres varighed til fuld, hver gang deres mål tager skade fra en udød fjende.	claude-haiku-5-5
@@ -18754,7 +18754,7 @@ text	A nearby bleeding target has splashed Venomous Blood onto you.\n\nWhen this
 text	Suffering {1} Fire damage every {2} sec.	Lider {1} Ildskade hver {2} sek.	claude-haiku-5-5
 text	Spell Damage increased by {1} against Elementals.	Trolddomsskade øget med {1} mod elementarer.	claude-haiku-5-5
 text	Attack Power increased by {1} against Beasts.	Angrebskraft mod Bæster øget med {1}.	claude-haiku-5-5
-text	The Windshapers and the High Order have set aside their differences, for now.\n\n<Combat between players is currently forbidden on Zephras Isle.>	Vindformerne og Den Høje Orden har lagt deres uenigheder til side, for nu.\n\n<Kamp mellem spillere er i øjeblikket forbudt på Zefras-øen.>	madsvcarlsen
+text	The Windshapers and the High Order have set aside their differences, for now.\n\n<Combat between players is currently forbidden on Zephras Isle.>	Vindformerne og Den Høje Orden har lagt deres uenigheder til side, for nu.\n\n<Kamp mellem spillere er i øjeblikket forbudt på Zefrasøen.>	madsvcarlsen
 text	You've startled the forest sprite!	Du har forskrækket skovvætteen!	madsvcarlsen
 text	Taunts all enemies within 30 yds.	Provokerer alle fjender inden for 30 meter.	claude-haiku-5-5
 text	Shoots poison at an enemy, inflicting {1} Nature damage, then additional damage every {2} sec for {3}.	Skyder gift mod en fjende, der gør {1} Naturskade og derefter ekstra skade hver {2} sek. i {3}.	claude-haiku-5-5
@@ -18853,7 +18853,7 @@ text	Mine a Ghostly Iron Deposit.	Udvind en spøgelsesagtig jernåre.	claude-hai
 text	Stings the target, inflicting {1} Nature damage every {2} sec for {3}.	Stikker målet og påfører {1} Naturskade hvert {2}. sek. i {3}.	claude-haiku-5-5
 text	Allows walking over water and water-like surfaces. Effect cancelled by mounting or combat.	Gør det muligt at gå hen over vand og vandlignende overflader. Effekten annulleres, hvis du sadler op eller går i kamp.	claude-haiku-5-5
 text	The shard is closely guarded. It can only be taken by force or while Honored with the clan.	Skåret vogtes nøje. Det kan kun tages med magt eller mens du er Æret hos klanen.	claude-haiku-5-5
-text	The quilboar of Bristleback Retreat tolerate your presence, for now.	Quilboarerne i Børsteryg-tilflugten tolererer din tilstedeværelse, indtil videre.	claude-haiku-5-5
+text	The quilboar of Bristleback Retreat tolerate your presence, for now.	Quilboarerne i Børsterygtilflugten tolererer din tilstedeværelse, indtil videre.	madsvcarlsen
 text	Deals {1} Arcane damage. Deals {2} times as much damage to Naga and Satyrs.	Påfører {1} Arkanskade. Påfører {2} gange så meget skade mod Nagaer og Satyrer.	claude-haiku-5-5
 text	Increases your Mining skill by {1}. Cannot raise Mining skill over {2}.	Øger din minedriftsfærdighed med {1}. Kan ikke øge minedriftsfærdigheden over {2}.	claude-haiku-5-5
 text	Drains {1} health, transferring it to the caster.	Dræner {1} liv og overfører det til den, der kaster.	claude-haiku-5-5
@@ -19112,7 +19112,7 @@ text	Inflicts {1} Nature damage to an enemy every {2} sec and increases the Phys
 text	A child of By'zaali has acknowledged your devotion and has found you worthy.	Et barn af By'zaali har anerkendt din hengivenhed og fundet dig værdig.	claude-haiku-5-5
 text	Afflicted.	Plaget.	claude-haiku-5-5
 text	Needs medical attention.	Trænger til lægehjælp.	claude-haiku-5-5
-text	In Tirisfal Glades, Silverpine Forest, or Shadowfang Keep, movement speed increased by {1}%.	I Tirisfal-lysningerne, Sølvfyrskoven eller Skyggetandsborgen øges bevægelsesfarten med {1}%.	madsvcarlsen
+text	In Tirisfal Glades, Silverpine Forest, or Shadowfang Keep, movement speed increased by {1}%.	I Tirisfallysningerne, Sølvfyrskoven eller Skyggetandsborgen øges bevægelsesfarten med {1}%.	madsvcarlsen
 text	Gives you a {1}% chance to get an extra attack on the same target after dealing damage with your Sword or Axe.	Giver dig en chance på {1}% for at få et ekstra angreb mod samme mål, efter du har påført skade med dit sværd eller din økse.	claude-haiku-5-5
 text	Allows the rogue to sneak around, but reduces your speed by {1}%. Lasts until cancelled.	Gør det muligt for skurken at snige sig rundt, men sænker din fart med {1}%. Varer, indtil den annulleres.	claude-haiku-5-5
 text	Improves hand agility and flexibility, increasing crafting speed by {1}%.	Forbedrer hændernes smidighed og fleksibilitet, så fremstillingshastigheden øges med {1}%.	claude-haiku-5-5
@@ -19133,7 +19133,7 @@ text	Restores {1} health and mana every {2} sec.	Gendanner {1} liv og mana hvert
 text	Grants your melee attacks a chance to inflict Dream Venom, stunning the target for {1}.	Giver dine nærkampsangreb en chance for at påføre Drømmegift, der bedøver målet i {1}.	claude-haiku-5-5
 text	This corpse has numerous bite marks all over its rotting flesh.\n\nThe smell is awful...	Dette lig har adskillige bidmærker over hele dets rådnende kød.\n\nLugten er forfærdelig...	claude-haiku-5-5
 text	Healing received reduced by 50% and movement speed reduced by 30%.	Modtaget helbredelse reduceret med 50% og bevægelsesfarten reduceret med 30%.	claude-haiku-5-5
-text	In Elwynn Forest, Westfall, Redridge Mountains, or the Deadmines, movement speed increased by {1}%.	I Elwynn-skoven, Vesterfald, Rødkamsbjergene eller Dødeminerne øges bevægelsesfarten med {1}%.	claude-haiku-5-5
+text	In Elwynn Forest, Westfall, Redridge Mountains, or the Deadmines, movement speed increased by {1}%.	I Elwynnskoven, Vesterfald, Rødkamsbjergene eller Dødeminerne øges bevægelsesfarten med {1}%.	madsvcarlsen
 text	Grants your melee attacks a {1}% chance when striking from behind to hit a vital point, causing the target to Bleed for {2} Physical damage over {3}.	Giver dine nærkampsangreb en chance på {1}% for, når du angriber bagfra, at ramme et vitalt punkt, så målet bløder og får {2} fysisk skade over {3}.	claude-haiku-5-5
 text	Increases damage done to Elementals by magical spells and effects by up to {1}.	Øger skaden fra magiske trolddomme og effekter mod Elementarer med op til {1}.	claude-haiku-5-5
 text	Falling speed will be slowed temporarily. Combat will remove the blessing.	Faldhastigheden sænkes midlertidigt. Kamp fjerner velsignelsen.	claude-haiku-5-5
@@ -19150,7 +19150,7 @@ text	Returning.	Vender tilbage.	claude-haiku-5-5
 text	Fires an instant Shot that divides multiple times to strike up to {1} targets. Your initial target takes weapon damage plus {2} and each subsequent target takes 35% less damage. Hydra Shot shares its cooldown with Arcane Shot.	Affyrer et øjeblikkeligt skud, der deler sig flere gange og rammer op til {1} mål. Dit oprindelige mål tager våbenskade plus {2}, og hvert efterfølgende mål tager 35% mindre skade. Hydraskud deler sin nedkøling med Arkanskud.	claude-haiku-5-5
 text	Gain the ability to purchase and craft Class Tier 1 Legging recipes from Aisarra Nightmeadow.	Giver dig evnen til at købe og fremstille opskrifter på Benklæder af Klassetrin 1 hos Aisarra Nightmeadow.	claude-haiku-5-5
 text	Gain the ability to purchase and craft your choice of Class Tier 1 Glove, Shoulder, or Boot recipes from Aisarra Nightmeadow.	Giver dig evnen til at købe og fremstille opskrifter på Handsker, Skulderbeskyttere eller Støvler af Klassetrin 1 efter eget valg hos Aisarra Nightmeadow.	claude-haiku-5-5
-text	In The Barrens, Thousand Needles, Razorfen Kraul, or Razorfen Downs, movement speed increased by {1}%.	I Barlandet, De Tusind Nåle, Ragermose-kraalen eller Ragermose-bakkerne øges bevægelsesfarten med {1}%.	madsvcarlsen
+text	In The Barrens, Thousand Needles, Razorfen Kraul, or Razorfen Downs, movement speed increased by {1}%.	I Barlandet, De Tusind Nåle, Ragermosekraalen eller Ragermosebakkerne øges bevægelsesfarten med {1}%.	madsvcarlsen
 text	Magmatus ignites the target, inflicting {1} Fire damage and additional Fire damage every {2} sec for {3}.	Magmatus antænder målet og forvolder {1} Ildskade og yderligere Ildskade hvert {2} sek. i {3}.	claude-haiku-5-5
 text	Inflicts Nature damage to nearby enemies, slowing them for up to {1}.	Forvolder Naturskade til fjender i nærheden og bremser dem i op til {1}.	claude-haiku-5-5
 text	Melee weapon attacks deal {1} Nature damage to both you and your target.	Nærkampsvåbenangreb forvolder {1} Naturskade både til dig og til dit mål.	claude-haiku-5-5
@@ -19172,10 +19172,10 @@ text	Consuming a brand deals {1} to {2} Fire damage.	Fortærer et mærke, og det
 text	Consuming a brand deals {1} Physical damage.	Fortærer et mærke, og det forvolder {1} Fysisk skade.	claude-haiku-5-5
 text	You are proficient in the use of the following armor types:	Du er øvet i brugen af følgende rustningstyper:	claude-haiku-5-5
 text	Cannot benefit from Scarlet Guardian.	Kan ikke få gavn af Skarlagenrød Vagt.	madsvcarlsen
-text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Hit Chance.	Udholdenhed øget med {1}.\n\nNår du er på Hyjal-bjerget, Hyjal-toppen eller i Gravdybene, får du også {2}% Træfsikkerhed.	claude-haiku-5-5
-text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Critical Strike Chance.	Udholdenhed øget med {1}.\n\nNår du er på Hyjal-bjerget, Hyjal-toppen eller i Gravdybene, får du også {2}% større chance for kritisk slag.	claude-haiku-5-5
-text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% reduced chance to be dodged or parried.	Udholdenhed øget med {1}.\n\nNår du er på Hyjal-bjerget, Hyjal-toppen eller i Gravdybene, får du også {2}% mindre chance for at få dine angreb undveget eller pareret.	claude-haiku-5-5
-text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Haste.	Udholdenhed øget med {1}.\n\nNår du er på Hyjal-bjerget, Hyjal-toppen eller i Gravdybene, får du også {2}% Hast.	claude-haiku-5-5
+text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Hit Chance.	Udholdenhed øget med {1}.\n\nNår du er på Hyjalbjerget, Hyjaltoppen eller i Gravdybene, får du også {2}% Træfsikkerhed.	madsvcarlsen
+text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Critical Strike Chance.	Udholdenhed øget med {1}.\n\nNår du er på Hyjalbjerget, Hyjaltoppen eller i Gravdybene, får du også {2}% større chance for kritisk slag.	madsvcarlsen
+text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% reduced chance to be dodged or parried.	Udholdenhed øget med {1}.\n\nNår du er på Hyjalbjerget, Hyjaltoppen eller i Gravdybene, får du også {2}% mindre chance for at få dine angreb undveget eller pareret.	madsvcarlsen
+text	Stamina increased by {1}.\n\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain {2}% Haste.	Udholdenhed øget med {1}.\n\nNår du er på Hyjalbjerget, Hyjaltoppen eller i Gravdybene, får du også {2}% Hast.	madsvcarlsen
 text	Deal {1} Nature damage to Swine.	Forvolder {1} Naturskade mod Svin.	claude-haiku-5-5
 text	A strange mist emanates from this creature, hiding all nearby players and creatures from view.	En mærkelig tåge stiger op fra dette væsen og skjuler alle spillere og væsner i nærheden for dit syn.	claude-haiku-5-5
 text	Creating mist that hides nearby players and creatures.	Skaber en tåge, der skjuler spillere og væsner i nærheden.	claude-haiku-5-5
@@ -19499,7 +19499,7 @@ text	Deals {1} damage.	Gør {1} skade.	claude-haiku-5-5
 text	Empowers your next melee attack without Seal of Command active with {1} instances of Seal of Command.	Styrker dit næste nærkampsangreb, hvis Befalingens Segl ikke er aktivt, med {1} stakke af Befalingens Segl.	claude-haiku-5-5
 text	Empowers your next melee attack without Seal of Righteousness active with {1} instances of Seal of Righteousness.	Styrker dit næste nærkampsangreb, hvis Retskaffenhedens Segl ikke er aktivt, med {1} stakke af Retskaffenhedens Segl.	claude-haiku-5-5
 text	Empowers your next melee attack without Seal of Justice active with {1} instances of Seal of Justice.	Styrker dit næste nærkampsangreb, hvis Retfærdighedens Segl ikke er aktivt, med {1} stakke af Retfærdighedens Segl.	claude-haiku-5-5
-text	Movement speed increased by {1}% while in Mount Hyjal.	Bevægelsesfart øges med {1}%, mens du er på Hyjal-bjerget.	claude-haiku-5-5
+text	Movement speed increased by {1}% while in Mount Hyjal.	Bevægelsesfart øges med {1}%, mens du er på Hyjalbjerget.	madsvcarlsen
 text	Inflicts {1} Fire damage over {2} to target Demon or Beast and Roots them in place for {3}. Damage caused may interrupt the effect.	Påfører en Dæmon eller et Bæst {1} Ildskade over {2} og gør dem ubevægelige i {3}. Skade kan afbryde effekten.	claude-haiku-5-5
 text	Open to receive level-appropriate goods and equipment to aid your travels.\n\nEnsure you have ample inventory space before opening. Excess items can be retrieved from a mailbox.	Åbn for at modtage varer og udstyr, der passer til dit niveau, og som hjælper dig på dine rejser.\n\nSørg for at have god plads i din rygsæk, før du åbner den. Overskydende genstande kan hentes fra en postkasse.	claude-haiku-5-5
 text	Cultivate a nearby herb to grow a duplicate you can harvest without requiring Herbalism skill.	Dyrk en nærliggende urt, så du kan høste et duplikat uden at kræve færdighed i Urtebrug.	claude-haiku-5-5
@@ -19583,7 +19583,7 @@ text	Toss the lucky coin into the water to increase your Fishing Skill by {1} fo
 text	Fishing skill increased by {1}.	Fiskerifærdigheden øges med {1}.	claude-haiku-5-5
 text	Restore {1} Mana every {2} sec.	Gendanner {1} Mana hvert {2}. sek.	claude-haiku-5-5
 text	Restoring {1} Mana every {2} sec.	Regenererer {1} Mana hvert {2}. sek.	claude-haiku-5-5
-text	When your Mana falls below {1}%, restore {2} Mana over {3}. Restores twice as much Mana in Haunted and Wasteland areas. May only occur once every {4} min.	Når din Mana falder under {1}%, gendanner du {2} Mana i løbet af {3}. Gendanner dobbelt så meget Mana i Hjemsøgte og Ødemarksområder. Kan kun ske én gang hvert {4}. min.	claude-haiku-5-5
+text	When your Mana falls below {1}%, restore {2} Mana over {3}. Restores twice as much Mana in Haunted and Wasteland areas. May only occur once every {4} min.	Når din Mana falder under {1}%, gendanner du {2} Mana i løbet af {3}. Gendanner dobbelt så meget Mana i Hjemsøgte og Ødelandsområder. Kan kun ske én gang hvert {4}. min.	madsvcarlsen
 text	Reduces all threat generated by {1}%.	Sænker al skabt trussel med {1}%.	claude-haiku-5-5
 text	Restoring {1} every {2} sec for {3}.	Regenererer {1} hvert {2}. sek. i {3}.	claude-haiku-5-5
 text	Restoring {1} every 3 sec for {2}.	Regenererer {1} hvert 3. sek. i {2}.	claude-haiku-5-5

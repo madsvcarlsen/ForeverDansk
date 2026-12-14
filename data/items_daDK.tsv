@@ -20,7 +20,7 @@
 0/0	Goblin Sapper Charge	Goblinminørladning	unknown
 0/0	Heavy Dynamite	Tungt Dynamit	unknown
 0/0	Hi-Explosive Bomb	Højeksplosiv Bombe	unknown
-0/0	Holy Hand Grenade of Alterac	Alteracs Hellige Håndgranat	unknown
+0/0	Holy Hand Grenade of Alterac	Alteraks Hellige Håndgranat	madsvcarlsen
 0/0	Iron Grenade	Jerngranat	unknown
 0/0	Large Copper Bomb	Stor Kobberbombe	unknown
 0/0	Large Seaforium Charge	Stor Seaforiumladning	unknown
@@ -334,8 +334,8 @@
 0/4	Scroll: VOCE WELL	Skriftrulle: VOCE WELL	unknown
 0/4	Scroll: WUBBA WUBBA	Skriftrulle: WUBBA WUBBA	unknown
 0/5	A Little Somethin'	En Lille Godbid	unknown
-0/5	Alterac Manna Biscuit	Alterac-Mannakiks	unknown
-0/5	Alterac Swiss	Alterac-Schweizerost	unknown
+0/5	Alterac Manna Biscuit	Alterak-Mannakiks	madsvcarlsen
+0/5	Alterac Swiss	Alterak-Schweizerost	madsvcarlsen
 0/5	Arcane Wine	Arkanvin	unknown
 0/5	Baked Salmon	Bagt Laks	unknown
 0/5	Bat Hachee	Flagermushachis	unknown
@@ -483,7 +483,7 @@
 0/5	Hyjal Berries	Hyjal-Bær	unknown
 0/5	Hyjal Nectar	Hyjal-Nektar	unknown
 0/5	Ice Cold Milk	Iskold Mælk	unknown
-0/5	Jug of Badlands Bourbon	Dunk Slemmelandebourbon	madsvcarlsen
+0/5	Jug of Badlands Bourbon	Dunk Ødemarksbourbon	madsvcarlsen
 0/5	Jungle Stew	Junglegryde	unknown
 0/5	Junglevine Wine	Junglerankevin	unknown
 0/5	Kaldorei Spider Kabob	Kaldorei-Edderkoppekebab	unknown
@@ -837,7 +837,7 @@
 0/6	Thick Armor Kit	Tykt Rustningssæt	unknown
 0/6	Thorium Shield Spike	Thoriumskjoldpig	unknown
 0/6	Wild Leather Armor Kit	Vildlæderrustningssæt	unknown
-0/7	Alterac Heavy Runecloth Bandage	Kraftig Runestofforbinding fra Alterac	unknown
+0/7	Alterac Heavy Runecloth Bandage	Kraftig Runestofforbinding fra Alterak	madsvcarlsen
 0/7	Arathi Basin Mageweave Bandage	Arathibækkenet Magivævet Bandage	madsvcarlsen
 0/7	Arathi Basin Runecloth Bandage	Arathibækken-runestofforbinding	madsvcarlsen
 0/7	Arathi Basin Silk Bandage	Arathibækken-silkeforbinding	madsvcarlsen
@@ -3500,7 +3500,7 @@
 4/2	Clouddrift Mantle	Skyflyderens Mantel	claude-haiku-5-5
 4/1	Breezecloud Bracers	Skybrisens Armskinner	claude-haiku-5-5
 4/2	Plainstalker Tunic	Slettesnigjægerens Tunika	madsvcarlsen
-4/3	Outrider Leggings	Forpostrytterens Benklæder	claude-haiku-5-5
+4/3	Outrider Leggings	Forriderens Benklæder	madsvcarlsen
 4/1	Moonlit Amice	Månebelyst Amice	claude-haiku-5-5
 4/1	Quintis' Research Gloves	Quintis' Forskningshandsker	claude-haiku-5-5
 4/4	Bark Iron Pauldrons	Barkjernskulderstykker	claude-haiku-5-5
@@ -3935,7 +3935,7 @@
 15/0	Proxy of Nozdormu	Nozdormus Stedfortræder	claude-haiku-5-5
 0/8	Warsong Gulch Mark of Honor	Krigssangslugtens Æresmærke	madsvcarlsen
 0/8	Arathi Basin Mark of Honor	Arathibækkenets Æresmærke	madsvcarlsen
-0/8	Alterac Valley Mark of Honor	Alterac-dalens Æresmærke	claude-haiku-5-5
+0/8	Alterac Valley Mark of Honor	Alterakdalens Æresmærke	madsvcarlsen
 4/5	Sturdy Female Dwarf Mask	Solid Kvindelig Dværgemaske	claude-haiku-5-5
 4/5	Sturdy Female Gnome Mask	Solid Kvindelig Gnommaske	claude-haiku-5-5
 4/5	Sturdy Female Human Mask	Solid Kvindelig Menneskemaske	claude-haiku-5-5
@@ -4420,7 +4420,7 @@
 2/15	Mindslicer	Sindsskærer	claude-haiku-5-5
 2/15	Madman's Blade	Galningens Klinge	claude-haiku-5-5
 2/5	Dark Hearted Hammer	Mørkhjertet Hammer	claude-haiku-5-5
-4/2	Alterac Assassin's Gloves	Snigmorderens Handsker fra Alterac	claude-haiku-5-5
+4/2	Alterac Assassin's Gloves	Snigmorderens Handsker fra Alterak	madsvcarlsen
 4/3	Stromgarde Cuffs	Manchetter fra Stromgarde	claude-haiku-5-5
 4/2	Tidal Bracers	Tidevandsarmskinner	claude-haiku-5-5
 4/3	Undertow Legguards	Tilbagesugets Benskinner	claude-haiku-5-5
@@ -4864,7 +4864,7 @@
 12/0	Wiley's Note	Wileys Seddel	claude-haiku-5-5
 12/0	Abercrombie's Crate	Abercrombies Kasse	claude-haiku-5-5
 12/0	Shaw's Report	Shaws Rapport	claude-haiku-5-5
-12/0	Commendation - Elwynn Forest	Anerkendelse - Elwynn-skoven	claude-haiku-5-5
+12/0	Commendation - Elwynn Forest	Anerkendelse - Elwynnskoven	madsvcarlsen
 12/0	A Clue to Sander's Treasure	Et Spor til Sanders Skat	claude-haiku-5-5
 4/2	Lion-stamped Gloves	Løvemærkede Handsker	claude-haiku-5-5
 4/3	Stormwind Chain Gloves	Stormvind-kædehandsker	claude-haiku-5-5
@@ -5169,7 +5169,7 @@
 12/0	Elixir of Pain	Smertens Eliksir	claude-haiku-5-5
 12/0	Taretha's Necklace	Tarethas Halskæde	claude-haiku-5-5
 12/0	Mudsnout Blossoms	Mudsnude-blomster	madsvcarlsen
-12/0	Alterac Signet Ring	Alterac-seglring	claude-haiku-5-5
+12/0	Alterac Signet Ring	Alterak-seglring	madsvcarlsen
 12/0	Mudsnout Composite	Mudsnude-blanding	madsvcarlsen
 12/0	Mudsnout Mixture	Mudsnude-mixtur	madsvcarlsen
 12/0	Daggerspine Scale	Dolkryg-skæl	madsvcarlsen
@@ -5218,7 +5218,7 @@
 12/0	Hillsbrad Town Registry	Bakkebred-byregistret	madsvcarlsen
 12/0	Recovered Tome	Genfundet Foliant	claude-haiku-5-5
 12/0	Worn Leather Book	Slidt Læderbog	claude-haiku-5-5
-12/0	Tomes of Alterac	Alterac-folianter	claude-haiku-5-5
+12/0	Tomes of Alterac	Alterak-folianter	madsvcarlsen
 12/0	Head of Nagaz	Nagaz' Hoved	claude-haiku-5-5
 9/5	Recipe: Crocolisk Steak	Opskrift: Krokoliskbøf	claude-haiku-5-5
 9/5	Recipe: Blood Sausage	Opskrift: Blodpølse	claude-haiku-5-5
@@ -5357,7 +5357,7 @@
 12/0	Torn Scroll Fragment	Revet Skriftrullefragment	claude-haiku-5-5
 12/0	Crumpled Scroll Fragment	Krøllet Skriftrullefragment	claude-haiku-5-5
 12/0	Singed Scroll Fragment	Svedet Skriftrullefragment	claude-haiku-5-5
-12/0	Alterac Granite	Alterac-granit	claude-haiku-5-5
+12/0	Alterac Granite	Alterak-granit	madsvcarlsen
 12/0	Witherbark Medicine Pouch	Pung med Vissenbark-medicin	madsvcarlsen
 12/0	Balloo's Memorial	Balloos Mindesten	claude-haiku-5-5
 12/0	Trelane's Wand of Invocation	Trelanes Påkaldelsestryllestav	claude-haiku-5-5
@@ -5388,7 +5388,7 @@
 12/0	Supply Crate	Forsyningskasse	claude-haiku-5-5
 12/0	Scrap Metal	Metalskrot	claude-haiku-5-5
 12/0	Tablet of Ryun'eh	Ryun'ehs Tavle	claude-haiku-5-5
-12/0	Hammertoe's Amulet	Hammertoes Amulet	claude-haiku-5-5
+12/0	Hammertoe's Amulet	Hammertås Amulet	madsvcarlsen
 12/0	Enchanted Sea Kelp	Fortryllet Havtang	claude-haiku-5-5
 12/0	Sign of the Earth	Jordens Tegn	claude-haiku-5-5
 12/0	Hand of Dagun	Daguns Hånd	claude-haiku-5-5
@@ -6904,7 +6904,7 @@
 12/0	Second Relic Fragment	Andet Relikfragment	claude-haiku-5-5
 12/0	Third Relic Fragment	Tredje Relikfragment	claude-haiku-5-5
 12/0	Fourth Relic Fragment	Fjerde Relikfragment	claude-haiku-5-5
-12/0	Annals of Darrowshire	Darrow-herreds Annaler	madsvcarlsen
+12/0	Annals of Darrowshire	Darrowherreds Annaler	madsvcarlsen
 12/0	Purified Moonwell Water	Renset Vand fra Månebrønden	claude-haiku-5-5
 12/0	Corrupt Moonwell Water	Fordærvet Vand fra Månebrønden	claude-haiku-5-5
 0/8	Empty Canteen	Tom Feltflaske	claude-haiku-5-5
@@ -6947,14 +6947,14 @@
 12/0	Dalson's Tears Cauldron Key	Kedelnøgle: Dalsens Tårer	madsvcarlsen
 12/0	Gahrron's Withering Cauldron Key	Kedelnøgle: Gahrrons Visnen	claude-haiku-5-5
 12/0	Writhing Haunt Cauldron Key	Kedelnøgle: Det Vrikkende Tilholdssted	claude-haiku-5-5
-12/0	Extended Annals of Darrowshire	Udvidede Annaler fra Darrow-herred	madsvcarlsen
+12/0	Extended Annals of Darrowshire	Udvidede Annaler fra Darrowherred	madsvcarlsen
 12/0	Shadow Lord Fel'dan's Head	Skyggelord Fel'dans Hoved	claude-haiku-5-5
 12/0	Stratholme Courier's Pouch	Stratholme, Kurerpung	claude-haiku-5-5
 12/0	Head of Baron Rivendare	Baron Rivendares Hoved	claude-haiku-5-5
 12/0	Egan's Blaster	Egans Blaster	claude-haiku-5-5
 13/0	Market Row Postbox Key	Markedsgyden, Postkassenøgle	claude-haiku-5-5
 13/0	Crusaders' Square Postbox Key	Korsfarernes Plads, Postkassenøgle	claude-haiku-5-5
-13/0	Festival Lane Postbox Key	Festivalstien, Postkassenøgle	claude-haiku-5-5
+13/0	Festival Lane Postbox Key	Festivalsti, Postkassenøgle	madsvcarlsen
 13/0	Elders' Square Postbox Key	De Ældres Plads, Postkassenøgle	madsvcarlsen
 13/0	King's Square Postbox Key	Kongens Torv, Postkassenøgle	madsvcarlsen
 13/0	Ezra Grimm's Postbox Key	Ezra Grimms Postkassenøgle	claude-haiku-5-5
@@ -6975,7 +6975,7 @@
 12/0	Vitreous Focuser	Glasagtig Fokuserer	claude-haiku-5-5
 12/0	The Deed to Caer Darrow	Skødet til Caer Darrow	claude-haiku-5-5
 12/0	The Deed to Southshore	Skødet til Sønderstrand	madsvcarlsen
-12/0	The Deed to Tarren Mill	Skødet til Tarren-mølle	claude-haiku-5-5
+12/0	The Deed to Tarren Mill	Skødet til Tarrenmølle	madsvcarlsen
 12/0	Head of Weldon Barov	Weldon Barovs Hoved	claude-haiku-5-5
 12/0	Head of Alexi Barov	Alexi Barovs Hoved	claude-haiku-5-5
 12/0	The Deed to Brill	Skødet til Brill	claude-haiku-5-5
@@ -7315,7 +7315,7 @@
 12/0	Slidore's Beacon	Slidores Signalfyr	madsvcarlsen
 12/0	Irondeep Supplies	Jerndyb-forsyninger	madsvcarlsen
 12/0	Frostwolf Muzzle	Frostulvemundkurv	madsvcarlsen
-12/0	Alterac Ram Hide	Alterac-væderskind	claude-haiku-5-5
+12/0	Alterac Ram Hide	Alterak-væderskind	madsvcarlsen
 12/0	Frostwolf Hide	Frostulveskind	madsvcarlsen
 12/0	Stolen Treats	Stjålne Godter	claude-haiku-5-5
 12/0	Theradric Crystal Carving	Theradrics Krystalskulptur	claude-haiku-5-5
@@ -7438,7 +7438,7 @@
 15/2	Turtle Egg (Hawksbill)	Skildpaddeæg (Hawksbill)	claude-haiku-5-5
 15/2	Turtle Egg (Leatherback)	Skildpaddeæg (Leatherback)	claude-haiku-5-5
 15/2	Turtle Egg (Olive)	Skildpaddeæg (Olive)	claude-haiku-5-5
-12/0	Camp Mojache Zukk'ash Report	Zukk'ash-rapport fra Mojache-lejren	claude-haiku-5-5
+12/0	Camp Mojache Zukk'ash Report	Zukk'ash-rapport fra Mojachelejren	madsvcarlsen
 12/0	Katoom's Best Lure	Katooms Bedste Lokkemad	claude-haiku-5-5
 12/0	Skylord Plume	Himmelsherrens Fjerbusk	claude-haiku-5-5
 0/8	Snake Burst Firework	Slangeeksplosionsfyrværkeri	claude-haiku-5-5
@@ -7456,9 +7456,9 @@
 0/8	Sentinel Basic Care Package	Vagtens Grundlæggende Forsyningspakke	claude-haiku-5-5
 0/8	Sentinel Standard Care Package	Vagtens Standard Forsyningspakke	madsvcarlsen
 0/8	Sentinel Advanced Care Package	Vagtens Avancerede Forsyningspakke	claude-haiku-5-5
-0/8	Outrider Advanced Care Package	Forpostrytterens Avancerede Forsyningspakke	claude-haiku-5-5
-0/8	Outrider Basic Care Package	Forpostrytterens Grundlæggende Forsyningspakke	claude-haiku-5-5
-0/8	Outrider Standard Care Package	Forpostrytterens Standard Forsyningspakke	claude-haiku-5-5
+0/8	Outrider Advanced Care Package	Forriderens Avancerede Forsyningspakke	madsvcarlsen
+0/8	Outrider Basic Care Package	Forriderens Grundlæggende Forsyningspakke	madsvcarlsen
+0/8	Outrider Standard Care Package	Forriderens Standard Forsyningspakke	madsvcarlsen
 0/8	Hourglass Sand	Timeglassand	claude-haiku-5-5
 9/1	Pattern: Heavy Timbermaw Belt	Mønster: Tungt Tømmergab-bælte	claude-haiku-5-5
 9/4	Plans: Girdle of the Dawn	Smedeplan: Daggryets Bælte	claude-haiku-5-5
@@ -8144,7 +8144,7 @@
 12/0	Intelligence Report: Skulk Rock	Efterretningsrapport: Snigeklippen	claude-haiku-5-5
 12/0	Intelligence Report: Oneiros	Efterretningsrapport: Oneiros	claude-haiku-5-5
 12/0	Intelligence Report: Twin Colossals	Efterretningsrapport: Tvillingekolosserne	claude-haiku-5-5
-12/0	Intelligence Report: Ruins of Ravenwind	Efterretningsrapport: Ravnevind-ruinerne	claude-haiku-5-5
+12/0	Intelligence Report: Ruins of Ravenwind	Efterretningsrapport: Ravnevindruinerne	madsvcarlsen
 12/0	Fiery Infernal Core	Flammende Infernalkerne	claude-haiku-5-5
 12/0	Shimmering Grave Dust	Glimtende Gravstøv	claude-haiku-5-5
 12/0	Triple-Brewed Molten Lager	Tredobbelt Brygget Smeltet Lager	claude-haiku-5-5
@@ -8438,9 +8438,9 @@
 9/3	Schematic: EZ-Thro Mana Bomb	Tegning: EZ-Thro Manabombe	claude-haiku-5-5
 9/3	Schematic: EZ-Thro Field Transporter: Gadgetzan	Tegning: EZ-Thro Feltransportør: Gadgetzan	madsvcarlsen
 9/3	Schematic: SAF-T Emergency Ripper: Everlook	Tegning: SAF-T Nødflænser: Evigvagt	madsvcarlsen
-9/3	Schematic: EZ and SAF Field Transporter: Mt. Hyjal	Tegning: EZ- og SAF-Feltransportør: Hyjal-bjerget	claude-haiku-5-5
+9/3	Schematic: EZ and SAF Field Transporter: Mt. Hyjal	Tegning: EZ- og SAF-Feltransportør: Hyjalbjerget	madsvcarlsen
 9/3	Schematic: Ultrasafe Rechargeable Battery	Tegning: Ultrasikkert Genopladeligt Batteri	claude-haiku-5-5
-9/3	Schematic: Dimensional Transporter: Mt. Hyjal	Tegning: Dimensionstransporter: Hyjal-bjerget	claude-haiku-5-5
+9/3	Schematic: Dimensional Transporter: Mt. Hyjal	Tegning: Dimensionstransporter: Hyjalbjerget	madsvcarlsen
 9/3	Schematic: Gnomish Poultryizer	Tegning: Gnomisk Fjerkræforvandler	claude-haiku-5-5
 9/3	Schematic: Ultralight Goblin Glider	Tegning: Ultralet Goblinglider	claude-haiku-5-5
 9/3	Schematic: Gnomish Weather Machine	Tegning: Gnomisk Vejrmaskine	claude-haiku-5-5
@@ -8498,7 +8498,7 @@
 12/0	Fresh Pine Needles	Friske Fyrrenåle	claude-haiku-5-5
 12/0	Enchanted Silver Ingot	Fortryllet Sølvbarre	claude-haiku-5-5
 12/0	Pyrewood Blacksmith's Hammer	Bållund-smedens Hammer	madsvcarlsen
-13/0	Fenris Isle Key	Fenris-øens Nøgle	claude-haiku-5-5
+13/0	Fenris Isle Key	Fenrisøens Nøgle	madsvcarlsen
 12/0	Gnomeregan Archival Data	Gnomregan-arkivdata	madsvcarlsen
 12/0	Pristine Leopard Pelt	Makelløs Leopardpels	claude-haiku-5-5
 12/0	Stolen Blasting Powder	Stjålet Sprængpulver	madsvcarlsen
@@ -9223,7 +9223,7 @@
 15/0	Sparkly Necklace	Funklende Halskæde	claude-haiku-5-5
 15/0	False Documents	Falske Dokumenter	claude-haiku-5-5
 15/0	Legal Documents	Juridiske Dokumenter	claude-haiku-5-5
-15/0	Deed to Thandol Span	Skøde til Thandol-broen	claude-haiku-5-5
+15/0	Deed to Thandol Span	Skøde til Thandolbroen	madsvcarlsen
 15/0	Dark Iron Baby Booties	Mørkjernsbabysko	claude-haiku-5-5
 15/0	Letter from the Front	Brev fra Fronten	claude-haiku-5-5
 15/0	Municipal Proclamation	Kommunal Bekendtgørelse	claude-haiku-5-5
@@ -9306,7 +9306,7 @@
 15/0	Ogre Tooth Cleaner	Ogertandrenser	madsvcarlsen
 15/0	Bad Rock	Dårlig Sten	claude-haiku-5-5
 15/0	Bent Wire	Bøjet Tråd	claude-haiku-5-5
-2/10	Hyjal Summit Trash Weapon	Skrotvåben fra Hyjal-toppen	claude-haiku-5-5
+2/10	Hyjal Summit Trash Weapon	Skrotvåben fra Hyjaltoppen	madsvcarlsen
 15/0	Fossilized Insect	Forstenet Insekt	claude-haiku-5-5
 15/0	Tuft of Hair	Hårtot	claude-haiku-5-5
 15/0	Dwarven Skull	Dværgekranie	claude-haiku-5-5
@@ -10733,7 +10733,7 @@
 9/6	Recipe: Potion of Beast Slaying	Opskrift: Bæstedræberdrik	claude-haiku-5-5
 0/8	Savory Whimsyfin Delight	Pikant Lunefinnedelikatesse	claude-haiku-5-5
 15/0	Charged Stone	Opladet Sten	claude-haiku-5-5
-12/0	Thendal Grove Gift Voucher	Thendal-lundens Gavekupon	claude-haiku-5-5
+12/0	Thendal Grove Gift Voucher	Thendallundens Gavekupon	madsvcarlsen
 0/8	Falorne's Homemade Tart	Falornes Hjemmelavet Tærte	claude-haiku-5-5
 12/0	Fel Infused Blossom	Fælindgydt Blomst	claude-haiku-5-5
 12/0	Gently Cursed Bone	Let Forbandet Knogle	claude-haiku-5-5
@@ -12250,7 +12250,7 @@
 9/0	Tablet of Stoneclaw Totem III	Tavle: Stenklototem III	claude-haiku-5-5
 9/0	Grimoire of Life Tap II	Grimoire: Livsaftapning II	claude-haiku-5-5
 4/1	Ritual Amice	Rituelt Amikt	claude-haiku-5-5
-4/3	Outrunner's Pauldrons	Forpostens Skulderstykker	claude-haiku-5-5
+4/3	Outrunner's Pauldrons	Forløberens Skulderstykker	madsvcarlsen
 9/0	Grimoire of Firebolt (Rank 3)	Grimoire: Ildbolt (Rang 3)	claude-haiku-5-5
 9/0	Grimoire of Consume Shadows (Rank 1)	Grimoire: Fortær Skygger (Rang 1)	claude-haiku-5-5
 15/4	Merrick's Bow	Merricks Bue	claude-haiku-5-5
@@ -12676,7 +12676,7 @@
 4/1	Sergeant Major's Cape	Sergentmajorens Kappe	claude-haiku-5-5
 4/1	Phoenix Bindings	Føniksbindinger	claude-haiku-5-5
 15/0	Trainee's Sentinel Nightsaber	Rekrutvagtens Nattesabel	claude-haiku-5-5
-15/0	Trainee's Outrider Wolf	Rekrutforpostulv	claude-haiku-5-5
+15/0	Trainee's Outrider Wolf	Rekruttens Forriderulv	madsvcarlsen
 2/10	Glimmering Staff	Glimtende Stav	claude-haiku-5-5
 2/10	Soulstaff	Sjælestav	claude-haiku-5-5
 4/0	Orb of Mystic Insight	Kugle af Mystisk Indsigt	claude-haiku-5-5
@@ -13188,7 +13188,7 @@
 4/3	Warder's Gauntlet	Vogterens Panserhandske	claude-haiku-5-5
 4/3	Prefect's Gauntlet	Præfektens Panserhandske	claude-haiku-5-5
 4/3	Justicar's Gauntlet	Dommerens Panserhandske	claude-haiku-5-5
-4/2	Prowler's Leather Gloves	Snigerens Læderhandsker	claude-haiku-5-5
+4/2	Prowler's Leather Gloves	Strejferens Læderhandsker	madsvcarlsen
 4/2	Skulker's Leather Gloves	Skjulerens Læderhandsker	claude-haiku-5-5
 4/2	Stalker's Leather Gloves	Snigjægerens Læderhandsker	madsvcarlsen
 4/2	Warden's Leather Gloves	Opsynsmandens Læderhandsker	claude-haiku-5-5
@@ -13817,7 +13817,7 @@
 4/4	Warder's Wristguards	Vogterens Håndledsbeskyttere	claude-haiku-5-5
 4/4	Prefect's Wristguards	Præfektens Håndledsbeskyttere	claude-haiku-5-5
 4/4	Justicar's Wristguards	Justicarens Håndledsbeskyttere	claude-haiku-5-5
-4/2	Prowler's Leather Bracers	Snigerens Læderarmskinner	claude-haiku-5-5
+4/2	Prowler's Leather Bracers	Strejferens Læderarmskinner	madsvcarlsen
 4/2	Skulker's Leather Bracers	Lurerens Læderarmskinner	claude-haiku-5-5
 4/2	Warden's Leather Bracers	Opsynsmandens Læderarmskinner	claude-haiku-5-5
 4/2	Skycaller's Leather Bracers	Himmelkallerens Læderarmskinner	claude-haiku-5-5
@@ -13933,7 +13933,7 @@
 4/4	Warder's Sabatons	Vogterens Stålsko	claude-haiku-5-5
 4/4	Prefect's Sabatons	Præfektens Stålsko	claude-haiku-5-5
 4/4	Justicar's Sabatons	Dommerens Stålsko	claude-haiku-5-5
-4/2	Prowler's Leather Boots	Snigerens Læderstøvler	claude-haiku-5-5
+4/2	Prowler's Leather Boots	Strejferens Læderstøvler	madsvcarlsen
 4/2	Skulker's Leather Boots	Lurerens Læderstøvler	claude-haiku-5-5
 4/2	Warden's Leather Boots	Opsynsmandens Læderstøvler	claude-haiku-5-5
 4/2	Skycaller's Leather Boots	Himmelkalderens Læderstøvler	claude-haiku-5-5
@@ -14803,7 +14803,7 @@
 12/0	Healthy Dragon Scale	Sundt Drageskæl	madsvcarlsen
 0/8	Thornling Seed	Tornlingfrø	claude-haiku-5-5
 12/0	Blackhand's Command	Blackhands Befaling	madsvcarlsen
-0/8	Bottled Alterac Spring Water	Flaskeret Alterac-kildevand	claude-haiku-5-5
+0/8	Bottled Alterac Spring Water	Flaskeret Alterak-kildevand	madsvcarlsen
 12/0	Craftsman's Writ - Dense Weightstone	Håndværkerpåbud - Tæt Vægtsten	madsvcarlsen
 12/0	Craftsman's Writ - Imperial Plate Chest	Håndværkerpåbud - Kejserligt Pladebrystpanser	madsvcarlsen
 12/0	Craftsman's Writ - Volcanic Hammer	Håndværkerpåbud - Vulkansk Hammer	madsvcarlsen
@@ -15083,8 +15083,8 @@
 2/15	Sentinel's Blade	Vagtens Klinge	claude-haiku-5-5
 2/7	Legionnaire's Sword	Legionærens Sværd	claude-haiku-5-5
 2/7	Protector's Sword	Beskytterens Sværd	claude-haiku-5-5
-2/2	Outrider's Bow	Forpostrytterens Bue	claude-haiku-5-5
-2/2	Outrunner's Bow	Løberens Bue	claude-haiku-5-5
+2/2	Outrider's Bow	Forriderens Bue	madsvcarlsen
+2/2	Outrunner's Bow	Forløberens Bue	madsvcarlsen
 2/10	Advisor's Gnarled Staff	Rådgiverens Knudret Stav	claude-haiku-5-5
 2/10	Lorekeeper's Staff	Lorevogterens Stav	claude-haiku-5-5
 12/0	Red Hakkari Bijou	Rødt Hakkari-bijou	claude-haiku-5-5
@@ -15799,7 +15799,7 @@
 4/1	Belt of Faith	Troens Bælte	claude-haiku-5-5
 4/1	Bindings of Faith	Troens Bindinger	claude-haiku-5-5
 15/0	The Phylactery of Kel'Thuzad	Kel'Thuzads Fylakterium	claude-haiku-5-5
-4/4	Outrider's Plate Legguards	Forpostrytterens Pladebenskinner	claude-haiku-5-5
+4/4	Outrider's Plate Legguards	Forriderens Pladebenskinner	madsvcarlsen
 4/1	Glacial Vest	Gletsjervest	madsvcarlsen
 4/1	Glacial Gloves	Gletsjerhandsker	madsvcarlsen
 4/1	Glacial Wrists	Gletsjerhåndledsstykker	madsvcarlsen
@@ -15814,12 +15814,12 @@
 4/4	Icebane Gauntlets	Isbanepanserhandsker	claude-haiku-5-5
 4/4	Icebane Bracers	Isbanearmskinner	madsvcarlsen
 4/4	Sentinel's Plate Legguards	Vagtens Pladebenskinner	madsvcarlsen
-4/3	Outrider's Chain Leggings	Forpostrytterens Kædebenklæder	claude-haiku-5-5
-4/3	Outrider's Mail Leggings	Forpostrytterens Ringbrynjebenklæder	claude-haiku-5-5
+4/3	Outrider's Chain Leggings	Forriderens Kædebenklæder	madsvcarlsen
+4/3	Outrider's Mail Leggings	Forriderens Ringbrynjebenklæder	madsvcarlsen
 4/0	Mark of C'Thun	C'Thuns Mærke	claude-haiku-5-5
-4/2	Outrider's Leather Pants	Forpostrytterens Læderbukser	claude-haiku-5-5
-4/2	Outrider's Lizardhide Pants	Forpostrytterens Øglelæderbukser	claude-haiku-5-5
-4/1	Outrider's Silk Leggings	Forpostrytterens Silkebenklæder	claude-haiku-5-5
+4/2	Outrider's Leather Pants	Forriderens Læderbukser	madsvcarlsen
+4/2	Outrider's Lizardhide Pants	Forriderens Øglelæderbukser	madsvcarlsen
+4/1	Outrider's Silk Leggings	Forriderens Silkebenklæder	madsvcarlsen
 4/3	Sentinel's Chain Leggings	Vagtens Kædebenklæder	claude-haiku-5-5
 4/2	Sentinel's Leather Pants	Vagtens Læderbukser	claude-haiku-5-5
 4/2	Sentinel's Lizardhide Pants	Vagtens Øglelæderbukser	claude-haiku-5-5
@@ -16519,8 +16519,8 @@
 12/0	Book of Deathstones: Orb of Corruption	Dødsstenes Bog: Fordærvelseskugle	claude-haiku-5-5
 12/0	Violet Satchel	Violet Ransel	claude-haiku-5-5
 9/0	Tome of Enchanted Flare	Foliant: Fortryllet Blus	claude-haiku-5-5
-4/0	EZ and SAF Field Transporter: Mt. Hyjal	EZ- og SAF-feltransporter: Hyjal-bjerget	claude-haiku-5-5
-15/4	Dimensional Transporter - Mt. Hyjal	Dimensionstransporter - Hyjal-bjerget	claude-haiku-5-5
+4/0	EZ and SAF Field Transporter: Mt. Hyjal	EZ- og SAF-feltransporter: Hyjalbjerget	madsvcarlsen
+15/4	Dimensional Transporter - Mt. Hyjal	Dimensionstransporter - Hyjalbjerget	madsvcarlsen
 15/4	Rousing Seed Pod	Opvækkende Frøkapsel	claude-haiku-5-5
 9/0	Libram: Seal of Wrath IV	Libram: Vredens Segl IV	claude-haiku-5-5
 9/0	Book of Mark of the Wild VII	Bog om Vildmarkens Mærke VII	claude-haiku-5-5
@@ -16950,7 +16950,7 @@
 4/0	Stormpike Soldier's Pendant	Stormtindesoldatens Vedhæng	madsvcarlsen
 0/8	Stormstout	Stormstærk	claude-haiku-5-5
 4/4	Stronghold Gauntlets	Fæstningspanserhandsker	madsvcarlsen
-15/0	Sylvanas Windrunner's Gold Coin	Sylvanas Windrunners Guldmønt	claude-haiku-5-5
+15/0	Sylvanas Windrunner's Gold Coin	Sylvanas Vindløbers Guldmønt	madsvcarlsen
 4/0	Tabard of the Scarlet Crusade DEPRECATED	[FORÆLDET] Tabard af Skarlagenkorstoget	claude-haiku-5-5
 12/0	The Coldbringer's Eye	Kuldebringerens Øje	claude-haiku-5-5
 12/0	The Greatest Race of Hunters	Det Største Jægerfolk	madsvcarlsen
@@ -17033,7 +17033,7 @@ server	Robes of Insight	Kåber af Indsigt	claude-haiku-5-5
 server	Freezing Band	Frysende Bånd	claude-haiku-5-5
 server	Warden Staff	Opsynsmandsstav	claude-haiku-5-5
 server	Elemental Mage Staff	Elementarmagikerstav	claude-haiku-5-5
-server	Defias Renegade Ring	Defias-renegatring	claude-haiku-5-5
+server	Defias Renegade Ring	Defias-frafaldnes Ring	madsvcarlsen
 server	Feet of the Lynx	Gaupens Fødder	claude-haiku-5-5
 server	Rod of the Sleepwalker	Søvngængerens Stav	claude-haiku-5-5
 server	Lavishly Jeweled Ring	Overdådigt Juvelbesat Ring	claude-haiku-5-5
@@ -18425,16 +18425,16 @@ server	Archer's Cloak	Bueskytterens Kappe	claude-haiku-5-5
 server	Archer's Gloves	Bueskytterens Handsker	claude-haiku-5-5
 server	Archer's Trousers	Bueskytterens Bukser	claude-haiku-5-5
 server	Archer's Shoulderpads	Bueskytterens Skulderbeskyttere	claude-haiku-5-5
-server	Renegade Boots	Renegatstøvler	claude-haiku-5-5
-server	Renegade Bracers	Renegatarmskinner	claude-haiku-5-5
-server	Renegade Chestguard	Renegatbrystbeskytter	claude-haiku-5-5
-server	Renegade Cloak	Renegatkappe	claude-haiku-5-5
-server	Renegade Gauntlets	Renegatpanserhandsker	claude-haiku-5-5
-server	Renegade Belt	Renegatbælte	claude-haiku-5-5
-server	Renegade Circlet	Renegatpandebånd	claude-haiku-5-5
-server	Renegade Leggings	Renegatbenklæder	claude-haiku-5-5
-server	Renegade Pauldrons	Renegatskulderplader	claude-haiku-5-5
-server	Renegade Shield	Renegatskjold	claude-haiku-5-5
+server	Renegade Boots	Den Frafaldnes Støvler	madsvcarlsen
+server	Renegade Bracers	Den Frafaldnes Armskinner	madsvcarlsen
+server	Renegade Chestguard	Den Frafaldnes Brystbeskytter	madsvcarlsen
+server	Renegade Cloak	Den Frafaldnes Kappe	madsvcarlsen
+server	Renegade Gauntlets	Den Frafaldnes Panserhandsker	madsvcarlsen
+server	Renegade Belt	Den Frafaldnes Bælte	madsvcarlsen
+server	Renegade Circlet	Den Frafaldnes Pandebånd	madsvcarlsen
+server	Renegade Leggings	Den Frafaldnes Benklæder	madsvcarlsen
+server	Renegade Pauldrons	Den Frafaldnes Skulderplader	madsvcarlsen
+server	Renegade Shield	Den Frafaldnes Skjold	madsvcarlsen
 server	Sorcerer Drape	Troldmandsklæde	claude-haiku-5-5
 server	Sorcerer Sash	Troldmandsskærf	claude-haiku-5-5
 server	Sorcerer Slippers	Troldmandstøfler	claude-haiku-5-5
@@ -19477,7 +19477,7 @@ server	Warblade of Caer Darrow	Krigsklinge fra Caer Darrow	claude-haiku-5-5
 server	Gravestone War Axe	Gravstenskrigsøkse	claude-haiku-5-5
 server	Darrowspike	Darrow-Pig	claude-haiku-5-5
 server	Crown of Caer Darrow	Krone fra Caer Darrow	claude-haiku-5-5
-server	Darrowshire Strongguard	Darrow-herred Stærkvagt	madsvcarlsen
+server	Darrowshire Strongguard	Darrowherred Stærkvagt	madsvcarlsen
 server	Barov Peasant Caller	Barov Bondekalder	claude-haiku-5-5
 server	Frightalon	Frightalon	claude-haiku-5-5
 server	Mystic's Belt	Mystikerens Bælte	claude-haiku-5-5
@@ -20395,14 +20395,14 @@ server	Bloodspattered Sash	Blodsprøjtet Skærf	claude-haiku-5-5
 server	Bloodspattered Loincloth	Blodsprøjtet Lændeklæde	claude-haiku-5-5
 server	Bloodspattered Shield	Blodsprøjtet Skjold	claude-haiku-5-5
 server	Bloodspattered Wristbands	Blodsprøjtede Armbånd	claude-haiku-5-5
-server	Outrunner's Cord	Løberens Kordel	claude-haiku-5-5
-server	Outrunner's Slippers	Løberens Tøfler	claude-haiku-5-5
-server	Outrunner's Cuffs	Løberens Manchetter	claude-haiku-5-5
-server	Outrunner's Chestguard	Løberens Brystbeskytter	claude-haiku-5-5
-server	Outrunner's Cloak	Løberens Kappe	claude-haiku-5-5
-server	Outrunner's Gloves	Løberens Handsker	claude-haiku-5-5
-server	Outrunner's Legguards	Løberens Benskinner	claude-haiku-5-5
-server	Outrunner's Shield	Løberens Skjold	claude-haiku-5-5
+server	Outrunner's Cord	Forløberens Kordel	madsvcarlsen
+server	Outrunner's Slippers	Forløberens Tøfler	madsvcarlsen
+server	Outrunner's Cuffs	Forløberens Manchetter	madsvcarlsen
+server	Outrunner's Chestguard	Forløberens Brystbeskytter	madsvcarlsen
+server	Outrunner's Cloak	Forløberens Kappe	madsvcarlsen
+server	Outrunner's Gloves	Forløberens Handsker	madsvcarlsen
+server	Outrunner's Legguards	Forløberens Benskinner	madsvcarlsen
+server	Outrunner's Shield	Forløberens Skjold	madsvcarlsen
 server	Grunt's AnkleWraps	Krigskarls Ankelbind	madsvcarlsen
 server	Grunt's Bracers	Krigskarls Armskinner	madsvcarlsen
 server	Grunt's Cape	Krigskarls Kappe	madsvcarlsen
@@ -22239,7 +22239,7 @@ server	Spider Swarm	Edderkoppesværm	claude-haiku-5-5
 server	Gnoll Shaman's Staff	Gnolshamanens Stav	madsvcarlsen
 server	Mark of the Red Flight	Den Røde Drageslægts Mærke	madsvcarlsen
 server	Denmother's Hide	Hulemoderens Hud	claude-haiku-5-5
-server	Heart of Alterac	Alteracs Hjerte	claude-haiku-5-5
+server	Heart of Alterac	Alteraks Hjerte	madsvcarlsen
 server	Syndicate Executioner's Slicer	Syndikatets Bøddelskærer	claude-haiku-5-5
 server	Bearhide Vicegrips	Bjørneskindsskruetvinger	claude-haiku-5-5
 server	Gorefang's Runners	Gorefangs Løbesko	claude-haiku-5-5
@@ -22394,10 +22394,10 @@ server	Kodohide Legguards	Kodoskindsbenskinner	claude-haiku-5-5
 server	Centaur War Chain	Kentaurkrigskæde	claude-haiku-5-5
 server	Guard Captain's Barrier	Vagtkaptajnens Barriere	madsvcarlsen
 server	Feather Padded Treads	Fjerstoppede Støvler	claude-haiku-5-5
-server	Alliance Outrunner's Sword	Alliancens Løbersværd	claude-haiku-5-5
-server	Alliance Outrunner Bow	Alliancens Løberbue	claude-haiku-5-5
-server	Alliance Outrunner Healing Rod	Alliancens Løbers Helbredende Stav	claude-haiku-5-5
-server	Alliance Outrunner Staff	Alliancens Løberstav	claude-haiku-5-5
+server	Alliance Outrunner's Sword	Alliancens Forløbersværd	madsvcarlsen
+server	Alliance Outrunner Bow	Alliancens Forløberbue	madsvcarlsen
+server	Alliance Outrunner Healing Rod	Alliancens Forløbers Helbredende Stav	madsvcarlsen
+server	Alliance Outrunner Staff	Alliancens Forløberstav	madsvcarlsen
 server	Foreman's Enforcers	Formandens Håndhævere	claude-haiku-5-5
 server	Warm Apple Juice	Varm Æblesaft	claude-haiku-5-5
 server	Red Wine Glass	Rødvinsglas	claude-haiku-5-5
@@ -22429,7 +22429,7 @@ server	Krellack's Carapace	Krellacks Pansring	claude-haiku-5-5
 server	Sand-Covered Silk Sash	Sandbelagt Silkeskærf	claude-haiku-5-5
 server	King Mosh's Tooth	Kong Moshs Tand	claude-haiku-5-5
 server	Gruff's Tough Tongue	Gruffs Seje Tunge	claude-haiku-5-5
-server	Matriarch's Prowlers	Matriarkens Snigere	claude-haiku-5-5
+server	Matriarch's Prowlers	Matriarkens Strejfesko	madsvcarlsen
 server	Clutchmother's Guards	Yngelmoderens Beskyttere	claude-haiku-5-5
 server	Big Basher's Belt	Stor Bankers Bælte	claude-haiku-5-5
 server	Ambassador's Bloodrobes	Ambassadørens Blodkåber	claude-haiku-5-5
@@ -22510,7 +22510,7 @@ server	Chaplain's Mitre	Kapellanens Mitra	claude-haiku-5-5
 server	Compound Gloves	Sammensatte Handsker	claude-haiku-5-5
 server	Defias Enforcer's Mask	Defias-håndhæverens Maske	claude-haiku-5-5
 server	Defias Enforcer's Chest	Defias-håndhæverens Brystdel	claude-haiku-5-5
-server	Defias Enforcer's Prowlers	Defias-håndhæverens Snigesko	claude-haiku-5-5
+server	Defias Enforcer's Prowlers	Defias-håndhæverens Strejfesko	madsvcarlsen
 server	Spaulders of Containment	Skulderstykker af Indeslutning	claude-haiku-5-5
 server	Iron-Wrought Cuffs	Jernsmedede Manchetter	claude-haiku-5-5
 server	Mark of Captivity	Fangenskabets Mærke	claude-haiku-5-5

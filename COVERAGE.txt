@@ -9,19 +9,19 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                   120440   166587  72.3%
-Client data                                              64722   100686  64.3%
+TOTAL                                                   120442   166587  72.3%
+Client data                                              64724   100686  64.3%
 Server text                                              55718    65901  84.5%
 GlobalStrings in a hooked window                          8084    22389  36.1%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              33783    56032  60.3%
+Vendelbomål                                              34036    56512  60.2%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5           100131
-  unknown                     45667
-  madsvcarlsen                13901
-  claude-sonnet-5-5             145
+  claude-haiku-5-5            98548
+  unknown                     45869
+  madsvcarlsen                15563
+  claude-sonnet-5-5             131
   claude-opus-5-5                65
   claude                         48
 
@@ -34,7 +34,7 @@ AreaConditionalData.AreaName_lang                            0        2   0.0%  
 AreaPOI.Description_lang                                     0       40   0.0%             no lookup
 AreaPOI.Name_lang                                            0      257   0.0%             no lookup
 AreaPOIState.Description_lang                                0        4   0.0%             no lookup
-AreaTable.AreaName_lang                                   1047     1174  89.2%             
+AreaTable.AreaName_lang                                   1048     1174  89.3%             
 AuctionHouse.Name_lang                                       0        8   0.0%             no lookup
 AvailableSuperDistrict.Description_lang                      0        5   0.0%             no lookup
 AvailableSuperDistrict.DisplayName_lang                      0        6   0.0%             no lookup
@@ -200,7 +200,7 @@ UIExpansionDisplayInfoIcon.FeatureDescription_lang           0        3   0.0%  
 UiMap.Name_lang                                             44       57  77.2%             
 UiWidgetStringSource.Value_lang                              0       87   0.0%             no lookup
 Vignette.Name_lang                                           0        2   0.0%             no lookup
-WMOAreaTable.AreaName_lang                                1379     1446  95.4%             
+WMOAreaTable.AreaName_lang                                1380     1446  95.4%             
 
 Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup
