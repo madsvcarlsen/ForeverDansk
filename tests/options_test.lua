@@ -23,6 +23,7 @@ function CreateSettingsButtonInitializer(name, text, click) buttons[#buttons + 1
 C_AddOns.DisableAddOn = function(name) client.disabled = name end
 local shown
 function StaticPopup_Show(name) shown = name end
+function StaticPopup_Hide(name) if shown == name then shown = nil end end
 local alt = false
 function IsAltKeyDown() return alt end
 
@@ -43,4 +44,22 @@ assert(ns.statusText.text:find("github.com/madsvcarlsen/ForeverDansk", 1, true),
 assert(buttons[1] and buttons[1].name == "Slå ForeverDansk fra", "the options page has a turn-off button")
 buttons[1].click()
 assert(shown == "FOREVERDANSK_DISABLE", "turning off asks first")
+local names = checkboxes[2]
+assert(names.name == "Navne (Names)" and names.get() == true, "names are translated by default")
+shown = nil
+names.set(false)
+assert(ForeverDanskDB.off.names == true and shown == "FOREVERDANSK_RELOAD", "turning a part off asks to reload")
+names.set(true)
+assert(ForeverDanskDB.off.names == nil and shown == nil, "turning a part back on before a reload closes the reload question")
+assert(checkboxes[5].name == "Trolddomme (Spells)" and checkboxes[6].name == "Hverv og tale (Quests)")
+ForeverDanskDB = { off = "broken" }
+assert(client.load("Windows/Options.lua").off, "a broken saved value is ignored")
+ForeverDanskDB = { off = { places = true, quests = true, names = true, spells = true } }
+local parts = client.load("Windows/Options.lua", "Windows/UnitTooltip.lua", "Windows/Quest.lua")
+assert(parts.PAGE_TEXT.Stormwind == nil and parts.FACTION_NAMES.Stormwind == nil and parts.FACTION_NAMES["Darkspear Trolls"], "city factions follow the places part")
+assert(next(parts.PAGE_TEXT), "character page texts stay translated")
+assert(parts.npcName("Stormwind Guard") == nil and parts.npcName("Captain Foo") == nil, "ranks and roles follow the names part")
+assert(parts.objectiveText("0/10 Kobold Vermin slain") == nil, "objectives follow the quests part")
+assert(next(parts.PLACE_NAMES) == nil and next(parts.SPEECH) == nil and next(parts.QUEST_TEXT) == nil, "parts turned off are empty")
+assert(next(parts.SPELL_NAMES) == nil and next(parts.ITEM_NAMES), "spells and items are separate parts")
 print("ok options")

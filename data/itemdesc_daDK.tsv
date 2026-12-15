@@ -213,7 +213,7 @@ desc	A crescent moon dangling from a silver chain.	En halvmåne, der hænger i e
 desc	This letter is encrypted and indecipherable.	Dette brev er krypteret og umuligt at tyde.	claude-haiku-5-5
 desc	Dwarves aren't known for their subtlety.	Dværge er ikke just kendt for deres diskretion.	claude-haiku-5-5
 desc	Teaches you how to make a Mighty Iron Hammer.	Lærer dig at fremstille en Mægtig Jernhammer.	claude-haiku-5-5
-desc	Teaches you how to make a Copper Chain Vest.	Lærer dig at fremstille en Kobberkædevest.	claude-haiku-5-5
+desc	Teaches you how to make a Copper Chain Vest.	Lærer dig at fremstille en Kobberbrynjevest.	madsvcarlsen
 desc	Teaches you how to make Gemmed Copper Gauntlets.	Lærer dig at fremstille Ædelstensbesatte Kobberpanserhandsker.	claude-haiku-5-5
 desc	Teaches you how to make Green Iron Boots.	Lærer dig at fremstille Grønne Jernstøvler.	claude-haiku-5-5
 desc	Teaches you how to make Green Iron Gauntlets.	Lærer dig at fremstille Grønne Jernpanserhandsker.	claude-haiku-5-5
@@ -775,7 +775,7 @@ desc	Used to collect the fiery essence of Bael'Gar.	Bruges til at indsamle den b
 desc	Teaches you how to make a Dark Iron Pulverizer.	Lærer dig at fremstille en Mørkjernspulveriser.	claude-haiku-5-5
 desc	Teaches you how to make a Dark Iron Sunderer.	Lærer dig at fremstille en Mørkjernsrevner.	claude-haiku-5-5
 desc	Teaches you how to make Dark Iron Plate.	Lærer dig at fremstille Mørkjernsplade.	claude-haiku-5-5
-desc	Teaches you how to make Dark Iron Mail.	Lærer dig at fremstille Mørkjernspanser.	claude-haiku-5-5
+desc	Teaches you how to make Dark Iron Mail.	Lærer dig at fremstille Mørkjernsbrynje.	madsvcarlsen
 desc	Teaches you how to make Dark Iron Shoulders.	Lærer dig at fremstille Mørkjernsskuldre.	claude-haiku-5-5
 desc	To: Krinkle Goodsteel, Tanaris	Til: Krinkle Godstål, Tanaris	claude-haiku-5-5
 desc	Dark runes skitter across the surface.	Mørke runer krible hen over overfladen.	claude-haiku-5-5
@@ -850,7 +850,7 @@ desc	Teaches you how to make Stronghold Gauntlets.	Lærer dig at fremstille Fæs
 desc	Teaches you how to make Enchanted Thorium Helm.	Lærer dig at fremstille en Fortryllet Thoriumhjelm.	claude-haiku-5-5
 desc	Teaches you how to make Enchanted Thorium Leggings.	Lærer dig at fremstille Fortryllede Thoriumbenklæder.	claude-haiku-5-5
 desc	Teaches you how to make an Enchanted Thorium Breastplate.	Lærer dig at fremstille en Fortryllet Thoriumbrystplade.	claude-haiku-5-5
-desc	Teaches you how to make Invulnerable Mail.	Lærer dig at fremstille Usårlig Panser.	claude-haiku-5-5
+desc	Teaches you how to make Invulnerable Mail.	Lærer dig at fremstille Usårlig Brynje.	madsvcarlsen
 desc	Covered in demonic runes.	Dækket af dæmoniske runer.	claude-haiku-5-5
 desc	It's got enough juice to set a large tent on fire!	Den har nok kraft til at sætte et stort telt i brand!	claude-haiku-5-5
 desc	Teaches you how to make an Ornate Thorium Handaxe.	Lærer dig at fremstille en Udsmykket Thoriumhåndøkse.	claude-haiku-5-5
@@ -1103,10 +1103,10 @@ desc	Teaches you how to sew Flarecore Gloves.	Lærer dig at sy Flarecore-handske
 desc	Teaches you how to craft Corehound Boots.	Lærer dig at fremstille Corehound-støvler.	claude-haiku-5-5
 desc	Teaches you how to craft a Molten Helm.	Lærer dig at fremstille en Smeltet Hjelm.	claude-haiku-5-5
 desc	Teaches you how to craft Black Dragonscale Boots.	Lærer dig at fremstille Sorte Dragehudsstøvler.	claude-haiku-5-5
-desc	Teaches you how to make a Fiery Chain Girdle.	Lærer dig at fremstille et Brændende Kædebælte.	claude-haiku-5-5
+desc	Teaches you how to make a Fiery Chain Girdle.	Lærer dig at fremstille et Flammende Brynjebælte.	madsvcarlsen
 desc	Teaches you how to make Dark Iron Bracers.	Lærer dig at fremstille Mørkjern-armskinner.	claude-haiku-5-5
 desc	Teaches you how to make Dark Iron Leggings.	Lærer dig at fremstille Mørkjern-benklæder.	claude-haiku-5-5
-desc	Teaches you how to make Fiery Chain Shoulders.	Lærer dig at fremstille Brændende Kædeskuldre.	claude-haiku-5-5
+desc	Teaches you how to make Fiery Chain Shoulders.	Lærer dig at fremstille Fyrige Brynjeskulderstykker.	madsvcarlsen
 desc	Teaches you how to make a Dark Iron Reaver.	Lærer dig at fremstille en Mørkjern-Plyndrer.	claude-haiku-5-5
 desc	Teaches you how to make a Dark Iron Destroyer.	Lærer dig at fremstille en Mørkjern-Ødelægger.	claude-haiku-5-5
 desc	Teaches you how to cook Mithril Head Trout.	Lærer dig at tilberede Mithril-hovedørred.	claude-haiku-5-5
@@ -1517,7 +1517,7 @@ desc	Its red juice can leave an indelible stain on your clothing, so be careful.
 desc	Crudely crafted, mostly from dark iron, these bracers exhibit trace amounts of a shiny metal.	Grovt smedet, mest af mørkt jern, har disse armskinner spor af et blankt metal.	claude-haiku-5-5
 desc	Teaches you how to make a Jagged Obsidian Shield.	Lærer dig at fremstille et Takket Obsidianskjold.	claude-haiku-5-5
 desc	Teaches you how to make the Black Grasp of the Destroyer.	Lærer dig at fremstille Ødelæggerens Sorte Greb.	claude-haiku-5-5
-desc	Teaches you how to make an Obsidian Mail Tunic.	Lærer dig at fremstille en Obsidiankædetunika.	claude-haiku-5-5
+desc	Teaches you how to make an Obsidian Mail Tunic.	Lærer dig at fremstille en Obsidianbrynjetunika.	madsvcarlsen
 desc	Teaches you how to make a Thick Obsidian Breastplate.	Lærer dig at fremstille en Tyk Obsidianbrystplade.	claude-haiku-5-5
 desc	The silithid have left little to the corpse of this champion of the Cenarion Circle.	Silithiderne har ikke ladet meget blive tilbage af liget af denne helt fra Cenarion-kredsen.	claude-haiku-5-5
 desc	This night elvic antiquity has been frozen solid by the Frostmaul giants. Handle with care.	Denne natelviske antikvitet er frosset helt fast af Frostkølle-kæmperne. Håndteres med omhu.	claude-haiku-5-5
@@ -1741,7 +1741,7 @@ desc	Teaches you how to make a Hyperconductive Goldwap	Lærer dig at fremstille 
 desc	Teaches you how to brew a Mildly Irradiated Rejuvenation Potion.	Lærer dig at brygge en svagt bestrålet Forynget Drik.	claude-haiku-5-5
 desc	Teaches you how to craft a bundle of Faintly Glowing Leather. 	Lærer dig at fremstille et bundt svagt lysende læder.	claude-haiku-5-5
 desc	Teaches you how to craft a spool of Hyperconductive Arcano-Filament. 	Lærer dig at fremstille en spole hyperledende arkanfilament.	claude-haiku-5-5
-desc	Teaches you how to sew Invoker's Cord.	Lærer dig at sy Påkalderens Snor.	claude-haiku-5-5
+desc	Teaches you how to sew Invoker's Cord.	Lærer dig at sy Påkalderens Snorebælte.	madsvcarlsen
 desc	Teaches you how to sew Invoker's Mantle.	Lærer dig at sy Påkalderens Kappe.	claude-haiku-5-5
 desc	Teaches you how to make a Reflective Truesilver Braincage.	Lærer dig at fremstille et reflekterende hjernebur af sandsølv.	claude-haiku-5-5
 desc	Teaches you how to make Low-Background Truesilver Plates.	Lærer dig at fremstille plader af sandsølv med lav baggrundsstråling.	claude-haiku-5-5
@@ -1859,16 +1859,16 @@ desc	A well-worn tome with countless chapters of mechanisms, schematics, experim
 desc	|cnEPIC_PURPLE_COLOR:Feralheart Fists|r and |cnRARE_BLUE_COLOR:Feralheart Girdle|r (Feral DPS Specialization)	|cnEPIC_PURPLE_COLOR:Vildhjertenæver|r og |cnRARE_BLUE_COLOR:Vildhjertebælte|r (Vildskab, DPS-specialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Feralheart Hands|r and |cnRARE_BLUE_COLOR:Feralheart Sash|r (Balance Specialization)	|cnEPIC_PURPLE_COLOR:Vildhjertehænder|r og |cnRARE_BLUE_COLOR:Vildhjerteskærpe|r (Balance-specialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Feralheart Grips|r and |cnRARE_BLUE_COLOR:Feralheart Waistguard|r (Feral Tank Specialization)	|cnEPIC_PURPLE_COLOR:Vildhjertegreb|r og |cnRARE_BLUE_COLOR:Vildhjertetaillebeskytter|r (Vildskab, tank-specialisering)	claude-haiku-5-5
-desc	|cnEPIC_PURPLE_COLOR:Feralheart Gauntlets|r and |cnRARE_BLUE_COLOR:Feralheart Cord|r (Restoration Specialization)	|cnEPIC_PURPLE_COLOR:Vildhjertestulper|r og |cnRARE_BLUE_COLOR:Vildhjertesnor|r (Genopretningsspecialisering)	claude-haiku-5-5
+desc	|cnEPIC_PURPLE_COLOR:Feralheart Gauntlets|r and |cnRARE_BLUE_COLOR:Feralheart Cord|r (Restoration Specialization)	|cnEPIC_PURPLE_COLOR:Vildhjertestulper|r og |cnRARE_BLUE_COLOR:Vildhjertets Snorebælte|r (Genopretningsspecialisering)	madsvcarlsen
 desc	|cnEPIC_PURPLE_COLOR:Beastmaster's Gauntlets|r and |cnRARE_BLUE_COLOR:Beastmaster's Belt|r (Ranged DPS Specialization)	|cnEPIC_PURPLE_COLOR:Dyremesters Stulper|r og |cnRARE_BLUE_COLOR:Dyremesters Bælte|r (Skydevåben, DPS-specialisering)	claude-haiku-5-5
-desc	|cnEPIC_PURPLE_COLOR:Soulforge Fists|r and |cnRARE_BLUE_COLOR:Soulforge Cord|r (Holy Specialization)	|cnEPIC_PURPLE_COLOR:Sjælesmedjenæver|r og |cnRARE_BLUE_COLOR:Sjælesmedjesnor|r (Hellig-specialisering)	claude-haiku-5-5
+desc	|cnEPIC_PURPLE_COLOR:Soulforge Fists|r and |cnRARE_BLUE_COLOR:Soulforge Cord|r (Holy Specialization)	|cnEPIC_PURPLE_COLOR:Sjælesmedjenæver|r og |cnRARE_BLUE_COLOR:Sjælesmedjens Snorebælte|r (Hellig-specialisering)	madsvcarlsen
 desc	|cnEPIC_PURPLE_COLOR:Soulforge Gauntlets|r and |cnRARE_BLUE_COLOR:Soulforge Belt|r Retribution Specialization)	|cnEPIC_PURPLE_COLOR:Sjælesmedjestulper|r og |cnRARE_BLUE_COLOR:Sjælesmedjebælte|r (Gengældelsesspecialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Soulforge Handguards|r and |cnRARE_BLUE_COLOR:Soulforge Waistguard|r Protection Specialization)	|cnEPIC_PURPLE_COLOR:Sjælesmedjehåndbeskyttere|r og |cnRARE_BLUE_COLOR:Sjælesmedjetaillebeskytter|r (Beskyttelsesspecialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Virtuous Mitts|r and |cnRARE_BLUE_COLOR:Virtuous Belt|r Healer Specialization)	|cnEPIC_PURPLE_COLOR:Dydige Vanter|r og |cnRARE_BLUE_COLOR:Dydigt Bælte|r (Heler-specialisering)	claude-haiku-5-5
-desc	|cnEPIC_PURPLE_COLOR:Virtuous Hands|r and |cnRARE_BLUE_COLOR:Virtuous Cord|r Shadow Specialization)	|cnEPIC_PURPLE_COLOR:Dydige Hænder|r og |cnRARE_BLUE_COLOR:Dydig Snor|r (Skyggespecialisering)	claude-haiku-5-5
+desc	|cnEPIC_PURPLE_COLOR:Virtuous Hands|r and |cnRARE_BLUE_COLOR:Virtuous Cord|r Shadow Specialization)	|cnEPIC_PURPLE_COLOR:Dydige Hænder|r og |cnRARE_BLUE_COLOR:Den Dydiges Snorebælte|r (Skyggespecialisering)	madsvcarlsen
 desc	|cnEPIC_PURPLE_COLOR:Darkmantle Grips|r and |cnRARE_BLUE_COLOR:Darkmantle Belt|r (Melee DPS Specialization)	|cnEPIC_PURPLE_COLOR:Mørkets Greb|r og |cnRARE_BLUE_COLOR:Mørkets Bælte|r (Nærkamp, DPS-specialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Grasp of the Five Thunders|r and |cnRARE_BLUE_COLOR:Sash of the Five Thunders|r (Restoration Specialization)	|cnEPIC_PURPLE_COLOR:De Fem Tordeners Greb|r og |cnRARE_BLUE_COLOR:De Fem Tordeners Skærpe|r (Genopretningsspecialisering)	claude-haiku-5-5
-desc	|cnEPIC_PURPLE_COLOR:Gauntlets of the Five Thunders|r and |cnRARE_BLUE_COLOR:Cord of the Five Thunders|r (Elemental Specialization)	|cnEPIC_PURPLE_COLOR:De Fem Tordeners Stulper|r og |cnRARE_BLUE_COLOR:De Fem Tordeners Snor|r (Elementarspecialisering)	claude-haiku-5-5
+desc	|cnEPIC_PURPLE_COLOR:Gauntlets of the Five Thunders|r and |cnRARE_BLUE_COLOR:Cord of the Five Thunders|r (Elemental Specialization)	|cnEPIC_PURPLE_COLOR:De Fem Tordeners Stulper|r og |cnRARE_BLUE_COLOR:De Fem Tordeners Snorebælte|r (Elementarspecialisering)	madsvcarlsen
 desc	|cnEPIC_PURPLE_COLOR:Fists of the Five Thunders|r and |cnRARE_BLUE_COLOR:Girdle of the Five Thunders|r (Enhancement DPS Specialization)	|cnEPIC_PURPLE_COLOR:De Fem Tordeners Næver|r og |cnRARE_BLUE_COLOR:De Fem Tordeners Bælte|r (Forstærkning, DPS-specialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Deathmist Wraps|r and |cnRARE_BLUE_COLOR:Deathmist Belt|r (Ranged DPS Specialization)	|cnEPIC_PURPLE_COLOR:Dødstågens Viklinger|r og |cnRARE_BLUE_COLOR:Dødstågens Bælte|r (Skydevåben, DPS-specialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Handguard of Heroism|r and |cnRARE_BLUE_COLOR:Waistguard of Heroism|r (Protection Specialization)	|cnEPIC_PURPLE_COLOR:Heltemods Håndbeskytter|r og |cnRARE_BLUE_COLOR:Heltemods Taillebeskytter|r (Beskyttelsesspecialisering)	claude-haiku-5-5
@@ -1903,7 +1903,7 @@ desc	|cnEPIC_PURPLE_COLOR:Virtuous Cowl|r and |cnEPIC_PURPLE_COLOR:Virtuous Gown
 desc	|cnEPIC_PURPLE_COLOR:Darkmantle Capl|r and |cnEPIC_PURPLE_COLOR:Darkmantle Tunic|r (Melee DPS Specialization)	|cnEPIC_PURPLE_COLOR:Mørkets Hue|r og |cnEPIC_PURPLE_COLOR:Mørkets Tunika|r (Nærkamp, DPS-specialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Crown of the Five Thunders|r and |cnEPIC_PURPLE_COLOR:Tunic of the Five Thunders|r (Restoration Specialization)	|cnEPIC_PURPLE_COLOR:De Fem Tordeners Krone|r og |cnEPIC_PURPLE_COLOR:De Fem Tordeners Tunika|r (Genopretningsspecialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Coif of the Five Thunders|r and |cnEPIC_PURPLE_COLOR:Vest of the Five Thunders|r (Elemental Specialization)	|cnEPIC_PURPLE_COLOR:Hætte af de Fem Tordener|r og |cnEPIC_PURPLE_COLOR:Vest af de Fem Tordener|r (Elementarspecialisering)	claude-haiku-5-5
-desc	|cnEPIC_PURPLE_COLOR:Face of the Five Thunders|r and |cnEPIC_PURPLE_COLOR:Chain of the Five Thunders|r (Enhancement DPS Specialization)	|cnEPIC_PURPLE_COLOR:Ansigt af de Fem Tordener|r og |cnEPIC_PURPLE_COLOR:Kæde af de Fem Tordener|r (Forbedringsspecialisering, DPS)	claude-haiku-5-5
+desc	|cnEPIC_PURPLE_COLOR:Face of the Five Thunders|r and |cnEPIC_PURPLE_COLOR:Chain of the Five Thunders|r (Enhancement DPS Specialization)	|cnEPIC_PURPLE_COLOR:Ansigt af de Fem Tordener|r og |cnEPIC_PURPLE_COLOR:Brynje af de Fem Tordener|r (Forbedringsspecialisering, DPS)	madsvcarlsen
 desc	|cnEPIC_PURPLE_COLOR:Deathmist Maskl|r and |cnEPIC_PURPLE_COLOR:Deathmist Robe|r (Ranged DPS Specialization)	|cnEPIC_PURPLE_COLOR:Maske af Dødstågen|r og |cnEPIC_PURPLE_COLOR:Robe af Dødstågen|r (Fjernkampsspecialisering, DPS)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Faceguard of Heroisml|r and |cnEPIC_PURPLE_COLOR:Chestguard of Heroism|r (Protection Specialization)	|cnEPIC_PURPLE_COLOR:Ansigtsskærm af Heltemod|r og |cnEPIC_PURPLE_COLOR:Brystskærm af Heltemod|r (Beskyttelsesspecialisering)	claude-haiku-5-5
 desc	|cnEPIC_PURPLE_COLOR:Crown of Heroisml|r and |cnEPIC_PURPLE_COLOR:Breastplate of Heroism|r (Melee DPS Specialization)	|cnEPIC_PURPLE_COLOR:Krone af Heltemod|r og |cnEPIC_PURPLE_COLOR:Brystplade af Heltemod|r (Nærkampsspecialisering, DPS)	claude-haiku-5-5
@@ -1930,7 +1930,7 @@ desc	A well-worn fictional novel with handwritten notes in the margins. An inter
 desc	A controversial collection of notes questioning the dangers of the Scourge. A fine addition to any library's collection.	En kontroversiel samling noter, der sætter spørgsmålstegn ved Svøbets farer. En fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
 desc	A beginner's guide to one's first foray into raising the dead. A fine addition to any library's collection.	En begynderguide til ens første forsøg på at genrejse de døde. En fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
 desc	Teaches you how to craft Green Dragonscale Gauntlets.	Lærer dig at fremstille grønne drageskælspanserhandsker.	claude-haiku-5-5
-desc	Teaches you how to make Invincible Mail.	Lærer dig at fremstille uovervindelig ringbrynje.	claude-haiku-5-5
+desc	Teaches you how to make Invincible Mail.	Lærer dig at fremstille Uovervindelig Brynje.	madsvcarlsen
 desc	Teaches you how to make Tempest Gauntlets.	Lærer dig at fremstille stormpanserhandsker.	claude-haiku-5-5
 desc	Teaches you how to make a Warcrest of the Great Chief.	Lærer dig at fremstille en krigskam fra den store høvding.	claude-haiku-5-5
 desc	Teaches you how to make a Sageblade of the Archmagus.	Lærer dig at fremstille en vismandsklinge fra Ærkemageren.	claude-haiku-5-5
@@ -1996,7 +1996,7 @@ desc	Teaches you how to craft Scarlet Infiltrator's Trousers.	Lærer dig at frem
 desc	Teaches you how to craft Scarlet Infiltrator's Shoes.	Lærer dig at fremstille Skarlagen-infiltratorens Sko.	claude-haiku-5-5
 desc	Teaches you how to craft Scarlet Huntsman's Coif.	Lærer dig at fremstille Skarlagen-jægerens Hue.	claude-haiku-5-5
 desc	Teaches you how to craft Scarlet Huntsman's Pauldrons.	Lærer dig at fremstille Skarlagen-jægerens Skulderstykker.	claude-haiku-5-5
-desc	Teaches you how to craft Scarlet Huntsman's Chain.	Lærer dig at fremstille Skarlagen-jægerens Kæde.	claude-haiku-5-5
+desc	Teaches you how to craft Scarlet Huntsman's Chain.	Lærer dig at fremstille Skarlagen-jægerens Brynje.	madsvcarlsen
 desc	Teaches you how to craft Scarlet Huntsman's Wristguards.	Lærer dig at fremstille Skarlagen-jægerens Håndledsbeskyttere.	claude-haiku-5-5
 desc	Teaches you how to craft Scarlet Huntsman's Handguards.	Lærer dig at fremstille Skarlagen-jægerens Håndbeskyttere.	claude-haiku-5-5
 desc	Teaches you how to craft Scarlet Huntsman's Clasp.	Lærer dig at fremstille Skarlagen-jægerens Spænde.	claude-haiku-5-5
@@ -2233,21 +2233,21 @@ desc	Teaches you how to craft Sterling Silver Leggings.	Lærer dig at fremstille
 desc	Teaches you how to craft Sterling Silver Gauntlet.	Lærer dig at fremstille Sterlingsølvpanserhandske.	claude-haiku-5-5
 desc	Teaches you how to craft Sterling Silver Shoulders.	Lærer dig at fremstille Sterlingsølvskulderstykker.	claude-haiku-5-5
 desc	Teaches you how to craft Sterling Silver Breastplate.	Lærer dig at fremstille Sterlingsølvbrystplade.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Chain Shirt.	Lærer dig at fremstille Veteranens Kædebrynje.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Chain Shirt.	Lærer dig at fremstille Vagtens Kædebrynje.	madsvcarlsen
-desc	Teaches you how to craft Protector's Chain Shirt.	Lærer dig at fremstille Beskytterens Kædebrynje.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Chain Shirt.	Lærer dig at fremstille Akolyttens Kædebrynje.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Chain Shirt.	Lærer dig at fremstille Korsfarerens Kædebrynje.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Chain Leggings.	Lærer dig at fremstille Veteranens Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Chain Leggings.	Lærer dig at fremstille Vagtens Kædebenklæder.	madsvcarlsen
-desc	Teaches you how to craft Protector's Chain Leggings.	Lærer dig at fremstille Beskytterens Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Chain Leggings.	Lærer dig at fremstille Akolyttens Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Chain Leggings.	Lærer dig at fremstille Korsfarerens Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Chain Helm.	Lærer dig at fremstille Veteranens Kædehjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Chain Helm.	Lærer dig at fremstille Vagtens Kædehjelm.	madsvcarlsen
-desc	Teaches you how to craft Protector's Chain Helm.	Lærer dig at fremstille Beskytterens Kædehjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Chain Helm.	Lærer dig at fremstille Akolyttens Kædehjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Chain Helm.	Lærer dig at fremstille Korsfarerens Kædehjelm.	claude-haiku-5-5
+desc	Teaches you how to craft Veteran's Chain Shirt.	Lærer dig at fremstille Veteranens Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Guard's Chain Shirt.	Lærer dig at fremstille Vagtens Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Protector's Chain Shirt.	Lærer dig at fremstille Beskytterens Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Chain Shirt.	Lærer dig at fremstille Akolyttens Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Chain Shirt.	Lærer dig at fremstille Korsfarerens Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Veteran's Chain Leggings.	Lærer dig at fremstille Veteranens Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Guard's Chain Leggings.	Lærer dig at fremstille Vagtens Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Protector's Chain Leggings.	Lærer dig at fremstille Beskytterens Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Chain Leggings.	Lærer dig at fremstille Akolyttens Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Chain Leggings.	Lærer dig at fremstille Korsfarerens Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Veteran's Chain Helm.	Lærer dig at fremstille Veteranens Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Guard's Chain Helm.	Lærer dig at fremstille Vagtens Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Protector's Chain Helm.	Lærer dig at fremstille Beskytterens Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Chain Helm.	Lærer dig at fremstille Akolyttens Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Chain Helm.	Lærer dig at fremstille Korsfarerens Brynjehjelm.	madsvcarlsen
 desc	Teaches you how to craft Veteran's Boots.	Lærer dig at fremstille Veteranens Støvler.	claude-haiku-5-5
 desc	Teaches you how to craft Guard's Boots.	Lærer dig at fremstille Vagtens Støvler.	madsvcarlsen
 desc	Teaches you how to craft Protector's Boots.	Lærer dig at fremstille Beskytterens Støvler.	claude-haiku-5-5
@@ -2258,26 +2258,26 @@ desc	Teaches you how to craft Guard's Gloves.	Lærer dig at fremstille Vagtens H
 desc	Teaches you how to craft Protector's Gloves.	Lærer dig at fremstille Beskytterens Handsker.	claude-haiku-5-5
 desc	Teaches you how to craft Acolyte's Gloves.	Lærer dig at fremstille Akolyttens Handsker.	claude-haiku-5-5
 desc	Teaches you how to craft Crusader's Gloves.	Lærer dig at fremstille Korsfarerens Handsker.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Chain Belt.	Lærer dig at fremstille Veteranens Kædebælte.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Chain Belt.	Lærer dig at fremstille Vagtens Kædebælte.	madsvcarlsen
-desc	Teaches you how to craft Protector's Chain Belt.	Lærer dig at fremstille Beskytterens Kædebælte.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Chain Belt.	Lærer dig at fremstille Akolythens Kædebælte.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Chain Belt.	Lærer dig at fremstille Korsfarerens Kædebælte.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Silvered Chain Shirt.	Lærer dig at fremstille Veteranens Forsølvede Kædeskjorte.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Silvered Chain Shirt.	Lærer dig at fremstille Vagtens Forsølvede Kædeskjorte.	madsvcarlsen
-desc	Teaches you how to craft Protector's Silvered Chain Shirt.	Lærer dig at fremstille Beskytterens Forsølvede Kædeskjorte.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Silvered Chain Shirt.	Lærer dig at fremstille Akolyttens Forsølvede Kædeskjorte.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Silvered Chain Shirt.	Lærer dig at fremstille Korsfarerens Forsølvede Kædeskjorte.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Silvered Chain Leggings.	Lærer dig at fremstille Veteranens Forsølvede Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Silvered Chain Leggings.	Lærer dig at fremstille Vagtens Forsølvede Kædebenklæder.	madsvcarlsen
-desc	Teaches you how to craft Protector's Silvered Chain Leggings.	Lærer dig at fremstille Beskytterens Forsølvede Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Silvered Chain Leggings.	Lærer dig at fremstille Akolyttens Forsølvede Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Silvered Chain Leggings.	Lærer dig at fremstille Korsfarerens Forsølvede Kædebenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Veteran's Silvered Chain Helm.	Lærer dig at fremstille Veteranens Forsølvede Kædehjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Guard's Silvered Chain Helm.	Lærer dig at fremstille Vagtens Forsølvede Kædehjelm.	madsvcarlsen
-desc	Teaches you how to craft Protector's Silvered Chain Helm.	Lærer dig at fremstille Beskytterens Forsølvede Kædehjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Acolyte's Silvered Chain Helm.	Lærer dig at fremstille Akolyttens Forsølvede Kædehjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Crusader's Silvered Chain Helm.	Lærer dig at fremstille Korsfarerens Forsølvede Kædehjelm.	claude-haiku-5-5
+desc	Teaches you how to craft Veteran's Chain Belt.	Lærer dig at fremstille Veteranens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Guard's Chain Belt.	Lærer dig at fremstille Vagtens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Protector's Chain Belt.	Lærer dig at fremstille Beskytterens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Chain Belt.	Lærer dig at fremstille Akolyttens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Chain Belt.	Lærer dig at fremstille Korsfarerens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Veteran's Silvered Chain Shirt.	Lærer dig at fremstille Veteranens Forsølvede Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Guard's Silvered Chain Shirt.	Lærer dig at fremstille Vagtens Forsølvede Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Protector's Silvered Chain Shirt.	Lærer dig at fremstille Beskytterens Forsølvede Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Silvered Chain Shirt.	Lærer dig at fremstille Akolyttens Forsølvede Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Silvered Chain Shirt.	Lærer dig at fremstille Korsfarerens Forsølvede Brynjeskjorte.	madsvcarlsen
+desc	Teaches you how to craft Veteran's Silvered Chain Leggings.	Lærer dig at fremstille Veteranens Forsølvede Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Guard's Silvered Chain Leggings.	Lærer dig at fremstille Vagtens Forsølvede Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Protector's Silvered Chain Leggings.	Lærer dig at fremstille Beskytterens Forsølvede Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Silvered Chain Leggings.	Lærer dig at fremstille Akolyttens Forsølvede Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Silvered Chain Leggings.	Lærer dig at fremstille Korsfarerens Forsølvede Brynjebenklæder.	madsvcarlsen
+desc	Teaches you how to craft Veteran's Silvered Chain Helm.	Lærer dig at fremstille Veteranens Forsølvede Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Guard's Silvered Chain Helm.	Lærer dig at fremstille Vagtens Forsølvede Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Protector's Silvered Chain Helm.	Lærer dig at fremstille Beskytterens Forsølvede Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Acolyte's Silvered Chain Helm.	Lærer dig at fremstille Akolyttens Forsølvede Brynjehjelm.	madsvcarlsen
+desc	Teaches you how to craft Crusader's Silvered Chain Helm.	Lærer dig at fremstille Korsfarerens Forsølvede Brynjehjelm.	madsvcarlsen
 desc	Teaches you how to craft Hard Gold Cuirass.	Lærer dig at fremstille Hårdguldbrystplade.	claude-haiku-5-5
 desc	Teaches you how to craft Hard Gold Boots.	Lærer dig at fremstille Hårdguldstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Hard Gold Bracers.	Lærer dig at fremstille Hårdguldarmskinner.	claude-haiku-5-5
@@ -2370,7 +2370,7 @@ desc	Teaches you how to craft Savory Whimsyfin Delight.	Lærer dig at fremstille
 desc	A deceptively heavy stone.	En bedragerisk tung sten.	claude-haiku-5-5
 desc	Teaches you how to craft Slimeslayer's Adaptive Robes.	Lærer dig at fremstille Slimedræberens Adaptive Kåber.	claude-haiku-5-5
 desc	Teaches you how to craft Slimeslayer's Adaptive Cuffs.	Lærer dig at fremstille Slimedræberens Adaptive Manchetter.	claude-haiku-5-5
-desc	Teaches you how to craft Slimeslayer's Adaptive Cord.	Lærer dig at fremstille Slimedræberens Adaptive Kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Slimeslayer's Adaptive Cord.	Lærer dig at fremstille Slimedræberens Adaptive Snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Beastculler's Adaptive Vest.	Lærer dig at fremstille Bæstslagterens Adaptive Vest.	claude-haiku-5-5
 desc	Teaches you how to craft Beastculler's Adaptive Bracers.	Lærer dig at fremstille Bæstslagterens Adaptive Armskinner.	claude-haiku-5-5
 desc	Teaches you how to craft Beastculler's Adaptive Wrap.	Lærer dig at fremstille Bæstslagterens Adaptive Sjal.	claude-haiku-5-5
@@ -2391,7 +2391,7 @@ desc	Teaches you how to craft Beastmender's Adaptive Wristlinks.	Lærer dig at f
 desc	Teaches you how to craft Beastmender's Adaptive Girdle.	Lærer dig at fremstille Dyrehelerens Tilpasningsdygtige Gjord.	claude-haiku-5-5
 desc	Teaches you how to craft Dinomender's Adaptive Tunic.	Lærer dig at fremstille Dinohelerens Tilpasningsdygtige Tunika.	claude-haiku-5-5
 desc	Teaches you how to craft Dinomender's Adaptive Wrists.	Lærer dig at fremstille Dinohelerens Tilpasningsdygtige Håndled.	claude-haiku-5-5
-desc	Teaches you how to craft Dinomender's Adaptive Chain.	Lærer dig at fremstille Dinohelerens Tilpasningsdygtige Kæde.	claude-haiku-5-5
+desc	Teaches you how to craft Dinomender's Adaptive Chain.	Lærer dig at fremstille Dinohelerens Tilpasningsdygtige Brynjebælte.	madsvcarlsen
 desc	Teaches you how to craft Earthweaver's Adaptive Plate.	Lærer dig at fremstille Jordvæverens Tilpasningsdygtige Plade.	claude-haiku-5-5
 desc	Teaches you how to craft Earthweaver's Adaptive Links.	Lærer dig at fremstille Jordvæverens Tilpasningsdygtige Led.	claude-haiku-5-5
 desc	Teaches you how to craft Earthweaver's Adaptive Waistguard.	Lærer dig at fremstille Jordvæverens Tilpasningsdygtige Taljebeskytter.	claude-haiku-5-5
@@ -2529,36 +2529,36 @@ desc	Teaches you how to craft Dawn Armor.	Lærer dig at fremstille Daggryrustnin
 desc	Teaches you how to craft Timbermaw Tunic.	Lærer dig at fremstille Tømmergab-tunika.	claude-haiku-5-5
 desc	Teaches you how to craft Warbear Helm.	Lærer dig at fremstille Krigsbjørnehjelm.	claude-haiku-5-5
 desc	Teaches you how to craft Ironfeather Leggings.	Lærer dig at fremstille Jernfjerbenklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Stalker's Mail Boots.	Lærer dig at fremstille Snigjægerens Kædestøvler.	madsvcarlsen
-desc	Teaches you how to craft Skycaller's Mail Boots.	Lærer dig at fremstille Himmelkalderens Kædestøvler.	claude-haiku-5-5
-desc	Teaches you how to craft Skirmisher's Mail Boots.	Lærer dig at fremstille Skærmydserens Kædestøvler.	claude-haiku-5-5
-desc	Teaches you how to craft Mender's Mail Boots.	Lærer dig at fremstille Lægens Kædestøvler.	claude-haiku-5-5
-desc	Teaches you how to craft Stalker's Mail Shoulders.	Lærer dig at fremstille Snigjægerens Kædeskulderstykker.	madsvcarlsen
-desc	Teaches you how to craft Skycaller's Mail Shoulders.	Lærer dig at fremstille Himmelkalderens Kædeskulderstykker.	claude-haiku-5-5
-desc	Teaches you how to craft Skirmisher's Mail Shoulders.	Lærer dig at fremstille Skærmydserens Kædeskulderstykker.	claude-haiku-5-5
-desc	Teaches you how to craft Mender's Mail Shoulders.	Lærer dig at fremstille Lægens Kædeskulderstykker.	claude-haiku-5-5
-desc	Teaches you how to craft Stalker's Mail Bracers.	Lærer dig at fremstille Snigjægerens Kædearmskinner.	madsvcarlsen
-desc	Teaches you how to craft Skycaller's Mail Bracers.	Lærer dig at fremstille Himmelkalderens Kædearmskinner.	claude-haiku-5-5
-desc	Teaches you how to craft Skirmisher's Mail Bracers.	Lærer dig at fremstille Skærmydserens Kædearmskinner.	claude-haiku-5-5
-desc	Teaches you how to craft Mender's Mail Bracers.	Lærer dig at fremstille Lægens Kædearmskinner.	claude-haiku-5-5
+desc	Teaches you how to craft Stalker's Mail Boots.	Lærer dig at fremstille Snigjægerens Brynjestøvler.	madsvcarlsen
+desc	Teaches you how to craft Skycaller's Mail Boots.	Lærer dig at fremstille Himmelkalderens Brynjestøvler.	madsvcarlsen
+desc	Teaches you how to craft Skirmisher's Mail Boots.	Lærer dig at fremstille Skærmydslerens Brynjestøvler.	madsvcarlsen
+desc	Teaches you how to craft Mender's Mail Boots.	Lærer dig at fremstille Lægens Brynjestøvler.	madsvcarlsen
+desc	Teaches you how to craft Stalker's Mail Shoulders.	Lærer dig at fremstille Snigjægerens Brynjeskulderstykker.	madsvcarlsen
+desc	Teaches you how to craft Skycaller's Mail Shoulders.	Lærer dig at fremstille Himmelkalderens Brynjeskulderstykker.	madsvcarlsen
+desc	Teaches you how to craft Skirmisher's Mail Shoulders.	Lærer dig at fremstille Skærmydslerens Brynjeskulderstykker.	madsvcarlsen
+desc	Teaches you how to craft Mender's Mail Shoulders.	Lærer dig at fremstille Lægens Brynjeskulderstykker.	madsvcarlsen
+desc	Teaches you how to craft Stalker's Mail Bracers.	Lærer dig at fremstille Snigjægerens Brynjearmskinner.	madsvcarlsen
+desc	Teaches you how to craft Skycaller's Mail Bracers.	Lærer dig at fremstille Himmelkalderens Brynjearmskinner.	madsvcarlsen
+desc	Teaches you how to craft Skirmisher's Mail Bracers.	Lærer dig at fremstille Skærmydslerens Brynjearmskinner.	madsvcarlsen
+desc	Teaches you how to craft Mender's Mail Bracers.	Lærer dig at fremstille Lægens Brynjearmskinner.	madsvcarlsen
 desc	Teaches you how to craft Supple Scorpid Boots.	Lærer dig at fremstille Smidige Skorpidstøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Charged Scorpid Belt.	Lærer dig at fremstille Ladet Skorpidbælte.	claude-haiku-5-5
-desc	Teaches you how to craft Stalker's Mail Sabatons.	Lærer dig at fremstille Snigjægerens Kædestålsko.	madsvcarlsen
-desc	Teaches you how to craft Skycaller's Mail Sabatons.	Lærer dig at fremstille Himmelkalderens Kædestålsko.	claude-haiku-5-5
-desc	Teaches you how to craft Skirmisher's Mail Sabatons.	Lærer dig at fremstille Skærmydserens Kædestålsko.	claude-haiku-5-5
-desc	Teaches you how to craft Mender's Mail Sabatons.	Lærer dig at fremstille Lægens Kædestålsko.	claude-haiku-5-5
+desc	Teaches you how to craft Stalker's Mail Sabatons.	Lærer dig at fremstille Snigjægerens Brynjefodstykker.	madsvcarlsen
+desc	Teaches you how to craft Skycaller's Mail Sabatons.	Lærer dig at fremstille Himmelkalderens Brynjefodstykker.	madsvcarlsen
+desc	Teaches you how to craft Skirmisher's Mail Sabatons.	Lærer dig at fremstille Skærmydslerens Brynjefodstykker.	madsvcarlsen
+desc	Teaches you how to craft Mender's Mail Sabatons.	Lærer dig at fremstille Lægens Brynjefodstykker.	madsvcarlsen
 desc	Teaches you how to craft Supple Scorpid Leggings.	Lærer dig at fremstille Smidige Skorpidbenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Charged Scorpid Helm.	Lærer dig at fremstille Ladet Skorpidhjelm.	claude-haiku-5-5
 desc	Teaches you how to craft Supple Scorpid Bracers.	Lærer dig at fremstille Smidige Skorpidarmskinner.	claude-haiku-5-5
 desc	Teaches you how to craft Charged Scorpid Shoulders.	Lærer dig at fremstille Ladede Skorpidskulderstykker.	claude-haiku-5-5
-desc	Teaches you how to craft Stalker's Mail Gauntlets.	Lærer dig at fremstille Snigjægerens Kædepanserhandsker.	madsvcarlsen
-desc	Teaches you how to craft Skycaller's Mail Gauntlets.	Lærer dig at fremstille Himmelkalderens Kædepanserhandsker.	claude-haiku-5-5
-desc	Teaches you how to craft Skirmisher's Mail Gauntlets.	Lærer dig at fremstille Skærmydserens Kædepanserhandsker.	claude-haiku-5-5
-desc	Teaches you how to craft Mender's Mail Gauntlets.	Lærer dig at fremstille Lægens Kædepanserhandsker.	claude-haiku-5-5
-desc	Teaches you how to craft Stalker's Mail Belt.	Lærer dig at fremstille Snigjægerens Kædebælte.	madsvcarlsen
-desc	Teaches you how to craft Skycaller's Mail Belt.	Lærer dig at fremstille Himmelkalderens Kædebælte.	claude-haiku-5-5
-desc	Teaches you how to craft Skirmisher's Mail Belt.	Lærer dig at fremstille Skærmydserens Kædebælte.	claude-haiku-5-5
-desc	Teaches you how to craft Mender's Mail Belt.	Lærer dig at fremstille Lægens Kædebælte.	claude-haiku-5-5
+desc	Teaches you how to craft Stalker's Mail Gauntlets.	Lærer dig at fremstille Snigjægerens Brynjehandsker.	madsvcarlsen
+desc	Teaches you how to craft Skycaller's Mail Gauntlets.	Lærer dig at fremstille Himmelkalderens Brynjehandsker.	madsvcarlsen
+desc	Teaches you how to craft Skirmisher's Mail Gauntlets.	Lærer dig at fremstille Skærmydslerens Brynjehandsker.	madsvcarlsen
+desc	Teaches you how to craft Mender's Mail Gauntlets.	Lærer dig at fremstille Lægens Brynjehandsker.	madsvcarlsen
+desc	Teaches you how to craft Stalker's Mail Belt.	Lærer dig at fremstille Snigjægerens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Skycaller's Mail Belt.	Lærer dig at fremstille Himmelkalderens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Skirmisher's Mail Belt.	Lærer dig at fremstille Skærmydslerens Brynjebælte.	madsvcarlsen
+desc	Teaches you how to craft Mender's Mail Belt.	Lærer dig at fremstille Lægens Brynjebælte.	madsvcarlsen
 desc	Teaches you how to craft Supple Scorpid Shoulders.	Lærer dig at fremstille Smidige Skorpidskulderstykker.	claude-haiku-5-5
 desc	Teaches you how to craft Charged Scorpid Bracers.	Lærer dig at fremstille Ladede Skorpidarmskinner.	claude-haiku-5-5
 desc	Teaches you how to craft Heavy Scorpid Boots.	Lærer dig at fremstille Tunge Skorpidstøvler.	claude-haiku-5-5
@@ -2658,12 +2658,12 @@ desc	Teaches you how to craft Golden Handwraps.	Lærer dig at fremstille gyldne 
 desc	Teaches you how to craft Radiant Handwraps.	Lærer dig at fremstille strålende håndbind.	claude-haiku-5-5
 desc	Teaches you how to craft Earthen Silk Shoulders.	Lærer dig at fremstille jordiske silkeskulderstykker.	madsvcarlsen
 desc	Teaches you how to craft Mageweave Reagent Bag.	Lærer dig at fremstille en magivævet reagenstaske.	claude-haiku-5-5
-desc	Teaches you how to craft Gilded Cord.	Lærer dig at fremstille en forgyldt kordel.	claude-haiku-5-5
-desc	Teaches you how to craft Frothing Cord.	Lærer dig at fremstille en skummende kordel.	claude-haiku-5-5
-desc	Teaches you how to craft Fiery Cord.	Lærer dig at fremstille en flammende kordel.	claude-haiku-5-5
-desc	Teaches you how to craft Black Cord.	Lærer dig at fremstille en sort kordel.	claude-haiku-5-5
-desc	Teaches you how to craft Golden Cord.	Lærer dig at fremstille en gylden kordel.	claude-haiku-5-5
-desc	Teaches you how to craft Radiant Cord.	Lærer dig at fremstille en strålende kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Gilded Cord.	Lærer dig at fremstille et forgyldt snorebælte.	madsvcarlsen
+desc	Teaches you how to craft Frothing Cord.	Lærer dig at fremstille et skummende snorebælte.	madsvcarlsen
+desc	Teaches you how to craft Fiery Cord.	Lærer dig at fremstille et flammende snorebælte.	madsvcarlsen
+desc	Teaches you how to craft Black Cord.	Lærer dig at fremstille et sort snorebælte.	madsvcarlsen
+desc	Teaches you how to craft Golden Cord.	Lærer dig at fremstille et gyldent snorebælte.	madsvcarlsen
+desc	Teaches you how to craft Radiant Cord.	Lærer dig at fremstille et strålende snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Nethergeld Shoulders.	Lærer dig at fremstille Netherguldskulderstykker.	claude-haiku-5-5
 desc	Teaches you how to craft Netherfroth Shoulders.	Lærer dig at fremstille Netherskumskulderstykker.	claude-haiku-5-5
 desc	Teaches you how to craft Netherflame Shoulders.	Lærer dig at fremstille Netherflammeskulderstykker.	claude-haiku-5-5
@@ -2676,9 +2676,9 @@ desc	Teaches you how to craft Netherflame Cuffs.	Lærer dig at fremstille Nether
 desc	Teaches you how to craft Netherpearl Cuffs.	Lærer dig at fremstille Netherperlemanchetter.	claude-haiku-5-5
 desc	Teaches you how to craft Nethershine Cuffs.	Lærer dig at fremstille Netherglansmanchetter.	claude-haiku-5-5
 desc	Teaches you how to craft Netherlight Cuffs.	Lærer dig at fremstille Netherlysmanchetter.	claude-haiku-5-5
-desc	Teaches you how to craft Ghostweave Cord.	Lærer dig at fremstille en spøgelsesvævet kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Ghostweave Cord.	Lærer dig at fremstille et spøgelsesvævet snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Earthenweave Gloves.	Lærer dig at fremstille jordvævede handsker.	claude-haiku-5-5
-desc	Teaches you how to craft Earthenweave Cord.	Lærer dig at fremstille en jordvævet kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Earthenweave Cord.	Lærer dig at fremstille et jordvævet snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Runecloth Reagent Bag.	Lærer dig at fremstille en runestofreagenstaske.	claude-haiku-5-5
 desc	Teaches you how to craft Gilded Waistcord.	Lærer dig at fremstille en forgyldt kordel.	claude-haiku-5-5
 desc	Teaches you how to craft Frothing Waistcord.	Lærer dig at fremstille en skummende kordel.	claude-haiku-5-5
@@ -3080,17 +3080,17 @@ desc	Teaches you how to enchant gloves to grant a small chance to acquire a Deat
 desc	Teaches you how to craft Centaur Hoofwarmers.	Lærer dig at fremstille Kentaurhovvarmere.	claude-haiku-5-5
 desc	Contains a random set of gear for a level 23 cloth-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 23, der bærer stof.	claude-haiku-5-5
 desc	Contains a random set of gear for a level 23 leather-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 23, der bærer læder.	claude-haiku-5-5
-desc	Contains a random set of gear for a level 23 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 23, der bærer kæderustning.	claude-haiku-5-5
+desc	Contains a random set of gear for a level 23 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 23, der bærer brynje.	madsvcarlsen
 desc	Contains a random set of gear for a level 38 cloth-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 38, der bærer stof.	claude-haiku-5-5
 desc	Contains a random set of gear for a level 38 leather-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 38, der bærer læder.	claude-haiku-5-5
-desc	Contains a random set of gear for a level 38 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 38, der bærer kæderustning.	claude-haiku-5-5
+desc	Contains a random set of gear for a level 38 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 38, der bærer brynje.	madsvcarlsen
 desc	Contains a random set of gear for a level 57 cloth-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 57, der bærer stof.	claude-haiku-5-5
 desc	Contains a random set of gear for a level 57 leather-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 57, der bærer læder.	claude-haiku-5-5
-desc	Contains a random set of gear for a level 57 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 57, der bærer kæderustning.	claude-haiku-5-5
+desc	Contains a random set of gear for a level 57 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 57, der bærer brynje.	madsvcarlsen
 desc	Contains a random set of gear for a level 57 plate-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 57, der bærer pladerustning.	claude-haiku-5-5
 desc	Contains a random set of gear for a level 60 cloth-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 60, der bærer stof.	claude-haiku-5-5
 desc	Contains a random set of gear for a level 60 leather-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 60, der bærer læder.	claude-haiku-5-5
-desc	Contains a random set of gear for a level 60 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 60, der bærer kæderustning.	claude-haiku-5-5
+desc	Contains a random set of gear for a level 60 mail-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 60, der bærer brynje.	madsvcarlsen
 desc	Contains a random set of gear for a level 60 plate-wearing character.	Indeholder et tilfældigt sæt udstyr til en karakter på niveau 60, der bærer pladerustning.	claude-haiku-5-5
 desc	Consume immediately! Evaporates faster than you can uncork a flask.	Drik med det samme! Det fordamper hurtigere, end du kan åbne en kolbe.	claude-haiku-5-5
 desc	The only thing you'll miss is this tabard!	Det eneste, du vil savne, er denne tabard!	claude-haiku-5-5
@@ -3132,10 +3132,10 @@ desc	Used by high-ranking veterans to upgrade Leg armor.	Bruges af højtrangeren
 desc	Used by high-ranking veterans to upgrade Foot armor.	Bruges af højtrangerende veteraner til at forbedre fodrustning.	claude-haiku-5-5
 desc	Used by high-ranking veterans to upgrade Waist armor.	Bruges af højtrangerende veteraner til at forbedre taljerustning.	claude-haiku-5-5
 desc	Teaches you how to craft Venomspew Gloves.	Lærer dig at fremstille Giftspyts Handsker.	claude-haiku-5-5
-desc	Teaches you how to craft Venomspew Cord.	Lærer dig at fremstille Giftspyts Kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Venomspew Cord.	Lærer dig at fremstille Giftspytssnorebælte.	madsvcarlsen
 desc	Teaches you how to craft Venomspew Footpads.	Lærer dig at fremstille Giftspyts Fodpolstre.	claude-haiku-5-5
 desc	Teaches you how to craft Swarmtender's Gloves.	Lærer dig at fremstille Sværmplejerens Handsker.	claude-haiku-5-5
-desc	Teaches you how to craft Swarmtender's Cord.	Lærer dig at fremstille Sværmplejerens Kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Swarmtender's Cord.	Lærer dig at fremstille Sværmepassersnorebælte.	madsvcarlsen
 desc	Teaches you how to craft Swarmtender's Footpads.	Lærer dig at fremstille Sværmplejerens Fodpolstre.	claude-haiku-5-5
 desc	Teaches you how to craft Bileblister Claws.	Lærer dig at fremstille Galdeblære Klør.	claude-haiku-5-5
 desc	Teaches you how to craft Bileblister Girdle.	Lærer dig at fremstille Galdeblære Bælte.	claude-haiku-5-5
@@ -3179,10 +3179,10 @@ desc	Teaches you how to craft Spiritcaller Boots.	Lærer dig at fremstille Ånde
 desc	Currency wallet for attaching currency amounts to immediate item containers	Valutapung til at vedhæfte valutabeløb til øjeblikkelige genstandsbeholdere.	claude-haiku-5-5
 desc	The text in this journal is written in a jagged draconic script.	Teksten i denne dagbog er skrevet med en takket drakisk skrift.	claude-haiku-5-5
 desc	This once beautiful figurine has been stained by the felblood. It looks like it belonged to a set.	Denne engang smukke figur er besudlet af fælblod. Den ser ud til at have været en del af et sæt.	claude-haiku-5-5
-desc	Teaches you how to craft Cloudy Skyforged Chainmail.	Lærer dig at fremstille Skyblå Himmelssmedet Kædebrynje.	claude-haiku-5-5
+desc	Teaches you how to craft Cloudy Skyforged Chainmail.	Lærer dig at fremstille Skyblå Himmelssmedet Brynje.	madsvcarlsen
 desc	Teaches you how to craft Cloudy Skyforged Wristguards.	Lærer dig at fremstille Skyblå Himmelssmedet Håndledsbeskyttere.	claude-haiku-5-5
 desc	Teaches you how to craft Cloudy Skyforged Gauntlets.	Lærer dig at fremstille Skyblå Himmelssmedet Panserhandsker.	claude-haiku-5-5
-desc	Teaches you how to craft Cloudy Skyforged Chain.	Lærer dig at fremstille Skyblå Himmelssmedet Kæde.	claude-haiku-5-5
+desc	Teaches you how to craft Cloudy Skyforged Chain.	Lærer dig at fremstille Skyblå Himmelssmedet Brynjebælte.	madsvcarlsen
 desc	Teaches you how to craft Cloudy Skyforged Legguards.	Lærer dig at fremstille Skyblå Himmelssmedet Benbeskyttere.	claude-haiku-5-5
 desc	Teaches you how to craft Cloudy Skyforged Greaves.	Lærer dig at fremstille Skyblå Himmelssmedet Benskinner.	claude-haiku-5-5
 desc	Teaches you how to craft Cloudy Gustwoven Harness.	Lærer dig at fremstille Skyblå Vindstødsvævet Harnisk.	claude-haiku-5-5
@@ -3201,13 +3201,13 @@ desc	Teaches you how to craft Cloudy Stormsewn Vest.	Lærer dig at fremstille Sk
 desc	Teaches you how to craft Cloudy Stormsewn Cuffs.	Lærer dig at fremstille Skyblå Stormsyede Manchetter.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Skyforged Greaves.	Lærer dig at fremstille Azurblå Himmelsmidede Benskinner.	claude-haiku-5-5
 desc	Teaches you how to craft Cloudy Stormsewn Handwraps.	Lærer dig at fremstille Skyblå Stormsyede Håndbind.	claude-haiku-5-5
-desc	Teaches you how to craft Cloudy Stormsewn Cord.	Lærer dig at fremstille Skyblå Stormsyet Snor.	claude-haiku-5-5
+desc	Teaches you how to craft Cloudy Stormsewn Cord.	Lærer dig at fremstille Skyblå Stormsyet Snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Cloudy Stormsewn Leggings.	Lærer dig at fremstille Skyblå Stormsyede Gamacher.	claude-haiku-5-5
 desc	Teaches you how to craft Cloudy Stormsewn Shoes.	Lærer dig at fremstille Skyblå Stormsyede Sko.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Skyforged Chainmail.	Lærer dig at fremstille Azurblå Himmelsmidet Ringbrynje.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Skyforged Wristguards.	Lærer dig at fremstille Azurblå Himmelsmidede Håndledsbeskyttere.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Skyforged Gauntlets.	Lærer dig at fremstille Azurblå Himmelsmidede Stålhandsker.	claude-haiku-5-5
-desc	Teaches you how to craft Azure Skyforged Chain.	Lærer dig at fremstille Azurblå Himmelsmidet Kæde.	claude-haiku-5-5
+desc	Teaches you how to craft Azure Skyforged Chain.	Lærer dig at fremstille Azurblå Himmelssmedet Brynjebælte.	madsvcarlsen
 desc	Teaches you how to craft Azure Skyforged Legguards.	Lærer dig at fremstille Azurblå Himmelsmidede Benbeskyttere.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Gustwoven Harness.	Lærer dig at fremstille Azurblå Vindvævet Seletøj.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Gustwoven Bracers.	Lærer dig at fremstille Azurblå Vindvævede Armskinner.	claude-haiku-5-5
@@ -3224,7 +3224,7 @@ desc	Teaches you how to craft Azure Windraveled Footwraps.	Lærer dig at fremsti
 desc	Teaches you how to craft Azure Stormsewn Vest.	Lærer dig at fremstille Azurblå Stormsyet Vest.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Stormsewn Cuffs.	Lærer dig at fremstille Azurblå Stormsyede Manchetter.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Stormsewn Handwraps.	Lærer dig at fremstille Azurblå Stormsyede Håndbind.	claude-haiku-5-5
-desc	Teaches you how to craft Azure Stormsewn Cord.	Lærer dig at fremstille Azurblå Stormsyet Snor.	claude-haiku-5-5
+desc	Teaches you how to craft Azure Stormsewn Cord.	Lærer dig at fremstille Azurblå Stormsyet Snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Azure Stormsewn Leggings.	Lærer dig at fremstille Azurblå Stormsyede Gamacher.	claude-haiku-5-5
 desc	Teaches you how to craft Azure Stormsewn Shoes.	Lærer dig at fremstille Azurblå Stormsyede Sko.	claude-haiku-5-5
 desc	Teaches you how to craft Cloudy Skyforged Helm.	Lærer dig at fremstille Skyblå Himmelsmidet Hjelm.	claude-haiku-5-5
@@ -3248,7 +3248,7 @@ desc	The idol seems to depict the Loa of Treachery, Dambala.	Idolen ser ud til a
 desc	Grants access to the Vord'anaar Prison within Barrow Deeps.	Giver adgang til Vord'anaar-fængslet i Gravhøjdybene.	claude-haiku-5-5
 desc	The heart is black and sickly-looking.	Hjertet er sort og ser sygeligt ud.	claude-haiku-5-5
 desc	Teaches you how to make a Harvester Override Signalcaster.	Lærer dig at fremstille Høsteroverstyrende Signalsender.	claude-haiku-5-5
-desc	Teaches you how to make Rough Copper Chain Boots.	Lærer dig at fremstille Ru Kobberkædestøvler.	claude-haiku-5-5
+desc	Teaches you how to make Rough Copper Chain Boots.	Lærer dig at fremstille Ru Kobberbrynjestøvler.	madsvcarlsen
 desc	Teaches you how to craft Light Leather Reagent Bag.	Lærer dig at fremstille Reagenstaske af Let Læder.	claude-haiku-5-5
 desc	To Powderfuse Port. Shipped from Booty Bay.	Til Pulverluntehavnen. Sendt fra Byttebugten.	claude-haiku-5-5
 desc	K.D.	K.D.	claude-haiku-5-5
@@ -3277,7 +3277,7 @@ desc	Teaches you how to craft Depleted Thorium Sabatons.	Lærer dig at fremstill
 desc	Teaches you how to craft Heavy Thorium Gauntlets.	Lærer dig at fremstille tunge thoriumhandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Azerothium Legplates.	Lærer dig at fremstille azerothiumbenplader.	claude-haiku-5-5
 desc	Teaches you how to craft Robes of Fiery Devastation.	Lærer dig at fremstille kåber af brændende ødelæggelse.	claude-haiku-5-5
-desc	Teaches you how to craft Mana-infused Cord.	Lærer dig at fremstille en managennemsyret kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Mana-infused Cord.	Lærer dig at fremstille et manaindgydt snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Rime-encrusted Boots.	Lærer dig at fremstille rimbelagte støvler.	claude-haiku-5-5
 desc	Teaches you how to craft Fel Cape.	Lærer dig at fremstille en Fælkappe.	claude-haiku-5-5
 desc	Teaches you how to craft Cloak of Earth and Sky.	Lærer dig at fremstille en kappe af jord og himmel.	claude-haiku-5-5
@@ -3287,7 +3287,7 @@ desc	Teaches you how to craft Hyper Deluxe Sniper Rifle Mk XVII.	Lærer dig at f
 desc	All that remains of a manifestation of fiery hatred.	Alt, der er tilbage af en manifestation af brændende had.	claude-haiku-5-5
 desc	Teaches you how to craft Whimsical Waistwrap.	Lærer dig at fremstille et lunefuldt livbælte.	claude-haiku-5-5
 desc	Teaches you how to craft Gizmo Girdle.	Lærer dig at fremstille et gadgetbælte.	claude-haiku-5-5
-desc	Teaches you how to craft Clanking Cord.	Lærer dig at fremstille en klirrende kordel.	claude-haiku-5-5
+desc	Teaches you how to craft Clanking Cord.	Lærer dig at fremstille et klirrende snorebælte.	madsvcarlsen
 desc	Teaches you how to craft Serrated Strap.	Lærer dig at fremstille en takket rem.	claude-haiku-5-5
 desc	Teaches you how to craft Floppy Goggles.	Lærer dig at fremstille slappe beskyttelsesbriller.	claude-haiku-5-5
 desc	Teaches you how to craft Bent Goggles.	Lærer dig at fremstille krumme beskyttelsesbriller.	claude-haiku-5-5

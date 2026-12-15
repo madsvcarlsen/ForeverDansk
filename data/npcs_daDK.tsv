@@ -2421,7 +2421,7 @@ name	Elder Stranglethorn Tiger	Ældre Kvæletorn Tiger	madsvcarlsen
 name	Elder Tangleclaw	Gamle Floklo	madsvcarlsen
 name	Elder Thunder Lizard	Ældre Tordenøgle	madsvcarlsen
 name	Elder Torntusk	Gamle Rivtand	madsvcarlsen
-name	Elder Wendigo	Gamle Wendigo	madsvcarlsen
+name	Elder Wendigo	Ældre Wendigo	madsvcarlsen
 name	Elderly War Kodo	Gammel Krigskodo	claude-haiku-5-5
 name	Elderwild Alliance Defender	Hyldevild Alliancens Forsvarer	claude-haiku-5-5
 name	Eldin Partridge	Eldin Agerhøne	claude-haiku-5-5
@@ -2885,7 +2885,7 @@ name	Frost Spectre	Frostspøgelse	claude-haiku-5-5
 name	Frosthowl	Frosthowl	madsvcarlsen
 name	Frostmane Headhunter	Frostmanke Hovedjæger	claude-haiku-5-5
 name	Frostmane Hideskinner	Frostmanke Skinder	claude-haiku-5-5
-name	Frostmane Novice	Frostmanke Novice	claude-haiku-5-5
+name	Frostmane Novice	Frostmanke Nybegynder	madsvcarlsen
 name	Frostmane Seer	Frostmanke Seer	claude-haiku-5-5
 name	Frostmane Shadowcaster	Frostmanke Skyggemagiker	claude-haiku-5-5
 name	Frostmane Snowstrider	Frostmanke Snevandrer	claude-haiku-5-5
@@ -5760,8 +5760,8 @@ name	Northspring Windcaller	Nørrekilde Vindkalder	claude-haiku-5-5
 name	Noruu	Noruu	claude-haiku-5-5
 name	Norvin Alderman	Norvin Rådmand	claude-haiku-5-5
 name	Norzsh	Norzsh	claude-haiku-5-5
-name	Novice Elreth	Novize Elreth	claude-haiku-5-5
-name	Novice Thaivand	Novize Thaivand	claude-haiku-5-5
+name	Novice Elreth	Novice Elreth	madsvcarlsen
+name	Novice Thaivand	Novice Thaivand	madsvcarlsen
 name	Novice Warrior	Krigernovice	claude-haiku-5-5
 name	Noxious Plaguebat	Giftig Pestflagermus	claude-haiku-5-5
 name	Noxious Slime	Giftig Slim	claude-haiku-5-5
@@ -8728,7 +8728,7 @@ name	Weevil K. Neevil	Weevil K. Neevil	madsvcarlsen
 name	Weldon Barov	Weldon Barov	claude-haiku-5-5
 name	Wendel Mathers	Wendel Mathers	claude-haiku-5-5
 name	Wendigo	Wendigo	claude-haiku-5-5
-name	Wendigo Shaman	Wendigo Shaman	claude-haiku-5-5
+name	Wendigo Shaman	Wendigoshaman	madsvcarlsen
 name	Wenikee Boltbucket	Wenikee Boltspand	claude-haiku-5-5
 name	Wenna Silkbeard	Wenna Silkeskæg	claude-haiku-5-5
 name	Wennzut Togglespring	Wennzut Vippefjeder	claude-haiku-5-5
@@ -9781,7 +9781,7 @@ name	Freed Soul	Befriet Sjæl	claude-haiku-5-5
 name	Frenzied Bat	Rasende Flagermus	claude-haiku-5-5
 name	Frenzied Bloodseeker Bat	Rasende Blodsøgerflagermus	claude-haiku-5-5
 name	Frost Ram	Frostvædder	claude-haiku-5-5
-name	Frostmane Troll Whelp	Frostmanke Troldeunge	madsvcarlsen
+name	Frostmane Troll Whelp	Frostmanke Troldeknægt	madsvcarlsen
 name	Frostsaber	Frostsabel	claude-haiku-5-5
 name	Frostsaber Cub	Frostsabelunge	claude-haiku-5-5
 name	Frostsaber Huntress	Frostsabel Jægerinde	claude-haiku-5-5
@@ -11318,3 +11318,4 @@ name	Elyquen Starwatch	Elyquen Stjernevagt	claude-opus-5-5
 name	Tansy Puddlefizz	Tansy Pyttebrus	madsvcarlsen
 name	Springspindle Fizzlegear	Fjederspindel Brusetand	madsvcarlsen
 name	Fizzlebang Booms	Fuserbrag Bum	madsvcarlsen
+name	Talin Keeneye	Talin Skarpøje	madsvcarlsen

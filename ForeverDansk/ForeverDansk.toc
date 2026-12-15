@@ -23,6 +23,7 @@ Locales/Emotes_daDK.lua
 Locales/Vendelbo.lua
 Locales/VendelboWords.lua
 Locales/Coverage.lua
+Locales/Parts.lua
 Locales/Dialect.lua
 Windows/GameMenu.lua
 Windows/CharacterStats.lua

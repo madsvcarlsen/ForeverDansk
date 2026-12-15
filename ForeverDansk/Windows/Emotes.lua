@@ -64,5 +64,5 @@ end
 if ChatFrame_AddMessageEventFilter then
   -- NPCs and pets send the same templates with %s still in them; the client fills in the name afterwards.
   ChatFrame_AddMessageEventFilter("CHAT_MSG_TEXT_EMOTE", filter)
-  ChatFrame_AddMessageEventFilter("CHAT_MSG_MONSTER_EMOTE", filter)
+  if not (ns.off and ns.off.quests) then ChatFrame_AddMessageEventFilter("CHAT_MSG_MONSTER_EMOTE", filter) end
 end

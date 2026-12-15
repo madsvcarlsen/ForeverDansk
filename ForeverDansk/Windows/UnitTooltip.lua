@@ -149,13 +149,15 @@ end
 if hooksecurefunc and UnitFrame_Update then
   local english = setmetatable({}, { __mode = "k" })
   local function frameName(frame)
+    english[frame] = nil
     if frame:IsForbidden() or ns.paused() then return end
     local unit, region = frame.unit, frame.name
     if not (unit and region) or region:IsForbidden() then return end
-    english[frame] = nil
     local isPlayer = UnitIsPlayer(unit)
     if isPlayer == nil or (issecretvalue and issecretvalue(isPlayer)) or isPlayer then return end
+    -- A FontString once given a secret name in an instance keeps returning secrets from GetText; the unit's name is readable again outside.
     local text = region:GetText()
+    if issecretvalue and issecretvalue(text) then text = UnitName and UnitName(unit) end
     if not text or (issecretvalue and issecretvalue(text)) then return end
     local da = ns.npcName(text)
     if not da then return end
@@ -207,12 +209,56 @@ if Enum and Enum.TooltipDataType and Enum.TooltipDataType.Object then
     local left = ns.tooltipLines(name)
     local line = left[1]
     local text = line and line:GetText()
-    if text and not (issecretvalue and issecretvalue(text)) then
+    if text and not (issecretvalue and issecretvalue(text)) and not (ns.off and ns.off.names) then
       local da = ns.OBJECT_NAMES[text] or ns.PLACE_NAMES[text] or ns.ITEM_NAMES[text]
       if da then line:SetText(da) end
     end
     for i = 2, tooltip.NumLines and tooltip:NumLines() or 1 do
       if left[i] then requires(left[i]) end
     end
+  end)
+end
+
+-- Quest lines under an NPC or object: the game's own rows and those Questie adds after the post-calls, such as
+-- "|T..|t[1] Dwarven Outfitters (Complete)" and "   |cFFxxxxxx3/8 Tough Wolf Meat  |cFF999999[80%]|r".
+-- Icons, colours, the level tag and a leading dash stay; the text up to the next colour code or "|r" is translated.
+local function questLine(region)
+  local text = region:GetText()
+  local i = #text:match("^[ %-]*") + 1
+  while true do
+    local skip = text:match("^|T.-|t", i) or text:match("^|c%x%x%x%x%x%x%x%x", i) or text:match("^%[%d+[^%]]*%] ", i)
+    if not skip then break end
+    i = i + #skip
+  end
+  local stop = text:find("|", i, true) or #text + 1
+  local core = text:sub(i, stop - 1):gsub("%s+$", "")
+  local id = core:match(" %(%d+%)$")
+  if id then core = core:sub(1, -#id - 1) end
+  local da = core ~= "" and ns.objectiveText and ns.objectiveText(core)
+  if da then region:SetText(text:sub(1, i - 1) .. da .. text:sub(i + #core)) end
+end
+
+local function secret(v) return (issecretvalue and issecretvalue(v)) or (issecrettable and type(v) == "table" and issecrettable(v)) end
+
+if GameTooltip and GameTooltip.GetTooltipData and Enum and Enum.TooltipDataType then
+  local UNIT, OBJECT = Enum.TooltipDataType.Unit, Enum.TooltipDataType.Object
+  local cachedQuestLine = ns.cachedLine(questLine)
+  local refitting = false
+  hooksecurefunc(GameTooltip, "Show", function(tip)
+    if refitting or ns.showEnglish() then return end
+    -- Inside instances the tooltip data is secret and is left alone.
+    local data = tip:GetTooltipData()
+    if data == nil or secret(data) then return end
+    local kind = data.type
+    if kind == nil or secret(kind) or (kind ~= UNIT and kind ~= OBJECT) then return end
+    local left = ns.tooltipLines("GameTooltip")
+    local changed = false
+    for i = 2, tip:NumLines() do
+      if left[i] and cachedQuestLine(left[i]) then changed = true end
+    end
+    if not changed then return end
+    refitting = true
+    tip:Show() -- resizes the tooltip to the Danish text
+    refitting = false
   end)
 end

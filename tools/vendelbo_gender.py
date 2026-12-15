@@ -3,7 +3,7 @@
 Run from the repo root: python3 -I tools/vendelbo_gender.py. Rows that already have a gender are kept; `retry` also looks up the rows marked -.
 The gender is the first value of the entry's "genus:" line, which Jysk Ordbog gives for the three-gender dialects
 (Vendsyssel among them): mask., fem. or neutr. A word that is not a noun gets "adj" or "-" when it has no entry.
-A compound without its own entry takes the gender of its longest last part that has one.
+A compound without its own entry takes the gender of its longest last part that has one, when its first part has an entry too.
 """
 import re
 import sys
@@ -56,9 +56,11 @@ def gender(word):
     e = entry(word)
     if e:
         return e[1] or "adj", e[2]
-    for i in range(1, len(word) - 3):
+    # The first part must be a word too (alone or with a linking -s or -e), so a word ending is not taken for a noun (modstander is not ander).
+    for i in range(3, len(word) - 3):
         e = entry(word[i:])
-        if e and e[1]:
+        first = word[:i]
+        if e and e[1] and (entry(first) or (first[-1] in "se" and entry(first[:-1]))):
             return e[1], e[2]
     return "-", ""
 

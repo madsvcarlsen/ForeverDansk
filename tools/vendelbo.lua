@@ -33,52 +33,69 @@ for _, rule in ipairs(D.vendelbo_endings) do
 end
 local FUNCTION_WORDS = { ["for"] = true, til = true, med = true, men = true, der = true, det = true, har = true, kan = true, ved = true, fra = true,
   ind = true, ["når"] = true, hvis = true, hvad = true, hvor = true, ["også"] = true, eller = true, efter = true, over = true, mig = true, dig = true, sig = true, var = true,
-  sten = true, andet = true, anden = true, andre = true, intet = true, ingen = true, mange = true, hele = true, samme = true, deres = true, dem = true, jer = true, hans = true, hende = true, noget = true, nogen = true, alle = true, mere = true, igen = true, endnu = true, selv = true }
+  sten = true, andet = true, anden = true, andre = true, intet = true, ingen = true, mange = true, hele = true, samme = true, deres = true, dem = true, jer = true, hans = true, hende = true, noget = true, nogen = true, alle = true, mere = true, igen = true, endnu = true, selv = true,
+  ["på"] = true, mens = true, siden = true, mine = true, dine = true, sine = true, ["gøre"] = true, ["gør"] = true, man = true }
 -- A compound part of three letters is only split off when it is a noun; short verb forms and numbers (ser, tre) end other words (passer, parametre).
 local SHORT_NOUNS = { tid = true, hus = true, vej = true, rum = true, ord = true, kul = true, hud = true, mad = true, rod = true, dag = true, ["år"] = true, ["frø"] = true, ["træ"] = true }
+local function letters(s) return #s:gsub("[\128-\191]", "") end
+local function stressed(w)
+  for _, p in ipairs(D.vendelbo_stressed) do if w:find(p) then return true end end
+end
+local function rules(s, vowels)
+  for _, rule in ipairs(D.vendelbo_sounds) do s = s:gsub(rule[1], rule[2]) end
+  if vowels then for _, rule in ipairs(D.vendelbo_vowels) do s = s:gsub(rule[1], rule[2]) end end
+  return s
+end
+local isWord
 
--- Saved row, then whole word, then word ending, then a compound with a word-list part, then the sound rules.
+-- Saved row, then whole word, then prefix, then word ending, then a compound with a word-list part, then the sound rules.
+-- rest is set for the part after a prefix, which gets no vowel rules.
 local form
-function form(w)
+function form(w, rest)
   if saved[lower(w)] and lower(w) ~= w then return capitalize(saved[lower(w)]) end
   if map[w] then return map[w] end
-  local base = w
+  if #w > 1 and not w:find("%l") and not w:find("\195[\160-\191]") then
+    local small = (w:lower():gsub("\195([\134\152\133])", function(b) return "\195" .. string.char(b:byte() + 32) end))
+    local f = saved[small] or form(small)
+    if f ~= small or saved[small] then return (f:upper():gsub("\195([\166\184\165])", function(b) return "\195" .. string.char(b:byte() - 32) end)) end
+  end
+  if keep[w] or w:find("%u", 2) then return w end
+  local lw = lower(w)
+  for _, p in ipairs(D.vendelbo_prefixes) do
+    local after = lw:match(p[1])
+    if after then
+      local f = p[2] .. form(after, true)
+      return lw == w and f or capitalize(f)
+    end
+  end
+  local vowels = not rest and not stressed(lw)
   for _, rule in ipairs(endings[w:sub(-1)] or {}) do
-    local changed, n = w:gsub(rule[1], rule[2])
-    if n > 0 then
-      if changed == w then return w end
-      base = changed
+    local at = w:find(rule[1])
+    if at and (not rule[3] or w:sub(1, at - 1):find(rule[3])) then
+      local tail = w:sub(at):gsub(rule[1], rule[2])
+      if at == 1 and tail == w then return w end
+      -- The ending is final: a marker stands for it while the rest of the word gets the rules.
+      return (rules(w:sub(1, at - 1) .. "\6", vowels):gsub("\6", function() return tail end))
+    end
+  end
+  local base, tail = w
+  for i = 4, #w - 2 do
+    local b = w:byte(i)
+    local part = w:sub(i)
+    if (b < 128 or b >= 192) and D.vendelbo[part] and not FUNCTION_WORDS[part] and (letters(part) > 3 or SHORT_NOUNS[part]) and isWord(w:sub(1, i - 1)) then
+      base, tail = w:sub(1, i - 1), D.vendelbo[part]
       break
     end
   end
-  if base == w and #w > 1 and not w:find("%l") and not w:find("\195[\160-\191]") then
-    local small = (w:lower():gsub("\195([\134\152\133])", function(b) return "\195" .. string.char(b:byte() + 32) end))
-    local f = small ~= w and form(small) or small
-    if f ~= small then return (f:upper():gsub("\195([\166\184\165])", function(b) return "\195" .. string.char(b:byte() - 32) end)) end
-  end
-  if keep[w] or w:find("%u", 2) then return base end
-  local tail
-  if base == w then
-    for i = 4, #w - 2 do
-      local b = w:byte(i)
-      local part = w:sub(i)
-      if (b < 128 or b >= 192) and D.vendelbo[part] and not FUNCTION_WORDS[part] and (#part > 3 or SHORT_NOUNS[part]) then
-        base, tail = w:sub(1, i - 1), D.vendelbo[w:sub(i)]
-        break
-      end
-    end
-  end
   if tail and map[base] and not FUNCTION_WORDS[base:lower()] then return map[base] .. tail end
-  for _, rule in ipairs(D.vendelbo_sounds) do base = base:gsub(rule[1], rule[2]) end
-  if not tail then for _, rule in ipairs(D.vendelbo_vowels) do base = base:gsub(rule[1], rule[2]) end end
-  return base .. (tail or "")
+  return rules(base, vowels and not tail) .. (tail or "")
 end
 
 -- The words of every Danish text, split as the addon splits them (after phrases, without colour codes and line breaks).
 local found, pairs_ = {}, {}
 local function add(text)
   if type(text) ~= "string" then return end
-  for _, rule in ipairs(D.vendelbo_phrases) do text = text:gsub(rule[1]:gsub("%p", "%%%0"), (rule[2]:gsub("%%", "%%%%"))) end
+  for _, rule in ipairs(D.vendelbo_phrases) do text = text:gsub("%f[%a\128-\255]" .. rule[1]:gsub("%p", "%%%0") .. "%f[^%a\128-\255]", " ") end
   text = text:gsub("|c%x%x%x%x%x%x%x%x", " "):gsub("|[nr]", " ")
   for w in text:gmatch("[%a\128-\255]+") do found[w] = true end
   for pair in text:gmatch("%f[%a\128-\255][EeMmDdSs]?[ei]n [%a\128-\255]+ ?[%a\128-\255]*") do pairs_[pair] = true end
@@ -102,6 +119,13 @@ for en, da in pairs(ns.NPC_NAMES) do
 end
 for line in io.lines("data/vendelbo_names.txt") do names[line] = true end
 for _, entry in ipairs(ns.SPELL_TEXTS) do add(entry[2]) end
+
+-- A compound's first part is a word of the text, alone or with a linking -s or -e (Kildevand, Ansigtshår), so that word endings such as -lord,
+-- -rum and -skår are not taken for the parts ord, rum and år.
+function isWord(w)
+  local function known(x) return x ~= "" and (saved[x] ~= nil or found[x] or saved[lower(x)] ~= nil or found[lower(x)]) end
+  return known(w) or (w:find("[se]$") and known(w:sub(1, -2))) or false
+end
 
 -- "redo" proposes again for saved rows that are still the standard word.
 local redo = arg[1] == "redo"
@@ -135,7 +159,7 @@ local function sex(word)
   if g == "m" or g == "f" or g == "n" then return g end
   if g ~= "-" then return end
   -- Jensen lists abstract nouns in -hed and -dom as feminine (frihed, visdom, trolddom; J §328).
-  if lower(word):find("hed?s?$") or lower(word):find("doms?$") then return "f" end
+  if lower(word):find("heds?$") or lower(word):find("doms?$") then return "f" end
   return "m"
 end
 local out2, count, seen = {}, 0, {}

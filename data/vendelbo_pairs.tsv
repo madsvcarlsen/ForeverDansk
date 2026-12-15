@@ -20,13 +20,10 @@ Din Lynbolt	Dej Lynbolt
 Din Lysets	Dej Lysets
 Din Mount	Dej Mount
 Din Mytisk	Dej Mytisk
-Din Måneild	Dej Måneild
 Din Pinens	Dej Pinens
 Din Præcisionsørn	Dej Præcisionsørn
 Din Rivning	Dej Rivning
 Din Rustning	Dej Rustning
-Din Sindsflåning	Det Sindsflåning
-Din Sjæleild	Dej Sjæleild
 Din Skyggebolt	Dej Skyggebolt
 Din Skyggeskade	Dej Skyggeskade
 Din Slangebrod	Dej Slangebrod
@@ -34,7 +31,6 @@ Din Smerte	Dej Smerte
 Din Snestorm	Dej Snestorm
 Din Spræt	Dej Spræt
 Din Spøgelsesulv	Dej Spøgelsesulv
-Din Stjerneild	Dej Stjerneild
 Din Stormslag	Dej Stormslag
 Din Styrke	Dej Styrke
 Din Svidning	Dej Svidning
@@ -61,6 +57,7 @@ Din billettekst	Dej billettekst
 Din bonusrulle	Dej bonusrulle
 Din budforøgelse	Dej budforøgelse
 Din butler	Dej butler
+Din cache	Dej cache
 Din chance	Dej chance
 Din computer	Dej computer
 Din dekorationsopbevaring	Dej dekorationsopbevaring
@@ -97,7 +94,6 @@ Din heroiske	Dej heroiske
 Din holdkammerat	Dej holdkammerat
 Din hud	Dej hud
 Din husplantegning	Dej husplantegning
-Din hvervbog	Dej hvervbog
 Din hvilestatus	Dej hvilestatus
 Din håndværksordre	Dej håndværksordre
 Din højeste	Dej højeste
@@ -126,6 +122,7 @@ Din leder	Dej leder
 Din ledsager	Dej ledsager
 Din matchmaking	Dej matchmaking
 Din modstand	Dej modstand
+Din modstander	Dej modstander
 Din naturlige	Dej naturlige
 Din nuværende	Dej nuværende
 Din næste	Dej næste
@@ -164,7 +161,6 @@ Din styrke	Dej styrke
 Din størrelse	Dej størrelse
 Din talentspecialisering	Dej talentspecialisering
 Din taske	Dej taske
-Din tid	Dej tid
 Din tilstedeværelse	Dej tilstedeværelse
 Din tjener	Dej tjener
 Din trolddomsskade	Dej trolddomsskade
@@ -176,7 +172,6 @@ Din velsignelse	Dej velsignelse
 Din ven	Dej ven
 Din verden	Dej verden
 Din viden	Dej viden
-Din våbenhånd	Dej våbenhånd
 Din væbner	Dej væbner
 Din Ånd	Dej Ånd
 Din ånd	Dej ånd
@@ -185,10 +180,7 @@ Min Nedkøling	Mej Nedkøling
 Min død	Mej død
 Min evne	Mej evne
 Min familie	Mej familie
-Min far blev	Mej far blev
-Min far kan	Met far kan
-Min far var	Mej far var
-Min far vil	Mej far vil
+Min far	Mej far
 Min kiste	Mej kiste
 Min kraft	Mej kraft
 Min ledsager	Mej ledsager
@@ -203,7 +195,6 @@ Min ryg	Mej ryg
 Min sjæl	Mej sjæl
 Min skæbne	Mej skæbne
 Min styrke	Mej styrke
-Min tid	Mej tid
 Min tro	Mej tro
 Min vagt	Mej vagt
 Min ven	Mej ven
@@ -271,8 +262,6 @@ din Hengivenhedsaura	dej Hengivenhedsaura
 din Himmelridnings	dej Himmelridnings
 din Hot Rod	dej Hot Rod
 din Hugormebrod	dej Hugormebrod
-din Hurtig Ild	dej Hurtig Ild
-din Hvervbog	dej Hvervbog
 din Hvirvelvind	dej Hvirvelvind
 din Ildmodstand	dej Ildmodstand
 din Ildnova	dej Ildnova
@@ -311,7 +300,6 @@ din Mount	dej Mount
 din Murki	dej Murki
 din Murky	dej Murky
 din Mytisk	dej Mytisk
-din Måneild	dej Måneild
 din Månelygte	dej Månelygte
 din Månevæsenham	dej Månevæsenham
 din Naturmodstand	dej Naturmodstand
@@ -329,6 +317,7 @@ din Reinkarnation	dej Reinkarnation
 din Rens	dej Rens
 din Replica	dej Replica
 din Retfærdighedens	dej Retfærdighedens
+din Revanche	dej Revanche
 din Rivning	dej Rivning
 din Rolige	dej Rolige
 din Rustning	dej Rustning
@@ -337,9 +326,7 @@ din Salve	dej Salve
 din Samlerkiste	dej Samlerkiste
 din Sanctum	dej Sanctum
 din Sidste	dej Sidste
-din Sindsflåning	det Sindsflåning
 din Sjælebinding	dej Sjælebinding
-din Sjæleild	dej Sjæleild
 din Skamfer	dej Skamfer
 din Skjoldblokering	dej Skjoldblokering
 din Skjoldmur	dej Skjoldmur
@@ -355,7 +342,6 @@ din Snit	dej Snit
 din Spræt	dej Spræt
 din Spøgelsesulv	dej Spøgelsesulv
 din Stagger	dej Stagger
-din Stjerneild	dej Stjerneild
 din Storbrand	dej Storbrand
 din Stormløberkylling	dej Stormløberkylling
 din Styrke	dej Styrke
@@ -416,7 +402,6 @@ din billedfrekvens	dej billedfrekvens
 din billet	dej billet
 din blokeringsliste	dej blokeringsliste
 din blokeringsværdi	dej blokeringsværdi
-din bog med	dej bog med
 din bombe	dej bombe
 din boost	dej boost
 din boostede	dej boostede
@@ -462,6 +447,7 @@ din faktiske	dej faktiske
 din familie	dej familie
 din fange	dej fange
 din fantasi	dej fantasi
+din far	dej far
 din fejl	dej fejl
 din figur	dej figur
 din fine	dej fine
@@ -525,13 +511,11 @@ din husskatkiste	dej husskatkiste
 din husstand	dej husstand
 din hverdag	dej hverdag
 din hvervbeskrivelse	dej hvervbeskrivelse
-din hvervbog	dej hvervbog
 din hvervesporingsliste	dej hvervesporingsliste
 din hvervgiver	dej hvervgiver
 din hvervliste	dej hvervliste
 din hvervoversigt	dej hvervoversigt
 din hvilestatus	dej hvilestatus
-din hånd	dej hånd
 din højeste	dej højeste
 din høne	dej høne
 din identitet	dej identitet
@@ -613,6 +597,7 @@ din meddelelse	dej meddelelse
 din mening	dej mening
 din mikrofon	dej mikrofon
 din modstand	dej modstand
+din modstander	dej modstander
 din mount	dej mount
 din musikalske	dej musikalske
 din måls	dej måls
@@ -737,7 +722,6 @@ din talentrude	dej talentrude
 din taske	dej taske
 din tast	dej tast
 din tavsliste	dej tavsliste
-din tid	dej tid
 din tigerunge	dej tigerunge
 din tildelte	dej tildelte
 din tilmelding	dej tilmelding
@@ -745,12 +729,10 @@ din tilstedeværelse	dej tilstedeværelse
 din togt	dej togt
 din togtgruppe	dej togtgruppe
 din tro	dej tro
-din trolddomsbog	dej trolddomsbog
 din trolddomskraft	dej trolddomskraft
 din trolddomsmodstand	dej trolddomsmodstand
 din trolddomsskade	dej trolddomsskade
 din trolddomstast	dej trolddomstast
-din trollebog	dej trollebog
 din tropperkapacitet	dej tropperkapacitet
 din trussel	dej trussel
 din træner	dej træner
@@ -859,6 +841,7 @@ en besked	jej besked
 en bevæger	jej bevæger
 en billet	jej billet
 en bliver	jej bliver
+en bog	jæn bog
 en bombe	jej bombe
 en boost	jej boost
 en bygning	jej bygning
@@ -871,7 +854,7 @@ en drik	jej drik
 en dæmon	jej dæmon
 en dæmons	jej dæmons
 en død	jej død
-en dør	jej dør
+en dør	jæn dør
 en egen nedkøling	jej egen nedkøling
 en eksisterende	jej eksisterende
 en eller anden	jej eller anden
@@ -923,11 +906,11 @@ en hurtig mulighed	jæn hurtig mulighed
 en hurtigere	jej hurtigere
 en hvervgiver	jej hvervgiver
 en hvirvelvind	jej hvirvelvind
-en hånd	jej hånd
+en hånd	jæn hånd
 en håndværksordre	jej håndværksordre
 en høne	jej høne
 en idé	jej idé
-en ild	jej ild
+en ild	jæn ild
 en ildkugle	jæn ildkugle
 en indre	jej indre
 en indstilling	jej indstilling
@@ -974,7 +957,7 @@ en matchmaking	jej matchmaking
 en med	jej med
 en meddelelse	jej meddelelse
 en meget	jej meget
-en modstander	jæn modstander
+en modstander	jej modstander
 en modtager	jej modtager
 en mount	jej mount
 en mulighed	jæn mulighed
@@ -1048,7 +1031,7 @@ en tabard	jej tabard
 en talentspecialisering	jej talentspecialisering
 en taske	jej taske
 en tast	jej tast
-en tid	jej tid
+en tid	jæn tid
 en tidsgrænse	jæn tidsgrænse
 en til	jej til
 en tjener	jej tjener
@@ -1086,16 +1069,13 @@ min by bliver	mej by bliver
 min chance	mej chance
 min dybeste	mej dybeste
 min død	mej død
-min dør	mej dør
 min egen død	mej egen død
-min egen hånd	mej egen hånd
 min egen kraft	mej egen kraft
 min en dag	mej en dag
 min energi	mej energi
 min evne	mej evne
 min familie	mej familie
-min far til	mej far til
-min far tilbage	mej far tilbage
+min far	mej far
 min faste	mej faste
 min fjende	mej fjende
 min flåde	mej flåde
@@ -1106,7 +1086,6 @@ min genopladning	mej genopladning
 min gruppe	mej gruppe
 min helt	mej helt
 min hud	mej hud
-min hånd	mej hånd
 min identitet	mej identitet
 min kamp	mej kamp
 min kastetid	mej kastetid
@@ -1148,7 +1127,6 @@ min smedje	mej smedje
 min stav	mej stav
 min styrke	mej styrke
 min tak	mej tak
-min tid	mej tid
 min tidligere	mej tidligere
 min tilbage	mej tilbage
 min tilstedeværelse	mej tilstedeværelse
@@ -1156,7 +1134,6 @@ min tjener	mej tjener
 min tro	mej tro
 min unge	mej unge
 min vagt	mej vagt
-min ved	mej ved
 min vej	mej vej
 min ven	mej ven
 min viden	mej viden
@@ -1180,8 +1157,7 @@ sin egen stemme	sej egen stemme
 sin egen visuelle	sej egen visuelle
 sin energi	sej energi
 sin familie	sej familie
-sin far ind	sej far ind
-sin far var	sej far var
+sin far	sej far
 sin finder	sej finder
 sin fine	sej fine
 sin fjende	sej fjende
@@ -1190,9 +1166,7 @@ sin forklædning	sej forklædning
 sin fraktion	sej fraktion
 sin følgesvend	sej følgesvend
 sin garnison	sej garnison
-sin hånd	sej hånd
 sin identitet	sej identitet
-sin ild	sej ild
 sin kastetid	sej kastetid
 sin klasse	sej klasse
 sin kraft	sej kraft
@@ -1224,7 +1198,6 @@ sin smerte	sej smerte
 sin stav	sej stav
 sin styrke	sej styrke
 sin tabard	sej tabard
-sin tid	sej tid
 sin tidligere	sej tidligere
 sin tilstedeværelse	sej tilstedeværelse
 sin tjener	sej tjener

@@ -10,7 +10,7 @@ if db.altToggle == nil then db.altToggle = true end
 -- Blizzard's standard yes/no box; the language is applied when the interface loads.
 if StaticPopupDialogs then
   StaticPopupDialogs.FOREVERDANSK_RELOAD = {
-    text = "Sproget skifter, når brugerfladen genindlæses. Genindlæs nu?",
+    text = "Ændringen gælder, når brugerfladen genindlæses. Genindlæs nu?",
     button1 = "Genindlæs", button2 = "Senere",
     OnAccept = function() ReloadUI() end,
     timeout = 0, whileDead = true, hideOnEscape = true,
@@ -45,6 +45,29 @@ Settings.CreateDropdown(category, dialect, function()
   container:Add("vendelbo", "Østvendelbomål")
   return container:GetData()
 end, "Skift mellem rigsdansk og østvendelbomål.")
+
+-- Each part can be left in English; it applies after a reload, like the language.
+if type(db.off) ~= "table" then db.off = {} end
+for _, part in ipairs({
+  { "names", "Navne (Names)", "NPC-navne, titler og objekter." },
+  { "places", "Stednavne (Places)", "Zoner, byer og flykortet." },
+  { "items", "Genstande (Items)", "Navne og beskrivelser af genstande." },
+  { "spells", "Trolddomme (Spells)", "Navne og beskrivelser af trolddomme og evner, også genstandes virkning." },
+  { "quests", "Hverv og tale (Quests)", "Hvervtekst, mål og det, NPC'er siger." },
+}) do
+  local key = part[1]
+  local setting = Settings.RegisterProxySetting(category, "FOREVERDANSK_PART_" .. key:upper(), Settings.VarType.Boolean, part[2], true,
+    function() return not db.off[key] end,
+    function(value)
+      db.off[key] = not value or nil
+      if value ~= not (ns.off and ns.off[key]) then
+        if StaticPopup_Show then StaticPopup_Show("FOREVERDANSK_RELOAD") end
+      elseif StaticPopup_Hide then
+        StaticPopup_Hide("FOREVERDANSK_RELOAD")
+      end
+    end)
+  Settings.CreateCheckbox(category, setting, part[3] .. " Slået fra vises den engelske tekst.")
+end
 
 -- Turning the addon off uses the game's own addon list, so nothing stays half translated.
 if CreateSettingsButtonInitializer and C_AddOns and C_AddOns.DisableAddOn then

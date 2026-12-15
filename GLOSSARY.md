@@ -155,6 +155,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Set / Remove Favorite | Gør til favorit / Fjern favorit | |
 | Collected / Not Collected | Samlet / Ikke samlet | |
 | Apprentice / Journeyman / Expert | Lærling / Svend / Ekspert | håndværksrang, som tysk Lehrling / Geselle / Experte |
+| Novice (trolde og stammer) | Nybegynder | Frostmanke Nybegynder; i en orden (Initiate) er det Novice |
 | Artisan / Master / Grand Master | Fagmand / Mester / Stormester | håndværksrang, som tysk Fachmann / Meister / Großmeister |
 | First / Second Profession | Første / Andet Håndværk | |
 | Unlearn (håndværk) | Aflær | |
@@ -317,6 +318,9 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Sash | Skærf | |
 | Robe | Kåbe | |
 | Hauberk | Brynje | |
+| Frayed | Flosset, Flossede | ikke Frynset: frynser er pynt |
+| Cord (bælte) | Snorebælte | intetkøn: Simpelt Snorebælte; Cord Bracers er Snorarmskinner |
+| Chain (rustning) | Brynje- | Brynjebukser, Brynjehandsker; halskæder og lænker er Kæde |
 | Hearthstone | Arnesten | |
 | Mythic / Mythic+ | Mytisk / Mytisk+ | |
 | Buff / Debuff | Styrkelse / Svækkelse | |
@@ -330,7 +334,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Felguard | Fælvagt | |
 | Fel | Fæl | Also in compounds: Fælild, Fæljæger, Fælenergi, Fælvitalitet. English names that stay as written keep Fel. |
 | Avoidance | Undgåelse | Dodge er Undvigelse |
-| Whelp, Whelpling | Dragehvalp | Crimson Whelp er Blodrød Dragehvalp; Pup er hvalp (Varghvalp) |
+| Whelp, Whelpling | Dragehvalp | Crimson Whelp er Blodrød Dragehvalp; Pup er hvalp (Varghvalp); en trolds Whelp er knægt (Frostmanke Troldeknægt) |
 | Beacon of Light | Lysets Fyrtårn | |
 | Mangle | Rådbræk | Maul er Lemlæst |
 | Kill Shot | Drabsskud | |

@@ -96,7 +96,7 @@ blokeringsliste	-
 blokeringsværdi	-	
 blood	-	
 blotlæg	-	
-bog	adj	1048--4-bog
+bog	f	G p. 266-270
 bølge	f	5331--0-bølge
 bombe	-	
 bonusrulle	-	
@@ -139,7 +139,7 @@ død	-
 dødsmærke	-	
 dom	adj	5837--2-dom
 domesticated	-	
-dør	-	
+dør	f	G p. 266-270
 dræber	-	
 dræn	-	
 dragehvalp	m	16581--0-hvalp
@@ -174,14 +174,14 @@ evne	-
 evner	n	7899--0-evner
 færdighed	-	
 faktiske	-	
-falder	n	436--0-alder
+falder	-	
 faldhastighed	-	
 familie	-	
 fange	-	
 fangehulssværhedsgrad	-	
 fangehulstur	-	
 fantasi	-	
-far	adj	11404--2-far
+far	m	R17
 får	n	11461--0-får
 fart	f	8074--0-fart
 faste	-	
@@ -299,7 +299,7 @@ hals	adj	14057-n1.6-3-hals
 ham	adj	14208--2-ham
 hammer	adj	14210--3-hammer
 hån	adj	17891--0-hån
-hånd	-	
+hånd	f	G p. 266-270
 handelspartner	-	
 handlingsbjælke	m	2515--0-bjælke
 håndskrift	-	
@@ -360,7 +360,7 @@ hver	adj	16658--0-hver
 hverdag	-	
 hvert	-	
 hvervbeskrivelse	-	
-hvervbog	-	
+hvervbog	f	last part feminine (bog, hånd, ild: G p. 266-270)
 hvervesporingsliste	-	
 hvervgiver	-	
 hvervliste	-	
@@ -377,7 +377,7 @@ ignorerer	-
 ignoreringsliste	-	
 igr	-	
 ikke	adj	18104--0-ikke
-ild	m	18114--0-ild
+ild	f	G p. 266-270; G p. 248 ilèn
 ildbolt	-	
 ildkugle	f	23348--0-kugle
 ildmodstand	-	
@@ -539,7 +539,7 @@ måls	-
 malstrømsvåben	-	
 mana	-	
 manaregenerering	-	
-måneild	-	
+måneild	f	last part feminine (bog, hånd, ild: G p. 266-270)
 månelygte	-	
 månevæsenham	-	
 mange	adj	26223--0-mange
@@ -560,7 +560,7 @@ minfernal	-
 mithril	-	
 mod	-	
 modstand	-	
-modstander	f	609--0-ander
+modstander	m	R17
 modtager	-	
 modtrolddom	-	
 mor	-	
@@ -756,17 +756,17 @@ ser	-
 serpent	-	
 server	-	
 session	-	
-shark	n	14387--0-hark
+shark	-	
 sidder	-	
 side	-	
 sidste	-	
 sikkerhed	-	
 silhuet	-	
-sindsflåning	n	25882--0-låning
+sindsflåning	f	
 situation	-	
 sjæl	-	
 sjælebinding	m	2344--0-binding
-sjæleild	-	
+sjæleild	f	last part feminine (bog, hånd, ild: G p. 266-270)
 skade	-	
 skadende	-	
 skaderotation	-	
@@ -836,7 +836,7 @@ stedfortræder	-
 stemme	-	
 stewardledsager	-	
 stiger	-	
-stjerneild	-	
+stjerneild	f	last part feminine (bog, hånd, ild: G p. 266-270)
 storbrand	-	
 storm	-	
 stormløberkylling	m	23761--0-kylling
@@ -873,7 +873,7 @@ tavsliste	-
 te	-	
 telefon	-	
 teleporterer	-	
-tid	-	
+tid	f	T l. 6 Tijn (R16)
 tidligere	-	
 tidsgrænse	f	13110--0-grænse
 tiered	-	
@@ -898,14 +898,14 @@ træner	-
 trappeopgang	-	
 tro	-	
 trolddom	-	
-trolddomsbog	-	
+trolddomsbog	f	last part feminine (bog, hånd, ild: G p. 266-270)
 trolddomshast	f	14469--0-hast
 trolddomskraft	-	
 trolddomsmodstand	-	
 trolddomsskade	-	
 trolddomssten	-	
 trolddomstast	-	
-trollebog	-	
+trollebog	f	last part feminine (bog, hånd, ild: G p. 266-270)
 tropperkapacitet	-	
 trussel	-	
 trykbølge	f	5331--0-bølge
@@ -937,7 +937,7 @@ unikke	-
 urokkelige	-	
 urtebrugsfærdighed	-	
 våbenekspertise	-	
-våbenhånd	-	
+våbenhånd	f	last part feminine (bog, hånd, ild: G p. 266-270)
 våbenskade	-	
 væbner	-	
 væk	adj	39241--0-væk

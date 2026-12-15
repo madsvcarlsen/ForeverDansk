@@ -548,6 +548,42 @@ Composed phrases (**composed**, not quoted; built from the attested words above)
 
 Note: *mèn* also means 'men' (but) in Grønborg (p. 101 l. 4: "mèn èn hægs var hon"), so the phrase is ambiguous in writing. Thise writes *men* for 'men' (T l. 2).
 
+## 3.11 Forms from the review of the saved rows
+
+Printed forms that the saved rows in `data/vendelbo_daDK.tsv` use. Forms marked OCR come from the archive.org text of Grønborg; their page images are not checked.
+
+| Standard | Printed form | Source | Readable |
+|---|---|---|---|
+| hovedet | hvòt; hwòt Vends-S | G p. 264; JO "hoved" | hwot |
+| langt | låntj ("å låntj te Tjöbənhawn") | JO "lang", AarbVends 1929.285 | låntj |
+| højt | höwt ("Dær ər höwt te Hem'lən") | JO "lang", AarbVends 1929.285 | høwt (højere → høwer) |
+| vores | vòs; wO.s | G p. 272; J pp. 167–168 | wås |
+| hvorfor | ˈhons ˌfå Vends | JO "hvorfor" | honsfå |
+| lade (let) | lè | G p. 258 (è = æ, J p. VII) | læ |
+| hilste | hjelst ("a hjelst paa ham") | JO "hilse" | hjelst (also hilset) |
+| igennem | ijemmel | T l. 49 | jemmel (gennem) |
+| ingen | e-en ("der er e-en") | T l. 13 | e-en |
+| skade | skò ("fåt jénteng skò i ansetje"), OCR | G p. 8 | skå |
+| vide | wæ· | N p. 30; J p. 228 | wæ |
+| hvilken | hveti m., hvetèn f., hvete n. | G p. 277 | hweti |
+| jorden | jovrén ("muj nir åpå jovrén"), OCR | G p. 9 | jowren |
+| eget, egne | ijn ("får hæt ijn bete bón"), OCR | G p. 3 | ijn |
+| vejen | wæj' | N p. 27 | wæj |
+| sendt | sèñtj | G p. 260 | sæntj (also sendte) |
+| høre, hører | hø'r | J p. 208 | hør |
+| øjne | Ywen ("Di haa suet Ywen") | T l. 21 | ywen |
+| kage | ka·g | N p. 30 | kag |
+| pigen | pigèn | G p. 263 | pigæn |
+| stige | stij | G p. 285; T | stij |
+| hede (heath) | hi ("dè vile hi") | G p. 261 | hi |
+| klæde, klæder | klæj, klæjèr | G p. 264 | klæj, klæjer |
+| brod | brèj | G p. 258 | bræj |
+| grød | grò (søegrò 'sødgrød') | G p. 123 | grå |
+| skoven | skòvi | G p. 101 | skåwi |
+| herren | hèrrèn | G p. 264 | hærren (herre → hærre) |
+| begyndte | bejøntj | T l. 10 | bej- (begynde → bejyj, as begynder → bejyjer) |
+| ordentligt | orentli | T l. 20 | orden is owrden, as torden → towrden |
+
 ## 4. Spelling
 
 What the sources do:

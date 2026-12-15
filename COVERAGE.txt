@@ -9,18 +9,18 @@ A string counts once; "on Forever" is how many of them Forever players have reco
 that Forever most likely sends too, unconfirmed.
 
                                                           done    total    pct on Forever  note
-TOTAL                                                   120442   166587  72.3%
+TOTAL                                                   120443   166587  72.3%
 Client data                                              64724   100686  64.3%
-Server text                                              55718    65901  84.5%
+Server text                                              55719    65901  84.5%
 GlobalStrings in a hooked window                          8084    22389  36.1%
 (A GlobalString counts as shown when a window module or a window in Windows/WindowKeys.lua uses its tag.)
-Vendelbomål                                              34036    56512  60.2%
+Vendelbomål                                              33855    56616  59.8%
 (Danish words with a Vendelbomål form that differs from rigsdansk; names and English words are not counted.)
 
 Translations by author (rows in the translation files):
-  claude-haiku-5-5            98548
-  unknown                     45869
-  madsvcarlsen                15563
+  claude-haiku-5-5            97923
+  unknown                     45657
+  madsvcarlsen                16188
   claude-sonnet-5-5             131
   claude-opus-5-5                65
   claude                         48
@@ -206,7 +206,7 @@ Server text (EG Link and cmangos Classic)
 Book.text                                                    0     1451   0.0%        273  no lookup
 Book.title                                                   0       87   0.0%         87  no lookup
 BroadcastText.text                                       10573    11184  94.5%       1601  
-Creature.name                                            11316    12436  91.0%       9380  
+Creature.name                                            11317    12436  91.0%       9380  
 Creature.title                                             979     1037  94.4%        788  
 Gossip.gossip                                                0     3530   0.0%        908  no lookup
 Gossip.greeting                                              0      273   0.0%        137  no lookup

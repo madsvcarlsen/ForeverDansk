@@ -77,6 +77,7 @@ local function name(text)
 end
 
 function ns.objectiveText(text)
+  if ns.off and ns.off.quests then return end
   local da = name(text)
   if da then return da end
   local found = text:match("^(.-) [Ff]ound$")

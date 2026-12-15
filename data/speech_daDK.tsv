@@ -361,7 +361,7 @@ say	That is why it is so important that we stay.	Det er netop derfor, det er så
 say	Enough of this talk. I want to speak of the good times. Garek would have wanted that for us.	Nok med den snak. Jeg vil tale om de gode tider. Garek ville have ønsket det for os.	claude-haiku-5-5
 say	They named it Bandarion Keep. I wonder what Garek would make of that?	De kaldte det Bandarion Borg. Jeg undrer mig over, hvad Garek ville have sagt til det?	claude-haiku-5-5
 say	ssSSLIMES!! Rrraagh...	ssSSSLIM!! Rrraagh...	claude-haiku-5-5
-say	If you're looking for plate armor, mail armor or shields, I've got the finest in all of Undercity. Most of these pieces are made and repaired here locally, though some are scavenged.\r\n\r\nFeel free to browse.	Hvis du leder efter pladerustninger, kædeharnisk eller skjolde, har jeg det fineste i hele Underbyen. Det meste af dette er lavet og repareret her lokalt, men nogle stykker er indsamlet.\r\n\r\nVær velkommen til at kigge.	claude-haiku-5-5
+say	If you're looking for plate armor, mail armor or shields, I've got the finest in all of Undercity. Most of these pieces are made and repaired here locally, though some are scavenged.\r\n\r\nFeel free to browse.	Hvis du leder efter pladerustninger, brynjer eller skjolde, har jeg det fineste i hele Underbyen. Det meste af dette er lavet og repareret her lokalt, men nogle stykker er indsamlet.\r\n\r\nVær velkommen til at kigge.	madsvcarlsen
 say	Greetings.	Hilsen.	claude-haiku-5-5
 say	Greetings, $c.\r\n\r\nI can show you how to weave magic about yourself to change the appearance of your equipment, if you so desire. Do you wish to utilize my services?	Hilsen, $c.\r\n\r\nJeg kan vise dig, hvordan du væver magi om dig selv for at ændre dit udstyrs udseende, hvis du ønsker det. Ønsker du at gøre brug af mine ydelser?	claude-haiku-5-5
 say	Storms curse these Al'Aketh fanatics!	Stormene forbande disse Al'Aketh-fanatikere!	claude-haiku-5-5
@@ -3306,7 +3306,7 @@ say	Champion units are entering the battle!	Mesterenheder går ind i slaget!	cla
 say	Channel your energies into the Altar!	Led din energi ind i alteret!	claude-haiku-5-5
 say	Chapter on Arcane Crystals and Arcanite.	Kapitel om Arkankrystaller og Arkanit.	claude-haiku-5-5
 say	Chapter on Enchanted Scarlet Thread.	Kapitel om Fortryllet Skarlagenrød Tråd.	claude-haiku-5-5
-say	Chapter on Frayed Abomination Stitchings.	Kapitel om Frynsede Afskyelighedssting.	claude-haiku-5-5
+say	Chapter on Frayed Abomination Stitchings.	Kapitel om Flossede Afskyelighedssting.	madsvcarlsen
 say	Chapter on Frostwhisper's Embalming Fluid.	Kapitel om Frostvisks Balsameringsvæske.	claude-haiku-5-5
 say	Chapter on Skin of Shadow.	Kapitel om Skygge-hud.	claude-haiku-5-5
 say	Charge!!! Run 'em through!	Angreb!!! Løb dem ned!	claude-haiku-5-5
@@ -5954,13 +5954,13 @@ say	Indeed... lovely dress, Jessica.	Ja... smuk kjole, Jessica.	claude-haiku-5-5
 say	Infidels!	Vantro!	claude-haiku-5-5
 say	Infidels! They must be purified!	Vantro! De må renses!	claude-haiku-5-5
 say	Information on Brilliant Chromatic Scales.	Oplysninger om Strålende Kromatiske Skæl.	claude-haiku-5-5
-say	Information on Frayed Abomination Stitchings.	Oplysninger om Frynsede Vederstyggelighedssyninger.	claude-haiku-5-5
+say	Information on Frayed Abomination Stitchings.	Oplysninger om Flossede Vederstyggelighedssyninger.	madsvcarlsen
 say	Information on the Blood of Heroes.	Oplysninger om Heltenes Blod.	claude-haiku-5-5
 say	Information on the Chromatic Carapace.	Oplysninger om den Kromatiske Skal.	claude-haiku-5-5
 say	Information on the Skin of Shadow.	Oplysninger om Skyggens Hud.	claude-haiku-5-5
 say	Inland invaders! Fire!	Indtrængere fra indlandet! Ild!	claude-haiku-5-5
 say	Inn	Kro	claude-haiku-5-5
-say	Inner ring of War Quarter where James Van Brunt work.  Him make us good chain.	Indre ring i Krigskvarteret, hvor James Van Brunt arbejder. Han laver os god kæde.	claude-haiku-5-5
+say	Inner ring of War Quarter where James Van Brunt work.  Him make us good chain.	Indre ring i Krigskvarteret, hvor James Van Brunt arbejder. Han laver god brynje til os.	madsvcarlsen
 say	Innkeeper Kauth can see to your needs.  He can be found on the west side of the village in one of the long houses.	Kroejer Kauth kan hjælpe dig med dine behov. Du finder ham på landsbyens vestside i et af de lange huse.	claude-haiku-5-5
 say	Innkeeper Norman on upper ring of Trade Quarter is one to talk to.	Kroejer Norman på den øvre ring i Handelskvarteret er en, du bør tale med.	claude-haiku-5-5
 say	Innkeeper Pala will help you rest your body and spirit.  You can find her in the building just south of the bank on the lower rise.	Kroejer Pala hjælper dig med at hvile krop og sind. Du finder hende i bygningen lige syd for banken på den nedre højderyg.	claude-haiku-5-5
@@ -10542,7 +10542,7 @@ say	You are truly a determined student. I will be happy to provide you with inst
 say	You are welcome, have a nice day.	Det var så lidt, hav en god dag.	claude-haiku-5-5
 say	You are well on your way, $N.  But you still have much to learn.  The southern Barrens may be where your next lesson is found.	Du er godt på vej, $N. Men du har stadig meget at lære. De sydlige Barlande er måske, hvor din næste lektion findes.	claude-haiku-5-5
 say	You ask of the Sons of Cenarius, Remulos and Zaetar.$B$BMy father, Remulos, was strong and beautiful, and my uncle, Zaetar, very cunning and slight of build. While they were respected quite equally, Zaetar always felt as if he could never quite compare to the glory and attention he thought Remulos had.$B$BAfter my sisters and I were born, Zaetar, blinded by jealousy, set out to outdo his brother... He was the creator of his own end. The sadness it brings me has never lessened, even as time passes...	Du spørger til Cenarius' sønner, Remulos og Zætar.$B$BMin far, Remulos, var stærk og smuk, og min onkel, Zætar, var meget snedig og slank af bygning. Selv om de blev respekteret næsten lige meget, følte Zætar altid, at han aldrig helt kunne måle sig med den ære og opmærksomhed, han mente, Remulos fik.$B$BEfter at mine søstre og jeg var født, satte Zætar sig for, blændet af misundelse, at overgå sin bror... Han var skaberen af sin egen ende. Sorgen, det bringer mig, er aldrig blevet mindre, selv om tiden går...	madsvcarlsen
-say	You be dead soon!	Du bliver død snart!	claude-haiku-5-5
+say	You be dead soon!	Du være død snart!	madsvcarlsen
 say	You be too scared!  Me find you!	Du være for bange! Mig finde dig!	claude-haiku-5-5
 say	You be watchin' yerself, $c. Respect our ways, or a curse be on you and yours.	Pas på dig selv, $c. Respekter vores skikke, ellers hviler en forbandelse over dig og dine.	claude-haiku-5-5
 say	You best have a seat then, this is gonna be a long one.$B$BWhen we initially arrived in Silithus, Mistress Mar'alith was the first of the night elves from Cenarion Hold to join the expedition. Our routine was nothing out of the ordinary: Form a party to venture into the various hives and search for lost artifacts. 	Du må hellere sætte dig, for det her bliver en lang historie.$B$BDa vi først ankom til Silithus, var Frue Mar'alith den første natelver fra Cenarion Fæstning, der sluttede sig til ekspeditionen. Vores rutine var ikke noget særligt: Vi dannede en gruppe og gav os i kast med at søge i de forskellige stokke efter tabte artefakter.	claude-haiku-5-5

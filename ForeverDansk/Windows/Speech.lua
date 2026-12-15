@@ -45,7 +45,7 @@ local lastLine
 local function filter(_, _, message, author, ...)
   if type(message) ~= "string" or ns.paused() or secret(message) or secret(author) then return false end
   local da = ns.speechText(message)
-  if not da then
+  if not da and not (ns.off and ns.off.quests) then
     local lineID = select(9, ...)
     if lineID ~= lastLine then
       lastLine = lineID

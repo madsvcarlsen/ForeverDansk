@@ -54,6 +54,16 @@ assert(raidPlate.name.text == "Winter Wolf", "names stay English in combat in a 
 client.onEvent(nil, "PLAYER_REGEN_ENABLED")
 CompactUnitFrame_UpdateName(raidPlate)
 assert(raidPlate.name.text == "Vinterulv", "names are Danish again after combat")
+local units = {}
+function UnitName(unit) return units[unit] end
+local stuck = client.frame({ unit = "nameplate4", name = region(nil), english = "Winter Wolf" })
+stuck.name.GetText = function() return client.secret end
+units.nameplate4 = client.secret
+CompactUnitFrame_UpdateName(stuck)
+assert(stuck.name.text == "Winter Wolf", "a secret name in an instance is left alone")
+units.nameplate4 = "Winter Wolf"
+CompactUnitFrame_UpdateName(stuck)
+assert(stuck.name.text == "Vinterulv", "a nameplate that kept a secret text is translated from the unit name after the instance")
 local me = client.frame({ unit = "player", name = region(nil), english = "Courier Hammerfall" })
 UnitFrame_Update(me)
 assert(me.name.text == "Courier Hammerfall", "a player's frame name is untouched")

@@ -7,21 +7,44 @@ local words = chosen == "vendelbo" and ns.DIALECT_WORDS
 if not words then return end
 
 -- A colour code ("|cFFFFFFFF"), line break ("|n") or colour end ("|r") is cut off from the word after it, so the word can be matched.
--- Whole phrases ("mens du spiser") are replaced before single words; each is a plain-text search, so the cost is one pass per phrase per text at load.
+-- Whole phrases ("mens du spiser") are replaced before single words, as whole words; each is a plain-text search, so the cost is one pass per phrase per text at load.
+-- A phrase's form is final: a marker with its number stands in the text until the words are done.
 local phrases = ns.DIALECTS[chosen .. "_phrases"] or {}
 local pairs_ = ns.DIALECT_PAIRS or {}
+local function phrase(n) return phrases[tonumber(n)][2] end
+-- Each phrase is searched only in texts that hold its key, the word it shares with the most phrases (ved, siden), so a text without
+-- any key costs one search per key and no loop over the phrases. Phrases keep their order within a key.
+local uses, keys, byKey, marker = {}, {}, {}, {}
+for _, rule in ipairs(phrases) do for w in rule[1]:gmatch("[%a\128-\255]+") do uses[w] = (uses[w] or 0) + 1 end end
+for n, rule in ipairs(phrases) do
+  local key
+  for w in rule[1]:gmatch("[%a\128-\255]+") do if not key or uses[w] > uses[key] then key = w end end
+  if not byKey[key] then byKey[key] = {} keys[#keys + 1] = key end
+  table.insert(byKey[key], n)
+  marker[n] = "\2" .. n .. "\2"
+end
 local function swap(text)
-  for _, rule in ipairs(phrases) do
-    local from, to = rule[1], rule[2]
-    local at = text:find(from, 1, true)
-    while at do
-      text = text:sub(1, at - 1) .. to .. text:sub(at + #from)
-      at = text:find(from, at + #to, true)
+  local found = false
+  for _, key in ipairs(keys) do
+    if text:find(key, 1, true) then
+      for _, n in ipairs(byKey[key]) do
+        local from, to = phrases[n][1], marker[n]
+        local at = text:find(from, 1, true)
+        while at do
+          local stop = at + #from
+          if (at == 1 or not text:sub(at - 1, at - 1):find("[%a\128-\255]")) and not text:sub(stop, stop):find("[%a\128-\255]") then
+            text = text:sub(1, at - 1) .. to .. text:sub(stop)
+            stop, found = at + #to, true
+          end
+          at = text:find(from, stop, true)
+        end
+      end
     end
   end
   -- en, min, din and sin take the gender of the noun after them: a lookup of the article with the next two words, then the next one.
   text = text:gsub("%f[%a\128-\255][EeMmDdSs]?[ei]n [%a\128-\255]+ [%a\128-\255]+", pairs_):gsub("%f[%a\128-\255][EeMmDdSs]?[ei]n [%a\128-\255]+", pairs_)
-  return (text:gsub("(|c%x%x%x%x%x%x%x%x)", "%1\1"):gsub("(|[nr])", "%1\1"):gsub("[%a\128-\255]+", words):gsub("\1", ""))
+  text = text:gsub("(|c%x%x%x%x%x%x%x%x)", "%1\1"):gsub("(|[nr])", "%1\1"):gsub("[%a\128-\255]+", words):gsub("\1", "")
+  return found and (text:gsub("\2(%d+)\2", phrase)) or text
 end
 ns.dialectWord = swap
 
