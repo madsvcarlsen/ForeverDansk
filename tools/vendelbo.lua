@@ -145,9 +145,9 @@ for _, w in ipairs(rows) do out:write(w, "\t", saved[w], "\n") end
 out:close()
 print(("%d words, %d new"):format(#rows, #new))
 
--- en, min, din and sin follow the gender of the noun after them (R17, R21), which data/vendelbo_gender.tsv gives from Jysk Ordbog.
+-- en, min, din and sin follow the gender of the noun after them (R16, R21), which data/vendelbo_gender.tsv gives from Jysk Ordbog.
 -- An adjective between them is skipped ("en stor hest"); a noun Jysk Ordbog does not have is masculine, the most common gender (J §316-318), unless its ending is feminine.
-local FORMS = { en = { m = "jej", f = "jæn", n = "jet" }, min = { m = "mej", f = "min", n = "met" },
+local FORMS = { en = { m = "i", f = "en", n = "e" }, min = { m = "mej", f = "min", n = "met" },
   din = { m = "dej", f = "din", n = "det" }, sin = { m = "sej", f = "sin", n = "set" } }
 local gender = {}
 for line in io.lines("data/vendelbo_gender.tsv") do
@@ -162,10 +162,13 @@ local function sex(word)
   if lower(word):find("heds?$") or lower(word):find("doms?$") then return "f" end
   return "m"
 end
+-- "en af", "en til", "en anden": en is the numeral or pronoun there, jej/jæn/jet (R17).
+local NUMERAL = { af = true, til = true, anden = true, ["eller"] = true }
 local out2, count, seen = {}, 0, {}
 for pair in pairs(pairs_) do
   local art, w1, w2 = pair:match("^(%a+) ([^ ]+) ?(.*)$")
   local forms = FORMS[art:lower()]
+  if art:lower() == "en" and NUMERAL[w1:lower()] then forms = { m = "jej", f = "jæn", n = "jet" } end
   if forms and (art == art:lower() or art == capitalize(art:lower())) then
     local g, key, rest = sex(w1), art .. " " .. w1, w1
     if gender[lower(w1)] == "adj" and w2 ~= "" and sex(w2) then g, key, rest = sex(w2), pair, w1 .. " " .. w2 end

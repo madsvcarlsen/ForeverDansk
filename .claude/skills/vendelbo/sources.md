@@ -117,7 +117,7 @@ Dialect variation that matters for a single written standard:
 - Things are referred to as *han* or *hun*, never *den* (G p. 265). Example: the dragon is *hon* (G p. 135).
 - Gender assignment does not follow standard Danish. Examples from G p. 266–270: masculine: dag, fisk, fugl, hest, hund, kat, kniv, ost, ovn, sten, vej, vogn, ulv, trold, ørn; feminine: dør, grav, hånd, ild, kirke, ko, mus, sol, bog, jord, mark. (nål is masculine: i nol, G p. 263.) Neuter: får, bord, klæde, gulv, korn, lam, lys, hoved, land, træ, barn, ben (G p. 264; JO "ben", "barn": bf. *-t* Vends).
 
-**R17. "en" as numeral and pronoun follows gender.** jej' (masculine), jän' (feminine), jet (neuter) (N p. 31; J §529 p. 188: jęj, jæn', jet). About people, jej' is used for a man, jän' for a woman, jet when the sex is unknown (N p. 31).
+**R17. "en" as numeral and pronoun follows gender.** User finding: jæn is always "one", never the article. jej' (masculine), jän' (feminine), jet (neuter) (N p. 31; J §529 p. 188: jęj, jæn', jet). About people, jej' is used for a man, jän' for a woman, jet when the sex is unknown (N p. 31).
 
 **R18. Adjective definite article.** dæ or dæj (masculine and feminine), de (neuter), di (plural) (J §472 p. 167). Grønborg: dè vile hav 'det vilde hav', dè vile hi 'den vilde hede', dè klòre da 'den klare dag', di dæjliste rètèr 'de dejligste retter' (G p. 261).
 

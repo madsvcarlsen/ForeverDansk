@@ -3,8 +3,8 @@ local _, ns = ...
 -- Vendelbomål: whole Danish words and their dialect form. Words without a known form stay standard Danish.
 ns.DIALECTS = ns.DIALECTS or {}
 ns.DIALECTS.vendelbo = {
-  -- Neuter and plural forms of the article and the possessives (R17, R20, R21); en, min, din and sin go by data/vendelbo_pairs.tsv.
-  et = "jet", mit = "met", dit = "det", sit = "set", den = "dæj", mine = "min", dine = "din", sine = "sin",
+  -- Neuter and plural forms of the article and the possessives (R16, R20, R21); en, min, din and sin go by data/vendelbo_pairs.tsv.
+  et = "e", mit = "met", dit = "det", sit = "set", den = "dæj", mine = "min", dine = "din", sine = "sin",
   vand = "wåj", var = "war", ["være"] = "wær", vil = "wel", vis = "wis",
   ["våben"] = "wåben", varer = "warer", velsignelse = "welsignelse", verden = "waren", ["væk"] = "wæk",
   ["gør"] = "jør", giver = "jijer", gift = "jift", genstand = "jenstaj", genstande = "jenstaje",
@@ -78,7 +78,7 @@ ns.DIALECTS.vendelbo_phrases = {
   { "mens du spiser", "mæn do eer" },
   { "ved siden", "we siden" }, { "Ved siden", "We siden" }, { "på siden", "åpå siden" }, { "På siden", "Åpå siden" }, { "til siden", "te siden" },
   { "fra siden", "frå siden" }, { "af siden", "å siden" },
-  { "ved at", "we å" }, { "ved et uheld", "we jet uwheld" }, { "ved en fejl", "we jej fejl" }, { "ved et mirakel", "we jet mirakel" }, { "ved hjælp", "we hjælp" },
+  { "ved at", "we å" }, { "ved et uheld", "we e uwheld" }, { "ved en fejl", "we i fejl" }, { "ved et mirakel", "we e mirakel" }, { "ved hjælp", "we hjælp" },
   { "ved ikke", "wæ entj" }, { "jeg ved", "a wæ" }, { "Jeg ved", "A wæ" }, { "du ved", "do wæ" }, { "Du ved", "Do wæ" }, { "vi ved", "wi wæ" }, { "Vi ved", "Wi wæ" },
 }
 -- Prefixes with a fixed form (over = øwer T l. 24, ind = ej G p. 259, efter = etter T l. 3, gen- = jen-, på- = på-); the rest of the word gets the

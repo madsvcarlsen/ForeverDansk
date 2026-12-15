@@ -11,7 +11,7 @@ assert(ns.dialectWord("Vand og våben") == "Wåj å wåben", ns.dialectWord("Van
 assert(ns.dialectWord("Du gør det") == "Do jør de", ns.dialectWord("Du gør det"))
 assert(ns.dialectWord("Åndens Hånd") == "Åjis Håj", ns.dialectWord("Åndens Hånd"))
 assert(ns.dialectWord("Naturens kraft og fjendens skjold") == "Naturis kraft å fjejis skjol", ns.dialectWord("Naturens kraft og fjendens skjold"))
-assert(ns.dialectWord("Du har en evne, et skjold og din gruppe.") == "Do har jej ewne, jet skjol å dej grup.", ns.dialectWord("Du har en evne, et skjold og din gruppe."))
+assert(ns.dialectWord("Du har en evne, et skjold og din gruppe.") == "Do har i ewne, e skjol å dej grup.", ns.dialectWord("Du har en evne, et skjold og din gruppe."))
 assert(ns.dialectWord("|cFFFFFFFFHver|r %s") == "|cFFFFFFFFHwer|r %s", ns.dialectWord("|cFFFFFFFFHver|r %s"))
 assert(ns.dialectWord("Skal sidde, mens du spiser.") == "Skal se, mæn do eer.", ns.dialectWord("Skal sidde, mens du spiser."))
 assert(ns.dialectWord("Jeg ved ikke, om han står ved siden af dig.") == "A wæ entj, om haj stoer we siden å dæ.", ns.dialectWord("Jeg ved ikke, om han står ved siden af dig."))

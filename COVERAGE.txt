@@ -19,7 +19,7 @@ Vendelbomål                                              33855    56616  59.8%
 
 Translations by author (rows in the translation files):
   claude-haiku-5-5            97923
-  unknown                     45657
+  unknown                     45634
   madsvcarlsen                16188
   claude-sonnet-5-5             131
   claude-opus-5-5                65
