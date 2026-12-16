@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: ForeverDansk Genstande
+## Notes: Genstandsnavne og -beskrivelser. Indlæses af ForeverDansk, når delen er slået til.
+## LoadOnDemand: 1
+## Group: ForeverDansk
+
+Bridge.lua
+Items_daDK.lua
+ItemDescriptions_daDK.lua

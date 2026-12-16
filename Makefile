@@ -10,8 +10,8 @@ check:
 
 install: check
 	test -d "$(ADDONS_DIR)"
-	rsync -a --delete ForeverDansk/ "$(ADDONS_DIR)/ForeverDansk/"
-	@echo "Installed to $(ADDONS_DIR)/ForeverDansk. Run /reload in game."
+	for d in ForeverDansk ForeverDansk_*; do rsync -a --delete $$d/ "$(ADDONS_DIR)/$$d/" || exit 1; done
+	@echo "Installed ForeverDansk and its parts to $(ADDONS_DIR). Run /reload in game."
 
 coverage:
 	python3 -I tools/coverage.py $(BUILD) $(CATEGORY)
@@ -24,4 +24,4 @@ windows:
 
 vendelbo:
 	luajit tools/vendelbo.lua
-	python3 -I tools/spells.py vendelbo data/vendelbo_daDK.tsv > ForeverDansk/Locales/VendelboWords.lua
+	python3 -I tools/spells.py vendelbo data/vendelbo_daDK.tsv > ForeverDansk_Dialekt/VendelboWords.lua

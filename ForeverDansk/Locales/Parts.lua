@@ -1,6 +1,7 @@
 local _, ns = ...
 
--- A part turned off in the options is emptied once at load, before the dialect and the windows read it, so it costs nothing while playing.
+-- A part turned off in the options is not loaded (Load.lua); the entries of its tables that daDK.lua holds are emptied here, before
+-- the dialect and the windows read them. A city faction ("Stormwind") is in the place names only, so it follows the places part.
 -- ns.off is the state at load; the options change ForeverDanskDB.off, which applies after the next reload.
 ns.off = {}
 local off = ForeverDanskDB and ForeverDanskDB.off
@@ -13,10 +14,6 @@ local parts = {
   spells = { "SPELL_NAMES", "SPELL_TEXTS" },
   quests = { "QUEST_TEXT", "SPEECH" },
 }
--- A city faction ("Stormwind") is a place name, so it follows the places part.
-if off.places then
-  for en in pairs(ns.PLACE_NAMES) do ns.FACTION_NAMES[en], ns.PAGE_TEXT[en] = nil, nil end
-end
 for part, tables in pairs(parts) do
   if off[part] then
     for _, name in ipairs(tables) do

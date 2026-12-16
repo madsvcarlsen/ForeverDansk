@@ -42,9 +42,21 @@ end
 
 -- Every chat window runs the filter for the same message; the line ID makes the miss count once.
 local lastLine
-local function filter(_, _, message, author, ...)
+-- In the mixed dialect setting the bubble shows the line the chat filter gave the speaker's dialect; bubbles carry no speaker.
+local spoken, spokenCount = {}, 0
+local function filter(_, event, message, author, ...)
   if type(message) ~= "string" or ns.paused() or secret(message) or secret(author) then return false end
   local da = ns.speechText(message)
+  if da and ns.speak and event ~= "CHAT_MSG_MONSTER_EMOTE" and event ~= "CHAT_MSG_RAID_BOSS_EMOTE" then
+    local said = ns.speak(da, (select(10, ...)))
+    if said ~= da then
+      if spokenCount > 200 then spoken, spokenCount = {}, 0 end
+      if not spoken[message] then spokenCount = spokenCount + 1 end
+      spoken[message], da = said, said
+    else
+      spoken[message] = nil
+    end
+  end
   if not da and not (ns.off and ns.off.quests) then
     local lineID = select(9, ...)
     if lineID ~= lastLine then
@@ -64,7 +76,7 @@ local function bubbles()
     local child = not bubble:IsForbidden() and bubble:GetChildren()
     local region = child and child.String
     local text = region and region:GetText()
-    local da = text and not secret(text) and ns.speechText(text)
+    local da = text and not secret(text) and (spoken[text] or ns.speechText(text))
     if da then region:SetText(da) end
   end
 end
@@ -95,6 +107,7 @@ local function greeting(region)
   local text = region:GetText()
   if not text or secret(text) then return end
   local da = ns.speechText(text) or ns.speechText((text:gsub("%s+$", "")))
+  if da and ns.speak then da = ns.speak(da, UnitGUID("npc")) end
   if da then region:SetText(da) end
 end
 

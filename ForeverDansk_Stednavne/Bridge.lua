@@ -1,0 +1,3 @@
+local _, private = ...
+-- This addon's files write into ForeverDansk's namespace, which ForeverDansk lends while it loads this addon.
+if ForeverDanskNS and private ~= ForeverDanskNS then setmetatable(private, { __index = ForeverDanskNS, __newindex = ForeverDanskNS }) end

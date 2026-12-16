@@ -129,14 +129,14 @@ name	Brackwell Pumpkin Patch	Brakbrønds Græskarmark	madsvcarlsen
 name	Brambleblade Ravine	Brombærbladkløften	claude-haiku-5-5
 name	Bramblescar	Brombærarret	claude-haiku-5-5
 name	Brave Wind Mesa	Modigvindplateauet	madsvcarlsen
-name	Brewnall Village	Brewnalllandsbyen	madsvcarlsen
+name	Brewnall Village	Brygal Landsby	madsvcarlsen
 name	Brightwater Lake	Lysvandssøen	claude-haiku-5-5
 name	Brightwood Grove	Lysskovlunden	claude-haiku-5-5
 name	Brill Town Hall	Brillrådhuset	madsvcarlsen
 name	Bristle Hills	Børstehøjene	claude-haiku-5-5
 name	Bristleback Retreat	Børsterygtilflugten	madsvcarlsen
 name	Broken Pillar	Knækket Søjle	claude-haiku-5-5
-name	Broken Spear Village	Brudtspydlandsbyen	claude-haiku-5-5
+name	Broken Spear Village	Brudtspyd Landsby	madsvcarlsen
 name	Bronzebeard Encampment	Bronzeskæglejren	madsvcarlsen
 name	Browman Mill	Browmans Mølle	claude-haiku-5-5
 name	Bucklebree Farm	Bucklebreegården	madsvcarlsen
@@ -201,7 +201,7 @@ name	Deadeye Shore	Dødeøjekysten	claude-haiku-5-5
 name	Deadman's Crossing	Dødmandskrydset	madsvcarlsen
 name	Deadmines	Dødeminerne	claude-haiku-5-5
 name	Deadwind Ravine	Dødevindskløften	claude-haiku-5-5
-name	Deadwood Village	Dødtrælandsbyen	madsvcarlsen
+name	Deadwood Village	Dødved Landsby	madsvcarlsen
 name	Deep Archives	Dybe Arkiver	claude-haiku-5-5
 name	Deep Elem Mine	Dybe Elemminen	madsvcarlsen
 name	Deeprun Tram	Dybbanesporvognen	madsvcarlsen
@@ -215,7 +215,7 @@ name	Demont's Place	Demonts Sted	claude-haiku-5-5
 name	Designer Island	Designerøen	madsvcarlsen
 name	Diamondhead River	Diamanthovedfloden	madsvcarlsen
 name	Direforge Hill	Rædselssmedjehøjen	madsvcarlsen
-name	Draenil'dur Village	Drænil'dur-landsbyen	madsvcarlsen
+name	Draenil'dur Village	Drænil'dur Landsby	madsvcarlsen
 name	Dragonmaw Gates	Dragegabportene	madsvcarlsen
 name	Dragonmaw Retreat	Dragegabtilflugten	madsvcarlsen
 name	Dreadmaul Hold	Rædselskøllefæstningen	madsvcarlsen
@@ -255,7 +255,7 @@ name	Elder Rise	Ældrehøjden	madsvcarlsen
 name	Elderwild	Hyldevild	claude-haiku-5-5
 name	Elwynn Forest (Blue Whelpling Inn Prototype)	Elwynnskoven (Blue Whelpling Inn Prototype)	madsvcarlsen
 name	Emberstone Mine	Glødstenminen	claude-haiku-5-5
-name	Emberstone Village	Glødstenlandsbyen	claude-haiku-5-5
+name	Emberstone Village	Glødsten Landsby	madsvcarlsen
 name	Emberstrife's Den	Emberstrifes Hule	claude-haiku-5-5
 name	Emerald Dream	Den Smaragdgrønne Drøm	claude-haiku-5-5
 name	Emerald Forest	Smaragdskoven	claude-haiku-5-5
@@ -265,7 +265,7 @@ name	Evenshade's Overlook	Evenshades Udsigtspunkt	claude-haiku-5-5
 name	Excavation Site - Bael Modan	Udgravningsstedet – Bael Modan	claude-haiku-5-5
 name	Excavation Site: Wetlands	Udgravningsstedet: Vådlandene	madsvcarlsen
 name	Fairweather Stables	Godvejrsstalden	madsvcarlsen
-name	Falaath Village	Falaathlandsbyen	madsvcarlsen
+name	Falaath Village	Falaath Landsby	madsvcarlsen
 name	Faldir's Cove	Faldirs Vig	claude-haiku-5-5
 name	Falfarren River	Falfarrenfloden	madsvcarlsen
 name	Fallen Sky Lake	Himmelfaldsøen	madsvcarlsen
@@ -281,7 +281,7 @@ name	Fel Grove	Fællunden	madsvcarlsen
 name	Fel Rock	Fælklippen	madsvcarlsen
 name	Felblood Scar	Fælblodarret	madsvcarlsen
 name	Felfire Hill	Fælildhøjen	madsvcarlsen
-name	Felpaw Village	Fælpotelandsbyen	madsvcarlsen
+name	Felpaw Village	Fælpote Landsby	madsvcarlsen
 name	Felstone Field	Fælstenmarken	madsvcarlsen
 name	Fenris Isle	Fenrisøen	madsvcarlsen
 name	Fenris Keep	Fenris Borg	madsvcarlsen
@@ -313,7 +313,7 @@ name	Frostwhisper Gorge	Frostviskningskløften	madsvcarlsen
 name	Frostwolf Graveyard	Frostulvekirkegården	madsvcarlsen
 name	Frostwolf Keep	Frostulveborgen	madsvcarlsen
 name	Frostwolf Pass	Frostulvepasset	madsvcarlsen
-name	Frostwolf Village	Frostulvelandsbyen	madsvcarlsen
+name	Frostwolf Village	Frostulve Landsby	madsvcarlsen
 name	Fungal Rock	Svampeklippen	claude-haiku-5-5
 name	Furlbrow's Pumpkin Farm	Rynkebryns Græskargård	madsvcarlsen
 name	GM Island	GM-øen	claude-haiku-5-5
@@ -328,7 +328,7 @@ name	Garrison Armory	Garnisonens Våbenkammer	claude-haiku-5-5
 name	Gates of Ahn'Qiraj	Ahn'Qiraj-portene	claude-haiku-5-5
 name	Gates of Ironforge	Jernsmedjeportene	madsvcarlsen
 name	Gavin's Naze	Gavins Næs	claude-haiku-5-5
-name	Gelkis Village	Gelkislandsbyen	madsvcarlsen
+name	Gelkis Village	Gelkis Landsby	madsvcarlsen
 name	General's Terrace	Generalens Terrasse	claude-haiku-5-5
 name	Ghost Walker Post	Spøgelsesvandrerposten	madsvcarlsen
 name	Gillijim's Isle	Gillijims Ø	claude-haiku-5-5
@@ -343,7 +343,7 @@ name	Gold Mine	Guldminen	madsvcarlsen
 name	Gold Road	Guldvej	madsvcarlsen
 name	Gordunni Outpost	Gordunniskansen	madsvcarlsen
 name	Greatwood Vale	Storskovdalen	claude-haiku-5-5
-name	Greenpaw Village	Grønpotelandsbyen	madsvcarlsen
+name	Greenpaw Village	Grønpote Landsby	madsvcarlsen
 name	Grimesilt Dig Site	Smudsslamudgravningsstedet	madsvcarlsen
 name	Grimtotem Compound	Dystertotemlejren	madsvcarlsen
 name	Grimtotem Post	Dystertotemposten	madsvcarlsen
@@ -416,7 +416,7 @@ name	King's Alley	Kongens Gyde	claude-haiku-5-5
 name	Kodo Graveyard	Kodokirkegården	madsvcarlsen
 name	Kodo Rock	Kodoklippen	madsvcarlsen
 name	Kolkar Crag	Kolkarfjeldet	madsvcarlsen
-name	Kolkar Village	Kolkarlandsbyen	madsvcarlsen
+name	Kolkar Village	Kolkar Landsby	madsvcarlsen
 name	Kormek's Hut	Kormeks Hytte	claude-haiku-5-5
 name	Krol'dok Stronghold	Krol'dok Fæstning	madsvcarlsen
 name	Kurzen's Compound	Kurzens Lejr	claude-haiku-5-5
@@ -451,7 +451,7 @@ name	Lumber Mill	Savværket	claude-haiku-5-5
 name	Lushwater Oasis	Frodigvandoasen	madsvcarlsen
 name	Maestra's Post	Maestras Post	madsvcarlsen
 name	Magram Front	Magramfronten	madsvcarlsen
-name	Magram Village	Magramlandsbyen	madsvcarlsen
+name	Magram Village	Magram Landsby	madsvcarlsen
 name	Malden's Orchard	Maldens Frugthave	claude-haiku-5-5
 name	Malorne's Retreat	Malornes Tilflugt	claude-haiku-5-5
 name	Mannoroc Coven	Mannorocheksekredsen	madsvcarlsen
@@ -576,7 +576,7 @@ name	Render's Rock	Renders Klippe	madsvcarlsen
 name	Render's Valley	Renders Dal	madsvcarlsen
 name	Rethban Caverns	Rethbanhulerne	madsvcarlsen
 name	Rethress Sanctum	Rethresshelligdommen	madsvcarlsen
-name	Revantusk Village	Revantusklandsbyen	madsvcarlsen
+name	Revantusk Village	Revantand Landsby	madsvcarlsen
 name	Ridgepoint Tower	Kamspids Tårn	madsvcarlsen
 name	Rise of Spirits	Åndernes Højde	madsvcarlsen
 name	Rise of the Defiler	Forurenerens Højde	madsvcarlsen
@@ -604,7 +604,7 @@ name	Ruins of Solarsal	Solarsalruinerne	madsvcarlsen
 name	Ruins of Thaurissan	Thaurissanruinerne	madsvcarlsen
 name	Ruins of Zul'Kunda	Zul'Kunda-ruinerne	claude-haiku-5-5
 name	Ruins of Zul'Mamwe	Zul'Mamwe-ruinerne	claude-haiku-5-5
-name	Rut'theran Village	Rut'theran-landsbyen	claude-haiku-5-5
+name	Rut'theran Village	Rut'theran Landsby	madsvcarlsen
 name	Rutsak's Guard	Rutsaks Vagt	madsvcarlsen
 name	Saldean's Farm	Saldeans Gård	madsvcarlsen
 name	Saltspray Glen	Saltstænkdalen	madsvcarlsen
@@ -623,7 +623,7 @@ name	School of Necromancy	Nekromantiets Skole	madsvcarlsen
 name	Scourgehold	Svøbefæstningen	madsvcarlsen
 name	Scrabblescrew's Camp	Scrabblescrews Lejr	madsvcarlsen
 name	Scuttle Coast	Sænkekysten	claude-haiku-5-5
-name	Sen'jin Village	Sen'jin-landsbyen	claude-haiku-5-5
+name	Sen'jin Village	Sen'jin Landsby	madsvcarlsen
 name	Sentinel Hill	Vagthøj	claude-haiku-5-5
 name	Sentry Point	Vagtodden	claude-haiku-5-5
 name	Serpent's Coil	Serpentens Spiral	madsvcarlsen
@@ -644,7 +644,7 @@ name	Shark-Infested Waters	Hajfyldte Farvande	madsvcarlsen
 name	Shatter Scar Vale	Splinterarrdalen	madsvcarlsen
 name	Shell Beach	Skalstranden	claude-haiku-5-5
 name	Shen'dar Highlands	Shen'dar-højlandet	claude-haiku-5-5
-name	Shen'dar Village	Shen'dar-landsbyen	claude-haiku-5-5
+name	Shen'dar Village	Shen'dar Landsby	madsvcarlsen
 name	Shimmer Ridge	Skimrende Grat	madsvcarlsen
 name	Shindigger's Camp	Shindiggers Lejr	madsvcarlsen
 name	Shipwreck Cove	Skibsvragsvigen	claude-haiku-5-5
@@ -687,7 +687,7 @@ name	Southfury River	Sønderfuriefloden	madsvcarlsen
 name	Southmoon Ruins	Søndermåneruinerne	madsvcarlsen
 name	Southpoint Tower	Sønderpynt Tårn	madsvcarlsen
 name	Southridge Beach	Sønderåsstranden	madsvcarlsen
-name	Southwind Village	Søndervindlandsbyen	madsvcarlsen
+name	Southwind Village	Søndervind Landsby	madsvcarlsen
 name	Spirit Den	Åndehulen	claude-haiku-5-5
 name	Spirit Rise	Åndernes Højde	madsvcarlsen
 name	Spirit Rock	Åndeklippen	claude-haiku-5-5
@@ -857,7 +857,7 @@ name	Thendal Standing Stones	Thendalrejsestenene	madsvcarlsen
 name	Thendal Village	Thendallandsby	madsvcarlsen
 name	Theramore Isle	Teramorøen	madsvcarlsen
 name	Thieves Camp	Tyvelejren	claude-haiku-5-5
-name	Thistlefur Village	Tidselpelslandsbyen	madsvcarlsen
+name	Thistlefur Village	Tidselpels Landsby	madsvcarlsen
 name	Thistleshrub Valley	Tidselbuskdalen	madsvcarlsen
 name	Thondroril River	Thondrorilfloden	madsvcarlsen
 name	Thoradin's Wall	Thoradins Mur	madsvcarlsen
@@ -957,11 +957,11 @@ name	Windsong Lake	Vindsangsøen	madsvcarlsen
 name	Windsong Standing Stones	Vindsangstenene	madsvcarlsen
 name	Windstead	Vindgård	claude-haiku-5-5
 name	Winterax Hold	Vinterøksfæstningen	madsvcarlsen
-name	Winterfall Village	Vinterfaldlandsbyen	madsvcarlsen
+name	Winterfall Village	Vinterfald Landsby	madsvcarlsen
 name	Winterhoof Water Well	Vinterhovvandbrønden	madsvcarlsen
 name	Witch Hill	Heksehøjen	claude-haiku-5-5
 name	Witherbark Caverns	Vissenbarkhulerne	madsvcarlsen
-name	Witherbark Village	Vissenbarklandsbyen	madsvcarlsen
+name	Witherbark Village	Vissenbark Landsby	madsvcarlsen
 name	Woodpaw Den	Skovpotehulen	madsvcarlsen
 name	Woodpaw Hills	Skovpotehøjene	madsvcarlsen
 name	Wyrmbog	Ormemosen	claude-haiku-5-5
@@ -1009,7 +1009,7 @@ name	The Rustmaul Dig Site	Rustkølleudgravningsstedet	madsvcarlsen
 name	The Sanctum	Helligdommen	claude-sonnet-5-5
 name	The Scarab Dais	Skarabæforhøjningen	claude-sonnet-5-5
 name	The Scarab Wall	Skarabæmuren	claude-sonnet-5-5
-name	The Sea of Cinders	Askehavet	claude-sonnet-5-5
+name	The Sea of Cinders	Glødehavet	madsvcarlsen
 name	The Sepulcher	Gravkammeret	claude-sonnet-5-5
 name	The Slag Pit	Slaggruben	claude-sonnet-5-5
 name	The Stockade	Stokaderne	madsvcarlsen
@@ -1252,7 +1252,7 @@ name	Darnassus UNUSED	Darnassus UNUSED	claude-haiku-5-5
 name	Darrowmere Lake UNUSED	Darrowmeresøen UNUSED	madsvcarlsen
 name	Darrowshire	Darrowherred	madsvcarlsen
 name	Deadsnare Caverns	Dødsfældehulerne	madsvcarlsen
-name	Deadwood Den	Dødtræhulen	madsvcarlsen
+name	Deadwood Den	Dødvedhulen	madsvcarlsen
 name	Deathbringer's Rise	Dødbringerens Højde	madsvcarlsen
 name	Deathknell	Dødsklokke	claude-haiku-5-5
 name	Deep Blue Observatory	Dybhavsobservatoriet	claude-haiku-5-5

@@ -357,15 +357,16 @@ SlashCmdList.FOREVERDANSK = function(arg)
   if dialect == "østvendelbo" then dialect = "vendelbo" end
   if dialect then
     ForeverDanskDB = ForeverDanskDB or {}
-    if ns.DIALECTS and ns.DIALECTS[dialect] then
+    if dialect == "blandet" or dialect == "vendelbo" then
       ForeverDanskDB.dialect = dialect
     elseif dialect == "rigsdansk" or dialect == "standard" then
       ForeverDanskDB.dialect = nil
     else
-      print("ForeverDansk: /fdansk dialekt østvendelbo eller /fdansk dialekt rigsdansk")
+      print("ForeverDansk: /fdansk dialekt østvendelbo, /fdansk dialekt blandet eller /fdansk dialekt rigsdansk")
       return
     end
-    print("ForeverDansk: dialekt " .. (ForeverDanskDB.dialect and "østvendelbo" or "rigsdansk") .. ". Skriv /reload for at skifte.")
+    local shown = { vendelbo = "østvendelbo", blandet = "blandede dialekter" }
+    print("ForeverDansk: dialekt " .. (shown[ForeverDanskDB.dialect] or "rigsdansk") .. ". Skriv /reload for at skifte.")
     return
   end
   if arg == "indstillinger" then

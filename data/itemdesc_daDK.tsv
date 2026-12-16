@@ -1166,7 +1166,7 @@ desc	This gauntlet looks as though it once was imbued with potent magic.	Denne h
 desc	The tome is magically sealed.	Denne bog er magisk forseglet.	claude-haiku-5-5
 desc	-By Uther	-Af Uther	claude-haiku-5-5
 desc	Tales from the Blasted Lands as told by Lady Sevine.	Fortællinger fra De Hærgede Lande, fortalt af Dame Sevine.	claude-haiku-5-5
-desc	A Tale of a Female Troll and Her Tiger	En fortælling om en trollekvinde og hendes tiger	claude-haiku-5-5
+desc	A Tale of a Female Troll and Her Tiger	En fortælling om en troldekvinde og hendes tiger	madsvcarlsen
 desc	-By Shadow Priest Allister	-Af Skyggepræst Allister	claude-haiku-5-5
 desc	-By Drek'Thar	-Af Drek'Thar	claude-haiku-5-5
 desc	Fact or Carefully Planned Out Farce Perpetrated By My Brother -By Illidan	Fakta eller en omhyggeligt planlagt farce begået af min bror -Af Illidan	claude-haiku-5-5
@@ -1624,7 +1624,7 @@ desc	Opens Artifact Storage chest	Åbner artefaktlagerkisten	claude-haiku-5-5
 desc	Learn a new ability.	Lærer dig en ny evne.	claude-haiku-5-5
 desc	In front of the Monkey's head on the southmost echo isle.	Foran abens hoved på den sydligste Ekkoø.	claude-haiku-5-5
 desc	Bring the leg of a makrura and the skull of a Kul Tiran to the largest Echo Isle. Find the circle of power, and perform the ritual.	Bring benet fra en makrura og kraniet fra en Kul Tiraner til den største Ekkoø. Find kraftcirklen, og udfør ritualet.	claude-haiku-5-5
-desc	A tracing of etchings written by a great Troll mage. A fine addition to any library's collection.	En afskrift af indskrifter skrevet af en stor trollmagiker. En fin tilføjelse til ethvert biblioteks samling.	claude-haiku-5-5
+desc	A tracing of etchings written by a great Troll mage. A fine addition to any library's collection.	En afskrift af indskrifter skrevet af en stor troldemagiker. En fin tilføjelse til ethvert biblioteks samling.	madsvcarlsen
 desc	Bring the jaw of a hound and the blood of a gnoll to the sewers. Then, begin the incantation.	Bring kæben fra en hund og blodet fra en gnol til kloakkerne. Begynd derefter besværgelsen.	madsvcarlsen
 desc	Opens Relic Coffer	Åbner relikkisten	claude-haiku-5-5
 desc	West of Brill, under the bridge, west side.	Vest for Brill, under broen, på vestsiden.	claude-haiku-5-5
@@ -1958,7 +1958,7 @@ desc	Proof of assisting the Shadowtooth Emissary. Redeemable at the Rune Broker 
 desc	Proof of confronting Illari Duskfeather. Redeemable at the Rune Broker in capital cities.	Bevis på konfrontation med Illari Skumringsfjer. Kan indløses hos runehandleren i hovedstæderne.	claude-haiku-5-5
 desc	Proof of victory over the Dark Riders. Redeemable at the Rune Broker in capital cities.	Bevis på sejr over de Mørke Ryttere. Kan indløses hos runehandleren i hovedstæderne.	claude-haiku-5-5
 desc	Proof of attuning to the Leyline Confluxes. Redeemable at the Rune Broker in capital cities.	Bevis på afstemning med kraftlinjesammenløbene. Kan indløses hos runehandleren i hovedstæderne.	madsvcarlsen
-desc	Teaches you how to create Magnificent Trollshine.	Lærer dig at skabe prægtig trollsprit.	claude-haiku-5-5
+desc	Teaches you how to create Magnificent Trollshine.	Lærer dig at skabe prægtig troldesprit.	madsvcarlsen
 desc	A fetish used in summoning the god Hakkar to receive a bodily sacrifice.	En fetich, der bruges til at hidkalde guden Hakkar, så han kan modtage et kropsligt offer.	madsvcarlsen
 desc	An ancient text that details properties of long-lost rituals of the druids.	En gammel tekst, der beskriver egenskaberne ved længe glemte druideritualer.	claude-haiku-5-5
 desc	A strange fel energy emanates from the bottle.	Mærkelig fælenergi udgår fra flasken.	claude-haiku-5-5
@@ -2573,7 +2573,7 @@ desc	Teaches you how to craft Charged Scorpid Boots.	Lærer dig at fremstille La
 desc	Teaches you how to craft Red Dragonscale Leggings.	Lærer dig at fremstille Røde Drageskælsbenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Blue Dragonscale Helm.	Lærer dig at fremstille Blå Drageskælshjelm.	claude-haiku-5-5
 desc	Teaches you how to craft Black Dragonscale Helm.	Lærer dig at fremstille Sort Drageskælshjelm.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Scorpid Leggings.	Lærer dig at fremstille Uplettede Skorpidbenklæder.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Scorpid Leggings.	Lærer dig at fremstille Fejlfrie Skorpidbenklæder.	madsvcarlsen
 desc	Teaches you how to craft Mystic Rugged Armor Kit.	Lærer dig at fremstille Mystisk Robust Rustningssæt.	claude-haiku-5-5
 desc	Teaches you how to craft Forceful Rugged Armor Kit.	Lærer dig at fremstille Kraftfuldt Robust Rustningssæt.	claude-haiku-5-5
 desc	Sickly energy emanates from the blossom.	En sygelig energi udstråler fra blomsten.	claude-haiku-5-5
@@ -2584,56 +2584,56 @@ desc	Teaches you how to craft Linen Reagent Bag.	Lærer dig at fremstille Hørre
 desc	Teaches you how to craft Woolen Reagent Bag.	Lærer dig at fremstille Uldreagenstaske.	claude-haiku-5-5
 desc	Teaches you how to craft Novice Arcanist's Sash.	Lærer dig at fremstille Skærf af Novicearkanisten.	claude-haiku-5-5
 desc	Teaches you how to craft Novice Ardent's Sash.	Lærer dig at fremstille Skærf af den Inbrunstige Novice.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Boots.	Lærer dig at fremstille Uplettede Støvler.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Boots.	Lærer dig at fremstille Fejlfrie Støvler.	madsvcarlsen
 desc	Teaches you how to craft Silky Boots.	Lærer dig at fremstille Silkestøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Flame Boots.	Lærer dig at fremstille Flammestøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Shadow Boots.	Lærer dig at fremstille Skyggestøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Pearly Boots.	Lærer dig at fremstille Perlestøvler.	claude-haiku-5-5
 desc	Teaches you how to craft Shining Boots.	Lærer dig at fremstille Skinnende Støvler.	claude-haiku-5-5
-desc	Teaches you how to craft Filigreed Pristine Gown.	Lærer dig at fremstille Filigranet Uplettet Robe.	claude-haiku-5-5
+desc	Teaches you how to craft Filigreed Pristine Gown.	Lærer dig at fremstille Filigranbesat Fejlfri Kåbe.	madsvcarlsen
 desc	Teaches you how to craft Filigreed Silky Gown.	Lærer dig at fremstille Filigranet Silkerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Flame Gown.	Lærer dig at fremstille Filigranet Flammerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Shadow Gown.	Lærer dig at fremstille Filigranet Skyggerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Pearly Gown.	Lærer dig at fremstille Filigranet Perlerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Shining Gown.	Lærer dig at fremstille Filigranet Skinnende Robe.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Gloves.	Lærer dig at fremstille Uplettede Handsker.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Gloves.	Lærer dig at fremstille Fejlfrie Handsker.	madsvcarlsen
 desc	Teaches you how to craft Silky Gloves.	Lærer dig at fremstille Silkehandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Flame Gloves.	Lærer dig at fremstille Flammehandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Shadow Gloves.	Lærer dig at fremstille Skyggehandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Pearly Gloves.	Lærer dig at fremstille Perlehandsker.	claude-haiku-5-5
 desc	Teaches you how to craft Shining Gloves.	Lærer dig at fremstille Skinnende Handsker.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Sash.	Lærer dig at fremstille Uplettet Skærf.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Sash.	Lærer dig at fremstille Fejlfrit Skærf.	madsvcarlsen
 desc	Teaches you how to craft Silky Sash.	Lærer dig at fremstille Silkeskærf.	claude-haiku-5-5
 desc	Teaches you how to craft Flame Sash.	Lærer dig at fremstille Flammeskærf.	claude-haiku-5-5
 desc	Teaches you how to craft Shadow Sash.	Lærer dig at fremstille Skyggeskærf.	claude-haiku-5-5
 desc	Teaches you how to craft Pearly Sash.	Lærer dig at fremstille Perleskærf.	claude-haiku-5-5
 desc	Teaches you how to craft Shining Sash.	Lærer dig at fremstille Skinnende Skærf.	claude-haiku-5-5
-desc	Teaches you how to craft Filigreed Pristine Leggings.	Lærer dig at fremstille Filigranede Uplettede Benklæder.	claude-haiku-5-5
+desc	Teaches you how to craft Filigreed Pristine Leggings.	Lærer dig at fremstille Filigranbesatte Fejlfrie Benklæder.	madsvcarlsen
 desc	Teaches you how to craft Filigreed Silky Leggings.	Lærer dig at fremstille Filigranede Silkebenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Flame Leggings.	Lærer dig at fremstille Filigranede Flammebenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Shadow Leggings.	Lærer dig at fremstille Filigranede Skyggebenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Pearly Leggings.	Lærer dig at fremstille Filigranede Perlebenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Shining Leggings.	Lærer dig at fremstille Filigranede Skinnende Benklæder.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Circlet.	Lærer dig at fremstille Uplettet Diadem.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Circlet.	Lærer dig at fremstille Fejlfrit Diadem.	madsvcarlsen
 desc	Teaches you how to craft Silky Circlet.	Lærer dig at fremstille Silkediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Flame Circlet.	Lærer dig at fremstille Flammediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Shadow Circlet.	Lærer dig at fremstille Skyggediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Pearly Circlet.	Lærer dig at fremstille Perlediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Shining Circlet.	Lærer dig at fremstille Skinnende Diadem.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Gown.	Lærer dig at fremstille Uplettet Robe.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Gown.	Lærer dig at fremstille Fejlfri Kåbe.	madsvcarlsen
 desc	Teaches you how to craft Silky Gown.	Lærer dig at fremstille Silkerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Flame Gown.	Lærer dig at fremstille Flammerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Shadow Gown.	Lærer dig at fremstille Skyggerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Pearly Gown.	Lærer dig at fremstille Perlerobe.	claude-haiku-5-5
 desc	Teaches you how to craft Shining Gown.	Lærer dig at fremstille Skinnende Robe.	claude-haiku-5-5
 desc	Teaches you how to craft Silk Reagent Bag.	Lærer dig at fremstille Silkereagenstaske.	claude-haiku-5-5
-desc	Teaches you how to craft Filigreed Pristine Circlet.	Lærer dig at fremstille Filigranet Uplettet Diadem.	claude-haiku-5-5
+desc	Teaches you how to craft Filigreed Pristine Circlet.	Lærer dig at fremstille Filigranbesat Fejlfrit Pandebånd.	madsvcarlsen
 desc	Teaches you how to craft Filigreed Silky Circlet.	Lærer dig at fremstille Filigranet Silkediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Flame Circlet.	Lærer dig at fremstille Filigranet Flammediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Shadow Circlet.	Lærer dig at fremstille Filigranet Skyggediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Pearly Circlet.	Lærer dig at fremstille Filigranet Perlediadem.	claude-haiku-5-5
 desc	Teaches you how to craft Filigreed Shining Circlet.	Lærer dig at fremstille Filigranet Skinnende Diadem.	claude-haiku-5-5
-desc	Teaches you how to craft Pristine Leggings.	Lærer dig at fremstille Uplettede Benklæder.	claude-haiku-5-5
+desc	Teaches you how to craft Pristine Leggings.	Lærer dig at fremstille Fejlfrie Benklæder.	madsvcarlsen
 desc	Teaches you how to craft Silky Leggings.	Lærer dig at fremstille Silkebenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Flame Leggings.	Lærer dig at fremstille Flammebenklæder.	claude-haiku-5-5
 desc	Teaches you how to craft Shadow Leggings.	Lærer dig at fremstille Skyggebenklæder.	claude-haiku-5-5
@@ -2885,8 +2885,8 @@ desc	A Fate in Blood	En Skæbne i Blod	claude-haiku-5-5
 desc	The First Tidebearer	Den Første Tidevandsfyrste	claude-haiku-5-5
 desc	The Cracked and Cursed	De Revnede og Forbandede	claude-haiku-5-5
 desc	Loa of the Lost	Loa af de Fortabte	claude-haiku-5-5
-desc	A compiled list of the translated workings from the tablets in the lost troll city of I'lalai the Drowned City.	En samlet liste over de oversatte virkemåder fra tavlerne i den fortabte trollby I'lalai, Den Druknede By.	claude-haiku-5-5
-desc	A compiled list of the workings from the tablets in the lost troll city of I'lalai the Drowned City, transcribed in modern Zandali by Kin'weelay.	En samlet liste over virkemåderne fra tavlerne i den fortabte trollby I'lalai, Den Druknede By, nedskrevet på moderne zandali af Kin'weelay.	claude-haiku-5-5
+desc	A compiled list of the translated workings from the tablets in the lost troll city of I'lalai the Drowned City.	En samlet liste over de oversatte virkemåder fra tavlerne i den fortabte troldeby I'lalai, Den Druknede By.	madsvcarlsen
+desc	A compiled list of the workings from the tablets in the lost troll city of I'lalai the Drowned City, transcribed in modern Zandali by Kin'weelay.	En samlet liste over virkemåderne fra tavlerne i den fortabte troldeby I'lalai, Den Druknede By, nedskrevet på moderne zandali af Kin'weelay.	madsvcarlsen
 desc	Surprisingly fresh.	Overraskende frisk.	claude-haiku-5-5
 desc	These artifacts hum with latent energies and seem to pull at the various conflicting magics within the Drowned City.	Disse artefakter summer af skjulte energier og synes at trække i de mange modstridende magier i Den Druknede By.	claude-haiku-5-5
 desc	A token of loyalty from the paladins of Bandarion Keep. -Danitha Morr	Et tegn på loyalitet fra paladinerne i Bandarion Borg. -Danitha Morr	madsvcarlsen
@@ -2928,7 +2928,7 @@ desc	Saidan Dathrohan's correspondence before and during the third war	Saidan Da
 desc	A crystallized tear from the great dragon Ysera.	En krystalliseret tåre fra den store drage Ysera.	claude-haiku-5-5
 desc	A mark of service to the burning legion, in the name of the satyr Xavius.	Et tegn på tjeneste for Den Brændende Legion, i satyren Xavius' navn.	claude-haiku-5-5
 desc	A stone marked with the sigil of the titan Freya.	En sten mærket med titanen Freyas segl.	claude-haiku-5-5
-desc	A compilation of the translated workings by Loremaster Dibbs, recounting the tale of the lost troll city, I'lalai the Drowned City.	En samling oversatte skrifter af Lærdomsmester Dibbs, der fortæller om den tabte trollby I'lalai, Den Druknede By.	claude-haiku-5-5
+desc	A compilation of the translated workings by Loremaster Dibbs, recounting the tale of the lost troll city, I'lalai the Drowned City.	En samling oversatte skrifter af Lærdomsmester Dibbs, der fortæller om den tabte troldeby I'lalai, Den Druknede By.	madsvcarlsen
 desc	This dented and damaged crate looks like it quite literally fell off the back of a zeppelin.	Denne bulede og beskadigede kasse ser bogstaveligt talt ud, som om den er faldet af bagenden på en zeppelin.	claude-haiku-5-5
 desc	The hilt is unfathomably ancient, but the metal that peeks through the dust and grime still shines brightly. This weapon was clearly a masterwork before it was broken.	Hjaltet er ufatteligt gammelt, men metallet, der skinner frem gennem støv og snavs, lyser stadig klart. Våbnet var tydeligvis et mesterværk, før det gik itu.	claude-haiku-5-5
 desc	The liquid inside the vial seems to churn violently, and sticks to the glass in a way that suggests a certain amount of elasticity.	Væsken inde i hætteglasset ser ud til at hvirvle voldsomt rundt og klæber til glasset på en måde, der tyder på en vis elasticitet.	claude-haiku-5-5

@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: ForeverDansk Navne
+## Notes: NPC-navne, titler og objekter. Indlæses af ForeverDansk, når delen er slået til.
+## LoadOnDemand: 1
+## Group: ForeverDansk
+
+Bridge.lua
+Titles_daDK.lua
+Npcs_daDK.lua
+Objects_daDK.lua

@@ -2,7 +2,11 @@ local _, ns = ...
 
 -- The chosen dialect replaces words in every Danish text once at load, by lookup in the saved word list (VendelboWords.lua,
 -- written by tools/vendelbo.lua); a word that is not in the list stays standard Danish.
+-- "blandet" leaves every table in standard Danish except the quest texts of NPCs whose race speaks a dialect, which change here;
+-- chat lines and gossip greetings get the speaker's dialect when shown (ns.speak).
 local chosen = ForeverDanskDB and ForeverDanskDB.dialect
+local mixed = chosen == "blandet"
+if mixed then chosen = "vendelbo" end
 local words = chosen == "vendelbo" and ns.DIALECT_WORDS
 if not words then return end
 
@@ -46,7 +50,33 @@ local function swap(text)
   text = text:gsub("(|c%x%x%x%x%x%x%x%x)", "%1\1"):gsub("(|[nr])", "%1\1"):gsub("[%a\128-\255]+", words):gsub("\1", "")
   return found and (text:gsub("\2(%d+)\2", phrase)) or text
 end
-ns.dialectWord = swap
+-- In the mixed setting the windows stay standard Danish, so only the full dialect offers the word swap to them.
+if not mixed then ns.dialectWord = swap end
+
+if mixed then
+  local RACE_DIALECT = { d = true }
+  local SPEAKERS = ns.SPEAKERS or {}
+  -- Quest texts whose speaker the data knows get the speaker's dialect once, here.
+  for en, code in pairs(ns.TEXT_SPEAKERS or {}) do
+    if RACE_DIALECT[code] and ns.QUEST_TEXT[en] then ns.QUEST_TEXT[en] = swap(ns.QUEST_TEXT[en]) end
+  end
+  ns.TEXT_SPEAKERS = nil
+  -- Chat lines and gossip greetings share ns.SPEECH and have no speaker in the data; the event or the gossip NPC gives it.
+  local cache = {}
+  -- The texts come from the addon's tables, so the cache holds at most one entry per Danish text.
+  function ns.speak(text, guid)
+    if (issecretvalue and (issecretvalue(guid) or issecretvalue(text))) or type(guid) ~= "string" then return text end
+    local id = tonumber(guid:match("^Creature%-%d+%-%d+%-%d+%-%d+%-(%d+)") or guid:match("^Vehicle%-%d+%-%d+%-%d+%-%d+%-(%d+)"))
+    if not (id and RACE_DIALECT[SPEAKERS[id]]) then return text end
+    local done = cache[text]
+    if not done then
+      done = swap(text)
+      cache[text] = done
+    end
+    return done
+  end
+  return
+end
 
 for _, entry in pairs(ns.L) do entry.da = swap(entry.da) end
 for _, tbl in ipairs({ ns.SPELL_NAMES, ns.PAGE_TEXT, ns.ITEM_NAMES, ns.ITEM_WORDS, ns.UNIT_WORDS, ns.NPC_TITLES, ns.CLASSES, ns.TREE_NAMES, ns.PLACE_NAMES, ns.FACTION_NAMES, ns.NPC_RANKS, ns.NPC_ROLES, ns.SPELL_SUBTEXTS, ns.ITEM_DESCRIPTIONS, ns.SPEECH, ns.NPC_NAMES }) do

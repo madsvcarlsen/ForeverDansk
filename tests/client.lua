@@ -21,7 +21,19 @@ function CreateFrame()
   }
 end
 SlashCmdList = {}
-C_AddOns = { IsAddOnLoaded = function(name) return client.loaded[name] == true end }
+-- A load-on-demand part is a folder next to ForeverDansk with a TOC of the same name; its files get their own namespace table.
+local function loadPart(name)
+  local toc = io.open(name .. "/" .. name .. ".toc")
+  if not toc then return false, "MISSING" end
+  local private = {}
+  for line in toc:lines() do
+    if line:match("%.lua$") then assert(loadfile(name .. "/" .. line))(name, private) end
+  end
+  toc:close()
+  client.loaded[name] = true
+  return true
+end
+C_AddOns = { IsAddOnLoaded = function(name) return client.loaded[name] == true end, LoadAddOn = loadPart }
 function issecretvalue(v) return v == client.secret end
 function hooksecurefunc(t, name, post)
   if type(t) == "string" then t, name, post = _G, t, name end

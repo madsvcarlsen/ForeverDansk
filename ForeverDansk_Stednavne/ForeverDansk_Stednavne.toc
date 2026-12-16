@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: ForeverDansk Stednavne
+## Notes: Stednavne. Indlæses af ForeverDansk, når delen er slået til.
+## LoadOnDemand: 1
+## Group: ForeverDansk
+
+Bridge.lua
+Places_daDK.lua

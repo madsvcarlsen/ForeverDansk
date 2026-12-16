@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: ForeverDansk Trolddomme
+## Notes: Trolddomme og evner. Indlæses af ForeverDansk, når delen er slået til.
+## LoadOnDemand: 1
+## Group: ForeverDansk
+
+Bridge.lua
+Spells_daDK.lua

@@ -1,9 +1,11 @@
 -- Adds a Vendelbo form for every Danish word that data/vendelbo_daDK.tsv does not have yet; saved rows are never changed.
--- Run from the repo root: luajit tools/vendelbo.lua (make vendelbo also regenerates ForeverDansk/Locales/VendelboWords.lua).
--- The rules come from ForeverDansk/Locales/Vendelbo.lua (words, endings, sounds, phrases) and data/vendelbo_keep.txt (names and loanwords).
+-- Run from the repo root: luajit tools/vendelbo.lua (make vendelbo also regenerates ForeverDansk_Dialekt/VendelboWords.lua).
+-- The rules come from ForeverDansk_Dialekt/Vendelbo.lua (words, endings, sounds, phrases) and data/vendelbo_keep.txt (names and loanwords).
 local TSV, KEEP = "data/vendelbo_daDK.tsv", "data/vendelbo_keep.txt"
 local client = dofile("tests/client.lua")
 local ns = client.load()
+-- The rules are in the dialect addon, which loads only with a chosen dialect; they are loaded here without the load-time rewrite.
+assert(loadfile("ForeverDansk_Dialekt/Vendelbo.lua"))(nil, ns)
 local D = ns.DIALECTS
 
 local UPPER, LOWER = { ["æ"] = "Æ", ["ø"] = "Ø", ["å"] = "Å" }, { ["Æ"] = "æ", ["Ø"] = "ø", ["Å"] = "å" }

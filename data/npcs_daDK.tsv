@@ -1860,17 +1860,17 @@ name	Deadly Cleft Scorpid	Dødelig Kløftskorpid	claude-haiku-5-5
 name	Deadmire	Deadmire	claude-haiku-5-5
 name	Deadwind Brute	Dødevind Slagsbror	claude-haiku-5-5
 name	Deadwind Warlock	Dødevind Hekser	claude-haiku-5-5
-name	Deadwood Avenger	Dødtræ Hævner	claude-haiku-5-5
-name	Deadwood Death Mystic	Dødtræ Dødsmystiker	claude-haiku-5-5
-name	Deadwood Den Guardian	Dødtræ-hulebeskytter	madsvcarlsen
-name	Deadwood Den Watcher	Dødtræ-hulevogter	madsvcarlsen
-name	Deadwood Fel-Tender	Dødtræ-fælpasser	claude-haiku-5-5
-name	Deadwood Gardener	Dødtræ Gartner	claude-haiku-5-5
-name	Deadwood Pathfinder	Dødtræ Vejfinder	claude-haiku-5-5
-name	Deadwood Shaman	Dødtræ Sjaman	claude-haiku-5-5
-name	Deadwood Totemic	Dødtræ Totemist	claude-haiku-5-5
-name	Deadwood Warden	Dødtræ Vogter	claude-haiku-5-5
-name	Deadwood Warrior	Dødtræ Kriger	claude-haiku-5-5
+name	Deadwood Avenger	Dødved Hævner	madsvcarlsen
+name	Deadwood Death Mystic	Dødved Dødsmystiker	madsvcarlsen
+name	Deadwood Den Guardian	Dødved-hulebeskytter	madsvcarlsen
+name	Deadwood Den Watcher	Dødved-hulevogter	madsvcarlsen
+name	Deadwood Fel-Tender	Dødved-fælpasser	madsvcarlsen
+name	Deadwood Gardener	Dødved Gartner	madsvcarlsen
+name	Deadwood Pathfinder	Dødved Vejfinder	madsvcarlsen
+name	Deadwood Shaman	Dødved Sjaman	madsvcarlsen
+name	Deadwood Totemic	Dødved Totemist	madsvcarlsen
+name	Deadwood Warden	Dødved Vogter	madsvcarlsen
+name	Deadwood Warrior	Dødved Kriger	madsvcarlsen
 name	Death Cultist	Dødskultist	claude-haiku-5-5
 name	Death Flayer	Dødsskinder	claude-haiku-5-5
 name	Death Howl	Dødshyl	claude-haiku-5-5
@@ -2420,7 +2420,7 @@ name	Elder Snow Leopard	Ældre Sneleopard	madsvcarlsen
 name	Elder Stranglethorn Tiger	Ældre Kvæletorn Tiger	madsvcarlsen
 name	Elder Tangleclaw	Gamle Floklo	madsvcarlsen
 name	Elder Thunder Lizard	Ældre Tordenøgle	madsvcarlsen
-name	Elder Torntusk	Gamle Rivtand	madsvcarlsen
+name	Elder Torntusk	Ældste Revtand	madsvcarlsen
 name	Elder Wendigo	Ældre Wendigo	madsvcarlsen
 name	Elderly War Kodo	Gammel Krigskodo	claude-haiku-5-5
 name	Elderwild Alliance Defender	Hyldevild Alliancens Forsvarer	claude-haiku-5-5
@@ -4844,7 +4844,7 @@ name	Lost Watcher	Fortabt Vogter	claude-haiku-5-5
 name	Lost Whelp	Fortabt Dragehvalp	madsvcarlsen
 name	Lotheluum Starbreeze	Lotheluum Stjernebrise	claude-haiku-5-5
 name	Lotherias	Lotherias	claude-haiku-5-5
-name	Lothos Riftwaker	Lothos Revnevækker	claude-haiku-5-5
+name	Lothos Riftwaker	Lothos Revneåbner	madsvcarlsen
 name	Lotwil Veriatus	Lotwil Veriatus	claude-haiku-5-5
 name	Louis Warren	Louis Warren	claude-haiku-5-5
 name	Lucan Cordell	Lucan Cordell	claude-haiku-5-5
@@ -4982,7 +4982,7 @@ name	Malevolent Storm	Ondskabsfuld Storm	claude-haiku-5-5
 name	Malformed Defias Drone	Misdannet Defias Drone	claude-haiku-5-5
 name	Malfunctioning Cyclone Construct	Defekt Cyclone Konstrukt	claude-haiku-5-5
 name	Malfunctioning Reaver	Defekt Reaver	claude-haiku-5-5
-name	Malgin Barleybrew	Malgin Bygøl	claude-haiku-5-5
+name	Malgin Barleybrew	Malgin Bygbryg	madsvcarlsen
 name	Malicious Spirit	Ondsindet Ånd	claude-haiku-5-5
 name	Malissa	Melissa	madsvcarlsen
 name	Maliynn	Maliynn	claude-haiku-5-5
@@ -5072,7 +5072,7 @@ name	Markus	Markus	claude-haiku-5-5
 name	Marla Bell	Marla Bell	claude-haiku-5-5
 name	Marla Fowler	Marla Fowler	claude-haiku-5-5
 name	Marlene Redpath	Marlene Rødsti	claude-haiku-5-5
-name	Marleth Barleybrew	Marleth Bygøl	claude-haiku-5-5
+name	Marleth Barleybrew	Marleth Bygbryg	madsvcarlsen
 name	Marli Wishrunner	Marli Ønskeløber	claude-haiku-5-5
 name	Marn Euhorn	Marn Euhorn	claude-haiku-5-5
 name	Marrosis	Marrosis	claude-haiku-5-5
@@ -6402,8 +6402,8 @@ name	Retherokk the Berserker	Berserkeren Retherokk	madsvcarlsen
 name	Rethiel the Greenwarden	Grønvogteren Rethiel	madsvcarlsen
 name	Rethilgore	Rethilgore	claude-haiku-5-5
 name	Rettrick	Rettrick	claude-haiku-5-5
-name	Revantusk Drummer	Revantusk Trommeslager	claude-haiku-5-5
-name	Revantusk Watcher	Revantusk Vagtpost	claude-haiku-5-5
+name	Revantusk Drummer	Revantand Trommeslager	madsvcarlsen
+name	Revantusk Watcher	Revantand Vagtpost	madsvcarlsen
 name	Revelosh	Revelosh	claude-haiku-5-5
 name	Revered Champion	Ærværdig Mester	claude-haiku-5-5
 name	Rex Ashil	Rex Ashil	claude-haiku-5-5
@@ -8996,7 +8996,7 @@ name	Yorana Windyreed	Yorana Vindrør	claude-haiku-5-5
 name	Yorba Screwspigot	Yorba Skruetap	claude-haiku-5-5
 name	Yori Crackhelm	Yori Knækhjelm	claude-haiku-5-5
 name	Yorn Grimtotem	Yorn Barsktotem	claude-haiku-5-5
-name	Yorus Barleybrew	Yorus Bygbrygger	claude-haiku-5-5
+name	Yorus Barleybrew	Yorus Bygbryg	madsvcarlsen
 name	Young Arikara	Ung Arikara	claude-haiku-5-5
 name	Young Black Bear	Ung Sort Bjørn	claude-haiku-5-5
 name	Young Black Ravager	Ung Sort Hærger	claude-haiku-5-5
@@ -9763,7 +9763,7 @@ name	Flower Shower	Blomsterbrus	claude-haiku-5-5
 name	Foreman Cozzle	Formand Cozzle	claude-haiku-5-5
 name	Foreman Thazz'ril	Formand Thazz'ril	claude-haiku-5-5
 name	Forest Creeper	Skovkryber	madsvcarlsen
-name	Forest Troll Berserker	Skovtroll Berserker	claude-haiku-5-5
+name	Forest Troll Berserker	Skovtrold Berserker	madsvcarlsen
 name	Forest Wisp	Skovvisp	madsvcarlsen
 name	Forsaken Blacksmith	Forladt Smed	claude-haiku-5-5
 name	Forsaken Farmer	Forladt Landmand	claude-haiku-5-5
@@ -10013,7 +10013,7 @@ name	Huntress Swiftriver	Jægerinde Hurtigflod	claude-haiku-5-5
 name	Huntsman Leopold	Jægermester Leopold	claude-haiku-5-5
 name	Hydraxian Honor Guard	Hydraxian Æreslivgarde	claude-haiku-5-5
 name	Ice Giant	Iskæmpe	claude-haiku-5-5
-name	Ice Troll	Istroll	claude-haiku-5-5
+name	Ice Troll	Istrold	madsvcarlsen
 name	Iceblood Warmaster	Isblod Krigsmester	claude-haiku-5-5
 name	Ichman's Gryphon	Ichmans Grif	claude-haiku-5-5
 name	Icy Blue Mechanostrider Mod A	Isblå Mekanotrotter Mod A	claude-haiku-5-5
@@ -10309,7 +10309,7 @@ name	Moorah Stormhoof	Moorah Stormhov	claude-haiku-5-5
 name	Mortar Sergeant Stouthammer	Mortersergent Stærkhammer	claude-haiku-5-5
 name	Mossflayer Berserker	Mosflåer Berserker	claude-haiku-5-5
 name	Mottled Red Raptor	Plettet Rød Rovøgle	madsvcarlsen
-name	Mottled Riptooth	Plettet Rivtand	claude-haiku-5-5
+name	Mottled Riptooth	Plettet Revtand	madsvcarlsen
 name	Mountain Buzzard	Bjerggrib	madsvcarlsen
 name	Mountaineer Thalos	Fjeldmand Thalos	madsvcarlsen
 name	Mounted Reindeer	Beredent Rensdyr	claude-haiku-5-5

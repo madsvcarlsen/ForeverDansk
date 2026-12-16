@@ -14,7 +14,6 @@ local forbidden = { IsForbidden = function() return true end, IsProtected = func
 assert(ns.isSecure(forbidden), "a forbidden frame counts as secure")
 ns.sweep(forbidden, function() error("swept a forbidden frame") end)
 -- "/fdansk dialekt østvendelbo" chooses the dialect saved as "vendelbo".
-ns.DIALECTS = ns.DIALECTS or { vendelbo = {} }
 local printed = print
 print = function() end
 ForeverDanskDB = {}

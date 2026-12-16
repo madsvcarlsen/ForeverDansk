@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: ForeverDansk Hverv
+## Notes: Hvervtekst, tale og emotes. Indlæses af ForeverDansk, når delen er slået til.
+## LoadOnDemand: 1
+## Group: ForeverDansk
+
+Bridge.lua
+Quests_daDK.lua
+Speech_daDK.lua
+Emotes_daDK.lua

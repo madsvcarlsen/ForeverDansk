@@ -22,6 +22,15 @@ A translation agent is a translator: it reads each row, understands it in contex
 - When merging a chunk, write the model ID of the agent you launched (for example `claude-haiku-5-5`) in the `by` field of every row it translated, unless the user changes the row (see the provenance rule above).
 - When a chunk comes back, check ids and placeholders, and read 20 rows. A chunk whose report or output shows a script (the same mechanical change on every row, a script file in the scratchpad) is rerun with the same brief.
 
+## Cross-check every name
+
+A changed or new name (item, NPC, place, object, spell, faction, quest title) is changed in every text that uses it, in the same change:
+1. Search the English name in every `data/*_daDK.tsv` and `ForeverDansk/Locales/daDK.lua` (`rg -n '<English name>' data ForeverDansk/Locales/daDK.lua`), and the old Danish form the same way.
+2. In each hit, the Danish must use the new name: the same word, bent for the sentence (definite after "the", plural, genitive). Recipes, quest objectives, quest titles and descriptions count.
+3. Show these rows in the review table with the name itself.
+
+The step is done when both searches show no row with the old Danish form and every English hit has the new name.
+
 ## Wording
 
 - Use the terms in `GLOSSARY.md`. A term that is not there is new and goes through review.
@@ -29,6 +38,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 - Compare Blizzard's German and French texts for the same row and show them in the review table. `data/reference/<Table>.<Column>.tsv` holds the English, German and French side by side (written by `python3 -I tools/reference.py <build> [Table.Column ...]`; add a column to `COLUMNS` in that script to get another table). Every batch of names or titles given to an agent carries the German and French text beside each English line, and the agent uses them for the meaning (Forlorn Cavern is "düstere" and "lugubre", not abandoned).
 - Classic, plain Danish with a role-playing tone. Loanwords that are common in Danish are fine (barriere, portal, talent, energi). Use an English word only when no good Danish word exists or players use it themselves (Boss, Bartender).
 - Capitalization follows the English text: "Food & Drink" is "Mad & Drikke". Sentences follow Danish spelling rules.
+- Item names are indefinite unless the English has "the" (Dark Iron Map = Mørkjern-kort). Places and named weapons may be definite (Golakka-krateret, Udsletteren).
 - Noun + noun is one word (Arkaneksplosion, Ildkugle, Arkanskade, Togtboss). Adjective + noun is two words (Levende Bombe).
 - Genitive of a name: Xs, and X' after s, x or z. Use `%G` in a Danish format for a name the client fills in.
 - Units in values: yards become meter, sec becomes sek, hours become timer.
@@ -46,7 +56,7 @@ A translation agent is a translator: it reads each row, understands it in contex
 
 - GlobalStrings: add `L.KEY = { en = ..., da = ... }` to `ForeverDansk/Locales/daDK.lua` with `en` copied from the wago.tools GlobalStrings CSV for the current build. A key whose live English differs stays English; `/fdansk` lists such keys in game.
 - Client data (race, class, creature type, item subclass, NPC title): word tables in `daDK.lua` (`ns.UNIT_WORDS`, `ns.ITEM_WORDS`, `ns.NPC_TITLES`, `ns.CLASSES`).
-- Spell names, spell descriptions, aura descriptions and item effects: DB2 data. List rows with `python3 -I tools/spells.py list .cache/<build> <skill line id>...`, add the Danish to `data/spells_daDK.tsv` with the same `{n}` values, and regenerate `ForeverDansk/Locales/Spells_daDK.lua` with `tools/spells.py lua`.
+- Spell names, spell descriptions, aura descriptions and item effects: DB2 data. List rows with `python3 -I tools/spells.py list .cache/<build> <skill line id>...`, add the Danish to `data/spells_daDK.tsv` with the same `{n}` values, and regenerate `ForeverDansk_Trolddomme/Spells_daDK.lua` with `tools/spells.py lua`.
 - `make coverage` shows translated/total per tooltip category; `make coverage CATEGORY=<name>` lists what is missing. `make report` counts every English string in the client data; `make report COLUMN=<Table.Column>` lists what is missing there.
 
 ## Code

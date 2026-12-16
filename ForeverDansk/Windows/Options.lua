@@ -41,10 +41,11 @@ local dialect = Settings.RegisterProxySetting(category, "FOREVERDANSK_DIALECT", 
   end)
 Settings.CreateDropdown(category, dialect, function()
   local container = Settings.CreateControlTextContainer()
-  container:Add("rigsdansk", "Rigsdansk")
-  container:Add("vendelbo", "Østvendelbomål")
+  container:Add("rigsdansk", "Rigsdansk", "Al tekst på rigsdansk.")
+  container:Add("vendelbo", "Østvendelbomål", "Al tekst på østvendelbomål, dialekten fra Vendsyssel.")
+  container:Add("blandet", "Blandede dialekter", "NPC'er taler efter deres race: dværge på østvendelbomål. Menuer, genstande og navne er på rigsdansk.")
   return container:GetData()
-end, "Skift mellem rigsdansk og østvendelbomål.")
+end, "Vælg, hvilken dialekt teksten vises på.")
 
 -- Each part can be left in English; it applies after a reload, like the language.
 if type(db.off) ~= "table" then db.off = {} end

@@ -10,6 +10,8 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Engelsk | Dansk | Note |
 |---|---|---|
 | Achievements | Bedrifter | |
+| Calico (genstande) | Kattun | Kattunsko, Kattunhandsker |
+| Pristine (genstande) | Fejlfri | Fejlfri Leopardpels, Fejlfrit Diadem |
 | Action Bar | Handlingsbjælke | |
 | AddOns | AddOns | Oversættes ikke |
 | Agility | Adræthed | |
@@ -470,3 +472,10 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Breeze (i navne) | Brise | Eleyna Skumringsbrise |
 | Vault (banken) | Skatkammer | Jernsmedjes Skatkammer, Stormvinds Skatkammer; gravkamre forbliver hvælv (Barov-familiehvælvet) |
 | Minor, Lesser, Greater, Superior, Major (genstande og besværgelser) | Ringe, Let, Kraftig, Overlegen, Mægtig | Let Helbredende Drik, Kraftig Manadrik; væsner beholder Mindre og Større |
+| Cinder (stednavne og NPC) | Glød | The Sea of Cinders er Glødehavet; Cindercloth forbliver Askestof |
+| Riftwaker | Revneåbner | Lothos Revneåbner; rift i overført betydning er revne (revne i tid og rum) |
+| Village (stednavne) | X Landsby | ubestemt form: Brewnall Village er Brygal Landsby, Sen'jin Village er Sen'jin Landsby |
+| Revantusk | Revantand | troldestamme: Revantand Landsby, Revantand-troldene |
+| Deadwood (furbolgstamme) | Dødved | Dødved Landsby, Dødvedhulen, Dødved-furbolgerne |
+| Torntusk | Revtand | Urtids Revtand (Primal), Ældste Revtand (Elder) |
+| Barleybrew | Bygbryg | Rejold, Marleth, Malgin og Yorus Bygbryg |

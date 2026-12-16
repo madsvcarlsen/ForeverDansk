@@ -273,7 +273,6 @@ ns.FACTION_NAMES = {
   ["Wildhammer Clan"] = "Vildhammerklanen",
   ["Bloodsail Buccaneers"] = "Blodsejlspiraterne",
   ["Darkspear Trolls"] = "Mørkspydstroldene",
-  ["Stormwind"] = "Stormvind",
   ["Powderfuse"] = "Pulverlunte",
 }
 

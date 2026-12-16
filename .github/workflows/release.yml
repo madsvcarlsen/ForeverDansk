@@ -13,7 +13,7 @@ jobs:
         run: |
           VERSION="${GITHUB_REF_NAME#v}"
           sed -i "s/^## Version: .*/## Version: $VERSION/" ForeverDansk/ForeverDansk.toc
-          zip -qr "ForeverDansk-$VERSION.zip" ForeverDansk
+          zip -qr "ForeverDansk-$VERSION.zip" ForeverDansk ForeverDansk_*
           echo "VERSION=$VERSION" >> "$GITHUB_ENV"
       - name: Upload to CurseForge
         env:

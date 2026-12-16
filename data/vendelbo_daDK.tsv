@@ -3721,6 +3721,7 @@ Brud	Bruv
 Brudekjole	Bruwdekjole
 Brudt	Bruwt
 Brudte	Brudt
+Brudtspyd	Brudtspy
 Brudtspydlandsbyen	Brudtspydlajsbyi
 Bruegal	Bruegal
 Brug	Bruwg
@@ -3778,6 +3779,7 @@ Bryderens	Bryderens
 Brydning	Brydning
 Brydningsgrundene	Brydningsgruvjen
 Bryg	Bryg
+Brygal	Brygal
 Brygerstav	Bryjerstaw
 Bryggeguld	Bryggegul
 Bryggerens	Bryggerens
@@ -6621,6 +6623,11 @@ Dødtræhulen	Dødtræhulen
 Dødtrælandsbyen	Dødtrælajsbyen
 Dødtræshovedpyntfjer	Dødtræshowedpyntfjer
 Dødtræsslæggehammer	Dødtræsslæggehammer
+Dødved	Dødved
+Dødvedbragbøsse	Dødvedbragbøsse
+Dødvedhulen	Dødvedhulen
+Dødvedshovedpyntfjer	Dødvedshovedpyntfjer
+Dødvedsslæggehammer	Dødvedsslæggehammer
 Døende	Døi
 Dømmer	Dymmer
 Dømt	Dømt
@@ -11160,6 +11167,7 @@ Glædessum	Glædessum
 Glød	Glyj
 Gløddrik	Gløddrik
 Glødeffekt	Glyjeffekt
+Glødehavet	Glydehawet
 Glødehjertet	Glydehjertet
 Glødehoffet	Glyjhoffet
 Glødelementar	Glydelementar
@@ -11191,6 +11199,7 @@ Glødsilkesnorebælte	Glødsilkesnorebælte
 Glødsilkestøvler	Glødsilkestøwler
 Glødsilketunika	Glødsilketunika
 Glødsilkevanter	Glødsilkewanter
+Glødsten	Glødsten
 Glødstenlandsbyen	Glødstinlajsbyi
 Glødstenminen	Glyjstinmini
 Glødstjernestav	Glødstjernestaw
@@ -15126,6 +15135,7 @@ Issælger	Issæljer
 Istap	Istap
 Istappestav	Istappestaw
 Istotem	Istotem
+Istrold	Istrold
 Istroll	Istroll
 Isvagt	Iswatj
 Isvinge	Iswinge
@@ -16411,6 +16421,7 @@ Kattunarmskinner	Kattunarmskinner
 Kattunbukser	Kattunbukser
 Kattunbælte	Kattunbælte
 Kattungekurv	Kattungekurw
+Kattunhandsker	Kattunhajsker
 Kattunkappe	Kattunkappe
 Kattunsko	Kattunsko
 Kattuntunika	Kattuntunika
@@ -24232,6 +24243,7 @@ Oplåsning	Åplåsning
 Oplåsninger	Åplåsninger
 Oplåsningstræner	Åplåsningstræner
 Oplåste	Åplåste
+Oplær	Åplær
 Oplæsning	Åplæsning
 Opløs	Åpløs
 Opløses	Åpløses
@@ -26808,6 +26820,7 @@ Returstrømsrune	Riturstrømsrune
 Rev	Rev
 Revanche	Rewanche
 Revanchen	Riwanchen
+Revantand	Revantand
 Revantusk	Revantusk
 Revantusklandsbyen	Riwantusklajsbyen
 Reveloshs	Riweloshs
@@ -26837,6 +26850,7 @@ Revnevagt	Rewnewatj
 Revnevandrer	Rewnewajrer
 Revnevækker	Rewnewækker
 Revneyngel	Rewneyngel
+Revneåbner	Rewneåbner
 Revneædelsten	Rewneædelsten
 Revraseri	Rewraseri
 Revtand	Rewtaj
@@ -29670,6 +29684,8 @@ Skovsnigjægerens	Skowsnigjæjerens
 Skovsporerens	Skowsporerens
 Skovsvamp	Skåwswamp
 Skovsvampehat	Skåwswampehat
+Skovtrold	Skåwtrål
+Skovtroldebenklæder	Skowtroldebenklæjer
 Skovtroll	Skowtroll
 Skovtrollebenklæder	Skowtrollebenklæjer
 Skovtunika	Skowtunika
@@ -42072,6 +42088,7 @@ byplanlægger	byplanlegge
 byporten	byporten
 byrde	byr
 byrder	byrder
+byregister	byrejister
 byregistret	byrejistret
 bys	bys
 byt	byt
@@ -54480,6 +54497,7 @@ prutte	prut
 prutter	pruwter
 pryde	pryd
 pryder	pryder
+pryl	pryl
 prylen	prylen
 præcis	præcis
 præcise	præcise
@@ -54920,6 +54938,7 @@ regimentet	rijimentet
 region	region
 regionale	rejionale
 regionen	regioni
+register	rejister
 registrerede	rejistrerede
 registrerer	rijistrerer
 registreres	rejistreres
@@ -59688,11 +59707,19 @@ trolddomstræfsikkerheden	trolddomstræfsikkerhejen
 trolddomstyper	tråldomstyper
 trolddomsædelsten	tråldomsædelstin
 trolde	trålde
+troldeby	troldeby
+troldekvinde	troldekwije
+troldelegende	troldelegi
+troldemagi	troldemaji
+troldemagiker	troldemajiker
 trolden	trolden
 troldenationen	tråldenationi
 troldene	troldene
+troldenes	troldenes
+troldepræster	troldepræster
 trolders	trolders
 trolderuiner	trolderuiner
+troldesprit	troldesprit
 troldgesandt	tråljesantj
 troldmand	trålmaj
 troldmanden	troldmajen

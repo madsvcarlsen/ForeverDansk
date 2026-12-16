@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: ForeverDansk Dialekt
+## Notes: Østvendelbomål og blandede dialekter. Indlæses af ForeverDansk, når delen er slået til.
+## LoadOnDemand: 1
+## Group: ForeverDansk
+
+Bridge.lua
+Vendelbo.lua
+VendelboWords.lua
+Speakers.lua

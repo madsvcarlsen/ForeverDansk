@@ -4902,7 +4902,7 @@ text	Emits a short blast of sound that can only be heard by animals, beasts, and
 text	Empowers Kel'Thuzad and his lieutenants with necromantic energy, granting them increased health and damage. Empowered foes will yield additional rewards upon defeat.\n\nThis effect stacks and lasts for an entire week.	Styrker Kel'Thuzad og hans løjtnanter med nekromantisk energi, så de får mere liv og skade. Styrkede fjender giver ekstra belønninger, når de besejres.\n\nEffekten stables og varer en hel uge.	unknown
 text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell does not affect temporary pets or Subjugated Demons.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker ikke midlertidige kæledyr eller Undertvungne Dæmoner.	unknown
 text	Empowers your pet, increasing pet damage by {1}% and increasing pet armor by {2}% for {3}. This spell will only affect an Imp, Succubus, Incubus, Voidwalker, or Felhunter.	Styrker dit kæledyr, så kæledyrets skade øges med {1}% og kæledyrets rustning med {2}% i {3}. Trolddommen påvirker kun en Smådjævel, Sukkubus, Inkubus, Tomrumsvandrer eller Fæljæger.	unknown
-text	Empty the contents of the leather-bound flask into the shallows of the pool of water inside Deadwood Den.	Tømmer indholdet af den læderindbundne flaske i det lave vand i bassinet inde i Dødtræhulen.	madsvcarlsen
+text	Empty the contents of the leather-bound flask into the shallows of the pool of water inside Deadwood Den.	Tømmer indholdet af den læderindbundne flaske i det lave vand i bassinet inde i Dødvedhulen.	madsvcarlsen
 text	Empty to create a Charm Pouch.	Tømmes for at lave en Charm Pouch.	unknown
 text	Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.	Fortryller et stykke brystrustning, så det har 2% chance pr. træffer for at give dig et skjold, der opsuger 10 skade. Kan ikke ske mere end én gang hvert 5. sek.	unknown
 text	Enchant a piece of chest armor so it has a 25% chance per hit of giving you 50 points of damage absorption. Cannot occur more often than once every 5 sec.	Fortryller et stykke brystrustning, så det har 25% chance pr. træffer for at give dig et skjold, der opsuger 50 skade. Kan ikke ske mere end én gang hvert 5. sek.	unknown
@@ -4946,7 +4946,7 @@ text	Fill the Untapped Dowsing Widget at the Sandsorrow Watch water hole.	Fylder
 text	Fill with lava from the top of Fire Plume RIdge in Un'Goro and two Thorium Bars to create an Unfinished Skeleton Key.	Fyldes med lava fra toppen af Ildfjerkammen i Un'Goro og to Thorium Bars for at lave en Unfinished Skeleton Key.	madsvcarlsen
 text	Fill with moonwell water to prepare the bowl to cleanse food placed in it.	Fyldes med månebrøndsvand for at gøre skålen klar til at rense mad, der lægges i den.	unknown
 text	Fill with water from the Auberdine moonwell.	Fyldes med vand fra månebrønden i Auberdine.	unknown
-text	Fill with water from the snowmelt pond in front of Deadwood Den.	Fyldes med vand fra smeltevandsdammen foran Dødtræhulen.	madsvcarlsen
+text	Fill with water from the snowmelt pond in front of Deadwood Den.	Fyldes med vand fra smeltevandsdammen foran Dødvedhulen.	madsvcarlsen
 text	Fills an Empty Cursed Ooze Jar with a sample of Cursed Ooze. WARNING! Will likely destroy the creature's body.	Fylder en Empty Cursed Ooze Jar med en prøve af Cursed Ooze. ADVARSEL! Ødelægger sandsynligvis væsnets krop.	unknown
 text	Fills an Empty Pure Sample Jar with a sample of pure ooze. WARNING! Will likely destroy the creature's body.	Fylder en Empty Pure Sample Jar med en prøve af rent slam. ADVARSEL! Ødelægger sandsynligvis væsnets krop.	unknown
 text	Fills an Empty Tainted Ooze Jar with a sample of Tainted Ooze. WARNING! Will likely destroy the creature's body.	Fylder en Empty Tainted Ooze Jar med en prøve af Tainted Ooze. ADVARSEL! Ødelægger sandsynligvis væsnets krop.	unknown
@@ -7313,7 +7313,7 @@ name	Ninja Mask	Ninjamaske	claude-haiku-5-5
 name	Roll Over!	Rul Om!	claude-haiku-5-5
 name	Within Light	I Lyset	claude-haiku-5-5
 name	Authority of the Frozen Wastes	Autoritet over de Frosne Ødemarker	claude-haiku-5-5
-name	Soul of the Pristine Blocker	Den Makellose Blokerers Sjæl	claude-haiku-5-5
+name	Soul of the Pristine Blocker	Den Fejlfri Blokerers Sjæl	madsvcarlsen
 name	Ethereal Charge	Æterisk Stormløb	claude-haiku-5-5
 name	Cremation	Kremering	claude-haiku-5-5
 name	Faction Banner	Fraktionsbanner	claude-haiku-5-5
@@ -16983,7 +16983,7 @@ text	Would you still love me...?	Ville du stadig elske mig...?	claude-haiku-5-5
 text	If I don't move, maybe they won't see me?	Hvis jeg ikke bevæger mig, ser de mig så måske ikke?	claude-haiku-5-5
 text	Sacrifices have been made.	Der er blevet bragt ofre.	claude-haiku-5-5
 text	The Blood Loa has accepted your sacrifice {1} times.	Blodloaen har accepteret dit offer {1} gange.	claude-haiku-5-5
-text	A Large Troll the size of a Small Troll.	En stor troll i størrelse med en lille troll.	claude-haiku-5-5
+text	A Large Troll the size of a Small Troll.	En stor trold i størrelse med en lille trold.	madsvcarlsen
 text	Increases attack power, spell damage, and healing by {1}.\n	Øger Angrebskraft, Trolddomsskade og Helbredelse med {1}.\n	claude-haiku-5-5
 text	Attack power, spell damage, and healing increased by up to {1}.	Angrebskraft, Trolddomsskade og Helbredelse øget med op til {1}.	claude-haiku-5-5
 text	Melee and ranged attack power increased by {1}.	Nærkamps- og Skydekraft øget med {1}.	claude-haiku-5-5
@@ -17672,7 +17672,7 @@ text	The magic runes are fading rapidly.	De magiske runer falmer hurtigt.	claude
 text	Transformed into a Ghoul.	Forvandlet til en ghul.	claude-haiku-5-5
 text	Transformed into a Skeleton.	Forvandlet til et skelet.	claude-haiku-5-5
 text	Transformed into a Human.	Forvandlet til et menneske.	claude-haiku-5-5
-text	Transformed into a Troll.	Forvandlet til en troll.	claude-haiku-5-5
+text	Transformed into a Troll.	Forvandlet til en trold.	madsvcarlsen
 text	Transformed into a Bone Golem.	Forvandlet til en knoglegolem.	claude-haiku-5-5
 text	Next hostile spell reflected.	Næste fjendtlige trolddom kastes tilbage.	claude-haiku-5-5
 text	Strength increased by {1}.\nTaking {2}% more damage from all sources.	Styrke øget med {1}.\nModtager {2}% mere skade fra alle kilder.	claude-haiku-5-5
