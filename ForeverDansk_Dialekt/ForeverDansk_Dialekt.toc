@@ -8,3 +8,4 @@ Bridge.lua
 Vendelbo.lua
 VendelboWords.lua
 Speakers.lua
+RaceTexts_daDK.lua

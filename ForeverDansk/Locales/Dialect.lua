@@ -61,6 +61,11 @@ if mixed then
     if RACE_DIALECT[code] and ns.QUEST_TEXT[en] then ns.QUEST_TEXT[en] = swap(ns.QUEST_TEXT[en]) end
   end
   ns.TEXT_SPEAKERS = nil
+  -- The other races' quest texts are rewritten at build time (data/dialects_daDK.tsv).
+  for en, da in pairs(ns.RACE_QUEST_TEXT or {}) do
+    if ns.QUEST_TEXT[en] then ns.QUEST_TEXT[en] = da end
+  end
+  ns.RACE_QUEST_TEXT = nil
   -- Chat lines and gossip greetings share ns.SPEECH and have no speaker in the data; the event or the gossip NPC gives it.
   local cache = {}
   -- The texts come from the addon's tables, so the cache holds at most one entry per Danish text.

@@ -43,7 +43,7 @@ Settings.CreateDropdown(category, dialect, function()
   local container = Settings.CreateControlTextContainer()
   container:Add("rigsdansk", "Rigsdansk", "Al tekst på rigsdansk.")
   container:Add("vendelbo", "Østvendelbomål", "Al tekst på østvendelbomål, dialekten fra Vendsyssel.")
-  container:Add("blandet", "Blandede dialekter", "NPC'er taler efter deres race: dværge på østvendelbomål. Menuer, genstande og navne er på rigsdansk.")
+  container:Add("blandet", "Blandede dialekter", "NPC'er taler efter deres race: dværge på østvendelbomål, elvere royalt, gnomer let jysk, orker sønderjysk, gobliner amagerkansk og trolde bornholmsk. Menuer, genstande og navne er på rigsdansk.")
   return container:GetData()
 end, "Vælg, hvilken dialekt teksten vises på.")
 

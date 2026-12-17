@@ -44,7 +44,7 @@ Build-time program rules (see "How the rules run" in SKILL.md). Whole words only
 
 | Rigsdansk | Royal | Status | Source |
 |---|---|---|---|
-| du, dig, din/dit/dine | De, Dem, Deres | attested | ODS: de (II), E.11 "som tiltale til personer, over for hvem du ikke kan anvendes"; Dem and Deres as its reflexive and possessive forms |
+| du, dig, din/dit/dine | De, Dem, Deres | attested; user decision | ODS: de (II), E.11 "som tiltale til personer, over for hvem du ikke kan anvendes"; Dem and Deres as its reflexive and possessive forms |
 | hvis | dersom | attested | ODS: dersom, konj., 1.1 "i al alm.: hvis" (no style label on the sense; pronunciation "højtid. (sj.)") |
 | for, fordi | thi | attested | ODS: thi, B "som konj. (d.v.s. forrest i sætn., uden at indvirke paa ordstillingen)"; 4 "indledende en hovedsætning", "foræld. i Talespr.", marked as written language; 3 thi = fordi is marked † |
 | før (konj.) | førend | attested | ODS: førend, konj. og præp., A "som konj." (pronunciation "gldgs.") |

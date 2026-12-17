@@ -2,7 +2,7 @@
 
 ## Who speaks it
 
-Orcs speak in two registers in the mixed setting (`blandet`). Common orcs (grunts, peons, cooks, trainers, quest givers in camps) speak light Sønderjysk: a for jeg, it for ikke, do and dæ for du and dig, short Sønderjysk verb forms, short blunt sentences. Wise orcs (Thrall, shamans, leaders, advisors, lore keepers) speak rigsdansk with orcish gravity: short firm sentences, plain words, no a and no rough words. Race data cannot tell the two apart. A list of wise-orc NPC ids, to be agreed with the user, marks them; until that list exists every orc is common.
+Orcs speak in two registers in the mixed setting (`blandet`). Common orcs (grunts, peons, cooks, trainers, quest givers in camps) speak light Sønderjysk: a for jeg, it for ikke, do and dæ for du and dig, short Sønderjysk verb forms, short blunt sentences. Wise orcs (Thrall, shamans, leaders, advisors, lore keepers) speak rigsdansk with orcish gravity: short firm sentences, plain words, no a and no rough words. Race data cannot tell the two apart. `data/wise_orcs.tsv` lists the wise-orc NPC ids (user decision): 77 orcs whose texts read thoughtful, spiritual, scholarly or grave, including the warlocks. Every other orc is common.
 
 The register is a composite. a for jeg is the northern Sønderjysk form (north of Aabenraa); most other forms come from sources in the æ area further south and east (Bov, Rise, Blans, Hostrup). Common orcs use the forms below and keep everything else rigsdansk, so the text stays readable for every Danish player.
 
@@ -22,8 +22,8 @@ Build-time program rules (see "How the rules run" in SKILL.md), for common orcs 
 | skal | ska | the verb |
 | kunne | ku | after jeg, du, han, hun, vi, I, de, man, det, der, or in inverted order (kunne jeg → ku a, Kunne du → Ku do). Never when a modal verb (burde, vil, skal, må, kan) stands earlier in the same clause, also with the subject or ikke between, and never after at; this wins over the pronoun condition: "han burde kunne tildele" (Kaltunk, line 5834) stays |
 | hvad | va | everywhere |
-| nu | nå | inside a sentence; Nu at the start of a sentence stays, because Nå there reads as the interjection |
-| her | hee | the adverb as a whole word; compounds (herinde, herefter) stay |
+| her | her | always; hee is not used (user decision) |
+| nu | nu | always; nå is not used (user decision) |
 | meget | møj | everywhere |
 | mange | manne | everywhere |
 | siger | saje | the verb |
@@ -66,8 +66,6 @@ Sources:
 | skal | ska | attested | OS39-H p. 43: "ja, nå ska do hø'r 'ja, nu skal du høre'" |
 | kunne | ku | attested | JO kunne: unstressed past "ku alm." |
 | hvad | va | attested (normalised) | JO hvad 1 pron. (id 16574--0-hvad), VisH (ØSønJy -S): "va vi ska køf ve ə kræmə de æ myə dyə = hvad vi skal købe hos kræmmeren, det er meget dyrt"; JO gå (id 13672--0-gå), Hostrup: "va gæ dær a' ham? = hvad går der af ham?"; OS39-J p. 34: the h in hvad is silent in Sønderjysk |
-| nu | nå | attested | OS39-H p. 43: "ja, nå ska do hø'r 'ja, nu skal du høre'" |
-| her | hee | attested | OS39-H p. 42: "hee 'her' … med den sønderjyske udtale [hæ·(r)] (jf. Jysk Ordbog her1)" |
 | meget | møj | attested (normalised from möjə, møje) | JO have 4, °Bov: "hon hær ə möjə ve ə jat = hun har det meget ved Hjærtet"; JO mange, ØSønJy: "Li møje, jens manne … = lige meget"; OS39-J p. 36, informant from Blans: "æ språch ændre sæ måj" |
 | mange | manne | attested | JO mange adj. (id 26223--0-mange), ØSønJy: "Li møje, jens manne … = lige meget"; OS39-J p. 36, informant from Blans: "dæ æ så manne forskell'" |
 | siger | saje | attested | OS39-H p. 43: "Vi saje mojn når vi komme 'vi siger mojn, når vi kommer'" |
@@ -93,11 +91,11 @@ Excerpts of real quest descriptions from `data/quests_daDK.tsv` (column 2 Englis
 |---|---|---|
 | No doubt you wish to find a great dragon or demon and strangle it with your bare hands, but perhaps it would be wise to start on something less... dangerous.$b$b<Kaltunk laughs.>$b$bReport to Gornek, he should be able to assign a task better suited to a young $c. You will find Gornek in the Den, to the west. | Du ønsker sikkert at finde en stor drage eller dæmon og kvæle den med dine blotte hænder, men det er måske klogt at starte med noget mindre... farligt.$b$b<Kaltunk griner.>$b$bMeld dig hos Gornek, han burde kunne tildele en opgave, der passer bedre til en ung $c. Du finder Gornek i Hulen mod vest. | Do vil sikkert finde en stor drage eller dæmon. Og kvæle den med dine bare hænder, for fanden. Start hellere med noget mindre... farligt.$b$b<Kaltunk griner.>$b$bMeld dæ hos Gornek. Han burde kunne tildele en opgave, der passer bedre til en ung $c. Do finder Gornek i Hulen mod vest. |
 
-**Zureetha Fargaze, Valley of Trials (Vile Familiars).** Common orc with a kill order: a, dæ, hæ, hee, manne and do, no rough word.
+**Zureetha Fargaze, Valley of Trials (Vile Familiars).** Common orc with a kill order: a, dæ, hæ, manne and do, no rough word.
 
 | English | Rigsdansk | Proposal |
 |---|---|---|
-| I was sent to the Valley to guide you, but I have discovered a growing taint here...$b$b[...]$b$bAs your first task against the Burning Blade, I bid you, defeat these familiars. Slay many and, if you survive, return to me. | Jeg blev sendt til dalen for at vejlede dig, men jeg har opdaget en voksende forgiftning her...$b$b[...]$b$bSom din første opgave mod De Brændende Klinge beder jeg dig om at besejre disse familiarer. Slå mange ihjel, og hvis du overlever, så vend tilbage til mig. | A blev sendt til dalen for at vejlede dæ. Men a hæ opdaget en voksende forgiftning hee...$b$b[...]$b$bDin første opgave mod De Brændende Klinge: besejr de familiarer. Slå manne ihjel. Overlever do, så vend tilbage til mig. |
+| I was sent to the Valley to guide you, but I have discovered a growing taint here...$b$b[...]$b$bAs your first task against the Burning Blade, I bid you, defeat these familiars. Slay many and, if you survive, return to me. | Jeg blev sendt til dalen for at vejlede dig, men jeg har opdaget en voksende forgiftning her...$b$b[...]$b$bSom din første opgave mod De Brændende Klinge beder jeg dig om at besejre disse familiarer. Slå mange ihjel, og hvis du overlever, så vend tilbage til mig. | A blev sendt til dalen for at vejlede dæ. Men a hæ opdaget en voksende forgiftning her...$b$b[...]$b$bDin første opgave mod De Brændende Klinge: besejr de familiarer. Slå manne ihjel. Overlever do, så vend tilbage til mig. |
 
 **Thrall, Orgrimmar (Hidden Enemies).** Wise orc: rigsdansk, short firm sentences.
 

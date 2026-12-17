@@ -4,7 +4,8 @@ Tauren speak rigsdansk without dialect, slowly and simply, and keep the images f
 
 ## Rules that need a person or a model
 
-- Short, whole sentences; one thought per sentence. A long English sentence becomes two or three.
+- Calm shows in pauses, not in rewritten sentences (user decision): a "Hmm." or "Ah ..." where the speaker thinks or remembers, and "..." before the important point. Use them only where the moment calls for one, the way a person would speak; many texts get none, and no text gets more than one hum. The English already does this in some texts; keep those.
+- Keep the meaning and the words of the standard translation; split a sentence only when it cannot be read aloud in one breath.
 - Plain words: no loanwords where a Danish word exists (opgave, not mission; hjælp, not assistance).
 - Images from nature where the English has them, never added where it has none.
 - No rough words, no haste markers (straks, hurtigt) unless the English has them.

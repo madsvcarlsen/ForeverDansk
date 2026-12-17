@@ -30,18 +30,23 @@ local plain = {}
 loadfile("ForeverDansk_Hverv/Quests_daDK.lua")(nil, plain)
 local speakers = {}
 loadfile("ForeverDansk_Dialekt/Speakers.lua")(nil, speakers)
+local races = {}
+loadfile("ForeverDansk_Dialekt/RaceTexts_daDK.lua")(nil, races)
 assert(ns.TEXT_SPEAKERS == nil, "the text speakers are dropped after load")
 local dwarfText, humanText
 for en, code in pairs(speakers.TEXT_SPEAKERS) do
   if code == "d" and plain.QUEST_TEXT[en] and not dwarfText then dwarfText = en end
 end
 for en, da in pairs(plain.QUEST_TEXT) do
-  if not speakers.TEXT_SPEAKERS[en] and #da > 80 then humanText = en break end
+  if not speakers.TEXT_SPEAKERS[en] and not races.RACE_QUEST_TEXT[en] and #da > 80 then humanText = en break end
 end
 assert(dwarfText and ns.QUEST_TEXT[dwarfText] ~= plain.QUEST_TEXT[dwarfText], "a dwarf's quest text is in Vendelbomål")
 assert(ns.QUEST_TEXT[humanText] == plain.QUEST_TEXT[humanText], "a text without a known speaker stays standard Danish")
 QuestInfoDescriptionText:SetText(dwarfText)
 assert(QuestInfoDescriptionText.text == ns.QUEST_TEXT[dwarfText], "the quest window and the quest log show the dialect text")
+local raceText = next(races.RACE_QUEST_TEXT)
+assert(ns.QUEST_TEXT[raceText] == races.RACE_QUEST_TEXT[raceText], "another race's quest text is its build-time dialect text")
+assert(ns.RACE_QUEST_TEXT == nil, "the race texts are dropped after load")
 print("ok mixed dialect quest")
 
 ns.SPEECH["Mixed test: You do it."] = "Du gør det."

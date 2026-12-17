@@ -25,3 +25,4 @@ windows:
 vendelbo:
 	luajit tools/vendelbo.lua
 	python3 -I tools/spells.py vendelbo data/vendelbo_daDK.tsv > ForeverDansk_Dialekt/VendelboWords.lua
+	python3 -I tools/spells.py dialects data/dialects_daDK.tsv > ForeverDansk_Dialekt/RaceTexts_daDK.lua

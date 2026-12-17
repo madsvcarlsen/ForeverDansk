@@ -23,10 +23,10 @@ In the mixed setting (`/fdansk dialekt blandet`) what an NPC says follows the sp
 | o | Orcs; wise orcs separately | Light Sønderjysk; wise orcs rigsdansk with gravity | [ork.md](ork.md) |
 | b | Goblins | Amager | [amagerkansk.md](amagerkansk.md) |
 | t | Trolls | Bornholmsk | [bornholmsk.md](bornholmsk.md) |
-| u | Tauren | Calm rigsdansk | [tauren.md](tauren.md) |
+| u | Tauren | Calm rigsdansk: pauses and hums where they fit (user decision) | [tauren.md](tauren.md) |
 | | Humans, undead and all others | Rigsdansk | |
 
-Wise orcs: race data cannot tell them from common orcs. A list of wise-orc NPC ids, to be agreed with the user, marks them; until that list exists every orc is common.
+Wise orcs: race data cannot tell them from common orcs. `data/wise_orcs.tsv` lists their NPC ids (user decision); every other orc is common.
 
 Non-player races (kobolds, ogres, gnolls) have no race in their model; the broken speech already in their rigsdansk text stays. A race code is written by `tools/speakers.py` only when it is in its `USED` set, so a register goes live by adding its code there and to `RACE_DIALECT` in `ForeverDansk/Locales/Dialect.lua`.
 
@@ -43,7 +43,7 @@ Every form in a reference file has exactly one of these statuses; a qualifier in
 
 1. Read the register's reference file.
 2. Show the user a sample before anything is built: ten real quest texts from `data/quests_daDK.tsv` whose speaker is of the race, as a table English | Rigsdansk | register, and the rules list.
-3. Program rules go into the build step with their conditions; rules that need a person or a model (sentence splitting for orcs, calm for tauren, word order after thi) go into the model rewrite.
+3. Program rules go into the build step with their conditions; rules that need a person or a model (sentence splitting for orcs, word order after thi) go into the model rewrite.
 4. Every changed form or rule goes into the reference file in the same change, with its source and status.
 
 The step is done when the user has accepted the sample table and every form in it is attested, derived, open or a user decision.
@@ -54,4 +54,4 @@ The step is done when the user has accepted the sample table and every form in i
 - Samples keep every token exactly as in column 3 of `data/quests_daDK.tsv` (`$b$b`, `\n\n`).
 - Short forms are written without apostrophes (ka, ska, ha, ik, hva).
 - Rough words are varied and placed by tone: never in grief, wounds, begging or next to a kill order.
-- The registers differ by tone as much as by words: orcs slow and heavy, goblins fast, gnomes chatty, elves elevated, tauren calm.
+- The registers differ by tone as much as by words: orcs slow and heavy, goblins fast, gnomes chatty, elves elevated.

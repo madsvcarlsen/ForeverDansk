@@ -2,7 +2,7 @@
 
 ## Who speaks it
 
-Trolls speak Bornholmsk, the East Danish dialect of the island of Bornholm, as the Danish island counterpart of the Caribbean accent Blizzard gives them. It is written as the dialect itself, from printed Bornholmsk, and never as a foreign accent or broken Danish.
+Trolls speak Bornholmsk, the East Danish dialect of the island of Bornholm, as the Danish island counterpart of the Caribbean accent Blizzard gives them. It is written as the dialect itself, from printed Bornholmsk, and never as a foreign accent or broken Danish. Every attested form is used, even where the text gets hard to read (user decision): the trolls sound heavy on purpose.
 
 ## Spelling
 
