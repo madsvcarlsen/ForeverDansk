@@ -5447,6 +5447,7 @@ Djævlemuslinger	Døwlmuslinger
 Djævlesaur	Djæwlesaur
 Djævlesaurens	Djæwlesaurens
 Djævlesaurus	Døwlsaurus
+Djævlesaurusbenklæder	Djæwlesaurusbenklæjer
 Djævlesaurushage	Djæwlesaurushaje
 Djævlesauruskløer	Djæwlesauruskløer
 Djævlesauruslæder	Døwlsaurusleer
@@ -6594,6 +6595,7 @@ Dødstaler	Dødstaler
 Dødstalerens	Dødstalerens
 Dødstalerkappe	Dødstalerkappe
 Dødstalerkjortler	Dødstalerkjortler
+Dødstalermantel	Dødstalermantel
 Dødståge	Dødståje
 Dødstågebrystdel	Dødståjebrystdel
 Dødstågehandsker	Dødståjehajsker
@@ -7932,6 +7934,7 @@ Feendragens	Feejrajens
 Feenling	Feenling
 Feero	Feero
 Feevingekappe	Feewingekappe
+Feevingemantel	Feewingemantel
 Feig	Fei
 Feild	Feild
 Fejende	Feji
@@ -8459,6 +8462,7 @@ Flagermusskindsvams	Flajermusskijswams
 Flagermusvinge	Flajermuswinge
 Flagermusvingearmbind	Flajermuswingearmbij
 Flagermusvingekappe	Flajermuswingekappe
+Flagermusvingemantel	Flajermuswingemantel
 Flagermusøje	Flajermusøje
 Flagermusøre	Flajermusøre
 Flagglemurk	Flagglemurk
@@ -8755,6 +8759,7 @@ Fnisetand	Fnisetaj
 Fnisker	Fnisker
 Fnug	Fnuwg
 Fnugget	Fnugget
+Fnuggi	Fnuggi
 Focus	Focus
 Fod	Fo
 Fodbeskyttere	Fodbeskyttere
@@ -9893,6 +9898,7 @@ Frygttågebenklæder	Frygttåjebenklæjer
 Frygttågebælte	Frygttåjebælte
 Frygttågehulen	Frygttåjehuli
 Frygttågekåbe	Frygttåjekåbe
+Frygttågemantel	Frygttåjemantel
 Frygttågemaske	Frygttåjemaske
 Frygttågeomhæng	Frygttåjeomhæng
 Frygttågesandaler	Frygttåjesajaler
@@ -10409,6 +10415,7 @@ Gallywix	Gallywix
 Galningens	Galningens
 Galop	Galop
 Galoppens	Galoppis
+Galoscher	Galoscher
 Galskab	Galskab
 Galskaben	Galskaben
 Galskabens	Galskabens
@@ -11584,6 +11591,7 @@ Gravrøver	Grawrøwer
 Gravrøverens	Grawrøwerens
 Gravscepter	Grawscepter
 Gravsilkekappe	Grawsilkekappe
+Gravsilkemantel	Grawsilkemantel
 Gravstensbrystplade	Grawstensbrystplade
 Gravstenskrigsøkse	Grawstenskrigsøkse
 Gravstensscepter	Grawstensscepter
@@ -11811,8 +11819,10 @@ Gruff	Gruff
 Gruffs	Gruffs
 Gruftdæmonarmskinner	Gruftdæmonarmskinner
 Gruftdæmondele	Gruftdæmojele
+Gruftpirsker	Gruftpirsker
 Gruftpirskerbenskinner	Gruftpirskerbenskinner
 Gruftpirskerbælte	Gruftpirskerbælte
+Gruftpirskerens	Gruftpirskerens
 Gruftpirskerhovedstykke	Gruftpirskerhowedstykke
 Gruftpirskerhåndbeskyttere	Gruftpirskerhåjbeskyttere
 Gruftpirskerhåndledsbeskyttere	Gruftpirskerhåjledsbeskyttere
@@ -12713,6 +12723,7 @@ Heks	Hægs
 Hekse	Heks
 Heksedoktor	Hægsdoktor
 Heksedoktorens	Heksedoktorens
+Heksedoktorskolen	Heksedoktorskolen
 Heksefurie	Heksefurie
 Heksegruppen	Heksegruppen
 Heksehøjen	Hægshøji
@@ -18050,6 +18061,7 @@ Krigsspydkasernen	Krigsspydkasernen
 Krigsstamp	Krigsstamp
 Krigsstav	Krigsstaw
 Krigsstridsbenklæder	Krigsstridsbenklæjer
+Krigsstøvler	Krigsstøwler
 Krigssværd	Krigsswærd
 Krigstifter	Krigstifter
 Krigstiger	Krigstijer
@@ -18234,6 +18246,7 @@ Krystalbesatte	Krystalbesatte
 Krystalbeskyttelse	Krystalbeskyttelse
 Krystalblik	Krystalblik
 Krystalbrisekappe	Krystalbrisekappe
+Krystalbrisemantel	Krystalbrisemantel
 Krystalbrud	Krystalbru
 Krystaldalen	Krystaalen
 Krystaldolk	Krystaldolk
@@ -18376,6 +18389,7 @@ Kultist	Kultist
 Kultistens	Kultistens
 Kultisthandsker	Kultisthajsker
 Kultistkappe	Kultistkappe
+Kultistmantel	Kultistmantel
 Kultists	Kultists
 Kultistøre	Kultistøre
 Kultjægerens	Kultjæjerens
@@ -19385,6 +19399,7 @@ Ligbunkebenklæder	Ligbunkebenklæjer
 Ligbunkekappe	Ligbunkekappe
 Ligbunkekåbe	Ligbunkekåbe
 Ligbunkemanchetter	Ligbunkemanchetter
+Ligbunkemantel	Ligbunkemantel
 Ligbunkestøvler	Ligbunkestøwler
 Ligbålsornat	Ligbålsornat
 Lige	Li
@@ -20082,6 +20097,7 @@ Læderløbesko	Læderløbesko
 Lædermager	Lædermajer
 Lædermageri	Lædermajeri
 Lædermageriopskrifter	Lædermajeriopskrifter
+Lædermantel	Lædermantel
 Lædermaske	Lædermaske
 Lædermunitionspung	Lædermunitionspung
 Læderpandebånd	Læderpajebåj
@@ -21975,6 +21991,7 @@ Mose	Mus
 Mosebeboer	Musebeboer
 Mosebeboerens	Musebeboerens
 Mosebestie	Musebestie
+Mosebæst	Musebæst
 Mosefinne	Musefinne
 Mosehærre	Musehærre
 Mosekryb	Musekryb
@@ -22995,6 +23012,7 @@ Natklinge	Natklinge
 Natklo	Nætklo
 Natklohulen	Natklohulen
 Natklokappe	Natklokappe
+Natklomantel	Natklomantel
 Natlandskabskappe	Natlajskabskappe
 Natlandskabsskulderstykker	Natlajskabsskulderstykker
 Natlige	Natli
@@ -25074,12 +25092,14 @@ Pestbæst	Pejstbæst
 Pestbølge	Pejstbølje
 Pestdræber	Pejstdræber
 Pesteffekt	Pejsteffekt
+Pestehjerte	Pejstehjerte
 Pestehjertebenklæder	Pestehjertebenklæjer
 Pestehjertebindinger	Pejstehjertebijinger
 Pestehjertebælte	Pejstehjertebælte
 Pestehjertediadem	Pejstehjertediadem
 Pestehjertehandsker	Pestehjertehajsker
 Pestehjertekåbe	Pejstehjertekåbe
+Pestehjertering	Pestehjertering
 Pestehjertesandaler	Pejstehjertesajaler
 Pestehjerteskulderstykker	Pejstehjerteskulderstykker
 Pesten	Pesti
@@ -27688,6 +27708,8 @@ Rædselsmoderen	Rædselsmoderen
 Rædselsmoseøkse	Rædselsmoseøkse
 Rædselsmørkekysten	Rædselsmørkekysten
 Rædselspanserarmskinner	Rædselspanserarmskinner
+Rædselspanserbenplader	Rædselspanserbenplader
+Rædselspanserbrystplade	Rædselspanserbrystplade
 Rædselspanseret	Rædselspanseret
 Rædselspanserhandsker	Rædselspanserhajsker
 Rædselspanserhjelm	Rædselspanserhjelm
@@ -27937,6 +27959,7 @@ Saffirons	Saffirons
 Safir	Safir
 Saft	Saft
 Saftbestie	Saftbestie
+Saftbæst	Saftbæst
 Saften	Safti
 Saftige	Safti
 Saftigt	Safti
@@ -29016,6 +29039,7 @@ Sindsdræber	Sijsdræber
 Sindsfanger	Sijsfanger
 Sindsflåning	Sejsflåning
 Sindsforfald	Sijsforfald
+Sindsknuseren	Sijsknuseren
 Sindsknuserens	Sijsknuserens
 Sindskontrol	Sejskontrol
 Sindskontrolhue	Sijskontrolhue
@@ -31599,6 +31623,7 @@ Splitbombe	Splitbombe
 Splithoof	Splithoof
 Splithooves	Splithoowes
 Splitseerkappe	Splitseerkappe
+Splitseermantel	Splitseermantel
 Splitstød	Splitstø
 Splittelse	Splittelse
 Splittelsen	Splittelsen
@@ -34899,6 +34924,7 @@ Tjenester	Tjænejster
 Tjenestes	Tjinestes
 Tjære	Tjær
 Tjærebestie	Tjærebestie
+Tjærebæst	Tjærebæst
 Tjærefælde	Tjærefælde
 Tjæreherre	Tjæreherre
 Tjærekryber	Tjærekryber
@@ -35842,6 +35868,7 @@ Tusmørkekåbe	Tusmørkekåbe
 Tusmørkelejr	Tusmørkelejr
 Tusmørkelunden	Tusmørkelujen
 Tusmørkemanchetter	Tusmørkemanchetter
+Tusmørkemantel	Tusmørkemantel
 Tusmørkemissiv	Tusmørkemissiw
 Tusmørkenøgle	Tusmørkenøgle
 Tusmørkeposten	Tusmørkeposten
@@ -36729,6 +36756,7 @@ Ulveløber	Ulweløber
 Ulveløbersko	Ulweløbersko
 Ulvemanchetter	Ulwemanchetter
 Ulvemankes	Ulwemankes
+Ulvemantel	Ulwemantel
 Ulvemester	Ulwemejster
 Ulvemesterens	Ulwemejsterens
 Ulvemændene	Ulwemæjen
@@ -37849,6 +37877,7 @@ Vidjemandsfestivalen	Widjemajsfestiwalen
 Vidn	Widn
 Vidra	Vidra
 Vidunderet	Widujeret
+Vidunderform	Widujerform
 Vidunderlige	Widujerli
 Vidunderligt	Widujerli
 Vidundermagikerens	Widujermajikerens
@@ -37923,6 +37952,7 @@ Vildhjertehætte	Wildhjertehætte
 Vildhjertekappe	Wildhjertekappe
 Vildhjertekilt	Wildhjertekiltj
 Vildhjertekjortel	Wildhjertekjortel
+Vildhjertemantel	Wildhjertemantel
 Vildhjertenæver	Wildhjertenæwer
 Vildhjerteomfavnelse	Wildhjerteomfawnelse
 Vildhjertepanserhandsker	Wildhjertepanserhajsker
@@ -37983,6 +38013,7 @@ Vildrankedrik	Wilrankedrik
 Vildrytter	Wildrytter
 Vildsang	Wildsang
 Vildskab	Wilskab
+Vildskabshjertets	Wildskabshjertets
 Vildskabskamp	Wildskabskamp
 Vildskabsklinge	Wildskabsklinge
 Vildskabsspecialisering	Wilskabsspecialisering
@@ -38274,6 +38305,7 @@ Vinterdvalehætte	Winterdwalehætte
 Vinterdvalekappe	Winterdwalekappe
 Vinterdvalekugle	Winterdwalekugle
 Vinterdvalekåbe	Winterdwalekåbe
+Vinterdvalemantel	Winterdwalemantel
 Vinterdvalerustning	Winterdwalerustning
 Vinterdvaleskærf	Winterdwaleskærf
 Vinterdvalestøvler	Winterdwalestøwler
@@ -38755,6 +38787,7 @@ Vætte	Wæt
 Vættebesværgerkappe	Wættebeswærjerkappe
 Vættekappe	Wættekappe
 Vættevingekappe	Wættewingekappe
+Vættevingemantel	Wættewingemantel
 Væv	Wæw
 Vævede	Wæw
 Væver	Wæwer
@@ -51122,6 +51155,7 @@ lundvogtergreb	lujwogtergreb
 lundvogterhåndskinner	lujwogterhåjskinner
 lundvogterkappe	lujwogterkappe
 lundvogterkilt	lujwogterkiltj
+lundvogtermantel	lujwogtermantel
 lundvogtersandaler	lujwogtersajaler
 lundvogterskulderpolstre	lujwogterskulderpolstre
 lundvogterskulderstykker	lujwogterskulderstykker
@@ -53320,6 +53354,7 @@ operation	uperation
 operationscentret	operationscentret
 operativsystemet	operatiwsystemet
 operativsystemets	operatiwsystemets
+operatør	operatør
 opererer	opererer
 opfange	åpfange
 opfatte	åpfatte
@@ -55370,6 +55405,7 @@ rovdyr	rowdyr
 rovdyrets	rowdyrets
 rovdyrsarmbeskyttere	rowdyrsarmbeskyttere
 rovdyrskappe	rowdyrskappe
+rovdyrsmantel	rowdyrsmantel
 rovdyrsrustning	rowdyrsrustning
 rovdyrssanser	rowdyrssanser
 rovøgle	ruwøgle

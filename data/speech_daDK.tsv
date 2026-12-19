@@ -65,7 +65,7 @@ say	The Valley of Trials will temper even the weakest into a warrior worthy to j
 say	You! $R! Come here. <snort>$B$BTime is short, and my end <snort> is near. Mangletooth shall win; you will see. <snort>$B$BMy capture can still aid <snort> my people. The Razormane tribe is more powerful than the Bristlebacks!$B$BThe Horde looks to find out who leads the raids on their people. You <snort> shall aid Mangletooth in return for the information only I know. Mangletooth can help you! <snort> But you must help Mangletooth.	Du! $R! Kom herhen. <snort>$B$BTiden er knap, og min ende <snort> er nær. Smadretand vinder; du vil se det. <snort>$B$BMin tilfangetagelse kan stadig hjælpe <snort> mit folk. Ragermanke-stammen er stærkere end Børsteryggene!$B$BHorden vil finde ud af, hvem der står bag angrebene på deres folk. Du <snort> skal hjælpe Smadretand til gengæld for den information, kun jeg kender. Smadretand kan hjælpe dig! <snort> Men du må hjælpe Smadretand.	claude-haiku-5-5
 say	My hatred is strong <snort>, but the time is right to tell you a tale, $r.$B$BLong ago a battle took place between gods. Agamaggan, our great boar god, fell to the earth after being defeated in the War of the Ancients, his blood raining down and his bones torn asunder. <snort>$B$BGreat thorns reached up out of the earth where his blood touched the ground, and his skull adorns one of the caverns to the south.	Mit had er stærkt <snort>, men tiden er inde til at fortælle dig en historie, $r.$B$BLænge siden udkæmpedes en kamp mellem guder. Agamaggan, vores store vildsvin-gud, faldt til jorden, efter at være blevet besejret i De Uraldes Krig. Hans blod regnede ned, og hans knogler blev revet i stykker. <snort>$B$BStore torne voksede op af jorden der, hvor hans blod ramte den, og hans kranie pryder en af hulerne mod syd.	madsvcarlsen
 say	Heya mon.  Go talk to mah Master Gadrin right over there.  Take care of that Zalazane crazy for him and I fix ya right up!	Hejsa mon. Gå og tal med min herre Gadrin derovre. Tag dig af den skøre Zalazane for ham, så fikser jeg dig helt op!	claude-haiku-5-5
-say	Ya mon, I be Gadrin's assistant.  Dis here volunteer work be my way of gettin through Witch Doctor School.  Since you help him, I help ya for free.  Whatcha need fixin?	Ja mon, jeg er Gadrins assistent. Dette frivillige arbejde er min vej gennem Hekselægeskolen. Eftersom du hjælper ham, hjælper jeg dig gratis. Hvad har du brug for at få fikset?	claude-haiku-5-5
+say	Ya mon, I be Gadrin's assistant.  Dis here volunteer work be my way of gettin through Witch Doctor School.  Since you help him, I help ya for free.  Whatcha need fixin?	Ja mon, jeg er Gadrins assistent. Dette frivillige arbejde er min vej gennem Heksedoktorskolen. Eftersom du hjælper ham, hjælper jeg dig gratis. Hvad har du brug for at få fikset?	madsvcarlsen
 say	On the east side of Razor Hill, behind the barracks is where you will find Dhugru Gorelust.	Øst for Ragerhøj, bag kasernen, finder du Dhugru Blodlyst.	claude-haiku-5-5
 say	There's a Skinning Trainer in Orgrimmar.  To get there head north up the road out of Razor Hill.  Ask an Orgrimmar Grunt for directions when you arrive.	Der er en Pelsfangstlærer i Orgrimmar. For at komme derhen går du nord ad vejen ud fra Ragerhøj. Spørg en Orgrimmar Krigskarl om vejen, når du kommer frem.	madsvcarlsen
 say	Which trainer do you seek?	Hvilken lærer søger du?	claude-haiku-5-5
@@ -2606,7 +2606,7 @@ say	Ah, you're the one who found the letter. Thank you for the... news, I suppos
 say	Ah, you're the one who found the letter. Thank you for the... news, I suppose, about my former family. You're welcome to what food and drink I can offer.	Ah, det er dig, der fandt brevet. Tak for... nyheden, må jeg vel sige, om min tidligere familie. Du er velkommen til den mad og drikke, jeg kan tilbyde.	claude-haiku-5-5
 say	Ah.  Welcome $gsir:my lady;!	Ah. Velkommen, $gherre:min frue;!	claude-haiku-5-5
 say	Ah...the heroes. You are persistent, aren't you? Your ally here attempted to match his power against mine - and paid the price. Now he shall serve me...by slaughtering you. 	Ah... heltene. I er stædige, ikke sandt? Jeres allierede forsøgte at måle sin magt mod min - og betalte prisen. Nu skal han tjene mig... ved at slagte jer.	claude-haiku-5-5
-say	Ah...the wondrous sound of kodos.  I love the way they make the ground shake... inspect the beast for me.	Ah... lyden af kodoer. Jeg elsker, hvordan de får jorden til at ryste... undersøg bestien for mig.	claude-haiku-5-5
+say	Ah...the wondrous sound of kodos.  I love the way they make the ground shake... inspect the beast for me.	Ah... lyden af kodoer. Jeg elsker, hvordan de får jorden til at ryste... undersøg bæstet for mig.	madsvcarlsen
 say	Aha!  That's it!	Aha! Der var den!	claude-haiku-5-5
 say	Aha!  There it is.	Aha! Der er den.	claude-haiku-5-5
 say	Ahh the Glustewelt twins!	Ahh, Glustewelt-tvillingerne!	claude-haiku-5-5
@@ -2629,8 +2629,8 @@ say	Aku'mai demands more sacrifices, now you must die!	Aku'mai kræver flere ofr
 say	Aku'mai is dead! At last, I can leave this wretched place.	Aku'mai er død! Endelig kan jeg forlade dette elendige sted.	claude-haiku-5-5
 say	Aku'mai is sure to summon the old gods for us.  If only we can provide enough innocents to satisfy his hunger.	Aku'mai vil helt sikkert kalde de gamle guder frem for os. Hvis bare vi kan skaffe nok uskyldige til at stille hans sult.	claude-haiku-5-5
 say	Aku'mai needs more innocents to be satisfied.	Aku'mai har brug for flere uskyldige for at blive mæt.	claude-haiku-5-5
-say	Al'tabim, I have lost my Zandalar Demoniac's Mantle. Can you help?	Al'tabim, jeg har mistet min Zandalar-dæmonikerens kappe. Kan du hjælpe?	claude-haiku-5-5
-say	Al'tabim, I seem to have misplaced my Zandalar Illusionist's Mantle. Can you supply me with a replacement?	Al'tabim, jeg har vist forlagt min Zandalar-illusionistens kappe. Kan du skaffe mig en erstatning?	claude-haiku-5-5
+say	Al'tabim, I have lost my Zandalar Demoniac's Mantle. Can you help?	Al'tabim, jeg har mistet min Zandalar-dæmonikerens mantel. Kan du hjælpe?	madsvcarlsen
+say	Al'tabim, I seem to have misplaced my Zandalar Illusionist's Mantle. Can you supply me with a replacement?	Al'tabim, jeg har vist forlagt min Zandalar-illusionistens mantel. Kan du skaffe mig en erstatning?	madsvcarlsen
 say	Al'tabim, my Zandalar Confessor's Wraps have gone missing. Can you replace them?	Al'tabim, mine Zandalar-bekendervens svøb er forsvundet. Kan du erstatte dem?	claude-haiku-5-5
 say	Alanna Raveneye attributes part of her talent in enchanting to her communion with the spirits at the Oracle Glade.  You should be able to find her there now.	Alanna Ravnøje tilskriver en del af sit talent i fortryllelse sin samtale med ånderne ved Orakelets Lysning. Du burde kunne finde hende der nu.	claude-haiku-5-5
 say	Alanna spends most of her day at the Oracle Glade where she practices her profession.  Should you wish to learn the Enchanter's profession you will need to go there to find her.	Alanna tilbringer det meste af sin dag ved Orakelets Lysning, hvor hun øver sit håndværk. Hvis du vil lære fortryllerens håndværk, skal du derhen for at finde hende.	claude-haiku-5-5
@@ -3853,8 +3853,8 @@ say	Face the Might of Kalimdor!	Mød Kalimdors magt!	claude-haiku-5-5
 say	Faith... Some have lost it, others have found it. It cannot be destroyed and it cannot be created.$B$BOr perhaps you speak of the vestments of Faith? Armor worn by our priests and most devout warriors into battle against the Scourge during the last war.$B$BAye, much of it is lost... Stolen by the fiends of Naxxramas.	Troen... Nogle har mistet den, andre har fundet den. Den kan hverken ødelægges eller skabes.$B$BEller taler du måske om Troens messehagler? Rustninger båret af vores præster og de mest fromme krigere i kampen mod Svøbet i den sidste krig.$B$BJa, meget af den er tabt... stjålet af djævlene fra Naxxramas.	claude-haiku-5-5
 say	Falgran Hastil reporting, sir. I will find where the hoofprints lead and report back to you.	Falgran Hastil melder sig, herre. Jeg finder ud af, hvor hovaftrykkene fører hen, og melder tilbage til dig.	claude-haiku-5-5
 say	Fall!	Fald!	claude-haiku-5-5
-say	Falthir, I have lost my Zandalar Madcap's Mantle. Do you have a replacement?	Falthir, jeg har mistet min Zandalar-skøres kappe. Har du en erstatning?	claude-haiku-5-5
-say	Falthir, I have lost my Zandalar Predator's Mantle and need a replacement.	Falthir, jeg har mistet min Zandalar-rovdyrskappe og har brug for en erstatning.	claude-haiku-5-5
+say	Falthir, I have lost my Zandalar Madcap's Mantle. Do you have a replacement?	Falthir, jeg har mistet min Zandalar-skøres mantel. Har du en erstatning?	madsvcarlsen
+say	Falthir, I have lost my Zandalar Predator's Mantle and need a replacement.	Falthir, jeg har mistet min Zandalar-rovdyrsmantel og har brug for en erstatning.	madsvcarlsen
 say	Falthir, I need assistance in recovering a piece of my Madcap's Outfit.	Falthir, jeg har brug for hjælp til at genfinde et stykke af mit Skøre-antræk.	claude-haiku-5-5
 say	Falthir, I need assistance in replacing a piece of my Predator's Armor.	Falthir, jeg har brug for hjælp til at erstatte et stykke af min rovdyrsrustning.	claude-haiku-5-5
 say	Falthir, I no longer have my Zandalar Predator's Bracers. Can you provide a new pair?	Falthir, jeg har ikke længere mine Zandalar-rovdyrsarmbeskyttere. Kan du skaffe et nyt par?	claude-haiku-5-5
@@ -5137,7 +5137,7 @@ say	I have lost my Cloak of Unending Life. Are you able to replace it for me?	Je
 say	I have lost my Cloak of Veiled Shadows. Are you able to replace it for me?	Jeg har tabt min Kappe af Tilslørede Skygger. Kan du skaffe en ny til mig?	claude-haiku-5-5
 say	I have lost my Cloak of the Gathering Storm. Are you able to replace it for me?	Jeg har tabt min Den Samlende Stormens Kappe. Kan du skaffe en ny til mig?	claude-haiku-5-5
 say	I have lost my Cloak of the Unseen Path. Are you able to replace it for me?	Jeg har tabt min Den Usete Stis Kappe. Kan du skaffe en ny til mig?	claude-haiku-5-5
-say	I have lost my Confessor's Mantle and require a replacement, Al'tabim.	Jeg har tabt min Skriftefaderens Kappe og har brug for en erstatning, Al'tabim.	claude-haiku-5-5
+say	I have lost my Confessor's Mantle and require a replacement, Al'tabim.	Jeg har tabt min Skriftefaderens Mantel og har brug for en erstatning, Al'tabim.	madsvcarlsen
 say	I have lost my Dagger of Veiled Shadows. Are you able to replace it for me?	Jeg har tabt min Dolk af Tilslørede Skygger. Kan du skaffe en ny til mig?	claude-haiku-5-5
 say	I have lost my Drape of Unyielding Strength. Are you able to replace it for me?	Jeg har tabt min Den Ubøjelige Styrkes Drapé. Kan du skaffe en ny til mig?	claude-haiku-5-5
 say	I have lost my Drape of Vaulted Secrets. Are you able to replace it for me?	Jeg har tabt min Drapé af Forseglede Hemmeligheder. Kan du skaffe en ny til mig?	claude-haiku-5-5
@@ -9640,7 +9640,7 @@ say	We must be close, Commander. I can feel the elements stirring.	Vi må være 
 say	We must be vigilant to eradicate this plague!	Vi må være årvågne for at udrydde denne pest!	claude-haiku-5-5
 say	We must continue on now.	Vi må fortsætte nu.	claude-haiku-5-5
 say	We must eliminate the elves and their cowardly Alliance from Warsong Gulch. Go to the Hall of the Brave in the Valley of Honor and speak with Brakgul Deathbringer if you have what it takes to aid the Horde.	Vi må udrydde elverne og deres fejge Alliance fra Krigssangslugten. Gå til De Modiges Sal i Æresdalen og tal med Brakgul Dødbringer, hvis du har, hvad der skal til for at hjælpe Horden.	claude-haiku-5-5
-say	We must first craft a prison to confine the beast, if you wish to progress further.	Vi må først bygge et fængsel til at holde bestien, hvis du vil komme videre.	claude-haiku-5-5
+say	We must first craft a prison to confine the beast, if you wish to progress further.	Vi må først bygge et fængsel til at holde bæstet, hvis du vil komme videre.	madsvcarlsen
 say	We must focus if we are to spawn our dragonflight!	Vi må koncentrere os, hvis vi skal fremkalde vores Drageslægt!	claude-haiku-5-5
 say	We must focus our thoughts upon the Circle of Calling if the Forest Lord is to come! We must hurry! Concentrate your energies!	Vi må samle vores tanker om Kaldets Kreds, hvis Skovherren skal komme! Vi må skynde os! Koncentrer dine kræfter!	claude-haiku-5-5
 say	We must go and gather with the other Disciples. There is much work to be done before I can make another attempt to restore the Barrens. Farewell, brave souls!	Vi må gå og samle os med de andre Disciple. Der er meget arbejde, før jeg kan gøre endnu et forsøg på at genoprette Barlandet. Farvel, modige sjæle!	claude-haiku-5-5
@@ -9948,11 +9948,11 @@ say	What have you heard of the Shady Rest Inn?	Hvad har du hørt om Skyggefuld H
 say	What high-stress environments would cause the Earthen to destabilize?	Hvilke miljøer med stor belastning ville få de Jordiske til at blive ustabile?	claude-haiku-5-5
 say	What if we used three focuses in Tyrean pattern? That should solve it.	Hvad hvis vi brugte tre fokusser i Tyrean-mønstret? Det burde løse det.	claude-haiku-5-5
 say	What is Atiesh?\n	Hvad er Atiesh?\n	claude-haiku-5-5
-say	What is Cryptstalker armor?	Hvad er Kryptsnigjæger-rustning?	claude-haiku-5-5
+say	What is Cryptstalker armor?	Hvad er Gruftpirsker-rustning?	madsvcarlsen
 say	What is Dreadnaught armor?	Hvad er Dreadnaught-rustning?	claude-haiku-5-5
 say	What is E'ko?	Hvad er E'ko?	claude-haiku-5-5
 say	What is Juju?	Hvad er Juju?	claude-haiku-5-5
-say	What is Plagueheart armor?	Hvad er Pesthjerte-rustning?	claude-haiku-5-5
+say	What is Plagueheart armor?	Hvad er Pestehjerte-rustning?	madsvcarlsen
 say	What is Redemption armor?	Hvad er Forløsningsrustning?	claude-haiku-5-5
 say	What is a "resilient foundation of construction"?	Hvad er et "modstandsdygtigt konstruktionsfundament"?	claude-haiku-5-5
 say	What is a "subterranean being matrix"?	Hvad er en "underjordisk væsensmatrix"?	claude-haiku-5-5

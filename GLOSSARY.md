@@ -479,3 +479,12 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Deadwood (furbolgstamme) | Dødved | Dødved Landsby, Dødvedhulen, Dødved-furbolgerne |
 | Torntusk | Revtand | Urtids Revtand (Primal), Ældste Revtand (Elder) |
 | Barleybrew | Bygbryg | Rejold, Marleth, Malgin og Yorus Bygbryg |
+| Beast (væsen) | Bæst | intetkøn: Uglebæst, Primitivt Uglebæst, Saftbæst, Bæstet |
+| Witch Doctor | Heksedoktor | Heksedoktoren, heksedoktorer, Heksedoktorskolen |
+| Flayer, Hideskinner | Flåer, Skindflåer | navneord; flår er verbet |
+| Mantle (genstande) | Mantel | skulderdel: Satinmantel, Mantlen, mantler; Kappe er Cloak |
+| Sætgenstande (tier sets) | Xs Slot / Slot af X | "X Slot" er Xs Slot (Sjælesmedjens Støvler); "Slot of X" er Slot af X (Støvler af Heltemod); adjektiver bøjes (Dydigt Bælte); sæt der er sammensat i alle dele, forbliver det (Pestehjertebælte) |
+| Feralheart / Wildheart | Vildskabshjerte / Vildhjerte | Vildskabshjertets Støvler; Vildhjertestøvler |
+| Beastmaster's (sæt) | Bæstherskerens | |
+| PvP-rang i genstande | Mesterkæmperens, Blodgardistens, Legionærens, Løjtnantkommandantens, Marskallens, Feltmarskallens, Stormarskallens, Overkrigsherrens | Champion's, Blood Guard's, Legionnaire's, Lieutenant Commander's, Marshal's, Field Marshal's, Grand Marshal's, High Warlord's |
+| Band (genstande) | Ring | Don Julios Ring |

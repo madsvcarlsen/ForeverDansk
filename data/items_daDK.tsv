@@ -1745,22 +1745,22 @@
 4/3	Zandalar Augur's Hauberk	Zandalar-augurens Halsberg	claude-haiku-5-5
 4/3	Zandalar Augur's Belt	Zandalar-augurens Bælte	claude-haiku-5-5
 4/3	Zandalar Augur's Bracers	Zandalar-augurens Armskinner	claude-haiku-5-5
-4/3	Zandalar Predator's Mantle	Zandalar-rovdyrets Kappe	claude-haiku-5-5
+4/3	Zandalar Predator's Mantle	Zandalar-rovdyrets Mantel	madsvcarlsen
 4/3	Zandalar Predator's Belt	Zandalar-rovdyrets Bælte	claude-haiku-5-5
 4/3	Zandalar Predator's Bracers	Zandalar-rovdyrets Armskinner	claude-haiku-5-5
 4/2	Zandalar Madcap's Tunic	Zandalar-vildfangets Tunika	claude-haiku-5-5
-4/2	Zandalar Madcap's Mantle	Zandalar-vildfangets Kappe	claude-haiku-5-5
+4/2	Zandalar Madcap's Mantle	Zandalar-vildfangets Mantel	madsvcarlsen
 4/2	Zandalar Madcap's Bracers	Zandalar-vildfangets Armskinner	claude-haiku-5-5
 4/2	Zandalar Haruspex's Tunic	Zandalar-haruspex' Tunika	claude-haiku-5-5
 4/2	Zandalar Haruspex's Belt	Zandalar-haruspex' Bælte	claude-haiku-5-5
 4/2	Zandalar Haruspex's Bracers	Zandalar-haruspex' Armskinner	claude-haiku-5-5
-4/1	Zandalar Confessor's Mantle	Zandalar-skriftefaderens Kappe	claude-haiku-5-5
+4/1	Zandalar Confessor's Mantle	Zandalar-skriftefaderens Mantel	madsvcarlsen
 4/1	Zandalar Confessor's Bindings	Zandalar-skriftefaderens Bindinger	claude-haiku-5-5
 4/1	Zandalar Confessor's Wraps	Zandalar-skriftefaderens Håndbind	claude-haiku-5-5
-4/1	Zandalar Illusionist's Mantle	Zandalar-illusionistens Kappe	claude-haiku-5-5
+4/1	Zandalar Illusionist's Mantle	Zandalar-illusionistens Mantel	madsvcarlsen
 4/1	Zandalar Illusionist's Wraps	Zandalar-illusionistens Håndbind	claude-haiku-5-5
 4/1	Zandalar Demoniac's Wraps	Zandalar-besattes Håndbind	claude-haiku-5-5
-4/1	Zandalar Demoniac's Mantle	Zandalar-besattes Kappe	claude-haiku-5-5
+4/1	Zandalar Demoniac's Mantle	Zandalar-besattes Mantel	madsvcarlsen
 4/0	Zandalarian Hero Badge	Zandalarisk Heltemærke	claude-haiku-5-5
 4/0	Zandalarian Hero Medallion	Zandalarisk Heltemedaljon	claude-haiku-5-5
 4/0	Zandalarian Hero Charm	Zandalarisk Helteamulet	claude-haiku-5-5
@@ -1791,8 +1791,8 @@
 4/0	Might of Cenarius	Cenarius' Vælde	claude-haiku-5-5
 4/0	Wrath of Cenarius	Cenarius' Vrede	claude-haiku-5-5
 4/0	Defender of the Timbermaw	Forsvarer af Tømmergab	claude-haiku-5-5
-4/4	Boots of Heroism	Heltemodets Støvler	claude-haiku-5-5
-4/4	Breastplate of Heroism	Heltemodets Brystplade	claude-haiku-5-5
+4/4	Boots of Heroism	Støvler af Heltemod	madsvcarlsen
+4/4	Breastplate of Heroism	Brystplade af Heltemod	madsvcarlsen
 4/4	Gauntlets of Heroism	Panserhandsker af Heltemod	claude-haiku-5-5
 4/4	Helm of Heroism	Hjelm af Heltemod	claude-haiku-5-5
 4/2	Darkmantle Boots	Mørkets Støvler	claude-haiku-5-5
@@ -1807,26 +1807,26 @@
 4/1	Sorcerer's Crown	Troldmandens Krone	claude-haiku-5-5
 4/1	Sorcerer's Gloves	Troldmandens Handsker	claude-haiku-5-5
 4/1	Sorcerer's Robes	Troldmandens Rober	claude-haiku-5-5
-4/1	Deathmist Mask	Dødstågemaske	claude-haiku-5-5
-4/1	Deathmist Robe	Dødstågerobe	claude-haiku-5-5
-4/1	Deathmist Sandals	Dødstågesandaler	claude-haiku-5-5
-4/1	Deathmist Wraps	Dødstågesvøb	claude-haiku-5-5
+4/1	Deathmist Mask	Dødstågens Maske	madsvcarlsen
+4/1	Deathmist Robe	Dødstågens Robe	madsvcarlsen
+4/1	Deathmist Sandals	Dødstågens Sandaler	madsvcarlsen
+4/1	Deathmist Wraps	Dødstågens Svøb	madsvcarlsen
 4/1	Virtuous Crown	Dydig Krone	claude-haiku-5-5
 4/1	Virtuous Gloves	Dydige Handsker	claude-haiku-5-5
 4/1	Virtuous Robe	Dydig Robe	claude-haiku-5-5
 4/1	Virtuous Sandals	Dydige Sandaler	claude-haiku-5-5
-4/4	Soulforge Boots	Sjælesmedjestøvler	claude-haiku-5-5
-4/4	Soulforge Breastplate	Sjælesmedjebrystplade	claude-haiku-5-5
-4/4	Soulforge Gauntlets	Sjælesmedjepanserhandsker	claude-haiku-5-5
-4/4	Soulforge Helm	Sjælesmedjehjelm	claude-haiku-5-5
+4/4	Soulforge Boots	Sjælesmedjens Støvler	madsvcarlsen
+4/4	Soulforge Breastplate	Sjælesmedjens Brystplade	madsvcarlsen
+4/4	Soulforge Gauntlets	Sjælesmedjens Panserhandsker	madsvcarlsen
+4/4	Soulforge Helm	Sjælesmedjens Hjelm	madsvcarlsen
 4/3	Boots of The Five Thunders	Støvler af De Fem Tordener	claude-haiku-5-5
 4/3	Coif of The Five Thunders	Hætte af De Fem Tordener	claude-haiku-5-5
 4/3	Gauntlets of The Five Thunders	Panserhandsker af De Fem Tordener	claude-haiku-5-5
 4/3	Vest of The Five Thunders	Vest af De Fem Tordener	claude-haiku-5-5
-4/2	Feralheart Boots	Vildhjertestøvler	claude-haiku-5-5
-4/2	Feralheart Cowl	Vildhjertehætte	claude-haiku-5-5
-4/2	Feralheart Gloves	Vildhjertehandsker	claude-haiku-5-5
-4/2	Feralheart Vest	Vildhjertevest	claude-haiku-5-5
+4/2	Feralheart Boots	Vildskabshjertets Støvler	madsvcarlsen
+4/2	Feralheart Cowl	Vildskabshjertets Hætte	madsvcarlsen
+4/2	Feralheart Gloves	Vildskabshjertets Handsker	madsvcarlsen
+4/2	Feralheart Vest	Vildskabshjertets Vest	madsvcarlsen
 9/4	Plans: Titanic Leggings	Smedeplan: Titaniske Benklæder	claude-haiku-5-5
 9/4	Plans: Sageblade	Smedeplan: Visdomsklinge	claude-haiku-5-5
 9/4	Plans: Persuader	Smedeplan: Overtaler	claude-haiku-5-5
@@ -1859,25 +1859,25 @@
 9/1	Pattern: Rad-Resistant Scale Hood	Mønster: Strålingsresistent Skælhætte	claude-haiku-5-5
 9/4	Schematic: High-Yield Radiation Bomb	Tegning: Højydende Strålingsbombe	claude-haiku-5-5
 9/4	Schematic: Ez-Thro Radiation Bomb	Tegning: Ez-Thro Strålingsbombe	claude-haiku-5-5
-4/2	Feralheart Helm	Vildhjertehjelm	claude-haiku-5-5
-4/2	Feralheart Chest	Vildhjertebrystdel	claude-haiku-5-5
+4/2	Feralheart Helm	Vildskabshjertets Hjelm	madsvcarlsen
+4/2	Feralheart Chest	Vildskabshjertets Brystdel	madsvcarlsen
 4/2	Darkmantle Helm	Mørkets Hjelm	claude-haiku-5-5
 4/2	Darkmantle Chest	Mørkets Brystdel	claude-haiku-5-5
 4/4	Gloves of Heroism	Handsker af Heltemod	claude-haiku-5-5
 4/4	Chest of Heroism	Brystdel af Heltemod	claude-haiku-5-5
 4/3	Beastmaster's Helm	Bæstherskerens Hjelm	claude-haiku-5-5
 4/3	Beastmaster's Chest	Bæstherskerens Brystdel	claude-haiku-5-5
-4/1	Deathmist Helm	Dødstågehjelm	claude-haiku-5-5
-4/1	Deathmist Gloves	Dødstågehandsker	claude-haiku-5-5
-4/1	Deathmist Boots	Dødstågestøvler	claude-haiku-5-5
-4/1	Deathmist Chest	Dødstågebrystdel	claude-haiku-5-5
+4/1	Deathmist Helm	Dødstågens Hjelm	madsvcarlsen
+4/1	Deathmist Gloves	Dødstågens Handsker	madsvcarlsen
+4/1	Deathmist Boots	Dødstågens Støvler	madsvcarlsen
+4/1	Deathmist Chest	Dødstågens Brystdel	madsvcarlsen
 4/1	Sorcerer's Helm	Troldmandens Hjelm	claude-haiku-5-5
 4/1	Sorcerer's Chest	Troldmandens Brystdel	claude-haiku-5-5
 4/1	Virtuous Helm	Dydig Hjelm	claude-haiku-5-5
 4/1	Virtuous Boots	Dydige Støvler	claude-haiku-5-5
 4/1	Virtuous Chest	Dydig Brystdel	claude-haiku-5-5
-4/4	Soulforge Gloves	Sjælesmedjehandsker	claude-haiku-5-5
-4/4	Soulforge Chest	Sjælesmedjebrystdel	claude-haiku-5-5
+4/4	Soulforge Gloves	Sjælesmedjens Handsker	madsvcarlsen
+4/4	Soulforge Chest	Sjælesmedjens Brystdel	madsvcarlsen
 4/3	Helm of The Five Thunders	Hjelm af De Fem Tordener	claude-haiku-5-5
 4/3	Gloves of The Five Thunders	Handsker af De Fem Tordener	claude-haiku-5-5
 4/3	Chest of The Five Thunders	Brystdel af De Fem Tordener	claude-haiku-5-5
@@ -2229,14 +2229,14 @@
 4/4	Bracers of Heroism	Armskinne af Heltemod	claude-haiku-5-5
 4/4	Legplates of Heroism	Benplader af Heltemod	claude-haiku-5-5
 4/4	Spaulders of Heroism	Skulderstykker af Heltemod	claude-haiku-5-5
-4/2	Darkmantle Belt	Bælte af Mørke	claude-haiku-5-5
-4/2	Darkmantle Bracers	Armskinne af Mørke	claude-haiku-5-5
-4/2	Darkmantle Pants	Bukser af Mørke	claude-haiku-5-5
-4/2	Darkmantle Spaulders	Skulderstykker af Mørke	claude-haiku-5-5
-4/3	Beastmaster's Belt	Bæstemesterens Bælte	claude-haiku-5-5
-4/3	Beastmaster's Bindings	Bæstemesterens Armbind	claude-haiku-5-5
-4/3	Beastmaster's Mantle	Bæstemesterens Mantel	claude-haiku-5-5
-4/3	Beastmaster's Pants	Bæstemesterens Bukser	claude-haiku-5-5
+4/2	Darkmantle Belt	Mørkets Bælte	madsvcarlsen
+4/2	Darkmantle Bracers	Mørkets Armskinne	madsvcarlsen
+4/2	Darkmantle Pants	Mørkets Bukser	madsvcarlsen
+4/2	Darkmantle Spaulders	Mørkets Skulderstykker	madsvcarlsen
+4/3	Beastmaster's Belt	Bæstherskerens Bælte	madsvcarlsen
+4/3	Beastmaster's Bindings	Bæstherskerens Armbind	madsvcarlsen
+4/3	Beastmaster's Mantle	Bæstherskerens Mantel	madsvcarlsen
+4/3	Beastmaster's Pants	Bæstherskerens Bukser	madsvcarlsen
 4/1	Sorcerer's Belt	Troldmandens Bælte	claude-haiku-5-5
 4/1	Sorcerer's Bindings	Troldmandens Armbind	claude-haiku-5-5
 4/1	Sorcerer's Leggings	Troldmandens Benklæder	claude-haiku-5-5
@@ -2245,22 +2245,22 @@
 4/1	Deathmist Bracers	Dødstågens Armskinne	claude-haiku-5-5
 4/1	Deathmist Leggings	Dødstågens Benklæder	claude-haiku-5-5
 4/1	Deathmist Mantle	Dødstågens Mantel	claude-haiku-5-5
-4/1	Virtuous Belt	Den Dydiges Bælte	claude-haiku-5-5
-4/1	Virtuous Bracers	Den Dydiges Armskinne	claude-haiku-5-5
-4/1	Virtuous Mantle	Den Dydiges Mantel	claude-haiku-5-5
-4/1	Virtuous Skirt	Den Dydiges Nederdel	claude-haiku-5-5
+4/1	Virtuous Belt	Dydigt Bælte	madsvcarlsen
+4/1	Virtuous Bracers	Dydig Armskinne	madsvcarlsen
+4/1	Virtuous Mantle	Dydig Mantel	madsvcarlsen
+4/1	Virtuous Skirt	Dydig Nederdel	madsvcarlsen
 4/4	Soulforge Belt	Sjælesmedjens Bælte	claude-haiku-5-5
 4/4	Soulforge Bracers	Sjælesmedjens Armskinne	claude-haiku-5-5
 4/4	Soulforge Legplates	Sjælesmedjens Benplader	claude-haiku-5-5
 4/4	Soulforge Spaulders	Sjælesmedjens Skulderstykker	claude-haiku-5-5
-4/3	Bindings of The Five Thunders	De Fem Tordeners Armbind	claude-haiku-5-5
-4/3	Cord of The Five Thunders	De Fem Tordeners Snorebælte	madsvcarlsen
-4/3	Kilt of The Five Thunders	De Fem Tordeners Kilt	claude-haiku-5-5
-4/3	Pauldrons of The Five Thunders	De Fem Tordeners Skulderstykker	claude-haiku-5-5
-4/2	Feralheart Belt	Vildhjertets Bælte	claude-haiku-5-5
-4/2	Feralheart Bracers	Vildhjertets Armskinne	claude-haiku-5-5
-4/2	Feralheart Kilt	Vildhjertets Kilt	claude-haiku-5-5
-4/2	Feralheart Spaulders	Vildhjertets Skulderstykker	claude-haiku-5-5
+4/3	Bindings of The Five Thunders	Armbind af De Fem Tordener	madsvcarlsen
+4/3	Cord of The Five Thunders	Snorebælte af De Fem Tordener	madsvcarlsen
+4/3	Kilt of The Five Thunders	Kilt af De Fem Tordener	madsvcarlsen
+4/3	Pauldrons of The Five Thunders	Skulderstykker af De Fem Tordener	madsvcarlsen
+4/2	Feralheart Belt	Vildskabshjertets Bælte	madsvcarlsen
+4/2	Feralheart Bracers	Vildskabshjertets Armskinne	madsvcarlsen
+4/2	Feralheart Kilt	Vildskabshjertets Kilt	madsvcarlsen
+4/2	Feralheart Spaulders	Vildskabshjertets Skulderstykker	madsvcarlsen
 4/0	Beads of Ogre Mojo	Perler af Ogermojo	madsvcarlsen
 4/0	Beads of Ogre Might	Perler af Ogervælde	madsvcarlsen
 9/4	Plans: Black Grasp of the Destroyer	Smedeplan: Ødelæggerens Sorte Greb	claude-haiku-5-5
@@ -2333,26 +2333,26 @@
 4/0	Personal Spellbook	Personlig Trolddomsbog	claude-haiku-5-5
 2/5	Whisper	Hvisken	claude-haiku-5-5
 12/0	Mannoroc Orb	Mannoroc-kugle	claude-haiku-5-5
-4/2	Feralheart Wrists	Håndledsstykker af Vildhjerte	claude-haiku-5-5
-4/2	Feralheart Waist	Taljestykke af Vildhjerte	claude-haiku-5-5
-4/2	Feralheart Shoulders	Skulderstykker af Vildhjerte	claude-haiku-5-5
-4/2	Feralheart Legs	Benstykker af Vildhjerte	claude-haiku-5-5
-4/2	Darkmantle Wrists	Håndledsstykker af Mørkekappe	claude-haiku-5-5
-4/2	Darkmantle Waist	Taljestykke af Mørkekappe	claude-haiku-5-5
-4/2	Darkmantle Shoulders	Skulderstykker af Mørkekappe	claude-haiku-5-5
-4/2	Darkmantle Legs	Benstykker af Mørkekappe	claude-haiku-5-5
+4/2	Feralheart Wrists	Vildskabshjertets Håndledsstykker	madsvcarlsen
+4/2	Feralheart Waist	Vildskabshjertets Taljestykke	madsvcarlsen
+4/2	Feralheart Shoulders	Vildskabshjertets Skulderstykker	madsvcarlsen
+4/2	Feralheart Legs	Vildskabshjertets Benstykker	madsvcarlsen
+4/2	Darkmantle Wrists	Mørkets Håndledsstykker	madsvcarlsen
+4/2	Darkmantle Waist	Mørkets Taljestykke	madsvcarlsen
+4/2	Darkmantle Shoulders	Mørkets Skulderstykker	madsvcarlsen
+4/2	Darkmantle Legs	Mørkets Benstykker	madsvcarlsen
 4/4	Wrists of Heroism	Håndledsstykker af Heltemod	claude-haiku-5-5
 4/4	Waist of Heroism	Taljestykke af Heltemod	claude-haiku-5-5
 4/4	Shoulders of Heroism	Skulderstykker af Heltemod	claude-haiku-5-5
 4/4	Legs of Heroism	Benstykker af Heltemod	claude-haiku-5-5
-4/3	Beastmaster's Wrists	Bæstmesterens Håndledsstykker	claude-haiku-5-5
-4/3	Beastmaster's Waist	Bæstmesterens Taljestykke	claude-haiku-5-5
-4/3	Beastmaster's Shoulders	Bæstmesterens Skulderstykker	claude-haiku-5-5
-4/3	Beastmaster's Legs	Bæstmesterens Benstykker	claude-haiku-5-5
-4/1	Deathmist Wrists	Håndledsstykker af Dødståge	claude-haiku-5-5
-4/1	Deathmist Waist	Taljestykke af Dødståge	claude-haiku-5-5
-4/1	Deathmist Shoulders	Skulderstykker af Dødståge	claude-haiku-5-5
-4/1	Deathmist Legs	Benstykker af Dødståge	claude-haiku-5-5
+4/3	Beastmaster's Wrists	Bæstherskerens Håndledsstykker	madsvcarlsen
+4/3	Beastmaster's Waist	Bæstherskerens Taljestykke	madsvcarlsen
+4/3	Beastmaster's Shoulders	Bæstherskerens Skulderstykker	madsvcarlsen
+4/3	Beastmaster's Legs	Bæstherskerens Benstykker	madsvcarlsen
+4/1	Deathmist Wrists	Dødstågens Håndledsstykker	madsvcarlsen
+4/1	Deathmist Waist	Dødstågens Taljestykke	madsvcarlsen
+4/1	Deathmist Shoulders	Dødstågens Skulderstykker	madsvcarlsen
+4/1	Deathmist Legs	Dødstågens Benstykker	madsvcarlsen
 4/1	Sorcerer's Wrists	Troldmandens Håndledsstykker	claude-haiku-5-5
 4/1	Sorcerer's Waist	Troldmandens Taljestykke	claude-haiku-5-5
 4/1	Sorcerer's Shoulders	Troldmandens Skulderstykker	claude-haiku-5-5
@@ -2361,10 +2361,10 @@
 4/1	Virtuous Waist	Dydigt Taljestykke	claude-haiku-5-5
 4/1	Virtuous Shoulders	Dydige Skulderstykker	claude-haiku-5-5
 4/1	Virtuous Legs	Dydige Benstykker	claude-haiku-5-5
-4/4	Soulforge Wrists	Håndledsstykker af Sjælesmedje	claude-haiku-5-5
-4/4	Soulforge Waist	Taljestykke af Sjælesmedje	claude-haiku-5-5
-4/4	Soulforge Shoulders	Skulderstykker af Sjælesmedje	claude-haiku-5-5
-4/4	Soulforge Legs	Benstykker af Sjælesmedje	claude-haiku-5-5
+4/4	Soulforge Wrists	Sjælesmedjens Håndledsstykker	madsvcarlsen
+4/4	Soulforge Waist	Sjælesmedjens Taljestykke	madsvcarlsen
+4/4	Soulforge Shoulders	Sjælesmedjens Skulderstykker	madsvcarlsen
+4/4	Soulforge Legs	Sjælesmedjens Benstykker	madsvcarlsen
 4/3	Wrists of The Five Thunders	Håndledsstykker af De Fem Tordener	claude-haiku-5-5
 4/3	Waist of The Five Thunders	Taljestykke af De Fem Tordener	claude-haiku-5-5
 4/3	Shoulders of The Five Thunders	Skulderstykker af De Fem Tordener	claude-haiku-5-5
@@ -3045,7 +3045,7 @@
 2/5	Stonewood Hammer	Stentræshammer	claude-haiku-5-5
 2/2	Orcish Battle Bow	Orcisk Kampbue	claude-haiku-5-5
 4/0	Bounty Hunter's Ring	Dusørjægerens Ring	claude-haiku-5-5
-4/2	Beastmaster's Girdle	Bæstmesterens Bælte	claude-haiku-5-5
+4/2	Beastmaster's Girdle	Bæstherskerens Bælte	madsvcarlsen
 2/19	Branding Rod	Brandmærkestav	claude-haiku-5-5
 4/6	Ward of the Vale	Dalens Skjold	claude-haiku-5-5
 4/1	Banshee Armor	Klagekvinde-rustning	madsvcarlsen
@@ -3717,7 +3717,7 @@
 9/1	Pattern: Frostsaber Tunic	Mønster: Frostsabeltunika	claude-haiku-5-5
 2/7	Beaststalker Blade	Bæstjægerklinge	claude-haiku-5-5
 2/15	Beasthunter Dagger	Bæstjægerdolk	claude-haiku-5-5
-4/1	Crystal Breeze Mantle	Krystalbrisekappe	claude-haiku-5-5
+4/1	Crystal Breeze Mantle	Krystalbrisemantel	madsvcarlsen
 4/2	Fernpulse Jerkin	Farnpulsvams	claude-haiku-5-5
 4/3	Willow Band Hauberk	Pilebåndshalsbrynje	claude-haiku-5-5
 4/1	Deep River Cloak	Deep River-Kappe	claude-haiku-5-5
@@ -4047,14 +4047,14 @@
 15/0	Spell Notes: ILMEGAI SARRBES	Trolddomsnoter: ILMEGAI SARRBES	claude-haiku-5-5
 15/0	Spell Notes: TERWEM DINI	Trolddomsnoter: TERWEM DINI	claude-haiku-5-5
 9/6	Recipe: Elixir of Coalesced Regret	Opskrift: Eliksir med Sammensmeltet Fortrydelse	claude-haiku-5-5
-9/4	Plans: Mantle of the Second War	Smedeplan: Kappe fra Den Anden Krig	claude-haiku-5-5
+9/4	Plans: Mantle of the Second War	Smedeplan: Mantel fra Den Anden Krig	madsvcarlsen
 9/2	Pattern: Phoenix Bindings	Mønster: Føniksforbindinger	claude-haiku-5-5
 0/8	Rune of Expose Weakness	Svaghedsafsløringsrune	claude-haiku-5-5
 15/0	Handful of Shifting Scales	Håndfuld Skiftende Skæl	claude-haiku-5-5
 15/0	Grime-Encrusted Salvage	Snavsindkrustet Bjærgningsgods	claude-haiku-5-5
 15/0	Partial Spell Notes	Ufuldstændige Trolddomsnoter	claude-haiku-5-5
 9/2	Pattern: Invoker's Cord	Mønster: Påkalderens Snorebælte	madsvcarlsen
-9/2	Pattern: Invoker's Mantle	Mønster: Påkalderens Kappe	claude-haiku-5-5
+9/2	Pattern: Invoker's Mantle	Mønster: Påkalderens Mantel	madsvcarlsen
 12/0	Broken Hammer	Ødelagt Hammer	claude-haiku-5-5
 0/8	Student Fodder	Studenterblanding	claude-haiku-5-5
 12/0	Spent Voidcore	Opbrugt Tomrumskerne	claude-haiku-5-5
@@ -6856,7 +6856,7 @@
 12/0	Bijou's Reconnaissance Report	Bijous Rekognosceringsrapport	claude-haiku-5-5
 12/0	Glyphed Oaken Branch	Glyferet Egegren	claude-haiku-5-5
 12/0	Crossroads' Supply Crates	Crossroads' Forsyningskasser	madsvcarlsen
-12/0	Glowing Hunk of the Beast's Flesh	Lysende Stykke af Bestiens Kød	claude-haiku-5-5
+12/0	Glowing Hunk of the Beast's Flesh	Lysende Stykke af Bæstets Kød	madsvcarlsen
 0/8	Warosh's Mojo	Waroshs Mojo	claude-haiku-5-5
 12/0	Good Luck Half-Charm	Halv Lykkebringer	claude-haiku-5-5
 12/0	Good Luck Other-Half-Charm	Anden Halv Lykkebringer	claude-haiku-5-5
@@ -7262,7 +7262,7 @@
 12/0	Murgut's Totem	Murguts Totem	claude-haiku-5-5
 12/0	Triage Bandage	Triagebandage	claude-haiku-5-5
 12/0	Ambassador Malcin's Head	Ambassadør Malcins Hoved	claude-haiku-5-5
-9/2	Pattern: Flarecore Mantle	Mønster: Glødkerne-kappe	madsvcarlsen
+9/2	Pattern: Flarecore Mantle	Mønster: Glødkerne-mantel	madsvcarlsen
 9/2	Pattern: Flarecore Gloves	Mønster: Glødkerne-handsker	madsvcarlsen
 9/1	Pattern: Corehound Boots	Mønster: Kernehundestøvler	claude-haiku-5-5
 9/1	Pattern: Molten Helm	Mønster: Glødende Hjelm	claude-haiku-5-5
@@ -8004,7 +8004,7 @@
 15/0	Burning Blossom	Brændende Blomst	claude-haiku-5-5
 15/0	Prismatic Shell	Prismatisk Skal	claude-haiku-5-5
 4/1	Crown of the Fire Festival	Ildfestens Krone	claude-haiku-5-5
-4/1	Mantle of the Fire Festival	Ildfestens Kappe	claude-haiku-5-5
+4/1	Mantle of the Fire Festival	Ildfestens Mantel	madsvcarlsen
 12/0	Head of Instructor Razuvious	Instruktør Razuvious' Hoved	claude-haiku-5-5
 15/0	White Tiger Cub	Hvid Tigerunge	claude-haiku-5-5
 15/0	Hippogryph Hatchling	Hippogrifklækling	madsvcarlsen
@@ -8358,7 +8358,7 @@
 4/1	Farmer's Field Boots	Bondens Markstøvler	claude-haiku-5-5
 4/2	Wind-Worn Boots	Vindslidte Støvler	claude-haiku-5-5
 12/0	Parcel of Mail	Postpakke	claude-haiku-5-5
-4/3	Highlander's Chain Vest	Højlænderens Brynjevest	madsvcarlsen
+4/3	Highlander's Chain Vest	Højlænders Brynjevest	madsvcarlsen
 4/2	Prideclaw Hide Armor	Stoltklo-Hudrustning	claude-haiku-5-5
 12/0	Windsong Crawler Meat	Windsong-Kravlerkød	claude-haiku-5-5
 12/0	Vulgara's Head	Vulgaras Hoved	claude-haiku-5-5
@@ -10018,11 +10018,11 @@
 9/2	Pattern: Earthenweave Cord	Mønster: Jordvævet Snorebælte	madsvcarlsen
 9/2	Pattern: Runecloth Reagent Bag	Mønster: Runestofreagenstaske	claude-haiku-5-5
 9/2	Pattern: Earthenweave Boots	Mønster: Irdenvævede Støvler	claude-haiku-5-5
-9/2	Pattern: Earthenweave Mantle	Mønster: Irdenvævet Kappe	claude-haiku-5-5
+9/2	Pattern: Earthenweave Mantle	Mønster: Irdenvævet Mantel	madsvcarlsen
 9/2	Pattern: Earthenweave Vest	Mønster: Irdenvævet Vest	claude-haiku-5-5
 9/2	Pattern: Runecloth Cuffs	Mønster: Runestofmanchetter	claude-haiku-5-5
 9/2	Pattern: Earthenweave Leggings	Mønster: Irdenvævede Benklæder	claude-haiku-5-5
-9/2	Pattern: Ghostweave Mantle	Mønster: Spøgelsesvævet Kappe	claude-haiku-5-5
+9/2	Pattern: Ghostweave Mantle	Mønster: Spøgelsesvævet Mantel	madsvcarlsen
 9/2	Pattern: Ghostweave Boots	Mønster: Spøgelsesvævede Støvler	claude-haiku-5-5
 9/2	Pattern: Earthenweave Cuffs	Mønster: Irdenvævede Manchetter	claude-haiku-5-5
 9/2	Pattern: Mooncloth Reagent Bag	Mønster: Månestofreagenstaske	claude-haiku-5-5
@@ -12113,7 +12113,7 @@
 9/0	Grimoire of Burning Spirit II	Grimoire: Brændende Ånd II	claude-haiku-5-5
 9/0	Tablet of Ensnaring Totem	Skrifttavle: Snærende Totem	claude-haiku-5-5
 9/0	Codex of Heal	Kodeks: Helbredelse	claude-haiku-5-5
-4/1	Seer's Mantle	Skuerens Kappe	claude-haiku-5-5
+4/1	Seer's Mantle	Skuerens Mantel	madsvcarlsen
 4/2	Inscribed Leather Spaulders	Indgraverede Læderskulderstykker	claude-haiku-5-5
 2/15	Razormane Backstabber	Ragermanke-rygstikker	claude-haiku-5-5
 2/19	Gloom Wand	Dyster Tryllestav	claude-haiku-5-5
@@ -12125,7 +12125,7 @@
 9/0	Grimoire of Corruption II	Grimoire: Fordærvelse II	claude-haiku-5-5
 4/3	Raider's Shoulderpads	Plyndrerens Skulderstykker	claude-haiku-5-5
 4/1	Aboriginal Shoulder Pads	Oprindelige Skulderstykker	claude-haiku-5-5
-4/2	Lupine Mantle	Ulvekappe	claude-haiku-5-5
+4/2	Lupine Mantle	Ulvemantel	madsvcarlsen
 4/3	Bloodspattered Shoulder Pads	Blodplettede Skulderstykker	claude-haiku-5-5
 2/18	Fine Light Crossbow	Fin Let Armbrøst	claude-haiku-5-5
 9/0	Grimoire of Sacrifice (Rank 1)	Grimoire: Offer (Rang 1)	claude-haiku-5-5
@@ -12747,7 +12747,7 @@
 0/8	Warsong Gulch Field Ration	Feltration fra Krigssangslugten	madsvcarlsen
 0/8	Arathi Basin Field Ration	Feltration fra Arathibækkenet	madsvcarlsen
 0/8	Defiler's Field Ration	Besmitterens Feltration	claude-haiku-5-5
-0/8	Highlander's Field Ration	Højlænderens Feltration	claude-haiku-5-5
+0/8	Highlander's Field Ration	Højlænders Feltration	madsvcarlsen
 12/0	Flayed Demon Skin	Flået Dæmonhud	claude-haiku-5-5
 0/8	Darkspear Islands Field Ration	Feltration fra Mørkspydsøerne	claude-haiku-5-5
 0/8	Scroll of Rebuke Elemental	Skriftrulle med Irettesættelse: Elementar	claude-haiku-5-5
@@ -14286,7 +14286,7 @@
 4/2	Blue Suede Shoulders	Blå Suedeskulderstykker	claude-haiku-5-5
 4/3	Supple Scorpid Helm	Smidig Skorpidhjelm	claude-haiku-5-5
 4/3	Charged Scorpid Vest	Ladet Skorpidvest	claude-haiku-5-5
-4/1	Earthenweave Mantle	Jordvævet Kappe	claude-haiku-5-5
+4/1	Earthenweave Mantle	Jordvævet Mantel	madsvcarlsen
 4/1	Runecloth Cuffs	Runestofmanchetter	claude-haiku-5-5
 4/0	Flame Seared Signet	Flammeforsvedet Signet	claude-haiku-5-5
 2/16	Satchel of Dark Iron Bombs	Ransel med Mørkjernsbomber	claude-haiku-5-5
@@ -14455,9 +14455,9 @@
 4/0	Tome of Fiery Arcana	Ildfulde Arkanas Foliant	claude-haiku-5-5
 4/0	Lei of the Lifegiver	Livgiverens Lei	claude-haiku-5-5
 4/0	Therazane's Touch	Therazanes Berøring	claude-haiku-5-5
-2/5	The Unstoppable Force	Don Julios Bånd	claude-haiku-5-5
-2/15	The Lobotomizer	Den Ustoppelige Kraft	claude-haiku-5-5
-4/0	Don Julio's Band	Lobotomisatoren	claude-haiku-5-5
+2/5	The Unstoppable Force	Den Ustoppelige Kraft	madsvcarlsen
+2/15	The Lobotomizer	Sindsknuseren	madsvcarlsen
+4/0	Don Julio's Band	Don Julios Ring	madsvcarlsen
 2/10	Ironbark Staff	Jernbarkstav	claude-haiku-5-5
 2/15	Sageclaw	Vismandsklo	claude-haiku-5-5
 2/15	Mindfang	Sindsfanger	claude-haiku-5-5
@@ -14467,9 +14467,9 @@
 2/13	Blood Talon	Blodklo	claude-haiku-5-5
 2/6	Darkspear	Mørkspyd	claude-haiku-5-5
 4/1	Mooncloth Vest	Månestofvest	claude-haiku-5-5
-4/3	Black Dragonscale Shoulders	Skulderstykker af Sort Drageskæl	claude-haiku-5-5
+4/3	Black Dragonscale Shoulders	Sorte Drageskælsskulderstykker	madsvcarlsen
 4/2	Living Breastplate	Levende Brystplade	claude-haiku-5-5
-4/2	Devilsaur Leggings	Djævelsaurbenklæder	claude-haiku-5-5
+4/2	Devilsaur Leggings	Djævlesaurusbenklæder	madsvcarlsen
 4/1	Onyxia Scale Cloak	Onyxias Skælkappe	claude-haiku-5-5
 4/1	Knight-Captain's Silk Sash	Ridderkaptajnens Silkeskærf	claude-haiku-5-5
 4/1	Knight-Captain's Silk Cuffs	Ridderkaptajnens Silkemanchetter	claude-haiku-5-5
@@ -14841,7 +14841,7 @@
 4/4	Lionheart Helm	Løvehjertehjelm	claude-haiku-5-5
 4/1	Flarecore Mantle	Flammekernemantel	claude-haiku-5-5
 4/3	Black Dragonscale Boots	Sorte Drageskælsstøvler	claude-haiku-5-5
-4/4	Champion's Legplates	Mesterkæmpens Benplader	claude-haiku-5-5
+4/4	Champion's Legplates	Mesterkæmperens Benplader	madsvcarlsen
 4/4	Stalwart Helm	Ufortrøden Hjelm	claude-haiku-5-5
 4/4	Martyr's Legplates	Martyrens Benplader	claude-haiku-5-5
 4/4	Breastplate of Salvation	Frelsens Brystplade	claude-haiku-5-5
@@ -14922,7 +14922,7 @@
 4/4	Enchanted Thorium Helm	Fortryllet Thoriumhjelm	claude-haiku-5-5
 2/4	Masterwork Stormhammer	Mesterlig Stormhammer	claude-haiku-5-5
 4/1	Mooncloth Circlet	Månestofpandebånd	claude-haiku-5-5
-4/3	Black Dragonscale Leggings	Sorte Drageskælbenklæder	claude-haiku-5-5
+4/3	Black Dragonscale Leggings	Sorte Drageskælsbenklæder	madsvcarlsen
 4/1	Felcloth Gloves	Fælstofhandsker	claude-haiku-5-5
 4/1	Inferno Gloves	Infernohandsker	claude-haiku-5-5
 4/1	Mooncloth Gloves	Månestofhandsker	claude-haiku-5-5
@@ -15004,38 +15004,38 @@
 4/1	Blood Guard's Silk Footwraps	Blodgardistens Silkefodbind	claude-haiku-5-5
 4/1	First Sergeant's Silk Cuffs	Førstesergentens Silkemanchetter	claude-haiku-5-5
 4/1	Blood Guard's Silk Gloves	Blodgardistens Silkehandsker	claude-haiku-5-5
-4/1	Champion's Silk Hood	Champions Silkehætte	claude-haiku-5-5
+4/1	Champion's Silk Hood	Mesterkæmperens Silkehætte	madsvcarlsen
 4/1	Legionnaire's Silk Pants	Legionærens Silkebukser	claude-haiku-5-5
 4/1	Legionnaire's Silk Robes	Legionærens Silkekåber	claude-haiku-5-5
-4/1	Champion's Silk Shoulderpads	Mesterens Silkeskulderbeskyttere	claude-haiku-5-5
+4/1	Champion's Silk Shoulderpads	Mesterkæmperens Silkeskulderbeskyttere	madsvcarlsen
 4/2	Blood Guard's Dragonhide Boots	Blodgardistens Drageskindsstøvler	claude-haiku-5-5
 4/2	Blood Guard's Dragonhide Gauntlets	Blodgardistens Drageskindspanserhandsker	claude-haiku-5-5
 4/2	First Sergeant's Leather Armguards	Førstesergentens Læderarmbeskyttere	claude-haiku-5-5
 4/2	Blood Guard's Leather Treads	Blodgardistens Læderstøvler	claude-haiku-5-5
 4/2	Blood Guard's Leather Vices	Blodgardistens Læderklemmer	claude-haiku-5-5
-4/2	Champion's Dragonhide Spaulders	Mesterens Drageskindsskulderstykker	claude-haiku-5-5
+4/2	Champion's Dragonhide Spaulders	Mesterkæmperens Drageskindsskulderstykker	madsvcarlsen
 4/2	Legionnaire's Dragonhide Trousers	Legionærens Drageskindsbukser	claude-haiku-5-5
-4/2	Champion's Dragonhide Helm	Mesterens Drageskindshjelm	claude-haiku-5-5
+4/2	Champion's Dragonhide Helm	Mesterkæmperens Drageskindshjelm	madsvcarlsen
 4/2	Legionnaire's Dragonhide Breastplate	Legionærens Drageskindsbrystplade	claude-haiku-5-5
 4/2	Legionnaire's Leather Hauberk	Legionærens Læderbrynje	claude-haiku-5-5
-4/2	Champion's Leather Headguard	Mesterens Læderhovedbeskytter	claude-haiku-5-5
-4/2	Champion's Leather Mantle	Mesterens Læderkappe	claude-haiku-5-5
+4/2	Champion's Leather Headguard	Mesterkæmperens Læderhovedbeskytter	madsvcarlsen
+4/2	Champion's Leather Mantle	Mesterkæmperens Lædermantel	madsvcarlsen
 4/2	Legionnaire's Leather Leggings	Legionærens Læderbenklæder	claude-haiku-5-5
 4/4	Blood Guard's Plate Boots	Blodgardistens Pladestøvler	claude-haiku-5-5
 4/4	Blood Guard's Plate Gloves	Blodgardistens Pladehandsker	claude-haiku-5-5
 4/4	Legionnaire's Plate Armor	Legionærens Pladerustning	claude-haiku-5-5
-4/4	Champion's Plate Headguard	Mesterens Pladehovedbeskytter	claude-haiku-5-5
+4/4	Champion's Plate Headguard	Mesterkæmperens Pladehovedbeskytter	madsvcarlsen
 4/4	Legionnaire's Plate Legguards	Legionærens Pladebenskinner	claude-haiku-5-5
-4/4	Champion's Plate Pauldrons	Mesterens Pladeskulderstykker	claude-haiku-5-5
+4/4	Champion's Plate Pauldrons	Mesterkæmperens Pladeskulderstykker	madsvcarlsen
 4/3	Blood Guard's Mail Walkers	Blodgardistens Brynjestøvler	madsvcarlsen
 4/3	Blood Guard's Mail Grips	Blodgardistens Brynjehåndbeskyttere	madsvcarlsen
-4/3	Champion's Mail Helm	Mesterens Brynjehjelm	madsvcarlsen
+4/3	Champion's Mail Helm	Mesterkæmperens Brynjehjelm	madsvcarlsen
 4/3	Legionnaire's Mail Chestpiece	Legionærens Brynjebrystdel	madsvcarlsen
 4/3	Legionnaire's Mail Leggings	Legionærens Brynjebenklæder	madsvcarlsen
-4/3	Champion's Mail Shoulders	Mesterens Brynjeskulderstykker	madsvcarlsen
+4/3	Champion's Mail Shoulders	Mesterkæmperens Brynjeskulderstykker	madsvcarlsen
 4/3	Legionnaire's Chain Breastplate	Legionærens Brynjebrystplade	madsvcarlsen
 4/3	Legionnaire's Chain Leggings	Legionærens Brynjebenklæder	madsvcarlsen
-4/3	Champion's Chain Pauldrons	Mesterens Brynjeskulderstykker	madsvcarlsen
+4/3	Champion's Chain Pauldrons	Mesterkæmperens Brynjeskulderstykker	madsvcarlsen
 4/3	Blood Guard's Chain Gauntlets	Blodgardistens Brynjepanserhandsker	madsvcarlsen
 4/3	Blood Guard's Chain Boots	Blodgardistens Brynjestøvler	madsvcarlsen
 4/3	First Sergeant's Mail Wristguards	Førstesergentens Brynjehåndledsbeskyttere	madsvcarlsen
@@ -15044,11 +15044,11 @@
 4/1	Lieutenant Commander's Headguard	Løjtnantkommandantens Hovedbeskytter	claude-haiku-5-5
 4/1	Knight-Captain's Dreadweave Leggings	Ridderkaptajnens Rædselsvævede Benklæder	claude-haiku-5-5
 4/1	Knight-Captain's Dreadweave Robe	Ridderkaptajnens Rædselsvævede Kåbe	claude-haiku-5-5
-4/1	Lieutenant Commander's Dreadweave Mantle	Løjtnantkommandantens Rædselsvævede Kappe	claude-haiku-5-5
-4/1	Champion's Dreadweave Hood	Mesterens Rædselsvævede Hætte	claude-haiku-5-5
+4/1	Lieutenant Commander's Dreadweave Mantle	Løjtnantkommandantens Rædselsvævede Mantel	madsvcarlsen
+4/1	Champion's Dreadweave Hood	Mesterkæmperens Rædselsvævede Hætte	madsvcarlsen
 4/1	Legionnaire's Dreadweave Leggings	Legionærens Rædselsvævede Benklæder	claude-haiku-5-5
 4/1	Legionnaire's Dreadweave Robe	Legionærens Rædselsvævede Kåbe	claude-haiku-5-5
-4/1	Champion's Dreadweave Shoulders	Mesterens Rædselsvævede Skulderstykker	claude-haiku-5-5
+4/1	Champion's Dreadweave Shoulders	Mesterkæmperens Rædselsvævede Skulderstykker	madsvcarlsen
 4/1	Blood Guard's Dreadweave Boots	Blodgardistens Rædselsvævede Støvler	claude-haiku-5-5
 4/1	Blood Guard's Dreadweave Gloves	Blodgardistens Rædselsvævede Handsker	claude-haiku-5-5
 4/1	Knight-Lieutenant's Satin Boots	Ridderløjtnantens Satinstøvler	claude-haiku-5-5
@@ -15057,10 +15057,10 @@
 4/1	Knight-Captain's Satin Leggings	Ridderkaptajnens Satinbenklæder	claude-haiku-5-5
 4/1	Knight-Captain's Satin Robes	Ridderkaptajnens Satinkåber	claude-haiku-5-5
 4/1	Lieutenant Commander's Satin Amice	Løjtnantkommandantens Satinamict	claude-haiku-5-5
-4/1	Champion's Satin Cowl	Mesterens Satinhætte	claude-haiku-5-5
+4/1	Champion's Satin Cowl	Mesterkæmperens Satinhætte	madsvcarlsen
 4/1	Legionnaire's Satin Trousers	Legionærens Satinbukser	claude-haiku-5-5
 4/1	Legionnaire's Satin Vestments	Legionærens Satinornat	claude-haiku-5-5
-4/1	Champion's Satin Shoulderpads	Mesterens Satinskulderbeskyttere	claude-haiku-5-5
+4/1	Champion's Satin Shoulderpads	Mesterkæmperens Satinskulderbeskyttere	madsvcarlsen
 4/1	Blood Guard's Satin Boots	Blodgardistens Satinstøvler	claude-haiku-5-5
 4/1	Blood Guard's Satin Gloves	Blodgardistens Satinhandsker	claude-haiku-5-5
 4/4	First Sergeant's Plate Bracers	Førstesergentens Pladearmskinner	claude-haiku-5-5
@@ -15100,15 +15100,15 @@
 4/3	Highlander's Chain Girdle	Højlænders Brynjebælte	madsvcarlsen
 4/3	Highlander's Mail Girdle	Højlænders Brynjegjord	madsvcarlsen
 4/2	Highlander's Leather Girdle	Højlænders Læderbælte	claude-haiku-5-5
-4/2	Highlander's Lizardhide Girdle	Højlænderens Øglelæderbælte	claude-haiku-5-5
-4/1	Highlander's Cloth Girdle	Højlænderens Stofbælte	claude-haiku-5-5
-4/4	Highlander's Plate Greaves	Højlænderens Pladebenskinner	claude-haiku-5-5
-4/4	Highlander's Lamellar Greaves	Højlænderens Lamelbenskinner	claude-haiku-5-5
-4/3	Highlander's Chain Greaves	Højlænderens Brynjebenskinner	madsvcarlsen
-4/3	Highlander's Mail Greaves	Højlænderens Brynjebenskinner	madsvcarlsen
-4/2	Highlander's Leather Boots	Højlænderens Læderstøvler	claude-haiku-5-5
-4/2	Highlander's Lizardhide Boots	Højlænderens Øglelæderstøvler	claude-haiku-5-5
-4/1	Highlander's Cloth Boots	Højlænderens Stofstøvler	claude-haiku-5-5
+4/2	Highlander's Lizardhide Girdle	Højlænders Øglelæderbælte	madsvcarlsen
+4/1	Highlander's Cloth Girdle	Højlænders Stofbælte	madsvcarlsen
+4/4	Highlander's Plate Greaves	Højlænders Pladebenskinner	madsvcarlsen
+4/4	Highlander's Lamellar Greaves	Højlænders Lamellarbenskinner	madsvcarlsen
+4/3	Highlander's Chain Greaves	Højlænders Brynjebenskinner	madsvcarlsen
+4/3	Highlander's Mail Greaves	Højlænders Brynjebenskinner	madsvcarlsen
+4/2	Highlander's Leather Boots	Højlænders Læderstøvler	madsvcarlsen
+4/2	Highlander's Lizardhide Boots	Højlænders Øglelæderstøvler	madsvcarlsen
+4/1	Highlander's Cloth Boots	Højlænders Stofstøvler	madsvcarlsen
 4/0	Talisman of Arathor	Arathors Talisman	claude-haiku-5-5
 4/0	Defiler's Talisman	Vanhelligers Talisman	claude-haiku-5-5
 4/3	Defiler's Chain Girdle	Vanhelligers Brynjebælte	madsvcarlsen
@@ -15320,10 +15320,10 @@
 4/3	Warlord's Mail Spaulders	Krigsherrens Brynjeskulderstykker	claude-haiku-5-5
 4/0	Blazefury Medallion	Flammevrede-medaljon	claude-haiku-5-5
 2/5	Sulfuron Hammer	Sulfuronhammer	claude-haiku-5-5
-4/1	Field Marshal's Coronal	Feltmarskalkens Krone	claude-haiku-5-5
+4/1	Field Marshal's Coronal	Feltmarskallens Krone	madsvcarlsen
 4/1	Marshal's Dreadweave Leggings	Marskallens Frygtevævsbenklæder	claude-haiku-5-5
-4/1	Field Marshal's Dreadweave Shoulders	Feltmarskalkens Frygtevævsskulderstykker	claude-haiku-5-5
-4/1	Field Marshal's Dreadweave Robe	Feltmarskalkens Frygtevævskåbe	claude-haiku-5-5
+4/1	Field Marshal's Dreadweave Shoulders	Feltmarskallens Frygtevævsskulderstykker	madsvcarlsen
+4/1	Field Marshal's Dreadweave Robe	Feltmarskallens Frygtevævskåbe	madsvcarlsen
 4/1	Marshal's Dreadweave Cuffs	Marskallens Frygtevævsmanchetter	claude-haiku-5-5
 4/1	Marshal's Dreadweave Boots	Marskallens Frygtevævsstøvler	claude-haiku-5-5
 4/1	Marshal's Dreadweave Gloves	Marskallens Frygtevævshandsker	claude-haiku-5-5
@@ -15336,10 +15336,10 @@
 4/1	Warlord's Dreadweave Hood	Krigsherrens Frygtevævshætte	claude-haiku-5-5
 4/1	Warlord's Dreadweave Robe	Krigsherrens Frygtevævskåbe	claude-haiku-5-5
 4/1	General's Dreadweave Pants	Generalens Frygtevævsbukser	claude-haiku-5-5
-4/1	Field Marshal's Headdress	Feltmarskalkens Hovedpynt	claude-haiku-5-5
+4/1	Field Marshal's Headdress	Feltmarskallens Hovedpynt	madsvcarlsen
 4/1	Marshal's Satin Pants	Marskallens Satinbukser	claude-haiku-5-5
-4/1	Field Marshal's Satin Mantle	Feltmarskalkens Satinmantel	claude-haiku-5-5
-4/1	Field Marshal's Satin Vestments	Feltmarskalkens Satindragt	claude-haiku-5-5
+4/1	Field Marshal's Satin Mantle	Feltmarskallens Satinmantel	madsvcarlsen
+4/1	Field Marshal's Satin Vestments	Feltmarskallens Satindragt	madsvcarlsen
 4/1	Marshal's Satin Bracers	Marskallens Satinarmskinner	claude-haiku-5-5
 4/1	Marshal's Satin Sandals	Marskallens Satinsandaler	claude-haiku-5-5
 4/1	Marshal's Satin Gloves	Marskallens Satinhandsker	claude-haiku-5-5
@@ -15398,34 +15398,34 @@
 4/0	Essence of the Pure Flame	Den Rene Flammes Essens	claude-haiku-5-5
 4/0	Talisman of Ephemeral Power	Talisman af Flygtig Kraft	claude-haiku-5-5
 4/0	Quick Strike Ring	Hurtigslagsring	claude-haiku-5-5
-4/6	Grand Marshal's Aegis	Storemarskalens Ægis	claude-haiku-5-5
-4/6	High Warlord's Shield Wall	Højkrigsherrens Skjoldmur	claude-haiku-5-5
-2/0	Grand Marshal's Handaxe	Storemarskalens Håndøkse	claude-haiku-5-5
-2/0	High Warlord's Cleaver	Højkrigsherrens Kløver	claude-haiku-5-5
-2/1	Grand Marshal's Sunderer	Storemarskalens Sønderriver	claude-haiku-5-5
-2/1	High Warlord's Battle Axe	Højkrigsherrens Stridsøkse	claude-haiku-5-5
-2/2	Grand Marshal's Bullseye	Storemarskalens Bullseye	claude-haiku-5-5
-2/2	High Warlord's Recurve	Højkrigsherrens Recurvbue	claude-haiku-5-5
-2/18	Grand Marshal's Repeater	Storemarskalens Repeterarmbrøst	claude-haiku-5-5
-2/18	High Warlord's Crossbow	Højkrigsherrens Armbrøst	claude-haiku-5-5
-2/15	Grand Marshal's Dirk	Storemarskalens Langdolk	claude-haiku-5-5
-2/15	High Warlord's Razor	Højkrigsherrens Barberkniv	claude-haiku-5-5
-2/13	Grand Marshal's Right Hand Blade	Storemarskalens Højre Håndklinge	claude-haiku-5-5
-2/13	High Warlord's Right Claw	Højkrigsherrens Højre Klo	claude-haiku-5-5
-2/13	Grand Marshal's Left Hand Blade	Storemarskalens Venstre Håndklinge	claude-haiku-5-5
-2/13	High Warlord's Left Claw	Højkrigsherrens Venstre Klo	claude-haiku-5-5
-2/3	Grand Marshal's Hand Cannon	Storemarskalens Håndkanon	claude-haiku-5-5
-2/3	High Warlord's Street Sweeper	Højkrigsherrens Gadefejer	claude-haiku-5-5
-2/4	Grand Marshal's Punisher	Storemarskalens Straffer	claude-haiku-5-5
-2/4	High Warlord's Bludgeon	Højkrigsherrens Knippel	claude-haiku-5-5
-2/5	Grand Marshal's Battle Hammer	Storemarskalens Stridshammer	claude-haiku-5-5
-2/5	High Warlord's Pulverizer	Højkrigsherrens Pulverisator	claude-haiku-5-5
-2/6	Grand Marshal's Glaive	Storemarskalens Glaive	claude-haiku-5-5
-2/6	High Warlord's Pig Sticker	Højkrigsherrens Svinestikker	claude-haiku-5-5
-2/10	Grand Marshal's Stave	Storemarskalens Stav	claude-haiku-5-5
-2/10	High Warlord's War Staff	Højkrigsherrens Krigsstav	claude-haiku-5-5
-2/8	Grand Marshal's Claymore	Storemarskalens Claymore	claude-haiku-5-5
-2/8	High Warlord's Greatsword	Højkrigsherrens Storsværd	claude-haiku-5-5
+4/6	Grand Marshal's Aegis	Stormarskallens Ægis	madsvcarlsen
+4/6	High Warlord's Shield Wall	Overkrigsherrens Skjoldmur	madsvcarlsen
+2/0	Grand Marshal's Handaxe	Stormarskallens Håndøkse	madsvcarlsen
+2/0	High Warlord's Cleaver	Overkrigsherrens Kløver	madsvcarlsen
+2/1	Grand Marshal's Sunderer	Stormarskallens Sønderriver	madsvcarlsen
+2/1	High Warlord's Battle Axe	Overkrigsherrens Stridsøkse	madsvcarlsen
+2/2	Grand Marshal's Bullseye	Stormarskallens Bullseye	madsvcarlsen
+2/2	High Warlord's Recurve	Overkrigsherrens Recurvbue	madsvcarlsen
+2/18	Grand Marshal's Repeater	Stormarskallens Repeterarmbrøst	madsvcarlsen
+2/18	High Warlord's Crossbow	Overkrigsherrens Armbrøst	madsvcarlsen
+2/15	Grand Marshal's Dirk	Stormarskallens Langdolk	madsvcarlsen
+2/15	High Warlord's Razor	Overkrigsherrens Barberkniv	madsvcarlsen
+2/13	Grand Marshal's Right Hand Blade	Stormarskallens Højre Håndklinge	madsvcarlsen
+2/13	High Warlord's Right Claw	Overkrigsherrens Højre Klo	madsvcarlsen
+2/13	Grand Marshal's Left Hand Blade	Stormarskallens Venstre Håndklinge	madsvcarlsen
+2/13	High Warlord's Left Claw	Overkrigsherrens Venstre Klo	madsvcarlsen
+2/3	Grand Marshal's Hand Cannon	Stormarskallens Håndkanon	madsvcarlsen
+2/3	High Warlord's Street Sweeper	Overkrigsherrens Gadefejer	madsvcarlsen
+2/4	Grand Marshal's Punisher	Stormarskallens Straffer	madsvcarlsen
+2/4	High Warlord's Bludgeon	Overkrigsherrens Knippel	madsvcarlsen
+2/5	Grand Marshal's Battle Hammer	Stormarskallens Stridshammer	madsvcarlsen
+2/5	High Warlord's Pulverizer	Overkrigsherrens Pulverisator	madsvcarlsen
+2/6	Grand Marshal's Glaive	Stormarskallens Glaive	madsvcarlsen
+2/6	High Warlord's Pig Sticker	Overkrigsherrens Svinestikker	madsvcarlsen
+2/10	Grand Marshal's Stave	Stormarskallens Stav	madsvcarlsen
+2/10	High Warlord's War Staff	Overkrigsherrens Krigsstav	madsvcarlsen
+2/8	Grand Marshal's Claymore	Stormarskallens Claymore	madsvcarlsen
+2/8	High Warlord's Greatsword	Overkrigsherrens Storsværd	madsvcarlsen
 4/0	Heavy Dark Iron Ring	Tung Mørkjernsring	claude-haiku-5-5
 15/5	Reins of the Swift Stormsaber	Den Hastige Stormsabels Tøjler	claude-haiku-5-5
 12/0	Head of Nefarian	Nefarians Hoved	claude-haiku-5-5
@@ -15498,7 +15498,7 @@
 4/3	Highlander's Chain Pauldrons	Højlænders Brynjeskulderstykker	madsvcarlsen
 4/3	Highlander's Mail Pauldrons	Højlænders Ringbrynjeskulderstykker	claude-haiku-5-5
 4/4	Highlander's Plate Spaulders	Højlænders Pladeskulderstykker	claude-haiku-5-5
-4/4	Highlander's Lamellar Spaulders	Højlænders Lamellskulderstykker	claude-haiku-5-5
+4/4	Highlander's Lamellar Spaulders	Højlænders Lamellarskulderstykker	madsvcarlsen
 4/2	Highlander's Leather Shoulders	Højlænders Læderskuldre	claude-haiku-5-5
 4/2	Highlander's Lizardhide Shoulders	Højlænders Øglehudsskuldre	claude-haiku-5-5
 4/1	Highlander's Epaulets	Højlænders Epauletter	claude-haiku-5-5
@@ -15726,8 +15726,8 @@
 4/9	Totem of Life	Livets Totem	claude-haiku-5-5
 4/8	Idol of Health	Sundhedens Afgud	claude-haiku-5-5
 4/7	Libram of Grace	Nådens Libram	claude-haiku-5-5
-4/4	Dreadnaught Breastplate	Dreadnaught Brystplade	claude-haiku-5-5
-4/4	Dreadnaught Legplates	Dreadnaught Benplader	claude-haiku-5-5
+4/4	Dreadnaught Breastplate	Rædselspanserbrystplade	madsvcarlsen
+4/4	Dreadnaught Legplates	Rædselspanserbenplader	madsvcarlsen
 4/4	Dreadnaught Helmet	Rædselspanserhjelm	claude-haiku-5-5
 4/4	Dreadnaught Pauldrons	Rædselspanserskulderstykker	claude-haiku-5-5
 4/4	Dreadnaught Sabatons	Rædselspansersabatoner	claude-haiku-5-5
@@ -15863,19 +15863,19 @@
 4/0	Bonescythe Ring	Knogleleens Ring	claude-haiku-5-5
 4/0	Ring of Faith	Ring af Tro	claude-haiku-5-5
 4/0	Frostfire Ring	Frostildring	claude-haiku-5-5
-4/0	Plagueheart Ring	Pesthjertering	claude-haiku-5-5
+4/0	Plagueheart Ring	Pestehjertering	madsvcarlsen
 4/0	Ring of the Dreamwalker	Drømmevandrerens Ring	claude-haiku-5-5
 4/0	Ring of the Earthshatterer	Jordknuserens Ring	claude-haiku-5-5
 4/0	Ring of Redemption	Ring af Forløsning	claude-haiku-5-5
-4/0	Ring of the Cryptstalker	Kryptsnigjægerens Ring	madsvcarlsen
+4/0	Ring of the Cryptstalker	Gruftpirskerens Ring	madsvcarlsen
 15/0	Skeletal Steed Reins	Tøjler til Skeletrosset	claude-haiku-5-5
 4/0	Ring of the Eternal Flame	Ring af den Evige Flamme	claude-haiku-5-5
-2/15	Grand Marshal's Mageblade	Storsmarskallens Magiklinge	claude-haiku-5-5
-4/0	Grand Marshal's Tome of Power	Storsmarskallens Kraftfoliant	claude-haiku-5-5
-4/0	Grand Marshal's Tome of Restoration	Storsmarskallens Genopretningsfoliant	claude-haiku-5-5
-2/4	Grand Marshal's Warhammer	Storsmarskallens Krigshammer	claude-haiku-5-5
-2/5	Grand Marshal's Demolisher	Storsmarskallens Nedbryder	claude-haiku-5-5
-2/7	Grand Marshal's Swiftblade	Storsmarskallens Hasteklinge	claude-haiku-5-5
+2/15	Grand Marshal's Mageblade	Stormarskallens Magiklinge	madsvcarlsen
+4/0	Grand Marshal's Tome of Power	Stormarskallens Kraftfoliant	madsvcarlsen
+4/0	Grand Marshal's Tome of Restoration	Stormarskallens Genopretningsfoliant	madsvcarlsen
+2/4	Grand Marshal's Warhammer	Stormarskallens Krigshammer	madsvcarlsen
+2/5	Grand Marshal's Demolisher	Stormarskallens Nedbryder	madsvcarlsen
+2/7	Grand Marshal's Swiftblade	Stormarskallens Hasteklinge	madsvcarlsen
 2/4	High Warlord's Battle Mace	Overkrigsherrens Kampkølle	claude-haiku-5-5
 2/5	High Warlord's Destroyer	Overkrigsherrens Ødelægger	claude-haiku-5-5
 2/15	High Warlord's Spellblade	Overkrigsherrens Trolddomsklinge	claude-haiku-5-5
@@ -15944,19 +15944,19 @@
 4/4	Premier Centurion's Mortarplate Boots	Førsteklasses Centurions Mørtelpladestøvler	claude-haiku-5-5
 4/4	Premier Legionnaire's Mortarplate Armguards	Førsteklasses Legionærens Mørtelpladearmbeskyttere	claude-haiku-5-5
 4/4	Premier Legionnaire's Mortarplate Girdle	Førsteklasses Legionærens Mørtelpladebælte	claude-haiku-5-5
-4/4	Premier Champion's Mortarplate Gauntlets	Førsteklasses Mesterkæmpens Mørtelpladepanserhandsker	claude-haiku-5-5
+4/4	Premier Champion's Mortarplate Gauntlets	Førsteklasses Mesterkæmperens Mørtelpladepanserhandsker	madsvcarlsen
 4/2	Premier Warlord's Dragonhide Hauberk	Førsteklasses Krigsherres Drageskindsbrynje	claude-haiku-5-5
 4/2	Premier Warlord's Dragonhide Helmet	Førsteklasses Krigsherres Drageskindshjelm	claude-haiku-5-5
 4/2	Premier General's Dragonhide Epaulets	Førsteklasses Generalens Drageskindsskulderstykker	claude-haiku-5-5
 4/2	Premier General's Dragonhide Leggings	Førsteklasses Generalens Drageskindsbenklæder	claude-haiku-5-5
 4/2	Premier Legionnaire's Dragonhide Bracers	Førsteklasses Legionærens Drageskindsarmskinner	claude-haiku-5-5
 4/2	Premier Centurion's Dragonhide Boots	Førsteklasses Centurionens Drageskindsstøvler	claude-haiku-5-5
-4/2	Premier Champion's Dragonhide Gloves	Førsteklasses Mesterkæmpens Drageskindshandsker	claude-haiku-5-5
+4/2	Premier Champion's Dragonhide Gloves	Førsteklasses Mesterkæmperens Drageskindshandsker	madsvcarlsen
 4/2	Premier Legionnaire's Dragonhide Belt	Førsteklasses Legionærens Drageskindsbælte	claude-haiku-5-5
 4/2	Premier Legionnaire's Shadowhide Girdle	Førsteklasses Legionærens Skyggeskindsbælte	claude-haiku-5-5
 4/2	Premier Centurion's Shadowhide Treads	Førsteklasses Centurionens Skyggeskindsstøvler	claude-haiku-5-5
 4/2	Premier Legionnaire's Shadowhide Armsplints	Førsteklasses Legionærens Skyggeskindsarmskinner	claude-haiku-5-5
-4/2	Premier Champion's Shadowhide Mitts	Førsteklasses Mesterkæmpens Skyggeskindsvanter	claude-haiku-5-5
+4/2	Premier Champion's Shadowhide Mitts	Førsteklasses Mesterkæmperens Skyggeskindsvanter	madsvcarlsen
 4/2	Premier Warlord's Shadowhide Helm	Førsteklasses Krigsherres Skyggeskindshjelm	claude-haiku-5-5
 4/2	Premier General's Shadowhide Spaulders	Førsteklasses Generalens Skyggeskindsskulderstykker	claude-haiku-5-5
 4/2	Premier Warlord's Shadowhide Breastplate	Førsteklasses Krigsherres Skyggeskindsbrystplade	claude-haiku-5-5
@@ -15967,10 +15967,10 @@
 4/3	Premier General's Chain Shoulders	Førsteklasses Generalens Brynjeskulderstykker	madsvcarlsen
 4/3	Premier Centurion's Chain Sabatons	Førsteklasses Centurionens Brynjestøvler	madsvcarlsen
 4/3	Premier Legionnaire's Chain Wristguards	Førsteklasses Legionærens Brynjearmskinner	madsvcarlsen
-4/3	Premier Champion's Chain Gloves	Førsteklasses Mesterkæmpens Brynjehandsker	madsvcarlsen
+4/3	Premier Champion's Chain Gloves	Førsteklasses Mesterkæmperens Brynjehandsker	madsvcarlsen
 4/3	Premier Legionnaire's Chain Girdle	Førsteklasses Legionærens Brynjebælte	madsvcarlsen
 4/3	Premier Centurion's Linked Boots	Førsteklasses Centurionens Lænkede Støvler	claude-haiku-5-5
-4/3	Premier Champion's Linked Gauntlets	Førsteklasses Mesterkæmpens Lænkede Panserhandsker	claude-haiku-5-5
+4/3	Premier Champion's Linked Gauntlets	Førsteklasses Mesterkæmperens Lænkede Panserhandsker	madsvcarlsen
 4/3	Premier Legionnaire's Linked Waistband	Førsteklasses Legionærens Lænkede Livbånd	claude-haiku-5-5
 4/3	Premier Legionnaire's Linked Bracers	Førsteklasses Legionærens Lænkede Armskinner	claude-haiku-5-5
 4/3	Premier Warlord's Linked Armor	Førsteklasses Krigsherres Lænket Rustning	claude-haiku-5-5
@@ -15979,62 +15979,62 @@
 4/3	Premier General's Linked Spaulders	Førsteklasses Generalens Lænkede Skulderstykker	claude-haiku-5-5
 4/1	Premier Centurion's Felweave Boots	Førsteklasses Centurionens Fælvævede Støvler	claude-haiku-5-5
 4/1	Premier Legionnaire's Felweave Bracers	Førsteklasses Legionærens Fælvævede Armskinner	claude-haiku-5-5
-4/1	Premier Champion's Felweave Gloves	Førsteklasses Mesterkæmpens Fælvævede Handsker	claude-haiku-5-5
+4/1	Premier Champion's Felweave Gloves	Førsteklasses Mesterkæmperens Fælvævede Handsker	madsvcarlsen
 4/1	Premier Legionnaire's Felweave Belt	Førsteklasses Legionærens Fælvævet Bælte	claude-haiku-5-5
-4/1	Premier General's Felweave Mantle	Førsteklasses Generalens Fælvævet Kappe	claude-haiku-5-5
+4/1	Premier General's Felweave Mantle	Førsteklasses Generalens Fælvævet Mantel	madsvcarlsen
 4/1	Premier Warlord's Felweave Hood	Førsteklasses Krigsherres Fælvævet Hætte	claude-haiku-5-5
 4/1	Premier Warlord's Felweave Robe	Førsteklasses Krigsherres Fælvævet Kåbe	claude-haiku-5-5
 4/1	Premier General's Felweave Pants	Førsteklasses Generalens Fælvævede Bukser	claude-haiku-5-5
 4/1	Premier Centurion's Satin Boots	Førsteklasses Centurionens Satinstøvler	claude-haiku-5-5
 4/1	Premier Legionnaire's Satin Bracers	Førsteklasses Legionærens Satinarmskinner	claude-haiku-5-5
-4/1	Premier Champion's Satin Gloves	Førsteklasses Mesterkæmpens Satinhandsker	claude-haiku-5-5
+4/1	Premier Champion's Satin Gloves	Førsteklasses Mesterkæmperens Satinhandsker	madsvcarlsen
 4/1	Premier Legionnaire's Satin Cinch	Førsteklasses Legionærens Satinbælte	claude-haiku-5-5
-4/1	Premier General's Satin Mantle	Førsteklasses Generalens Satinkappe	claude-haiku-5-5
+4/1	Premier General's Satin Mantle	Førsteklasses Generalens Satinmantel	madsvcarlsen
 4/1	Premier Warlord's Satin Cowl	Førsteklasses Krigsherres Satinhætte	claude-haiku-5-5
 4/1	Premier Warlord's Satin Robes	Førsteklasses Krigsherres Satinkåber	claude-haiku-5-5
 4/1	Premier General's Satin Leggings	Førsteklasses Generalens Satinbenklæder	claude-haiku-5-5
-4/6	Premier High Warlord's Shield Wall	Førsteklasses Overkrigsherres Skjoldmur	claude-haiku-5-5
-2/0	Premier High Warlord's Cleaver	Førsteklasses Overkrigsherres Kløver	claude-haiku-5-5
-2/1	Premier High Warlord's Battle Axe	Førsteklasses Overkrigsherres Stridsøkse	claude-haiku-5-5
-2/2	Premier High Warlord's Recurve	Førsteklasses Overkrigsherres Krumbue	claude-haiku-5-5
-2/18	Premier High Warlord's Crossbow	Førsteklasses Overkrigsherres Armbrøst	claude-haiku-5-5
-2/15	Premier High Warlord's Razor	Førsteklasses Overkrigsherres Barberblad	claude-haiku-5-5
-2/13	Premier High Warlord's Right Claw	Førsteklasses Overkrigsherres Højre Klo	claude-haiku-5-5
-2/13	Premier High Warlord's Left Claw	Førsteklasses Overkrigsherres Venstre Klo	claude-haiku-5-5
-2/3	Premier High Warlord's Street Sweeper	Førsteklasses Overkrigsherres Gadefejer	claude-haiku-5-5
-2/4	Premier High Warlord's Bludgeon	Førsteklasses Overkrigsherres Knippel	claude-haiku-5-5
-2/5	Premier High Warlord's Pulverizer	Førsteklasses Overkrigsherres Pulverisator	claude-haiku-5-5
-2/6	Premier High Warlord's Pig Sticker	Førsteklasses Overkrigsherres Svinestikker	claude-haiku-5-5
-2/10	Premier High Warlord's War Staff	Førsteklasses Overkrigsherres Krigsstav	claude-haiku-5-5
-2/8	Premier High Warlord's Greatsword	Førsteklasses Overkrigsherres Storsværd	claude-haiku-5-5
-2/4	Premier High Warlord's Battle Mace	Førsteklasses Overkrigsherres Kampkølle	claude-haiku-5-5
+4/6	Premier High Warlord's Shield Wall	Førsteklasses Overkrigsherrens Skjoldmur	madsvcarlsen
+2/0	Premier High Warlord's Cleaver	Førsteklasses Overkrigsherrens Kløver	madsvcarlsen
+2/1	Premier High Warlord's Battle Axe	Førsteklasses Overkrigsherrens Stridsøkse	madsvcarlsen
+2/2	Premier High Warlord's Recurve	Førsteklasses Overkrigsherrens Krumbue	madsvcarlsen
+2/18	Premier High Warlord's Crossbow	Førsteklasses Overkrigsherrens Armbrøst	madsvcarlsen
+2/15	Premier High Warlord's Razor	Førsteklasses Overkrigsherrens Barberblad	madsvcarlsen
+2/13	Premier High Warlord's Right Claw	Førsteklasses Overkrigsherrens Højre Klo	madsvcarlsen
+2/13	Premier High Warlord's Left Claw	Førsteklasses Overkrigsherrens Venstre Klo	madsvcarlsen
+2/3	Premier High Warlord's Street Sweeper	Førsteklasses Overkrigsherrens Gadefejer	madsvcarlsen
+2/4	Premier High Warlord's Bludgeon	Førsteklasses Overkrigsherrens Knippel	madsvcarlsen
+2/5	Premier High Warlord's Pulverizer	Førsteklasses Overkrigsherrens Pulverisator	madsvcarlsen
+2/6	Premier High Warlord's Pig Sticker	Førsteklasses Overkrigsherrens Svinestikker	madsvcarlsen
+2/10	Premier High Warlord's War Staff	Førsteklasses Overkrigsherrens Krigsstav	madsvcarlsen
+2/8	Premier High Warlord's Greatsword	Førsteklasses Overkrigsherrens Storsværd	madsvcarlsen
+2/4	Premier High Warlord's Battle Mace	Førsteklasses Overkrigsherrens Kampkølle	madsvcarlsen
 2/5	Premier High Warlord's Destroyer	Førsteklasses Overkrigsherrens Ødelægger	claude-haiku-5-5
 2/15	Premier High Warlord's Spellblade	Førsteklasses Overkrigsherrens Trylleklinge	claude-haiku-5-5
 2/7	Premier High Warlord's Quickblade	Førsteklasses Overkrigsherrens Hurtigklinge	claude-haiku-5-5
 4/0	Premier High Warlord's Tome of Destruction	Førsteklasses Overkrigsherrens Ødelæggelsesfoliant	claude-haiku-5-5
 4/0	Premier High Warlord's Tome of Mending	Førsteklasses Overkrigsherrens Lægningsfoliant	claude-haiku-5-5
-2/7	Premier Grand Marshal's Longsword	Førsteklasses Stormarskalens Langsværd	claude-haiku-5-5
+2/7	Premier Grand Marshal's Longsword	Førsteklasses Stormarskallens Langsværd	madsvcarlsen
 4/1	Premier Knight-Champion's Silk Footwraps	Førsteklasses Riddermesterens Silkefodbind	claude-haiku-5-5
 4/1	Premier Knight-Captain's Silk Bracers	Førsteklasses Ridderkaptajnens Silkearmskinner	claude-haiku-5-5
 4/1	Premier Knight-Captain's Silk Sash	Førsteklasses Ridderkaptajnens Silkeskærf	claude-haiku-5-5
 4/1	Premier Lieutenant Commander's Silk Gloves	Førsteklasses Løjtnantkommandantens Silkehandsker	claude-haiku-5-5
 4/1	Premier Field Marshal's Silk Coronet	Førsteklasses Feltmarskallens Silkediadem	claude-haiku-5-5
-4/1	Premier Marshal's Silk Leggings	Førsteklasses Marskalens Silkebenklæder	claude-haiku-5-5
+4/1	Premier Marshal's Silk Leggings	Førsteklasses Marskallens Silkebenklæder	madsvcarlsen
 4/1	Premier Field Marshal's Silk Vestments	Førsteklasses Feltmarskallens Silkeornat	claude-haiku-5-5
-4/1	Premier Marshal's Silk Spaulders	Førsteklasses Marskalens Silkeskulderstykker	claude-haiku-5-5
+4/1	Premier Marshal's Silk Spaulders	Førsteklasses Marskallens Silkeskulderstykker	madsvcarlsen
 4/2	Premier Knight-Captain's Beasthide Bracers	Førsteklasses Ridderkaptajnens Bæstelæderarmskinner	claude-haiku-5-5
 4/2	Premier Knight-Champion's Leather Footguards	Førsteklasses Riddermesterens Læderfodbeskyttere	claude-haiku-5-5
 4/2	Premier Knight-Captain's Beasthide Waistguard	Førsteklasses Ridderkaptajnens Bæstelæderlivbeskytter	claude-haiku-5-5
 4/2	Premier Lieutenant Commander's Beasthide Gauntlets	Førsteklasses Løjtnantkommandantens Bæstelæderpanserhandsker	claude-haiku-5-5
-4/2	Premier Marshal's Beasthide Spaulders	Førsteklasses Marskalens Bæstelæderskulderstykker	claude-haiku-5-5
-4/2	Premier Marshal's Beasthide Legguards	Førsteklasses Marskalens Bæstelæderbenskinner	claude-haiku-5-5
+4/2	Premier Marshal's Beasthide Spaulders	Førsteklasses Marskallens Bæstelæderskulderstykker	madsvcarlsen
+4/2	Premier Marshal's Beasthide Legguards	Førsteklasses Marskallens Bæstelæderbenskinner	madsvcarlsen
 4/2	Premier Field Marshal's Beasthide Helmet	Førsteklasses Feltmarskallens Bæstelæderhjelm	claude-haiku-5-5
 4/2	Premier Field Marshal's Beasthide Breastplate	Førsteklasses Feltmarskallens Bæstelæderbrystplade	claude-haiku-5-5
 4/2	Premier Field Marshal's Leather Chestpiece	Førsteklasses Feltmarskallens Læderbrystharnisk	claude-haiku-5-5
 4/2	Premier Lieutenant Commander's Leather Handgrips	Førsteklasses Løjtnantkommandantens Læderhåndbeskyttere	claude-haiku-5-5
 4/2	Premier Field Marshal's Leather Mask	Førsteklasses Feltmarskallens Lædermaske	claude-haiku-5-5
-4/2	Premier Marshal's Leather Leggings	Førsteklasses Marskalens Læderbenklæder	claude-haiku-5-5
-4/2	Premier Marshal's Leather Epaulets	Førsteklasses Marskalens Læderskulderklapper	claude-haiku-5-5
+4/2	Premier Marshal's Leather Leggings	Førsteklasses Marskallens Læderbenklæder	madsvcarlsen
+4/2	Premier Marshal's Leather Epaulets	Førsteklasses Marskallens Læderskulderklapper	madsvcarlsen
 4/2	Premier Knight-Captain's Leather Cinch	Førsteklasses Ridderkaptajnens Lædersadelgjord	claude-haiku-5-5
 4/2	Premier Knight-Champion's Beasthide Boots	Førsteklasses Riddermesterens Bæstelæderstøvler	claude-haiku-5-5
 4/2	Premier Knight-Captain's Leather Armsplints	Førsteklasses Ridderkaptajnens Læderarmsplinte	claude-haiku-5-5
@@ -16052,58 +16052,58 @@
 4/4	Premier Knight-Champion's Chevalier Boots	Førsteklasses Riddermesterens Rytterstøvler	claude-haiku-5-5
 4/4	Premier Field Marshal's Chevalier Chestplate	Førsteklasses Feltmarskallens Rytterbrystplade	claude-haiku-5-5
 4/4	Premier Field Marshal's Chevalier Faceguard	Førsteklasses Feltmarskallens Rytteransigtsbeskytter	claude-haiku-5-5
-4/4	Premier Marshal's Chevalier Legplates	Førsteklasses Marskalens Rytterbenplader	claude-haiku-5-5
-4/4	Premier Marshal's Chevalier Pauldrons	Førsteklasses Marskalens Rytterskulderplader	claude-haiku-5-5
+4/4	Premier Marshal's Chevalier Legplates	Førsteklasses Marskallens Rytterbenplader	madsvcarlsen
+4/4	Premier Marshal's Chevalier Pauldrons	Førsteklasses Marskallens Rytterskulderplader	madsvcarlsen
 4/4	Premier Field Marshal's Plate Armor	Førsteklasses Feltmarskallens Pladerustning	claude-haiku-5-5
 4/4	Premier Field Marshal's Plate Helm	Førsteklasses Feltmarskallens Pladehjelm	claude-haiku-5-5
-4/4	Premier Marshal's Plate Legguards	Førsteklasses Marskalens Pladebenskinner	claude-haiku-5-5
-4/4	Premier Marshal's Plate Shoulderguards	Førsteklasses Marskalens Pladeskulderbeskyttere	claude-haiku-5-5
+4/4	Premier Marshal's Plate Legguards	Førsteklasses Marskallens Pladebenskinner	madsvcarlsen
+4/4	Premier Marshal's Plate Shoulderguards	Førsteklasses Marskallens Pladeskulderbeskyttere	madsvcarlsen
 4/4	Premier Knight-Captain's Plate Bracers	Førsteklasses Ridderkaptajnens Pladearmskinner	claude-haiku-5-5
 4/4	Premier Knight-Captain's Plate Girdle	Førsteklasses Ridderkaptajnens Pladebælte	claude-haiku-5-5
 4/4	Premier Knight-Champion's Plate Boots	Førsteklasses Riddermesterens Pladestøvler	claude-haiku-5-5
 4/4	Premier Lieutenant Commander's Plate Gauntlets	Førsteklasses Løjtnantkommandantens Pladepanserhandsker	claude-haiku-5-5
 4/1	Premier Field Marshal's Dreadweave Coronal	Førsteklasses Feltmarskallens Rædselsvævet Diadem	claude-haiku-5-5
-4/1	Premier Marshal's Dreadweave Leggings	Førsteklasses Marskalens Rædselsvævede Benklæder	claude-haiku-5-5
-4/1	Premier Marshal's Dreadweave Shoulders	Førsteklasses Marskalens Rædselsvævede Skulderstykker	claude-haiku-5-5
+4/1	Premier Marshal's Dreadweave Leggings	Førsteklasses Marskallens Rædselsvævede Benklæder	madsvcarlsen
+4/1	Premier Marshal's Dreadweave Shoulders	Førsteklasses Marskallens Rædselsvævede Skulderstykker	madsvcarlsen
 4/1	Premier Field Marshal's Dreadweave Robe	Førsteklasses Feltmarskallens Rædselsvævet Kåbe	claude-haiku-5-5
 4/1	Premier Knight-Captain's Dreadweave Cuffs	Førsteklasses Ridderkaptajnens Rædselsvævede Manchetter	claude-haiku-5-5
 4/1	Premier Knight-Champion's Dreadweave Boots	Førsteklasses Riddermesterens Rædselsvævede Støvler	claude-haiku-5-5
 4/1	Premier Lieutenant Commander's Dreadweave Gloves	Førsteklasses Løjtnantkommandantens Rædselsvævede Handsker	claude-haiku-5-5
 4/1	Premier Knight-Captain's Dreadweave Sash	Førsteklasses Ridderkaptajnens Rædselsvævskærf	claude-haiku-5-5
-4/1	Premier Field Marshal's Voidcloth Headdress	Førsteklasses Feltmarskalens Tomrumsstofhovedpynt	claude-haiku-5-5
-4/1	Premier Marshal's Voidcloth Pants	Førsteklasses Marskalens Tomrumsstofbukser	claude-haiku-5-5
-4/1	Premier Marshal's Voidcloth Mantle	Førsteklasses Marskalens Tomrumsstofmantel	claude-haiku-5-5
-4/1	Premier Field Marshal's Voidcloth Vestments	Førsteklasses Feltmarskalens Tomrumsstofornat	claude-haiku-5-5
+4/1	Premier Field Marshal's Voidcloth Headdress	Førsteklasses Feltmarskallens Tomrumsstofhovedpynt	madsvcarlsen
+4/1	Premier Marshal's Voidcloth Pants	Førsteklasses Marskallens Tomrumsstofbukser	madsvcarlsen
+4/1	Premier Marshal's Voidcloth Mantle	Førsteklasses Marskallens Tomrumsstofmantel	madsvcarlsen
+4/1	Premier Field Marshal's Voidcloth Vestments	Førsteklasses Feltmarskallens Tomrumsstofornat	madsvcarlsen
 4/1	Premier Knight-Captain's Voidcloth Bracers	Førsteklasses Ridderkaptajnens Tomrumsstofarmskinner	claude-haiku-5-5
 4/1	Premier Knight-Champion's Voidcloth Sandals	Førsteklasses Ridderkæmperens Tomrumsstofsandaler	claude-haiku-5-5
-4/1	Premier Lieutenant Commander's Voidcloth Gloves	Førsteklasses Kommandørløjtnantens Tomrumsstofhandsker	claude-haiku-5-5
+4/1	Premier Lieutenant Commander's Voidcloth Gloves	Førsteklasses Løjtnantkommandantens Tomrumsstofhandsker	madsvcarlsen
 4/1	Premier Knight-Captain's Voidcloth Sash	Førsteklasses Ridderkaptajnens Tomrumsstofskærf	claude-haiku-5-5
-4/6	Premier Grand Marshal's Aegis	Førsteklasses Stormarskalens Ægis	claude-haiku-5-5
-2/0	Premier Grand Marshal's Handaxe	Førsteklasses Stormarskalens Håndøkse	claude-haiku-5-5
-2/1	Premier Grand Marshal's Sunderer	Førsteklasses Stormarskalens Knuser	claude-haiku-5-5
-2/2	Premier Grand Marshal's Bullseye	Førsteklasses Stormarskalens Blink	claude-haiku-5-5
-2/18	Premier Grand Marshal's Repeater	Førsteklasses Stormarskalens Gentagerarmbrøst	claude-haiku-5-5
-2/15	Premier Grand Marshal's Dirk	Førsteklasses Stormarskalens Dolk	claude-haiku-5-5
-2/13	Premier Grand Marshal's Right Hand Blade	Førsteklasses Stormarskalens Højrehåndsklinge	claude-haiku-5-5
-2/13	Premier Grand Marshal's Left Hand Blade	Førsteklasses Stormarskalens Venstrehåndsklinge	claude-haiku-5-5
-2/3	Premier Grand Marshal's Hand Cannon	Førsteklasses Stormarskalens Håndkanon	claude-haiku-5-5
-2/4	Premier Grand Marshal's Punisher	Førsteklasses Stormarskalens Straffer	claude-haiku-5-5
-2/5	Premier Grand Marshal's Battle Hammer	Førsteklasses Stormarskalens Kamphammer	claude-haiku-5-5
-2/6	Premier Grand Marshal's Glaive	Førsteklasses Stormarskalens Glaive	claude-haiku-5-5
-2/10	Premier Grand Marshal's Stave	Førsteklasses Stormarskalens Stav	claude-haiku-5-5
-2/8	Premier Grand Marshal's Claymore	Førsteklasses Stormarskalens Claymore	claude-haiku-5-5
-2/15	Premier Grand Marshal's Mageblade	Førsteklasses Stormarskalens Magiklinge	claude-haiku-5-5
-2/4	Premier Grand Marshal's Warhammer	Førsteklasses Stormarskalens Krigshammer	claude-haiku-5-5
-2/5	Premier Grand Marshal's Demolisher	Førsteklasses Stormarskalens Nedriver	claude-haiku-5-5
-2/7	Premier Grand Marshal's Swiftblade	Førsteklasses Stormarskalens Hastigklinge	claude-haiku-5-5
+4/6	Premier Grand Marshal's Aegis	Førsteklasses Stormarskallens Ægis	madsvcarlsen
+2/0	Premier Grand Marshal's Handaxe	Førsteklasses Stormarskallens Håndøkse	madsvcarlsen
+2/1	Premier Grand Marshal's Sunderer	Førsteklasses Stormarskallens Knuser	madsvcarlsen
+2/2	Premier Grand Marshal's Bullseye	Førsteklasses Stormarskallens Blink	madsvcarlsen
+2/18	Premier Grand Marshal's Repeater	Førsteklasses Stormarskallens Gentagerarmbrøst	madsvcarlsen
+2/15	Premier Grand Marshal's Dirk	Førsteklasses Stormarskallens Dolk	madsvcarlsen
+2/13	Premier Grand Marshal's Right Hand Blade	Førsteklasses Stormarskallens Højrehåndsklinge	madsvcarlsen
+2/13	Premier Grand Marshal's Left Hand Blade	Førsteklasses Stormarskallens Venstrehåndsklinge	madsvcarlsen
+2/3	Premier Grand Marshal's Hand Cannon	Førsteklasses Stormarskallens Håndkanon	madsvcarlsen
+2/4	Premier Grand Marshal's Punisher	Førsteklasses Stormarskallens Straffer	madsvcarlsen
+2/5	Premier Grand Marshal's Battle Hammer	Førsteklasses Stormarskallens Kamphammer	madsvcarlsen
+2/6	Premier Grand Marshal's Glaive	Førsteklasses Stormarskallens Glaive	madsvcarlsen
+2/10	Premier Grand Marshal's Stave	Førsteklasses Stormarskallens Stav	madsvcarlsen
+2/8	Premier Grand Marshal's Claymore	Førsteklasses Stormarskallens Claymore	madsvcarlsen
+2/15	Premier Grand Marshal's Mageblade	Førsteklasses Stormarskallens Magiklinge	madsvcarlsen
+2/4	Premier Grand Marshal's Warhammer	Førsteklasses Stormarskallens Krigshammer	madsvcarlsen
+2/5	Premier Grand Marshal's Demolisher	Førsteklasses Stormarskallens Nedriver	madsvcarlsen
+2/7	Premier Grand Marshal's Swiftblade	Førsteklasses Stormarskallens Hastigklinge	madsvcarlsen
 4/4	Premier Knight-Captain's Luminous Belt	Førsteklasses Ridderkaptajnens Lysende Bælte	claude-haiku-5-5
 4/4	Premier Knight-Captain's Luminous Armguards	Førsteklasses Ridderkaptajnens Lysende Armskinner	claude-haiku-5-5
-4/4	Premier Lieutenant Commander's Luminous Gloves	Førsteklasses Kommandørløjtnantens Lysende Handsker	claude-haiku-5-5
+4/4	Premier Lieutenant Commander's Luminous Gloves	Førsteklasses Løjtnantkommandantens Lysende Handsker	madsvcarlsen
 4/4	Premier Knight-Champion's Luminous Boots	Førsteklasses Ridderkæmperens Lysende Støvler	claude-haiku-5-5
-4/4	Premier Field Marshal's Luminous Chestplate	Førsteklasses Feltmarskalens Lysende Brystplade	claude-haiku-5-5
-4/4	Premier Field Marshal's Luminous Faceguard	Førsteklasses Feltmarskalens Lysende Ansigtsskjold	claude-haiku-5-5
-4/4	Premier Marshal's Luminous Legplates	Førsteklasses Marskalens Lysende Benplader	claude-haiku-5-5
-4/4	Premier Marshal's Luminous Pauldrons	Førsteklasses Marskalens Lysende Skulderstykker	claude-haiku-5-5
+4/4	Premier Field Marshal's Luminous Chestplate	Førsteklasses Feltmarskallens Lysende Brystplade	madsvcarlsen
+4/4	Premier Field Marshal's Luminous Faceguard	Førsteklasses Feltmarskallens Lysende Ansigtsskjold	madsvcarlsen
+4/4	Premier Marshal's Luminous Legplates	Førsteklasses Marskallens Lysende Benplader	madsvcarlsen
+4/4	Premier Marshal's Luminous Pauldrons	Førsteklasses Marskallens Lysende Skulderstykker	madsvcarlsen
 4/3	Premier Centurion's Mail Boots	Førsteklasses Centurionens Brynjestøvler	madsvcarlsen
 4/3	Premier Champion's Mail Gauntlets	Førsteklasses Mesterkæmperens Brynjehandsker	madsvcarlsen
 4/3	Premier Legionnaire's Mail Waistband	Førsteklasses Legionærens Brynjelivbælte	madsvcarlsen
@@ -16122,16 +16122,16 @@
 4/3	Premier General's Ringmail Spaulders	Førsteklasses Generalens Ringbrynjeskulderstykker	claude-haiku-5-5
 4/2	Premier Knight-Captain's Lunarhide Bracers	Førsteklasses Ridderkaptajnens Månehudsarmskinner	claude-haiku-5-5
 4/2	Premier Knight-Captain's Lunarhide Waistguard	Førsteklasses Ridderkaptajnens Månehudslivskinne	claude-haiku-5-5
-4/2	Premier Lieutenant Commander's Lunarhide Gauntlets	Førsteklasses Kommandørløjtnantens Månehudspanserhandsker	claude-haiku-5-5
-4/2	Premier Marshal's Lunarhide Spaulders	Førsteklasses Marskalens Månehudsskulderstykker	claude-haiku-5-5
-4/2	Premier Marshal's Lunarhide Legguards	Førsteklasses Marskalens Månehudsbenskinner	claude-haiku-5-5
-4/2	Premier Field Marshal's Lunarhide Helmet	Førsteklasses Feltmarskalens Månehudshjelm	claude-haiku-5-5
-4/2	Premier Field Marshal's Lunarhide Breastplate	Førsteklasses Feltmarskalens Månehudsbrystplade	claude-haiku-5-5
+4/2	Premier Lieutenant Commander's Lunarhide Gauntlets	Førsteklasses Løjtnantkommandantens Månehudspanserhandsker	madsvcarlsen
+4/2	Premier Marshal's Lunarhide Spaulders	Førsteklasses Marskallens Månehudsskulderstykker	madsvcarlsen
+4/2	Premier Marshal's Lunarhide Legguards	Førsteklasses Marskallens Månehudsbenskinner	madsvcarlsen
+4/2	Premier Field Marshal's Lunarhide Helmet	Førsteklasses Feltmarskallens Månehudshjelm	madsvcarlsen
+4/2	Premier Field Marshal's Lunarhide Breastplate	Førsteklasses Feltmarskallens Månehudsbrystplade	madsvcarlsen
 4/2	Premier Knight-Champion's Lunarhide Boots	Førsteklasses Ridderkæmperens Månehudsstøvler	claude-haiku-5-5
 4/2	Premier Knight-Captain's Dreamhide Bracers	Førsteklasses Ridderkaptajnens Drømmehudsarmskinner	claude-haiku-5-5
 4/2	Premier Knight-Captain's Dreamhide Waistguard	Førsteklasses Ridderkaptajnens Drømmehudslivskinne	claude-haiku-5-5
-4/2	Premier Lieutenant Commander's Dreamhide Gauntlets	Førsteklasses Kommandørløjtnantens Drømmehudspanserhandsker	claude-haiku-5-5
-4/2	Premier Marshal's Dreamhide Spaulders	Førsteklasses Marskalens Drømmehudsskulderstykker	claude-haiku-5-5
+4/2	Premier Lieutenant Commander's Dreamhide Gauntlets	Førsteklasses Løjtnantkommandantens Drømmehudspanserhandsker	madsvcarlsen
+4/2	Premier Marshal's Dreamhide Spaulders	Førsteklasses Marskallens Drømmehudsskulderstykker	madsvcarlsen
 4/2	Premier Marshal's Dreamhide Legguards	Førsteklasses Marskallens Benskinner af Drømmeskind	claude-haiku-5-5
 4/2	Premier Field Marshal's Dreamhide Helmet	Førsteklasses Feltmarskallens Hjelm af Drømmeskind	claude-haiku-5-5
 4/2	Premier Field Marshal's Dreamhide Breastplate	Førsteklasses Feltmarskallens Brystplade af Drømmeskind	claude-haiku-5-5
@@ -16142,7 +16142,7 @@
 4/2	Premier General's Wyrmhide Leggings	Førsteklasses Generalens Benklæder af Wyrmskind	claude-haiku-5-5
 4/2	Premier Legionnaire's Wyrmhide Bracers	Førsteklasses Legionærens Armskinner af Wyrmskind	claude-haiku-5-5
 4/2	Premier Centurion's Wyrmhide Boots	Førsteklasses Centurionens Støvler af Wyrmskind	claude-haiku-5-5
-4/2	Premier Champion's Wyrmhide Gloves	Førsteklasses Mesterens Handsker af Wyrmskind	claude-haiku-5-5
+4/2	Premier Champion's Wyrmhide Gloves	Førsteklasses Mesterkæmperens Handsker af Wyrmskind	madsvcarlsen
 4/2	Premier Legionnaire's Wyrmhide Belt	Førsteklasses Legionærens Bælte af Wyrmskind	claude-haiku-5-5
 4/2	Premier Warlord's Kodohide Hauberk	Førsteklasses Krigsherrens Brynje af Kodoskind	claude-haiku-5-5
 4/2	Premier Warlord's Kodohide Helmet	Førsteklasses Krigsherrens Hjelm af Kodoskind	claude-haiku-5-5
@@ -16150,11 +16150,11 @@
 4/2	Premier General's Kodohide Leggings	Førsteklasses Generalens Benklæder af Kodoskind	claude-haiku-5-5
 4/2	Premier Legionnaire's Kodohide Bracers	Førsteklasses Legionærens Armskinner af Kodoskind	claude-haiku-5-5
 4/2	Premier Centurion's Kodohide Boots	Førsteklasses Centurionens Støvler af Kodoskind	claude-haiku-5-5
-4/2	Premier Champion's Kodohide Gloves	Førsteklasses Mesterens Handsker af Kodoskind	claude-haiku-5-5
+4/2	Premier Champion's Kodohide Gloves	Førsteklasses Mesterkæmperens Handsker af Kodoskind	madsvcarlsen
 4/2	Premier Legionnaire's Kodohide Belt	Førsteklasses Legionærens Bælte af Kodoskind	claude-haiku-5-5
 4/1	Premier Field Marshal's Mooncloth Headdress	Førsteklasses Feltmarskallens Hovedbeklædning af Månestof	claude-haiku-5-5
 4/1	Premier Marshal's Mooncloth Pants	Førsteklasses Marskallens Bukser af Månestof	claude-haiku-5-5
-4/1	Premier Marshal's Mooncloth Mantle	Førsteklasses Marskallens Kappe af Månestof	claude-haiku-5-5
+4/1	Premier Marshal's Mooncloth Mantle	Førsteklasses Marskallens Mantel af Månestof	madsvcarlsen
 4/1	Premier Field Marshal's Mooncloth Vestments	Førsteklasses Feltmarskallens Klædedragt af Månestof	claude-haiku-5-5
 4/1	Premier Knight-Captain's Mooncloth Bracers	Førsteklasses Ridderkaptajnens Armskinner af Månestof	claude-haiku-5-5
 4/1	Premier Knight-Champion's Mooncloth Sandals	Førsteklasses Ridder-mesterens Sandaler af Månestof	claude-haiku-5-5
@@ -16162,9 +16162,9 @@
 4/1	Premier Knight-Captain's Mooncloth Sash	Førsteklasses Ridderkaptajnens Skærf af Månestof	claude-haiku-5-5
 4/1	Premier Centurion's Silken Boots	Førsteklasses Centurionens Støvler af Silke	claude-haiku-5-5
 4/1	Premier Legionnaire's Silken Bracers	Førsteklasses Legionærens Armskinner af Silke	claude-haiku-5-5
-4/1	Premier Champion's Silken Gloves	Førsteklasses Mesterens Handsker af Silke	claude-haiku-5-5
+4/1	Premier Champion's Silken Gloves	Førsteklasses Mesterkæmperens Handsker af Silke	madsvcarlsen
 4/1	Premier Legionnaire's Silken Cinch	Førsteklasses Legionærens Sadelgjord af Silke	claude-haiku-5-5
-4/1	Premier General's Silken Mantle	Førsteklasses Generalens Kappe af Silke	claude-haiku-5-5
+4/1	Premier General's Silken Mantle	Førsteklasses Generalens Mantel af Silke	madsvcarlsen
 4/1	Premier Warlord's Silken Cowl	Førsteklasses Krigsherrens Hætte af Silke	claude-haiku-5-5
 4/1	Premier Warlord's Silken Robes	Førsteklasses Krigsherrens Kåber af Silke	claude-haiku-5-5
 4/1	Premier General's Silken Leggings	Førsteklasses Generalens Benklæder af Silke	claude-haiku-5-5
@@ -16194,7 +16194,7 @@
 4/3	Premier Marshal's Linkmail Spaulders	Førsteklasses Marskallens Skulderstykker af Nittekæde	claude-haiku-5-5
 4/4	Premier Legionnaire's Scaled Armguards	Førsteklasses Legionærens Skællede Armbeskyttere	claude-haiku-5-5
 4/4	Premier Legionnaire's Scaled Belt	Førsteklasses Legionærens Skælbælte	claude-haiku-5-5
-4/4	Premier Champion's Scaled Gloves	Førsteklasses Mesterkæmpens Skælhandsker	claude-haiku-5-5
+4/4	Premier Champion's Scaled Gloves	Førsteklasses Mesterkæmperens Skælhandsker	madsvcarlsen
 4/4	Premier Centurion's Scaled Boots	Førsteklasses Centurionens Skælstøvler	claude-haiku-5-5
 4/4	Premier Warlord's Scaled Chestplate	Førsteklasses Krigsherrens Skælbrystplade	claude-haiku-5-5
 4/4	Premier Warlord's Scaled Faceguard	Førsteklasses Krigsherrens Skælansigtsbeskytter	claude-haiku-5-5
@@ -16202,7 +16202,7 @@
 4/4	Premier General's Scaled Pauldrons	Førsteklasses Generalens Skælskulderstykker	claude-haiku-5-5
 4/4	Premier Legionnaire's Lamellar Armguards	Førsteklasses Legionærens Lamellearmskinner	claude-haiku-5-5
 4/4	Premier Legionnaire's Lamellar Belt	Førsteklasses Legionærens Lamellebælte	claude-haiku-5-5
-4/4	Premier Champion's Lamellar Gloves	Førsteklasses Mesterkæmpens Lamellehandsker	claude-haiku-5-5
+4/4	Premier Champion's Lamellar Gloves	Førsteklasses Mesterkæmperens Lamellehandsker	madsvcarlsen
 4/4	Premier Centurion's Lamellar Boots	Førsteklasses Centurionens Lamellestøvler	claude-haiku-5-5
 4/4	Premier Warlord's Lamellar Chestplate	Førsteklasses Krigsherrens Lamellebrystplade	claude-haiku-5-5
 4/4	Premier Warlord's Lamellar Faceguard	Førsteklasses Krigsherrens Lamelleansigtsbeskytter	claude-haiku-5-5
@@ -16220,12 +16220,12 @@
 4/0	Warden's Signet of Vigilance	Vogterens Signet af Årvågenhed	claude-haiku-5-5
 4/3	Spiritcaller Kilt	Åndekalderens Kilt	claude-haiku-5-5
 4/3	Spiritcaller Gloves	Åndekalderens Handsker	claude-haiku-5-5
-4/3	Spiritcaller Mantle	Åndekalderens Kappe	claude-haiku-5-5
+4/3	Spiritcaller Mantle	Åndekalderens Mantel	madsvcarlsen
 4/3	Spiritcaller Boots	Åndekalderens Støvler	claude-haiku-5-5
 15/5	Reins of the Spectral Bear	Spektralbjørnens Tøjler	claude-haiku-5-5
-4/0	Premier Grand Marshal's Tome of Restoration	Førsteklasses Storsmarskals Genopretningsfoliant	claude-haiku-5-5
-4/0	Premier Grand Marshal's Tome of Power	Førsteklasses Storsmarskals Kraftfoliant	claude-haiku-5-5
-4/6	Premier Grand Marshal's Barricade	Førsteklasses Storsmarskals Barrikade	claude-haiku-5-5
+4/0	Premier Grand Marshal's Tome of Restoration	Førsteklasses Stormarskallens Genopretningsfoliant	madsvcarlsen
+4/0	Premier Grand Marshal's Tome of Power	Førsteklasses Stormarskallens Kraftfoliant	madsvcarlsen
+4/6	Premier Grand Marshal's Barricade	Førsteklasses Stormarskallens Barrikade	madsvcarlsen
 4/6	Premier High Warlord's Barricade	Førsteklasses Overkrigsherrens Barrikade	claude-haiku-5-5
 2/19	Torch of Light	Lysets Fakkel	claude-haiku-5-5
 4/7	Steadfast Libram	Standhaftigt Libram	claude-haiku-5-5
@@ -16345,21 +16345,21 @@
 4/2	Bramblewood Boots	Brombærtræsstøvler	claude-haiku-5-5
 4/2	Bramblewood Belt	Brombærtræsbælte	claude-haiku-5-5
 4/3	Blood Guard's Chain Greaves	Blodgardistens Brynjebenskinner	madsvcarlsen
-4/2	Blood Guard's Dragonhide Treads	Blodgardens Drageskindsstøvler	claude-haiku-5-5
-4/1	Blood Guard's Dreadweave Walkers	Blodgardens Frygtvævssko	claude-haiku-5-5
-4/2	Blood Guard's Leather Walkers	Blodgardens Lædersko	claude-haiku-5-5
-4/3	Blood Guard's Mail Greaves	Blodgardens Brynjebenskinner	madsvcarlsen
-4/4	Blood Guard's Plate Greaves	Blodgardens Pladebenskinner	claude-haiku-5-5
-4/1	Blood Guard's Satin Walkers	Blodgardens Satinsko	claude-haiku-5-5
-4/1	Blood Guard's Silk Walkers	Blodgardens Silkesko	claude-haiku-5-5
-4/3	Blood Guard's Chain Vices	Blodgardens Brynjeklemmer	madsvcarlsen
-4/2	Blood Guard's Dragonhide Grips	Blodgardens Drageskindsgreb	claude-haiku-5-5
-4/2	Blood Guard's Leather Grips	Blodgardens Lædergreb	claude-haiku-5-5
-4/1	Blood Guard's Dreadweave Handwraps	Blodgardens Frygtvævshåndbind	claude-haiku-5-5
-4/3	Blood Guard's Mail Vices	Blodgardens Brynjeklemmer	madsvcarlsen
-4/4	Blood Guard's Plate Gauntlets	Blodgardens Pladehandsker	claude-haiku-5-5
-4/1	Blood Guard's Satin Handwraps	Blodgardens Satinhåndbind	claude-haiku-5-5
-4/1	Blood Guard's Silk Handwraps	Blodgardens Silkehåndbind	claude-haiku-5-5
+4/2	Blood Guard's Dragonhide Treads	Blodgardistens Drageskindsstøvler	madsvcarlsen
+4/1	Blood Guard's Dreadweave Walkers	Blodgardistens Frygtvævssko	madsvcarlsen
+4/2	Blood Guard's Leather Walkers	Blodgardistens Lædersko	madsvcarlsen
+4/3	Blood Guard's Mail Greaves	Blodgardistens Brynjebenskinner	madsvcarlsen
+4/4	Blood Guard's Plate Greaves	Blodgardistens Pladebenskinner	madsvcarlsen
+4/1	Blood Guard's Satin Walkers	Blodgardistens Satinsko	madsvcarlsen
+4/1	Blood Guard's Silk Walkers	Blodgardistens Silkesko	madsvcarlsen
+4/3	Blood Guard's Chain Vices	Blodgardistens Brynjeklemmer	madsvcarlsen
+4/2	Blood Guard's Dragonhide Grips	Blodgardistens Drageskindsgreb	madsvcarlsen
+4/2	Blood Guard's Leather Grips	Blodgardistens Lædergreb	madsvcarlsen
+4/1	Blood Guard's Dreadweave Handwraps	Blodgardistens Frygtvævshåndbind	madsvcarlsen
+4/3	Blood Guard's Mail Vices	Blodgardistens Brynjeklemmer	madsvcarlsen
+4/4	Blood Guard's Plate Gauntlets	Blodgardistens Pladehandsker	madsvcarlsen
+4/1	Blood Guard's Satin Handwraps	Blodgardistens Satinhåndbind	madsvcarlsen
+4/1	Blood Guard's Silk Handwraps	Blodgardistens Silkehåndbind	madsvcarlsen
 4/4	Legionnaire's Plate Hauberk	Legionærens Pladebrynje	claude-haiku-5-5
 4/4	Legionnaire's Plate Leggings	Legionærens Pladebenklæder	claude-haiku-5-5
 4/3	Legionnaire's Chain Hauberk	Legionærens Brynje	madsvcarlsen
@@ -16384,7 +16384,7 @@
 4/7	Libram of Fervor	Libram af Iver	claude-haiku-5-5
 4/4	Champion's Plate Shoulders	Mesterkæmperens Pladeskulderstykker	claude-haiku-5-5
 4/4	Champion's Plate Helm	Mesterkæmperens Pladehjelm	claude-haiku-5-5
-4/3	Champion's Chain Helm	Mesterkæmpens Brynjehjelm	madsvcarlsen
+4/3	Champion's Chain Helm	Mesterkæmperens Brynjehjelm	madsvcarlsen
 4/3	Champion's Chain Shoulders	Mesterkæmperens Brynjeskulderstykker	madsvcarlsen
 4/2	Champion's Dragonhide Headguard	Mesterkæmperens Drageskindshjelm	claude-haiku-5-5
 4/2	Champion's Dragonhide Shoulders	Mesterkæmperens Drageskindsskulderstykker	claude-haiku-5-5
@@ -16395,9 +16395,9 @@
 4/3	Champion's Mail Headguard	Mesterkæmperens Brynjehjelm	madsvcarlsen
 4/3	Champion's Mail Pauldrons	Mesterkæmperens Ringbrynjeskulderstykker	claude-haiku-5-5
 4/1	Champion's Satin Hood	Mesterkæmperens Satinhætte	claude-haiku-5-5
-4/1	Champion's Satin Mantle	Mesterkæmperens Satinkappe	claude-haiku-5-5
+4/1	Champion's Satin Mantle	Mesterkæmperens Satinmantel	madsvcarlsen
 4/1	Champion's Silk Cowl	Mesterkæmperens Silkehætte	claude-haiku-5-5
-4/1	Champion's Silk Mantle	Mesterkæmperens Silkekappe	claude-haiku-5-5
+4/1	Champion's Silk Mantle	Mesterkæmperens Silkemantel	madsvcarlsen
 4/3	Knight-Lieutenant's Chain Greaves	Ridderløjtnantens Brynjebenskinner	madsvcarlsen
 4/3	Knight-Lieutenant's Chain Vices	Ridderløjtnantens Brynjehandsker	madsvcarlsen
 4/2	Knight-Lieutenant's Dragonhide Grips	Ridderløjtnantens Drageskindshandsker	claude-haiku-5-5
@@ -16431,9 +16431,9 @@
 4/2	Lieutenant Commander's Leather Shoulders	Løjtnantkommandantens Læderskulderstykker	claude-haiku-5-5
 4/4	Lieutenant Commander's Plate Shoulders	Løjtnantkommandantens Pladeskulderstykker	claude-haiku-5-5
 4/1	Lieutenant Commander's Satin Hood	Løjtnantkommandantens Satinhætte	claude-haiku-5-5
-4/1	Lieutenant Commander's Satin Mantle	Løjtnantkommandantens Satinkappe	claude-haiku-5-5
+4/1	Lieutenant Commander's Satin Mantle	Løjtnantkommandantens Satinmantel	madsvcarlsen
 4/1	Lieutenant Commander's Silk Cowl	Løjtnantkommandantens Silkehætte	claude-haiku-5-5
-4/1	Lieutenant Commander's Silk Mantle	Løjtnantkommandantens Silkekappe	claude-haiku-5-5
+4/1	Lieutenant Commander's Silk Mantle	Løjtnantkommandantens Silkemantel	madsvcarlsen
 9/0	Tablet of Flame Shock VI	Tavle: Flammechok VI	claude-haiku-5-5
 9/0	Book of Ferocious Bite V	Bog: Glubsk Bid V	claude-haiku-5-5
 9/0	Manual of Eviscerate IX	Håndbog: Spræt Op IX	claude-haiku-5-5
@@ -16482,7 +16482,7 @@
 4/0	Master's Rod	Mesterstav	claude-haiku-5-5
 4/0	Eternal Rod	Evig Stav	claude-haiku-5-5
 9/0	Tome of Tranquilizing Shot	Foliant: Beroligende Skud	claude-haiku-5-5
-4/1	Twilight Cultist Mantle	Tusmørkets Kultistkappe	claude-haiku-5-5
+4/1	Twilight Cultist Mantle	Tusmørke-kultistens Mantel	madsvcarlsen
 4/1	Twilight Cultist Robe	Tusmørke-kultistens Kåbe	claude-haiku-5-5
 4/1	Twilight Cultist Cowl	Tusmørke-kultistens Hætte	claude-haiku-5-5
 12/0	Logistics Task Briefing X	Logistikbriefing X	claude-haiku-5-5
@@ -16679,7 +16679,7 @@
 4/1	90 Epic Frost Crown	90 Episk Frostkrone	claude-haiku-5-5
 4/1	90 Epic Frost Gloves	90 Episk Frosthandsker	claude-haiku-5-5
 4/1	90 Epic Frost Leggings	90 Episk Frostbenklæder	claude-haiku-5-5
-4/1	90 Epic Frost Mantle	90 Episk Frostkappe	claude-haiku-5-5
+4/1	90 Epic Frost Mantle	90 Episk Frostmantel	madsvcarlsen
 4/0	90 Epic Frost Neck	90 Episk Frosthalskæde	claude-haiku-5-5
 4/0	90 Epic Frost Ring	90 Episk Frostring	claude-haiku-5-5
 4/1	90 Epic Frost Robes	90 Episk Frostkåber	claude-haiku-5-5
@@ -16718,7 +16718,7 @@
 4/1	90 Green Frost Crown	90 Grøn Frostkrone	claude-haiku-5-5
 4/1	90 Green Frost Gloves	90 Grøn Frosthandsker	claude-haiku-5-5
 4/1	90 Green Frost Leggings	90 Grøn Frostbenklæder	claude-haiku-5-5
-4/1	90 Green Frost Mantle	90 Grøn Frostkappe	claude-haiku-5-5
+4/1	90 Green Frost Mantle	90 Grøn Frostmantel	madsvcarlsen
 4/0	90 Green Frost Neck	90 Grøn Frosthalskæde	claude-haiku-5-5
 4/0	90 Green Frost Ring	90 Grøn Frostring	claude-haiku-5-5
 4/1	90 Green Frost Robes	90 Grøn Frostkåber	claude-haiku-5-5
@@ -17227,7 +17227,7 @@ server	Myrmidon's Signet	Myrmidonens Signet	claude-haiku-5-5
 server	Icepane Warhammer	Isrude Krigshammer	claude-haiku-5-5
 server	Skeletal Club	Skeletkølle	claude-haiku-5-5
 server	Mark of Kern	Kerns Mærke	claude-haiku-5-5
-server	Mantle of Thieves	Tyvenes Kappe	claude-haiku-5-5
+server	Mantle of Thieves	Tyvenes Mantel	madsvcarlsen
 server	Stonesplinter Axe	Stensplinter-økse	claude-haiku-5-5
 server	Stonesplinter Dagger	Stensplinter-dolk	claude-haiku-5-5
 server	Stonesplinter Mace	Stensplinter-kølle	claude-haiku-5-5
@@ -17384,7 +17384,7 @@ server	Barbaric Cloth Vest	Barbarisk Stofvest	claude-haiku-5-5
 server	Ceremonial Leather Harness	Ceremonielt Læderseletøj	claude-haiku-5-5
 server	Ceremonial Leather Gloves	Ceremonielle Læderhandsker	claude-haiku-5-5
 server	Ceremonial Leather Loincloth	Ceremonielt Læderlændeklæde	claude-haiku-5-5
-server	Ghostly Mantle	Spøgelsesagtig Kappe	claude-haiku-5-5
+server	Ghostly Mantle	Spøgelsesagtig Mantel	madsvcarlsen
 server	Dargol's Hauberk	Dargols Brynje	claude-haiku-5-5
 server	Farmer's Shovel	Bondens Spade	claude-haiku-5-5
 server	Flesh Piercer	Kødgennemborer	claude-haiku-5-5
@@ -17414,7 +17414,7 @@ server	Brackwater Shield	Brakvandsskjold	claude-haiku-5-5
 server	Burnished Shield	Blankpoleret Skjold	claude-haiku-5-5
 server	Lambent Scale Shield	Lysende Skælskjold	claude-haiku-5-5
 server	Decapitating Sword	Halshuggende Sværd	claude-haiku-5-5
-server	Feline Mantle	Kattens Kappe	claude-haiku-5-5
+server	Feline Mantle	Kattens Mantel	madsvcarlsen
 server	Staff of Nobles	Adelens Stav	claude-haiku-5-5
 server	Monogrammed Sash	Monogrammeret Skærf	claude-haiku-5-5
 server	Silver-thread Robe	Sølvtrådskåbe	claude-haiku-5-5
@@ -17804,7 +17804,7 @@ server	Sage's Bracers	Vismandens Armskinner	claude-haiku-5-5
 server	Sage's Cloak	Vismandens Kappe	claude-haiku-5-5
 server	Sage's Gloves	Vismandens Handsker	claude-haiku-5-5
 server	Sage's Pants	Vismandens Bukser	claude-haiku-5-5
-server	Sage's Mantle	Vismandens Kappe	claude-haiku-5-5
+server	Sage's Mantle	Vismandens Mantel	madsvcarlsen
 server	Sword of Zeal	Sværd af Nidkærhed	claude-haiku-5-5
 server	Mutant Scale Breastplate	Mutant Skælbrystplade	claude-haiku-5-5
 server	Raven's Claws	Ravnens Klør	claude-haiku-5-5
@@ -17819,7 +17819,7 @@ server	Julie's Dagger	Julies Dolk	claude-haiku-5-5
 server	Armor Piercer	Pansergennemborer	claude-haiku-5-5
 server	Thornspike	Tornpig	claude-haiku-5-5
 server	Death Speaker Robes	Dødstalerkjortler	claude-haiku-5-5
-server	Death Speaker Mantle	Dødstalerkappe	claude-haiku-5-5
+server	Death Speaker Mantle	Dødstalermantel	madsvcarlsen
 server	Tusken Helm	Tusken-hjelm	claude-haiku-5-5
 server	Corpsemaker	Ligmager	claude-haiku-5-5
 server	Whisperwind Headdress	Hviskevindshovedpynt	claude-haiku-5-5
@@ -17831,7 +17831,7 @@ server	Agamaggan's Clutch	Agamaggans Greb	claude-haiku-5-5
 server	Heart of Agamaggan	Agamaggans Hjerte	claude-haiku-5-5
 server	Stygian Bone Amulet	Stygisk Benamulet	claude-haiku-5-5
 server	Nightstalker Bow	Natsnigjægerbue	madsvcarlsen
-server	Batwing Mantle	Flagermusvingekappe	claude-haiku-5-5
+server	Batwing Mantle	Flagermusvingemantel	madsvcarlsen
 server	Medal of Courage	Modets Medalje	claude-haiku-5-5
 server	Marbled Buckler	Marmoreret Rundskjold	claude-haiku-5-5
 server	Stonefist Girdle	Stennævebælte	claude-haiku-5-5
@@ -17880,7 +17880,7 @@ server	Elder's Bracers	Den Gamles Armskinner	madsvcarlsen
 server	Elder's Cloak	Den Gamles Kappe	madsvcarlsen
 server	Elder's Hat	Den Gamles Hat	madsvcarlsen
 server	Elder's Gloves	Den Gamles Handsker	madsvcarlsen
-server	Elder's Mantle	Den Gamles Kappe	madsvcarlsen
+server	Elder's Mantle	Den Gamles Mantel	madsvcarlsen
 server	Elder's Pants	Den Gamles Bukser	madsvcarlsen
 server	Elder's Robe	Den Gamles Kåbe	madsvcarlsen
 server	Elder's Sash	Den Gamles Skærf	madsvcarlsen
@@ -17909,7 +17909,7 @@ server	Twilight Pants	Tusmørkebukser	claude-haiku-5-5
 server	Twilight Cowl	Tusmørkehætte	claude-haiku-5-5
 server	Twilight Gloves	Tusmørkehandsker	claude-haiku-5-5
 server	Twilight Boots	Tusmørkestøvler	claude-haiku-5-5
-server	Twilight Mantle	Tusmørkekappe	claude-haiku-5-5
+server	Twilight Mantle	Tusmørkemantel	madsvcarlsen
 server	Twilight Cape	Tusmørkekappe	claude-haiku-5-5
 server	Twilight Cuffs	Tusmørkemanchetter	claude-haiku-5-5
 server	Twilight Belt	Tusmørkebælte	claude-haiku-5-5
@@ -17938,7 +17938,7 @@ server	Regal Leggings	Kongelige Benklæder	claude-haiku-5-5
 server	Regal Wizard Hat	Kongelig Troldmandshat	claude-haiku-5-5
 server	Regal Gloves	Kongelige Handsker	claude-haiku-5-5
 server	Regal Boots	Kongelige Støvler	claude-haiku-5-5
-server	Regal Mantle	Kongelig Kappe	claude-haiku-5-5
+server	Regal Mantle	Kongelig Mantel	madsvcarlsen
 server	Regal Cloak	Kongelig Kappe	claude-haiku-5-5
 server	Regal Cuffs	Kongelige Manchetter	claude-haiku-5-5
 server	Regal Sash	Kongelig Skærf	claude-haiku-5-5
@@ -18002,7 +18002,7 @@ server	Mistscape Stave	Tågelandskabsstav	claude-haiku-5-5
 server	Talvash's Enhancing Necklace	Talvashs Forstærkende Halskæde	claude-haiku-5-5
 server	Torturing Poker	Torturerende Ildjern	claude-haiku-5-5
 server	Bloody Brass Knuckles	Blodige Messingknoer	claude-haiku-5-5
-server	Bloodmage Mantle	Blodmagikerens Kappe	claude-haiku-5-5
+server	Bloodmage Mantle	Blodmagikerens Mantel	madsvcarlsen
 server	Orb of the Forgotten Seer	Den Glemte Spåmands Kugle	claude-haiku-5-5
 server	Ironspine's Eye	Jernrygrads Øje	claude-haiku-5-5
 server	Ironspine's Fist	Jernrygrads Næve	claude-haiku-5-5
@@ -18014,7 +18014,7 @@ server	Necrotic Wand	Nekrotisk Tryllestav	claude-haiku-5-5
 server	Blighted Leggings	Forpestede Benklæder	claude-haiku-5-5
 server	Loksey's Training Stick	Lokseys Træningsstok	claude-haiku-5-5
 server	Robe of Doan	Doans Kåbe	claude-haiku-5-5
-server	Mantle of Doan	Doans Kappe	claude-haiku-5-5
+server	Mantle of Doan	Doans Mantel	madsvcarlsen
 server	Illusionary Rod	Illusorisk Stav	claude-haiku-5-5
 server	Hypnotic Blade	Hypnotisk Klinge	claude-haiku-5-5
 server	Ravager	Hærgeren	claude-haiku-5-5
@@ -18036,7 +18036,7 @@ server	Fight Club	Kampklub	claude-haiku-5-5
 server	Explorers' League Commendation	Udforskerligaens Anbefaling	claude-haiku-5-5
 server	Vile Protector	Ondskabsfuld Beskytter	claude-haiku-5-5
 server	Omega Orb	Omegakugle	claude-haiku-5-5
-server	Mantle of Woe	Sorgens Kappe	claude-haiku-5-5
+server	Mantle of Woe	Sorgens Mantel	madsvcarlsen
 server	Vorrel's Boots	Vorrels Støvler	claude-haiku-5-5
 server	Dreamslayer	Drømmebanemand	madsvcarlsen
 server	Bloodspiller	Blodspilder	claude-haiku-5-5
@@ -18058,7 +18058,7 @@ server	Hibernal Boots	Vinterdvalestøvler	claude-haiku-5-5
 server	Hibernal Bracers	Vinterdvalearmskinner	claude-haiku-5-5
 server	Hibernal Cloak	Vinterdvalekappe	claude-haiku-5-5
 server	Hibernal Gloves	Vinterdvalehandsker	claude-haiku-5-5
-server	Hibernal Mantle	Vinterdvalekappe	claude-haiku-5-5
+server	Hibernal Mantle	Vinterdvalemantel	madsvcarlsen
 server	Hibernal Pants	Vinterdvalebukser	claude-haiku-5-5
 server	Hibernal Robe	Vinterdvalekåbe	claude-haiku-5-5
 server	Hibernal Sash	Vinterdvaleskærf	claude-haiku-5-5
@@ -18306,7 +18306,7 @@ server	Gemshale Pauldrons	Ædelstensskiferskulderstykker	claude-haiku-5-5
 server	Masons Fraternity Ring	Murerbroderskabets Ring	claude-haiku-5-5
 server	Engineer's Guild Headpiece	Ingeniørlaugets Hovedstykke	claude-haiku-5-5
 server	Fire-welded Bracers	Ildsvejsede Armskinner	claude-haiku-5-5
-server	Fairywing Mantle	Feevingekappe	claude-haiku-5-5
+server	Fairywing Mantle	Feevingemantel	madsvcarlsen
 server	Talvash's Gold Ring	Talvashs Guldring	claude-haiku-5-5
 server	Nogg's Gold Ring	Noggs Guldring	claude-haiku-5-5
 server	Mechanic's Pipehammer	Mekanikerens Rørhammer	claude-haiku-5-5
@@ -19189,7 +19189,7 @@ server	Searing Blade	Svidende Klinge	claude-haiku-5-5
 server	Thorbia's Gauntlets	Thorbias Panserhandsker	claude-haiku-5-5
 server	Band of Purification	Luttringens Ring	claude-haiku-5-5
 server	Redbeard Crest	Rødskægs Våbenskjold	claude-haiku-5-5
-server	Magician's Mantle	Magikerens Kappe	claude-haiku-5-5
+server	Magician's Mantle	Magikerens Mantel	madsvcarlsen
 server	Drakewing Bands	Dragevingebånd	claude-haiku-5-5
 server	Staff of Hale Magefire	Hale Magefires Stav	claude-haiku-5-5
 server	Maiden's Circle	Jomfruens Kreds	claude-haiku-5-5
@@ -19204,7 +19204,7 @@ server	Cow King's Hide	Kokongens Hud	claude-haiku-5-5
 server	Dreamsinger Legguards	Drømmesangerens Benskinner	claude-haiku-5-5
 server	Silver-lined Belt	Sølvforet Bælte	claude-haiku-5-5
 server	Yorgen Bracers	Yorgens Armskinner	claude-haiku-5-5
-server	Elder Wizard's Mantle	Den Gamle Troldmands Kappe	madsvcarlsen
+server	Elder Wizard's Mantle	Den Gamle Troldmands Mantel	madsvcarlsen
 server	Axe of Rin'ji	Rin'jis Økse	claude-haiku-5-5
 server	Serathil	Serathil	claude-haiku-5-5
 server	Killmaim	Killmaim	claude-haiku-5-5
@@ -19345,7 +19345,7 @@ server	Demonskin Gloves	Dæmonhudhandsker	claude-haiku-5-5
 server	Phase Blade	Faseklinge	claude-haiku-5-5
 server	Venomspitter	Giftspytter	claude-haiku-5-5
 server	Fallbrush Handgrips	Efterårsbusk Håndbeskyttere	claude-haiku-5-5
-server	Sunderseer Mantle	Splitseerkappe	claude-haiku-5-5
+server	Sunderseer Mantle	Splitseermantel	madsvcarlsen
 server	Hurd Smasher	Hørknuser	claude-haiku-5-5
 server	Crushridge Bindings	Knuserygbindinger	claude-haiku-5-5
 server	Armswake Cloak	Armvækkerkappe	claude-haiku-5-5
@@ -19395,7 +19395,7 @@ server	Bonescraper	Knoglerisper	claude-haiku-5-5
 server	Fire Striders	Ildskridtere	claude-haiku-5-5
 server	Slavedriver's Cane	Slavepiskerens Stok	claude-haiku-5-5
 server	Band of Flesh	Kødets Ring	claude-haiku-5-5
-server	Soulstealer Mantle	Sjæletyvens Kappe	claude-haiku-5-5
+server	Soulstealer Mantle	Sjæletyvens Mantel	madsvcarlsen
 server	Crest of Retribution	Gengældelsens Kam	claude-haiku-5-5
 server	Royal Tribunal Cloak	Kongelig Tribunalkappe	claude-haiku-5-5
 server	Miniature Cannon Balls	Miniature Kanonkugler	claude-haiku-5-5
@@ -19816,7 +19816,7 @@ server	Dokebi Cape	Dokebi-kappe	claude-haiku-5-5
 server	Dokebi Gloves	Dokebi-handsker	claude-haiku-5-5
 server	Dokebi Hat	Dokebi-hat	claude-haiku-5-5
 server	Dokebi Leggings	Dokebi-benklæder	claude-haiku-5-5
-server	Dokebi Mantle	Dokebi-kappe	claude-haiku-5-5
+server	Dokebi Mantle	Dokebi-mantel	madsvcarlsen
 server	Hawkeye's Cord	Falkeøjes Snorebælte	madsvcarlsen
 server	Hawkeye's Shoes	Falkeøjes Sko	claude-haiku-5-5
 server	Hawkeye's Bracers	Falkeøjes Armskinner	claude-haiku-5-5
@@ -19831,7 +19831,7 @@ server	Warden's Footpads	Vogterens Fodpolstre	claude-haiku-5-5
 server	Warden's Wristbands	Vogterens Armbind	claude-haiku-5-5
 server	Warden's Wraps	Vogterens Håndbind	claude-haiku-5-5
 server	Warden's Cloak	Vogterens Kappe	claude-haiku-5-5
-server	Warden's Mantle	Vogterens Kappe	claude-haiku-5-5
+server	Warden's Mantle	Vogterens Mantel	madsvcarlsen
 server	Warden's Wizard Hat	Vogterens Troldmandshat	claude-haiku-5-5
 server	Warden's Woolies	Vogterens Uldbenklæder	claude-haiku-5-5
 server	Warden's Gloves	Vogterens Handsker	claude-haiku-5-5
@@ -19851,7 +19851,7 @@ server	Necropile Robe	Ligbunkekåbe	claude-haiku-5-5
 server	Necropile Cuffs	Ligbunkemanchetter	claude-haiku-5-5
 server	Necropile Boots	Ligbunkestøvler	claude-haiku-5-5
 server	Necropile Leggings	Ligbunkebenklæder	claude-haiku-5-5
-server	Necropile Mantle	Ligbunkekappe	claude-haiku-5-5
+server	Necropile Mantle	Ligbunkemantel	madsvcarlsen
 server	Cadaverous Belt	Ligblegt Bælte	claude-haiku-5-5
 server	Cadaverous Armor	Ligbleg Rustning	claude-haiku-5-5
 server	Cadaverous Leggings	Ligblege Benklæder	claude-haiku-5-5
@@ -19872,7 +19872,7 @@ server	Keeper's Cloak	Vogterens Kappe	claude-haiku-5-5
 server	Keeper's Gloves	Vogterens Handsker	claude-haiku-5-5
 server	Keeper's Wreath	Vogterens Krans	claude-haiku-5-5
 server	Keeper's Woolies	Vogterens Uldbenklæder	claude-haiku-5-5
-server	Keeper's Mantle	Vogterens Kappe	claude-haiku-5-5
+server	Keeper's Mantle	Vogterens Mantel	madsvcarlsen
 server	Pridelord Armor	Flokherrens Rustning	claude-haiku-5-5
 server	Pridelord Boots	Flokherrens Støvler	claude-haiku-5-5
 server	Pridelord Bands	Flokherrens Armbånd	claude-haiku-5-5
@@ -20622,7 +20622,7 @@ server	Beaststalker's Boots	Bæstsnigjægerens Støvler	madsvcarlsen
 server	Beaststalker's Gloves	Bæstsnigjægerens Handsker	madsvcarlsen
 server	Beaststalker's Cap	Bæstsnigjægerens Hue	madsvcarlsen
 server	Beaststalker's Pants	Bæstsnigjægerens Bukser	madsvcarlsen
-server	Beaststalker's Mantle	Bæstsnigjægerens Skulderkappe	madsvcarlsen
+server	Beaststalker's Mantle	Bæstsnigjægerens Mantel	madsvcarlsen
 server	Beaststalker's Belt	Bæstsnigjægerens Bælte	madsvcarlsen
 server	Beaststalker's Bindings	Bæstsnigjægerens Armskinner	madsvcarlsen
 server	Magister's Boots	Magisterens Støvler	claude-haiku-5-5
@@ -20632,19 +20632,19 @@ server	Magister's Belt	Magisterens Bælte	claude-haiku-5-5
 server	Magister's Crown	Magisterens Krone	claude-haiku-5-5
 server	Magister's Leggings	Magisterens Benklæder	claude-haiku-5-5
 server	Magister's Robes	Magisterens Kåber	claude-haiku-5-5
-server	Magister's Mantle	Magisterens Skulderkappe	claude-haiku-5-5
+server	Magister's Mantle	Magisterens Mantel	madsvcarlsen
 server	Devout Robe	Hengiven Kåbe	claude-haiku-5-5
 server	Devout Sandals	Hengivne Sandaler	claude-haiku-5-5
 server	Devout Gloves	Hengivne Handsker	claude-haiku-5-5
 server	Devout Crown	Hengiven Krone	claude-haiku-5-5
 server	Devout Skirt	Hengivent Skørt	claude-haiku-5-5
-server	Devout Mantle	Hengiven Skulderkappe	claude-haiku-5-5
+server	Devout Mantle	Hengiven Mantel	madsvcarlsen
 server	Devout Belt	Hengivent Bælte	claude-haiku-5-5
 server	Devout Bracers	Hengivne Armskinner	claude-haiku-5-5
 server	Dreadmist Mask	Frygttågemaske	claude-haiku-5-5
 server	Dreadmist Leggings	Frygttågebenklæder	claude-haiku-5-5
 server	Dreadmist Robe	Frygttågekåbe	claude-haiku-5-5
-server	Dreadmist Mantle	Frygttågeskulderkappe	claude-haiku-5-5
+server	Dreadmist Mantle	Frygttågemantel	madsvcarlsen
 server	Dreadmist Belt	Frygttågebælte	claude-haiku-5-5
 server	Dreadmist Bracers	Frygttågearmskinner	claude-haiku-5-5
 server	Dreadmist Sandals	Frygttågesandaler	claude-haiku-5-5
@@ -20963,7 +20963,7 @@ server	Sacred Cloth Leggings	Hellige Stofbenklæder	claude-haiku-5-5
 server	Fel Hardened Bracers	Fælhærdede Armskinner	claude-haiku-5-5
 server	Xorothian Firestick	Xorothisk Ildstok	claude-haiku-5-5
 server	Dreadguard's Protector	Rædselsvagtens Beskytter	madsvcarlsen
-server	Diabolic Mantle	Djævelsk Kappe	claude-haiku-5-5
+server	Diabolic Mantle	Djævelsk Mantel	madsvcarlsen
 server	Specter's Blade	Spøgelsets Klinge	claude-haiku-5-5
 server	Malicious Axe	Ondsindet Økse	claude-haiku-5-5
 server	Oblivion's Touch	Glemslens Berøring	claude-haiku-5-5
@@ -21010,7 +21010,7 @@ server	Foreman's Head Protector	Formandens Hovedbeskytter	claude-haiku-5-5
 server	Dragonskin Cowl	Drageskindshætte	claude-haiku-5-5
 server	Kayser's Boots of Precision	Kaysers Støvler af Præcision	claude-haiku-5-5
 server	Marksman's Girdle	Skarpskytterens Bælte	claude-haiku-5-5
-server	Mantle of Lost Hope	Kappe af Tabt Håb	claude-haiku-5-5
+server	Mantle of Lost Hope	Mantel af Tabt Håb	madsvcarlsen
 server	Greaves of Withering Despair	Benskinner af Visnende Fortvivlelse	claude-haiku-5-5
 server	Dark Warder's Pauldrons	Vogterens Mørke Skulderstykker	claude-haiku-5-5
 server	Verek's Leash	Vereks Snor	claude-haiku-5-5
@@ -21120,34 +21120,34 @@ server	Seed of Renewal	Fornyelsens Frø	claude-haiku-5-5
 server	Filcher's Cowl	Snyderens Hætte	claude-haiku-5-5
 server	Note from Gregory	Seddel fra Gregers	madsvcarlsen
 server	Red Bag	Rød Taske	claude-haiku-5-5
-server	Feralheart Sash	Vildhjertets Skærf	claude-haiku-5-5
-server	Feralheart Galoshes	Vildhjertegaloscher	claude-haiku-5-5
-server	Feralheart Wraps	Vildhjertets Håndbind	claude-haiku-5-5
-server	Feralheart Hands	Vildhjertehandsker	claude-haiku-5-5
-server	Feralheart Cord	Vildhjertets Snorebælte	madsvcarlsen
-server	Feralheart Sandals	Vildhjertesandaler	claude-haiku-5-5
-server	Feralheart Bindings	Vildhjertets Armbind	claude-haiku-5-5
-server	Feralheart Embrace	Vildhjertebrystdel	claude-haiku-5-5
-server	Feralheart Gauntlets	Vildhjertepanserhandsker	claude-haiku-5-5
-server	Feralheart Mantle	Vildhjertets Mantel	claude-haiku-5-5
-server	Feralheart Headdress	Vildhjertehovedbeklædning	claude-haiku-5-5
-server	Feralheart Pants	Vildhjertebukser	claude-haiku-5-5
-server	Feralheart Bands	Vildhjertearmbånd	claude-haiku-5-5
-server	Feralheart Girdle	Vildhjertets Bælte	claude-haiku-5-5
-server	Feralheart Epaulets	Vildhjertets Skulderstykker	claude-haiku-5-5
-server	Feralheart Trousers	Vildhjertebukser	claude-haiku-5-5
-server	Feralheart Cap	Vildhjertehue	claude-haiku-5-5
-server	Feralheart Fists	Vildhjertehandsker	claude-haiku-5-5
-server	Feralheart Walkers	Vildhjertestøvler	claude-haiku-5-5
-server	Feralheart Tunic	Vildhjertekjortel	claude-haiku-5-5
-server	Feralheart Wristguards	Håndledsstykker af Vildhjerte	claude-haiku-5-5
-server	Feralheart Waistguard	Taljestykke af Vildhjerte	claude-haiku-5-5
-server	Feralheart Pauldrons	Skulderstykker af Vildhjerte	claude-haiku-5-5
-server	Feralheart Legguards	Benstykker af Vildhjerte	claude-haiku-5-5
-server	Feralheart Faceguard	Vildhjertehjelm	claude-haiku-5-5
-server	Feralheart Grips	Vildhjertehandsker	claude-haiku-5-5
-server	Feralheart Treads	Vildhjertestøvler	claude-haiku-5-5
-server	Feralheart Armor	Vildhjerterustning	claude-haiku-5-5
+server	Feralheart Sash	Vildskabshjertets Skærf	madsvcarlsen
+server	Feralheart Galoshes	Vildskabshjertets Galoscher	madsvcarlsen
+server	Feralheart Wraps	Vildskabshjertets Håndbind	madsvcarlsen
+server	Feralheart Hands	Vildskabshjertets Handsker	madsvcarlsen
+server	Feralheart Cord	Vildskabshjertets Snorebælte	madsvcarlsen
+server	Feralheart Sandals	Vildskabshjertets Sandaler	madsvcarlsen
+server	Feralheart Bindings	Vildskabshjertets Armbind	madsvcarlsen
+server	Feralheart Embrace	Vildskabshjertets Brystdel	madsvcarlsen
+server	Feralheart Gauntlets	Vildskabshjertets Panserhandsker	madsvcarlsen
+server	Feralheart Mantle	Vildskabshjertets Mantel	madsvcarlsen
+server	Feralheart Headdress	Vildskabshjertets Hovedbeklædning	madsvcarlsen
+server	Feralheart Pants	Vildskabshjertets Bukser	madsvcarlsen
+server	Feralheart Bands	Vildskabshjertets Armbånd	madsvcarlsen
+server	Feralheart Girdle	Vildskabshjertets Bælte	madsvcarlsen
+server	Feralheart Epaulets	Vildskabshjertets Skulderstykker	madsvcarlsen
+server	Feralheart Trousers	Vildskabshjertets Bukser	madsvcarlsen
+server	Feralheart Cap	Vildskabshjertets Hue	madsvcarlsen
+server	Feralheart Fists	Vildskabshjertets Handsker	madsvcarlsen
+server	Feralheart Walkers	Vildskabshjertets Støvler	madsvcarlsen
+server	Feralheart Tunic	Vildskabshjertets Kjortel	madsvcarlsen
+server	Feralheart Wristguards	Vildskabshjertets Håndledsstykker	madsvcarlsen
+server	Feralheart Waistguard	Vildskabshjertets Taljestykke	madsvcarlsen
+server	Feralheart Pauldrons	Vildskabshjertets Skulderstykker	madsvcarlsen
+server	Feralheart Legguards	Vildskabshjertets Benstykker	madsvcarlsen
+server	Feralheart Faceguard	Vildskabshjertets Hjelm	madsvcarlsen
+server	Feralheart Grips	Vildskabshjertets Handsker	madsvcarlsen
+server	Feralheart Treads	Vildskabshjertets Støvler	madsvcarlsen
+server	Feralheart Armor	Vildskabshjertets Rustning	madsvcarlsen
 server	Darkmantle Grips	Mørkets Greb	claude-haiku-5-5
 server	Darkmantle Footpads	Mørkets Tøfler	claude-haiku-5-5
 server	Battleboots of Heroism	Kampstøvler af Heltemod	claude-haiku-5-5
@@ -21158,7 +21158,7 @@ server	Pauldrons of Heroism	Skulderstykker af Heltemod	claude-haiku-5-5
 server	Legguards of Heroism	Benstykker af Heltemod	claude-haiku-5-5
 server	Faceguard of Heroism	Hjelm af Heltemod	claude-haiku-5-5
 server	Handguards of Heroism	Handsker af Heltemod	claude-haiku-5-5
-server	Sabatons of Heroism	Heltemodets Støvler	claude-haiku-5-5
+server	Sabatons of Heroism	Støvler af Heltemod	madsvcarlsen
 server	Chestguard of Heroism	Brystdel af Heltemod	claude-haiku-5-5
 server	Beastmaster's Treads	Bæstherskerens Støvler	claude-haiku-5-5
 server	Beastmaster's Gauntlets	Bæstherskerens Panserhandsker	claude-haiku-5-5
@@ -21166,34 +21166,34 @@ server	Sorcerer's Gauntlets	Troldmandens Panserhandsker	claude-haiku-5-5
 server	Sorcerer's Sandals	Troldmandens Sandaler	claude-haiku-5-5
 server	Virtuous Mitts	Dydige Handsker	claude-haiku-5-5
 server	Virtuous Wraps	Dydige Svøb	claude-haiku-5-5
-server	Virtuous Cord	Den Dydiges Snorebælte	madsvcarlsen
+server	Virtuous Cord	Dydigt Snorebælte	madsvcarlsen
 server	Virtuous Epaulets	Dydige Skulderstykker	claude-haiku-5-5
 server	Virtuous Leggings	Dydige Benklæder	claude-haiku-5-5
 server	Virtuous Cowl	Dydig Hætte	claude-haiku-5-5
 server	Virtuous Hands	Dydige Handsker	claude-haiku-5-5
 server	Virtuous Slippers	Dydige Tøfler	claude-haiku-5-5
 server	Virtuous Gown	Dydig Robe	claude-haiku-5-5
-server	Soulforge Warboots	Sjælesmedjekrigsstøvler	claude-haiku-5-5
-server	Soulforge Greathelm	Sjælesmedjestorhjelm	claude-haiku-5-5
+server	Soulforge Warboots	Sjælesmedjens Krigsstøvler	madsvcarlsen
+server	Soulforge Greathelm	Sjælesmedjens Storhjelm	madsvcarlsen
 server	Soulforge Bindings	Sjælesmedjens Armbind	claude-haiku-5-5
 server	Soulforge Cord	Sjælesmedjens Snorebælte	madsvcarlsen
 server	Soulforge Epaulets	Sjælesmedjens Skulderstykker	claude-haiku-5-5
 server	Soulforge Leggings	Sjælesmedjens Benklæder	claude-haiku-5-5
 server	Soulforge Crown	Sjælesmedjens Krone	claude-haiku-5-5
-server	Soulforge Fists	Sjælesmedjehandsker	claude-haiku-5-5
-server	Soulforge Treads	Sjælesmedjestøvler	claude-haiku-5-5
-server	Soulforge Embrace	Sjælesmedjebrystdel	claude-haiku-5-5
-server	Soulforge Wristguards	Håndledsstykker af Sjælesmedje	claude-haiku-5-5
-server	Soulforge Waistguard	Taljestykke af Sjælesmedje	claude-haiku-5-5
-server	Soulforge Pauldrons	Skulderstykker af Sjælesmedje	claude-haiku-5-5
-server	Soulforge Legguards	Benstykker af Sjælesmedje	claude-haiku-5-5
-server	Soulforge Faceguard	Sjælesmedjehjelm	claude-haiku-5-5
-server	Soulforge Handguards	Sjælesmedjehandsker	claude-haiku-5-5
-server	Soulforge Sabatons	Sjælesmedjestøvler	claude-haiku-5-5
-server	Soulforge Chestguards	Sjælesmedjebrystdel	claude-haiku-5-5
+server	Soulforge Fists	Sjælesmedjens Handsker	madsvcarlsen
+server	Soulforge Treads	Sjælesmedjens Støvler	madsvcarlsen
+server	Soulforge Embrace	Sjælesmedjens Brystdel	madsvcarlsen
+server	Soulforge Wristguards	Sjælesmedjens Håndledsstykker	madsvcarlsen
+server	Soulforge Waistguard	Sjælesmedjens Taljestykke	madsvcarlsen
+server	Soulforge Pauldrons	Sjælesmedjens Skulderstykker	madsvcarlsen
+server	Soulforge Legguards	Sjælesmedjens Benstykker	madsvcarlsen
+server	Soulforge Faceguard	Sjælesmedjens Hjelm	madsvcarlsen
+server	Soulforge Handguards	Sjælesmedjens Handsker	madsvcarlsen
+server	Soulforge Sabatons	Sjælesmedjens Støvler	madsvcarlsen
+server	Soulforge Chestguards	Sjælesmedjens Brystdel	madsvcarlsen
 server	Slippers of The Five Thunders	Tøfler af De Fem Tordener	claude-haiku-5-5
 server	Bracers of The Five Thunders	Armskinne af De Fem Tordener	claude-haiku-5-5
-server	Sash of The Five Thunders	Sjærp af De Fem Tordener	claude-haiku-5-5
+server	Sash of The Five Thunders	Skærf af De Fem Tordener	madsvcarlsen
 server	Mantle of The Five Thunders	Mantel af De Fem Tordener	claude-haiku-5-5
 server	Leggings of The Five Thunders	Benklæder af De Fem Tordener	claude-haiku-5-5
 server	Crown of The Five Thunders	Krone af De Fem Tordener	claude-haiku-5-5
@@ -21233,7 +21233,7 @@ server	Inquisition Girdle	Inkvisitionens Bælte	claude-haiku-5-5
 server	Forsaken Greataxe	Forladt Storøkse	claude-haiku-5-5
 server	Gnarled Necromancer's Staff	Knudret Nekromantens Stav	claude-haiku-5-5
 server	Sharpened Cirrusfly Stinger	Hvæsset Cirrusflybrod	claude-haiku-5-5
-server	Violet Sash	Violet Sjærp	claude-haiku-5-5
+server	Violet Sash	Violet Skærf	madsvcarlsen
 server	Gravewalker Boots	Gravvandrerstøvler	claude-haiku-5-5
 server	Undead Knight's Bracers	Udødridderens Armskinne	claude-haiku-5-5
 server	Cleansed Felbloom	Renset Felblomst	claude-haiku-5-5
@@ -21343,7 +21343,7 @@ server	Theramore Handguards	Teramor-håndbeskyttere	madsvcarlsen
 server	Theramore Shoulderpads	Teramor-skulderstykker	madsvcarlsen
 server	Theramore Shoulders	Teramor-skulderstykker	madsvcarlsen
 server	Theramore Epaulets	Teramor-skulderklapper	madsvcarlsen
-server	Theramore Mantle	Teramor-kappe	madsvcarlsen
+server	Theramore Mantle	Teramor-mantel	madsvcarlsen
 server	Theramore Spaulders	Teramor-skulderstykker	madsvcarlsen
 server	Darkspear Raider's Cloak	Mørkspydsplyndrerens Kappe	claude-haiku-5-5
 server	Darkspear Raider's Reaper	Mørkspydsplyndrerens Leer	claude-haiku-5-5
@@ -21691,7 +21691,7 @@ server	Seed of Eternity	Evighedens Frø	claude-haiku-5-5
 server	Bandalar's Grasp	Bandalars Greb	claude-haiku-5-5
 server	Moonwake Bands	Månevågne Armbånd	claude-haiku-5-5
 server	Grovewalker Treads	Lundvandrerstøvler	claude-haiku-5-5
-server	Mantle of the Greatstag	Storhjortens Kappe	claude-haiku-5-5
+server	Mantle of the Greatstag	Storhjortens Mantel	madsvcarlsen
 server	Stormroot Bindings	Stormrodsbindinger	claude-haiku-5-5
 server	Rootbreaker Boots	Rodbryderstøvler	claude-haiku-5-5
 server	Drape of the Black Thorn	Sortdorns Draperi	claude-haiku-5-5
@@ -21725,7 +21725,7 @@ server	Spiritbound Wristguards	Åndebundne Håndledsbeskyttere	claude-haiku-5-5
 server	Greathelm of the Colossus	Kolossens Storhjelm	claude-haiku-5-5
 server	Phantom Commander Cloak	Spøgelseskommandørens Kappe	claude-haiku-5-5
 server	Wraithfang Knives	Genfærdshugtandknive	claude-haiku-5-5
-server	Spritewing Mantle	Vættevingekappe	madsvcarlsen
+server	Spritewing Mantle	Vættevingemantel	madsvcarlsen
 server	Vaelorian's Clutches	Vaeloriens Kløer	claude-haiku-5-5
 server	Legionstriders	Legionsløbere	claude-haiku-5-5
 server	Legguards of the Last Stand	Benskinner af Den Sidste Modstand	claude-haiku-5-5
@@ -21913,7 +21913,7 @@ server	Scarletfang Vest	Skarlagenhugtandvest	claude-haiku-5-5
 server	Mask of the Dreadmother	Maske af Rædselsmoderen	claude-haiku-5-5
 server	Venomclasp Gauntlets	Giftspændepanserhandsker	claude-haiku-5-5
 server	The Hanging Thread	Den Hængende Tråd	claude-haiku-5-5
-server	Gravesilk Mantle	Gravsilkekappe	claude-haiku-5-5
+server	Gravesilk Mantle	Gravsilkemantel	madsvcarlsen
 server	Hands of the Ancestors	Forfædrenes Hænder	claude-haiku-5-5
 server	Greatbear Legguards	Storbjørnebenskinner	claude-haiku-5-5
 server	Skyhowl Spaulder	Himmelhylskulderstykke	claude-haiku-5-5
@@ -22022,7 +22022,7 @@ server	Ceremonial Mallet	Ceremoniel Klubbe	claude-haiku-5-5
 server	Sacrificial Sword	Offersværd	claude-haiku-5-5
 server	I'lalai Flayer	I'lalai Flåer	claude-haiku-5-5
 server	Tidesoaked Leggings	Tidevandsgennemblødte Benklæder	claude-haiku-5-5
-server	Naga Priestess's Mantle	Nagapræstindens Kappe	claude-haiku-5-5
+server	Naga Priestess's Mantle	Nagapræstindens Mantel	madsvcarlsen
 server	Guidance of Ursoc	Ursocs Vejledning	claude-haiku-5-5
 server	Wisdom of Ursol	Ursols Visdom	claude-haiku-5-5
 server	Nama's Cherished Necklace	Namas Elskede Halskæde	claude-haiku-5-5
@@ -22108,7 +22108,7 @@ server	Gloves of Stolen Divinity	Handsker af Stjålet Guddommelighed	claude-haik
 server	Bracers of Borrowed Power	Armskinner af Lånt Kraft	claude-haiku-5-5
 server	Darkened Apotheosis Signet	Formørket Forgudelsessignet	claude-haiku-5-5
 server	Invisible Dagger	Usynlig Dolk	claude-haiku-5-5
-server	Nightclaw Mantle	Natklokappe	madsvcarlsen
+server	Nightclaw Mantle	Natklomantel	madsvcarlsen
 server	Manaflare Robes	Manabluskåber	claude-haiku-5-5
 server	Manaflare Crown	Manabluskrone	claude-haiku-5-5
 server	Old Leather Jacket	Gammel Læderjakke	claude-haiku-5-5
@@ -22225,7 +22225,7 @@ server	Cleansed Water Globe	Renset Vandkugle	claude-haiku-5-5
 server	Shadow Scalper	Skyggeskalper	claude-haiku-5-5
 server	Molok's Masher	Moloks Knuser	claude-haiku-5-5
 server	Needletooth's Needletooth	Nåletands Nåletand	claude-haiku-5-5
-server	Shadow Council Apprentice's Mantle	Skyggerådslærlingens Kappe	claude-haiku-5-5
+server	Shadow Council Apprentice's Mantle	Skyggerådslærlingens Mantel	madsvcarlsen
 server	Ruul's Secondstone	Ruuls Andensten	claude-haiku-5-5
 server	Rotting Meat	Rådnende Kød	claude-haiku-5-5
 server	Arcanum of Binding	Bindingens Arkanum	claude-haiku-5-5
@@ -22497,7 +22497,7 @@ server	Touch of the Depths	Dybdens Berøring	claude-haiku-5-5
 server	Sword of Dismemberment	Sværd af Lemlæstning	claude-haiku-5-5
 server	Resurged Axe	Genopvakt Økse	claude-haiku-5-5
 server	Stretched Footpads	Strakte Fodpolstre	claude-haiku-5-5
-server	Ogre Magi's Mantle	Ogermagikerens Kappe	madsvcarlsen
+server	Ogre Magi's Mantle	Ogermagikerens Mantel	madsvcarlsen
 server	Twilight Enforcer's Legs	Tusmørke-håndhæverens Benstykker	claude-haiku-5-5
 server	Outrider's Gloves	Rytterens Handsker	claude-haiku-5-5
 server	Guise of Battle	Kampens Skikkelse	claude-haiku-5-5
