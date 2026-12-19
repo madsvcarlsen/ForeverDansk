@@ -7950,8 +7950,8 @@ say	TASTE THE FLAMES OF SULFURON!	SMAG PÅ SULFURONS FLAMMER!	claude-haiku-5-5
 say	TEST - death after attack $N	TEST - død efter angreb $N	claude-haiku-5-5
 say	TEST - death before attack $N	TEST - død før angreb $N	claude-haiku-5-5
 say	TEST - restart battlefield.	TEST - genstart slagmarken.	claude-haiku-5-5
-say	THIS CANNOT BE!!	DET MÅ IKKE VÆRE!!	claude-haiku-5-5
-say	THIS CANNOT BE!!! Rend, deal with these insects.	DET MÅ IKKE VÆRE!!! Rend, tag dig af disse insekter.	claude-haiku-5-5
+say	THIS CANNOT BE!!	DET KAN IKKE PASSE!!	madsvcarlsen
+say	THIS CANNOT BE!!! Rend, deal with these insects.	DET KAN IKKE PASSE!!! Rend, tag dig af disse insekter.	madsvcarlsen
 say	THIS EVENT IS WORKING.	DENNE BEGIVENHED VIRKER.	claude-haiku-5-5
 say	TOO SOON! YOU HAVE AWAKENED ME TOO SOON, EXECUTUS! WHAT IS THE MEANING OF THIS INTRUSION???	FOR TIDLIGT! I HAR VÆKKET MIG FOR TIDLIGT, EXECUTUS! HVAD BETYDER DENNE INDTRÆNGEN???	claude-haiku-5-5
 say	Tactical suppression fire, Vipore. Lay it on thick.	Taktisk dæmpningsild, Vipore. Læg det tykt på.	claude-haiku-5-5
@@ -9153,7 +9153,7 @@ say	This blue light... It's strange, $N. What do you think it means?	Dette blå 
 say	This bridge isn't ever going to be finished, is it?	Den bro bliver aldrig færdig, vel?	claude-haiku-5-5
 say	This bridge should have been destroyed by now.  How long does it take for those lazy sods to get here from the Highlands!	Denne bro skulle have været ødelagt nu. Hvor længe tager det de dovne tosser at komme hertil fra Arathihøjlandet!	madsvcarlsen
 say	This can't be right. An Old God could never be allowed to enter this world. The results would be... Oh dear!	Det kan ikke passe. En Gammel Gud må aldrig få lov til at træde ind i denne verden. Resultatet ville være... Åh nej!	claude-haiku-5-5
-say	This cannot be!  I am the master here!  You mortals are nothing to my kind!  Do you hear me? Nothing!	Det kan ikke være rigtigt! Jeg er herskeren her! I dødelige er intet for min slags! Hører du mig? Intet!	claude-haiku-5-5
+say	This cannot be!  I am the master here!  You mortals are nothing to my kind!  Do you hear me? Nothing!	Det kan ikke passe! Jeg er herskeren her! I dødelige er intet for min slags! Hører du mig? Intet!	madsvcarlsen
 say	This cherry pie tastes so good, it could make a grown gnome cry.	Denne kirsebærtærte smager så godt, at den kunne få en voksen gnom til at græde.	claude-haiku-5-5
 say	This constant, annoying resistance is futile, you maggots! There will be nothing in the end but death!	Denne konstante, irriterende modstand er forgæves, I maddiker! Til sidst bliver der intet andet end død!	claude-haiku-5-5
 say	This creature suffers from the effects of the fel... We must end its misery.	Dette væsen lider under fælens virkninger... Vi må ende dets lidelse.	claude-haiku-5-5
@@ -10177,7 +10177,7 @@ say	Where's the water, Emma? Get the water, Emma? If'n it weren't fer me, that l
 say	Where... Where am I?	Hvor... hvor er jeg?	claude-haiku-5-5
 say	Whew! I think I ate too much. Need to loosen my belt a few notches.	Puh! Jeg tror, jeg har spist for meget. Jeg må løsne bæltet et par huller.	claude-haiku-5-5
 say	Whew! That was some hard work, $r. I haven't seen the Scourge this aggressive since...$B$B<Guard Didier swallows hard.>$B$BSince the last war...	Puh! Det var noget hårdt arbejde, $r. Jeg har ikke set Svøbet så aggressivt siden...$B$B<Vagt Didier synker en klump.>$B$BSiden den sidste krig...	claude-haiku-5-5
-say	Whew... I need a smoke and the touch of a fine gnomish woman - not particularly in that order!$B$BI've been stuck inside the belly of that thing for months! What day is it anyway? Ah, nevermind. All that matters is that I'm finally out.$B$BWOOO HOOO!	Puh... jeg har brug for en smøg og en fin gnomkvindes berøring - ikke nødvendigvis i den rækkefølge!$B$BJeg har siddet fast inde i maven på det der i månedsvis! Hvilken dag er det i øvrigt? Ah, glem det. Det eneste, der tæller, er, at jeg endelig er ude.$B$BJIHUUU!	claude-haiku-5-5
+say	Whew... I need a smoke and the touch of a fine gnomish woman - not particularly in that order!$B$BI've been stuck inside the belly of that thing for months! What day is it anyway? Ah, nevermind. All that matters is that I'm finally out.$B$BWOOO HOOO!	Puh... jeg har brug for en smøg og en fin gnomkvindes berøring - ikke nødvendigvis i den rækkefølge!$B$BJeg har siddet fast inde i maven på den tingest i månedsvis! Hvilken dag er det i øvrigt? Ah, glem det. Det vigtigste er, at jeg endelig er ude.$B$BJIHUUU!	madsvcarlsen
 say	Which battleground are you interested in?	Hvilken slagmark er du interesseret i?	claude-haiku-5-5
 say	Which battleground do you seek your glory in?	Hvilken slagmark søger du din ære på?	claude-haiku-5-5
 say	Which class trainer are you looking for?	Hvilken klasselærer leder du efter?	claude-haiku-5-5

@@ -488,3 +488,4 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Beastmaster's (sæt) | Bæstherskerens | |
 | PvP-rang i genstande | Mesterkæmperens, Blodgardistens, Legionærens, Løjtnantkommandantens, Marskallens, Feltmarskallens, Stormarskallens, Overkrigsherrens | Champion's, Blood Guard's, Legionnaire's, Lieutenant Commander's, Marshal's, Field Marshal's, Grand Marshal's, High Warlord's |
 | Band (genstande) | Ring | Don Julios Ring |
+| Finkle Einhorn / Pip Quickwit | Finkel Enhorn | Finkels Flåkniv, Finkels Fælde |

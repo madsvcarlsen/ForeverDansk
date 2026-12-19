@@ -4395,7 +4395,7 @@ for en, da in pairs({
   ["Pilot Hammerfoot"] = "Pilot Hammerfod",
   ["Pilot Longbeard"] = "Pilot Langskæg",
   ["Pilot Stonegear"] = "Pilot Stenudstyr",
-  ["Pip Quickwit"] = "Pip Kvikhoved",
+  ["Pip Quickwit"] = "Finkel Enhorn",
   ["Plague Eater"] = "Pestæder",
   ["Plague Ghoul"] = "Pestghul",
   ["Plague Lurker"] = "Pestlurer",
@@ -9047,6 +9047,7 @@ for en, da in pairs({
   ["Fizzlebang Booms"] = "Fuserbrag Bum",
   ["Talin Keeneye"] = "Talin Skarpøje",
   ["Fuzzle"] = "Fnuggi",
+  ["Finkle Einhorn"] = "Finkel Enhorn",
 }) do
   if not ns.NPC_NAMES[en] then ns.NPC_NAMES[en] = da end
 end
