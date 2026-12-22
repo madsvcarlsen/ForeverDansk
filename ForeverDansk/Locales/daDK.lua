@@ -2501,7 +2501,7 @@ L.GUILD_HELP_TEXT_LINE8 = { en = "'/gdemote <player>' demotes a player one rank 
 L.STARTUP_TEXT_LINE1 = { en = "Type '/help for a listing of a few commands.", da = "Skriv '/help for en liste over nogle få kommandoer.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_NO_ENDURANCE = { en = "Not enough endurance", da = "Ikke nok udholdenhed", by = "claude-haiku-5-5" }
 L.REPORT_PHYSICAL_HARASSMENT = { en = "Report Physical Harassment", da = "Anmeld fysisk chikane", by = "claude-haiku-5-5" }
-L.ERR_ITEM_CANT_BE_DESTROYED = { en = "That item cannot be destroyed.", da = "Den genstand kan ikke ødelægges.", by = "claude-haiku-5-5" }
+L.ERR_ITEM_CANT_BE_DESTROYED = { en = "That item cannot be destroyed.", da = "Den genstand kan ikke tilintetgøres.", by = "madsvcarlsen" }
 L.ERR_TAXISAMENODE = { en = "You are already there!", da = "Du er allerede der!", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CASTER_AURASTATE = { en = "You can't do that yet", da = "Du kan ikke gøre det endnu", by = "claude-haiku-5-5" }
 L.ERR_CANT_WRAP_UNIQUE = { en = "Unique items can't be wrapped.", da = "Unikke genstande kan ikke indpakkes.", by = "claude-haiku-5-5" }
@@ -3560,7 +3560,7 @@ L.MINUTES_ABBR = { en = "%d |4Min:Min;", da = "%d |4min.:min.;", by = "claude-ha
 L.LOGOUT = { en = "Logout", da = "Log ud", by = "claude-haiku-5-5" }
 L.OBJECT_ALPHA = { en = "Object Alpha", da = "Objektgennemsigtighed", by = "claude-haiku-5-5" }
 L.PET_RENAME_LABEL = { en = "Enter desired name of pet:", da = "Indtast ønsket navn til kæledyret:", by = "claude-haiku-5-5" }
-L.DELETE_ITEM = { en = "Do you want to destroy %s?", da = "Vil du ødelægge %s?", by = "claude-haiku-5-5" }
+L.DELETE_ITEM = { en = "Do you want to destroy %s?", da = "Vil du tilintetgøre %s?", by = "madsvcarlsen" }
 L.EQUIP_NO_DROP = { en = "Equipping this item will bind it to you.", da = "Påtagning af denne genstand binder den til dig.", by = "claude-haiku-5-5" }
 L.LEVEL_UP = { en = "Congratulations, you have reached |cffFF4E00|Hlevelup:%d:LEVEL_UP_TYPE_CHARACTER|h[Level %d]|h|r!", da = "Tillykke, du har nået |cffFF4E00|Hlevelup:%d:LEVEL_UP_TYPE_CHARACTER|h[Niveau %d]|h|r!", by = "claude-haiku-5-5" }
 L.TOO_FAR_TO_LOOT = { en = "You are too far away to loot that corpse!", da = "Du er for langt væk til at plyndre det lig!", by = "claude-haiku-5-5" }
@@ -3597,7 +3597,7 @@ L.VOICEMACRO_LABEL_JOKE1 = { en = "silly", da = "Fjollet", by = "claude-haiku-5-
 L.VOICEMACRO_LABEL_NO1 = { en = "no", da = "Nej", by = "claude-haiku-5-5" }
 L.VOICEMACRO_LABEL_YES1 = { en = "yes", da = "Ja", by = "claude-haiku-5-5" }
 L.RECOVER_CORPSE_TIMER = { en = "%d %s until resurrection", da = "%d %s, indtil genoplivning", by = "claude-haiku-5-5" }
-L.DELETE_MONEY_CONFIRMATION = { en = "Deleting this mail will also destroy:", da = "Sletning af denne post ødelægger også:", by = "claude-haiku-5-5" }
+L.DELETE_MONEY_CONFIRMATION = { en = "Deleting this mail will also destroy:", da = "Sletning af denne post tilintetgør også:", by = "madsvcarlsen" }
 L.UIOPTIONS_MENU = { en = "Interface", da = "Grænseflade", by = "claude-haiku-5-5" }
 L.ERR_AUCTION_WRAPPED_ITEM = { en = "You cannot auction a wrapped item.", da = "Du kan ikke sætte en indpakket genstand på auktion.", by = "claude-haiku-5-5" }
 L.AMMOSLOT = { en = "Ammo", da = "Ammunition", by = "claude-haiku-5-5" }
@@ -4247,7 +4247,7 @@ L.ERR_USE_SPELL_FOCUS = { en = "Object is a spell focus.", da = "Objektet er et 
 L.BUYOUT_COST = { en = "Buyout", da = "Direkte køb", by = "claude-haiku-5-5" }
 L.ERR_MAIL_TO_SELF = { en = "You can't send mail to yourself.", da = "Du kan ikke sende post til dig selv.", by = "claude-haiku-5-5" }
 L.CANCEL_AUCTION = { en = "Cancel Auction", da = "Annullér auktion", by = "claude-haiku-5-5" }
-L.DELETE_MAIL_CONFIRMATION = { en = "Deleting this mail will also destroy %s", da = "Sletning af denne post ødelægger også %s", by = "claude-haiku-5-5" }
+L.DELETE_MAIL_CONFIRMATION = { en = "Deleting this mail will also destroy %s", da = "Sletning af denne post tilintetgør også %s", by = "madsvcarlsen" }
 L.SPEAKERMODE = { en = "Speaker Mode", da = "Højttalertilstand", by = "claude-haiku-5-5" }
 L.ERR_ATTACK_PACIFIED = { en = "Can't attack while pacified.", da = "Du kan ikke angribe, mens du er bragt til ro.", by = "claude-haiku-5-5" }
 L.NUMBER_OF_RESULTS_TEMPLATE = { en = "Items %d - %d  ( %d total )", da = "Genstande %d - %d  ( %d i alt )", by = "claude-haiku-5-5" }
@@ -4443,7 +4443,7 @@ L.VOICEMACRO_20_Gn_3_FEMALE = { en = "Some day, I hope to find the nuggets on a 
 L.VOICEMACRO_19_Tr_3_FEMALE = { en = "I won't bite you where it shows.", da = "Jeg bider dig ikke der, hvor det kan ses.", by = "claude-haiku-5-5" }
 L.CANCEL_AUCTION_CONFIRMATION_MONEY = { en = "Canceling this auction will cost you your deposit and:", da = "Annullering af denne auktion koster dig dit depositum og:", by = "claude-haiku-5-5" }
 L.VOICEMACRO_19_Or_5 = { en = "Um, you look like a lady.", da = "Øh, du ligner en dame.", by = "claude-haiku-5-5" }
-L.VOICEMACRO_20_Or_0 = { en = "I will crush and destroy and... ooo... shiny...", da = "Jeg vil knuse og ødelægge og... ooh... blank...", by = "claude-haiku-5-5" }
+L.VOICEMACRO_20_Or_0 = { en = "I will crush and destroy and... ooo... shiny...", da = "Jeg vil knuse og tilintetgøre og... ooh... blank...", by = "madsvcarlsen" }
 L.BINDING_NAME_TOGGLEGUILDTAB = { en = "Toggle Guild & Communities", da = "Skift laug og fællesskaber", by = "claude-haiku-5-5" }
 L.SHOW_PET_MELEE_DAMAGE = { en = "Pet Damage", da = "Kæledyrsskade", by = "claude-haiku-5-5" }
 L.INTELLECT_TOOLTIP = { en = "Increases Mana points as well as chance to Critical Hit\nwith magic spells. Intellect also grants a higher chance\nto increase melee skills. (It does not affect professions\nthough.)  ", da = "Øger manapoint samt chancen for kritisk slag\nmed magiske trolddomme. Intelligens giver også en højere chance\nfor at forbedre nærkampsfærdigheder. (Den påvirker ikke håndværk\ndog.)", by = "claude-haiku-5-5" }
@@ -5466,7 +5466,7 @@ L.SOCKET_GEMS = { en = "Socket Gems", da = "Indsæt ædelsten", by = "claude-hai
 L.ITEM_SOCKETING = { en = "Item Socketing", da = "Indsætning af ædelsten", by = "claude-haiku-5-5" }
 L.ITEM_SOCKETABLE = { en = "<Shift Right Click to Socket>", da = "<Shift-højreklik for at indsætte ædelsten>", by = "claude-haiku-5-5" }
 L.EMPTY_SOCKET = { en = "Level %d Socket", da = "Niveau %d-indsats", by = "claude-haiku-5-5" }
-L.DESTROY_GEM = { en = "Gem to be destroyed", da = "Ædelsten, der skal ødelægges", by = "claude-haiku-5-5" }
+L.DESTROY_GEM = { en = "Gem to be destroyed", da = "Ædelsten, der skal tilintetgøres", by = "madsvcarlsen" }
 L.RESISTANCE_TYPE0 = { en = "armor", da = "rustning", by = "claude-haiku-5-5" }
 L.ERR_LOOT_CANT_LOOT_THAT_NOW = { en = "You can't loot that item now.", da = "Du kan ikke plyndre den genstand nu.", by = "claude-haiku-5-5" }
 L.RAID_BOSS_MESSAGE = { en = "Raid Boss", da = "Togtboss", by = "claude-haiku-5-5" }
@@ -5546,7 +5546,7 @@ L.COMBAT_TEXT_SHOW_FRIENDLY_NAMES_TEXT = { en = "Friendly Healer Names", da = "V
 L.OPTION_TOOLTIP_COMBAT_TEXT_SHOW_FRIENDLY_NAMES = { en = "Shows the name of a friendly caster when they cast a heal spell on you.", da = "Viser navnet på en venlig kaster, når de kaster en helbredelsestrolddom på dig.", by = "claude-haiku-5-5" }
 L.COMBAT_TEXT_SHOW_COMBO_POINTS_TEXT = { en = "Combo Points", da = "Kombopoint", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_COMBAT_TEXT_SHOW_COMBO_POINTS = { en = "Shows the number of combo points you have each time you acquire a new one.", da = "Viser antallet af kombopoint, du har, hver gang du får et nyt.", by = "claude-haiku-5-5" }
-L.DELETE_GOOD_ITEM = { en = "Do you want to destroy %s?\n\nType \"DELETE\" into the field to confirm.", da = "Vil du ødelægge %s?\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "claude-haiku-5-5" }
+L.DELETE_GOOD_ITEM = { en = "Do you want to destroy %s?\n\nType \"DELETE\" into the field to confirm.", da = "Vil du tilintetgøre %s?\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "madsvcarlsen" }
 L.AUTO_QUEST_WATCH_TEXT = { en = "Automatic Quest Tracking", da = "Automatisk hvervsporing", by = "claude-haiku-5-5" }
 L.OPTION_TOOLTIP_AUTO_QUEST_PROGRESS = { en = "Quests are automatically watched for 5 minutes when you achieve a quest objective.", da = "Hverv overvåges automatisk i 5 minutter, når du opfylder et hvervmål.", by = "claude-haiku-5-5" }
 L.AURA_END = { en = "<%s> fades", da = "<%s> forsvinder", by = "claude-haiku-5-5" }
@@ -5597,7 +5597,7 @@ L.SLASH_SAVEGUILDROSTER2 = { en = "/saveguildroster", da = "/saveguildroster", b
 L.ERR_NOT_IN_BATTLEGROUND = { en = "You are not in a battleground", da = "Du er ikke på en slagmark.", by = "claude-haiku-5-5" }
 L.CHAT_MSG_FILTERED = { en = "Chat Filtered Message", da = "Filtreret chatbesked", by = "claude-haiku-5-5" }
 L.EMOTE171_CMD1 = { en = "/mountspecial", da = "/mountspecial", by = "claude-haiku-5-5" }
-L.ABANDON_QUEST_CONFIRM_WITH_ITEMS = { en = "Abandon \\\"%s\\\", destroying %s?", da = "Opgiv \\\"%s\\\" og ødelæg %s?", by = "claude-haiku-5-5" }
+L.ABANDON_QUEST_CONFIRM_WITH_ITEMS = { en = "Abandon \\\"%s\\\", destroying %s?", da = "Opgiv \\\"%s\\\" og tilintetgør %s?", by = "madsvcarlsen" }
 L.LFG_TYPE_DUNGEON = { en = "Dungeon", da = "Dungeon", by = "madsvcarlsen" }
 L.LFG_TYPE_QUEST = { en = "Quest (Group)", da = "Hverv (gruppe)", by = "claude-haiku-5-5" }
 L.LFG_TYPE_RAID = { en = "Raid", da = "Togt", by = "claude-haiku-5-5" }
@@ -8907,7 +8907,7 @@ L.ERR_RAID_LOCKOUT_CHANGED_S = { en = "Raid Lockout set to %s.", da = "Togtlåsn
 L.ERR_PLAYER_DIFFICULTY_CHANGED_S = { en = "Difficulty set to %s.", da = "Sværhedsgrad sat til %s.", by = "claude-haiku-5-5" }
 L.ITEMS_VARIABLE_QUANTITY = { en = "%d |4Item:Items;", da = "%d |4Genstand:Genstande;", by = "claude-haiku-5-5" }
 L.ERR_TOO_FAR_TO_INTERACT = { en = "You need to be closer to interact with that target.", da = "Du skal være tættere på for at interagere med målet.", by = "claude-haiku-5-5" }
-L.LOOT_NO_DROP_DISENCHANT = { en = "Disenchanting %s will destroy it.", da = "Affortryllelse af %s ødelægger den.", by = "claude-haiku-5-5" }
+L.LOOT_NO_DROP_DISENCHANT = { en = "Disenchanting %s will destroy it.", da = "Affortryllelse af %s tilintetgør den.", by = "madsvcarlsen" }
 L.ERR_DIFFICULTY_CHANGE_COOLDOWN_S = { en = "Raid difficulty has changed recently, and may not change again for %s.", da = "Togtets sværhedsgrad er ændret for nylig og kan ikke ændres igen før om %s.", by = "claude-haiku-5-5" }
 L.ERR_DIFFICULTY_CHANGE_WORLDSTATE = { en = "Raid difficulty cannot be changed at this time. An event is in progress.", da = "Togtets sværhedsgrad kan ikke ændres nu. En begivenhed er i gang.", by = "claude-haiku-5-5" }
 L.ERR_DIFFICULTY_CHANGE_ENCOUNTER = { en = "Raid difficulty cannot be changed at this time. An encounter is in progress.", da = "Togtets sværhedsgrad kan ikke ændres nu. Et møde er i gang.", by = "claude-haiku-5-5" }
@@ -9989,7 +9989,7 @@ L.WORLD_MARKER4 = { en = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_
 L.WORLD_MARKER5 = { en = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_1:14:14|t |cffffff00Yellow|r World Marker", da = "|TInterface\\\\TargetingFrame\\\\UI-RaidTargetingIcon_1:14:14|t |cffffff00Gul|r Verdensmarkør", by = "claude-haiku-5-5" }
 L.BATTLEFIELD_IN_QUEUE_RATED = { en = "You are in the queue for %s\nAverage wait time: %s\nTime in queue: %s", da = "Du er i kø til %s\nGennemsnitlig ventetid: %s\nTid i kø: %s", by = "claude-haiku-5-5" }
 L.WINTERGRASP_DESCRIPTION = { en = "An ancient Titan stronghold built to protect the Vault of Archavon.  Horde and Alliance forces battle furiously for control of the place, eager to seize the artifacts and relics held within the vault for their battle against the Lich King.\n\nGnome and goblin engineers work feverishly in hastily-assembled workshops to crank out the mighty siege engines attackers will need to batter down the fortress' walls and towers.\n\n", da = "En gammel Titan-festning bygget for at beskytte Archavons Hvælv. Horde- og Alliance-styrker kæmper voldsomt om kontrollen over stedet, ivrige efter at gribe de artefakter og relikvier, der er gemt i hvælvet, til deres kamp mod Lich King.\n\nGnome- og goblin-ingeniører arbejder febrilsk i hastigt samlede værksteder for at producere de mægtige belejringsmaskiner, angriberne får brug for at nedbryde fæstningens mure og tårne.\n\n", by = "claude-haiku-5-5" }
-L.TOL_BARAD_DESCRIPTION = { en = "Once a mighty island citadel of Stromgarde, Tol Barad was razed and later abandoned by rampaging orcs in the Second War. Years later the island was reclaimed by Kul Tiras, and a band of wizards oversaw the construction of a vast magical prison over the fortress' ruins.\n\nAs a large-scale battle, the attacking team must simultaneously control the Ironclad Garrison, Warden's Vigil, and Slagworks to claim victory.  The attacking force may use abandoned siege vehicles to destroy the three watch towers, extending the duration of the battle.\n\n", da = "Engang var Tol Barad en mægtig ø-citadel for Stromgarde, men den blev jævnet med jorden og senere forladt af rasende orker i den Anden Krig. Mange år senere blev øen genvundet af Kul Tiras, og en flok troldmænd overvågede bygningen af et enormt magisk fængsel over fæstningens ruiner.\n\nSom et slag i stor skala skal angrebsholdet samtidig kontrollere Ironclad Garrison, Warden's Vigil og Slaggeværk for at vinde.  Angrebsstyrken kan bruge forladte belejringskøretøjer til at ødelægge de tre udkigstårne og dermed forlænge slaget.\n\n", by = "madsvcarlsen" }
+L.TOL_BARAD_DESCRIPTION = { en = "Once a mighty island citadel of Stromgarde, Tol Barad was razed and later abandoned by rampaging orcs in the Second War. Years later the island was reclaimed by Kul Tiras, and a band of wizards oversaw the construction of a vast magical prison over the fortress' ruins.\n\nAs a large-scale battle, the attacking team must simultaneously control the Ironclad Garrison, Warden's Vigil, and Slagworks to claim victory.  The attacking force may use abandoned siege vehicles to destroy the three watch towers, extending the duration of the battle.\n\n", da = "Engang var Tol Barad en mægtig ø-citadel for Stromgarde, men den blev jævnet med jorden og senere forladt af rasende orker i den Anden Krig. Mange år senere blev øen genvundet af Kul Tiras, og en flok troldmænd overvågede bygningen af et enormt magisk fængsel over fæstningens ruiner.\n\nSom et slag i stor skala skal angrebsholdet samtidig kontrollere Ironclad Garrison, Warden's Vigil og Slaggeværk for at vinde.  Angrebsstyrken kan bruge forladte belejringskøretøjer til at tilintetgøre de tre udkigstårne og dermed forlænge slaget.\n\n", by = "madsvcarlsen" }
 L.ERROR_CINEMATIC = { en = "This cinematic is not available", da = "Denne filmsekvens er ikke tilgængelig", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_NO_ACTIONS = { en = "You can't take actions right now.", da = "Du kan ikke udføre handlinger lige nu.", by = "claude-haiku-5-5" }
 L.CONVERT_TO_PARTY = { en = "Convert To Party", da = "Konverter til gruppe", by = "claude-haiku-5-5" }
@@ -11212,7 +11212,7 @@ L.WARLOCK_DEMO_CORE_ABILITY_4 = { en = "Ranged attack with a cooldown that spend
 L.WARLOCK_DEMO_CORE_ABILITY_5 = { en = "Spell that increases the damage done by your summoned demons for a short time.", da = "Trolddom, der øger skaden fra dine fremkaldte dæmoner i kort tid.", by = "claude-haiku-5-5" }
 L.WARLOCK_DEMO_CORE_ABILITY_1 = { en = "Ranged attack that generates a Soul Shard.", da = "Angreb på afstand, der skaber et Sjæleskår.", by = "claude-haiku-5-5" }
 L.WARLOCK_DEMO_CORE_ABILITY_2 = { en = "Ranged attack that deals damage after a delay, and generates a Soul Shard when it deals damage.", da = "Angreb på afstand, der forvolder skade efter en forsinkelse, og skaber et Sjæleskår, når det forvolder skade.", by = "claude-haiku-5-5" }
-L.WARLOCK_DEMO_CORE_ABILITY_6 = { en = "Summons a Felguard demon to follow you and assist you in combat. More powerful than most other summoned demons.", da = "Fremkalder en Felguard-dæmon, der følger dig og hjælper dig i kamp. Den er stærkere end de fleste andre fremkaldte dæmoner.", by = "claude-haiku-5-5" }
+L.WARLOCK_DEMO_CORE_ABILITY_6 = { en = "Summons a Felguard demon to follow you and assist you in combat. More powerful than most other summoned demons.", da = "Fremkalder en Fælgardist-dæmon, der følger dig og hjælper dig i kamp. Den er stærkere end de fleste andre fremkaldte dæmoner.", by = "madsvcarlsen" }
 L.WARLOCK_DESTRO_CORE_ABILITY_1 = { en = "Ranged attack that deals damage over time and has a chance to generate Soul Shards.", da = "Angreb på afstand, der forvolder skade over tid og har en chance for at skabe Sjæleskår.", by = "claude-haiku-5-5" }
 L.WARLOCK_DESTRO_CORE_ABILITY_3 = { en = "Strong ranged attack that consumes 2 Soul Shards and always deals a critical strike.", da = "Kraftigt angreb på afstand, der bruger 2 Sjæleskår og altid forvolder et kritisk slag.", by = "claude-haiku-5-5" }
 L.WARLOCK_DESTRO_CORE_ABILITY_4 = { en = "Basic ranged attack.", da = "Grundlæggende angreb på afstand.", by = "claude-haiku-5-5" }
@@ -11777,7 +11777,7 @@ L.SPELL_FAILED_CUSTOM_ERROR_175 = { en = "Requires Laborer's Tool", da = "Kræve
 L.SPELL_FAILED_CUSTOM_ERROR_176 = { en = "Requires Unexploded Cannonball", da = "Kræver Unexploded Cannonball", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CANT_UPGRADE_BATTLE_PET = { en = "Failed to Upgrade Pet", da = "Kunne ikke opgradere følgesvend", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_WRONG_BATTLE_PET_TYPE = { en = "Wrong Pet Type", da = "Forkert følgesvendtype", by = "claude-haiku-5-5" }
-L.DELETE_QUEST_ITEM = { en = "Do you want to destroy %s?\n\n|cffff2020Destroying this item will also abandon any related quests.|r", da = "Vil du ødelægge %s?\n\n|cffff2020Ved at ødelægge denne genstand opgiver du også alle tilknyttede hverv.|r", by = "claude-haiku-5-5" }
+L.DELETE_QUEST_ITEM = { en = "Do you want to destroy %s?\n\n|cffff2020Destroying this item will also abandon any related quests.|r", da = "Vil du tilintetgøre %s?\n\n|cffff2020Ved at tilintetgøre denne genstand opgiver du også alle tilknyttede hverv.|r", by = "madsvcarlsen" }
 L.BATTLE_PET_LOOT_RECEIVED = { en = "You received loot:", da = "Du modtog bytte:", by = "claude-haiku-5-5" }
 L.LOSS_OF_CONTROL_DISPLAY_CONFUSE = { en = "Confused", da = "Forvirret", by = "claude-haiku-5-5" }
 L.LOSS_OF_CONTROL_DISPLAY_FEAR = { en = "Feared", da = "Frygtet", by = "claude-haiku-5-5" }
@@ -11868,7 +11868,7 @@ L.OPTION_LOSS_OF_CONTROL_DISARM = { en = "When you have been disarmed. Abilities
 L.OPTION_LOSS_OF_CONTROL_ROOT = { en = "When you have been rooted. You cannot move but can still cast spells and do melee attacks.", da = "Når du er blevet rodfæstet. Du kan ikke bevæge dig, men kan stadig kaste trolddomme og bruge nærkampsangreb.", by = "claude-haiku-5-5" }
 L.REFORGE_TOOLTIP_LINE = { en = "%c%s %s (Reforged from %s)", da = "%c%s %s (omlavet fra %s)", by = "claude-haiku-5-5" }
 L.ENCHANTED_TOOLTIP_LINE = { en = "Enchanted: %s", da = "Fortryllet: %s", by = "claude-haiku-5-5" }
-L.DELETE_GOOD_QUEST_ITEM = { en = "Do you want to destroy %s?\n|cffff2020Destroying this item will also abandon any related quests.|r\n\nType \"DELETE\" into the field to confirm.", da = "Vil du ødelægge %s?\n|cffff2020Ved at ødelægge denne genstand opgiver du også alle tilknyttede hverv.|r\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "claude-haiku-5-5" }
+L.DELETE_GOOD_QUEST_ITEM = { en = "Do you want to destroy %s?\n|cffff2020Destroying this item will also abandon any related quests.|r\n\nType \"DELETE\" into the field to confirm.", da = "Vil du tilintetgøre %s?\n|cffff2020Ved at tilintetgøre denne genstand opgiver du også alle tilknyttede hverv.|r\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "madsvcarlsen" }
 L.POWER_TYPE_FURY = { en = "Fury", da = "Furie", by = "claude-haiku-5-5" }
 L.INSTANCE_CHAT = { en = "Instance", da = "Instans", by = "claude-haiku-5-5" }
 L.INSTANCE_CHAT_LEADER = { en = "Instance Leader", da = "Instansleder", by = "claude-haiku-5-5" }
@@ -14711,7 +14711,7 @@ L.CLASS_INFO_DRUID2 = { en = "- Call upon the powers of nature to heal yourself 
 L.CLASS_INFO_DRUID3 = { en = "- Be a true hybrid, able to assume any role", da = "- Vær en ægte hybrid, der kan påtage sig enhver rolle", by = "claude-haiku-5-5" }
 L.CLASS_INFO_DRUID_ROLE_TT = { en = "Roles: |cffffffffTank, Healer, Ranged Damage, or Melee Damage|r", da = "Roller: |cffffffffTank, healer, afstandsskade eller nærkampsskade|r", by = "claude-haiku-5-5" }
 L.CLASS_INFO_HUNTER0 = { en = "- Role: Ranged or Melee Damage", da = "- Rolle: Afstands- eller nærkampsskade", by = "claude-haiku-5-5" }
-L.CLASS_INFO_HUNTER1 = { en = "- Harness the power of the wilds to destroy foes", da = "- Udnyt vildmarkens kraft til at ødelægge fjender", by = "claude-haiku-5-5" }
+L.CLASS_INFO_HUNTER1 = { en = "- Harness the power of the wilds to destroy foes", da = "- Udnyt vildmarkens kraft til at tilintetgøre fjender", by = "madsvcarlsen" }
 L.CLASS_INFO_HUNTER2 = { en = "- Gain beasts of your choice as lifelong companions", da = "- Få bæster efter eget valg som livslange følgesvende", by = "claude-haiku-5-5" }
 L.CLASS_INFO_HUNTER3 = { en = "- Track, disable, and kill your prey", da = "- Spor, sæt ud af spil og dræb dit bytte", by = "claude-haiku-5-5" }
 L.CLASS_INFO_HUNTER_ROLE_TT = { en = "Roles: |cffffffffRanged or Melee Damage|r", da = "Roller: |cffffffffAfstands- eller nærkampsskade|r", by = "claude-haiku-5-5" }
@@ -14733,7 +14733,7 @@ L.CLASS_INFO_PALADIN3 = { en = "- Improve your group with powerful blessings", d
 L.CLASS_INFO_PALADIN_ROLE_TT = { en = "Roles: |cffffffffTank, Healer, or Melee Damage|r", da = "Roller: |cffffffffTank, healer eller nærkampsskade|r", by = "claude-haiku-5-5" }
 L.CLASS_INFO_PRIEST0 = { en = "- Role: Healer or Ranged Damage", da = "- Rolle: Healer eller afstandsskade", by = "claude-haiku-5-5" }
 L.CLASS_INFO_PRIEST1 = { en = "- Protect others with powerful shield and healing abilities", da = "- Beskyt andre med kraftfulde skjolde- og helbredelsesevner", by = "claude-haiku-5-5" }
-L.CLASS_INFO_PRIEST2 = { en = "- Wield deadly shadow magic to destroy enemies", da = "- Benyt dødbringende skyggemagi til at ødelægge fjender", by = "claude-haiku-5-5" }
+L.CLASS_INFO_PRIEST2 = { en = "- Wield deadly shadow magic to destroy enemies", da = "- Benyt dødbringende skyggemagi til at tilintetgøre fjender", by = "madsvcarlsen" }
 L.CLASS_INFO_PRIEST3 = { en = "-  Instill fear and control the minds of others", da = "-  Indgyd frygt og kontrollér andres sind", by = "claude-haiku-5-5" }
 L.CLASS_INFO_PRIEST_ROLE_TT = { en = "Roles: |cffffffffHealer or Ranged Damage|r", da = "Roller: |cffffffffHealer eller afstandsskade|r", by = "claude-haiku-5-5" }
 L.CLASS_INFO_ROGUE0 = { en = "- Role: Melee Damage", da = "- Rolle: Nærkampsskade", by = "claude-haiku-5-5" }
@@ -16519,7 +16519,7 @@ L.POSTMASTER_LETTER_HYJAL = { en = "Nordrassil, Mount Hyjal", da = "Nordrassil, 
 L.POSTMASTER_LETTER_ULDUM = { en = "Ramkahen, Uldum", da = "Ramkahen, Uldum", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_FELWOOD = { en = "Whisperwind Grove, Felwood", da = "Hviskevindslunden, Fælskoven", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_DARKSHORE = { en = "Lor'danel, Darkshore", da = "Lor'danel, Mørkekysten", by = "madsvcarlsen" }
-L.POSTMASTER_LETTER_MOONGLADE = { en = "Nighthaven, Moonglade", da = "Nathavn, Månelysningen", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_MOONGLADE = { en = "Nighthaven, Moonglade", da = "Natgerde, Månelysningen", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_GHOSTLANDS = { en = "Tranquillien, Ghostlands", da = "Tranquillien, Ghostlands", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_HINTERLANDS = { en = "Aerie Peak, Hinterlands", da = "Redetinden, Hinterlands", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_HILLSBRADFOOTHILLS = { en = "Tarren Mill, Hillsbrad Foothills", da = "Tarrenmølle, Bakkebredforbjergene", by = "madsvcarlsen" }
@@ -16615,7 +16615,7 @@ L.POSTMASTER_LETTER_SKYHORN_MYTHIC = { en = "Skyhorn", da = "Skyhorn", by = "cla
 L.POSTMASTER_LETTER_SHACKLESDEN_MYTHIC = { en = "Shackle's Den", da = "Shackle's Den", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_ONEKEG_MYTHIC = { en = "One Keg", da = "One Keg", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_NESINGWARY_SHOLAZAR_MYTHIC = { en = "Nesingwary Base Camp", da = "Nesingwary Base Camp", by = "claude-haiku-5-5" }
-L.POSTMASTER_LETTER_MOONGLADE_MYTHIC = { en = "Nighthaven", da = "Nathavn", by = "madsvcarlsen" }
+L.POSTMASTER_LETTER_MOONGLADE_MYTHIC = { en = "Nighthaven", da = "Natgerde", by = "madsvcarlsen" }
 L.POSTMASTER_LETTER_TANARIS_MYTHIC = { en = "Gadgetzan", da = "Gadgetzan", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_SYLVANAAR_MYTHIC = { en = "Sylvanaar", da = "Sylvanaar", by = "claude-haiku-5-5" }
 L.POSTMASTER_LETTER_SWAMPOFSORROWS_MYTHIC = { en = "Stonard", da = "Stonard", by = "claude-haiku-5-5" }
@@ -16817,7 +16817,7 @@ L.COMMUNITIES_ROSTER_COLUMN_TITLE_ZONE = { en = "Zone", da = "Zone", by = "claud
 L.CHAT_MSG_INSTANCE_CHAT = { en = "Instance", da = "Instans", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_368 = { en = "You have not unlocked the Flight Whistle for this zone.", da = "Du har ikke låst Flight Whistle op for denne zone.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_369 = { en = "There are no unlocked flight points nearby to take you to.", da = "Der er ingen låste flypunkter i nærheden, der kan føre dig frem.", by = "claude-haiku-5-5" }
-L.SPELL_FAILED_CUSTOM_ERROR_370 = { en = "You must have a Felguard.", da = "Du skal have en Felguard.", by = "claude-haiku-5-5" }
+L.SPELL_FAILED_CUSTOM_ERROR_370 = { en = "You must have a Felguard.", da = "Du skal have en Fælgardist.", by = "madsvcarlsen" }
 L.AZERITE_POWER_TOOLTIP_BODY = { en = "Artifact Power empowers the %s", da = "Artefaktkraft styrker %s", by = "claude-haiku-5-5" }
 L.AZERITE_POWER_TOOLTIP_TITLE = { en = "Level %s (%s Artifact Power to next level)", da = "Niveau %s (%s artefaktkraft til næste niveau)", by = "claude-haiku-5-5" }
 L.POWER_TYPE_BLOOD_FURY = { en = "Blood Fury", da = "Blodfurie", by = "claude-haiku-5-5" }
@@ -17803,14 +17803,14 @@ L.QUEST_SESSION_I_AM_READY = { en = "Accept", da = "Accepter", by = "claude-haik
 L.QUEST_SESSION_I_AM_NOT_READY = { en = "Decline", da = "Afvis", by = "claude-haiku-5-5" }
 L.UNIT_FRAME_DROPDOWN_SUBSECTION_TITLE_PARTY = { en = "Party Options", da = "Gruppeindstillinger", by = "claude-haiku-5-5" }
 L.QUEST_SESSION_START_SHARING_MEMBER_QUESTS = { en = "Start Party Sync with %s's Quests", da = "Start gruppesync for hverv hos %s", by = "claude-haiku-5-5" }
-L.DELETE_AZERITE_SCRAPPABLE_ITEM = { en = "Do you want to destroy %s?\n\nYou can scrap this item for |Hcurrency:1718|h %s|h Titan Residuum instead.\n\nType \"DELETE\" into the field to confirm.", da = "Vil du ødelægge %s?\n\nDu kan i stedet skrotte denne genstand for |Hcurrency:1718|h %s|h Titan-rest.\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "claude-haiku-5-5" }
+L.DELETE_AZERITE_SCRAPPABLE_ITEM = { en = "Do you want to destroy %s?\n\nYou can scrap this item for |Hcurrency:1718|h %s|h Titan Residuum instead.\n\nType \"DELETE\" into the field to confirm.", da = "Vil du tilintetgøre %s?\n\nDu kan i stedet skrotte denne genstand for |Hcurrency:1718|h %s|h Titan-rest.\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "madsvcarlsen" }
 L.ITEM_MOD_AGILITY_OR_STRENGTH_OR_INTELLECT_SHORT = { en = "Agility or Strength or Intellect", da = "Adræthed eller Styrke eller Intelligens", by = "claude-haiku-5-5" }
 L.ITEM_MOD_AGILITY_OR_STRENGTH_SHORT = { en = "Agility or Strength", da = "Adræthed eller Styrke", by = "claude-haiku-5-5" }
 L.ITEM_MOD_AGILITY_OR_INTELLECT_SHORT = { en = "Agility or Intellect", da = "Adræthed eller Intelligens", by = "claude-haiku-5-5" }
 L.ITEM_MOD_STRENGTH_OR_INTELLECT_SHORT = { en = "Strength or Intellect", da = "Styrke eller Intelligens", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_417 = { en = "Your target is not wearing an unbound Cursed Lover's Ring", da = "Dit mål bærer ikke en ubundet Cursed Lover's Ring.", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_418 = { en = "Your Cursed Lover's Ring is already bound", da = "Din Cursed Lover's Ring er allerede bundet.", by = "claude-haiku-5-5" }
-L.DELETE_AZERITE_SCRAPPABLE_OR_DISENCHANTABLE_ITEM = { en = "Do you want to destroy %s?\n\nYou can scrap or disenchant this item for |Hcurrency:1718|h %s|h Titan Residuum instead.\n\nType \"DELETE\" into the field to confirm.", da = "Vil du ødelægge %s?\n\nDu kan skrotte eller afforstille denne genstand for |Hcurrency:1718|h %s|h Titan-rest i stedet.\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "claude-haiku-5-5" }
+L.DELETE_AZERITE_SCRAPPABLE_OR_DISENCHANTABLE_ITEM = { en = "Do you want to destroy %s?\n\nYou can scrap or disenchant this item for |Hcurrency:1718|h %s|h Titan Residuum instead.\n\nType \"DELETE\" into the field to confirm.", da = "Vil du tilintetgøre %s?\n\nDu kan skrotte eller afforstille denne genstand for |Hcurrency:1718|h %s|h Titan-rest i stedet.\n\nSkriv \"DELETE\" i feltet for at bekræfte.", by = "madsvcarlsen" }
 L.SPELL_FAILED_CUSTOM_ERROR_419 = { en = "Requires a Stoneshaper Rod", da = "Kræver en Stoneshaper Rod.", by = "claude-haiku-5-5" }
 L.ITEM_CREATE_LOOT_SPEC_ITEM = { en = "Use: Create a soulbound item appropriate for your loot specialization (%s).", da = "Brug: Opretter en bundet genstand, der passer til din byttespecialisering (%s).", by = "claude-haiku-5-5" }
 L.BATTLEGROUND_NEW_RATING = { en = "New Rating", da = "Ny rating", by = "claude-haiku-5-5" }
@@ -19814,9 +19814,9 @@ L.BONUS_LOOT_TOOLTIP_TITLE = { en = "Bonus Loot", da = "Ekstra bytte", by = "cla
 L.BONUS_LOOT_TOOLTIP_BODY = { en = "These rewards have a chance to drop in addition to normal loot.", da = "Disse belønninger har en chance for at droppe ud over almindeligt bytte.", by = "claude-haiku-5-5" }
 L.RUNECARVER_SCRAPPING_REFUND_HEADER = { en = "You'll receive:", da = "Du får:", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_628 = { en = "Cannot exceed the maximum for that currency.", da = "Kan ikke overstige det maksimum for den valuta.", by = "claude-haiku-5-5" }
-L.RUNECARVER_SCRAPPING_REFUND_TOOLTIP = { en = "Destroy a legendary item to recover its soul essence", da = "Ødelæg en legendarisk genstand for at genvinde dens sjæleessens", by = "claude-haiku-5-5" }
-L.RUNECARVER_SCRAPPING_CONFIRMATION_DESCRIPTION = { en = "Are you sure you want to permanently destroy this legendary item to recover its soul essence?", da = "Er du sikker på, at du permanent vil ødelægge denne legendariske genstand for at genvinde dens sjæleessens?", by = "claude-haiku-5-5" }
-L.RUNECARVER_SCRAPPING_CONFIRMATION_TEXT = { en = "Destroy", da = "Ødelæg", by = "claude-haiku-5-5" }
+L.RUNECARVER_SCRAPPING_REFUND_TOOLTIP = { en = "Destroy a legendary item to recover its soul essence", da = "Tilintetgør en legendarisk genstand for at genvinde dens sjæleessens", by = "madsvcarlsen" }
+L.RUNECARVER_SCRAPPING_CONFIRMATION_DESCRIPTION = { en = "Are you sure you want to permanently destroy this legendary item to recover its soul essence?", da = "Er du sikker på, at du permanent vil tilintetgøre denne legendariske genstand for at genvinde dens sjæleessens?", by = "madsvcarlsen" }
+L.RUNECARVER_SCRAPPING_CONFIRMATION_TEXT = { en = "Destroy", da = "Tilintetgør", by = "madsvcarlsen" }
 L.GROUP_FINDER_BACK_TO_GROUP = { en = "Back to Group", da = "Tilbage til gruppe", by = "claude-haiku-5-5" }
 L.PCT_FLOW_TITLE = { en = "Character Transfer", da = "Karakteroverførsel", by = "claude-haiku-5-5" }
 L.PCT_FLOW_FINISH_LABEL = { en = "Accept", da = "Accepter", by = "claude-haiku-5-5" }
@@ -20507,7 +20507,7 @@ L.HUD_EDIT_MODE_MINIMAP_LABEL = { en = "Minimap", da = "Minikort", by = "claude-
 L.PRESS_AND_HOLD_CASTING_OPTION = { en = "Press and Hold Casting", da = "Tryk og hold ved kast", by = "claude-haiku-5-5" }
 L.PRESS_AND_HOLD_CASTING_OPTION_TOOLTIP = { en = "If enabled, allows the player to press and hold a keyboard hotkey to continually cast a spell on an ActionBar without having to repeatedly press the button. This only supports keyboard hotkeys, clicking a spell with the mouse will still cast the spell a single time.", da = "Når den er aktiveret, kan spilleren trykke og holde en tastaturgenvej nede for at kaste en trolddom fra en handlingsbjælke igen og igen uden at trykke på knappen gentagne gange. Dette understøtter kun tastaturgenveje. Et klik på en trolddom med musen kaster stadig trolddommen én gang.", by = "claude-haiku-5-5" }
 L.OPTIONAL_REAGENT_TOOLTIP_CLICK_TO_EXCHANGE = { en = "|cnDISABLED_FONT_COLOR:Left Click to exchange this Optional Reagent|r", da = "|cnDISABLED_FONT_COLOR:Venstreklik for at bytte denne valgfri reagens|r", by = "claude-haiku-5-5" }
-L.PROFESSIONS_RECRAFTING_REPLACE_OPTIONAL = { en = "Do you want to replace %s?\nIt will be destroyed upon Recrafting.", da = "Vil du erstatte %s?\nDen ødelægges ved genfremstilling.", by = "claude-haiku-5-5" }
+L.PROFESSIONS_RECRAFTING_REPLACE_OPTIONAL = { en = "Do you want to replace %s?\nIt will be destroyed upon Recrafting.", da = "Vil du erstatte %s?\nDen tilintetgøres ved genfremstilling.", by = "madsvcarlsen" }
 L.CHAR_CREATE_EVOKER_LEVEL_REQUIREMENT = { en = "To create an Evoker, you must first have a level 50 character on this realm", da = "For at oprette en Evoker skal du først have en karakter på niveau 50 på dette rige", by = "claude-haiku-5-5" }
 L.CHAR_CREATE_EVOKER_DUPLICATE = { en = "You can't have more than one Evoker on this realm", da = "Du kan ikke have mere end én Evoker på dette rige", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_802 = { en = "The duck refuses to play while another maestro is nearby.", da = "Anden nægter at spille, mens en anden maestro er i nærheden.", by = "claude-haiku-5-5" }
@@ -24001,15 +24001,15 @@ L.CATALOG_SHOP_TYPE_DECOR = { en = "Decor", da = "Indretning", by = "claude-haik
 L.CATALOG_SHOP_MISSING_LICENSE_ITEM = { en = "This item is only available on %s", da = "Denne genstand fås kun på %s", by = "claude-haiku-5-5" }
 L.CATALOG_SHOP_WOW_FLAVOR_MODERN = { en = "World of Warcraft: %s", da = "World of Warcraft: %s", by = "claude-haiku-5-5" }
 L.CATALOG_SHOP_WOW_FLAVOR_CLASSIC = { en = "%s Classic", da = "%s Classic", by = "claude-haiku-5-5" }
-L.HOUSING_DECOR_STORAGE_ITEM_DESTROY = { en = "Destroy", da = "Ødelæg", by = "claude-haiku-5-5" }
+L.HOUSING_DECOR_STORAGE_ITEM_DESTROY = { en = "Destroy", da = "Tilintetgør", by = "madsvcarlsen" }
 L.RPE_TITLE = { en = "Catch Up Experience", da = "Indhentningsoplevelse", by = "claude-haiku-5-5" }
 L.RPE_START_EXPERIENCE = { en = "Start", da = "Start", by = "claude-haiku-5-5" }
 L.RPE_TUTORIAL_TEXT = { en = "Need some help getting caught up in Azeroth?|n|nJourney through the Arathi Highlands to help refamiliarize yourself with World of Warcraft and receive updated gear for your character.|n|nYou can leave the catch up experience at any point.", da = "Har du brug for hjælp til at komme ajour i Azeroth?|n|nRejs gennem Arathihøjlandet for at blive fortrolig med World of Warcraft igen og få opdateret udstyr til din karakter.|n|nDu kan forlade indhentningsoplevelsen når som helst.", by = "madsvcarlsen" }
 L.EJ_TUTORIALS = { en = "Tutorials", da = "Vejledninger", by = "claude-haiku-5-5" }
-L.HOUSING_DECOR_STORAGE_ITEM_CANNOT_DESTROY = { en = "This Decor cannot be destroyed and does not count towards your House Chest limit", da = "Denne dekoration kan ikke ødelægges og tæller ikke med i grænsen for husets kiste", by = "claude-haiku-5-5" }
-L.HOUSING_DECOR_STORAGE_ITEM_CONFIRM_DESTROY = { en = "Are you sure you want to destroy %s?|n|nThis cannot be undone.|n|nType \"%s\" to confirm.", da = "Er du sikker på, at du vil ødelægge %s?|n|nDette kan ikke fortrydes.|n|nSkriv \"%s\" for at bekræfte.", by = "claude-haiku-5-5" }
-L.HOUSING_DECOR_STORAGE_ITEM_DESTROY_ALL = { en = "Destroy All", da = "Ødelæg Alle", by = "claude-haiku-5-5" }
-L.HOUSING_DECOR_STORAGE_ITEM_CONFIRM_DESTROY_ALL = { en = "Are you sure you want to destroy all %d of %s?|n|nThis cannot be undone.|n|nType \"%s\" to confirm.", da = "Er du sikker på, at du vil ødelægge alle %d af %s?|n|nDette kan ikke fortrydes.|n|nSkriv \"%s\" for at bekræfte.", by = "claude-haiku-5-5" }
+L.HOUSING_DECOR_STORAGE_ITEM_CANNOT_DESTROY = { en = "This Decor cannot be destroyed and does not count towards your House Chest limit", da = "Denne dekoration kan ikke tilintetgøres og tæller ikke med i grænsen for husets kiste", by = "madsvcarlsen" }
+L.HOUSING_DECOR_STORAGE_ITEM_CONFIRM_DESTROY = { en = "Are you sure you want to destroy %s?|n|nThis cannot be undone.|n|nType \"%s\" to confirm.", da = "Er du sikker på, at du vil tilintetgøre %s?|n|nDette kan ikke fortrydes.|n|nSkriv \"%s\" for at bekræfte.", by = "madsvcarlsen" }
+L.HOUSING_DECOR_STORAGE_ITEM_DESTROY_ALL = { en = "Destroy All", da = "Tilintetgør Alle", by = "madsvcarlsen" }
+L.HOUSING_DECOR_STORAGE_ITEM_CONFIRM_DESTROY_ALL = { en = "Are you sure you want to destroy all %d of %s?|n|nThis cannot be undone.|n|nType \"%s\" to confirm.", da = "Er du sikker på, at du vil tilintetgøre alle %d af %s?|n|nDette kan ikke fortrydes.|n|nSkriv \"%s\" for at bekræfte.", by = "madsvcarlsen" }
 L.CATALOG_SHOP_TYPE_MOUNT_FLYING = { en = "Flying Mount", da = "Flyvende Mount", by = "claude-haiku-5-5" }
 L.CATALOG_SHOP_TYPE_MOUNT_GROUND = { en = "Ground Mount", da = "Landbaseret Mount", by = "claude-haiku-5-5" }
 L.SPELL_FAILED_CUSTOM_ERROR_2504 = { en = "Requires Manacite and Vantacite Conduits to unlock.", da = "Kræver Manacite- og Vantacite-konduktører for at låse op.", by = "claude-haiku-5-5" }
@@ -25349,7 +25349,7 @@ L.CHARACTER_FRAME_FOCUS_ATTRIBUTES = { en = "Attributes", da = "Attributter", by
 L.CONTEXT_ACTION_LABEL_BIND_TO_GAMEPAD_ACTION_BAR = { en = "Bind", da = "Bind", by = "claude-haiku-5-5" }
 L.CONTEXT_ACTION_LABEL_SELL = { en = "Sell", da = "Sælg", by = "claude-haiku-5-5" }
 L.CONTEXT_ACTION_LABEL_USE = { en = "Use", da = "Brug", by = "claude-haiku-5-5" }
-L.CONTEXT_ACTION_LABEL_DESTROY_ITEM = { en = "Destroy", da = "Ødelæg", by = "claude-haiku-5-5" }
+L.CONTEXT_ACTION_LABEL_DESTROY_ITEM = { en = "Destroy", da = "Tilintetgør", by = "madsvcarlsen" }
 L.CONTEXT_ACTION_LABEL_EQUIP = { en = "Equip", da = "Påtag", by = "claude-haiku-5-5" }
 L.CONTEXT_ACTION_LABEL_READ = { en = "Read", da = "Læs", by = "claude-haiku-5-5" }
 L.CONTEXT_ACTION_LABEL_SPLIT_ITEM_STACK = { en = "Split", da = "Del", by = "claude-haiku-5-5" }
@@ -25421,8 +25421,8 @@ L.RADIAL_LABEL_TARGET_ACTIONS = { en = "Target Actions", da = "Målhandlinger", 
 L.RADIAL_LABEL_TARGET_EMOTES = { en = "Emotes", da = "Udtryk", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_GENERAL_CHAT = { en = "General Chat", da = "Generel chat", by = "claude-haiku-5-5" }
 L.RADIAL_LABEL_TARGET_CHAT = { en = "Target Chat", da = "Målchat", by = "claude-haiku-5-5" }
-L.DELETE_GOOD_ITEM_GAMEPAD = { en = "Do you want to destroy %s?\n\nPress the button sequence to confirm.", da = "Vil du ødelægge %s?\n\nTryk på knapsekvensen for at bekræfte.", by = "claude-haiku-5-5" }
-L.DELETE_GOOD_QUEST_ITEM_GAMEPAD = { en = "Do you want to destroy %s?\n|cffff2020Destroying this item will also abandon any related quests.|r\n\nPress the button sequence to confirm.", da = "Vil du ødelægge %s?\n|cffff2020Ved at ødelægge denne genstand opgiver du også alle tilknyttede hverv.|r\n\nTryk på knapsekvensen for at bekræfte.", by = "claude-haiku-5-5" }
+L.DELETE_GOOD_ITEM_GAMEPAD = { en = "Do you want to destroy %s?\n\nPress the button sequence to confirm.", da = "Vil du tilintetgøre %s?\n\nTryk på knapsekvensen for at bekræfte.", by = "madsvcarlsen" }
+L.DELETE_GOOD_QUEST_ITEM_GAMEPAD = { en = "Do you want to destroy %s?\n|cffff2020Destroying this item will also abandon any related quests.|r\n\nPress the button sequence to confirm.", da = "Vil du tilintetgøre %s?\n|cffff2020Ved at tilintetgøre denne genstand opgiver du også alle tilknyttede hverv.|r\n\nTryk på knapsekvensen for at bekræfte.", by = "madsvcarlsen" }
 L.GROUP_TARGETING_CLOSE = { en = "Close", da = "Tæt", by = "claude-haiku-5-5" }
 L.TRANSMOG_SETS_NONE = { en = "You don't have any Set appearances", da = "Du har ingen sætudseender", by = "claude-haiku-5-5" }
 L.TRANSMOG_CUSTOM_SETS_NONE = { en = "You don't have any Custom Sets", da = "Du har ingen brugerdefinerede sæt", by = "claude-haiku-5-5" }

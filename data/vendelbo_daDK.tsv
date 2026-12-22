@@ -7109,6 +7109,7 @@ Elissa	Elissa
 Elit	Elit
 Elite	Elite
 Elitefodsoldat	Ilitefodsoldat
+Elitefælgardist	Elitefælgardist
 Elitefælvagt	Ilitefælwatj
 Elitehverv	Elithwerw
 Elitekasse	Ilitekasse
@@ -10106,6 +10107,10 @@ Fælforbandelsen	Fælforbajelsen
 Fælforfulgt	Fælforfultj
 Fælfurie	Fælfurie
 Fælganger	Fælganger
+Fælgardist	Fælgardist
+Fælgardisten	Fælgardisten
+Fælgardistens	Fælgardistens
+Fælgardists	Fælgardists
 Fælglans	Fælglans
 Fælgrenarm	Fælgrenarm
 Fælherredømme	Fælherredømme
@@ -14185,6 +14190,7 @@ Højsædets	Højsædets
 Højsædewyvern	Højsædewywern
 Højt	Hyjt
 Højteknologisk	Højteknolojisk
+Højthane	Højthane
 Højtid	Højtij
 Højtidelig	Højtideli
 Højtidsglæde	Højtidsglæde
@@ -17783,6 +17789,7 @@ Kranie	Kranie
 Kraniebanker	Kraniebanker
 Kraniebrækker	Kraniebrækker
 Kraniebunke	Kraniebunke
+Kraniedunker	Kraniedunker
 Kranieflammeskjold	Kranieflammeskjold
 Kranieformet	Kranieformet
 Kraniegave	Kraniegawe
@@ -23000,6 +23007,9 @@ Natelverrustningsmager	Natelwerrustningsmajer
 Natfald	Natfald
 Natfinnesnapper	Nætfinnesnapper
 Natfinnesuppe	Nætfinnesuwp
+Natgerde	Natjerde
+Natgerdekroen	Natjerdekroen
+Natgerdes	Natjerdes
 Nathanos	Nathanos
 Nathavn	Nathawn
 Nathavnen	Nathawni
@@ -25556,6 +25566,7 @@ Portbygningen	Powrtbygningi
 Porten	Porti
 Portene	Porten
 Porter	Powrter
+Porterlager	Powrterlajer
 Portiporter	Portiporter
 Portner	Powrtner
 Porto	Porto
@@ -32145,6 +32156,7 @@ Stenkølle	Stenkølle
 Stenkølleklanen	Stenkølleklanen
 Stenkølleruinerne	Stenkølleruinerne
 Stenmantel	Stenmantel
+Stenmantlerne	Stenmantlern
 Stenmark	Stenmark
 Stenmarksgården	Stenmarksgården
 Stenmavebasilisk	Stenmawebasilisk
@@ -33835,6 +33847,7 @@ TILBAGE	TILBAJE
 TILDELT	TILDELTJ
 TILGÆNGELIG	TILJÆNGELI
 TILGÆNGELIGE	TILJÆNGELI
+TILINTETGØRES	TILINTETJØRES
 TILLYKKE	TILLYKKE
 TILSTAND	TILSTAJ
 TIMELINE	TIMELINE
@@ -37288,6 +37301,7 @@ Valaden	Valaden
 Valanaar	Valanaar
 Valanaarluftdokkerne	Walanaarluftdokkerne
 Valanaars	Walanaars
+Valbang	Walbang
 Valconian	Walconian
 Valdelmar	Valdelmar
 Valdisdall	Valdisdall
@@ -59179,6 +59193,7 @@ tilhørende	tilhøri
 tilhører	tehøer
 tilhørsforhold	tilhørsforhold
 tilhørte	tilhørte
+tilint	tilintj
 tilintetgjort	tilintetgjort
 tilintetgør	tilintetjør
 tilintetgøre	tilintetjør

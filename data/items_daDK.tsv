@@ -4185,7 +4185,7 @@
 9/6	Recipe: Distilled Firewater	Opskrift: Destilleret Ildvand	claude-haiku-5-5
 9/3	Schematic: Creepy Censor Sensors	Tegning: Uhyggelige Censorsensorer	claude-haiku-5-5
 9/6	Recipe: Major Discolored Healing Potion	Opskrift: Mægtig Misfarvet Helbredende Drik	claude-haiku-5-5
-2/4	Skullthumper	Kraniebanker	claude-haiku-5-5
+2/4	Skullthumper	Kraniedunker	madsvcarlsen
 2/5	Driftwood Smasher	Drivtømmerknuser	claude-haiku-5-5
 4/6	Salvaged Wooden Tower Shield	Bjærget Trætårnskjold	madsvcarlsen
 2/5	Northshire Hammer	Nørreherred-hammer	madsvcarlsen
@@ -9930,7 +9930,7 @@
 0/8	Resolute Epiphany	Resolut Åbenbaring	claude-haiku-5-5
 0/8	Rune of Vengeance	Hævnrune	claude-haiku-5-5
 0/8	Rune of Riptide	Returstrømsrune	claude-haiku-5-5
-0/8	Rune of the Felguard	Fælvagtens Rune	madsvcarlsen
+0/8	Rune of the Felguard	Fælgardistens Rune	madsvcarlsen
 0/8	Rune of the Knight	Ridderens Rune	claude-haiku-5-5
 0/8	Rune of the Protector	Beskytterens Rune	claude-haiku-5-5
 0/8	Rune of Alacrity	Ivrighedsrune	claude-haiku-5-5
@@ -17471,7 +17471,7 @@ server	Mug O' Hurt	Krus med Smerte	claude-haiku-5-5
 server	Widowmaker	Enkemager	claude-haiku-5-5
 server	Berylline Pads	Berylline Puder	claude-haiku-5-5
 server	Dust Bowl	Støvskål	claude-haiku-5-5
-server	Cranial Thumper	Kraniebanker	claude-haiku-5-5
+server	Cranial Thumper	Kraniedunker	madsvcarlsen
 server	Scarecrow Trousers	Fugleskræmmerbukser	claude-haiku-5-5
 server	Jewel-encrusted Sash	Juvelbesat Skærf	claude-haiku-5-5
 server	Channeler's Staff	Kanaliseerens Stav	claude-haiku-5-5

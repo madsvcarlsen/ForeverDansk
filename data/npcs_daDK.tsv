@@ -535,7 +535,7 @@ name	Baelann Favorbreeze	Bælann Gunstbrise	madsvcarlsen
 name	Baelann Swiftcurrent	Bælann Hurtigstrøm	madsvcarlsen
 name	Baelog	Bælog	madsvcarlsen
 name	Baeo Sharpstrike	Bæo Skarphug	madsvcarlsen
-name	Bailey Stonemantle	Bailey Stenkappe	claude-haiku-5-5
+name	Bailey Stonemantle	Bailey Stenmantel	madsvcarlsen
 name	Bailiff Conacher	Foged Conacher	claude-haiku-5-5
 name	Bailor Stonehand	Bailor Stenhånd	claude-haiku-5-5
 name	Baine Bloodhoof	Bejn Blodhov	madsvcarlsen
@@ -583,7 +583,7 @@ name	Barkskin Totemic	Barkhudtotemist	madsvcarlsen
 name	Barkskin Warrior	Barkhudkriger	madsvcarlsen
 name	Barnabus	Barnabus	claude-haiku-5-5
 name	Barnil Stonepot	Barnil Stengryde	claude-haiku-5-5
-name	Barnum Stonemantle	Barnum Stenkappe	claude-haiku-5-5
+name	Barnum Stonemantle	Barnum Stenmantel	madsvcarlsen
 name	Baron Aquanis	Baron Aquanis	claude-haiku-5-5
 name	Baron Bloodbane	Baron Blodbane	claude-haiku-5-5
 name	Baron Charr	Baron Charr	claude-haiku-5-5
@@ -1155,7 +1155,7 @@ name	Burning Blade Thug	Brændende Klinge Rohling	claude-haiku-5-5
 name	Burning Blade Toxicologist	Brændende Klinge Toksikolog	claude-haiku-5-5
 name	Burning Destroyer	Brændende Ødelægger	claude-haiku-5-5
 name	Burning Exile	Brændende Udstødt	claude-haiku-5-5
-name	Burning Felguard	Brændende Felvagt	madsvcarlsen
+name	Burning Felguard	Brændende Fælgardist	madsvcarlsen
 name	Burning Felhound	Brændende Felhund	claude-haiku-5-5
 name	Burning Imp	Brændende Smådjævel	claude-haiku-5-5
 name	Burning Ravager	Brændende Hærger	claude-haiku-5-5
@@ -2112,7 +2112,7 @@ name	Digger Flameforge	Graver Flammesmedje	claude-haiku-5-5
 name	Digmaster Shovelphlange	Gravemester Skovlflange	madsvcarlsen
 name	Dillord Copperpinch	Dillord Kobberknib	claude-haiku-5-5
 name	Dina Mite	Dina Mide	claude-haiku-5-5
-name	Dinita Stonemantle	Dinita Stenkappe	claude-haiku-5-5
+name	Dinita Stonemantle	Dinita Stenmantel	madsvcarlsen
 name	Dink	Dink	claude-haiku-5-5
 name	Dirania Silvershine	Dirania Sølvglans	claude-haiku-5-5
 name	Dire Condor	Rædselskondor	claude-haiku-5-5
@@ -2658,10 +2658,10 @@ name	Felbeast	Fælbæst	claude-haiku-5-5
 name	Felendor the Accuser	Anklageren Felendor	madsvcarlsen
 name	Felfire Imp	Fælild Smådjævel	claude-haiku-5-5
 name	Felflick	Felflick	claude-haiku-5-5
-name	Felguard	Fælvagt	madsvcarlsen
-name	Felguard Elite	Elitefælvagt	madsvcarlsen
-name	Felguard Sentinel	Fælskildvagt	madsvcarlsen
-name	Felguard Sentry	Fælvagt Skildvagt	madsvcarlsen
+name	Felguard	Fælgardist	madsvcarlsen
+name	Felguard Elite	Elitefælgardist	madsvcarlsen
+name	Felguard Sentinel	Fælgardist Skildvagt	madsvcarlsen
+name	Felguard Sentry	Fælgardist Skildvagt	madsvcarlsen
 name	Felgur Twocuts	Felgur Tohug	claude-haiku-5-5
 name	Felhound	Fælhund	claude-haiku-5-5
 name	Felhunter	Fæljæger	claude-haiku-5-5
@@ -3971,7 +3971,7 @@ name	Irondeep Miner	Jerndyb Minearbejder	claude-haiku-5-5
 name	Irondeep Peon	Jerndyb Peon	claude-haiku-5-5
 name	Irondeep Raider	Jerndyb Plyndrer	claude-haiku-5-5
 name	Irondeep Shaman	Jerndyb Shaman	claude-haiku-5-5
-name	Irondeep Skullthumper	Jerndyb Kranieknuser	claude-haiku-5-5
+name	Irondeep Skullthumper	Jerndyb Kraniedunker	madsvcarlsen
 name	Irondeep Trogg	Jerndyb Trogg	claude-haiku-5-5
 name	Ironeye the Invincible	Ironeye den Uovervindelige	claude-haiku-5-5
 name	Ironforge Guard	Jernsmedje Vagt	madsvcarlsen
@@ -4667,7 +4667,7 @@ name	Leprous Assistant	Spedalsk Assistent	claude-haiku-5-5
 name	Leprous Defender	Spedalsk Forsvarer	claude-haiku-5-5
 name	Leprous Machinesmith	Spedalsk Maskinsmed	claude-haiku-5-5
 name	Leprous Technician	Spedalsk Tekniker	claude-haiku-5-5
-name	Lesser Felguard	Mindre Fælvagt	madsvcarlsen
+name	Lesser Felguard	Mindre Fælgardist	madsvcarlsen
 name	Lesser Infernal	Mindre Infernal	claude-haiku-5-5
 name	Lesser Rock Elemental	Mindre Klippeelementar	claude-haiku-5-5
 name	Lesser Stone Golem	Mindre Stengolem	claude-haiku-5-5
@@ -5490,7 +5490,7 @@ name	Mountaineer Thar	Fjeldmand Thar	madsvcarlsen
 name	Mountaineer Tyraw	Fjeldmand Tyraw	madsvcarlsen
 name	Mountaineer Uthan	Fjeldmand Uthan	madsvcarlsen
 name	Mountaineer Veek	Fjeldmand Veek	madsvcarlsen
-name	Mountaineer Wallbang	Fjeldmand Vægbanker	madsvcarlsen
+name	Mountaineer Wallbang	Fjeldmand Valbang	madsvcarlsen
 name	Mountaineer Wuar	Fjeldmand Wuar	madsvcarlsen
 name	Mountaineer Ylva	Fjeldmand Ylva	madsvcarlsen
 name	Mountaineer Yuttha	Fjeldmand Yuttha	madsvcarlsen
@@ -6505,7 +6505,7 @@ name	Rockhide Boar	Stenhudsvildsvin	madsvcarlsen
 name	Rockjaw Ambusher	Klippekæbe Bagholdsmand	claude-haiku-5-5
 name	Rockjaw Backbreaker	Klippekæbe Rygbrækker	claude-haiku-5-5
 name	Rockjaw Bonesnapper	Klippekæbe Knoglebrækker	claude-haiku-5-5
-name	Rockjaw Skullthumper	Klippekæbe Kraniebanker	claude-haiku-5-5
+name	Rockjaw Skullthumper	Klippekæbe Kraniedunker	madsvcarlsen
 name	Rockjaw Trogg	Klippekæbe Trogg	claude-haiku-5-5
 name	Rocklance	Klippelanse	claude-haiku-5-5
 name	Rockwing Gargoyle	Stenvingegargoyle	claude-haiku-5-5
@@ -7379,7 +7379,7 @@ name	Soaring Razorbeak	Svævende Klingenæb	claude-haiku-5-5
 name	Soboz	Soboz	claude-haiku-5-5
 name	Sognar Cliffbeard	Sognar Klippeskæg	claude-haiku-5-5
 name	Solakar Flamewreath	Solakar Flammekrans	claude-haiku-5-5
-name	Soleil Stonemantle	Soleil Stenmantel	claude-haiku-5-5
+name	Soleil Stonemantle	Soleil Stenmantel	madsvcarlsen
 name	Solluna	Solluna	claude-haiku-5-5
 name	Solomon	Solomon	claude-haiku-5-5
 name	Solstice	Solhverv	claude-haiku-5-5
@@ -7595,7 +7595,7 @@ name	Stonesplinter Geomancer	Stensplinter Jordbesværger	madsvcarlsen
 name	Stonesplinter Scout	Stensplinter Spejder	claude-haiku-5-5
 name	Stonesplinter Seer	Stensplinter Synsker	claude-haiku-5-5
 name	Stonesplinter Shaman	Stensplinter Shaman	claude-haiku-5-5
-name	Stonesplinter Skullthumper	Stensplinter Kranieknuser	claude-haiku-5-5
+name	Stonesplinter Skullthumper	Stensplinter Kraniedunker	madsvcarlsen
 name	Stonesplinter Trogg	Stensplinter Trogg	claude-haiku-5-5
 name	Stonetalon Grunt	Stenklo Krigskarl	madsvcarlsen
 name	Stonetalon Wyvern stalker	Stenklo Wyvernsnigjæger	madsvcarlsen
@@ -9674,7 +9674,7 @@ name	Emmisary Whitebeard	Udsending Hvidskæg	claude-haiku-5-5
 name	Emperor Vek'lor	Kejser Vek'lor	claude-haiku-5-5
 name	Emperor Vek'nilash	Kejser Vek'nilash	claude-haiku-5-5
 name	Enohar Thunderbrew	Enohar Tordenbryg	madsvcarlsen
-name	Enraged Felguard	Rasende Fælvagt	madsvcarlsen
+name	Enraged Felguard	Rasende Fælgardist	madsvcarlsen
 name	Enraged Hippogryph	Rasende Hippogryf	claude-haiku-5-5
 name	Enslaved Archaeologist	Trællet Arkæolog	claude-haiku-5-5
 name	Enslaved Doomguard Commander	Trællet Domsgardist Kommandør	madsvcarlsen
@@ -10352,7 +10352,7 @@ name	Nethergarde Worker	Nethergarde Arbejder	claude-haiku-5-5
 name	Nezzliok the Dire	Nezzliok den Grusomme	claude-haiku-5-5
 name	Night Elf Female Winter Reveler	Natelverkvinde Vinterfestdeltager	madsvcarlsen
 name	Night Elf Male Winter Reveler	Natelvermand Vinterfestdeltager	madsvcarlsen
-name	Nighthaven Defender	Nathavn Forsvarer	madsvcarlsen
+name	Nighthaven Defender	Natgerde Forsvarer	madsvcarlsen
 name	Nightmare	Mareridt	claude-haiku-5-5
 name	Nightmare Illusion	Marerittillusion	claude-haiku-5-5
 name	Nightmare Phantasm	Marerittefantasm	claude-haiku-5-5
@@ -10888,7 +10888,7 @@ name	Stoneguard Clayhoof	Stenvagt Clayhoof	madsvcarlsen
 name	Stonepaw	Stenpote	claude-haiku-5-5
 name	Stoneskin Gargoyle	Stenhud Gargoyle	claude-haiku-5-5
 name	Stonevault Scout	Stenhvælving Spejder	claude-haiku-5-5
-name	Stonevault Skullthumper	Stenhvælving Kranieknuser	claude-haiku-5-5
+name	Stonevault Skullthumper	Stenhvælving Kraniedunker	madsvcarlsen
 name	Stonevault Trogg	Stenhvælving Trogg	claude-haiku-5-5
 name	Stonevault Warden	Stenhvælving Vogter	claude-haiku-5-5
 name	Storm Bay Oracle	Stormbugt Orakel	claude-haiku-5-5
@@ -10976,7 +10976,7 @@ name	Terrowulf Fleshripper	Terrowulf Kødflåer	madsvcarlsen
 name	Terrowulf Shadow Weaver	Terrowulf Skyggevæver	claude-haiku-5-5
 name	Tesla Coil	Tesla-spole	claude-haiku-5-5
 name	Thadius Grimshade	Thadius Dysterskygge	claude-haiku-5-5
-name	Thane Korth'azz	Than Korth'azz	claude-haiku-5-5
+name	Thane Korth'azz	Thane Korth'azz	madsvcarlsen
 name	Tharl Stonebleeder	Tharl Stenblødder	claude-haiku-5-5
 name	The Abominable Greench	Den Afskyelige Greench	claude-haiku-5-5
 name	The Banshee Queen	Klagekvinde-dronningen	madsvcarlsen

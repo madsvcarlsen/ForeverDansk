@@ -333,7 +333,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | Inscription | Indskrift | |
 | Skyriding | Himmelridning | |
 | Companion | Følgesvend | |
-| Felguard | Fælvagt | |
+| Felguard | Fælgardist | Fælgardisten, fælgardister; Felguard Sentry er Fælgardist Skildvagt |
 | Fel | Fæl | Also in compounds: Fælild, Fæljæger, Fælenergi, Fælvitalitet. English names that stay as written keep Fel. |
 | Avoidance | Undgåelse | Dodge er Undvigelse |
 | Whelp, Whelpling | Dragehvalp | Crimson Whelp er Blodrød Dragehvalp; Pup er hvalp (Varghvalp); en trolds Whelp er knægt (Frostmanke Troldeknægt) |
@@ -489,3 +489,7 @@ Faste danske udtryk i ForeverDansk. Nye oversættelser bruger disse ord.
 | PvP-rang i genstande | Mesterkæmperens, Blodgardistens, Legionærens, Løjtnantkommandantens, Marskallens, Feltmarskallens, Stormarskallens, Overkrigsherrens | Champion's, Blood Guard's, Legionnaire's, Lieutenant Commander's, Marshal's, Field Marshal's, Grand Marshal's, High Warlord's |
 | Band (genstande) | Ring | Don Julios Ring |
 | Finkle Einhorn / Pip Quickwit | Finkel Enhorn | Finkels Flåkniv, Finkels Fælde |
+| Skullthumper / Thumper | Kraniedunker / Dunker | Skullbasher er Kraniebanker, Skullcrusher er Kranieknuser |
+| Thane | Thane | thanen, thaner, Thanernes Sal; High Thane er Højthane |
+| Nighthaven | Natgerde | Natgerdes, Natgerdekroen; "gerde" er et indhegnet, beskyttet sted |
+| Destroy | Tilintetgør | tilintetgøre, tilintetgjort, tilintetgøres, også om ting ("ødelagt" lyder som i stykker); navne med Destroyer beholder Ødelægger, navneordet destruction er ødelæggelse |

@@ -29,12 +29,26 @@ local function hookWindow(addon, name, keys)
   end
   -- Text that is not a translated GlobalString (names, numbers) is looked up once per window; the cache is bounded.
   local misses, missCount = {}, 0
+  -- A text Blizzard writes again on every frame (a countdown) is back in English at each sweep; translating it would flicker, so after two rewrites in a row it stays English until the window opens again.
+  local rewrites, stuck = setmetatable({}, { __mode = "k" }), setmetatable({}, { __mode = "k" })
   local function count(region)
+    if stuck[region] then return end
     local text = region:GetText()
-    if text == nil or (issecretvalue and issecretvalue(text)) or misses[text] then return end
+    if text == nil or (issecretvalue and issecretvalue(text)) then return end
+    if misses[text] then
+      rewrites[region] = nil
+      return
+    end
+    local n = (rewrites[region] or 0) + 1
+    if n > 2 then
+      stuck[region], rewrites[region] = true, nil
+      return
+    end
     if translate(region) then
       status.changed = status.changed + 1
+      rewrites[region] = n
     else
+      rewrites[region] = nil
       if missCount >= 2000 then misses, missCount = {}, 0 end
       misses[text], missCount = true, missCount + 1
     end
@@ -50,6 +64,7 @@ local function hookWindow(addon, name, keys)
   end
   local function onShow(self)
     status.shows = status.shows + 1
+    rewrites, stuck = setmetatable({}, { __mode = "k" }), setmetatable({}, { __mode = "k" })
     status.secure = ns.isSecure(self)
     open[frame], gap[frame], due[frame] = sweep, INTERVAL, 0
     windows[frame] = windows[frame] or function(region)

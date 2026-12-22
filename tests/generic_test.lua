@@ -61,9 +61,25 @@ for _ = 1, 4 do client.onUpdate(nil, 0.6) end
 assert(tabText.text == "Udseender", "a tab that is shown is swept again")
 CollectionsJournal.OnHide(CollectionsJournal)
 
+-- A countdown that Blizzard writes again every frame stays English after two rewrites, so it does not flicker; reopening tries again.
+local countdown = region(TOTAL_TOYS)
+CollectionsJournal.GetChildren = function() end
+CollectionsJournal.GetRegions = function() return countdown end
+CollectionsJournal.OnShow(CollectionsJournal)
+assert(countdown.text == "Legetøj i alt")
+for _ = 1, 3 do
+  countdown:SetText(TOTAL_TOYS)
+  client.onUpdate(nil, 0.6)
+end
+assert(countdown.text == TOTAL_TOYS, "a text rewritten on every sweep stays English")
+CollectionsJournal.OnHide(CollectionsJournal)
+CollectionsJournal.OnShow(CollectionsJournal)
+assert(countdown.text == "Legetøj i alt", "reopening translates again")
+CollectionsJournal.OnHide(CollectionsJournal)
+
 local status
 for _, s in ipairs(ns.windowStatus) do if s.name == "CollectionsJournal" then status = s end end
-assert(status and status.hooked and status.shows == 3 and status.changed == 7, "window status")
+assert(status and status.hooked and status.shows == 5 and status.changed == 10, "window status")
 assert(#ns.WINDOWS > 50, "windows are listed")
 assert(ns.windowTooltip(CollectionsJournal), "a tooltip from a hooked window is translated")
 assert(ns.windowTooltip({}) == nil)
